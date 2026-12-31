@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b3b633c3c4be4f73
-Round: 1
+CONTENT-HASH: 969d227be12932c0
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Diff: "small" dropped from the electric motor; 30-333 W is believable.
-- Wording agrees in fi, en, fi-easy; feedback unaffected.
+- 4 changed template rows read.
+- lamp tilanne and factor-60 feedback read.

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7ec2f2dbad19f2cb
+CONTENT-HASH: 08a09c753c270b65
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta (mode delta), text only: the reworded reading-the-graph sentence in fy1-s1 b), from the diff and current source; the previous Important finding is fixed: "Tee näin, vaikka mittauspisteet ovat tässä melkein samoissa kohdissa kuin suoralta luetut pisteet."
-- No new captures were made or opened for this delta, as the task asked; the change adds no maths or layout element.
-- Figures and the rest of the page not reopened.
+- Mode: delta of the language edit: one sentence ("voi poiketa todellisesta kuvapisteen tai kaksi"), read in its context; grammatical and clear.
+- Built fi-easy preview at 390 px: the changed block, wraps cleanly.
+- Not covered: the rest of the page, figures, other widths.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

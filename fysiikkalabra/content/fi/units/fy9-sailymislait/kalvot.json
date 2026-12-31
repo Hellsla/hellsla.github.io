@@ -97,7 +97,7 @@
      {"p": "Raketti työntää **kaasua** taaksepäin, ja kaasu työntää rakettia eteenpäin.", "f": "x"},
      {"p": "Systeemin **kokonaisliikemäärä säilyy**: kaasun liikemäärä muuttuu taaksepäin ja raketin yhtä paljon eteenpäin."}],
    "right": [{"fig": "kalvo/rocket", "f": false}],
-   "notes": "Kysy: entä mekaaninen energia? Se kasvaa polttoaineen kemiallisesta energiasta."},
+   "notes": "Kysy: entä mekaaninen energia? Se kasvaa, koska polttoaineen kemiallista energiaa muuttuu mekaaniseksi energiaksi."},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
    "left": [{"list": ["**Valitse laki** tilanteen mukaan ja kirjoita se ennen lukuja.", "Törmäys: **liikemäärä**. Korkeus ja nopeus: **energia**.", "Valitse **positiivinen suunta**.", "Kitka muuttaa mekaanista energiaa **sisäenergiaksi**.", "Muunna $\\text{km/h} \\to \\text{m/s}$."]}],

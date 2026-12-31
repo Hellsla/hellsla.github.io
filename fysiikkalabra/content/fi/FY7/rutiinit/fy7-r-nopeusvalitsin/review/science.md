@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bd12075b1e5fc0dd
+CONTENT-HASH: 99fff0725ef32774
 
 ## Blocking
 None.
 
 ## Polish
-- That the fields are perpendicular to each other and to the velocity is still only in the picture.
+None.
 
 ## Checked
-- Earlier blocking 1 fixed in all languages: the charge cancels and the mass does not appear in qE = qvB.
-- The other change is notation (kV/m in LaTeX).
-- All 600 rows recomputed again: agree.
+batch delta review of the 121.8 language corrections: the three rows agree with v = E/B and E = vB.

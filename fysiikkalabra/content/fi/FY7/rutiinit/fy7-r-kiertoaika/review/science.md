@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 553c85c7d14c1bea
+CONTENT-HASH: 742a5f682f02f989
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- The condition (speed much smaller than the speed of light) is now in stage 7 of both variants in fi, en and fi-easy, and covers the cyclotron sentence.
-- Neutral template unchanged, so the round 1 recomputation (12 tests, 38 rows, 0 differences) stands.
+batch delta review of the 121.8 language corrections: the feedback agrees with f = |q|B/(2πm).

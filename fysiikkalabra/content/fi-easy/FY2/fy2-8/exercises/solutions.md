@@ -37,7 +37,7 @@ $$. Tämä on lähellä tulosta. Päästö on vain vajaa neljännes kilogrammaa 
 **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$. Energia $E$ on sama, joten $\dfrac{m_2}{m_1} = \dfrac{e_2 \cdot E}{e_1 \cdot E} = \dfrac{e_2}{e_1}$
 **Muunnokset:** Ei tarvita: kertoimet ovat samassa yksikössä $\text{g/kWh}$, joten yksikkö supistuu.
 **Sijoitus:** $e_2 : e_1 = 490\,\text{g/kWh} : 41\,\text{g/kWh} = 11{,}95$
-**Vastaus:** noin $12$ kertaa. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $41\,\text{g/kWh}$.
+**Vastaus:** noin $12$-kertainen. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $41\,\text{g/kWh}$.
 **Järkevyys:** Pyöristetyillä luvuilla $500 : 40 = 12{,}5$. Tämä on lähellä tulosta. Tarkistus kertolaskulla: yhdestä kilowattitunnista syntyy kattopaneeleilla $41\,\text{g}$. Lisäksi $12 \cdot 41\,\text{g} = 492\,\text{g}$. Se on lähes maakaasun $490\,\text{g}$.
 ## fy2-8-L1-05
 **Annettu:** energia $E = 2{,}4\,\text{kWh}$; maakaasusähkön päästökerroin $e = 490\,\text{g/kWh}$ luetaan kuvasta
@@ -104,7 +104,7 @@ $$
 ## fy2-8-L3-01
 **Annettu:** bensiiniauto $V = 6{,}0\,\textsf{l}$ sadalla kilometrillä, $32\,\text{MJ/}\textsf{l}$, $69\,\text{g/MJ}$; sähköauto $E = 18\,\text{kWh}$ sadalla kilometrillä
 **Kysytty:** sähkön päästökerroin $e$ yksikössä $\text{g/kWh}$, jolla päästöt ovat yhtä suuret
-**Periaate:** Lasketaan bensiiniauton päästö sadalta kilometriltä kertoimella kertaa energia. Sähköauton päästö on $e \cdot E$. Se asetetaan yhtä suureksi kuin bensiiniauton päästö.
+**Periaate:** Lasketaan bensiiniauton päästö sadalta kilometriltä kertomalla energia päästökertoimella. Sähköauton päästö on $e \cdot E$. Se asetetaan yhtä suureksi kuin bensiiniauton päästö.
 **Kaava:** bensiinin energia $E_\text{b} = V \cdot h$ ja päästö $m_\text{bensa} = e_\text{b} \cdot E_\text{b} = e_\text{b} \cdot V \cdot h$; sähköauton päästö $m = e \cdot E$. Päästöt ovat yhtä suuret, $e \cdot E = e_\text{b} \cdot V \cdot h$, josta $e = \dfrac{e_\text{b} \cdot V \cdot h}{E}$, missä $e_\text{b}$ on bensiinin päästökerroin ja $h$ sen energiasisältö litraa kohti
 **Muunnokset:** Ei tarvita: litrat ja megajoulet supistuvat, ja päästö tulee grammoina.
 **Sijoitus:** $m_\text{bensa} = 69\,\text{g/MJ} \cdot 6{,}0\,\textsf{l} \cdot 32\,\text{MJ/}\textsf{l} = 13\,248\,\text{g}$, ja $e = 13\,248\,\text{g} : 18\,\text{kWh} = 736\,\text{g/kWh}$
@@ -134,7 +134,7 @@ $$.
 **Kaava:** polttoaineen energia $E = V \cdot h$ ja päästö $m = e \cdot E$; bussin päästö matkustajaa kohti $m_\text{bussi} = \dfrac{e_\text{b} \cdot V_\text{b} \cdot h_\text{b}}{N}$, auton $m_\text{auto} = e_\text{a} \cdot V_\text{a} \cdot h_\text{a}$ ja suhde $\dfrac{m_\text{auto}}{m_\text{bussi}} = \dfrac{e_\text{a} \cdot V_\text{a} \cdot h_\text{a} \cdot N}{e_\text{b} \cdot V_\text{b} \cdot h_\text{b}}$, missä $N$ on bussin matkustajien määrä, $e$ päästökerroin, $V$ polttoaineen määrä ja $h$ energiasisältö litraa kohti
 **Muunnokset:** Ei tarvita: litrat ja megajoulet supistuvat, ja päästöt tulevat grammoina.
 **Sijoitus:** $m_\text{bussi} = 74\,\text{g/MJ} \cdot 30\,\textsf{l} \cdot 36\,\text{MJ/}\textsf{l} : 25 = 79\,920\,\text{g} : 25 = 3196{,}8\,\text{g}$, $m_\text{auto} = 69\,\text{g/MJ} \cdot 6{,}0\,\textsf{l} \cdot 32\,\text{MJ/}\textsf{l} = 13\,248\,\text{g}$, ja $13\,248\,\text{g} : 3196{,}8\,\text{g} = 4{,}14$
-**Vastaus:** $4{,}1$ kertaa. Tuloksessa on kaksi merkitsevää numeroa, kuten kulutuksissa $6{,}0\,\textsf{l}$ ja $30\,\textsf{l}$.
+**Vastaus:** noin $4{,}1$-kertainen. Tuloksessa on kaksi merkitsevää numeroa, kuten kulutuksissa $6{,}0\,\textsf{l}$ ja $30\,\textsf{l}$.
 **Järkevyys:** Bussi kuluttaa viisi kertaa enemmän polttoainetta kuin auto. Sen päästö jakautuu kuitenkin $25$ matkustajalle, joten matkustajaa kohti päästö on pienempi. Pyöristetyillä luvuilla $13\,000 : 3200 \approx 4$.
 
 ## fy2-8-L1-06
@@ -252,9 +252,9 @@ c) Jos koko kivihiilisähkö korvattaisiin tuulella, uusi summa olisi $14\,700\,
 Päästökerroin ei kerro esimerkiksi sitä, että tuulisähkö riippuu säästä. Kun ei tuule, tarvitaan säätövoimaa tai varastointia. Myös maankäyttö, maisemavaikutukset ja sähkön saatavuus punnitaan erikseen.
 
 ## fy2-8-L2-08
-**Kysytty:** mikä päätelmä on se, jonka taulukon aineisto ja annettu epävarmuus $\Delta m = 10\,\text{kt}$ tukevat.
-**Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun ero on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on. Se ei kerro syytä. Aineiston ulkopuolelle ennustaminen on epävarmaa. Päätelmän pitää lukea oikeaa saraketta.
-**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$. Se on kymmenkertainen epävarmuuteen $10\,\text{kt}$ verrattuna, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään. Ne eivät mene päällekkäin. Muut päätelmät eivät kestä.
+**Kysytty:** mitä päätelmää taulukon aineisto tukee, kun epävarmuus $\Delta m = 10\,\text{kt}$ otetaan huomioon.
+**Periaate:** Kahden mittausarvon eron voi pitää todellisena vasta, kun ero on selvästi suurempi kuin arvojen epävarmuus. Aineisto näyttää vain sen, mitä siinä on. Se ei kerro syytä. Aineiston ulkopuolelle ennustaminen on epävarmaa. Päätelmä pitää tehdä oikean sarakkeen luvuista.
+**Mallivastaus:** Päästö on sarakkeessa $m$. Vuosien $2020$ ja $2024$ ero on $520\,\text{kt} - 420\,\text{kt} = 100\,\text{kt}$. Se on kymmenkertainen epävarmuuteen $10\,\text{kt}$ verrattuna, joten pieneneminen on todennäköisesti todellista. Myös epävarmuusvälit $510$–$530\,\text{kt}$ ja $410$–$430\,\text{kt}$ ovat erillään. Ne eivät mene päällekkäin. Muut päätelmät eivät kestä tarkastelua.
 
 Ero $520\,\text{kt} - 515\,\text{kt} = 5\,\text{kt}$ jää epävarmuuden $10\,\text{kt}$ sisään. Siksi vuosien $2020$ ja $2021$ välistä pienenemistä ei voi osoittaa. Taulukossa ei ole tietoa polttoaineesta, joten syytä ei voi päätellä. Ennuste vuodelle $2034$ jatkaisi suoraa $10$ vuotta viiden vuoden aineiston ulkopuolelle. Tuotanto $1000\,\text{GWh}$ on eri sarakkeessa kuin päästö.
 
@@ -285,7 +285,7 @@ Päästö muuttui, vaikka tuotanto ei muuttunut.
 &= 6{,}6\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** $\Delta m \approx 6{,}6\,\text{t}$, kaksi merkitsevää numeroa, koska päästökertoimien erotus $330\,\tfrac{\text{g}}{\text{kWh}}$ on kahden luetun luvun erotus.
+**Vastaus:** $\Delta m \approx 6{,}6\,\text{t}$, kaksi merkitsevää numeroa, koska kuvasta luetut päästökertoimet $820$ ja $490\,\tfrac{\text{g}}{\text{kWh}}$ on pyöristetty kahteen merkitsevään numeroon.
 **Järkevyys:** Kivihiilellä päästö on $820 \cdot 20\,000\,\text{g} = 16{,}4\,\text{t}$ ja kaasulla $490 \cdot 20\,000\,\text{g} = 9{,}8\,\text{t}$. Erotus $16{,}4\,\text{t} - 9{,}8\,\text{t} = 6{,}6\,\text{t}$ vastaa tulosta. Se on noin $40\,\%$ kivihiilen päästöstä.
 
 ## fy2-8-L2-10
@@ -293,7 +293,7 @@ $$
 **Kysytty:** a) kunkin maan kaksi suurinta tuotantomuotoa; b) suurimman ja pienimmän päästökertoimen suhde; c) päästö $m$ kussakin maassa yksikössä $\text{kg}$ (vastauskenttään Puola); d) miksi päästökerroin ei yksin ratkaise ympäristöystävällisyyttä
 **Periaate:** Päästökerroin kertoo päästön yhtä energiayksikköä kohti. Siksi päästö on päästökerroin kertaa energia, $m = eE$. Kaikissa maissa energia on sama, $5{,}0\,\text{kWh}$. Siksi päästöjen suhde on sama kuin päästökertoimien suhde. Laskenta on malli: se olettaa, että laite käyttää maan keskimääräistä sähköä.
 **Kaava:** $m = eE$ ja suhde $\dfrac{e_\text{suurin}}{e_\text{pienin}}$
-**Muunnokset:** $1\,\text{kg} = 1000\,\text{g}$, joten gramman tulos jaetaan luvulla $1000$. Päästökerroin on yksikössä $\text{g/kWh}$ ja energia yksikössä $\text{kWh}$, joten muita muunnoksia ei tarvita.
+**Muunnokset:** $1\,\text{kg} = 1000\,\text{g}$, joten grammoina saatu tulos jaetaan luvulla $1000$. Päästökerroin on yksikössä $\text{g/kWh}$ ja energia yksikössä $\text{kWh}$, joten muita muunnoksia ei tarvita.
 **Sijoitus:**
 b) $\dfrac{e_\text{Puola}}{e_\text{Ruotsi}} = \dfrac{588{,}6}{35{,}26} = 16{,}69$
 c) Puola: $m = 588{,}6\,\text{g/kWh} \cdot 5{,}0\,\text{kWh} = 2943\,\text{g} = 2{,}943\,\text{kg}$
@@ -334,7 +334,7 @@ b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 c) Tuulivoimalassa ei polteta polttoainetta, joten sen päästö käytön aikana on käytännössä nolla (koko elinkaarenkin päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio. Siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
 
 ## fy2-8-L2-12
-**Kysytty:** maakaasun massan $m$ suuruusluokka, jonka omakotitalo polttaa vuodessa.
+**Kysytty:** omakotitalossa vuodessa poltettavan maakaasun massan $m$ suuruusluokka.
 
 **Periaate:** Kun polttoaine palaa, siitä vapautuu energia $E = Hm$. Kattila saa siitä lämmöksi vain osan. Hyötysuhde $\eta$ kertoo, kuinka suuri osa energiasta menee hyötykäyttöön: $\eta = \tfrac{E_\text{hyöty}}{E}$. Polttoaineen energia on siis suurempi kuin talon tarvitsema lämpö.
 
@@ -379,7 +379,7 @@ d) Elinkaaren päästöt ovat kaikki sähköntuotannon kasvihuonekaasupäästöt
 
 Niiden rakentamisessa ja materiaaleissa syntyy kuitenkin päästöjä. Oppitunnin taulukossa tuulivoiman elinkaaren päästökerroin on $12\,\text{g/kWh}$, vaikka siinä ei ole polttoa. Pelkkä voimalaitoksen päästö aliarvioisi puhtaiden tuotantotapojen päästöt ja jättäisi polttoaineketjun huomiotta.
 
-e) Väite ei pidä. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$. Se näyttää kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui. Kehitys on voinut olla tasaista. Se on voinut olla myös äkillistä, esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia.
+e) Väitettä ei voi osoittaa todeksi taulukon avulla. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$. Se näyttää kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui. Kehitys on voinut olla tasaista. Se on voinut olla myös äkillistä, esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia.
 
 Päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee myös vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 

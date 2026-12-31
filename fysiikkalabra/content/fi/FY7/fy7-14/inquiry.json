@@ -24,12 +24,12 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: interferenssi",
-      "prompt": "Saippuakalvon värit syntyvät siitä, että aallot vahvistavat tai kumoavat toisensa. Kaksi saman punaisen laserin valon aaltoa ($\\lambda = 650\\,\\text{nm}$) lähtee samassa vaiheessa ja kulkee ilmassa eri reittejä. Reittien matkaero on $975\\,\\text{nm}$. Mitä havaitaan kohdassa, jossa aallot kohtaavat?",
+      "prompt": "Saippuakalvon värit syntyvät siitä, että aallot vahvistavat tai kumoavat toisensa. Kaksi samasta punaisesta laserista peräisin olevaa valoaaltoa ($\\lambda = 650\\,\\text{nm}$) lähtee samassa vaiheessa ja kulkee ilmassa eri reittejä. Reittien matkaero on $975\\,\\text{nm}$. Mitä havaitaan kohdassa, jossa aallot kohtaavat?",
       "choices": [
         {
           "text": "Heikentävä interferenssi: matkaero on puolitoista aallonpituutta.",
           "correct": true,
-          "feedback": "Oikein. $975\\,\\text{nm} : 650\\,\\text{nm} = 1{,}5$, joten aallot saapuvat vastakkaisessa vaiheessa ja kumoavat toisensa (luku *Valon interferenssi ja diffraktio*). Tänään sama ajatus sovelletaan kalvon kahdesta pinnasta heijastuneisiin aaltoihin."
+          "feedback": "Oikein. $975\\,\\text{nm} : 650\\,\\text{nm} = 1{,}5$, joten aallot saapuvat vastakkaisessa vaiheessa ja kumoavat toisensa (luku *Valon interferenssi ja diffraktio*). Tänään samaa ajatusta sovelletaan kalvon kahdesta pinnasta heijastuneisiin aaltoihin."
         },
         {
           "text": "Vahvistava interferenssi: matkaero on suurempi kuin aallonpituus.",
@@ -110,7 +110,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: saippuakalvon paksuus",
-      "intro": "Testaa ennuste 1. Tilanne on saippuakalvo ilmassa ja aallonpituus $550\\,\\text{nm}$; muuta vain kalvon paksuutta $d$. Kirjaa ainakin paksuudet $0$, $20$, $50$, $103$, $150$ ja $207\\,\\text{nm}$. Missä kohdissa aallot vahvistavat toisiaan ja missä heikentävät?",
+      "intro": "Testaa ennuste 1. Tilanne on saippuakalvo ilmassa ja aallonpituus $550\\,\\text{nm}$; muuta vain kalvon paksuutta $d$. Kirjaa mittaukset ainakin paksuuksilla $0$, $20$, $50$, $103$, $150$ ja $207\\,\\text{nm}$. Missä kohdissa aallot vahvistavat toisiaan ja missä heikentävät?",
       "initial": {
         "tilanne": "saippua",
         "d": 0,
@@ -177,7 +177,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: pinnoite lasilla",
-      "intro": "Testaa ennuste 2. Tilanne on $\\text{MgF}_2$-pinnoite lasilla ja aallonpituus $550\\,\\text{nm}$; muuta vain pinnoitteen paksuutta $d$. Kirjaa ainakin paksuudet $0$ (paljas lasi), $50$, $100$, $150$ ja $199\\,\\text{nm}$. Vertaa heijastusta paljaaseen lasiin.",
+      "intro": "Testaa ennuste 2. Tilanne on $\\text{MgF}_2$-pinnoite lasilla ja aallonpituus $550\\,\\text{nm}$; muuta vain pinnoitteen paksuutta $d$. Kirjaa mittaukset ainakin paksuuksilla $0$ (paljas lasi), $50$, $100$, $150$ ja $199\\,\\text{nm}$. Vertaa heijastusta paljaaseen lasiin.",
       "initial": {
         "tilanne": "pinnoite",
         "d": 0,
@@ -221,7 +221,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: kalvon väri",
-      "intro": "Tilanne on saippuakalvo ilmassa, ja kalvon paksuus on $200\\,\\text{nm}$; muuta vain aallonpituutta $\\lambda$. Kirjaa ainakin aallonpituudet $400$, $450$, $500$, $532$, $600$, $650$ ja $700\\,\\text{nm}$. Mitkä värit heijastuvat ja mikä puuttuu? Katso myös värilaatikkoa.",
+      "intro": "Tilanne on saippuakalvo ilmassa, ja kalvon paksuus on $200\\,\\text{nm}$; muuta vain aallonpituutta $\\lambda$. Kirjaa mittaukset ainakin aallonpituuksilla $400$, $450$, $500$, $532$, $600$, $650$ ja $700\\,\\text{nm}$. Mitkä värit heijastuvat ja mikä puuttuu? Katso myös värilaatikkoa.",
       "initial": {
         "tilanne": "saippua",
         "d": 200,
@@ -293,7 +293,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi teoriaan ja kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: mistä saippuakalvon värit tulevat, ja miksi ne vaihtuvat kohdasta toiseen?",
+      "prompt": "Vertaa ennusteitasi teoriaan ja kokeissa saamiisi mallin arvoihin. Palaa sitten alun kysymykseen: mistä saippuakalvon värit tulevat, ja miksi ne vaihtuvat kohdasta toiseen?",
       "predictions": [
         "ennuste-ohut",
         "ennuste-pinnoite"
@@ -336,7 +336,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen: öljykalvo lätäkössä",
-      "prompt": "Vesilätäkön ($n = 1{,}33$) pinnalla on ohut öljykalvo, jonka taitekerroin on $1{,}47$. Valo tulee kohtisuoraan kalvoon. Eräässä kohdassa heijastuneesta valkoisesta valosta puuttuu oranssi valo, jonka aallonpituus on $600\\,\\text{nm}$. Oletetaan, että kalvo on ohuin mahdollinen, joka ei ole lähes nollapaksuinen. Kuinka paksu kalvo on tässä kohdassa? Vastaa nanometreinä.",
+      "prompt": "Vesilätäkön ($n = 1{,}33$) pinnalla on ohut öljykalvo, jonka taitekerroin on $1{,}47$. Valo tulee kohtisuoraan kalvoon. Eräässä kohdassa heijastuneesta valkoisesta valosta puuttuu oranssi valo, jonka aallonpituus on $600\\,\\text{nm}$. Oletetaan, että kalvo on ohuin mahdollinen, kun lähes olemattoman ohutta kalvoa ei oteta huomioon. Kuinka paksu kalvo on tässä kohdassa? Vastaa nanometreinä.",
       "answer": 204.081633,
       "unit": "nm",
       "tolerance": 0.02,
@@ -359,7 +359,7 @@
           "feedback": "Tämä on paksuus, jolla $2nd = 2\\lambda$. Silloinkin oranssi kumoutuu, mutta ohuin kalvo, joka ei ole lähes nollapaksuinen, on se, jolla $2nd = \\lambda$."
         }
       ],
-      "solution": "**Annettu:** öljyn taitekerroin $n = 1{,}47$, veden taitekerroin $1{,}33$, ilman taitekerroin $1{,}00$, puuttuva aallonpituus $\\lambda = 600\\,\\text{nm}$, kohtisuora tulo\n\n**Kysytty:** öljykalvon paksuus $d$ nanometreinä\n\n**Periaate:** Yläpinnan heijastus ilmasta öljyyn ($1{,}00 \\to 1{,}47$) kääntää aallon, mutta alapinnan heijastus öljystä veteen ($1{,}47 \\to 1{,}33$) ei. Yhden käännöksen vuoksi aallot heikentävät toisiaan, kun matkaero on kokonainen määrä aallonpituuksia, $2nd = k\\lambda$. Arvo $k = 0$ on lähes nollapaksuinen kalvo, joten ohuin muu kalvo saadaan arvolla $k = 1$.\n\n**Kaava:** $2nd = k\\lambda$ ja $k = 1$, josta $d = \\dfrac{\\lambda}{2n}$\n\n**Muunnokset:** Ei tarvita: aallonpituus ja paksuus ovat kumpikin nanometreinä, ja taitekerroin on yksikötön.\n\n**Sijoitus:** $d = \\dfrac{600\\,\\text{nm}}{2 \\cdot 1{,}47} = 204{,}08\\,\\text{nm}$\n\n**Vastaus:** $204\\,\\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}47$ ja aallonpituus $600\\,\\text{nm}$.\n\n**Järkevyys:** Tarkistus: $2 \\cdot 1{,}47 \\cdot 204{,}08\\,\\text{nm} = 600\\,\\text{nm} = 1 \\cdot \\lambda$. Paksuus on samaa suuruusluokkaa kuin valon aallonpituus, kuten ohuessa kalvossa pitää. Kalvo on vähän ohuempi kuin saman värin kumoava saippuakalvo, $$\\begin{aligned} &600\\,\\text{nm} : (2 \\cdot 1{,}33) \\\\ &= 226\\,\\text{nm} \\end{aligned}$$, koska öljyn taitekerroin on suurempi."
+      "solution": "**Annettu:** öljyn taitekerroin $n = 1{,}47$, veden taitekerroin $1{,}33$, ilman taitekerroin $1{,}00$, puuttuva aallonpituus $\\lambda = 600\\,\\text{nm}$, kohtisuora tulo\n\n**Kysytty:** öljykalvon paksuus $d$ nanometreinä\n\n**Periaate:** Yläpinnan heijastus ilmasta öljyyn ($1{,}00 \\to 1{,}47$) kääntää aallon, mutta alapinnan heijastus öljystä veteen ($1{,}47 \\to 1{,}33$) ei. Yhden käännöksen vuoksi aallot heikentävät toisiaan, kun matkaero on kokonainen määrä aallonpituuksia, $2nd = k\\lambda$. Arvo $k = 0$ vastaa kalvoa, jonka paksuus on lähes nolla, joten ohuin muu kalvo saadaan arvolla $k = 1$.\n\n**Kaava:** $2nd = k\\lambda$ ja $k = 1$, josta $d = \\dfrac{\\lambda}{2n}$\n\n**Muunnokset:** Ei tarvita: aallonpituus ja paksuus ovat kumpikin nanometreinä, ja taitekerroin on yksikötön.\n\n**Sijoitus:** $d = \\dfrac{600\\,\\text{nm}}{2 \\cdot 1{,}47} = 204{,}08\\,\\text{nm}$\n\n**Vastaus:** $204\\,\\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}47$ ja aallonpituus $600\\,\\text{nm}$.\n\n**Järkevyys:** Tarkistus: $2 \\cdot 1{,}47 \\cdot 204{,}08\\,\\text{nm} = 600\\,\\text{nm} = 1 \\cdot \\lambda$. Paksuus on samaa suuruusluokkaa kuin valon aallonpituus, kuten ohuessa kalvossa pitää. Kalvo on vähän ohuempi kuin saman värin kumoava saippuakalvo, $$\\begin{aligned} &600\\,\\text{nm} : (2 \\cdot 1{,}33) \\\\ &= 226\\,\\text{nm} \\end{aligned}$$, koska öljyn taitekerroin on suurempi."
     },
     {
       "id": "harjoitukset",
@@ -415,7 +415,7 @@
       "mistakes": [
         {
           "value": 1330.0,
-          "feedback": "Tämä on arvo $k = 0$, mutta $1330\\,\\text{nm}$ on infrapunaa. Kokeile seuraavaa arvoa $k = 1$."
+          "feedback": "Tämä saadaan arvolla $k = 0$, mutta $1330\\,\\text{nm}$ on infrapunaa. Kokeile seuraavaa arvoa $k = 1$."
         },
         {
           "value": 665.0,
@@ -436,10 +436,10 @@
       "prompt": "Selitä, miten silmälasin linssin heijastuksenestopinnoite vähentää heijastusta. Mihin heijastumatta jäävä valo joutuu, ja miksi pinnoitettu linssi kiiltää heikosti purppuraisena?",
       "model": "Pinnoite on ohut läpinäkyvä kalvo, jonka taitekerroin on ilman ja lasin välissä. Valo heijastuu sekä pinnoitteen yläpinnasta että pinnoitteen ja lasin rajapinnasta, ja kumpikin heijastus kääntää aallon, joten käännökset kumoavat toisensa. Kun pinnoitteen paksuus on $d = \\lambda : (4n)$, matkaero on $2nd = \\tfrac{1}{2}\\lambda$, ja heijastuneet aallot ovat vastakkaisessa vaiheessa ja heikentävät toisiaan. Pinnoite ei ime valoa, vaan heijastumatta jäävä valo kulkee linssin läpi silmään. Pinnoite mitoitetaan näkyvän valon keskelle, vihreälle valolle. Violetille ja punaiselle valolle matkaero ei ole puoli aallonpituutta, joten niitä heijastuu enemmän, ja heikko heijastus näyttää purppuralta.",
       "criteria": [
-        "Kerron, että pinnoitteen kahdesta pinnasta heijastuneet aallot heikentävät toisiaan.",
-        "Perustelen ehdon $2nd = \\tfrac{1}{2}\\lambda$ sillä, että kumpikin heijastus kääntää aallon.",
-        "Kerron, että heijastumatta jäävä valo menee linssin läpi eikä pinnoite ime sitä.",
-        "Selitän purppuran kiillon sillä, että pinnoite kumoaa vihreän parhaiten ja violettia ja punaista heijastuu enemmän."
+        "Kerroin, että pinnoitteen kahdesta pinnasta heijastuneet aallot heikentävät toisiaan.",
+        "Perustelin ehdon $2nd = \\tfrac{1}{2}\\lambda$ sillä, että kumpikin heijastus kääntää aallon.",
+        "Kerroin, että heijastumatta jäävä valo menee linssin läpi eikä pinnoite ime sitä.",
+        "Selitin purppuran kiillon sillä, että pinnoite kumoaa vihreän parhaiten ja violettia ja punaista heijastuu enemmän."
       ],
       "optional": true
     },

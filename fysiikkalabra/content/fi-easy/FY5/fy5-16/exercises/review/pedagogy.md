@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: becdb65130b7afe3
+CONTENT-HASH: 29daf9d00b03ad56
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: L3-01 tolerance 0,05 accepts a two-figure answer 130 % (4 % from 125 %), matching the data precision and the solution's "noin 1,3-kertainen".
-- The common-mistake value 100 % stays outside the accepted range.
-- Diff, the task and its solution only; no captures opened.
+- Batch delta review: Selkeä suomi answer b of fy5-16-L3-05: "koska tasot on annettu kokonaisina desibeleinä" is plain, clearer than "kuten kestossa", and fits the solution (112 dB, vaimennus 8 dB, 1,59 h rounded to 1,6 h).

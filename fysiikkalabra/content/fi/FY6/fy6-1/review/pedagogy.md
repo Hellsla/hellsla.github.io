@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0b8d25c3f8db29aa
+CONTENT-HASH: 91fb189ff3c816b3
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json `johtopaatos` model: sanoo vain "mallin arvoissa", vaikka tehtävä ja kriteeri kysyvät, ovatko luvut mittaustuloksia. Lisää lause "Luvut ovat mallin arvoja eivätkä mittaustuloksia."
+None.
 
 ## Checked
-batch delta review: read the diff; compared the new prompt sentence with the full model answer and criteria (the sentence now asks what the model-values criterion already required); "jokaista coulombia kohti siirtyy" is clear in feedback and solution; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: changed lines read in context (selitykset, piiriselitykset, simulaatio-ohjeet, itsearviointikriteerit); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

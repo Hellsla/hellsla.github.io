@@ -221,7 +221,7 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 ## fy1-6-L1-10
 **Kysytty:** ruukun nopeuden $v$ suuruusluokka laattoihin osuessa.
 
-**Periaate:** Ilmanvastusta ei oteta huomioon. Ruukku lähtee levosta. Siksi ruukku putoaa vapaasti ja $v = g\,t$. Suuruusluokan arvioimiseen riittää, että luku on oikeaa kymmenpotenssia.
+**Periaate:** Ilmanvastusta ei oteta huomioon. Ruukku lähtee levosta. Siksi ruukku putoaa vapaasti ja $v = g\,t$. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi.
 
 **Mallivastaus:** Arvio perustuu vapaan pudotuksen kaavaan. Oletukset ja ääripäät ovat alla.
 **Oletukset.** Aika $t = 2{,}0\,\text{s}$ on annettu. Putoamiskiihtyvyys on $g = 9{,}81\,\text{m/s}^2$ (MAFY). Ajan mittaustulos voi olla välillä $1{,}95\ldots2{,}05\,\text{s}$. Laskussa luku $g$ pyöristetään arvoon $10\,\text{m/s}^2$.

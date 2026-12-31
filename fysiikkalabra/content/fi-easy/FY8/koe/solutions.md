@@ -459,8 +459,8 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa likimai
 
 ### d)
 **Kysytty:** miksi reaktio vapauttaa energiaa ja miksi lämpötilan on oltava korkea
-**Periaate:** Energia vapautuu, kun reaktio vie ytimet kohti tiukemmin sidottua tilaa. Silloin massa pienenee. Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan, kunnes ne tulevat vahvan vuorovaikutuksen kantaman sisälle.
-**Mallivastaus:** Helium-4:n sidosenergia nukleonia kohti on $7{,}07\,\text{MeV}$. Se on selvästi suurempi kuin deuteriumin ($1{,}11\,\text{MeV}$) ja tritiumin ($2{,}83\,\text{MeV}$). Reaktion lopputila on tiukemmin sidottu, joten sen massa on pienempi. Massaero $0{,}0189\,\text{u}$ vapautuu energiana ($17{,}6\,\text{MeV}$).
+**Periaate:** Energia vapautuu, kun reaktio vie ytimet kohti tiiviimmin sidottua tilaa. Silloin massa pienenee. Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan, kunnes ne tulevat vahvan vuorovaikutuksen kantaman sisälle.
+**Mallivastaus:** Helium-4:n sidosenergia nukleonia kohti on $7{,}07\,\text{MeV}$. Se on selvästi suurempi kuin deuteriumin ($1{,}11\,\text{MeV}$) ja tritiumin ($2{,}83\,\text{MeV}$). Reaktion lopputila on tiiviimmin sidottu, joten sen massa on pienempi. Massaero $0{,}0189\,\text{u}$ vapautuu energiana ($17{,}6\,\text{MeV}$).
 
 Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisiaan sähköisesti. Vahva vuorovaikutus sitoo ytimet vasta noin $10^{-15}\,\text{m}$:n etäisyydellä. Ytimien on siis päästävä hyvin lähelle toisiaan. Siihen tarvitaan suuri liike-energia eli korkea lämpötila, noin sata miljoonaa kelviniä. Silloin kaasu on plasmaa. Plasma on kaasu, jonka atomit ovat menettäneet elektroninsa.
 
@@ -633,7 +633,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto. Atomiin mahtuvat 
 **Sijoitus:** $\Delta N_\text{netto} = \sqrt{870 + 80} = 31$ ja $\dfrac{31}{870 - 80} = \dfrac{31}{790} \approx 0{,}039$
 **Vastaus:** Suhteellinen epävarmuus on noin $3{,}9\,\%$. Pisteet ovat hyvin suoralla, joten malli sopii mitatulle alueelle $0\text{–}24\,\text{mm}$. Tulos $32\,\text{mm}$ on kuitenkin ekstrapolointia eli arvio mitatun alueen ulkopuolelle.
 
-Malli olettaa kapean, yhden energian säteilykimpun. Todellisessa säteilyssä on myös hajaantunutta säteilyä, ja paksussa suojassa vaimennus voi poiketa mallista. Valitse suojan paksuus turvallisuuden vuoksi mallin antamaa arvoa paksummaksi, esimerkiksi $35\,\text{mm}$. Voit myös toistaa mittauksen suuremmilla paksuuksilla.
+Malli olettaa kapean, yhden energian säteilykimpun. Todellisessa säteilyssä on myös hajaantunutta säteilyä, ja paksussa suojassa vaimennus voi poiketa mallista. Valitse turvallisuuden vuoksi suoja, joka on paksumpi kuin mallilla laskettu paksuus, esimerkiksi $35\,\text{mm}$:n paksuinen. Voit myös toistaa mittauksen suuremmilla paksuuksilla.
 **Järkevyys:** Epävarmuus pienenee, kun lukumäärä kasvaa. Nelinkertainen mittausaika nelinkertaistaisi pulssien määrän ja puolittaisi suhteellisen epävarmuuden.
 
 ### Yleisiä virheitä

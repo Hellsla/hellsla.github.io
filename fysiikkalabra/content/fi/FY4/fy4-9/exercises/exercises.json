@@ -89,7 +89,7 @@
    "kind": [
     "error"
    ],
-   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv$ $= 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Vastauslaatikkoon liikemäärän suuruus.",
+   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv$ $= 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Kirjoita vastauslaatikkoon liikemäärän suuruus.",
    "answer": 18000.0,
    "unit": "kg·m/s",
    "tolerance": 0.02
@@ -166,7 +166,7 @@
    "kind": [
     "data"
    ],
-   "text": "Opiskelija mittasi videoanalyysilla jalkapallon potkuja. Pallon massa on $0{,}43\\,\\text{kg}$, ja pallo on aluksi levossa. Viidellä potkulla hän määritti pallon nopeuden $v$ heti potkun jälkeen ja jalan ja pallon kosketusajan $\\Delta t$. Taulukko on esimerkkiaineisto.\n\nLaske nopeuden ja kosketusajan keskiarvot ja niiden avulla jalan palloon antama keskimääräinen voima. Pallon painon vaikutus potkun aikana jätetään huomiotta. Vastauslaatikkoon keskimääräinen voima.",
+   "text": "Opiskelija mittasi videoanalyysilla jalkapallon potkuja. Pallon massa on $0{,}43\\,\\text{kg}$, ja pallo on aluksi levossa. Viidellä potkulla hän määritti pallon nopeuden $v$ heti potkun jälkeen ja jalan ja pallon kosketusajan $\\Delta t$. Taulukko on esimerkkiaineisto.\n\nLaske nopeuden ja kosketusajan keskiarvot ja niiden avulla jalan palloon antama keskimääräinen voima. Pallon painon vaikutus potkun aikana jätetään huomiotta. Kirjoita vastauslaatikkoon keskimääräinen voima.",
    "answer": 927.45,
    "unit": "N",
    "tolerance": 0.02,
@@ -213,7 +213,7 @@
     "data",
     "experiment"
    ],
-   "text": "Opiskelija tutki, miten puskuri vaikuttaa törmäysvoimaan. Vaakasuoralla ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, törmäsi radan päätyyn nopeudella $0{,}80\\,\\text{m/s}$ ja pysähtyi. Päädyssä oli vuorotellen kolme eri puskuria, ja voima-anturin mittauksesta määritettiin kunkin törmäyksen kesto $\\Delta t$. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\na) Laske keskimääräinen voima, jolla metallipuskuri pysäytti kärryn.\n\nb) Laske keskimääräinen voima, jolla vaahtomuovipuskuri pysäytti kärryn.\n\nc) Selitä impulssiperiaatteen avulla, miksi pehmeä puskuri pienentää voimaa, vaikka kärryn liikemäärän muutos on kaikissa mittauksissa sama.\n\nVastauslaatikkoon b-kohdan tulos.",
+   "text": "Opiskelija tutki, miten puskuri vaikuttaa törmäysvoimaan. Vaakasuoralla ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, törmäsi radan päätyyn nopeudella $0{,}80\\,\\text{m/s}$ ja pysähtyi. Päädyssä oli vuorotellen kolme eri puskuria, ja voima-anturin mittauksesta määritettiin kunkin törmäyksen kesto $\\Delta t$. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\na) Laske keskimääräinen voima, jolla metallipuskuri pysäytti kärryn.\n\nb) Laske keskimääräinen voima, jolla vaahtomuovipuskuri pysäytti kärryn.\n\nc) Selitä impulssiperiaatteen avulla, miksi pehmeä puskuri pienentää voimaa, vaikka kärryn liikemäärän muutos on kaikissa mittauksissa sama.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
    "answer": 5.0,
    "unit": "N",
    "tolerance": 0.02,
@@ -247,7 +247,7 @@
     "data",
     "graph"
    ],
-   "text": "Ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Päädyn voima-anturi mittasi törmäyksen aikana päädyn kärryyn kohdistaman voiman $F$ kymmenen millisekunnin välein. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Vastauslaatikkoon nopeuden muutoksen suuruus.",
+   "text": "Ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Päädyn voima-anturi mittasi törmäyksen aikana päädyn kärryyn kohdistaman voiman $F$ kymmenen millisekunnin välein. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Kirjoita vastauslaatikkoon nopeuden muutoksen suuruus.",
    "answer": 2.88,
    "unit": "m/s",
    "tolerance": 0.04,
@@ -337,11 +337,11 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{N}$",
-     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi sekunniksi, $\\Delta t = 5\\,\\text{s}$: $F = 310\\,\\text{kg}\\cdot\\text{m/s} : 5\\,\\text{s} \\approx 62\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, sata kertaa lyhyempi."
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi sekunniksi, $\\Delta t = 5\\,\\text{s}$: $F = 310\\,\\text{kg}\\cdot\\text{m/s} : 5\\,\\text{s} \\approx 62\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, vain sadasosa tästä."
     },
     {
      "text": "$10^{3}\\,\\text{N}$",
-     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan puoleksi sekunniksi, $\\Delta t = 0{,}5\\,\\text{s}$: $F \\approx 310 : 0{,}5 \\approx 620\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, kymmenen kertaa lyhyempi."
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan puoleksi sekunniksi, $\\Delta t = 0{,}5\\,\\text{s}$: $F \\approx 310 : 0{,}5 \\approx 620\\,\\text{N}$. Pysähtymisaika on $0{,}05\\,\\text{s}$, vain kymmenesosa tästä."
     },
     {
      "text": "$10^{4}\\,\\text{N}$",
@@ -350,10 +350,10 @@
     },
     {
      "text": "$10^{5}\\,\\text{N}$",
-     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi millisekunniksi, $\\Delta t = 0{,}005\\,\\text{s}$: $F = 310 : 0{,}005 \\approx 6{,}2\\cdot10^{4}\\,\\text{N}$. Aika on kymmenen kertaa liian lyhyt, ja voima tulee kymmenkertaiseksi."
+     "feedback": "Tämä syntyy, jos pysähtymisaika luetaan viideksi millisekunniksi, $\\Delta t = 0{,}005\\,\\text{s}$: $F = 310 : 0{,}005 \\approx 6{,}2\\cdot10^{4}\\,\\text{N}$. Aika on vain kymmenesosa oikeasta, ja voima tulee kymmenkertaiseksi."
     }
    ],
-   "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+   "reason_prompt": "Miten päättelit vastauksesi?",
    "reasons": [
     {
      "text": "Putoamisnopeus on $v = \\sqrt{2gh}$, liikemäärä $p = mv$ ja keskimääräinen voima $F = \\Delta p : \\Delta t$.",
@@ -366,11 +366,11 @@
     },
     {
      "text": "Pysäyttävä voima on painovoima, $F = mg \\approx 690\\,\\text{N}$, koska putoamisen aikana vaikuttaa vain painovoima.",
-     "feedback": "Painovoima vaikuttaa koko ajan, mutta pysähtyessä nopeus muuttuu arvosta $4{,}4\\,\\text{m/s}$ nollaan ajassa $0{,}05\\,\\text{s}$. Kiihtyvyys on noin $89\\,\\text{m/s}^2$ ja $ma \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$, noin yhdeksän kertaa paino."
+     "feedback": "Painovoima vaikuttaa koko ajan, mutta pysähtyessä nopeus muuttuu arvosta $4{,}4\\,\\text{m/s}$ nollaan ajassa $0{,}05\\,\\text{s}$. Kiihtyvyys on noin $89\\,\\text{m/s}^2$ ja $ma \\approx 6{,}2\\cdot10^{3}\\,\\text{N}$, joten voima on noin yhdeksänkertainen painoon verrattuna."
     },
     {
      "text": "Pysähtymisaika ei vaikuta voimaan, koska nopeus on sama, vaikka pysähtyisi kuinka nopeasti.",
-     "feedback": "Aika vaikuttaa: sama liikemäärä $310\\,\\text{kg}\\cdot\\text{m/s}$ pysähtyy ajassa $0{,}5\\,\\text{s}$ voimalla $620\\,\\text{N}$ mutta ajassa $0{,}05\\,\\text{s}$ voimalla $6{,}2\\cdot10^{3}\\,\\text{N}$. Siksi polvien koukistus suojaa."
+     "feedback": "Aika vaikuttaa: sama liikemäärä $310\\,\\text{kg}\\cdot\\text{m/s}$ pienenee nollaan ajassa $0{,}5\\,\\text{s}$ voimalla $620\\,\\text{N}$ mutta ajassa $0{,}05\\,\\text{s}$ voimalla $6{,}2\\cdot10^{3}\\,\\text{N}$. Siksi polvien koukistus suojaa."
     }
    ]
   }
@@ -416,7 +416,7 @@
     "model",
     "reasoning"
    ],
-   "text": "Törmäyskokeessa mitattiin, millä vaakasuuntaisella voimalla $F$ turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$, ja se pysähtyi turvatyynyyn kokonaan $100\\,\\text{ms}$:ssa. Voima osoittaa ajosuunnan vastaiseen suuntaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain $25\\,\\text{ms}$:ssa. Laske tässä tapauksessa keskimääräinen voima, vertaa sitä taulukon suurimpaan voimaan ja perustele, miksi turvatyyny suojaa.\n\nVastauslaatikkoon b-kohdan tulos.",
+   "text": "Törmäyskokeessa mitattiin, millä vaakasuuntaisella voimalla $F$ turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$, ja se pysähtyi turvatyynyyn kokonaan $100\\,\\text{ms}$:ssa. Voima osoittaa ajosuunnan vastaiseen suuntaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain $25\\,\\text{ms}$:ssa. Laske tässä tapauksessa keskimääräinen voima, vertaa sitä taulukon suurimpaan voimaan ja perustele, miksi turvatyyny suojaa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
    "answer": 50.45,
    "unit": "km/h",
    "tolerance": 0.03,

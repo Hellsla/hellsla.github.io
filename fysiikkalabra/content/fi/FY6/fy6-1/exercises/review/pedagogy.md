@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 078d1e12bf65e2b9
+CONTENT-HASH: 0cc39083dfad7dc1
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: in L1-04 and L3-02 the new wording (energy transferred per coulomb) is grammatical, matches the definition U = E/Q and keeps each principle easy to follow.
-- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.
+Batch delta review of the FY6 language pass: changed lines read in context (lamppu napa/kanta, oikosulun selitys, tehtävätekstit ja palautteet); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

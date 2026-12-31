@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4c3f67117162f219
+CONTENT-HASH: 813c49c81abf8aa7
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: one added sentence asks whether the numbers are model values or measurements; the model answer says they are computed with a model and names its assumption. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+Kierros 6, kolme kohtaa: kannen raoista tuleva lämpö (mallivastaus); 67,0/(67,0 + 452) = 12,9 % ≈ 13 % nykyisestä energiasta (kriteeri, vastaa mallivastauksen lukuja 67 ja 452 kJ); jään sulaminen kylmälaukussa (ydinajatus). Sama fysiikka kuin suomeksi.

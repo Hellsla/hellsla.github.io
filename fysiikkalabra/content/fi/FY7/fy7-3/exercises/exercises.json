@@ -38,7 +38,7 @@
     {
       "id": "fy7-3-L1-04",
       "level": 1,
-      "text": "Pöytälampun johdon toisessa johtimessa kulkee virta $2{,}5\\,\\text{A}$. Kuinka suuri on tämän johtimen magneettivuon tiheys $5{,}0\\,\\text{mm}$:n etäisyydellä siitä, kun toisen johtimen vaikutusta ei oteta huomioon? Anna vastaus millitesloina.",
+      "text": "Pöytälampun johdossa on kaksi johdinta, ja kummassakin kulkee virta $2{,}5\\,\\text{A}$. Kuinka suuri on yhden johtimen magneettivuon tiheys $5{,}0\\,\\text{mm}$:n etäisyydellä johtimesta, kun toisen johtimen vaikutusta ei oteta huomioon? Anna vastaus millitesloina.",
       "answer": 0.1,
       "unit": "mT",
       "tolerance": 0.02,
@@ -65,25 +65,25 @@
       "kind": [
         "concept"
       ],
-      "answer": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
+      "answer": "Kenttäviivat kiertävät johdinta ympyröinä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö ei muuta kiertoa, koska suunta määräytyy johtimen aineen mukaan.",
+          "text": "Kenttäviivat kiertävät johdinta ympyröinä vastapäivään, ja virran kääntö ei muuta kiertoa, koska suunta määräytyy johtimen aineen mukaan.",
           "feedback": "Kentän suunta ei riipu johtimen aineesta vaan virran suunnasta. Kun virta kääntyy, kenttä kääntyy mukana, koska kenttä syntyy liikkuvista varauksista."
         },
         {
-          "text": "Kenttäviivat ovat suoria johtimesta poispäin, ja virran kääntö kääntää ne johdinta kohti, koska virta työntää kentän ulos.",
+          "text": "Kenttäviivat osoittavat suoraan johtimesta poispäin, ja virran kääntö kääntää ne johdinta kohti, koska virta työntää kentän ulos.",
           "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen: ne ovat johtimen ympärillä samankeskisiä ympyröitä. Magneettikenttä ei suuntaudu johtimesta poispäin. Varauksen sähkökenttä suuntautuu varauksesta poispäin tai sitä kohti."
         },
         {
-          "text": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
+          "text": "Kenttäviivat kiertävät johdinta ympyröinä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
           "feedback": "Oikein: kun oikean käden peukalo osoittaa virran suuntaan ylös, sormet kiertävät johdinta ylhäältä katsottuna vastapäivään. Kun virta kääntyy, peukalo osoittaa alas ja kentän kierto kääntyy myötäpäivään.",
           "correct": true
         },
         {
-          "text": "Kenttäviivat ovat ympyröitä myötäpäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy vasemman käden säännöllä.",
+          "text": "Kenttäviivat kiertävät johdinta ympyröinä myötäpäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy vasemman käden säännöllä.",
           "feedback": "Kurssilla käytetään oikean käden sääntöä: peukalo virran suuntaan, sormet kentän suuntaan. Vasemman käden säännöllä suunta tulisi väärin päin, vaikka kentän kääntyminen virran mukana on oikea ajatus."
         }
       ]
@@ -105,7 +105,7 @@
       "kind": [
         "reasoning"
       ],
-      "text": "Pitkässä suorassa johtimessa ja pitkässä käämissä kulkee sama virta $2{,}0\\,\\text{A}$. Käämissä on $250$ kierrosta $10\\,\\text{cm}$:n pituudella. Käämi on pitkä paksuuteensa verrattuna. Kuinka moninkertainen on käämin keskikohdan magneettivuon tiheys siihen verrattuna, joka johtimella on $2{,}0\\,\\text{cm}$:n etäisyydellä johtimesta?",
+      "text": "Pitkässä suorassa johtimessa ja pitkässä käämissä kulkee sama virta $2{,}0\\,\\text{A}$. Käämissä on $250$ kierrosta $10\\,\\text{cm}$:n pituudella. Käämi on pitkä paksuuteensa verrattuna. Kuinka moninkertainen magneettivuon tiheys on käämin keskellä verrattuna magneettivuon tiheyteen $2{,}0\\,\\text{cm}$:n etäisyydellä suorasta johtimesta?",
       "answer": 310,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -128,7 +128,7 @@
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
-          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $25\\,\\text{m}$:ksi (sata kertaa liian suureksi), jolloin $B = \\mu_0 \\tfrac{N I}{l} \\approx 5{,}0 \\cdot 10^{-5}\\,\\text{T}$, mikä on suuruusluokkaa $10^{-4}\\,\\text{T}$. Käämi olisi uima-altaan mittainen, vaikka $500$ kierrosta mahtuu kämmenen mittaiselle putkelle."
+          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $25\\,\\text{m}$:ksi (satakertaiseksi), jolloin $B = \\mu_0 \\tfrac{N I}{l} \\approx 5{,}0 \\cdot 10^{-5}\\,\\text{T}$, mikä on suuruusluokkaa $10^{-4}\\,\\text{T}$. Käämi olisi uima-altaan mittainen, vaikka $500$ kierrosta mahtuu kämmenen mittaiselle putkelle."
         },
         {
           "text": "$10^{-2}\\,\\text{T}$",
@@ -137,7 +137,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{T}$",
-          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $0{,}25\\,\\text{cm}$:ksi eli $0{,}0025\\,\\text{m}$:ksi (sata kertaa liian pieneksi), jolloin $B \\approx 0{,}50\\,\\text{T}$, mikä on suuruusluokkaa $10^{0}\\,\\text{T}$. Se on jo voimakkaan laboratoriomagneetin kenttä, eikä tavallinen käämi anna sitä."
+          "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $0{,}25\\,\\text{cm}$:ksi eli $0{,}0025\\,\\text{m}$:ksi (sadasosaksi), jolloin $B \\approx 0{,}50\\,\\text{T}$, mikä on suuruusluokkaa $10^{0}\\,\\text{T}$. Se on jo voimakkaan laboratoriomagneetin kenttä, eikä tavallinen käämi anna sitä."
         }
       ]
     }
@@ -340,7 +340,7 @@
       "kind": [
         "data"
       ],
-      "text": "Kuvaajassa on käämin keskeltä mitattu magneettivuon tiheys $B$ virran $I$ funktiona. Käämin pituus on $0{,}250\\,\\text{m}$, ja siinä on yksi kerros kierroksia. Käämi on paljon pidempi kuin paksu. Montako kierrosta käämissä on? Lue sovitetun suoran kulmakerroin kuvaajasta.",
+      "text": "Kuvaajassa on käämin keskeltä mitattu magneettivuon tiheys $B$ virran $I$ funktiona. Käämin pituus on $0{,}250\\,\\text{m}$, ja lanka on kierretty yhteen kerrokseen. Käämi on paljon pidempi kuin paksu. Montako kierrosta käämissä on? Lue sovitetun suoran kulmakerroin kuvaajasta.",
       "figure": "fy7-3/coil-fit",
       "answer": 497.36,
       "unit": "kierrosta",
@@ -370,7 +370,7 @@
       "mistakes": [
         {"value": 6.062, "feedback": "Kateettien suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma: kumpi kenttä on sen vastainen kateetti?"},
         {"value": 3.5, "feedback": "Käytit johtimen kenttänä Maan kenttää sellaisenaan. Neula kääntyy vain $30^\\circ$: mitä se kertoo kenttien suuruuksista?"},
-        {"value": 1.75, "feedback": "Tarkista trigonometrinen funktio. Kumpikin tunnettu ja kysytty kenttä on kolmion kateetti."}
+        {"value": 1.75, "feedback": "Tarkista trigonometrinen funktio. Sekä tunnettu että kysytty kenttä on kolmion kateetti."}
       ]
     },
     {
@@ -446,7 +446,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Opiskelija suunnittelee sähkömagneettia. Hänellä on $30\\,\\text{m}$ eristettyä kuparilankaa, jonka metallin halkaisija on $0{,}50\\,\\text{mm}$ ja eristeineen $0{,}55\\,\\text{mm}$. Kuparin resistiivisyys on $\\rho = 1{,}7 \\cdot 10^{-8}\\,\\Omega\\,\\text{m}$. Hän kelaa langan yhteen kerrokseen tiiviisti toistensa viereen pahviputken ympärille. Putken ulkohalkaisija on $3{,}0\\,\\text{cm}$, ja yhden kierroksen langan pituus on $\\pi \\cdot 3{,}0\\,\\text{cm}$. Käämi liitetään virtalähteeseen, jonka jännite on $6{,}0\\,\\text{V}$. Oletetaan, että virtalähde antaa tarvittavan virran ja että virtapiirin resistanssi on vain langan resistanssi. Käämi on riittävän pitkä, jotta pitkän käämin kaava pätee.\n\na) Laske käämin kierrosten lukumäärä $N$ ja pituus $l$.\n\nb) Laske langan resistanssi $R = \\rho L : A$ ja käämin virta $I$.\n\nc) Laske magneettivuon tiheys käämin keskellä millitesloina.\n\nd) Perustele, mitä käämin keskikentälle tapahtuisi, jos lanka olisi $60\\,\\text{m}$ pitkä ja jännite pysyisi samana. Kasvaako kenttä, pieneneekö se vai pysyykö se ennallaan? Käämi pysyy yksikerroksisena.\n\nAnna vastauskenttään kohdan c) tulos.",
+      "text": "Opiskelija suunnittelee sähkömagneettia. Hänellä on $30\\,\\text{m}$ eristettyä kuparilankaa, jonka metalliosan halkaisija on $0{,}50\\,\\text{mm}$ ja koko langan halkaisija eristeineen $0{,}55\\,\\text{mm}$. Kuparin resistiivisyys on $\\rho = 1{,}7 \\cdot 10^{-8}\\,\\Omega\\,\\text{m}$. Hän kelaa langan yhteen kerrokseen pahviputken ympärille niin, että kierrokset ovat tiiviisti vierekkäin. Putken ulkohalkaisija on $3{,}0\\,\\text{cm}$, ja yhteen kierrokseen kuluu lankaa $\\pi \\cdot 3{,}0\\,\\text{cm}$. Käämi liitetään virtalähteeseen, jonka jännite on $6{,}0\\,\\text{V}$. Oletetaan, että virtalähde antaa tarvittavan virran ja että virtapiirin resistanssi on vain langan resistanssi. Käämi on riittävän pitkä, jotta pitkän käämin kaava pätee.\n\na) Laske käämin kierrosten lukumäärä $N$ ja pituus $l$.\n\nb) Laske langan resistanssi $R = \\rho L : A$ ja käämin virta $I$.\n\nc) Laske magneettivuon tiheys käämin keskellä millitesloina.\n\nd) Perustele, mitä käämin keskellä olevalle kentälle tapahtuisi, jos lanka olisi $60\\,\\text{m}$ pitkä ja jännite pysyisi samana. Kasvaako kenttä, pieneneekö se vai pysyykö se ennallaan? Käämi pysyy yksikerroksisena.\n\nAnna vastauskenttään kohdan c) tulos.",
       "answer": 5.3,
       "unit": "mT",
       "tolerance": 0.03,

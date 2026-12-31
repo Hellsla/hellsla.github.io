@@ -341,7 +341,7 @@
    "choices": [
     {
      "text": "Se kasvaa, koska varaus siirtyy kauemmas lähtöpaikastaan.",
-     "feedback": "Etäisyys ei ratkaise vaan kentän työn merkki. Kenttä tekee työtä varaukseen, joten energia pienenee."
+     "feedback": "Ratkaisevaa ei ole etäisyys vaan kentän tekemän työn merkki. Kenttä tekee työtä varaukseen, joten energia pienenee."
     },
     {
      "text": "Se pienenee, koska kenttä tekee positiivista työtä.",
@@ -515,7 +515,7 @@
     "fy6-14"
    ],
    "nimi": "LED ei syty",
-   "kysymys": "Oppilas kytkee LEDin ja etuvastuksen sarjaan paristoon. LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
+   "kysymys": "Opiskelija kytkee LEDin ja etuvastuksen sarjaan paristoon. LED ei pala. Kun hän kääntää LEDin toisin päin, se syttyy. Mikä selittää havainnon?",
    "choices": [
     {
      "text": "LED oli aluksi rikki, ja kääntäminen korjasi sen jotenkin.",
@@ -698,7 +698,7 @@
     "fy6-12"
    ],
    "nimi": "Elektronisuihkun vauhti",
-   "kysymys": "Elektroni lähtee levosta. Se kiihtyy sähkökentässä $300\\,\\text{V}$:n jännitteen läpi. Laske elektronin vauhti jännitteen jälkeen. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Painovoima jätetään huomiotta.",
+   "kysymys": "Elektroni lähtee levosta. Se kiihtyy sähkökentässä $300\\,\\text{V}$:n jännitteen läpi. Laske elektronin vauhti kiihdytyksen lopussa. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$. Painovoima jätetään huomiotta.",
    "answer": 10272400.0,
    "unit": "m/s",
    "tolerance": 0.02,
@@ -837,7 +837,7 @@
    ],
    "figure": "fy6-15/ex-askel",
    "nimi": "Askeljännite",
-   "kysymys": "Maahan on pudonnut sähköjohto. Kuvassa on maan potentiaali etäisyyden funktiona johtimen kosketuskohdasta. Henkilön toinen jalka on $2{,}0\\,\\text{m}$ ja toinen $3{,}0\\,\\text{m}$ päässä kosketuskohdasta. Kehon resistanssi jalalta jalalle on $4{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
+   "kysymys": "Maahan on pudonnut sähköjohto. Kuvassa on maan potentiaali etäisyyden funktiona johtimen kosketuskohdasta. Henkilön toinen jalka on $2{,}0\\,\\text{m}$:n ja toinen $3{,}0\\,\\text{m}$:n päässä kosketuskohdasta. Kehon resistanssi jalalta jalalle on $4{,}0\\,\\text{k}\\Omega$. Laske kehon läpi kulkeva virta milliampeereina.",
    "answer": 50.0,
    "unit": "mA",
    "tolerance": 0.03,
@@ -890,7 +890,7 @@
     "**Kuvasta:** Teho on $11\\,\\text{kW}$ ajan $2{,}0\\,\\text{h}$ ja $5{,}5\\,\\text{kW}$ ajan $1{,}0\\,\\text{h}$ (väli $2{,}0\\ldots 3{,}0\\,\\text{h}$).",
     "**Periaate ja ratkaisu symbolisesti:** Energia on teho kertaa aika. Vaihtelevalla teholla se on kuvaajan alle jäävä pinta-ala: $W = P_1 t_1 + P_2 t_2$. Matka on $s = \\dfrac{W}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km}$.",
     "**Sijoitus:** $W = 11\\,\\text{kW} \\cdot 2{,}0\\,\\text{h} + 5{,}5\\,\\text{kW} \\cdot 1{,}0\\,\\text{h} = 27{,}5\\,\\text{kWh}$ ja $s = \\dfrac{27{,}5\\,\\text{kWh}}{18\\,\\text{kWh}} \\cdot 100\\,\\text{km} = 153\\,\\text{km}$.",
-    "**Järkevyys:** Kolmen tunnin latauksella saadaan noin $28\\,\\text{kWh}$. Se riittää sadan kilometrin ajoon ja vähän yli. Matka on arkipäivän ajoa."
+    "**Järkevyys:** Kolmen tunnin latauksella saadaan noin $28\\,\\text{kWh}$. Se riittää noin $150$ kilometrin ajoon. Matka on pidempi kuin tavallinen arkipäivän ajomatka."
    ]
   },
   {
@@ -945,7 +945,7 @@
     "fy6-13"
    ],
    "nimi": "Eriste kondensaattorin väliin",
-   "kysymys": "Oppilas lataa levykondensaattorin jännitelähteellä. Hän irrottaa lähteen ja työntää levyjen väliin eristelevyn. Eriste täyttää välin kokonaan. Eristeen suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää työntämisen jälkeen?",
+   "kysymys": "Opiskelija lataa levykondensaattorin jännitelähteellä. Hän irrottaa lähteen ja työntää levyjen väliin eristelevyn. Eriste täyttää välin kokonaan. Eristeen suhteellinen permittiivisyys on $3{,}0$. Mitä jännitemittari näyttää työntämisen jälkeen?",
    "choices": [
     {
      "text": "Jännite pysyy samana, koska jännite on aina jännitelähteen eikä kondensaattorin ominaisuus.",

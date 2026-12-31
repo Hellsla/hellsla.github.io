@@ -238,7 +238,7 @@ Kuvaajasta näkee, milloin ydinreaktio vapauttaa energiaa. Jos protonit ja neutr
 ```pysahdy
 Ydinreaktiossa protonit ja neutronit eivät muutu toisikseen (esimerkiksi fissio, alfahajoaminen sekä deuteriumin ja tritiumin fuusio). Nukleoneja on siis yhtä monta molemmin puolin. Lähtöytimien sidosenergia on yhteensä $1800\,\text{MeV}$ ja tuotteiden $1805\,\text{MeV}$. Vapautuuko energiaa vai tarvitaanko sitä? Kuinka paljon? Miten massa muuttuu?
 ---
-Energiaa vapautuu. Tuotteet ovat tiukemmin sidottuja, joten erotus $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ vapautuu tuotteiden liike-energiaksi. Kokonaismassa pienenee määrällä $\tfrac{5\,\text{MeV}}{c^2}$.
+Energiaa vapautuu. Tuotteet ovat tiiviimmin sidottuja, joten erotus $1805\,\text{MeV} - 1800\,\text{MeV} = 5\,\text{MeV}$ vapautuu tuotteiden liike-energiaksi. Kokonaismassa pienenee määrällä $\tfrac{5\,\text{MeV}}{c^2}$.
 ```
 
 ### Reaktioenergia

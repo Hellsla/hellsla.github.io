@@ -166,7 +166,7 @@
             "feedback": "Et muuttanut kilo-ohmeja ohmeiksi. Koska $1{,}0\\,\\text{k}\\Omega = 1000\\,\\Omega$, virta on $0{,}23\\,\\text{A} = 230\\,\\text{mA}$."
           }
         ],
-        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä. Sen läpi kulkeva virta saadaan siksi Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$. Märissä oloissa resistanssi pienenee $200$-osaan, joten virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen. Muuten virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
+        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä. Sen läpi kulkeva virta saadaan siksi Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$. Märissä oloissa resistanssi pienenee $200$-osaan, joten virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
       }
     },
     {
@@ -275,7 +275,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Askeljännite",
-      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan lyhyin askelin jalat yhdessä?",
+      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin?",
       "choices": [
         {
           "text": "Maan potentiaali pienenee etäisyyden kasvaessa, joten pitkän askeleen jalkojen välille tulee suuri jännite.",

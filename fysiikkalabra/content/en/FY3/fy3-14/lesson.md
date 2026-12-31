@@ -50,7 +50,7 @@ Q_\text{i} = Q_\text{i,warm} + s m_\text{i}
 ```
 where $c_\text{w}$ is the specific heat capacity of water and $c_\text{i}$ that of ice (J/(kg·K)), $\Delta T_\text{w} = T_\text{w} - 0\,{}^\circ\text{C}$ is the fall in the temperature of the water to the melting point (K), $\Delta T_\text{i} = 0\,{}^\circ\text{C} - T_\text{i}$ is the rise in the temperature of the ice to the melting point (K) and $s$ is the specific latent heat of fusion of ice (J/kg).
 
-<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energy balance bars drawn to scale, in kilojoules: 0.30 kg of water at 20 °C gives out 25.1 kJ when it cools to 0 °C. 0.10 kg of ice at −10 °C needs 2.1 kJ to warm to 0 °C and 33.4 kJ to melt, 35.5 kJ in total. The heat from the water is not enough: the pale part of the bar shows the ice that does not have time to melt." style="max-width:100%;font-size:24px">
+<svg data-fig="energy-balance" viewBox="0 0 600 392" role="img" aria-label="Energy balance bars drawn to scale, in kilojoules: 0.30 kg of water at 20 °C gives out 25.1 kJ when it cools to 0 °C. 0.10 kg of ice at −10 °C needs 2.1 kJ to warm to 0 °C and 33.4 kJ to melt, 35.5 kJ in total. The heat from the water is not enough: the pale part of the bar shows the ice that remains unmelted." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-14-energy-balance.webp" x="0" y="0" width="600" height="397.5" preserveAspectRatio="none"/>
   <foreignObject x="36" y="317.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$0$</div></foreignObject>
   <foreignObject x="36" y="257.5" width="56" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$10$</div></foreignObject>
@@ -153,7 +153,7 @@ T = 0\,{}^\circ\text{C} + \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} 
 ```
 In the borderline case $Q_\text{w} = Q_\text{i}$ the formula gives $T = 0\,{}^\circ\text{C}$: all the ice has only just melted, but the meltwater does not warm up.
 
-If $Q_\text{w} < Q_\text{i}$ but the water is enough to warm the ice to $0\,{}^\circ\text{C}$, not all the ice has time to melt. The container then holds ice and water at the same time, so $T = 0\,{}^\circ\text{C}$. The mass of melted ice $m_\text{melt}$ is found from the heat that is left after warming the ice:
+If $Q_\text{w} < Q_\text{i}$ but the water is enough to warm the ice to $0\,{}^\circ\text{C}$, some of the ice remains unmelted. The container then holds ice and water at the same time, so $T = 0\,{}^\circ\text{C}$. The mass of melted ice $m_\text{melt}$ is found from the heat that is left after warming the ice:
 ```latex
 m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 ```

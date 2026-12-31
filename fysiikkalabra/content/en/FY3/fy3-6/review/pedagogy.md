@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 883ce92defb72082
+CONTENT-HASH: 0cf3e2e02ad141da
 
 ## Blocking
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: feedback wording; the added prompt to name a model assumption matches the criterion and model answer.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

@@ -1,6 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 163b14eb9cbb4906
-Round: 2
+CONTENT-HASH: 84d6e77a7038d559
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -9,5 +10,4 @@ None.
 None.
 
 ## Checked
-- The new sentence "less than 20 J" holds in all 300 ep-g-cm rows: answers 0.981–17.6 J (kirja up to 17.6 J, muki 8.78 J, omena 9.79 J). Same meaning in fi, en and fi-easy.
-- All 900 rows and 16 tests recomputed with my own formula: 0 deviations.
+- The energy is what lifting the mass to the height needs: right.

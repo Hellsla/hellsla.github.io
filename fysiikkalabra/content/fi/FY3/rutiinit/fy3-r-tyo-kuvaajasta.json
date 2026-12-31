@@ -4,9 +4,9 @@
  "variantit": {
   "tyo": {
    "tilanne": {
-    "kelkka": "Kelkkaa vedetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Kelkka kulkee lähtöpaikasta matkan $s={{x}}\\,\\text{m}$.",
-    "laatikko": "Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Laatikko siirtyy lähtöpaikasta matkan $s={{x}}\\,\\text{m}$.",
-    "reki": "Rekeä vedetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Reki liikkuu lähtöpaikasta matkan $s={{x}}\\,\\text{m}$."
+    "kelkka": "Kelkkaa vedetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Kelkka kulkee lähtöpaikasta matkan $s={{x}}\\,\\text{m}$.",
+    "laatikko": "Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Laatikko siirtyy lähtöpaikasta matkan $s={{x}}\\,\\text{m}$.",
+    "reki": "Rekeä vedetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Reki liikkuu lähtöpaikasta matkan $s={{x}}\\,\\text{m}$."
    },
    "kysymys": "Kuinka suuren työn voima tekee tällä matkalla? Anna vastaus jouleina.",
    "ratkaisu": [
@@ -16,15 +16,15 @@
     "**Muunnokset.** Ei muunnoksia: voimat ovat newtoneina ja matkat metreinä.",
     "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
     "**Vastaus.** $W\\approx {{a}}\\,\\text{J}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Työ on suurempi kuin ensimmäisen osan $150\\,\\text{J}$ mutta pienempi kuin $25\\,\\text{N}$:n voima tekisi koko matkalla."
+    "**Järkevyys.** Työ on suurempi kuin ensimmäisen osan $150\\,\\text{J}$ mutta pienempi kuin työ, jonka $25\\,\\text{N}$:n voima tekisi koko matkalla."
    ],
    "kuva_alt": "Voiman F kuvaaja matkan s funktiona: voima on 25 newtonia välillä 0–6 metriä ja 10 newtonia välillä 6–10 metriä."
   },
   "matka": {
    "tilanne": {
-    "kelkka": "Kelkkaa vedetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$.",
-    "laatikko": "Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$.",
-    "reki": "Rekeä vedetään liikkeen suuntaisella voimalla, jonka suuruus on kuvassa. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$."
+    "kelkka": "Kelkkaa vedetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$.",
+    "laatikko": "Laatikkoa työnnetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$.",
+    "reki": "Rekeä vedetään liikkeen suuntaisella voimalla, jonka suuruus nähdään kuvaajasta. Voima on tehnyt lähtöpaikasta alkaen työn $W={{W}}\\,\\text{J}$."
    },
    "kysymys": "Kuinka pitkä matka on kuljettu? Anna vastaus metreinä.",
    "ratkaisu": [

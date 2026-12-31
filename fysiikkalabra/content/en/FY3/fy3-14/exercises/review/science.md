@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4adc806193efb0d7
+CONTENT-HASH: c9881ff0f30374f4
 
 ## Blocking
 None.
@@ -8,7 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta review: one sentence in the L2-01 solution.
-- Melting takes 20 040 J of the 23 550 J the water gives out, 85 %; the old "almost half" was wrong.
-- L2-01 recomputed: 13.94 °C, both sides of the balance 23.55 kJ.
-- Every solution has the same numbers as the Finnish one. Hash the same at the start and the end.
+Round 6: L2-03, reasonableness: 142 000 J / 800 W = 177.5 s, about three minutes; 800 W is the heater power given in the task, so the comparison now rests on the task. Same as the Finnish.

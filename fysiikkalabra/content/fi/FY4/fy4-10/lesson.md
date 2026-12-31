@@ -14,7 +14,7 @@ Luvussa *Liikemäärä ja impulssi* opit, että kappaleen liikemäärä on $\ove
 Systeemin kappaleiden toisiinsa kohdistamat voimat ovat **sisäisiä voimia**, esimerkiksi vaunujen puskurien voimat toisiinsa törmäyksessä. Systeemin ulkopuolelta tulevat voimat ovat **ulkoisia voimia**, esimerkiksi vaunujen paino, radan tukivoima ja kitka.
 
 ### Miksi kokonaisliikemäärä säilyy
-Kun vaunu 1 työntää vaunua 2 voimalla $\overline{F}$, Newtonin kolmannen lain mukaan vaunu 2 työntää vaunua 1 yhtä suurella vastakkaissuuntaisella voimalla $-\overline{F}$. Voimat alkavat ja loppuvat samalla hetkellä, joten ne vaikuttavat saman ajan $\Delta t$. Jos voima on vakio, vaunun 2 liikemäärä muuttuu impulssin $\overline{F}\,\Delta t$ verran ja vaunun 1 liikemäärä yhtä paljon vastakkaiseen suuntaan. Se, minkä toinen vaunu saa liikemäärää, on täsmälleen se, minkä toinen menettää. Kokonaisliikemäärä ei muutu. Sama pätee, vaikka voima muuttuisi törmäyksen aikana, koska voimat ovat joka hetki yhtä suuret ja vastakkaissuuntaiset.
+Kun vaunu 1 työntää vaunua 2 voimalla $\overline{F}$, Newtonin kolmannen lain mukaan vaunu 2 työntää vaunua 1 yhtä suurella vastakkaissuuntaisella voimalla $-\overline{F}$. Voimat alkavat ja loppuvat samalla hetkellä, joten ne vaikuttavat saman ajan $\Delta t$. Jos voima on vakio, vaunun 2 liikemäärä muuttuu impulssin $\overline{F}\,\Delta t$ verran ja vaunun 1 liikemäärä yhtä paljon vastakkaiseen suuntaan. Toinen vaunu saa täsmälleen sen liikemäärän, jonka toinen menettää. Kokonaisliikemäärä ei muutu. Sama pätee, vaikka voima muuttuisi törmäyksen aikana, koska voimat ovat joka hetki yhtä suuret ja vastakkaissuuntaiset.
 
 <svg data-fig="vuorovaikutus" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: kaksi ilmatyynyradan vaunua törmäyksen aikana. Vaunujen väliin jäävä jousipuskuri on puristunut. Ylhäällä punaiset voimanuolet: vaunu 1 työntää vaunua 2 oikealle voimalla F, ja vaunu 2 työntää vaunua 1 vasemmalle yhtä suurella vastakkaissuuntaisella voimalla −F. Molemmat voimat vaikuttavat saman ajan Δt. Alhaalla violetit nuolet ovat liikemäärien muutokset: vaunun 1 muutos Δp1 = −FΔt osoittaa vasemmalle ja vaunun 2 muutos Δp2 = FΔt oikealle, yhtä pitkinä. Niiden summa on nolla." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-10-vuorovaikutus.webp" x="1.2" y="1.2" width="597" height="348.3" preserveAspectRatio="none"/>
@@ -28,7 +28,7 @@ Kun vaunu 1 työntää vaunua 2 voimalla $\overline{F}$, Newtonin kolmannen lain
   <foreignObject x="221" y="299.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta\overline{p}_1 + \Delta\overline{p}_2 = \overline{0}$</div></foreignObject>
 </svg>
 
-Päättely toimii vain, kun ulkoiset voimat eivät muuta liikemäärää. Vaakasuoralla ilmatyynyradalla paino ja tukivoima kumoavat toisensa, ja kitka on hyvin pieni. Törmäävät autot taas kokevat tien kitkan, mutta törmäys kestää vain sekunnin murto-osan. Puskurien voimat ovat silloin paljon suurempia kuin kitka, joten kitkan impulssi jää törmäyksen aikana merkityksettömän pieneksi. Tästä saadaan **liikemäärän säilymislaki**: kun systeemiin vaikuttavien ulkoisten voimien summa on nolla tai niiden impulssi on törmäyksen aikana merkityksettömän pieni, systeemin kokonaisliikemäärä säilyy.
+Päättely toimii vain, kun ulkoiset voimat eivät muuta liikemäärää. Vaakasuoralla ilmatyynyradalla paino ja tukivoima kumoavat toisensa, ja kitka on hyvin pieni. Törmääviin autoihin taas vaikuttaa tien kitka, mutta törmäys kestää vain sekunnin murto-osan. Puskurien voimat ovat silloin paljon suurempia kuin kitka, joten kitkan impulssi jää törmäyksen aikana merkityksettömän pieneksi. Tästä saadaan **liikemäärän säilymislaki**: kun systeemiin vaikuttavien ulkoisten voimien summa on nolla tai niiden impulssi on törmäyksen aikana merkityksettömän pieni, systeemin kokonaisliikemäärä säilyy.
 
 ```pysahdy
 Kahden auton törmäyksessä tien kitka vaikuttaa autoihin. Miksi kokonaisliikemäärää voi silti pitää säilyvänä?
@@ -85,7 +85,7 @@ Kun systeemiin vaikuttavien ulkoisten voimien summa on nolla tai niiden impulssi
 ```
 missä $\overline{p}_1$ ja $\overline{p}_2$ ovat kappaleiden liikemäärät ennen ja $\overline{p}_1'$ ja $\overline{p}_2'$ niiden liikemäärät jälkeen ($\text{kg}\cdot\text{m/s}$).
 
-Säilymislaki on yksi yhtälö, joten kahta tuntematonta loppunopeutta se ei yksin määrää. Esimerkiksi kun $0{,}40\,\text{kg}$:n vaunu törmää nopeudella $0{,}60\,\text{m/s}$ samanlaiseen levossa olevaan vaunuun, loppunopeuksien summan pitää olla $0{,}60\,\text{m/s}$. Sen täyttävät esimerkiksi parit $0$ ja $0{,}60\,\text{m/s}$ sekä $0{,}30$ ja $0{,}30\,\text{m/s}$. Tarvitaan toinen ehto: vaunut tarttuvat yhteen, törmäys on kimmoisa tai toinen loppunopeus mitataan.
+Säilymislaki on yksi yhtälö, joten kahta tuntematonta loppunopeutta se ei yksin määrää. Esimerkiksi kun $0{,}40\,\text{kg}$:n vaunu törmää nopeudella $0{,}60\,\text{m/s}$ samanlaiseen levossa olevaan vaunuun, loppunopeuksien summan pitää olla $0{,}60\,\text{m/s}$. Ehdon täyttävät esimerkiksi parit $0$ ja $0{,}60\,\text{m/s}$ sekä $0{,}30$ ja $0{,}30\,\text{m/s}$. Tarvitaan toinen ehto: vaunut tarttuvat yhteen, törmäys on kimmoisa tai toinen loppunopeus mitataan.
 
 Yksiulotteisessa törmäyksessä kaikki nopeudet ovat samalla suoralla. Valitaan positiivinen suunta, jolloin jokainen nopeus on etumerkillinen luku: vastakkaiseen suuntaan liikkuvan kappaleen nopeus on negatiivinen. Säilymislaki tulee muotoon
 ```latex
@@ -126,7 +126,7 @@ missä $E_\text{k} = \tfrac12 mv^2$ on kunkin kappaleen liike-energia ennen ja $
   <foreignObject x="397.5" y="3.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{jälkeen}$</div></foreignObject>
 </svg>
 
-Kun ulkoiset voimat vaikuttavat, liikemäärän säilymislakia käytetään vain itse törmäyksen tai räjähdyksen yli, lyhyen ajan alusta loppuun. Ennen ja jälkeen ulkoiset voimat, kuten kitka tai paino, voivat muuttaa kappaleiden liikettä, ja silloin liikettä tarkastellaan muilla laeilla, esimerkiksi energiaperiaatteella.
+Kun ulkoiset voimat vaikuttavat, liikemäärän säilymislakia sovelletaan vain itse törmäykseen tai räjähdykseen eli lyhyeen aikaan sen alusta loppuun. Ennen ja jälkeen ulkoiset voimat, kuten kitka tai paino, voivat muuttaa kappaleiden liikettä, ja silloin liikettä tarkastellaan muilla laeilla, esimerkiksi energiaperiaatteella.
 
 ## Esimerkki
 Ratapihalla tavaravaunu A, jonka massa on $32\,000\,\text{kg}$, liikkuu nopeudella $1{,}5\,\text{m/s}$ ja saavuttaa samaan suuntaan nopeudella $0{,}50\,\text{m/s}$ liikkuvan vaunun B, jonka massa on $18\,000\,\text{kg}$. Vaunut kytkeytyvät yhteen ja jatkavat yhdessä. Kuinka suuri on vaunujen yhteinen nopeus heti kytkeytymisen jälkeen?

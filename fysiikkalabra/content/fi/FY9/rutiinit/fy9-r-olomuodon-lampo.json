@@ -22,8 +22,8 @@
   "olomuoto-hoyrystyminen-q": {
    "tilanne": {
     "kiuas": "Kiukaalle heitetty vesi, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "keitto": "Kattilassa kiehuvaa vettä, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "kuivuu": "Kuumalla levyllä vettä, jonka massa on ${{m}}\\,\\text{g}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+    "keitto": "Kattilassa höyrystyy kiehumispisteessä vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "kuivuu": "Kuumalla levyllä höyrystyy kiehumispisteessä vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
    "ratkaisu": [
@@ -33,13 +33,13 @@
     "**Muunnokset.** $r$ on yksikössä $\\text{kJ/kg}$, joten massa muunnetaan kilogrammoiksi: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
     "**Sijoitus.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
     "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Massan luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: alle kilogramma vettä vaatii alle $ {{r}}\\,\\text{kJ}$. Höyrystäminen vaatii paljon enemmän lämpömäärää kuin sulattaminen: vastaus ${{a}}\\,\\text{kJ}$ on noin $6{,}8$ kertaa saman massan sulattamiseen tarvittava lämpömäärä."
+    "**Järkevyys.** Tarkistus: alle kilogramma vettä vaatii alle $ {{r}}\\,\\text{kJ}$. Höyrystäminen vaatii paljon suuremman lämpömäärän kuin sulattaminen: vastaus ${{a}}\\,\\text{kJ}$ on noin $6{,}8$ kertaa saman massan sulattamiseen tarvittava lämpömäärä."
    ]
   },
   "olomuoto-hoyrystyminen-mj": {
    "tilanne": {
-    "kattila": "Höyrykattilassa vettä, jonka massa on ${{m}}\\,\\text{kg}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
-    "teollisuus": "Teollisuuden haihduttimessa vettä, jonka massa on ${{m}}\\,\\text{kg}$, höyrystyy kiehumispisteessään. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "kattila": "Höyrykattilassa höyrystyy kiehumispisteessä vettä, jonka massa on ${{m}}\\,\\text{kg}$. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "teollisuus": "Teollisuuden haihduttimessa höyrystyy kiehumispisteessä vettä, jonka massa on ${{m}}\\,\\text{kg}$. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
     "pyykki": "Pyykinkuivaajassa pyykistä haihtuu vettä, jonka massa on ${{m}}\\,\\text{kg}$. Oletetaan, että se höyrystyy kiehumispisteessä. Veden ominaishöyrystymislämpö on $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
    },
    "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{MJ}$.",

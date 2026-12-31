@@ -87,7 +87,7 @@
 **Muunnokset:** Kaikki pituudet ovat senttimetreinä. Suhteessa yksiköt supistuvat, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x_\text{A} = \dfrac{5{,}6\,\text{cm} - 5{,}2\,\text{cm}}{2} = 0{,}2\,\text{cm}$ ja $\Delta x_\text{B} = \dfrac{5{,}44\,\text{cm} - 5{,}40\,\text{cm}}{2} = 0{,}02\,\text{cm}$, joten $k = \dfrac{0{,}2\,\text{cm}}{0{,}02\,\text{cm}} = 10$
 **Vastaus:** $10$ kertaa. Erotukset $0{,}4\,\text{cm}$ ja $0{,}04\,\text{cm}$ ovat yhden numeron lukuja, joten suhde annetaan yhdellä merkitsevällä numerolla.
-**Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille. Mittarin A tulokset mahtuvat $0{,}4\,\text{cm}$ levyiselle välille, joka on kymmenen kertaa leveämpi. Hyvä toistettavuus ei silti kerro, onko mittarin B keskiarvo oikea.
+**Järkevyys:** Mittarin B tulokset mahtuvat $0{,}04\,\text{cm}$ levyiselle välille. Mittarin A tulokset mahtuvat $0{,}4\,\text{cm}$ levyiselle välille, joka on kymmenen kertaa niin leveä. Hyvä toistettavuus ei silti kerro, onko mittarin B keskiarvo oikea.
 
 ## fy1-3-L3-01
 **Annettu:** aloitusviive $\tau_1 = 0{,}18\,\text{s}$ (kello käynnistyy liian myöhään), lopetusviive $\tau_2 = 0{,}12\,\text{s}$ (kello pysähtyy liian myöhään), lukema $t_\text{lukema} = 3{,}44\,\text{s}$
@@ -152,12 +152,12 @@ Väärin kirjattu luku $34{,}2\,\text{s}$ on karkea virhe, joka tarkistetaan ja 
 
 ## fy1-3-L1-08
 **Annettu:** viivaimen pienin asteikkoväli $d_\text{v} = 1{,}0\,\text{mm}$, työntömitan näytön pienin askel $d_\text{t} = 0{,}01\,\text{mm}$
-**Kysytty:** kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus $\Delta x_\text{t}$ kuin viivaimen $\Delta x_\text{v}$
+**Kysytty:** kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus $\Delta x_\text{v}$ kuin työntömitan $\Delta x_\text{t}$
 **Periaate:** Kummankin lukeman epävarmuudeksi arvioidaan puoli pienintä lukemaväliä. Asteikolta luettaessa lukema sijoitetaan viivojen väliin, ja digitaalinen näyttö pyöristää lukeman lähimpään askeleeseen. Pienempi lukemaväli tarkoittaa pienempää lukemisepävarmuutta, joten työntömitta on tarkempi väline. Tämä on arvio lukemisesta. Mittauksen kokonaisepävarmuuteen voivat vaikuttaa myös mittari ja menetelmä.
 **Kaava:** $$\begin{aligned} \Delta x_\text{v} &= \dfrac{d_\text{v}}{2} \\ \Delta x_\text{t} &= \dfrac{d_\text{t}}{2} \\ \Delta x_\text{v} : \Delta x_\text{t} &= \dfrac{\Delta x_\text{v}}{\Delta x_\text{t}} \end{aligned}$$
 **Muunnokset:** Molemmat välit ovat millimetreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta x_\text{v} = \dfrac{1{,}0\,\text{mm}}{2} = 0{,}5\,\text{mm}$ ja $\Delta x_\text{t} = \dfrac{0{,}01\,\text{mm}}{2} = 0{,}005\,\text{mm}$, joten $0{,}5\,\text{mm} : 0{,}005\,\text{mm} = 100$
-**Vastaus:** $100$ kertaa pienempi. Suhde on tarkka, koska molemmat epävarmuudet on arvioitu samalla säännöllä: puolet lukemavälistä. Työntömitan lukemisepävarmuus on sadasosa viivaimen epävarmuudesta.
+**Vastaus:** $100$ kertaa niin suuri. Suhde on tarkka, koska molemmat epävarmuudet on arvioitu samalla säännöllä: puolet lukemavälistä. Työntömitan lukemisepävarmuus on sadasosa viivaimen epävarmuudesta.
 **Järkevyys:** Suhde on sama kuin lukemavälien suhde $1{,}0\,\text{mm} : 0{,}01\,\text{mm} = 100$, koska puolittaminen supistuu pois. Viivaimella paksuus luetaan puolen millimetrin tarkkuudella ja työntömitalla puolen sadasosamillimetrin tarkkuudella. Tämä vastaa arkikokemusta siitä, että työntömitta on tarkempi.
 
 ## fy1-3-L2-05
@@ -174,12 +174,12 @@ Kymmenen kierroksen mittaus pienentää reaktioajan suhteellista osuutta: virhea
 
 ## fy1-3-L2-06
 **Annettu:** tunnettu tilavuus $V_\text{oikea} = 50{,}0\,\text{ml}$; ryhmän A tulokset $50{,}9\,\text{ml}$, $51{,}1\,\text{ml}$, $50{,}8\,\text{ml}$, $51{,}0\,\text{ml}$, $50{,}9\,\text{ml}$ ja ryhmän B tulokset $49{,}4\,\text{ml}$, $50{,}5\,\text{ml}$, $49{,}8\,\text{ml}$, $50{,}3\,\text{ml}$, $50{,}1\,\text{ml}$
-**Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kumpi sarja on toistettavampi ja kumpi lähempänä oikeaa arvoa
+**Kysytty:** sarjan A keskiarvon poikkeama $\bar{V}_\text{A} - V_\text{oikea}$ etumerkkeineen yksikössä $\text{ml}$; kummassa sarjassa toistettavuus on parempi ja kumman keskiarvo on lähempänä oikeaa arvoa
 **Periaate:** Toistettavuus kertoo satunnaisvirheestä, ja sitä kuvaa vaihteluvälin puolikas $\Delta V$. Keskiarvon ero tunnettuun arvoon kertoo systemaattisesta virheestä. Toistaminen ei pienennä sitä.
 **Kaava:** $$\begin{aligned} \bar{V} &= \dfrac{V_1 + \dots + V_5}{5} \\ \Delta V &= \dfrac{V_\text{max} - V_\text{min}}{2} \\ \text{poikkeama} &= \bar{V}_\text{A} - V_\text{oikea} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Kaikki tilavuudet ovat millilitroina.
 **Sijoitus:** $\bar{V}_\text{A} = \dfrac{254{,}7\,\text{ml}}{5} = 50{,}94\,\text{ml}$, joten poikkeama on $50{,}94\,\text{ml} - 50{,}0\,\text{ml} = 0{,}94\,\text{ml}$. Lisäksi $\Delta V_\text{A} = \dfrac{51{,}1\,\text{ml} - 50{,}8\,\text{ml}}{2} = 0{,}15\,\text{ml}$ ja $\Delta V_\text{B} = \dfrac{50{,}5\,\text{ml} - 49{,}4\,\text{ml}}{2} = 0{,}55\,\text{ml} \approx 0{,}6\,\text{ml}$; $\bar{V}_\text{B} = 50{,}02\,\text{ml}$.
-**Vastaus:** $+0{,}94\,\text{ml}$. Lukemat ovat kolmen merkitsevän numeron lukuja. Virhearvio $\Delta V_\text{A} = 0{,}15\,\text{ml}$ on sadasosien tarkkuudella, joten myös poikkeama ilmoitetaan sadasosina. Sarja A on toistettavampi ($0{,}15\,\text{ml} < 0{,}55\,\text{ml}$), mutta sen tulokset ovat kaikki yli $50\,\text{ml}$. Siinä on siis systemaattinen virhe. Sarjan B keskiarvo on lähempänä oikeaa arvoa, vaikka hajonta on suurempi.
+**Vastaus:** $+0{,}94\,\text{ml}$. Lukemat ovat kolmen merkitsevän numeron lukuja. Virhearvio $\Delta V_\text{A} = 0{,}15\,\text{ml}$ on sadasosien tarkkuudella, joten myös poikkeama ilmoitetaan sadasosina. Sarjan A toistettavuus on parempi ($0{,}15\,\text{ml} < 0{,}55\,\text{ml}$), mutta sen tulokset ovat kaikki yli $50\,\text{ml}$. Siinä on siis systemaattinen virhe. Sarjan B keskiarvo on lähempänä oikeaa arvoa, vaikka hajonta on suurempi.
 **Järkevyys:** Kaikki A:n tulokset ovat samalla puolella oikeaa arvoa. Poikkeama $0{,}94\,\text{ml}$ on moninkertainen hajontaan $\Delta V_\text{A} = 0{,}15\,\text{ml}$ verrattuna, joten poikkeama ei todennäköisesti ole satunnaista. Hyvä toistettavuus ei siis takaa oikeaa tulosta.
 
 ## fy1-3-L2-07
@@ -191,7 +191,7 @@ Kymmenen kierroksen mittaus pienentää reaktioajan suhteellista osuutta: virhea
 **Sijoitus:** $N \ge \dfrac{0{,}2\,\text{s}}{0{,}01 \cdot 1{,}5\,\text{s}} = 13{,}33\ldots$
 **Vastaus:** Heilahduksia täytyy mitata vähintään $14$, koska $N$ on kokonaisluku ja $13$ ei riitä ($0{,}2\,\text{s} : (13 \cdot 1{,}5\,\text{s}) \approx 1{,}03\,\%$).
 **Järkevyys:** Tarkistus: $N = 14$ antaa $\Delta T = 0{,}2\,\text{s} : 14 \approx 0{,}0143\,\text{s}$ ja $0{,}0143\,\text{s} : 1{,}5\,\text{s} \approx 0{,}95\,\%$, joten vaatimus täyttyy. Yhden heilahduksen mittaus antaisi epävarmuudeksi $0{,}2\,\text{s} : 1{,}5\,\text{s} \approx 13\,\%$.
-**Mallivastaus:** Reaktioajan virhe ei kasva ajan pituuden mukana. Se on suunnilleen sama alussa ja lopussa. Pitkä mittaus jaetaan monelle heilahdukselle, jolloin yhteen heilahdukseen tuleva osuus pienenee. Toistaminen pienentää myös satunnaisvirhettä keskiarvon avulla.
+**Mallivastaus:** Reaktioajan aiheuttama virhe ei kasva mitattavan ajan mukana. Se on suunnilleen yhtä suuri lyhyessä ja pitkässä mittauksessa. Pitkä mittaus jaetaan monelle heilahdukselle, jolloin yhteen heilahdukseen tuleva osuus pienenee. Toistaminen pienentää myös satunnaisvirhettä keskiarvon avulla.
 
 ## fy1-3-L3-04
 **Annettu:** taulukon kahdeksan aikaa; kuudes tulos $2{,}97\,\text{s}$ poikkeaa muista, ja laboratoriopäiväkirjassa on sen kohdalla merkintä, että kello pysäytettiin myöhään
@@ -206,13 +206,13 @@ Tulos ilmoitettaisiin tällä epävarmuudella, $t = 2{,}5\,\text{s} \pm 0{,}3\,\
 **Järkevyys:** Poikkeavan tuloksen kanssa keskiarvo siirtyy $0{,}07\,\text{s}$ eli yli kaksi kertaa vaihteluvälin puolikkaan $0{,}03\,\text{s}$ verran. Poisjättö perustuu kirjattuun syyhyn eikä poikkeaman suuruuteen $2{,}97\,\text{s} - 2{,}41\,\text{s} = 0{,}56\,\text{s}$. Päiväkirjan merkinnän perusteella tulos on karkea virhe.
 
 ## fy1-3-L3-05
-**Annettu:** $\rho_\text{A} = 2{,}74\,\text{g/cm}^3$, $\Delta\rho_\text{A} = 0{,}05\,\text{g/cm}^3$; $\rho_\text{B} = 2{,}60\,\text{g/cm}^3$, $\Delta\rho_\text{B} = 0{,}05\,\text{g/cm}^3$; oppilaan päätelmä: ero on noin $5\,\%$, joten tulokset ovat sopusoinnussa
-**Kysytty:** oppilaan päättelyn virhe, ovatko tulokset sopusoinnussa, ja epävarmuusvälien väliin jäävä rako $E$ yksikössä $\text{g/cm}^3$
+**Annettu:** $\rho_\text{A} = 2{,}74\,\text{g/cm}^3$, $\Delta\rho_\text{A} = 0{,}05\,\text{g/cm}^3$; $\rho_\text{B} = 2{,}60\,\text{g/cm}^3$, $\Delta\rho_\text{B} = 0{,}05\,\text{g/cm}^3$; opiskelijan päätelmä: ero on noin $5\,\%$, joten tulokset ovat sopusoinnussa
+**Kysytty:** opiskelijan päättelyn virhe, ovatko tulokset sopusoinnussa, ja epävarmuusvälien väliin jäävä rako $E$ yksikössä $\text{g/cm}^3$
 **Periaate:** Tässä kahden tuloksen sopusointua arvioidaan yksinkertaisesti annettujen epävarmuusarvioiden väleillä, ei sillä, kuinka monta prosenttia tulokset eroavat. Jos välit $\rho \pm \Delta\rho$ menevät päällekkäin, eroa ei voida osoittaa. Jos ne eivät mene päällekkäin, ero on suurempi kuin ilmoitetut epävarmuudet selittävät. Epävarmuudet ovat arvioita, eivät varmoja rajoja.
 **Kaava:** rako on tulosten eron ja epävarmuuksien summan erotus: $E = |\rho_\text{A} - \rho_\text{B}| - (\Delta\rho_\text{A} + \Delta\rho_\text{B})$
 **Muunnokset:** Ei tarvita. Kaikki arvot ovat yksikössä $\text{g/cm}^3$.
 **Sijoitus:** $$\begin{aligned} E &= |2{,}74\,\text{g/cm}^3 - 2{,}60\,\text{g/cm}^3| \\ &- (0{,}05\,\text{g/cm}^3 + 0{,}05\,\text{g/cm}^3) \\ &= 0{,}14\,\text{g/cm}^3 - 0{,}10\,\text{g/cm}^3 \\ &= 0{,}04\,\text{g/cm}^3 \end{aligned}$$
-**Vastaus:** $0{,}04\,\text{g/cm}^3$, kaksi desimaalia kuten tuloksissa. Oppilaan virhe on arvioida sopusointua prosenttierolla. Välit $2{,}69$–$2{,}79\,\text{g/cm}^3$ ja $2{,}55$–$2{,}65\,\text{g/cm}^3$ eivät mene päällekkäin, vaan niiden väliin jää $0{,}04\,\text{g/cm}^3$. Koska annetut epävarmuusvälit eivät mene päällekkäin, mittaustulokset eivät ole sopusoinnussa näiden epävarmuusarvioiden perusteella. Epävarmuusarviot eivät kuitenkaan ole varmoja rajoja.
+**Vastaus:** $0{,}04\,\text{g/cm}^3$, kaksi desimaalia kuten tuloksissa. Opiskelijan virhe on arvioida sopusointua prosenttierolla. Välit $2{,}69$–$2{,}79\,\text{g/cm}^3$ ja $2{,}55$–$2{,}65\,\text{g/cm}^3$ eivät mene päällekkäin, vaan niiden väliin jää $0{,}04\,\text{g/cm}^3$. Koska annetut epävarmuusvälit eivät mene päällekkäin, mittaustulokset eivät ole sopusoinnussa näiden epävarmuusarvioiden perusteella. Epävarmuusarviot eivät kuitenkaan ole varmoja rajoja.
 
 Pelkkä välien erillisyys ei ratkaise, onko ero tilastollisesti merkitsevä. Eron syytä kannattaa etsiä esimerkiksi systemaattisesta virheestä. Ero ei silti todista kummankaan tuloksen vääräksi.
 **Järkevyys:** Epävarmuudet ovat noin $2\,\%$ tuloksista, joten $5\,\%$ ero on yli kaksinkertainen niihin verrattuna. Jos B olisi $2{,}66\,\text{g/cm}^3$, välit osuisivat päällekkäin, vaikka tulokset eroaisivat vielä $0{,}08\,\text{g/cm}^3$.
@@ -223,7 +223,7 @@ Pelkkä välien erillisyys ei ratkaise, onko ero tilastollisesti merkitsevä. Er
 **Periaate:** Kahden keskiarvon eroa verrataan epävarmuuteen. Jos ero on pienempi kuin epävarmuus, mittaus ei osoita eroa. Se ei kuitenkaan todista, että suureet ovat yhtä suuret. Tulosta ei myöskään saa ilmoittaa tarkemmin kuin epävarmuus sallii.
 **Mallivastaus:** Laskimen antamat keskiarvot ovat $\bar{t}_\text{kevyt} = \dfrac{71{,}5\,\text{s}}{5} = 14{,}30\,\text{s}$ ja $\bar{t}_\text{raskas} = \dfrac{71{,}8\,\text{s}}{5} = 14{,}36\,\text{s}$. Ero on siis $14{,}36\,\text{s} - 14{,}30\,\text{s} = 0{,}06\,\text{s}$. Tämä on kolmasosa epävarmuudesta $0{,}2\,\text{s}$. Sarjan vaihteluväli on suurimman ja pienimmän tuloksen erotus. Kevyellä kuulalla se on $14{,}5\,\text{s} - 14{,}1\,\text{s} = 0{,}4\,\text{s}$ ja raskaalla $14{,}5\,\text{s} - 14{,}2\,\text{s} = 0{,}3\,\text{s}$. Kummankin sarjan vaihteluväli on vähintään viisinkertainen keskiarvojen eroon verrattuna, ja sarjojen tulokset ovat suurelta osin samoilla arvoilla. Siksi ero voi olla pelkkää satunnaisvaihtelua. Oikea päätelmä on, että aineisto ei osoita kuulan massan vaikuttavan heilahdusaikaan.
 
-Väite ”raskas heilahtaa hitaammin” ylittää aineiston, koska se pitää epävarmuuden sisällä olevaa eroa todellisena. Väite ”massa ei vaikuta” menee liian pitkälle, koska mittaus ei kykene erottamaan edes pientä todellista eroa. Kymmenen heilahduksen aika $14{,}300\,\text{s}$ on liian tarkka.
+Väite ”raskas heilahtaa hitaammin” ylittää aineiston, koska se pitää epävarmuuden sisällä olevaa eroa todellisena. Väite ”massa ei vaikuta” menee liian pitkälle, koska mittauksella ei voi erottaa pientä todellista eroa. Kymmenen heilahduksen aika $14{,}300\,\text{s}$ on liian tarkka.
 
 Epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, esimerkiksi kymmenen heilahduksen aika $14{,}3\,\text{s} \pm 0{,}2\,\text{s}$ (yhden heilahduksen aika on noin $1{,}43\,\text{s} \pm 0{,}02\,\text{s}$). Eron havaitsemiseksi tarvittaisiin tarkempi ajanotto, esimerkiksi valokenno, tai pitempi mitattu aika.
 
@@ -294,7 +294,7 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 
 **Vastaus:** Suhteellinen poikkeama on $\dfrac{\Delta t}{t} \approx 0{,}0025\,\%$ eli $2{,}5\cdot10^{-5}$ (laskettu arvo $0{,}00246\,\%$), kaksi merkitsevää numeroa, koska poikkeama $60\,\text{ns}$ on annettu kahden numeron tarkkuudella.
 
-**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi ajoituksen tarkkuus piti varmistaa, ennen kuin tulokseen voitiin luottaa.
+**Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Kulkuaika on noin $40\,000$ kertaa niin pitkä kuin poikkeama $60\,\text{ns}$, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi ajoituksen tarkkuus piti varmistaa, ennen kuin tulokseen voitiin luottaa.
 
 ## fy1-3-L1-10
 **Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.

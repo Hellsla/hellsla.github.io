@@ -81,7 +81,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Henkilö seisoo hississä vaa'an päällä. Hissi liikkuu ylöspäin ja hidastaa pysähtyäkseen kerrokseen. Miten vaa'an henkilöön kohdistaman tukivoiman suuruus $N$ suhtautuu henkilön painon suuruuteen $G$ hidastumisen aikana?",
+     "text": "Henkilö seisoo hississä vaa'an päällä. Hissi liikkuu ylöspäin ja hidastaa pysähtyäkseen kerrokseen. Vaaka kohdistaa henkilöön tukivoiman $N$, ja henkilön paino on $G$. Mikä väite voimien suuruuksista pitää paikkansa hidastumisen aikana?",
      "options": [
       "$N > G$, koska hissi liikkuu ylöspäin.",
       "$N = G$, koska tukivoima ja paino ovat voima ja vastavoima.",
@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "Auto törmää esteeseen ja pysähtyy. Miksi turvatyyny suojaa kuljettajan päätä paremmin kuin rattiin osuminen?",
+     "text": "Auto törmää esteeseen ja pysähtyy. Miksi kuljettajan pää vammautuu vähemmän, kun se osuu turvatyynyyn eikä rattiin?",
      "options": [
       "Turvatyyny pienentää pään liikemäärän muutosta.",
       "Turvatyyny pienentää päähän kohdistuvaa impulssia.",
@@ -234,7 +234,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä vaunun kiihtyvyys sen kiihdyttäessä.",
+     "text": "Määritä vaunun kiihtyvyys kiihdytyksen aikana.",
      "answer": {
       "value": 0.95,
       "unit": "m/s^2",
@@ -299,7 +299,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "Kuinka suuri kokonaisvoima vaunuun vaikuttaa sen kiihdyttäessä? Miksi vaunua eteenpäin vievän voiman on oltava tätä suurempi?",
+     "text": "Kuinka suuri kokonaisvoima vaunuun vaikuttaa kiihdytyksen aikana? Miksi vaunua eteenpäin vievän voiman on oltava tätä suurempi?",
      "answer": {
       "value": 30400,
       "unit": "N",
@@ -339,7 +339,7 @@
    "title": "Laatikko lava-autossa",
    "rasti": true,
    "source": "example",
-   "text": "Lava-auton avolavalla on $40\\,\\text{kg}$:n puulaatikko, jota ei ole sidottu. Laatikon ja lavan välinen lepokitkakerroin on $0{,}40$ ja liukukitkakerroin $0{,}30$. Auto liikkuu suoralla ja vaakasuoralla tiellä. Ilmanvastusta laatikkoon ei oteta huomioon.",
+   "text": "Lava-auton avolavalla on $40\\,\\text{kg}$:n puulaatikko, jota ei ole sidottu. Laatikon ja lavan välinen lepokitkakerroin on $0{,}40$ ja liukukitkakerroin $0{,}30$. Auto liikkuu suoralla ja vaakasuoralla tiellä. Laatikkoon vaikuttavaa ilmanvastusta ei oteta huomioon.",
    "parts": [
     {
      "id": "a",
@@ -954,7 +954,7 @@
    "source": "example",
    "source_note": "Testin arvot on laadittu esimerkiksi; todellisissa kypärästandardeissa pudotuskorkeus ja kiihtyvyyden raja vastaavat näitä.",
    "figure": "fy4-koe/fy4-k7-pulse",
-   "text": "Pyöräilykypärän iskutestissä kypärä puetaan $5{,}0\\,\\text{kg}$:n päämalliin, joka pudotetaan levosta $1{,}50\\,\\text{m}$:n korkeudelta teräsalustalle. Kypärän vaahtomuovi painuu kasaan ja pysäyttää päämallin, joka ei kimpoa takaisin. Päämallin sisällä oleva anturi mittaa sen kiihtyvyyttä. Kuvaajassa on erään kypärän mittaus; vaahtomuovi painui siinä kasaan $2{,}4\\,\\text{cm}$. Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\\,\\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyys. Kypärän hyväksyntään eli sertifiointiin kuuluu lisäksi muita testejä, joten rajan alittaminen ei yksin riitä siihen. Ilmanvastus on merkityksetön.",
+   "text": "Pyöräilykypärän iskutestissä kypärä puetaan $5{,}0\\,\\text{kg}$:n päämalliin, joka pudotetaan levosta $1{,}50\\,\\text{m}$:n korkeudelta teräsalustalle. Kypärän vaahtomuovi painuu kasaan ja pysäyttää päämallin, joka ei kimpoa takaisin. Päämallin sisällä oleva anturi mittaa sen kiihtyvyyttä. Kuvaajassa on erään kypärän mittaus; vaahtomuovi painui siinä kasaan $2{,}4\\,\\text{cm}$. Tässä tehtävässä kypärä läpäisee iskutestin, jos päämallin suurin kiihtyvyys on enintään $2450\\,\\text{m/s}^2$ eli $250$ kertaa putoamiskiihtyvyyden suuruinen. Kypärän hyväksyntään eli sertifiointiin kuuluu lisäksi muita testejä, joten rajan alittaminen ei yksin riitä siihen. Ilmanvastus on merkityksetön.",
    "parts": [
     {
      "id": "a",
@@ -1046,7 +1046,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$F \\approx 3{,}1\\,\\text{kN}$, noin $60$ kertaa päämallin paino."
+       "detail": "$F \\approx 3{,}1\\,\\text{kN}$, noin $60$ kertaa päämallin painon suuruinen."
       }
      ]
     },

@@ -424,7 +424,7 @@ Kuinka nopeasti energiaa muuttuu, kertoo teho. Kuinka suuri osa tulee hyödyksi,
   <path d="M362,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
-Kokeessa ratkaisu alkaa siitä, että tunnistat, minkä tunnusmerkin tehtävä antaa, ja kirjoitat sen lain ennen lukuja. Energia ja teho ovat eri suureita: kilowatti kertoo vauhdin, kilowattitunti määrän.
+Kokeessa ratkaisu alkaa siitä, että tunnistat, minkä tunnusmerkin tehtävä antaa, ja kirjoitat sen lain ennen lukuja. Energia ja teho ovat eri suureita: kilowatti kertoo, kuinka nopeasti energiaa muuntuu, ja kilowattitunti energian määrän.
 
 Tästä saadaan myös vastaus alun kysymykseen. Kymmenessä litrassa bensiiniä on energiaa noin $7{,}5\,\text{kg} \cdot 43\,\text{MJ/kg} \approx 320\,\text{MJ} \approx 90\,\text{kWh}$, enemmän kuin $40\,\text{kWh}$:n akussa. Lataus kestää silti kauan, koska pistorasian teho on pieni: $40\,\text{kWh} : 2{,}3\,\text{kW} \approx 17\,\text{h}$.
 
@@ -462,7 +462,7 @@ Kilowattitunti on energian yksikkö, ja $1\,\text{kWh} = 3{,}6\,\text{MJ}$. Kilo
 hyötysuhde :: \eta = \frac{W_\text{a}}{W_\text{o}} = \frac{P_\text{a}}{P_\text{o}}
 ```
 
-missä $\eta$ on hyötysuhde, $W_\text{a}$ ja $P_\text{a}$ annettu hyötyenergia ja -teho ja $W_\text{o}$ ja $P_\text{o}$ otettu energia ja teho. Tehojen suhde käy, kun laite käy tasaisesti. Energia säilyy, joten $W_\text{o} = W_\text{a} + W_\text{h}$, missä $W_\text{h}$ on häviöt. Hyötysuhde on enintään $100\,\%$; se riippuu siitä, mikä määritellään hyödyksi.
+missä $\eta$ on hyötysuhde, $W_\text{a}$ ja $P_\text{a}$ annettu hyötyenergia ja -teho ja $W_\text{o}$ ja $P_\text{o}$ otettu energia ja teho. Hyötysuhteen voi laskea tehoista, kun laite toimii tasaisella teholla. Energia säilyy, joten $W_\text{o} = W_\text{a} + W_\text{h}$, missä $W_\text{h}$ on häviöt. Hyötysuhde on enintään $100\,\%$; se riippuu siitä, mikä määritellään hyödyksi.
 
 Energiaketjussa on peräkkäisiä vaiheita, ja kunkin vaiheen antama hyötyteho on seuraavan vaiheen ottama teho. Kuvan esimerkkilaitoksessa vaiheita on kolme, ja niiden hyötysuhteet ovat $\eta_1$, $\eta_2$ ja $\eta_3$. Polttoainetehosta $500\,\text{MW}$ tulee sähköksi $198\,\text{MW}$, joten koko laitoksen hyötysuhde on $\eta = \tfrac{198\,\text{MW}}{500\,\text{MW}} \approx 0{,}40$. Kaistojen leveydet ovat mittakaavassa, ja lähtevät kaistat ovat yhteensä yhtä leveät kuin tuleva.
 

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: be1f17ccfd07b7c8
+CONTENT-HASH: e852f4da14ebcd93
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+None.
 
 ## Checked
-- sovella/tasks.json: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) yhdessä pisteytysrivissä; muu rivi ennallaan.
+- 36 changed fi-easy rows in the list read.
+- Vetokoukku rows of s1, s2 hint and criteria of tarkistus-3 read.
+- Round 2 change: s2 d height ratio now a plain 'kertaa niin korkealla' sentence.

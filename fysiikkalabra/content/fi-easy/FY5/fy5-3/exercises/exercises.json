@@ -247,7 +247,7 @@
    "id": "fy5-3-L2-05",
    "level": 2,
    "core": true,
-   "text": "Karusellin kierrosaika halutaan määrittää tarkasti. Oppilas mittaa kellolla viisi kertaa ajan $t_{10}$. Se on aika, joka kuluu kymmeneen peräkkäiseen kierrokseen (esimerkkiaineisto). Karusellin reunalla oleva istuin on etäisyydellä $2{,}1\\,\\text{m}$ akselista.\n\na) Laske kierrosaika $T$ mittausten keskiarvosta. Perustele, miksi mitataan monta kierrosta kerralla.\n\nb) Laske istuimen ratanopeus $v$.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Karusellin kierrosaika halutaan määrittää tarkasti. Opiskelija mittaa kellolla viisi kertaa ajan $t_{10}$. Se on aika, joka kuluu kymmeneen peräkkäiseen kierrokseen (esimerkkiaineisto). Karusellin reunalla oleva istuin on etäisyydellä $2{,}1\\,\\text{m}$ akselista.\n\na) Laske kierrosaika $T$ mittausten keskiarvosta. Perustele, miksi mitataan monta kierrosta kerralla.\n\nb) Laske istuimen ratanopeus $v$.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "data",
     "experiment"
@@ -325,7 +325,7 @@
   {
    "id": "fy5-3-L2-07",
    "level": 2,
-   "text": "Oppilas laskee auton renkaan reunan ratanopeutta. Renkaan halkaisija on $64\\,\\text{cm}$. Rengas pyörii pyörimistaajuudella $8{,}0\\,\\tfrac{1}{\\text{s}}$.\n\nOppilaan ratkaisu: ”Sijoitan kaavaan $v = 2\\pi r f$ arvot $0{,}64\\,\\text{m}$ ja $8{,}0\\,\\tfrac{1}{\\text{s}}$. Silloin $v = 32\\,\\text{m/s}$.”\n\na) Etsi oppilaan virhe ja selitä, miten se vaikuttaa tulokseen.\n\nb) Laske renkaan reunan oikea ratanopeus.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Opiskelija laskee auton renkaan reunan ratanopeutta. Renkaan halkaisija on $64\\,\\text{cm}$. Rengas pyörii pyörimistaajuudella $8{,}0\\,\\tfrac{1}{\\text{s}}$.\n\nOpiskelijan ratkaisu: ”Sijoitan kaavaan $v = 2\\pi r f$ arvot $0{,}64\\,\\text{m}$ ja $8{,}0\\,\\tfrac{1}{\\text{s}}$. Silloin $v = 32\\,\\text{m/s}$.”\n\na) Etsi opiskelijan virhe ja selitä, miten se vaikuttaa tulokseen.\n\nb) Laske renkaan reunan oikea ratanopeus.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "error"
    ],
@@ -333,7 +333,7 @@
    "unit": "m/s",
    "tolerance": 0.02,
    "mistakes": [
-    {"value": 32, "feedback": "Tämä on oppilaan tulos. Tarkista, mikä luku kaavaan laitettiin säteen paikalle."}
+    {"value": 32, "feedback": "Tämä on opiskelijan tulos. Tarkista, mikä luku kaavaan laitettiin säteen paikalle."}
    ]
   },
   {

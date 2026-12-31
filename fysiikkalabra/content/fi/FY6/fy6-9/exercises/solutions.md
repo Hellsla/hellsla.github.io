@@ -97,13 +97,13 @@
 **Kaava:** $$\begin{aligned} W &= UQ \\ W_1 &= 0{,}5\,U_1 Q_1 \\ W_2 &= U_2 Q_2 \\ \dfrac{W_1}{W_2} &= \dfrac{0{,}5\,U_1 Q_1}{U_2 Q_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh}$, ja suhteessa yksiköt supistuvat.
 **Sijoitus:** $\dfrac{W_1}{W_2} = \dfrac{0{,}5 \cdot 12\,\text{V} \cdot 60\,\text{Ah}}{36\,\text{V} \cdot 7{,}8\,\text{Ah}} = \dfrac{360\,\text{Wh}}{280{,}8\,\text{Wh}} \approx 1{,}28$
-**Vastaus:** $1{,}3$ kertaa, kaksi merkitsevää numeroa kuten jännitteissä ja kapasiteeteissa.
+**Vastaus:** $1{,}3$ kertaa niin paljon, kaksi merkitsevää numeroa kuten jännitteissä ja kapasiteeteissa.
 **Järkevyys:** Ampeerituntien suhde on lähes kahdeksan, mutta potkulaudan akun jännite on kolminkertainen ja auton akusta saa käyttää vain puolet: $7{,}7 : 3 : 2 \approx 1{,}3$. Käytettävät energiat ovat siis lähes samaa suuruusluokkaa.
 
 ## fy6-9-L3-02
 **Annettu:** $U_\text{lat} = 13{,}8\,\text{V}$, lähdejännite alussa $E_1 = 12{,}0\,\text{V}$ ja lopussa $E_2 = 12{,}6\,\text{V}$, resistanssit yhteensä $R_\text{kok} = 0{,}30\,\Omega$
 **Kysytty:** latausvirran suhteellinen pieneneminen prosentteina
-**Periaate:** Jännitelain mukaan latausvirtaa ajaa laturin jännitteen ja lähdejännitteen erotus, ja resistanssit pysyvät vakioina. Kun lähdejännite kasvaa, erotus ja virta pienenevät. Pieneneminen verrataan alkuvirtaan.
+**Periaate:** Jännitelain mukaan latausvirtaa ajaa laturin jännitteen ja lähdejännitteen erotus, ja resistanssit pysyvät vakioina. Kun lähdejännite kasvaa, erotus ja virta pienenevät. Pienenemistä verrataan alkuvirtaan.
 **Kaava:** $$\begin{aligned} \sum \Delta V &= 0 \\ U_\text{lat} - R_\text{kok} I - E &= 0 \\ I &= \dfrac{U_\text{lat} - E}{R_\text{kok}} \\ \text{pieneneminen} &= \dfrac{I_1 - I_2}{I_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja resistanssi ohmeina. Lopuksi suhde muunnetaan prosenteiksi.
 **Sijoitus:** $I_1 = \dfrac{13{,}8\,\text{V} - 12{,}0\,\text{V}}{0{,}30\,\Omega} = 6{,}0\,\text{A}$, $I_2 = \dfrac{13{,}8\,\text{V} - 12{,}6\,\text{V}}{0{,}30\,\Omega} = 4{,}0\,\text{A}$ ja $\dfrac{6{,}0\,\text{A} - 4{,}0\,\text{A}}{6{,}0\,\text{A}} = 0{,}333 = 33{,}3\,\%$
@@ -118,7 +118,7 @@
 **Muunnokset:** $t = 1{,}5\,\text{h} = 1{,}5 \cdot 3600\,\text{s} = 5400\,\text{s}$ ja lopuksi $1\,\text{kJ} = 1000\,\text{J}$
 **Sijoitus:** $W = 0{,}15\,\Omega \cdot (2{,}0\,\text{A})^2 \cdot 5400\,\text{s} = 0{,}60\,\text{W} \cdot 5400\,\text{s} = 3240\,\text{J} = 3{,}24\,\text{kJ}$
 **Vastaus:** $3{,}2\,\text{kJ}$, kaksi merkitsevää numeroa kuten virrassa, ajassa ja resistanssissa.
-**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni, mutta riittää lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun kulkee latauksessa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on alle kymmenesosa siitä.
+**Järkevyys:** Teho $0{,}60\,\text{W}$ on pieni, mutta riittää lämmittämään puhelinta tuntuvasti puolentoista tunnin aikana. Akkuun siirtyy latauksessa energiaa noin $4\,\text{V} \cdot 3{,}0\,\text{Ah} = 12\,\text{Wh} \approx 43\,\text{kJ}$, joten häviö on alle kymmenesosa siitä.
 
 ## fy6-9-L1-06
 **Kysytty:** miksi akkujen energioita ei voi vertailla pelkkien ampeerituntien perusteella
@@ -164,7 +164,7 @@ Vain lausekkeen $UQ$ yksikkö on energian yksikkö, ja se on myös akun energian
 ## fy6-9-L2-05
 **Annettu:** purkausvirta $I = 0{,}50\,\text{A}$, mittausväli $\Delta t = 1{,}0\,\text{h}$, napajännitteet taulukosta $4{,}15\,\text{V}$, $3{,}92\,\text{V}$, $3{,}80\,\text{V}$, $3{,}71\,\text{V}$, $3{,}58\,\text{V}$ ja $3{,}12\,\text{V}$
 **Kysytty:** kennon antama energia $W$ wattitunteina
-**Periaate:** Teho on jännite kertaa virta, ja vakiovirralla jännite muuttuu ajan mukana. Jännite oletetaan tasaisesti muuttuvaksi mittausten välillä, joten jokaisen välin keskijännite on välin päiden jännitteiden keskiarvo. Energia on virta kertaa aika kertaa keskijännite, summattuna kaikkien välien yli.
+**Periaate:** Teho on jännite kertaa virta, ja vakiovirralla jännite muuttuu ajan mukana. Jännite oletetaan tasaisesti muuttuvaksi mittausten välillä, joten jokaisen välin keskijännite on välin päiden jännitteiden keskiarvo. Välin energia on virta kertaa aika kertaa keskijännite, ja koko energia on kaikkien välien energioiden summa.
 **Kaava:** $$\begin{aligned} P_k &= U_{k,\text{ka}} I \\ W_k &= P_k \Delta t \\ W &= W_1 + \dots + W_5 \\ W &= I\,\Delta t\,(U_{1,\text{ka}} + \dots \\ &+ U_{5,\text{ka}}) \end{aligned}$$
 **Muunnokset:** Ei tarvita: ampeeri kertaa tunti kertaa voltti on wattitunti.
 **Sijoitus:** Välien keskijännitteet ovat $4{,}035\,\text{V}$, $3{,}86\,\text{V}$, $3{,}755\,\text{V}$, $3{,}645\,\text{V}$ ja $3{,}35\,\text{V}$, ja niiden summa on $18{,}645\,\text{V}$. Siis $W = 0{,}50\,\text{A} \cdot 1{,}0\,\text{h} \cdot 18{,}645\,\text{V} = 9{,}3225\,\text{Wh}$
@@ -174,11 +174,11 @@ Vain lausekkeen $UQ$ yksikkö on energian yksikkö, ja se on myös akun energian
 ## fy6-9-L2-06
 **Annettu:** latausvirta $I = 2{,}0\,\text{A}$, aika $t = 1{,}5\,\text{h}$, laturin jännite $U_\text{lat} = 4{,}2\,\text{V}$, akun lähdejännite $E = 3{,}7\,\text{V}$
 **Kysytty:** resistanssien sisäenergiaksi muuttuva energia $W_\text{häviö}$ wattitunteina
-**Periaate:** a) Oppilaan laskema $12{,}6\,\text{Wh}$ on laturin antama energia $U_\text{lat} I t$, ja se on oikein. Virhe on oletus, että kaikki varastoituu akkuun: akkuun muuttuu kemialliseksi energiaksi vain lähdejännitteen osuus $E I t$. Loput, jännite-erotuksen $U_\text{lat} - E$ osuus, kuluu virran ajamiseen resistanssien läpi ja muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön. b) Häviö on laturin antaman ja akkuun varastoituneen energian erotus.
+**Periaate:** a) Opiskelijan laskema $12{,}6\,\text{Wh}$ on laturin antama energia $U_\text{lat} I t$, ja se on oikein. Virhe on oletus, että kaikki varastoituu akkuun: akussa kemialliseksi energiaksi muuttuu vain lähdejännitettä vastaava osa $E I t$. Loput, jännite-erotuksen $U_\text{lat} - E$ osuus, kuluu virran ajamiseen resistanssien läpi ja muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön. b) Häviö on laturin antaman ja akkuun varastoituneen energian erotus.
 **Kaava:** $$\begin{aligned} W_\text{häviö} &= W_\text{lat} - W_\text{akku} \\ W_\text{lat} &= U_\text{lat} I t \\ W_\text{akku} &= E I t \\ W_\text{häviö} &= (U_\text{lat} - E)\,I t \end{aligned}$$
-**Muunnokset:** Ei tarvita: tunnit ja ampeerit voltteihin kerrottuna antavat suoraan wattitunteja.
+**Muunnokset:** Ei tarvita: volttien, ampeerien ja tuntien tulo antaa suoraan wattitunteja.
 **Sijoitus:** $$\begin{aligned} W_\text{häviö} &= (4{,}2\,\text{V} - 3{,}7\,\text{V}) \cdot 2{,}0\,\text{A} \\ &\cdot 1{,}5\,\text{h} \\ &= 0{,}5\,\text{V} \cdot 3{,}0\,\text{Ah} \\ &= 1{,}5\,\text{Wh} \end{aligned}$$
-**Vastaus:** $1{,}5\,\text{Wh}$, kaksi merkitsevää numeroa kuten virrassa $2{,}0\,\text{A}$ ja ajassa $1{,}5\,\text{h}$; tulos on kymmenesosawattitunnin tarkkuudella kuten energioiden erotus $12{,}6\,\text{Wh} - 11{,}1\,\text{Wh}$. Vastaus a): oppilaan päättelyssä on väärin se, että kaikki laturin antama energia varastoituu akkuun, sillä osa muuttuu resistanssien sisäenergiaksi.
+**Vastaus:** $1{,}5\,\text{Wh}$, kaksi merkitsevää numeroa kuten virrassa $2{,}0\,\text{A}$ ja ajassa $1{,}5\,\text{h}$; tulos on kymmenesosawattitunnin tarkkuudella kuten energioiden erotus $12{,}6\,\text{Wh} - 11{,}1\,\text{Wh}$. Vastaus a): opiskelijan päättelyssä on väärin se, että kaikki laturin antama energia varastoituu akkuun, sillä osa muuttuu resistanssien sisäenergiaksi.
 **Järkevyys:** Akkuun varastoituu $3{,}7\,\text{V} \cdot 2{,}0\,\text{A} \cdot 1{,}5\,\text{h} = 11{,}1\,\text{Wh}$, ja summa $11{,}1\,\text{Wh} + 1{,}5\,\text{Wh}$ on laturin antama $12{,}6\,\text{Wh}$. Resistanssit ovat yhteensä $0{,}5\,\text{V} : 2{,}0\,\text{A} = 0{,}25\,\Omega$, ja niissä muuttuu energiaa $$\begin{aligned} &0{,}25\,\Omega \cdot (2{,}0\,\text{A})^2 \cdot 1{,}5\,\text{h} \\ &= 1{,}5\,\text{Wh} \end{aligned}$$, sama tulos.
 
 ## fy6-9-L2-07
@@ -218,7 +218,7 @@ Ensimmäinen syy on akun sisäinen resistanssi.
 
 Latausvirta $I$ kulkee akun sisäisen resistanssin $R_\text{s}$ läpi, ja siinä energiaa muuttuu sisäenergiaksi teholla $R_\text{s} I^2$.
 
-Akkuun varastoituu kemiallisena energiana vain lähdejännitteen osuus $EI$, joten akkuun menevästä tehosta vain osa varastoituu.
+Akkuun varastoituu kemiallisena energiana vain lähdejännitettä vastaava osa $EI$, joten akkuun menevästä tehosta vain osa varastoituu.
 
 Samalla teholla varastoituminen vie pidemmän ajan.
 
@@ -248,7 +248,7 @@ Sisäisessä resistanssissa energiaa muuttuu sisäenergiaksi teholla $R_\text{s}
 Sopiva laturi rajoittaa jännitteen ja virran akulle mitoitettuihin arvoihin ja lopettaa latauksen, kun akku on täynnä.
 
 Sopimaton laturi voi ladata liian suurella virralla tai jatkaa täyden akun lataamista, jolloin akku kuumenee ja voi vaurioitua.
-Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattomalla alustalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmantena esimerkkinä: kylmää akkua ei tyypillisesti ladata.
+Toinen tyypillinen ohje on, että akku ladataan palamattomalla alustalla ja niin, että joku on paikalla. Fysiikan perusteella täydessä akussa on kohdan a) mukaan noin $1{,}8\,\text{MJ}$ energiaa. Jos kenno on vaurioitunut ja sen sisälle syntyy oikosulku, virta kulkee hyvin pienen resistanssin läpi ja varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Paikalla oleva ihminen huomaa kuumenemisen ajoissa ja voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty kuumenevasta akusta. Kolmas tyypillinen ohje on, että kylmää akkua ei ladata.
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä: latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 
@@ -263,7 +263,7 @@ Toinen tyypillinen ohje on, että akkua ladataan paikalla ollessa ja palamattoma
 
 Selitys: suurella virralla jännitehäviö $R_\text{s} I$ on suurempi, joten napajännite laskee rajaan $3{,}00\,\text{V}$ aiemmin ja osa kapasiteetista jää käyttämättä, $2{,}4\,\text{Ah}$ eikä $2{,}6\,\text{Ah}$.
 
-Sisäisessä resistanssissa muuttuu sisäenergiaksi teho $R_\text{s} I^2$, ja nelinkertaisella virralla se on $16$-kertainen.
+Sisäisessä resistanssissa energiaa muuttuu sisäenergiaksi teholla $R_\text{s} I^2$, ja nelinkertaisella virralla teho on $16$-kertainen.
 
 Pikalatauksessa virta on suuri, joten pieni $R_\text{s}$ pitää häviöt ja akun lämpenemisen pieninä.
 **Järkevyys:** Lähdejännite on molemmilla virroilla sama: $$\begin{aligned} &3{,}70\,\text{V} + 0{,}10\,\Omega \cdot 0{,}50\,\text{A} \\ &= 3{,}75\,\text{V} \end{aligned}$$ ja $$\begin{aligned} &3{,}55\,\text{V} + 0{,}10\,\Omega \cdot 2{,}0\,\text{A} \\ &= 3{,}75\,\text{V} \end{aligned}$$, kuten oletus vaatii. Pienellä virralla hyötysuhde on $$9{,}62\,\text{Wh} : 11{,}0\,\text{Wh} \approx 87{,}5\,\%$$, mikä on suurempi kuin suurella virralla ja pysyy alle $100\,\%$.

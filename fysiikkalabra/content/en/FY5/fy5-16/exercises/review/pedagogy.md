@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 70fd6f03b6c0a55f
+CONTENT-HASH: 6948904dedceae7b
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: L3-01 tolerance 5 % accepts 130 % (the answer's own two-figure estimate, about 1.3) and still rejects the 100 % averaging mistake.
-- Task stem, mistake feedback and solution of L3-01 read; no captures opened.
+- Batch delta review: English answer b of fy5-16-L3-05: the new reason (levels given in whole decibels) is clear, replaces the unclear "as in the duration", and fits the solution (112 dB, 8 dB attenuation, result 1.59 h rounded to 1.6 h). Matches the Finnish.

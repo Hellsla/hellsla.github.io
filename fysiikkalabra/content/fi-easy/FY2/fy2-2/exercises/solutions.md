@@ -127,7 +127,7 @@ $$. Salaman energia on suuri, mutta se vapautuu hetkessä. Samaan energiaan tarv
 &400\,000\,000 : 40 \\
 &= 10\,000\,000
 \end{aligned}
-$$ litraa. Kymmenisen miljoonaa litraa on siis oikea suuruusluokka. Litrat jäävät tulokseen, koska megajoulet supistuvat. Ero uraaniin on valtava. Se sopii siihen, että samasta ainemäärästä vapautuu ydinenergiaa paljon enemmän kuin palamisessa.
+$$ litraa. Kymmenisen miljoonaa litraa on siis oikea suuruusluokka. Litrat jäävät tulokseen, koska megajoulet supistuvat. Ero uraaniin on valtava. Se sopii siihen, että ydinreaktioissa vapautuu kilogrammaa kohti paljon enemmän energiaa kuin palamisessa.
 
 ## fy2-2-L1-06
 **Kysytty:** mikä neljästä eri yksiköissä ilmoitetusta energiasta on suurin.
@@ -185,17 +185,17 @@ $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 **Järkevyys:** Aamupala on noin kuudesosa päivän ruoan $10\,\text{MJ}$:sta. Se on tavallinen osuus. Tee arvio: $1600 : 200 = 8$. Noin seitsemän kilometriä on siis oikea suuruusluokka.
 
 ## fy2-2-L2-06
-**Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; oppilaan tulos $1650{,}85\,\text{kJ}$
-**Kysytty:** oppilaan virhe ja oikea energia $E$ megajouleina
-**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin. Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen. Oppilas laski lukuarvot yhteen ja kirjoitti summaan vain yhden yksikön.
+**Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; opiskelijan tulos $1650{,}85\,\text{kJ}$
+**Kysytty:** opiskelijan virhe ja oikea energia $E$ megajouleina
+**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin. Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä. Siksi niiden lukuarvoja ei voi laskea suoraan yhteen. Opiskelija laski lukuarvot yhteen ja kirjoitti summaan vain yhden yksikön.
 **Kaava:** $$\begin{aligned} E &= E_\text{aamu} + E_\text{lounas} \\
 &+ E_\text{väli}
 \end{aligned}
 $$
 **Muunnokset:** Muunnetaan kilojoulet megajouleiksi: $1200\,\text{kJ} = 1200 : 1000\,\text{MJ} = 1{,}2\,\text{MJ}$ ja $450\,\text{kJ} = 0{,}45\,\text{MJ}$.
 **Sijoitus:** $E = 0{,}85\,\text{MJ} + 1{,}2\,\text{MJ} + 0{,}45\,\text{MJ} = 2{,}5\,\text{MJ}$
-**Vastaus:** Oikea energia on $2{,}5\,\text{MJ}$. Oppilaan $1650{,}85\,\text{kJ}$ on vain $1{,}65\,\text{MJ}$. Se on liian pieni. Oppilaan laskussa aamupalan $0{,}85\,\text{MJ}$ on muuttunut luvuksi $0{,}85\,\text{kJ}$. Se on tuhannesosa todellisesta arvosta ($850\,\text{kJ}$).
-**Järkevyys:** Oikea summa on suurempi kuin kumpikaan kahdesta suurimmasta osasta. Kilojouleina se on $2500\,\text{kJ}$, joka on enemmän kuin oppilaan tulos. Tulos on noin neljäsosa päivän tarpeesta $10\,\text{MJ}$. Se sopii kolmelle kevyelle aterialle.
+**Vastaus:** Oikea energia on $2{,}5\,\text{MJ}$. Opiskelijan $1650{,}85\,\text{kJ}$ on vain $1{,}65\,\text{MJ}$. Se on liian pieni. Opiskelijan laskussa aamupalan $0{,}85\,\text{MJ}$ on muuttunut luvuksi $0{,}85\,\text{kJ}$. Se on tuhannesosa todellisesta arvosta ($850\,\text{kJ}$).
+**Järkevyys:** Oikea summa on suurempi kuin kumpikaan kahdesta suurimmasta osasta. Kilojouleina se on $2500\,\text{kJ}$, joka on enemmän kuin opiskelijan tulos. Tulos on noin neljäsosa päivän tarpeesta $10\,\text{MJ}$. Se sopii kolmelle kevyelle aterialle.
 
 ## fy2-2-L2-07
 **Annettu:** taulukon mittauspisteet $(s;\ E)$: $(1{,}0\,\text{km};\ 262\,\text{kJ})$, $(2{,}0\,\text{km};\ 498\,\text{kJ})$, $(3{,}0\,\text{km};\ 771\,\text{kJ})$, $(4{,}0\,\text{km};\ 1003\,\text{kJ})$ ja $(5{,}0\,\text{km};\ 1262\,\text{kJ})$; suklaalevyn energia $E_\text{suklaa} = 1{,}5\,\text{MJ}$
@@ -267,7 +267,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 
 ## fy2-2-L1-12
 **Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
-**Periaate:** Kaloreissa ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
+**Periaate:** Kaloreina ilmoitettu energia muutetaan jouleiksi kertomalla kalorien lukumäärä yhden kalorin energialla, $E = N \cdot 1\,\text{cal}$. Suuruusluokan arvioimiseen ei tarvita tarkkaa kulutusta: riittää, että kertoimet ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
 **Oletukset.** Vuorokauden energia $2000\,\text{kcal}$ (annettu; järkevä väli $1800\ldots2500\,\text{kcal}$). $1\,\text{cal} = 4{,}1868\,\text{J}$ ja $1\,\text{kcal} = 1000\,\text{cal}$ (annettu).

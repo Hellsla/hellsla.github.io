@@ -100,7 +100,7 @@ $$.
 **Periaate:** Energia säilyy, joten häviön puolittaminen vapauttaa puolet siitä hyötyenergiaksi. Kasvu on siis puolet puolitettavan häviön energiasta. Kannattavin on se häviö, jonka energia on suurin. Se ei välttämättä ole siinä pumpussa, jonka hyötysuhde on huonompi. Uusi hyötysuhde saadaan uudesta hyötyenergiasta.
 **Kaava:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ ja $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$
 **Muunnokset:** Ei tarvita: kaikki energiat ovat kilojouleina. Prosentit saadaan kertomalla suhdeluku luvulla $100\,\%$.
-**Sijoitus:** Pumpun A häviöt puolitettuna antavat kasvut $300 : 2 = 150\,\text{kJ}$, $80 : 2 = 40\,\text{kJ}$ ja $20 : 2 = 10\,\text{kJ}$; pumpun B kasvut ovat $40 : 2 = 20\,\text{kJ}$ ja $200 : 2 = 100\,\text{kJ}$. Suurin kasvu on pumpun A kitkan puolittamisesta, $\Delta E_\text{a} = 150\,\text{kJ}$. Uusi hyötysuhde on $\eta'_\text{A} = \dfrac{400\,\text{kJ} + 150\,\text{kJ}}{800\,\text{kJ}} = 0{,}6875 = 69\,\%$. Insinöörin ehdotus eli pumpun B käämien puolittaminen antaa $\eta'_\text{B} = \dfrac{160\,\text{kJ} + 100\,\text{kJ}}{400\,\text{kJ}} = 0{,}65 = 65\,\%$.
+**Sijoitus:** Kun pumpun A häviöt puolitetaan yksi kerrallaan, hyötyenergia kasvaa $300 : 2 = 150\,\text{kJ}$, $80 : 2 = 40\,\text{kJ}$ tai $20 : 2 = 10\,\text{kJ}$. Pumpussa B kasvu on $40 : 2 = 20\,\text{kJ}$ tai $200 : 2 = 100\,\text{kJ}$. Suurin kasvu saadaan puolittamalla pumpun A kitka: $\Delta E_\text{a} = 150\,\text{kJ}$. Uusi hyötysuhde on $\eta'_\text{A} = \dfrac{400\,\text{kJ} + 150\,\text{kJ}}{800\,\text{kJ}} = 0{,}6875 = 69\,\%$. Insinöörin ehdotus eli pumpun B käämien puolittaminen antaa $\eta'_\text{B} = \dfrac{160\,\text{kJ} + 100\,\text{kJ}}{400\,\text{kJ}} = 0{,}65 = 65\,\%$.
 **Vastaus:** Kannattaa puolittaa pumpun A laakerien kitka. Hyötyenergia kasvaa silloin $1{,}5 \cdot 10^{2}\,\text{kJ}$ eli $150\,\text{kJ}$, taulukon arvojen tarkkuudella, ja pumpun A hyötysuhde nousee arvosta $50\,\%$ arvoon $69\,\%$. Insinöörin ehdotus lisäisi hyötyenergiaa vain $100\,\text{kJ}$. Pumpun B hyötysuhde on kyllä huonompi. Hyötysuhde kertoo kuitenkin vain hyötyenergian osuuden. Se ei kerro, kuinka monta joulea häviö on. Pumpun B hyötysuhde nousee enemmän prosenttiyksikköinä ($25$ yksikköä vastaan $19$), mutta pumppu A saa suuremman otetun energian vuoksi enemmän hyötyenergiaa, $150\,\text{kJ}$ vastaan $100\,\text{kJ}$; kummankin pumpun arvot koskevat samaa käyntiaikaa, joten kilojoulet ovat vertailukelpoisia.
 **Järkevyys:** Pumpun A uusi energiajakauma on hyöty $550\,\text{kJ}$ ja häviöt $150 + 80 + 20 = 250\,\text{kJ}$, yhteensä $800\,\text{kJ}$ kuten otettu energia. Kasvu $150\,\text{kJ}$ on pienempi kuin pumpun A kaikki häviöt $400\,\text{kJ}$, kuten pitää. Tulos pätee vain oletuksella, että säästynyt energia muuttuu hyödyksi.
 
@@ -170,7 +170,7 @@ $$ eli $10\,\%$ otetusta tehosta.
 **Kaava:** Hyötysuhteen määritelmä $\eta = \dfrac{P_\text{a}}{P_\text{o}}$, joka lasketaan jokaiselle lampulle erikseen; ratkaistavaa ei tarvitse sieventää
 **Muunnokset:** Ei tarvita. Kaikki tehot ovat watteina, joten yksiköt supistuvat. Hyötysuhteet lasketaan suhdelukuina. Prosenteiksi muutetaan sijoittamalla $1 = 100\,\%$.
 **Sijoitus:** Hehkulamppu $\eta = \dfrac{3{,}0\,\text{W}}{60\,\text{W}} = 0{,}050 = 5{,}0\,\%$, halogeenilamppu $\eta = \dfrac{2{,}8\,\text{W}}{40\,\text{W}} = 0{,}070 = 7{,}0\,\%$, loistelamppu $\eta = \dfrac{3{,}6\,\text{W}}{18\,\text{W}} = 0{,}20 = 20\,\%$ ja ledilamppu $\eta = \dfrac{2{,}7\,\text{W}}{9{,}0\,\text{W}} = 0{,}30 = 30\,\%$. Ledin ja halogeenilampun suhde on $\dfrac{0{,}30}{0{,}070} = 4{,}3$.
-**Vastaus:** Ledilampun hyötysuhde on noin $4{,}3$ kertaa halogeenilampun hyötysuhde. Tulos on annettu kahdella merkitsevällä numerolla kuten taulukon arvot.
+**Vastaus:** Ledilampun hyötysuhde on noin $4{,}3$-kertainen halogeenilampun hyötysuhteeseen verrattuna. Tulos on annettu kahdella merkitsevällä numerolla kuten taulukon arvot.
 **Järkevyys:** Hyötysuhteet kasvavat tässä järjestyksessä: hehkulamppu, halogeeni, loistelamppu, ledi. Kaikki ovat alle $100\,\%$.
 
 Ledi tarvitsee valotehoon $2{,}7\,\text{W}$ vain $9{,}0\,\text{W}$. Halogeenilamppu tarvitsisi saman valotehon antamiseen $2{,}7\,\text{W} : 0{,}070 = 39\,\text{W}$, ja $39 : 9{,}0 = 4{,}3$.
@@ -223,22 +223,22 @@ Ero otetussa energiassa johtuu hyötysuhteesta. Sähköauto hyödyntää $90\,\%
 **Järkevyys:** Hyötysuhteiden suhde $0{,}90 : 0{,}25 = 3{,}6$ ja hyötyenergioiden suhde $15{,}3 : 13{,}3 = 1{,}15$ antavat $3{,}6 : 1{,}15 = 3{,}1$, kuten pitääkin. Tarkastelu koskee vain autojen omaa energiankäyttöä. Sähkön ja bensiinin tuotannon häviöt eivät ole mukana. Tulos ei siis yksin ratkaise, kumpi on ympäristön kannalta parempi.
 
 ## fy2-4-L3-05
-**Annettu:** taulukosta ledilampun otettu sähköenergia $E_\text{o}$ ja lämpöenergiaksi muuttunut energia $E_\text{h}$. Viimeisellä rivillä $t = 240\,\text{s}$, $E_\text{o} = 2160\,\text{J}$ ja $E_\text{h} = 1510\,\text{J}$. Oppilaan tulos $\eta = 70\,\%$. Käyttöaika $3{,}0\,\text{h}$ vuorokaudessa, $365$ vuorokautta. Hinta $0{,}20\,\text{€/kWh}$
-**Kysytty:** oppilaan virhe, lampun oikea hyötysuhde $\eta$, vuodessa lämpöenergiaksi muuttuva sähköenergia $E_\text{h,v}$ kilowattitunteina ja sen hinta
+**Annettu:** taulukosta ledilampun ottama sähköenergia $E_\text{o}$ ja lämpöenergiaksi muuttunut energia $E_\text{h}$. Viimeisellä rivillä $t = 240\,\text{s}$, $E_\text{o} = 2160\,\text{J}$ ja $E_\text{h} = 1510\,\text{J}$. Opiskelijan tulos $\eta = 70\,\%$. Käyttöaika $3{,}0\,\text{h}$ vuorokaudessa, $365$ vuorokautta. Hinta $0{,}20\,\text{€/kWh}$
+**Kysytty:** opiskelijan virhe, lampun oikea hyötysuhde $\eta$, vuodessa lämpöenergiaksi muuttuva sähköenergia $E_\text{h,v}$ kilowattitunteina ja sen hinta
 **Periaate:** Hyötysuhde on hyötyenergian osuus otetusta energiasta. Mitattu lämpö on häviöenergiaa eikä hyötyä. Ledilampun hyöty on valo.
 
 Energia säilyy, joten $E_\text{o} = E_\text{a} + E_\text{h}$. Teho on $P = E : t$. Vuoden energia on teho kerrottuna käyttöajalla. Lämmön osuus siitä on häviöiden osuus otetusta energiasta.
 **Kuvaajan lukeminen:** Suhde $E_\text{o} : t$ on joka rivillä sama: $540\,\text{J} : 60\,\text{s} = 9{,}0\,\text{W}$. Otettu teho on siis $9{,}0\,\text{W}$. Häviön osuus on joka rivillä noin $0{,}70$.
 **Kaava:** Energian säilyminen $E_\text{o} = E_\text{a} + E_\text{h}$, josta $E_\text{a} = E_\text{o} - E_\text{h}$; hyötysuhteen määritelmä $\eta = \dfrac{E_\text{a}}{E_\text{o}}$; teho $P = \dfrac{E}{t}$, josta $E_\text{o,v} = P \cdot t_\text{v}$; lämmön osuus on sama kuin joka rivillä, joten $E_\text{h,v} = \dfrac{E_\text{h}}{E_\text{o}} \cdot E_\text{o,v}$
 **Muunnokset:** Vuoden käyttöaika on $t_\text{v} = 3{,}0\,\text{h} \cdot 365 = 1095\,\text{h}$. Teho on $9{,}0\,\text{W} = 0{,}0090\,\text{kW}$.
-**Sijoitus:** Oppilaan virhe: hän jakoi häviöenergian otetulla energialla. Luku $0{,}70$ on siis häviöiden osuus eikä hyötysuhde. Valoenergia on $E_\text{a} = 2160\,\text{J} - 1510\,\text{J} = 650\,\text{J}$, ja $\eta = \dfrac{650\,\text{J}}{2160\,\text{J}} = 0{,}301 = 30\,\%$.
+**Sijoitus:** Opiskelijan virhe: hän jakoi häviöenergian otetulla energialla. Luku $0{,}70$ on siis häviöiden osuus eikä hyötysuhde. Valoenergia on $E_\text{a} = 2160\,\text{J} - 1510\,\text{J} = 650\,\text{J}$, ja $\eta = \dfrac{650\,\text{J}}{2160\,\text{J}} = 0{,}301 = 30\,\%$.
 Vuodessa lamppu ottaa energian $E_\text{o,v} = 0{,}0090\,\text{kW} \cdot 1095\,\text{h} = 9{,}855\,\text{kWh}$. Siitä muuttuu lämpöenergiaksi osuus $\dfrac{1510}{2160} = 0{,}699$, eli $E_\text{h,v} = 0{,}699 \cdot 9{,}855\,\text{kWh} = 6{,}89\,\text{kWh}$. Hinta on $$
 \begin{aligned}
 &6{,}89\,\text{kWh} \cdot 0{,}20\,\text{€/kWh} \\
 &= 1{,}38\,\text{€}
 \end{aligned}
 $$.
-**Vastaus:** Oikea hyötysuhde on $30\,\%$. Oppilaan $70\,\%$ on häviöiden osuus eikä hyötysuhde. Lampun ottamasta sähköstä muuttuu vuodessa lämpöenergiaksi noin $6{,}9\,\text{kWh}$. Sen hinta on noin $1{,}4\,\text{€}$. Oppilaan $70\,\%$ on tähän laskuun oikea luku, koska kysytään lämpöenergiaksi muuttuvaa osaa: $30\,\% + 70\,\% = 100\,\%$.
+**Vastaus:** Oikea hyötysuhde on $30\,\%$. Opiskelijan $70\,\%$ on häviöiden osuus eikä hyötysuhde. Lampun ottamasta sähköstä muuttuu vuodessa lämpöenergiaksi noin $6{,}9\,\text{kWh}$. Sen hinta on noin $1{,}4\,\text{€}$. Opiskelijan $70\,\%$ on tähän laskuun oikea luku, koska kysytään lämpöenergiaksi muuttuvaa osaa: $30\,\% + 70\,\% = 100\,\%$.
 **Järkevyys:** Valoksi menee $$
 \begin{aligned}
 &0{,}30 \cdot 9{,}855\,\text{kWh} \\
@@ -249,10 +249,10 @@ $$. Valo ja lämpö yhteensä ovat $$
 &2{,}96\,\text{kWh} + 6{,}89\,\text{kWh} \\
 &= 9{,}85\,\text{kWh}
 \end{aligned}
-$$, kuten pitääkin. Ledilampun tyypillinen hyötysuhde on noin $30\,\%$. Koko lampun vuosisähkö maksaa vain $1{,}97\,\text{€}$, joten $1{,}4\,\text{€}$ on järkevä.
+$$, kuten pitääkin. Ledilampun tyypillinen hyötysuhde on noin $30\,\%$. Kaikki lampun vuodessa ottama sähkö maksaa vain $1{,}97\,\text{€}$, joten $1{,}4\,\text{€}$ on järkevä tulos.
 
 ## fy2-4-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin.
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin.
 **Periaate:** Hyötysuhde on hyötyenergian osuus otetusta energiasta, $\eta = \dfrac{E_\text{a}}{E_\text{o}}$. Siksi se on enintään $100\,\%$. Laskun voi tarkistaa rivi riviltä. Tarkista ensin yksikkömuunnokset. Tarkista sitten tasaisen tehon energia $E = P \cdot t$ ja energian säilyminen $E_\text{o} = E_\text{a} + E_\text{h}$. Tarkista lopuksi, kumpi energia on jakajana.
 **Mallivastaus:** Rivi 1: $2{,}5\,\text{kW} = 2500\,\text{W}$ ja $4{,}0\,\text{min} = 240\,\text{s}$ ovat oikein.
 Rivi 2: $E_\text{o} = 2500\,\text{W} \cdot 240\,\text{s}$, eli $E_\text{o} = 600\,000\,\text{J} = 600\,\text{kJ}$ on oikein.

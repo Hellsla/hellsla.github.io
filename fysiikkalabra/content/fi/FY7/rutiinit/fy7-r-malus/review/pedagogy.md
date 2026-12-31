@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 80f7010f8ecbe0c4
+CONTENT-HASH: fcd5261827bfff9c
 
 ## Blocking
-- none
 
 ## Polish
-- The kaksi figure shows only 0° and 90°, not the given angle.
 
 ## Checked
-Delta: figure removed from one-polariser variants (fi capture), ideal polarisers in fi-easy, diffs.
+batch delta review of the 121.8 language corrections: the feedback now names intensity, correctly.

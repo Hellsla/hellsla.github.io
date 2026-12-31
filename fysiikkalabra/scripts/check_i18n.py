@@ -69,6 +69,13 @@ def lost(a, b, s2=False):
 ALIKE = {"beta", "gamma", "helium", "helium-4", "neon", "argon", "krypton", "xenon", "radon", "magnesium", "radio", "data"}
 ONE_WORD = re.compile(r"[a-zäöå]{3,}(?:-\d+)?")
 
+def one_word(key, value, parent=None):
+    """A lowercase string of one word, which looks like an id but under a text key is a word to translate (an option,
+    an answer, a label). check_i18n.py and translate_kit.py share this. A reflection's "predictions" are activity ids, and
+    a task's answer {"name": "bat"} is the name of a variable."""
+    return key != "predictions" and not (key == "name" and parent == "answer") and bool(ONE_WORD.fullmatch(value))
+
+
 S2 = False   # set by check_lesson for an S2 language
 
 
@@ -83,7 +90,7 @@ def same_data(a, b, path, errs, key=None, parent=None):
         for i, (x, y) in enumerate(zip(a, b)): same_data(x, y, f"{path}[{i}]", errs, key, parent)
     elif is_text(key, a, parent):
         if lost(a, b, S2): errs.append(f"{path}: formulas differ from Finnish: {formula_diff(a, b)}")
-        if parent in ("names", "values") and not S2 and a == b and ONE_WORD.fullmatch(a) and a not in ALIKE: errs.append(f"{path}: {b!r} is left in Finnish")
+        if not S2 and a == b and key != "glossary" and one_word(key, a, parent) and a not in ALIKE: errs.append(f"{path}: {b!r} is left in Finnish")
     elif a != b: errs.append(f"{path}: {b!r} differs from Finnish {a!r} (only texts are translated)")
 
 

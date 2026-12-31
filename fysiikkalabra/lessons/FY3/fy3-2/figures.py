@@ -38,7 +38,7 @@ def carry_lift():
 
 def joule():
     f = Fig("fy32-joule", 340, "Kaavakuva Joulen kokeesta. Putoava punnus vetää narua, joka kulkee väkipyörän yli ja pyörittää "
-            "vesiastiassa olevaa siipipyörää. Punnuksen paino tekee työn pudotusmatkalla h, ja siipipyörä lämmittää vettä: työ "
+            "vesiastiassa olevaa siipipyörää. Punnuksen paino tekee työn pudotusmatkalla h, ja siipipyörä hämmentää vettä: työ "
             "kasvattaa veden sisäenergiaa.")
     f.defs_add('<linearGradient id="fy32-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d1f0"/>'
                '<stop offset="1" stop-color="#2f74b5"/></linearGradient>')

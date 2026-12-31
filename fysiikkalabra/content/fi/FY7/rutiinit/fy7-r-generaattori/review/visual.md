@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4155715b4805c22f
+CONTENT-HASH: 05b79eb8d4d6d4a8
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] for science: huippu "Järkevyys" lists proportionalities and does not check the value.
+None.
 
 ## Checked
-- caps/fi-, fi-easy-, en-fy7-r-generaattori.png (360 px, solution open, all variants); previous Blocking (71 %) fixed in fi, fi-easy, en.
-- Hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

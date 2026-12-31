@@ -66,7 +66,7 @@ $$, and $\tfrac{(12.38\,\text{V})^2}{1.125\,\Omega} \approx 136\,\text{W}$, the 
 **Conversions:** $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh}$ and $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$
 **Substitution:** $W = 36\,\text{V} \cdot 10.4\,\text{Ah} = 374.4\,\text{Wh} = 374.4 \cdot 3600\,\text{J} = 1.348 \cdot 10^{6}\,\text{J}$
 **Answer:** $W \approx 374\,\text{Wh} \approx 1.35\,\text{MJ}$, three significant figures like the capacity $10.4\,\text{Ah}$.
-**Reasonableness:** A phone battery holds about $15\,\text{Wh}$ and a laptop battery about $50\,\text{Wh}$, so the scooter battery is the size of a few laptop batteries, which suits a vehicle.
+**Reasonableness:** A phone battery holds about $15\,\text{Wh}$ and a laptop battery about $50\,\text{Wh}$, so the scooter battery holds as much energy as seven or eight laptop batteries, which suits a vehicle.
 
 ### b)
 **Given:** capacity $Q = 10.4\,\text{Ah}$, average current $I = 7.5\,\text{A}$, speed $v = 20\,\text{km/h}$
@@ -424,7 +424,7 @@ $$ and $t = \dfrac{6.914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\tex
 **Conversions:** $1.6\,\text{kWh} = 1600\,\text{Wh}$, $1\,\text{d} = 24\,\text{h}$ and $14\,\text{c/kWh} = 0.14\,\text{€/kWh}$
 **Substitution:** $P = \dfrac{1600\,\text{Wh}}{24\,\text{h}} = 66.7\,\text{W}$, in a year $365 \cdot 1.6\,\text{kWh} = 584\,\text{kWh}$ and $K = 0.14\,\tfrac{\text{€}}{\text{kWh}} \cdot 584\,\text{kWh} = 81.8\,\text{€}$
 **Answer:** The average power of the losses is $P \approx 67\,\text{W}$, and the losses cost about $82\,\text{€}$ a year. The precision is two significant figures like the loss $1.6\,\text{kWh}$ and the price $14\,\text{c/kWh}$.
-**Reasonableness:** The loss power is only $2\,\%$ of the power of the resistor, but it continues round the clock, so in a year it adds up to as much energy as a month of hot water. In winter the lost heat warms the house, so it is not entirely wasted.
+**Reasonableness:** The loss power is only $2\,\%$ of the power of the resistor, but it continues round the clock, so in a year the losses use as much energy as heating about $30$ full tanks of water. In winter the lost heat warms the house, so it is not entirely wasted.
 
 ### c)
 **Given:** power $P = 3.0\,\text{kW}$ at the voltage $U = 230\,\text{V}$, new voltage $U' = 220\,\text{V}$, resistance assumed to be the same

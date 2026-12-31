@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fbc8a707c3745eb5
+CONTENT-HASH: 73ac20c07d2d98e2
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Kaksi yksikköineen-korjausta (Osat II ja III, Osa I:n arviointi). Ratkaisun vaiheet ja pisteet (2 p / 1 p / 0 p, 15 p, 20 p) ennallaan ja keskenään ristiriidattomat.
+- Rows 841, 860, 899, 900: net force proportional to the displacement; 4.41 m/s² = 0.45 g; gamma attenuation in rock gives 1 % left at 32-44 cm (1.46 and 2.6 MeV), so 'tens of centimetres at most' holds.
+- All changed Finnish sentences read old against new. Slope 1.578 s²/kg and intercept 0.032 s² of the s10 graph text recomputed; the reworded options, feedback and criteria keep their truth values.
+- Round 6, s4 e: about 110 W on a tightly wound reel can melt the insulation, so a short circuit or fire can follow (no longer 'does'); the cord is what is unwound: right and in line with the criterion.

@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 06df615d12e534d1
+CONTENT-HASH: eb8a938f6046df0e
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Ainoa muutos on sana yksikköineen ominaislämpökapasiteetin esimerkissä. Ympärillä oleva lasku P = UI = 12,0 V · 5,00 A = 60,0 W ja c = Pt/(mΔT) ovat oikein ja ennallaan.
+- Changed physics statements recomputed: 1.05² = 1.10 (deceleration 10 % too large), sine uncertainty ratio 7.5, volume uncertainty about 50 times that of the mass.
+- All changed Finnish sentences read old against new. Reworded measurement and uncertainty sentences in the inquiry, Sovella tasks and solutions: meaning unchanged.
+- Round 2: the hint asks for the braking distance at zero speed (zero), so the line must pass through the origin: right.
+- Round 3, s4 a hint: the quantities on the axes should make the points fall on a line; meaning unchanged.
+- Round 6, teacher.md: 'at least two wrong' of questions 1, 2 and 4 is a usable limit (the old 'more than two' meant all three).

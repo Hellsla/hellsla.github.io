@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 20245fe2884ab499
+CONTENT-HASH: e2798aa0764ce74d
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta: own 390 px capture of the fi-easy build, card fy2-5-L1-08 with answer and solution open.
-- "40,0 kWh" consistent in chain, answer and check; no overflow or KaTeX errors.
+compact delta review: 2 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

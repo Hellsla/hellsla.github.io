@@ -4,7 +4,7 @@
  "variantit": {
   "ultraaani": {
    "tilanne": {
-    "*": "Ultraäänipulssin kaiku palaa luun pinnasta anturiin ${{t}}\\,\\mu\\text{s}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
+    "*": "Ultraäänipulssin kaiku palaa luun pinnasta anturiin ${{t}}\\,\\mu\\text{s}$:n kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
    },
    "kysymys": "Kuinka syvällä luun pinta on?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "luotain": {
    "tilanne": {
-    "*": "Veden pinnalla olevan kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\\,\\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
+    "*": "Veden pinnalla olevan kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\\,\\text{ms}$:n kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
    },
    "kysymys": "Kuinka syvä meri on siinä kohdassa?",
    "ratkaisu": [
@@ -35,7 +35,7 @@
   },
   "lepakko": {
    "tilanne": {
-    "*": "Lepakon huudon kaiku palaa hyönteisestä ${{t}}\\,\\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+    "*": "Lepakon huudon kaiku palaa hyönteisestä ${{t}}\\,\\text{ms}$:n kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
    },
    "kysymys": "Kuinka kaukana hyönteinen on?",
    "ratkaisu": [

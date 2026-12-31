@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 159fa4c1c5a82ff4
+CONTENT-HASH: d072aca9f3e0cdfa
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added request "model values or measured results" matches the model answer (simplified model) and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (tutki-tehtävän ohje ja siirtotehtävä: malli, ratkaisu, kriteerit ja virhearvot 1,75/1,8 (rivit 57, 58)); task, solution and criteria agree. The rest stands on the previous PASS.

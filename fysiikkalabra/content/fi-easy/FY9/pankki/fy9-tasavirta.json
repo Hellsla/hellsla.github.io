@@ -71,7 +71,7 @@
     }
    ],
    "ratkaisu": [
-    "**Annettu:** Kuvassa lamppu ja kiinni oleva kytkin ovat plusnavasta lähtevässä johdossa. Johto palaa takaisin plusnapaan. Miinusnapa päättyy tyhjään.",
+    "**Annettu:** Kuvassa lamppu ja kiinni oleva kytkin ovat plusnavasta lähtevässä johdossa. Johto palaa takaisin plusnapaan. Miinusnapaa ei ole kytketty mihinkään.",
     "**Periaate:** Virta kulkee vain suljetussa silmukassa. Silmukka kulkee pariston plusnavasta komponenttien kautta miinusnapaan.",
     "**Päätelmä:** Silmukka ei kulje miinusnavan kautta. Pariston yli ei ole virtapiiriä. Virhe on irti oleva miinusnapa."
    ]
@@ -271,7 +271,7 @@
    ],
    "figure": "fy6-2/multimeter-task",
    "nimi": "Mittausalueen valinta",
-   "kysymys": "Yleismittarin valitsin on $20\\,\\text{V}$ alueella. Näyttö näyttää jännitteen $1{,}37\\,\\text{V}$. Mitä kannattaa tehdä, jos haluat tarkemman tuloksen?",
+   "kysymys": "Yleismittarin valitsin on $20\\,\\text{V}$:n alueella. Näyttö näyttää jännitteen $1{,}37\\,\\text{V}$. Mitä kannattaa tehdä, jos haluat tarkemman tuloksen?",
    "choices": [
     {
      "text": "Siirtää valitsin alueelle $2\\,\\text{V}$. Lukema mahtuu alueelle, ja näyttö antaa yhden numeron lisää.",
@@ -543,7 +543,7 @@
     },
     {
      "value": 2.0,
-     "feedback": "Vastasit vain tehon $2{,}0\\,\\text{kW}$. Teho kertoo, kuinka nopeasti energiaa kuluu. Energia saadaan, kun teho kerrotaan ajalla."
+     "feedback": "Annoit vastaukseksi vain tehon $2{,}0\\,\\text{kW}$. Teho kertoo, kuinka nopeasti energiaa kuluu. Energia saadaan, kun teho kerrotaan ajalla."
     }
    ],
    "ratkaisu": [
@@ -901,7 +901,7 @@
     },
     {
      "value": 5.5,
-     "feedback": "Vastasit varauksen $5{,}5\\,\\text{Ah}$ etkä kertonut sitä jännitteellä. Energia on varaus kertaa jännite: $W = UQ$."
+     "feedback": "Annoit vastaukseksi varauksen $5{,}5\\,\\text{Ah}$ etkä kertonut sitä jännitteellä. Energia on varaus kertaa jännite: $W = UQ$."
     }
    ],
    "ratkaisu": [

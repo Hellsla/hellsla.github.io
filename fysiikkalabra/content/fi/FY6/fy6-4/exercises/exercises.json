@@ -71,7 +71,7 @@
         },
         {
           "text": "Kaksi rinnan ja kolmas niiden kanssa sarjaan, koska kytkennässä on kumpaakin tapaa.",
-          "feedback": "Rinnakkaisosan resistanssi on $50\\,\\Omega$, ja kolmas vastus sarjassa nostaa kokonaisresistanssin arvoon $150\\,\\Omega$. Sekakytkentä on suurempi kuin kolmen vastuksen rinnankytkentä."
+          "feedback": "Rinnakkaisosan resistanssi on $50\\,\\Omega$, ja kolmas vastus sarjassa nostaa kokonaisresistanssin arvoon $150\\,\\Omega$. Kokonaisresistanssi on siis suurempi kuin kolmen vastuksen rinnankytkennässä."
         },
         {
           "text": "Kaksi sarjaan ja kolmas niiden kanssa rinnan, koska rinnalle lisätty vastus pienentää tulosta.",
@@ -83,7 +83,7 @@
       "id": "fy6-4-L1-07",
       "level": 1,
       "core": true,
-      "text": "Ihanteelliseen paristoon on kytketty kaksi samanlaista lamppua rinnan. Paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle tapahtuu?",
+      "text": "Ideaaliseen paristoon on kytketty kaksi samanlaista lamppua rinnan. Paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle tapahtuu?",
       "kind": [
         "concept"
       ],
@@ -106,7 +106,7 @@
         },
         {
           "text": "Resistanssi pienenee ja virta pienenee, koska paristo joutuu syöttämään useampaa lamppua.",
-          "feedback": "Resistanssi todella pienenee, mutta Ohmin lain $I = U : R$ mukaan virta kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ihanteellisen pariston jännite ei laske kuormituksen kasvaessa."
+          "feedback": "Resistanssi todella pienenee, mutta Ohmin lain $I = U : R$ mukaan virta kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ideaalisen pariston jännite ei laske kuormituksen kasvaessa."
         }
       ]
     },
@@ -146,7 +146,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 60, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"},
+        {"value": 60, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Kuinka suuri osa jännitteestä on lampun yli?"},
         {"value": 25, "feedback": "Tämä on toisen komponentin resistanssi. Kysyttiin sarjaan lisättävää vastusta. Mikä jännite on sen yli?"}
       ]
     },
@@ -180,7 +180,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas tutkii kokeellisesti, noudattavatko vastusten kytkennät kaavoja. Hän mittaa yleismittarilla kolmen vastuksen resistanssit erikseen sekä niiden sarjaankytkennän ja rinnankytkennän kokonaisresistanssit. Taulukon lukemat ovat esimerkkiaineistoa. Yleismittarin ilmoitettu virheraja on $\\pm 1{,}5\\,\\%$ lukemasta.\n\na) Laske yksittäisistä mittaustuloksista sarjaankytkennän kokonaisresistanssi ja päättele, onko ero mitattuun arvoon virherajan sisällä.\n\nb) Laske samoista yksittäisistä tuloksista rinnankytkennän kokonaisresistanssi ja päättele samoin.\n\nVastauslaatikkoon tulee b-kohdassa laskettu rinnankytkennän kokonaisresistanssi.",
+      "text": "Opiskelija tutkii kokeellisesti, noudattavatko vastusten kytkennät kaavoja. Hän mittaa yleismittarilla kolmen vastuksen resistanssit erikseen sekä niiden sarjaankytkennän ja rinnankytkennän kokonaisresistanssit. Taulukon lukemat ovat esimerkkiaineistoa. Yleismittarin ilmoitettu virheraja on $\\pm 1{,}5\\,\\%$ lukemasta.\n\na) Laske yksittäisistä mittaustuloksista sarjaankytkennän kokonaisresistanssi ja päättele, onko ero mitattuun arvoon virherajan sisällä.\n\nb) Laske samoista yksittäisistä tuloksista rinnankytkennän kokonaisresistanssi ja päättele samoin.\n\nVastauslaatikkoon tulee b-kohdassa laskettu rinnankytkennän kokonaisresistanssi.",
       "answer": 102.1,
       "unit": "Ω",
       "tolerance": 0.02,
@@ -222,7 +222,7 @@
         "data",
         "error"
       ],
-      "text": "Piirissä on $9{,}0\\,\\text{V}$:n paristo, jonka kanssa on sarjassa vastus $R_1 = 100\\,\\Omega$ sekä kaksi rinnan kytkettyä $200\\,\\Omega$:n vastusta $R_2$ ja $R_3$. Oppilas mittaa paristosta lähtevän virran $I$, vastuksen $R_1$ jännitteen $U_1$ ja rinnakkaisosan jännitteen $U_{23}$. Taulukon lukemat ovat esimerkkiaineistoa. Mittarit toimivat oikein, mutta piirin kytkennässä on virhe.\n\na) Laske rinnakkaisosan resistanssi mittarilukemista. Mikä sen pitäisi olla, jos kytkentä on oikein?\n\nb) Päättele, mikä kytkentävirhe selittää lukemat.\n\nVastauslaatikkoon tulee a-kohdassa mittarilukemista laskettu rinnakkaisosan resistanssi.",
+      "text": "Piirissä on $9{,}0\\,\\text{V}$:n paristo, jonka kanssa on sarjassa vastus $R_1 = 100\\,\\Omega$ sekä kaksi rinnan kytkettyä $200\\,\\Omega$:n vastusta $R_2$ ja $R_3$. Opiskelija mittaa paristosta lähtevän virran $I$, vastuksen $R_1$ jännitteen $U_1$ ja rinnakkaisosan jännitteen $U_{23}$. Taulukon lukemat ovat esimerkkiaineistoa. Mittarit toimivat oikein, mutta piirin kytkennässä on virhe.\n\na) Laske rinnakkaisosan resistanssi mittarilukemista. Mikä sen pitäisi olla, jos kytkentä on oikein?\n\nb) Päättele, mikä kytkentävirhe selittää lukemat.\n\nVastauslaatikkoon tulee a-kohdassa mittarilukemista laskettu rinnakkaisosan resistanssi.",
       "answer": 198,
       "unit": "Ω",
       "tolerance": 0.03,
@@ -255,7 +255,7 @@
         "data",
         "experiment"
       ],
-      "text": "Oppilas määrittää tuntemattoman vastuksen $R_x$ resistanssin kytkemällä sen rinnan $60\\,\\Omega$:n vastuksen kanssa säädettävään jännitelähteeseen. Hän mittaa lähteen jännitteen $U$ ja lähteestä lähtevän virran $I$. Taulukon lukemat ovat esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta suhde $U : I$ ja niiden keskiarvo. Se on rinnankytkennän kokonaisresistanssi.\n\nb) Laske kokonaisresistanssin avulla tuntemattoman vastuksen resistanssi $R_x$.\n\nVastauslaatikkoon tulee b-kohdan resistanssi $R_x$.",
+      "text": "Opiskelija määrittää tuntemattoman vastuksen $R_x$ resistanssin kytkemällä sen rinnan $60\\,\\Omega$:n vastuksen kanssa säädettävään jännitelähteeseen. Hän mittaa lähteen jännitteen $U$ ja lähteestä lähtevän virran $I$. Taulukon lukemat ovat esimerkkiaineistoa.\n\na) Laske jokaisesta mittauksesta suhde $U : I$. Laske sitten suhteiden keskiarvo, joka on rinnankytkennän kokonaisresistanssi.\n\nb) Laske kokonaisresistanssin avulla tuntemattoman vastuksen resistanssi $R_x$.\n\nVastauslaatikkoon tulee b-kohdan resistanssi $R_x$.",
       "answer": 40.4,
       "unit": "Ω",
       "tolerance": 0.03,
@@ -322,7 +322,7 @@
     {
       "id": "fy6-4-L2-09",
       "level": 2,
-      "text": "Kuvan kytkennässä paristo on ihanteellinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
+      "text": "Kuvan kytkennässä paristo on ideaalinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
       "figure": "fy6-4/task-parallel",
       "answer": 500,
       "unit": "mA",
@@ -338,7 +338,7 @@
     {
       "id": "fy6-4-L3-01",
       "level": 3,
-      "text": "Kuvan kytkennässä paristo on ihanteellinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri virta kulkee vastuksen $R_3$ läpi? Anna vastaus milliampeereina.",
+      "text": "Kuvan kytkennässä paristo on ideaalinen, ja johtimien resistanssi jätetään huomiotta. Kuinka suuri virta kulkee vastuksen $R_3$ läpi? Anna vastaus milliampeereina.",
       "figure": "fy6-4/task-mixed",
       "answer": 50,
       "unit": "mA",
@@ -379,7 +379,7 @@
         "error",
         "reasoning"
       ],
-      "text": "Piirilevyllä vastus $R_1 = 70\\,\\Omega$ on sarjassa kahden rinnan kytketyn vastuksen $R_2 = 110\\,\\Omega$ ja $R_3 = 110\\,\\Omega$ kanssa. Levyn kokonaisresistanssiksi mitataan yleismittarilla $180\\,\\Omega$, vaikka piirikaavion mukaan sen pitäisi olla toinen. Levyyn kytketään $9{,}0\\,\\text{V}$:n paristo, ja virtamittarit antavat taulukon lukemat (esimerkkiaineisto). Kytkentävirhe voi olla vastuksen irtoaminen johtimesta, mutta mittarit ja vastusten arvot ovat kunnossa.\n\na) Laske kokonaisresistanssi, joka levyllä pitäisi olla, kun kytkentä on oikein.\n\nb) Laske kokonaisresistanssi, jos rinnakkaisosasta puuttuu toinen haara (vastus on irti johtimesta). Päättele taulukon lukemista, kumpi vastuksista $R_2$ ja $R_3$ on irti.\n\nc) Laske, kuinka suuri virta kulkisi vastuksen $R_3$ läpi, kun vika on korjattu ja levy on kytketty samaan paristoon.\n\nVastauslaatikkoon tulee c-kohdan virta.",
+      "text": "Piirilevyllä vastus $R_1 = 70\\,\\Omega$ on sarjassa kahden rinnan kytketyn vastuksen $R_2 = 110\\,\\Omega$ ja $R_3 = 110\\,\\Omega$ kanssa. Levyn kokonaisresistanssiksi mitataan yleismittarilla $180\\,\\Omega$, vaikka kytkentäkaavion mukaan sen pitäisi olla toinen. Levyyn kytketään $9{,}0\\,\\text{V}$:n paristo, ja virtamittarit antavat taulukon lukemat (esimerkkiaineisto). Kytkennässä voi olla virhe: jokin vastus on voinut irrota johtimesta. Mittarit toimivat oikein, ja vastusten arvot pitävät paikkansa.\n\na) Laske kokonaisresistanssi, joka levyllä pitäisi olla, kun kytkentä on oikein.\n\nb) Laske kokonaisresistanssi, jos rinnakkaisosasta puuttuu toinen haara (vastus on irti johtimesta). Päättele taulukon lukemista, kumpi vastuksista $R_2$ ja $R_3$ on irti.\n\nc) Laske, kuinka suuri virta kulkisi vastuksen $R_3$ läpi, kun vika on korjattu ja levy on kytketty samaan paristoon.\n\nVastauslaatikkoon tulee c-kohdan virta.",
       "answer": 36,
       "unit": "mA",
       "tolerance": 0.03,
@@ -412,7 +412,7 @@
         "reasoning",
         "model"
       ],
-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeaman itseisarvo prosentteina.",
+      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$. Ilmoita poikkeama prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeaman itseisarvo prosentteina.",
       "answer": 1.32,
       "unit": "%",
       "tolerance": 0.05

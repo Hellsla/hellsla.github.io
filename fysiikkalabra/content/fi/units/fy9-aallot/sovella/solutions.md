@@ -8,7 +8,7 @@
 **Muunnokset:** $648\,\text{mm} = 648 \cdot 0{,}001\,\text{m} = 0{,}648\,\text{m}$
 **Sijoitus:** $\lambda_1 = 2 \cdot 0{,}648\,\text{m} = 1{,}296\,\text{m}$, $v = 110{,}0\,\tfrac{1}{\text{s}} \cdot 1{,}296\,\text{m} = 142{,}56\,\text{m/s}$ ja $\lambda_\text{ilma} = \dfrac{343\,\text{m/s}}{110{,}0\,\text{Hz}} = 3{,}118\,\text{m}$
 **Vastaus:** Aalto etenee kielessä nopeudella $v \approx 143\,\text{m/s}$. Perustaajuuden aallonpituus on kielessä $1{,}30\,\text{m}$ ja ilmassa $3{,}12\,\text{m}$, kolme merkitsevää numeroa kuten äänen nopeus $343\,\text{m/s}$ ja pituus $648\,\text{mm}$.
-**Järkevyys:** Taajuus on molemmissa sama, joten aallonpituuksien suhde on nopeuksien suhde: $3{,}118 : 1{,}296 \approx 2{,}41 = 343 : 142{,}6$. Kielen aallonpituus on kaksi kielen pituutta, kuten perustaajuudella kuuluu.
+**Järkevyys:** Taajuus on molemmissa sama, joten aallonpituuksien suhde on nopeuksien suhde: $3{,}118 : 1{,}296 \approx 2{,}41 = 343 : 142{,}6$. Aallonpituus kielessä on kaksi kertaa kielen pituus, kuten perustaajuudella kuuluu.
 
 ### b)
 **Annettu:** aallon nopeus kielessä $v = 142{,}56\,\text{m/s}$ (a-kohta), haluttu taajuus $f' = 123{,}5\,\text{Hz}$, koko pituus $L = 648\,\text{mm}$
@@ -36,8 +36,8 @@ Huojunta kertoo vain eron, ei sen suuntaa, joten suunta päätellään kiristäm
 **Kaava:** $f_\text{h} = \dfrac{N}{t}$ ja $f_\text{h} = |f_\text{kieli} - f_\text{vert}|$, joten $f_\text{kieli} = f_\text{vert} - f_\text{h}$
 **Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $f_\text{h} = \dfrac{6}{4{,}0\,\text{s}} = 1{,}5\,\text{Hz}$, joten $f_\text{kieli} = 110{,}0\,\text{Hz} - 1{,}5\,\text{Hz} = 108{,}5\,\text{Hz}$
-**Vastaus:** $f_\text{kieli} = 108{,}5\,\text{Hz}$. Tarkkuus on desimaalin kymmenesosa, koska vertailuääni tunnetaan $0{,}1\,\text{Hz}$:n tarkkuudella ja huojunta $1{,}5\,\text{Hz}$ kahden numeron tarkkuudella.
-**Järkevyys:** Jos kieli olisi ollut $111{,}5\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut. Taajuusero $1{,}5\,\text{Hz}$ on alle noin $10\,\text{Hz}$, joten huojunta todella kuuluu.
+**Vastaus:** $f_\text{kieli} = 108{,}5\,\text{Hz}$. Tulos annetaan hertsin kymmenesosan tarkkuudella, koska vertailuääni tunnetaan $0{,}1\,\text{Hz}$:n tarkkuudella ja huojunta $1{,}5\,\text{Hz}$ kahden numeron tarkkuudella.
+**Järkevyys:** Jos kielen taajuus olisi ollut $111{,}5\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut. Taajuusero $1{,}5\,\text{Hz}$ on alle noin $10\,\text{Hz}$, joten huojunta todella kuuluu.
 
 ### d)
 **Kysytty:** miksi keskikohdasta kevyesti kosketettu kieli soi oktaavia korkeammalta
@@ -71,7 +71,7 @@ $$, koska nopeus on sama.
 **Muunnokset:** $30{,}0\,\text{kHz} = 30{,}0 \cdot 1000\,\text{Hz} = 30\,000\,\text{Hz}$ ja lopuksi $1\,\text{m} = 1000\,\text{mm}$
 **Sijoitus:** $\lambda = \dfrac{340\,\text{m/s}}{30\,000\,\tfrac{1}{\text{s}}} = 0{,}01133\,\text{m} = 11{,}33\,\text{mm}$
 **Vastaus:** $\lambda \approx 11{,}3\,\text{mm}$, kolme merkitsevää numeroa kuten taajuus $30{,}0\,\text{kHz}$.
-**Järkevyys:** Kuuloalueen ylärajan $20\,\text{kHz}$ äänen aallonpituus on $17\,\text{mm}$, joten suurempi taajuus antaa lyhyemmän aallonpituuden, kuten pitää. Senttimetrin luokka on pienten hyönteisten kokoluokkaa.
+**Järkevyys:** Kuuloalueen ylärajan $20\,\text{kHz}$ äänen aallonpituus on $17\,\text{mm}$, joten suurempi taajuus antaa lyhyemmän aallonpituuden, kuten pitää. Aallonpituus on noin senttimetri eli samaa suuruusluokkaa kuin pienten hyönteisten koko.
 
 ### b)
 **Annettu:** kaiun kulkuaika $t = 12{,}0\,\text{ms}$, äänen nopeus $v = 340\,\text{m/s}$, lepakon nopeus $6{,}0\,\text{m/s}$
@@ -80,7 +80,7 @@ $$, koska nopeus on sama.
 **Kaava:** $2d = vt$, joten $d = \dfrac{vt}{2}$; lepakon siirtymä $s = v_\text{L} t$
 **Muunnokset:** $12{,}0\,\text{ms} = 12{,}0 \cdot 0{,}001\,\text{s} = 0{,}0120\,\text{s}$
 **Sijoitus:** $d = \dfrac{340\,\tfrac{\text{m}}{\text{s}} \cdot 0{,}0120\,\text{s}}{2} = 2{,}04\,\text{m}$ ja $s = 6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 0{,}0120\,\text{s} = 0{,}072\,\text{m}$
-**Vastaus:** Hyönteinen on noin $2{,}04\,\text{m}$:n päässä, kolme merkitsevää numeroa kuten kulkuaika $12{,}0\,\text{ms}$. Lepakko liikkuu kaiun aikana noin $7\,\text{cm}$ eli noin $3{,}5\,\%$ etäisyydestä, joten etäisyys tunnetaan oikeastaan vain noin $2{,}0\,\text{m}$:n tarkkuudella.
+**Vastaus:** Hyönteinen on noin $2{,}04\,\text{m}$:n päässä, kolme merkitsevää numeroa kuten kulkuaika $12{,}0\,\text{ms}$. Lepakko liikkuu kaiun aikana noin $7\,\text{cm}$ eli noin $3{,}5\,\%$ etäisyydestä, joten etäisyys kannattaa ilmoittaa vain kahdella merkitsevällä numerolla, noin $2{,}0\,\text{m}$.
 **Järkevyys:** Kahden metrin matka edestakaisin on $4\,\text{m}$, ja ääni kulkee sen noin sadasosasekunnissa, kuten mitattiin. Lepakon nopeus on alle $2\,\%$ äänen nopeudesta, joten sen liikkeen vaikutus on pieni.
 
 ### c)
@@ -271,7 +271,7 @@ Ultraäänen aallonpituus $11\,\text{mm}$ on hyttysen kokoluokkaa, joten hyttyne
 **Kaava:** $k = \dfrac{\Delta (T^2)}{\Delta l}$ ja $k = \dfrac{4\pi^2}{g}$, joten $g = \dfrac{4\pi^2}{k}$
 **Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita; $\tfrac{\text{m}}{\text{s}^2}$ saadaan, kun jaetaan yksiköllä $\tfrac{\text{s}^2}{\text{m}}$.
 **Sijoitus:** $k = \dfrac{3{,}69\,\text{s}^2 - 0{,}46\,\text{s}^2}{0{,}90\,\text{m} - 0{,}10\,\text{m}} = \dfrac{3{,}23\,\text{s}^2}{0{,}80\,\text{m}} = 4{,}0375\,\text{s}^2\text{/m}$, joten $g = \dfrac{4\pi^2}{4{,}0375\,\text{s}^2\text{/m}} = 9{,}778\,\text{m/s}^2$
-**Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kuvaajalta luetut arvot ovat noin sadasosan tarkkuudella ja käsiajanotto rajoittaa tarkkuutta.
+**Vastaus:** $g \approx 9{,}8\,\text{m/s}^2$, kaksi merkitsevää numeroa, koska kuvaajasta luetut arvot tunnetaan noin sadasosan tarkkuudella ja käsiajanotto rajoittaa tarkkuutta.
 **Järkevyys:** Ero arvoon $9{,}81\,\text{m/s}^2$ on noin $0{,}3\,\%$. Kymmenen heilahduksen käsiajanoton epävarmuus noin $0{,}1$–$0{,}2\,\text{s}$ on $1$–$2\,\%$ ajasta $t_{10}$ ja $2$–$4\,\%$ arvosta $T^2$, joten ero on mittaustarkkuuden rajoissa. Pienillä heilahduksilla $5^\circ$ jaksonaika poikkeaa mallista alle $0{,}1\,\%$.
 
 ### d)
@@ -287,7 +287,7 @@ Ultraäänen aallonpituus $11\,\text{mm}$ on hyttysen kokoluokkaa, joten hyttyne
 
 ### Yleisiä virheitä
 - a-kohdassa pisteet yhdistetään murtoviivaksi tai jaksonajaksi otetaan kymmenen heilahduksen aika.
-- b-kohdassa piirretään $T$ neliöjuuren funktiona tai $T^2$ ilman perustelua, tai suora pakotetaan origon kautta, jolloin $g$ saadaan noin $9{,}6\,\text{m/s}^2$.
+- b-kohdassa piirretään $T$ pituuden neliöjuuren funktiona tai $T^2$ ilman perustelua, tai suora pakotetaan origon kautta, jolloin $g$ saadaan noin $9{,}6\,\text{m/s}^2$.
 - c-kohdassa kulmakerroin lasketaan kahdesta mittauspisteestä tai tulkitaan suoraan putoamiskiihtyvyydeksi ilman kaavaa $k = \tfrac{4\pi^2}{g}$.
 - d-kohdassa vakiotermi selitetään satunnaisvirheellä; se siirtää kaikkia pisteitä samaan suuntaan.
 
@@ -367,11 +367,11 @@ Oikea johtopäätös on, että nopeus oli noin $350\,\text{m/s}$ suurella epäva
 ### c)
 **Kysytty:** suunnitelma mittaukselle, jolla lämpötilan vaikutus äänen nopeuteen havaitaan
 **Periaate:** Lämpötilojen $5\,{}^\circ\text{C}$ ja $20\,{}^\circ\text{C}$ nopeudet $334\,\text{m/s}$ ja $343\,\text{m/s}$ eroavat noin $3\,\%$, joten mittauksen suhteellisen epävarmuuden on oltava selvästi pienempi, noin $1\,\%$ (luvut *Mittaaminen ja mittauksen luotettavuus* ja *Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi*).
-**Mallivastaus:** Ajanotosta poistetaan reaktioaika. Puhelin tai tietokoneen mikrofoni tallentaa sekä lyönnin että kaiun, ja aikaero luetaan äänen $(t, p)$-kuvaajasta kahden piikin alkukohdista; ajan lukematarkkuus on silloin noin millisekunnin luokkaa. Toinen tapa on kaksi mikrofonia tunnetun matkan päässä toisistaan samassa tallentimessa.
+**Mallivastaus:** Ajanotosta poistetaan reaktioaika. Puhelin tai tietokoneen mikrofoni tallentaa sekä lyönnin että kaiun, ja aikaero luetaan äänen $(t, p)$-kuvaajasta kahden piikin alkukohdista; ajan lukematarkkuus on silloin noin millisekunnin luokkaa. Toinen tapa on kaksi mikrofonia tunnetun matkan päässä toisistaan kytkettynä samaan tallentimeen.
 
 Mittaus tehdään useilla etäisyyksillä, esimerkiksi $40$–$120\,\text{m}$, ja kulkumatka $2d$ piirretään ajan funktiona: suoran kulmakerroin on äänen nopeus, ja laitteen mahdollinen vakioviive näkyy vakiotermissä eikä vääristä nopeutta. Tarkkuustavoite: $0{,}5\,\text{s}$:n kulkuajassa ajan epävarmuuden on oltava alle $5\,\text{ms}$, mikä onnistuu tallenteesta mutta ei sekuntikellolla.
 
-Lämpötila mitataan jokaisen mittaussarjan aikana, ja sarja toistetaan eri lämpötiloissa, esimerkiksi syksyllä ja keväällä, jotta lämpötila on ainoa muuttuva tekijä. Mitataan tyynellä säällä tai kumpaankin suuntaan, jotta tuuli ei muuta tulosta, toistetaan jokainen mittaus useita kertoja ja ilmoitetaan nopeudet epävarmuuksineen, jotta ero voidaan verrata epävarmuuteen.
+Lämpötila mitataan jokaisen mittaussarjan aikana, ja sarja toistetaan eri lämpötiloissa, esimerkiksi syksyllä ja keväällä, jotta lämpötila on ainoa muuttuva tekijä. Mitataan tyynellä säällä tai kumpaankin suuntaan, jotta tuuli ei muuta tulosta, toistetaan jokainen mittaus useita kertoja ja ilmoitetaan nopeudet epävarmuuksineen, jotta eroa voidaan verrata epävarmuuteen.
 
 ### Yleisiä virheitä
 - a-kohdassa nopeus lasketaan $v = \tfrac{d}{\bar{t}} \approx 177\,\text{m/s}$ unohtaen, että kaiku kulkee matkan kahdesti.
@@ -508,11 +508,11 @@ $$
 **Annettu:** $\Delta s = 0{,}50\,\text{m}$ ja $\lambda = 1{,}00\,\text{m}$; kaiuttimet toistavat ääntä samassa vaiheessa
 **Kysytty:** onko pisteessä $\text{P}$ ääni voimakas vai vaimea
 **Periaate:** Kun lähteet ovat samassa vaiheessa, aallot vahvistavat toisiaan, jos $\Delta s = n\lambda$, ja kumoavat toisensa, jos $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$ (luku *Aaltojen yhteisvaikutus: superpositio ja interferenssi*). Aallonpituutta verrataan siis matkaeroon.
-**Mallivastaus:** Matkaero on $\dfrac{\Delta s}{\lambda} = \dfrac{0{,}50\,\text{m}}{1{,}00\,\text{m}} = 0{,}50$ eli puoli aallonpituutta. Toinen aalto on kulkenut puoli aallonpituutta pidemmän matkan, joten se saapuu pisteeseen $\text{P}$ vastakkaisvaiheessa: kun toinen aalto painaa ilmaa kokoon, toinen harventaa sitä. Aallot kumoavat toisensa, joten $\text{P}$ on vaimean äänen kohta, solmuviiva. Tehtävän oletuksen mukaan kaiuttimien eri etäisyydestä johtuva voimakkuusero jätetään huomiotta, joten aaltojen amplitudit ovat yhtä suuret ja ne kumoavat toisensa kokonaan: $\text{P}$:ssä on hiljaista.
+**Mallivastaus:** Matkaero on $\dfrac{\Delta s}{\lambda} = \dfrac{0{,}50\,\text{m}}{1{,}00\,\text{m}} = 0{,}50$ eli puoli aallonpituutta. Toinen aalto on kulkenut puoli aallonpituutta pidemmän matkan, joten se saapuu pisteeseen $\text{P}$ vastakkaisvaiheessa: kun toinen aalto painaa ilmaa kokoon, toinen harventaa sitä. Aallot kumoavat toisensa, joten $\text{P}$ on vaimean äänen kohta: se on solmuviivalla. Tehtävän oletuksen mukaan kaiuttimien eri etäisyydestä johtuva voimakkuusero jätetään huomiotta, joten aaltojen amplitudit ovat yhtä suuret ja ne kumoavat toisensa kokonaan: $\text{P}$:ssä on hiljaista.
 
 ### d)
 **Annettu:** $\Delta s = 0{,}50\,\text{m}$ ja $v = 343{,}4\,\text{m/s}$; alussa $f = 343\,\text{Hz}$, jolloin $\Delta s = \tfrac{1}{2}\lambda$
-**Kysytty:** pienin taajuus alkuperäistä suurempana, jolla pisteessä $\text{P}$ on voimakas ääni
+**Kysytty:** pienin alkuperäistä suurempi taajuus, jolla pisteessä $\text{P}$ on voimakas ääni
 **Periaate:** Matkaero $\Delta s$ riippuu vain paikoista, ei taajuudesta. Voimakas ääni kuuluu, kun $\Delta s$ on kokonainen määrä aallonpituuksia, $\Delta s = n\lambda$. Taajuutta nostettaessa aallonpituus lyhenee, ja seuraava voimakas kohta tulee, kun $\Delta s = 1\cdot\lambda$.
 **Kaava:** $\lambda = \dfrac{v}{f} = \Delta s$, joten $f = \dfrac{v}{\Delta s}$
 **Muunnokset:** Ei tarvita.

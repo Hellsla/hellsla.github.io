@@ -1,7 +1,7 @@
 ## fy1-4-L1-01
 **Annettu:** suoran kaksi pistettä $(t_1;\ s_1) = (1{,}0\,\text{s};\ 2{,}3\,\text{m})$ ja $(t_2;\ s_2) = (7{,}0\,\text{s};\ 10{,}1\,\text{m})$
 **Kysytty:** suoran kulmakerroin $k$ yksikössä $\text{m/s}$
-**Periaate:** Suoralla $s$ kasvaa joka kohdassa yhtä paljon aikayksikköä kohti, joten kulmakerroin on sama, minkä tahansa kahden suoran pisteen väliltä se lasketaan. Pisteet ovat suoralla ja kaukana toisistaan, joten lukemavirhe vaikuttaa tulokseen vähän.
+**Periaate:** Suoralla $s$ kasvaa joka kohdassa yhtä paljon aikayksikköä kohti, joten kulmakerroin on sama riippumatta siitä, minkä kahden suoran pisteen väliltä se lasketaan. Pisteet ovat suoralla ja kaukana toisistaan, joten lukemavirhe vaikuttaa tulokseen vähän.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: matkat ovat metreinä ja ajat sekunteina, joten tulos tulee suoraan yksikössä $\text{m/s}$.
 **Sijoitus:** $k = \dfrac{10{,}1\,\text{m} - 2{,}3\,\text{m}}{7{,}0\,\text{s} - 1{,}0\,\text{s}} = \dfrac{7{,}8\,\text{m}}{6{,}0\,\text{s}} = 1{,}3\,\text{m/s}$
@@ -51,7 +51,7 @@
 ## fy1-4-L2-01
 **Annettu:** suoran pisteet $(t_1;\ s_1) = (2{,}0\,\text{min};\ 0{,}30\,\text{km})$ ja $(t_2;\ s_2) = (10{,}0\,\text{min};\ 1{,}50\,\text{km})$
 **Kysytty:** kulmakerroin $k$ yksikössä $\text{m/s}$
-**Periaate:** Matka-aikakuvaajan suoran kulmakerroin on matkan muutos jaettuna ajan muutoksella. Se on sama, mistä tahansa kahdesta suoran pisteestä se lasketaan, ja yksiköt on muunnettava SI-yksiköiksi ennen tuloksen ilmoittamista.
+**Periaate:** Matka-aikakuvaajan suoran kulmakerroin on matkan muutos jaettuna ajan muutoksella. Se on sama riippumatta siitä, mistä kahdesta suoran pisteestä se lasketaan, ja yksiköt on muunnettava SI-yksiköiksi ennen tuloksen ilmoittamista.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
 **Muunnokset:** $\Delta s = 1{,}50\,\text{km} - 0{,}30\,\text{km} = 1{,}20\,\text{km} = 1200\,\text{m}$ ja $$\begin{aligned} \Delta t &= 10{,}0\,\text{min} - 2{,}0\,\text{min} \\ &= 8{,}0\,\text{min} \\ &= 480\,\text{s} \end{aligned}$$.
 **Sijoitus:** $k = \dfrac{1200\,\text{m}}{480\,\text{s}} = 2{,}5\,\text{m/s}$
@@ -61,12 +61,12 @@
 ## fy1-4-L2-02
 **Annettu:** mittauspisteet $(t;\ s)$: $(1{,}0\,\text{s};\ 1{,}3\,\text{m})$, $(2{,}0\,\text{s};\ 2{,}0\,\text{m})$, $(3{,}0\,\text{s};\ 3{,}1\,\text{m})$, $(4{,}0\,\text{s};\ 3{,}6\,\text{m})$, $(5{,}0\,\text{s};\ 4{,}6\,\text{m})$ ja $(6{,}0\,\text{s};\ 5{,}2\,\text{m})$; kysytty hetki $t = 8{,}0\,\text{s}$
 **Kysytty:** kärryn kulkema matka $s$ hetkellä $8{,}0\,\text{s}$ metreinä
-**Periaate:** Kärry liikkuu tasaisesti, joten matka kasvaa ajan mukana lineaarisesti ja pisteisiin sovitetaan suora $s = kt + b$. Pisteet poikkeavat suorasta satunnaisesti, joten suora piirretään pisteiden joukon keskeltä niin, että sen molemmille puolille jää suunnilleen yhtä monta pistettä. Suoran ei tarvitse osua mittauspisteisiin. Ennuste olettaa, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
+**Periaate:** Kärry liikkuu tasaisesti, joten matka kasvaa ajan mukana lineaarisesti ja pisteisiin sovitetaan suora $s = kt + b$. Pisteet poikkeavat suorasta satunnaisesti, joten suora piirretään pisteiden joukon keskeltä niin, että sen molemmille puolille jää suunnilleen yhtä monta pistettä. Suoran ei tarvitse osua mittauspisteisiin. Ennusteessa oletetaan, että liike jatkuu samanlaisena myös mittausalueen jälkeen.
 **Kuvaajan lukeminen:** Piirretty suora kulkee pisteiden keskeltä: pisteitä jää sen molemmille puolille, ja suora kulkee pisteiden lähellä muttei välttämättä minkään kautta. Luetaan suoralta kaksi kaukana toisistaan olevaa pistettä, $(1{,}0\,\text{s};\ 1{,}3\,\text{m})$ ja $(6{,}0\,\text{s};\ 5{,}3\,\text{m})$, ja jatketaan suoraa hetkeen $8{,}0\,\text{s}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \\ s - s_1 &= k\,(t - t_1) \\ s &= s_1 + k\,(t - t_1) \end{aligned}$$
 **Muunnokset:** Ei tarvita: ajat ovat sekunteina ja matkat metreinä.
 **Sijoitus:** $k = \dfrac{5{,}3\,\text{m} - 1{,}3\,\text{m}}{6{,}0\,\text{s} - 1{,}0\,\text{s}} = 0{,}80\,\tfrac{\text{m}}{\text{s}}$, joten $s = 1{,}3\,\text{m} + 0{,}80\,\tfrac{\text{m}}{\text{s}} \cdot (8{,}0\,\text{s} - 1{,}0\,\text{s}) = 6{,}9\,\text{m}$
-**Vastaus:** $s \approx 6{,}9\,\text{m}$, kaksi merkitsevää numeroa, koska suoralta luetut arvot ovat kahden numeron tarkkuudella. Silmämääräinen sovitus vaihtelee, joten vastaus $6{,}5\ldots7{,}3\,\text{m}$ hyväksytään, ja se on tehtävän toleranssin sisällä.
+**Vastaus:** $s \approx 6{,}9\,\text{m}$, kaksi merkitsevää numeroa, koska suoralta luetut arvot ovat kahden numeron tarkkuudella. Silmämääräinen sovitus vaihtelee, joten vastaus $6{,}5\ldots7{,}3\,\text{m}$ hyväksytään.
 **Järkevyys:** Kärry kulkee noin $0{,}8\,\text{m}$ joka sekunti, joten hetkestä $6{,}0\,\text{s}$ ($5{,}3\,\text{m}$) se etenee kahdessa sekunnissa vielä noin $1{,}6\,\text{m}$: $5{,}3\,\text{m} + 1{,}6\,\text{m} \approx 6{,}9\,\text{m}$. Mittausalueen ulkopuolinen ennuste on epävarmempi kuin mittausalueen sisältä luettu arvo.
 
 ## fy1-4-L2-03
@@ -96,28 +96,28 @@
 **Kaava:** $$\begin{aligned} s &= kt + b \\ kt &= s - b \\ t &= \dfrac{s - b}{k} \end{aligned}$$
 **Muunnokset:** Ei tarvita: paikka on metreinä ja kulmakerroin kertoo metrit sekunnissa.
 **Sijoitus:** $t = \dfrac{0 - 0{,}40\,\text{m}}{0{,}85\,\tfrac{\text{m}}{\text{s}}} = -0{,}4706\,\text{s}$
-**Vastaus:** $-0{,}47\,\text{s}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $0{,}85\,\tfrac{\text{m}}{\text{s}}$ ja vakiotermissä $0{,}40\,\text{m}$. Miinusmerkki tarkoittaa, että kärry oli radan alussa $0{,}47\,\text{s}$ ennen kellon käynnistystä. Tulos olettaa, että kärry liikkui samalla nopeudella jo ennen kellon käynnistämistä, koska suoraa jatketaan mittausalueen ulkopuolelle ($t < 0$).
+**Vastaus:** $-0{,}47\,\text{s}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $0{,}85\,\tfrac{\text{m}}{\text{s}}$ ja vakiotermissä $0{,}40\,\text{m}$. Miinusmerkki tarkoittaa, että kärry oli radan alussa $0{,}47\,\text{s}$ ennen kellon käynnistystä. Tuloksessa oletetaan, että kärry liikkui samalla nopeudella jo ennen kellon käynnistämistä, koska suoraa jatketaan mittausalueen ulkopuolelle ($t < 0$).
 **Järkevyys:** Tarkistus: kärry ehti 0,47 sekunnissa vauhdilla $0{,}85\,\text{m/s}$ noin $0{,}85\,\tfrac{\text{m}}{\text{s}} \cdot 0{,}47\,\text{s} = 0{,}40\,\text{m}$, mikä on vakiotermin suuruinen. Tulos on sama kuin tilanteessa, jossa kello olisi käynnistetty $0{,}47\,\text{s}$ aiemmin ja vakiotermi olisi nolla.
 
 ## fy1-4-L3-02
 **Annettu:** kahvin lämpötila $T$: $90\,{}^\circ\text{C}$ ($0\,\text{min}$), $72\,{}^\circ\text{C}$ ($10\,\text{min}$), $60\,{}^\circ\text{C}$ ($20\,\text{min}$) ja $51\,{}^\circ\text{C}$ ($30\,\text{min}$)
 **Kysytty:** kulmakertoimien itseisarvojen suhde $\dfrac{|k_1|}{|k_3|}$ ensimmäisellä ja viimeisellä kymmenen minuutin välillä sekä perustelu, miksi yksi suora ei sovi
-**Periaate:** Jos mittauspisteet noudattaisivat suoraa, kulmakerroin olisi sama jokaisella aikavälillä. Lasketaan kulmakerroin ensimmäiseltä ja viimeiseltä välillä ja verrataan niitä.
+**Periaate:** Jos mittauspisteet noudattaisivat suoraa, kulmakerroin olisi sama jokaisella aikavälillä. Lasketaan kulmakerroin ensimmäiseltä ja viimeiseltä väliltä ja verrataan niitä.
 **Kaava:** $$\begin{aligned} k_1 &= \dfrac{\Delta T_1}{\Delta t_1} \\ k_3 &= \dfrac{\Delta T_3}{\Delta t_3} \\ \text{suhde} &= \dfrac{|k_1|}{|k_3|} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lämpötilojen erotus on sama celsiusasteina ja kelvineinä, ja aika on minuutteina.
 **Sijoitus:** $k_1 = \dfrac{72\,{}^\circ\text{C} - 90\,{}^\circ\text{C}}{10\,\text{min}} = -1{,}8\,\tfrac{{}^\circ\text{C}}{\text{min}}$ ja $k_3 = \dfrac{51\,{}^\circ\text{C} - 60\,{}^\circ\text{C}}{10\,\text{min}} = -0{,}90\,\tfrac{{}^\circ\text{C}}{\text{min}}$, joten $\dfrac{|k_1|}{|k_3|} = \dfrac{1{,}8}{0{,}90} = 2{,}0$
-**Vastaus:** noin $2$ kertaa (laskimella $2{,}0$). Viimeisen välin lämpötilaero $51\,{}^\circ\text{C} - 60\,{}^\circ\text{C} = -9\,{}^\circ\text{C}$ on vain yhden merkitsevän numeron tarkkuudella. Yksi suora ei sovi, koska kulmakerroin ei ole vakio: kahvi jäähtyy ensin kaksi kertaa nopeammin kuin lopussa, ja väliltä 10–$20\,\text{min}$ saadaan vielä kolmas arvo $-1{,}2\,\tfrac{{}^\circ\text{C}}{\text{min}}$. Pisteet eivät asetu suoralle.
+**Vastaus:** noin $2$ kertaa (laskimella $2{,}0$). Viimeisen välin lämpötilaero $51\,{}^\circ\text{C} - 60\,{}^\circ\text{C} = -9\,{}^\circ\text{C}$ on vain yhden merkitsevän numeron tarkkuudella. Yksi suora ei sovi, koska kulmakerroin ei ole vakio: kahvi jäähtyy ensin kaksi kertaa niin nopeasti kuin lopussa, ja väliltä 10–$20\,\text{min}$ saadaan vielä kolmas arvo $-1{,}2\,\tfrac{{}^\circ\text{C}}{\text{min}}$. Pisteet eivät asetu suoralle.
 **Järkevyys:** Kulmakertoimet ovat negatiivisia, koska kahvi jäähtyy. Jäähtyminen hidastuu, koska kahvi lähestyy huoneen lämpötilaa ja lämpötilaero ympäristöön pienenee, mikä sopii kokemukseen kuuman juoman jäähtymisestä.
 
 ## fy1-4-L3-03
-**Annettu:** suora $y = 2{,}0\,x$; $y$-lukeman lukemavirhe on enintään $\Delta y_\text{luku} = 0{,}1$, joten kahden lukeman erotuksen $\Delta y$ virhe on pahimmassa tapauksessa $2\,\Delta y_\text{luku} = 2 \cdot 0{,}1 = 0{,}2$; lähekkäin $\Delta x_1 = 4{,}5 - 4{,}0 = 0{,}5$, kaukana $\Delta x_2 = 9{,}0 - 1{,}0 = 8{,}0$
-**Kysytty:** kuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus lähekkäisistä pisteistä laskettuna
+**Annettu:** suora $y = 2{,}0\,x$; $y$-arvon lukemavirhe on enintään $\Delta y_\text{luku} = 0{,}1$, joten kahden lukeman erotuksen $\Delta y$ virhe on pahimmassa tapauksessa $2\,\Delta y_\text{luku} = 2 \cdot 0{,}1 = 0{,}2$; lähekkäin $\Delta x_1 = 4{,}5 - 4{,}0 = 0{,}5$, kaukana $\Delta x_2 = 9{,}0 - 1{,}0 = 8{,}0$
+**Kysytty:** kuinka monta kertaa niin suuri lähekkäisistä pisteistä lasketun kulmakertoimen suhteellinen epävarmuus on kuin kaukana toisistaan olevista pisteistä lasketun
 **Periaate:** Kulmakerroin on $k = \Delta y : \Delta x$. Kun $x$-arvot tunnetaan tarkasti, kulmakertoimen suhteellinen epävarmuus on yhtä suuri kuin erotuksen $\Delta y$ suhteellinen epävarmuus. Suoralla $\Delta y = k\,\Delta x$, joten erotus kasvaa pisteiden välimatkan $\Delta x$ mukana, mutta lukemavirhe pysyy samana. Merkinnät $\Delta y$ ja $\Delta x$ ovat kahden pisteen erotuksia, kun taas $\Delta k$ ja $\Delta y_\text{luku}$ ovat epävarmuuksia.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta y}{\Delta x} \\ \Delta y &= k\,\Delta x \\ \dfrac{\Delta k}{k} &= \dfrac{2\,\Delta y_\text{luku}}{\Delta y} \\ &= \dfrac{2\,\Delta y_\text{luku}}{k\,\Delta x} \\ \dfrac{(\Delta k : k)_\text{lähellä}}{(\Delta k : k)_\text{kaukana}} &= \dfrac{\Delta x_2}{\Delta x_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: suhde on yksikötön.
 **Sijoitus:** Lähellä $\Delta y = 2{,}0 \cdot 0{,}5 = 1{,}0$ ja $\dfrac{\Delta k}{k} = \dfrac{0{,}2}{1{,}0} = 0{,}20$. Kaukana $\Delta y = 2{,}0 \cdot 8{,}0 = 16$ ja $\dfrac{\Delta k}{k} = \dfrac{0{,}2}{16} = 0{,}0125$. Suhde on $\dfrac{0{,}20}{0{,}0125} = \dfrac{8{,}0}{0{,}5} = 16$.
 **Vastaus:** $16$ kertaa. Lukemavirhe supistuu pois suhteesta, joten luku määräytyy pelkästä $\Delta x$:n suhteesta $8{,}0 : 0{,}5 = 16$, joka on tarkka; kaksi merkitsevää numeroa riittää. Kaukana toisistaan olevat pisteet ovat parempi valinta, koska erotus $\Delta y$ on suuri verrattuna lukemavirheeseen.
-**Järkevyys:** Lähekkäisten pisteiden epävarmuus $20\,\%$ on liian suuri, kaukana oleva noin $1{,}3\,\%$ on hyvä. Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta pitää seurata.
+**Järkevyys:** Lähekkäisten pisteiden epävarmuus $20\,\%$ on liian suuri, mutta kaukana toisistaan olevien pisteiden epävarmuus on vain noin $1{,}3\,\%$. Suhde 16 on sama kuin $\Delta x$:n suhde $8{,}0 : 0{,}5$, kuten kaavasta seuraa.
 
 ## fy1-4-L1-06
 **Kysytty:** miten hajallaan oleviin mittauspisteisiin sovitetaan suora.
@@ -166,7 +166,7 @@ Se ei ole massa tilavuudella nolla (se olisi vakiotermi), eikä se ole yksiköt�
 ## fy1-4-L2-07
 **Annettu:** taulukon tilavuudet $V = 10{,}0\text{–}50{,}0\,\text{cm}^3$ sekä massat $m_\text{A}$: $27{,}4$, $53{,}8$, $82{,}1$, $108{,}9$ ja $135{,}2\,\text{g}$ ja $m_\text{B}$: $78{,}6$, $156{,}8$, $237{,}1$, $313{,}5$ ja $392{,}0\,\text{g}$
 **Kysytty:** suhde $\dfrac{k_\text{B}}{k_\text{A}}$, kulmakertoimen merkitys tässä kuvaajassa ja se, kumpi aine on tiheämpi
-**Periaate:** Kummassakin metallissa aine on tasalaatuista ja kappaleet ovat samaa ainetta, joten massa on tilavuuden lineaarinen funktio $m = kV$. Kulmakerroin $k = \Delta m : \Delta V$ on massa tilavuusyksikköä kohti eli tässä kuvaajassa aineen tiheys. Kummallekin aineelle sovitetaan oma suora samaan koordinaatistoon, ja jyrkempi suora kuuluu tiheämmälle aineelle.
+**Periaate:** Kumpikin metalli on tasalaatuista, joten massa on tilavuuden lineaarinen funktio $m = kV$. Kulmakerroin $k = \Delta m : \Delta V$ on massa tilavuusyksikköä kohti eli tässä kuvaajassa aineen tiheys. Kummallekin aineelle sovitetaan oma suora samaan koordinaatistoon, ja jyrkempi suora kuuluu tiheämmälle aineelle.
 **Kuvaajan lukeminen:** Molemmat pistejoukot nousevat suorina origon läheltä, mutta B:n pisteet ovat kaikilla tilavuuksilla paljon korkeammalla kuin A:n. Sovitetut suorat kulkevat likimain pisteiden $(0\,\text{cm}^3;\ 0{,}3\,\text{g})$ ja $(50\,\text{cm}^3;\ 135{,}6\,\text{g})$ (A) sekä $(0\,\text{cm}^3;\ 0{,}5\,\text{g})$ ja $(50\,\text{cm}^3;\ 392{,}3\,\text{g})$ (B) kautta.
 **Kaava:** $$\begin{aligned} k_\text{A} &= \dfrac{\Delta m_\text{A}}{\Delta V} \\ k_\text{B} &= \dfrac{\Delta m_\text{B}}{\Delta V} \\ \text{suhde} &= \dfrac{k_\text{B}}{k_\text{A}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: suhde on yksikötön, ja kummankin suoran kulmakerroin saadaan yksikössä $\text{g/cm}^3$.
@@ -177,17 +177,17 @@ Se ei ole massa tilavuudella nolla (se olisi vakiotermi), eikä se ole yksiköt�
 ## fy1-4-L3-04
 **Annettu:** taulukon mittauspisteet $(m;\ x)$ välillä $100\text{–}700\,\text{g}$; venymät $8{,}1$, $16{,}3$, $24{,}2$, $32{,}5$, $40{,}1$, $51{,}8$ ja $68{,}9\,\text{mm}$
 **Kysytty:** kuormien väli, jolla lineaarinen malli pätee, sen suoran kulmakerroin $k$ yksikössä $\text{mm/g}$ ja perustelu, miksi malli ei päde koko alueella
-**Periaate:** Lineaarinen malli sopii sille kuormien alueelle, jolla pisteet asettuvat suoralle. Sovitetaan suora pisteisiin, jotka ovat suoralla, ja tarkistetaan, mihin kohtaan muut pisteet eivät enää sovi. Mitatuista pisteistä alueella $100\text{–}500\,\text{g}$ venymä kasvaa tasaisesti, mutta suuremmilla kuormilla jousi venyy enemmän kuin suora ennustaa.
+**Periaate:** Lineaarinen malli sopii sille kuormien alueelle, jolla pisteet asettuvat suoralle. Sovitetaan suora pisteisiin, jotka ovat suoralla, ja tarkistetaan, mihin kohtaan muut pisteet eivät enää sovi. Kun kuorma on $100\text{–}500\,\text{g}$, venymä kasvaa tasaisesti, mutta suuremmilla kuormilla jousi venyy enemmän kuin suora ennustaa.
 **Kuvaajan lukeminen:** Viisi ensimmäistä pistettä asettuvat suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0\,\text{g};\ 0{,}2\,\text{mm})$ ja $(500\,\text{g};\ 40{,}3\,\text{mm})$ kautta. Pisteet $600\,\text{g}$ ja $700\,\text{g}$ ovat suoran yläpuolella, ja ero kasvaa: suora antaisi $48{,}3\,\text{mm}$ ja $56{,}3\,\text{mm}$, mutta mitattu on $51{,}8\,\text{mm}$ ja $68{,}9\,\text{mm}$.
 
 Poikkeama on $3{,}5\,\text{mm}$ ja $12{,}6\,\text{mm}$, kun alueen sisällä poikkeama on enintään $0{,}3\,\text{mm}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta x}{\Delta m} \\ &= \dfrac{x_2 - x_1}{m_2 - m_1} \end{aligned}$$
 **Muunnokset:** Ei tarvita: venymä on millimetreinä ja massa grammoina.
 **Sijoitus:** $k = \dfrac{40{,}3\,\text{mm} - 0{,}2\,\text{mm}}{500\,\text{g} - 0\,\text{g}} = \dfrac{40{,}1\,\text{mm}}{500\,\text{g}} = 0{,}0802\,\tfrac{\text{mm}}{\text{g}}$
-**Vastaus:** $0{,}080\,\text{mm/g}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Lineaarinen malli pätee mitatuista pisteistä välillä $100\text{–}500\,\text{g}$, ja ekstrapoloiden sen voi olettaa pätevän myös pienemmille kuormille aina kuormattomaan jouseen asti, koska suora kulkee likimain origon kautta ja kuormaton jousi ei veny.
+**Vastaus:** $0{,}080\,\text{mm/g}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Mittausten mukaan lineaarinen malli pätee välillä $100\text{–}500\,\text{g}$, ja ekstrapoloiden sen voi olettaa pätevän myös pienemmille kuormille aina kuormattomaan jouseen asti, koska suora kulkee likimain origon kautta ja kuormaton jousi ei veny.
 
-Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousen lineaarinen alue ylittyy, eikä venymä ole enää suoraan verrannollinen kuormaan. Jos kuormaa lisätään vielä, jousi voi venyä pysyvästi. Suoraa ei saa jatkaa tälle kuormien alueelle.
-**Järkevyys:** Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ vastaa pienen kuorman jousta (vrt. $8\,\text{mm}$ kuormalla $100\,\text{g}$). Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi ja väli $100\text{–}500\,\text{g}$ kuvautuisi huonommin.
+Kuormilla $600\,\text{g}$ ja $700\,\text{g}$ pisteet poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousen lineaarinen alue ylittyy, eikä venymä ole enää suoraan verrannollinen kuormaan. Jos kuormaa lisätään vielä, jousi voi venyä pysyvästi. Suoraa ei saa jatkaa tälle kuormien alueelle.
+**Järkevyys:** Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ sopii pienellä kuormalla mitattuun venymään (noin $8\,\text{mm}$ kuormalla $100\,\text{g}$). Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi ja suora kuvaisi väliä $100\text{–}500\,\text{g}$ huonommin.
 
 ## fy1-4-L3-05
 **Annettu:** taulukon mittauspisteet $(t;\ s)$: $(1{,}0\,\text{s};\ 0{,}75\,\text{m})$, $(2{,}0\,\text{s};\ 1{,}40\,\text{m})$, $(3{,}0\,\text{s};\ 1{,}80\,\text{m})$, $(4{,}0\,\text{s};\ 2{,}30\,\text{m})$, $(5{,}0\,\text{s};\ 2{,}60\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}50\,\text{m})$; jyrkempi suora kulkee pisteiden $(1{,}0\,\text{s};\ 0{,}55\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}45\,\text{m})$ kautta, loivempi pisteiden $(1{,}0\,\text{s};\ 0{,}95\,\text{m})$ ja $(6{,}0\,\text{s};\ 3{,}05\,\text{m})$ kautta
@@ -205,7 +205,7 @@ Kuvassa ovat mittauspisteet ja kolme suoraa, joihin voit verrata omaa piirrostas
 **Vastaus:** Epävarmuus on $16\,\%$ kulmakertoimesta, kaksi merkitsevää numeroa kuten pisteiden koordinaateissa (esimerkiksi $0{,}75\,\text{m}$). Kulmakerroin on siis noin $(0{,}50 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$. Omasta sovitetusta suorasta luettu kulmakerroin, noin $0{,}5\,\tfrac{\text{m}}{\text{s}}$, on tämän välin keskellä.
 
 Arvio kertoo, kuinka paljon kulmakerroin voi pisteiden hajonnan vuoksi vaihdella, mutta se ei takaa, että todellinen nopeus on tällä välillä: väli on arvioitu rajaus eikä varma raja.
-**Järkevyys:** Väli $(0{,}50 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$ on $0{,}42\text{–}0{,}58\,\tfrac{\text{m}}{\text{s}}$, eli täsmälleen loivemman ja jyrkemmän suoran kulmakertoimet. Kaikkiin kuuteen pisteeseen sovitetun parhaan suoran kulmakerroin, noin $0{,}51\,\tfrac{\text{m}}{\text{s}}$, on välin sisällä. Pisteiden hajonta on noin $\pm 0{,}2\,\text{m}$, mikä on noin $7\,\%$ koko nousun $2{,}75\,\text{m}$:stä, ja koko kaistan leveys noin $0{,}4\,\text{m}$ on noin $15\,\%$ noususta. Näin piirrettyjen suorien kulmakertoimen epävarmuus on samaa luokkaa, joten noin $16\,\%$ on järkevä.
+**Järkevyys:** Väli $(0{,}50 \pm 0{,}08)\,\tfrac{\text{m}}{\text{s}}$ on $0{,}42\text{–}0{,}58\,\tfrac{\text{m}}{\text{s}}$, eli täsmälleen loivemman ja jyrkemmän suoran kulmakertoimet. Kaikkiin kuuteen pisteeseen sovitetun parhaan suoran kulmakerroin, noin $0{,}51\,\tfrac{\text{m}}{\text{s}}$, on välin sisällä. Pisteiden hajonta on noin $\pm 0{,}2\,\text{m}$, mikä on noin $7\,\%$ koko noususta $2{,}75\,\text{m}$, ja koko kaistan leveys noin $0{,}4\,\text{m}$ on noin $15\,\%$ noususta. Näin piirrettyjen suorien kulmakertoimen epävarmuus on samaa luokkaa, joten noin $16\,\%$ on järkevä.
 
 ## fy1-4-L2-08
 **Kysytty:** millä rivillä kulmakertoimen laskussa on virhe.
@@ -222,24 +222,24 @@ Rivit 1 ja 2 ovat oikein: pisteet luetaan sovitetulta suoralta kaukana toisistaa
 **Muunnokset:** $$\begin{aligned} &2{,}70\cdot10^{3}\,\text{kg/m}^3 \\ &= 2{,}70\,\text{g/cm}^3 \end{aligned}$$, koska $1\,\text{kg} = 10^{3}\,\text{g}$ ja $1\,\text{m}^3 = 10^{6}\,\text{cm}^3$. Näin tilavuus voidaan käyttää kuutiosenttimetreinä ja massa tulee grammoina.
 **Sijoitus:** $m = 2{,}70\,\dfrac{\text{g}}{\text{cm}^3} \cdot 45\,\text{cm}^3 = 121{,}5\,\text{g}$
 **Vastaus:** $m \approx 1{,}2\cdot10^{2}\,\text{g}$ (laskettu arvo $121{,}5\,\text{g}$), kaksi merkitsevää numeroa kuten tilavuudessa $45\,\text{cm}^3$. Tiheys on MAFY-taulukosta (kiinteiden aineiden tiheyksiä); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Alumiini on noin kolme kertaa vettä tiheämpää, ja $45\,\text{cm}^3$:n veden massa olisi noin $45\,\text{g}$. Tulos $121{,}5\,\text{g}$ on noin $2{,}7$-kertainen siihen nähden.
+**Järkevyys:** Alumiinin tiheys on noin kolminkertainen veden tiheyteen verrattuna, ja $45\,\text{cm}^3$:n veden massa olisi noin $45\,\text{g}$. Tulos $121{,}5\,\text{g}$ on noin $2{,}7$-kertainen siihen nähden.
 
 ## fy1-4-L2-09
 **Annettu:** ilman lämpötila $T$ kahden tunnin välein yhden vuorokauden ajan. Oma aineistosi riippuu asemasta ja päivästä, joten tässä on ratkaisutapa tehtävän taulukon esimerkkiaineistolla. Kohdan b) aikavälin $6\text{–}12\,\text{h}$ mittauspisteet ovat $(6\,\text{h};\ 7{,}2\,{}^\circ\text{C})$, $(8\,\text{h};\ 10{,}4\,{}^\circ\text{C})$, $(10\,\text{h};\ 13{,}5\,{}^\circ\text{C})$ ja $(12\,\text{h};\ 16{,}3\,{}^\circ\text{C})$.
 
 **Kysytty:** a) kuvaaja $T(t)$; b) keskimääräinen muutosnopeus $k = \dfrac{\Delta T}{\Delta t}$; c) lineaarinen malli ja sen vertailu mittauksiin; d) mallin pätevyysalue
 
-**Periaate:** Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna sen vaatimalla ajalla, eli aikavälin pisteisiin sovitetun suoran kulmakerroin. Lineaarinen malli kuvaa mittauksia vain sillä alueella, jolla pisteet ovat likimain suoralla.
+**Periaate:** Keskimääräinen muutosnopeus on lämpötilan muutos jaettuna siihen kuluneella ajalla, eli aikavälin pisteisiin sovitetun suoran kulmakerroin. Lineaarinen malli kuvaa mittauksia vain sillä alueella, jolla pisteet ovat likimain suoralla.
 
 **Mallivastaus a):** Akselien nimet ja yksiköt: $t\,(\text{h})$ ja $T\,({}^\circ\text{C})$. Pisteet merkitään erillisinä, eikä niitä yhdistetä viivalla eikä käyrällä, koska jokaisessa mittauksessa on epävarmuutta.
 
-**Kuvaajan lukeminen:** Vaaka-akselille tulee aika $t$ tunteina ja pystyakselille lämpötila $T$ Celsius-asteina. Pisteet nousevat aamuyöstä iltapäivään ja laskevat sen jälkeen, joten kuvaaja on kaari eikä suora. Lämpötila on alimmillaan klo $4$ ja korkeimmillaan klo $16$.
+**Kuvaajan lukeminen:** Vaaka-akselille tulee aika $t$ tunteina ja pystyakselille lämpötila $T$ celsiusasteina. Pisteet nousevat aamuyöstä iltapäivään ja laskevat sen jälkeen, joten kuvaaja on kaari eikä suora. Lämpötila on alimmillaan klo $4$ ja korkeimmillaan klo $16$.
 
 Klo $6$–$12$ pisteet ovat likimain suoralla: kahden tunnin muutokset ovat $3{,}2$; $3{,}1$ ja $2{,}8\,{}^\circ\text{C}$. Sovitetaan näihin neljään pisteeseen silmämääräisesti suora, jonka ei tarvitse osua mittauspisteisiin. Suoralta luetaan kaksi kaukana toisistaan olevaa pistettä, $(6\,\text{h};\ 7{,}3\,{}^\circ\text{C})$ ja $(12\,\text{h};\ 16{,}4\,{}^\circ\text{C})$.
 
 **Kaava:** $$\begin{aligned} k &= \dfrac{\Delta T}{\Delta t} \\ &= \dfrac{T_2 - T_1}{t_2 - t_1} \\ T - T_1 &= k\,(t - t_1) \\ T(t) &= T_1 + k\,(t - t_1) \end{aligned}$$
 
-**Muunnokset:** Ei tarvita: ajat ovat tunteina ja lämpötilat Celsius-asteina. Lämpötilan muutos on yhtä suuri Celsius-asteina ja kelvineinä, joten $1\,{}^\circ\text{C/h} = 1\,\text{K/h}$.
+**Muunnokset:** Ei tarvita: ajat ovat tunteina ja lämpötilat celsiusasteina. Lämpötilan muutos on yhtä suuri celsiusasteina ja kelvineinä, joten $1\,{}^\circ\text{C/h} = 1\,\text{K/h}$.
 
 **Sijoitus:** Kohta b):
 

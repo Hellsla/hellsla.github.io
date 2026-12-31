@@ -14,7 +14,7 @@
 $$ ja lopuksi $1\,\text{pm} = 10^{-12}\,\text{m}$
 **Sijoitus:** $\lambda = \dfrac{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2{,}998 \cdot 10^{8}\,\text{m/s}}{1{,}0605 \cdot 10^{-13}\,\text{J}} = 1{,}873 \cdot 10^{-12}\,\text{m} = 1{,}873\,\text{pm}$
 **Vastaus:** Yhtälöt ovat yllä. Gammafotonin aallonpituus on $\lambda \approx 1{,}87\,\text{pm}$, kolme merkitsevää numeroa kuten energia $662\,\text{keV}$.
-**Järkevyys:** Molemmissa yhtälöissä massaluvut ($137 = 137 + 0$) ja varausluvut ($55 = 56 - 1$) säilyvät. Aallonpituus on noin satakertaisesti pienempi kuin atomin halkaisija, kuten gammasäteilyllä pitää: näkyvän valon fotoni on noin $2\,\text{eV}$ ja aallonpituus noin $600\,\text{nm}$, ja $662\,000\,\text{eV}$ on noin $330\,000$-kertainen.
+**Järkevyys:** Molemmissa yhtälöissä massaluvut ($137 = 137 + 0$) ja varausluvut ($55 = 56 - 1$) säilyvät. Aallonpituus on noin sadasosa atomin halkaisijasta, kuten gammasäteilyllä pitää: näkyvän valon fotonin energia on noin $2\,\text{eV}$ ja aallonpituus noin $600\,\text{nm}$, ja $662\,000\,\text{eV}$ on noin $330\,000$-kertainen.
 
 ### b)
 **Annettu:** $A_0 = 2400\,\tfrac{\text{Bq}}{\text{kg}}$ vuonna 1990, puoliintumisaika $T_{1/2} = 30{,}1\,\text{a}$, aikaa $t = 2026 - 1990 = 36\,\text{a}$
@@ -50,10 +50,10 @@ $$, kolme merkitsevää numeroa kuten puoliintumisaika.
 
 ### Yleisiä virheitä
 - a-kohdassa beeta miinus -hajoamisessa järjestysluku pienennetään tai massaluku muutetaan, tai antineutriino unohdetaan.
-- a-kohdassa energia sijoitetaan kiloelektronivoltteina kaavaan, jossa $h$ on jouleina.
+- a-kohdassa energia sijoitetaan kiloelektronivoltteina kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$.
 - b-kohdassa aktiivisuus puolitetaan vain kerran, koska aikaa on ”noin yksi puoliintumisaika”, tai vähennetään lineaarisesti.
 - c-kohdassa unohdetaan kertoa massalla tai muunnetaan sievertit millisieverteiksi väärään suuntaan.
-- d-kohdassa puoliintumisaika sijoitetaan vuosina, jolloin ytimiä saadaan $3{,}2 \cdot 10^{7}$-kertaisesti liian vähän (vuoden sekuntimäärä).
+- d-kohdassa puoliintumisaika sijoitetaan vuosina, jolloin ytimien määräksi saadaan oikea arvo jaettuna luvulla $3{,}2 \cdot 10^{7}$ (vuoden sekuntimäärä).
 
 ## fy9-moderni-s2
 
@@ -81,7 +81,7 @@ z &= \dfrac{671{,}8\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} \\
 \end{aligned}
 $$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}02362 = 7080\,\text{km/s}$ ja $d = \dfrac{7080\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 101{,}1\,\text{Mpc}$
 **Vastaus:** Galaksi etääntyy nopeudella $v \approx 7080\,\text{km/s}$, kolme merkitsevää numeroa kuten aallonpituuksien erotus $15{,}5\,\text{nm}$. Se on noin $1{,}0 \cdot 10^{2}\,\text{Mpc}$:n etäisyydellä, kaksi merkitsevää numeroa kuten Hubblen vakio.
-**Järkevyys:** Nopeus on noin $2\,\%$ valon nopeudesta, joten $v = cz$ pätee. $100\,\text{Mpc}$ on noin $330$ miljoonaa valovuotta, mikä on lähigalaksien joukkoja kauempana mutta vielä kaukoputkella helposti havaittava etäisyys.
+**Järkevyys:** Nopeus on noin $2\,\%$ valon nopeudesta, joten $v = cz$ pätee. $100\,\text{Mpc}$ on noin $330$ miljoonaa valovuotta, eli galaksi on kauempana kuin lähimmät galaksijoukot mutta näkyy vielä helposti kaukoputkella.
 
 ### c)
 **Annettu:** syaanin viivan laboratorioarvo $\lambda_0 = 486{,}1\,\text{nm}$, punasiirtymä $z = 0{,}02362$ (b-kohta)
@@ -104,7 +104,7 @@ Kirkkaita viivoja nähtäisiin, jos katsottaisiin harvaa kuumaa kaasua ilman sen
 
 ### Yleisiä virheitä
 - a-kohdassa lasketaan yhden tason energia, esimerkiksi $|E_3| = 1{,}51\,\text{eV}$, eikä tasojen erotusta.
-- a-kohdassa elektronivoltit sijoitetaan kaavaan jouleina olevan $h$:n kanssa, jolloin aallonpituudeksi tulee noin $10^{-25}\,\text{m}$, noin $10^{19}$ kertaa liian pieni arvo.
+- a-kohdassa elektronivoltit sijoitetaan kaavaan, jossa $h$ on yksikössä $\text{J}\,\text{s}$, jolloin aallonpituudeksi tulee noin $10^{-25}\,\text{m}$, noin $10^{19}$ kertaa liian pieni arvo.
 - b-kohdassa punasiirtymä lasketaan jakamalla havaitulla aallonpituudella tai unohdetaan jakaa, jolloin $z = 15{,}5$.
 - b-kohdassa nopeus sijoitetaan metreinä sekunnissa Hubblen lakiin, jossa $H_0$ on yksikössä $\tfrac{\text{km/s}}{\text{Mpc}}$.
 - c-kohdassa syaaniin lisätään sama $15{,}5\,\text{nm}$ kuin punaiseen viivaan, vaikka sama on suhteellinen muutos.
@@ -302,7 +302,7 @@ Radon on kaasu, ja sen lyhytikäiset hajoamistuotteet ovat kiinteitä aineita, j
 
 Radon ja sen hajoamistuotteet, poloniumin, lyijyn ja vismutin isotoopit, hengitetään keuhkoihin, ja hajoamistuotteet tarttuvat keuhkoputkien pintaan. Siellä niiden alfahiukkaset osuvat suoraan keuhkojen soluihin. Alfahiukkanen luovuttaa koko energiansa, useita megaelektronivoltteja, muutaman solun matkalle ja voi katkaista DNA:n molemmat juosteet. Siksi saman absorboituneen annoksen ekvivalenttiannos on $20$-kertainen fotonisäteilyyn verrattuna.
 
-Radon on Suomessa suurin yksittäinen säteilyannoksen lähde ja tupakoinnin jälkeen yleisin keuhkosyövän aiheuttaja. Asunnon $450\,\tfrac{\text{Bq}}{\text{m}^3}$ ylittää viitearvon $300\,\tfrac{\text{Bq}}{\text{m}^3}$ $1{,}5$-kertaisesti, joten korjaustoimet kannattavat.
+Radon on Suomessa suurin yksittäinen säteilyannoksen lähde ja tupakoinnin jälkeen yleisin keuhkosyövän aiheuttaja. Asunnon radonpitoisuus $450\,\tfrac{\text{Bq}}{\text{m}^3}$ on viitearvoon $300\,\tfrac{\text{Bq}}{\text{m}^3}$ verrattuna $1{,}5$-kertainen, joten korjaustoimet kannattavat.
 
 ### b)
 **Kysytty:** pitääkö väite 2 paikkansa, kuinka suuri osa radonytimistä on hajoamatta kuukauden kuluttua ja häviääkö radon
@@ -336,7 +336,7 @@ Ihminen voi olla hetkellisesti säteilylähde vain, jos hänen elimistöönsä v
 **Annettu:** pulssimäärät $10\,\text{s}$:n jaksoissa ajanhetkillä $0$–$300\,\text{s}$ ($11$ lukemaa), alussa $398$ ja lopussa $104$, tausta $5$ pulssia $10\,\text{s}$:ssa
 **Kysytty:** puoliintumisaika $T_{1/2}$ taustasäteily huomioon ottaen
 **Periaate:** GM-putki laskee sekä näytteen että taustasäteilyn pulssit, joten näytteen osuus saadaan vähentämällä tausta jokaisesta lukemasta. Näytteen pulssimäärä on verrannollinen aktiivisuuteen, ja suuren ydinjoukon aktiivisuus pienenee hajoamislain mukaan, koska jokainen ydin hajoaa samalla todennäköisyydellä (luku *Hajoamislaki ja puoliintumisaika*). Kaikki $11$ pistettä käytetään sovittamalla suora, koska yksittäinen lukema vaihtelee satunnaisesti.
-**Kuvaajan lukeminen:** Taustan vähentämisen jälkeen kaikista $11$ lukemasta lasketaan $\ln N$ ($N$ pulssia $10\,\text{s}$:ssa, esimerkiksi $\ln 393 = 5{,}974$ ja $\ln 99 = 4{,}595$), ja pisteet $(t,\ \ln N)$ piirretään pisteinä. Eksponentiaalinen väheneminen on $\ln N$:n suhteen suora, joten pisteisiin sovitetaan yksi suora koko välille $0$–$300\,\text{s}$. Kulmakerroin $k$ luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0;\ 5{,}993)$ ja $(300\,\text{s};\ 4{,}635)$, eikä yksittäisistä mittauspisteistä.
+**Kuvaajan lukeminen:** Taustan vähentämisen jälkeen kaikista $11$ lukemasta lasketaan $\ln N$ ($N$ pulssia $10\,\text{s}$:ssa, esimerkiksi $\ln 393 = 5{,}974$ ja $\ln 99 = 4{,}595$), ja pisteet $(t,\ \ln N)$ piirretään pisteinä. Kun väheneminen on eksponentiaalista, $\ln N$ on ajan funktiona suora, joten pisteisiin sovitetaan yksi suora koko välille $0$–$300\,\text{s}$. Kulmakerroin $k$ luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0;\ 5{,}993)$ ja $(300\,\text{s};\ 4{,}635)$, eikä yksittäisistä mittauspisteistä.
 **Kaava:** $N = N_0 e^{-\lambda t}$, joten $\ln N = \ln N_0 - \lambda t$. Suoran kulmakerroin on $k = -\lambda$, ja $T_{1/2} = \dfrac{\ln 2}{\lambda}$, joten $T_{1/2} = \dfrac{\ln 2}{-k}$, missä $k = \dfrac{\Delta(\ln N)}{\Delta t}$
 **Muunnokset:** Kaikki pulssimäärät ovat samassa yksikössä, pulssia $10\,\text{s}$:ssa, ja $\ln N$ on paljas luku, joten muunnoksia ei tarvita.
 **Sijoitus:** Sovitetun suoran kulmakerroin on $k = \dfrac{4{,}635 - 5{,}993}{300\,\text{s} - 0\,\text{s}} = -4{,}528 \cdot 10^{-3}\,\tfrac{1}{\text{s}}$, joten $T_{1/2} = \dfrac{0{,}6931}{4{,}528 \cdot 10^{-3}\,\tfrac{1}{\text{s}}} = 153{,}1\,\text{s}$
@@ -425,7 +425,7 @@ $$ ja $4300\,\text{MW} = 4300 \cdot 10^{6}\,\text{W}$
 - a-kohdassa hyötysuhde lasketaan väärin päin, $\tfrac{4300}{1600}$, tai megaelektronivoltteja ei muunneta jouleiksi.
 - b-kohdassa massaksi otetaan $\Delta m$, eli väitetään, että koko polttoaine muuttuu energiaksi, tai $\Delta m$ lasketaan sähkötehosta lämpötehon sijaan.
 - c-kohdassa merivedelle siirtyväksi tehoksi otetaan koko lämpöteho $4300\,\text{MW}$ tai sähköteho $1600\,\text{MW}$.
-- d-kohdassa hyötysuhteella kerrotaan eikä jaeta, jolloin hiiltä tulee $6{,}25$-kertaisesti liian vähän, tai kilogrammat jätetään muuntamatta tonneiksi.
+- d-kohdassa hyötysuhteella kerrotaan eikä jaeta, jolloin hiilen määräksi saadaan oikea arvo jaettuna luvulla $6{,}25$, tai kilogrammat jätetään muuntamatta tonneiksi.
 
 ## fy9-moderni-s7
 
@@ -478,7 +478,7 @@ Polttoaineeseen päätyi laserien ottamasta energiasta vain $\dfrac{2{,}05\,\tex
 
 Lisäksi vapautunutta energiaa ei muutettu sähköksi. Jos se otettaisiin talteen lämpönä ja lämpövoimala muuttaisi siitä kolmasosan sähköksi, sähköä saataisiin noin $\tfrac{1}{3} \cdot 3{,}15\,\text{MJ} = 1{,}05\,\text{MJ}$. Se on noin $0{,}35\,\%$ eli alle puoli prosenttia verkosta otetusta energiasta.
 
-Koko laitteisto kulutti siis noin sata kertaa enemmän energiaa kuin fuusiossa vapautui. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin laitteiston ottama sähköenergia, ja laukauksia pitäisi toistaa jatkuvasti.
+Koko laitteisto kulutti siis noin satakertaisen määrän energiaa fuusiossa vapautuneeseen verrattuna. Voimalassa fuusiosta saadun sähköenergian pitäisi olla selvästi suurempi kuin laitteiston ottama sähköenergia, ja laukauksia pitäisi toistaa jatkuvasti.
 
 ### e)
 **Kysytty:** mitä keksityssä otsikossa pitäisi täsmentää ja miksi tulos ei riko energian säilymistä
@@ -529,7 +529,7 @@ $$ Se on noin $35$ nanogrammaa.
 \end{aligned}
 $$
 **Vastaus:** $\mu \approx 0{,}14\,\dfrac{1}{\text{cm}}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Seuraavissa kohdissa käytetään tarkempaa arvoa $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$, jotta pyöristys ei kasva.
-**Järkevyys:** Kun $d = 1/\mu \approx 7{,}2\,\text{cm}$, annosnopeus on pudonnut tekijään $1/e \approx 0{,}37$. Puoliintumispaksuus on $\dfrac{\ln 2}{\mu} \approx 5{,}0\,\text{cm}$, ja kuvaajassa annosnopeus on kohdassa $5\,\text{cm}$ todella noin $40\,\mu\text{Sv/h}$, eli puolet alkuarvosta.
+**Järkevyys:** Kun $d = 1/\mu \approx 7{,}2\,\text{cm}$, annosnopeus on pienentynyt alkuarvostaan osuuteen $1/e \approx 0{,}37$. Puoliintumispaksuus on $\dfrac{\ln 2}{\mu} \approx 5{,}0\,\text{cm}$, ja kuvaajassa annosnopeus on kohdassa $5\,\text{cm}$ todella noin $40\,\mu\text{Sv/h}$, eli puolet alkuarvosta.
 
 ### b)
 **Annettu:** $\dot{H}_0 = 80\,\mu\text{Sv/h}$, $\mu = 0{,}1386\,\dfrac{1}{\text{cm}}$ ja $d = 18\,\text{cm}$
@@ -588,7 +588,7 @@ d &= \dfrac{\ln(80\,\mu\text{Sv/h} : 3{,}03\,\mu\text{Sv/h})}{0{,}1386\,\text{1/
 \end{aligned}
 $$
 **Vastaus:** Seinän pitää olla vähintään $24\,\text{cm}$ paksu. Tulos pyöristetään ylöspäin, koska $23\,\text{cm}$ antaisi annosnopeuden $3{,}3\,\mu\text{Sv/h}$ ja annoksen yli $1{,}0\,\text{mSv}$. Kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Paksuus $24\,\text{cm}$ on kuvaajan alueella (se päättyy kohtaan $25\,\text{cm}$), ja kuvaajalla annosnopeus on siinä noin $2{,}9\,\mu\text{Sv/h}$, alle rajan $3{,}03\,\mu\text{Sv/h}$. Seinän pitää olla paksumpi kuin nykyinen $18\,\text{cm}$, koska nykyinen seinä ylitti rajan.
+**Järkevyys:** Paksuus $24\,\text{cm}$ on kuvaajan alueella (se päättyy kohtaan $25\,\text{cm}$), ja kuvaajalla annosnopeus on siinä noin $2{,}9\,\mu\text{Sv/h}$, alle rajan $3{,}03\,\mu\text{Sv/h}$. Seinän pitää olla paksumpi kuin nykyinen $18\,\text{cm}$, koska nykyisen seinän takana annos ylittää rajan.
 **Oletukset:** Malli jättää sironnan huomiotta: seinästä ja ympäristöstä sironnut säteily tuo lisäannosta, joten todellinen annosnopeus on laskettua suurempi. Samoin tulos on liian pieni, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi todellinen seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä
@@ -610,7 +610,7 @@ $$.
 &\approx 6{,}6\,\mu\text{Sv/h}
 \end{aligned}
 $$.
-- d-kohdassa $d$ voidaan lukea suoraan kuvaajalta kohdasta, jossa annosnopeus on $3{,}0\,\mu\text{Sv/h}$, kun luku on noin $24\,\text{cm}$.
+- d-kohdassa $d$ voidaan lukea suoraan kuvaajalta kohdasta, jossa annosnopeus on $3{,}0\,\mu\text{Sv/h}$, jolloin tulokseksi saadaan noin $24\,\text{cm}$.
 
 ## fy9-moderni-s9
 
@@ -628,7 +628,7 @@ H_0 &= \dfrac{18\,000\,\text{km/s} - 0\,\text{km/s}}{250\,\text{Mpc} - 0\,\text{
 \end{aligned}
 $$
 **Vastaus:** $H_0 = 72\,\dfrac{\text{km/s}}{\text{Mpc}}$, kaksi merkitsevää numeroa kuten ruudukon pisteen arvot.
-**Järkevyys:** Galaksi, joka on $1\,\text{Mpc}$ päässä, etääntyisi vain $72\,\text{km/s}$, eli hitaasti avaruuden mittakaavassa. Kuvaajan pisteet ovat suoran lähellä, joten kulmakerroin kuvaa koko aineistoa.
+**Järkevyys:** Galaksi, joka on $1\,\text{Mpc}$:n päässä, etääntyisi vain nopeudella $72\,\text{km/s}$, eli hitaasti avaruuden mittakaavassa. Kuvaajan pisteet ovat suoran lähellä, joten kulmakerroin kuvaa koko aineistoa.
 
 ### b)
 **Annettu:** $v = 8400\,\text{km/s}$ ja $H_0 = 72\,\dfrac{\text{km/s}}{\text{Mpc}}$ a-kohdasta
@@ -673,7 +673,7 @@ $$
 ### d)
 **Kysytty:** miksi havainto kaikkien kaukaisten galaksien etääntymisestä ei tee Linnunradasta keskipistettä
 **Periaate:** Havainto kertoo etäisyyksien muutoksesta, ei paikasta, josta liike alkoi. Laajenevassa avaruudessa Hubblen laki näyttää samalta kaikkialla (luku *Maailmankaikkeuden kehitys*).
-**Mallivastaus:** Kuvaajan mukaan nopeus on suoraan verrannollinen etäisyyteen: kaksi kertaa kauempana oleva galaksi etääntyy kaksi kertaa nopeammin.
+**Mallivastaus:** Kuvaajan mukaan nopeus on suoraan verrannollinen etäisyyteen: galaksi, jonka etäisyys on kaksinkertainen, etääntyy kaksinkertaisella nopeudella.
 
 Sama suhde havaittaisiin mistä tahansa galaksista katsoen, joten jokainen havaitsija näkee kaikkien muiden etääntyvän itsestään ja pitäisi itseään keskipisteenä. Galaksit eivät liiku avaruuden läpi pois jostain tietystä pisteestä, vaan avaruus itse laajenee: etäisyydet kaikkien galaksien välillä kasvavat samalla tavalla.
 

@@ -5,7 +5,8 @@
    (The chapter-level "Arvioi osaamistasi", Osaan / Tarvitsen vielä harjoitusta, was removed by the teacher on
    2026-10-28: a written answer is self-assessed against its model answer's criteria in inquiry.js instead.)
    2. A multiple-choice task of an Esimerkkikoe (.mc, scripts/practice.py render_exam): when its solution is opened the
-      page marks each answer right or wrong and shows the points; no self-assessment after auto-graded choices.
+      page marks each answer right or wrong and shows the points; no self-assessment after auto-graded choices. Under a
+      wrong answer the chapter to revise it in appears (.mc-more, written by build.py; nothing new is stored).
    3. The exam's total (.exam-total): per section the points of its best `data-choose` tasks (self-assessed rubric
       points, or the page's multiple-choice points once checked), so the total never exceeds the exam's maximum.
    Selections are kept in this browser only (localStorage, as inquiry.js keeps predictions); nothing is sent. The page
@@ -75,6 +76,8 @@
         g.querySelectorAll('.mc-opt').forEach((o) => { o.classList.remove('mc-right', 'mc-wrong'); });
         g.querySelector(`input[value="${g.dataset.correct}"]`).closest('.mc-opt').classList.add('mc-right');
         if (sel && sel.value !== g.dataset.correct) sel.closest('.mc-opt').classList.add('mc-wrong');
+        const more = g.nextElementSibling;   // the chapter to revise, only under a wrong answer (work queue 117.6, KOE-10)
+        if (more && more.classList.contains('mc-more')) more.hidden = !(sel && sel.value !== g.dataset.correct);
       });
       line.textContent = msg('mc_score', { got: mcScore(task), max: Number(line.dataset.max) });
       task.dataset.checked = '1';

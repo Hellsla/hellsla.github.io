@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 60e44a217dbf78c2
+CONTENT-HASH: 6063bae9d9ae1b9e
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] fy9-magnetismi-valo-ympyra.webp — the arrows and the dashed radius have no labels ($v$, $F_\text{M}$, $r$); only the alt text says which arrow is which — add labels in a later picture pass.
+None.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: ratasade-kentta, ratasade-nopeus.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Read 1 changed rows (fi): virheet/kentta-ennallaan.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

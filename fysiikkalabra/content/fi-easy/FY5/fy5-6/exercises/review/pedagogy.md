@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 67dce1c3bd15b52c
+CONTENT-HASH: 9d3f90f8178528a2
 
 ## Blocking
-none
+- none
 
 ## Polish
-none
+- none
 
 ## Checked
-- Delta only.
-- γM = 3,98438·10^14 is used consistently in the changed substitutions; rounded results are unchanged.
-- The Kepler part c sentence now says clearly which planets the 0,2 % and 0,4 % cover.
-- The √10 rule is explained with its chapter.
+- Batch delta review: Judged solutions.md L297 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction. Also the 4 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

@@ -97,13 +97,13 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Ominaislämpökapasiteetteja: Kiinteät aineet*."
+        "Arvo löytyy MAFY-taulukosta *Ominaislämpökapasiteetteja: Kiinteät aineet*."
       ]
     },
     {
       "id": "fy3-6-L1-10",
       "level": 1,
-      "text": "Täyteen laskettuun ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$ vettä on massaltaan $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
+      "text": "Täydessä ammeessa on vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$:n vesimäärän massa on $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
       "kind": [
         "model",
         "reasoning"
@@ -171,7 +171,7 @@
       "id": "fy3-6-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ tuntematonta nestettä tasaisella $100\\,\\text{W}$:n teholla. Lämpötila mitataan minuutin välein, ja tulokset ovat taulukossa (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen.\n\na) Vedä lämpötila-aikakuvaajaan suora pisteiden lomaan. Se kulkee likimain pisteiden $(0\\,\\text{s};\\ 20{,}0\\,{}^\\circ\\text{C})$ ja $(300\\,\\text{s};\\ 34{,}2\\,{}^\\circ\\text{C})$ kautta. Laske suoran kulmakertoimen avulla nesteen ominaislämpökapasiteetti.\n\nb) Mikä neste on kyseessä? Perustele taulukon $c$-arvoilla.\n\nc) Nimeä yksi tapa pienentää lämpöhäviöitä tällaisessa kokeessa ja perustele, miksi se parantaa tulosta.\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ tuntematonta nestettä tasaisella $100\\,\\text{W}$:n teholla. Lämpötila mitataan minuutin välein, ja tulokset ovat taulukossa (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen.\n\na) Piirrä mittauspisteet $(t,T)$-koordinaatistoon ja sovita niihin suora. Se kulkee likimain pisteiden $(0\\,\\text{s};\\ 20{,}0\\,{}^\\circ\\text{C})$ ja $(300\\,\\text{s};\\ 34{,}2\\,{}^\\circ\\text{C})$ kautta. Laske suoran kulmakertoimen avulla nesteen ominaislämpökapasiteetti.\n\nb) Mikä neste on kyseessä? Perustele taulukon $c$-arvoilla.\n\nc) Nimeä yksi tapa pienentää lämpöhäviöitä tällaisessa kokeessa ja perustele, miksi se parantaa tulosta.\n\nAnna a)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "experiment"
@@ -216,7 +216,7 @@
     {
       "id": "fy3-6-L2-06",
       "level": 2,
-      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä samalla sähkövastuksen teholla. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti käyttämällä veden taulukkoarvoa. Vertaa nesteiden lämpötilan nousua ajassa $120\\,\\text{s}$.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kahta nestettä, A ja B, lämmitetään kahdessa samanlaisessa kalorimetrissä samalla sähkövastuksen teholla. Kummassakin on $0{,}40\\,\\text{kg}$ nestettä. Toinen neste on vettä ja toinen öljyä. Lämpötilat mitataan puolen minuutin välein (esimerkkiaineisto). Oleta, että kaikki vastuksen energia siirtyy nesteeseen. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Kumpi neste on vettä? Perustele.\n\nb) Laske öljyn ominaislämpökapasiteetti veden taulukkoarvon avulla. Vertaa sitä varten, kuinka paljon kummankin nesteen lämpötila nousee $120\\,\\text{s}$:n aikana.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "data",
         "reasoning"
@@ -263,7 +263,7 @@
     {
       "id": "fy3-6-L2-07",
       "level": 2,
-      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale, jonka lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOppilaan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.” Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Selitä, miksi oppilaan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Eristettyyn astiaan, jossa on $0{,}50\\,\\text{kg}$ vettä lämpötilassa $20\\,{}^\\circ\\text{C}$, pudotetaan $0{,}20\\,\\text{kg}$:n kuparikappale, jonka lämpötila on $100\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti ja lämpöhäviöt jätetään huomiotta.\n\nOpiskelijan ratkaisu: ”Lämpötilat tasoittuvat, joten loppulämpötila on alkulämpötilojen keskiarvo: $(100 + 20) : 2 = 60\\,{}^\\circ\\text{C}$.” Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Selitä, miksi opiskelijan ratkaisu on väärä.\n\nb) Laske oikea loppulämpötila.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "kind": [
         "error"
       ],
@@ -274,7 +274,7 @@
     {
       "id": "fy3-6-L2-08",
       "level": 2,
-      "text": "Uunista otettu $3{,}0\\,\\text{kg}$:n rautalevy jäähtyy lämpötilasta $220\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$. Raudan ominaislämpökapasiteetti on $450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Oppilas selvittää, kuinka paljon energiaa levyn ja ympäristön välillä siirtyy ja mihin suuntaan.\n\nRivi 1: $\\Delta T = 40\\,{}^\\circ\\text{C} - 220\\,{}^\\circ\\text{C}$, eli $\\Delta T = -180\\,\\text{K}$.\n\nRivi 2: $Q = c m \\Delta T$.\n\nRivi 3: $Q = 450 \\cdot 3{,}0 \\cdot (-180)$, eli $Q = -243\\,000\\,\\text{J}$.\n\nRivi 4: $Q$ on negatiivinen, joten levy luovuttaa ympäristöön $243\\,\\text{kJ}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
+      "text": "Uunista otettu $3{,}0\\,\\text{kg}$:n rautalevy jäähtyy lämpötilasta $220\\,{}^\\circ\\text{C}$ lämpötilaan $40\\,{}^\\circ\\text{C}$. Raudan ominaislämpökapasiteetti on $450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Opiskelija selvittää, kuinka paljon energiaa levyn ja ympäristön välillä siirtyy ja mihin suuntaan.\n\nRivi 1: $\\Delta T = 40\\,{}^\\circ\\text{C} - 220\\,{}^\\circ\\text{C}$, eli $\\Delta T = -180\\,\\text{K}$.\n\nRivi 2: $Q = c m \\Delta T$.\n\nRivi 3: $Q = 450 \\cdot 3{,}0 \\cdot (-180)$, eli $Q = -243\\,000\\,\\text{J}$.\n\nRivi 4: $Q$ on negatiivinen, joten levy luovuttaa ympäristöön $243\\,\\text{kJ}$.\n\nMikä rivi on väärin? Jos laskussa ei ole virhettä, valitse viimeinen vaihtoehto.",
       "kind": [
         "error",
         "reasoning"
@@ -285,19 +285,19 @@
       "choices": [
         {
           "text": "Rivi 1: lämpötilan muutoksen laskeminen",
-          "feedback": "Rivi 1 on oikein: $\\Delta T$ on loppulämpötila miinus alkulämpötila, ja jäähtyessä se on negatiivinen. Lämpötilan muutos on sama kelvineinä ja celsiusasteina, joten lukua $273$ ei lisätä. Jos rivin luulee virheelliseksi, ajattelee, että muutos pitää muuntaa kelvineiksi lisäämällä $273$."
+          "feedback": "Rivi 1 on oikein: $\\Delta T$ on loppulämpötila miinus alkulämpötila, ja jäähtyessä se on negatiivinen. Lämpötilan muutos on sama kelvineinä ja celsiusasteina, joten lukua $273$ ei lisätä. Jos valitsit tämän rivin, ajattelit ehkä, että muutos pitää muuntaa kelvineiksi lisäämällä $273$."
         },
         {
           "text": "Rivi 2: lämpömäärän kaava",
-          "feedback": "Rivi 2 on oikein: kun olomuoto ei muutu, $Q = c m \\Delta T$ kuvaa sekä lämpenemistä että jäähtymistä. Jäähtymiselle ei ole omaa kaavaa; merkki tulee $\\Delta T$:sta. Jos rivin luulee virheelliseksi, ajattelee, että jäähtymiseen tarvitaan eri kaava."
+          "feedback": "Rivi 2 on oikein: kun olomuoto ei muutu, $Q = c m \\Delta T$ kuvaa sekä lämpenemistä että jäähtymistä. Jäähtymiselle ei ole omaa kaavaa; merkki tulee $\\Delta T$:sta. Jos valitsit tämän rivin, ajattelit ehkä, että jäähtymiseen tarvitaan eri kaava."
         },
         {
           "text": "Rivi 3: sijoitus ja laskutoimitus",
-          "feedback": "Rivi 3 on oikein: $450 \\cdot 3{,}0 = 1350$ ja $1350 \\cdot (-180) = -243\\,000$. Perusyksiköillä tulos on jouleina. Jos rivin luulee virheelliseksi, ajattelee, että miinusmerkki on laskuvirhe, koska lämpömäärän pitäisi aina olla positiivinen."
+          "feedback": "Rivi 3 on oikein: $450 \\cdot 3{,}0 = 1350$ ja $1350 \\cdot (-180) = -243\\,000$. Perusyksiköillä tulos on jouleina. Jos valitsit tämän rivin, ajattelit ehkä, että miinusmerkki on laskuvirhe, koska lämpömäärän pitäisi aina olla positiivinen."
         },
         {
           "text": "Rivi 4: tuloksen tulkinta",
-          "feedback": "Rivi 4 on oikein: negatiivinen $Q$ tarkoittaa, että levy luovuttaa energiaa. Jos rivin luulee virheelliseksi, ajattelee, että levyyn siirtyy energiaa, vaikka se jäähtyy."
+          "feedback": "Rivi 4 on oikein: negatiivinen $Q$ tarkoittaa, että levy luovuttaa energiaa. Jos valitsit tämän rivin, ajattelit ehkä, että levyyn siirtyy energiaa, vaikka se jäähtyy."
         },
         {
           "text": "Laskussa ei ole virhettä",

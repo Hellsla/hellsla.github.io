@@ -1,6 +1,6 @@
 # Sovella itsenäisesti FY6 (fi): science packet
 
-Course: FY6 Sähkö, 2 op. Content hash now: 27b428eedd0ad15c (python scripts/practice.py hash FY6). Reports: science=stale, pedagogy=stale, visual=stale
+Course: FY6 Sähkö, 2 op. Content hash now: 600f805af57875bb (python scripts/practice.py hash FY6). Reports: science=stale, pedagogy=stale, visual=stale
 
 ## Scope
 Central contents: jännite ja sähkövirta tasavirtapiireissä; resistanssi ja Ohmin laki; sähköteho ja Joulen laki; vastusten kytkennät ja Kirchhoffin lait; akut ja akun latauspiiri; Coulombin laki ja homogeeninen sähkökenttä; potentiaalienergia ja potentiaali homogeenisessa sähkökentässä; kondensaattori ja kondensaattorin energia; puolijohteet, diodi ja LED komponentteina virtapiirissä; sähköturvallisuus: sulake, suojausluokitus ja läpilyöntilujuus
@@ -46,7 +46,7 @@ practice.py check: OK
 {"fy6-s1-fit-slope": -1.1943, "fy6-s1-fit-icpt": 4.598, "fy6-s1-slope": -1.2, "fy6-s1-b-E": 4.6, "fy6-s1-b-Rs": 1.2, "fy6-s1-Ik": 3.833, "fy6-s1-c-P": 2.0, "fy6-s1-c-I": 0.5, "fy6-s1-c-Pbatt": 0.3, "fy6-s1-c-osuus": 13.04, "fy6-s1-c-U": 4.0, "fy6-s1-d-dRs": 0.08, "fy6-s1-d-maxres": 0.02, "fy6-s2-RA": 6.0, "fy6-s2-RB": 12.0, "fy6-s2-Rp": 4.0, "fy6-s2-Rtot": 4.8, "fy6-s2-a": 2.5, "fy6-s2-a-UL": 10.0, "fy6-s2-b": 16.667, "fy6-s2-b-PB": 8.333, "fy6-s2-b-Pc": 5.0, "fy6-s2-b-Pbatt": 30.0, "fy6-s2-b-eff": 0.8333, "fy6-s2-c-I": 1.7647, "fy6-s2-c-UA": 10.5882, "fy6-s2-c-PA": 18.685, "fy6-s2-c-Pc": 2.491, "fy6-s2-c-Ucable": 1.412, "fy6-s2-c-Ucable0": 2.0, "fy6-s2-RC": 4.0, "fy6-s2-d-Rp": 2.0, "fy6-s2-d": 4.2857, "fy6-s2-d-UL": 8.571, "fy6-s2-d-PC": 18.367, "fy6-s2-d-Pc": 14.694, "fy6-s3-a-E": 300000, "fy6-s3-a": 1.8e-07, "fy6-s3-a-G": 3.924e-09, "fy6-s3-a-ratio": 45.87, "fy6-s3-a-Eair": 0.1, "fy6-s3-a-acc": 450.0, "fy6-s3-b": 13.416, "fy6-s3-b-W": 3.6e-08, "fy6-s3-b-Wg": 7.848e-10, "fy6-s3-c-Ek": 5e-09, "fy6-s3-c-share": 0.1389, "fy6-s3-c-rest": 3.1e-08, "fy6-s3-d": 3.2356799999999993e-09, "fy6-s3-d-vsF": 0.018, "fy6-s3-d-vsG": 0.825, "fy6-s4-a": 14.85, "fy6-s4-b-W": 6.864, "fy6-s4-b-Eb": 7.986, "fy6-s4-b-share": 46.22, "fy6-s4-c": 26.4, "fy6-s4-c-dQ": 26.4, "fy6-s4-c-P": 6864.0, "fy6-s4-Qa": 0.099, "fy6-s4-d-I": 0.3}
 
 ## Your job
-Judge the files below as the science reviewer (.claude/agents/science-reviewer.md, "Sovella itsenäisesti"). Write content/fi/FY6/sovella/review/science.md: line 1 `VERDICT: PASS|FAIL`, line 2 `CONTENT-HASH: 27b428eedd0ad15c`, then Blocking, Polish, Checked (under 400 words).
+Judge the files below as the science reviewer (.claude/agents/science-reviewer.md, "Sovella itsenäisesti"). Write content/fi/FY6/sovella/review/science.md: line 1 `VERDICT: PASS|FAIL`, line 2 `CONTENT-HASH: 600f805af57875bb`, then Blocking, Polish, Checked (under 400 words).
 
 ## content/fi/FY6/sovella/tasks.json
 ```
@@ -59,14 +59,14 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
       "rasti": true,
       "source": "example",
       "source_note": "Mittaustulokset on laadittu tehtävää varten, mutta ne ovat samaa suuruusluokkaa kuin uuden litteän taskulamppupariston mittauksessa.",
-      "text": "Oppilas tutkii uutta litteää taskulamppuparistoa, jonka kyljessä lukee $4{,}5\\,\\text{V}$. Hän kytkee paristoon säädettävän vastuksen ja ampeerimittarin sekä jännitemittarin suoraan pariston napoihin (kuva). Hän säätää vastuksesta virran ja lukee sitä vastaavan napajännitteen $U$. Mittarit näyttävät virran $0{,}01\\,\\text{A}$:n ja jännitteen $0{,}01\\,\\text{V}$:n tarkkuudella. Oppilas mittasi virran kasvavassa järjestyksessä, ja piiri oli kytkettynä kunkin lukeman ajan noin minuutin. Paristo lämpeni mittausten aikana hieman, ja jännite näytti laskevan hitaasti myös silloin, kun virtaa ei muutettu. Tätä jännitteen hidasta muutosta ajan kuluessa kutsutaan ryömimiseksi. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Sarjan jälkeen oppilas mittasi jännitteen vielä kerran virralla $0{,}10\\,\\text{A}$: lukema oli $4{,}45\\,\\text{V}$ eli $0{,}03\\,\\text{V}$ pienempi kuin sarjan alussa.\n\nMittaustulokset (virta $I$, napajännite $U$):\n\n- $I = 0{,}10\\,\\text{A}$, $U = 4{,}48\\,\\text{V}$\n- $I = 0{,}20\\,\\text{A}$, $U = 4{,}37\\,\\text{V}$\n- $I = 0{,}30\\,\\text{A}$, $U = 4{,}22\\,\\text{V}$\n- $I = 0{,}40\\,\\text{A}$, $U = 4{,}13\\,\\text{V}$\n- $I = 0{,}50\\,\\text{A}$, $U = 3{,}99\\,\\text{V}$\n- $I = 0{,}60\\,\\text{A}$, $U = 3{,}89\\,\\text{V}$",
+      "text": "Opiskelija tutkii uutta litteää taskulamppuparistoa, jonka kyljessä lukee $4{,}5\\,\\text{V}$. Hän kytkee paristoon säädettävän vastuksen ja virtamittarin sekä jännitemittarin suoraan pariston napoihin (kuva). Hän säätää virtaa vastuksen avulla ja lukee kutakin virtaa vastaavan napajännitteen $U$. Mittarit näyttävät virran $0{,}01\\,\\text{A}$:n ja jännitteen $0{,}01\\,\\text{V}$:n tarkkuudella. Opiskelija mittasi virran kasvavassa järjestyksessä, ja piiri oli kytkettynä kunkin lukeman ajan noin minuutin. Paristo lämpeni mittausten aikana hieman, ja jännite näytti laskevan hitaasti myös silloin, kun virtaa ei muutettu. Tätä jännitteen hidasta muutosta ajan kuluessa kutsutaan ryömimiseksi. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Sarjan jälkeen opiskelija mittasi jännitteen vielä kerran virralla $0{,}10\\,\\text{A}$: lukema oli $4{,}45\\,\\text{V}$ eli $0{,}03\\,\\text{V}$ pienempi kuin sarjan alussa.\n\nMittaustulokset (virta $I$, napajännite $U$):\n\n- $I = 0{,}10\\,\\text{A}$, $U = 4{,}48\\,\\text{V}$\n- $I = 0{,}20\\,\\text{A}$, $U = 4{,}37\\,\\text{V}$\n- $I = 0{,}30\\,\\text{A}$, $U = 4{,}22\\,\\text{V}$\n- $I = 0{,}40\\,\\text{A}$, $U = 4{,}13\\,\\text{V}$\n- $I = 0{,}50\\,\\text{A}$, $U = 3{,}99\\,\\text{V}$\n- $I = 0{,}60\\,\\text{A}$, $U = 3{,}89\\,\\text{V}$",
       "figure": "fy6-sovella/fy6-s1-circuit",
       "parts": [
         {
           "id": "a",
           "kind": "graph",
           "points": 4,
-          "text": "Oppilas haluaa selvittää, miten pariston napajännite riippuu virrasta. Valitse paristolle sopiva malli ja esitä aineisto kuvaajana, josta mallin suureet voi lukea.",
+          "text": "Opiskelija haluaa selvittää, miten pariston napajännite riippuu virrasta. Valitse paristolle sopiva malli ja esitä aineisto kuvaajana, josta mallin suureet voi lukea.",
           "criteria": [
             {
               "text": "Kirjoitin pariston mallin, jossa on jännitelähde ja sisäinen resistanssi ($U = E - R_\\text{s} I$), ja valitsin kuvaajan suureiksi $I$ ja $U$.",
@@ -212,7 +212,7 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
       "rasti": true,
       "source": "example",
       "source_note": "Kaapelin resistanssi ja lamppujen tiedot ovat keksittyjä, mutta samaa suuruusluokkaa kuin 12 voltin mökkisähköjärjestelmässä.",
-      "text": "Mökin pihavalot saavat sähkönsä $12{,}0\\,\\text{V}$:n akustosta. Akustolta lamppuihin johtaa pitkä kaapeli, jonka molempien johtimien yhteinen resistanssi on $0{,}80\\,\\Omega$. Piirissä on akuston jälkeen sulake. Kaapelin päässä on kaksi rinnan kytkettyä lamppua (kuva). Lamppu A on merkitty $12\\,\\text{V},\\ 24\\,\\text{W}$ ja lamppu B $12\\,\\text{V},\\ 12\\,\\text{W}$: merkintä kertoo tehon, kun lamppuun kytketään nimellisjännite. Oleta lamppujen resistanssit vakioiksi. Akuston sisäinen resistanssi on niin pieni, että sen voi jättää huomiotta.\n\nMuita tietoja:\n\n- sulakkeen nimellisvirta on $3{,}15\\,\\text{A}$\n- kaapeli kestää pitkäaikaisesti enintään $4{,}0\\,\\text{A}$ virran",
+      "text": "Mökin pihavalot saavat sähkönsä $12{,}0\\,\\text{V}$:n akustosta. Akustolta lamppuihin johtaa pitkä kaapeli, jonka molempien johtimien yhteinen resistanssi on $0{,}80\\,\\Omega$. Piirissä on akuston jälkeen sulake. Kaapelin päässä on kaksi rinnan kytkettyä lamppua (kuva). Lamppu A on merkitty $12\\,\\text{V},\\ 24\\,\\text{W}$ ja lamppu B $12\\,\\text{V},\\ 12\\,\\text{W}$: merkintä kertoo tehon, kun lamppuun kytketään nimellisjännite. Oleta lamppujen resistanssit vakioiksi. Akuston sisäinen resistanssi on niin pieni, että sen voi jättää huomiotta.\n\nMuita tietoja:\n\n- sulakkeen nimellisvirta on $3{,}15\\,\\text{A}$\n- kaapeli kestää pitkäaikaisesti enintään $4{,}0\\,\\text{A}$:n virran",
       "figure": "fy6-sovella/fy6-s2-circuit",
       "parts": [
         {
@@ -308,7 +308,7 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Omistaja lisää piiriin rinnan kolmannen lampun C, joka on merkitty $12\\,\\text{V},\\ 36\\,\\text{W}$. Kuinka suuri virta akustosta tulee nyt kulkemaan? Arvioi, toimiiko piirin suojaus, ja perustele, millä perusteella sulakkeen nimellisvirta valitaan. Laske myös lamppujen jännite.",
+          "text": "Omistaja lisää piiriin rinnan kolmannen lampun C, joka on merkitty $12\\,\\text{V},\\ 36\\,\\text{W}$. Kuinka suuri virta akustosta nyt kulkee? Arvioi, toimiiko piirin suojaus, ja selitä, millä perusteella sulakkeen nimellisvirta valitaan. Laske myös lamppujen jännite.",
           "answer": {
             "value": 4.3,
             "unit": "A",
@@ -352,7 +352,7 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
       "title": "Ruiskumaalaus",
       "rasti": true,
       "source": "example",
-      "source_note": "Suuruusluokat ovat samaa luokkaa kuin teollisessa sähköstaattisessa ruiskumaalauksessa, mutta tehtävän arvot on pyöristetty ja yksinkertaistettu.",
+      "source_note": "Arvot ovat samaa suuruusluokkaa kuin teollisessa sähköstaattisessa ruiskumaalauksessa, mutta tehtävän arvot on pyöristetty ja yksinkertaistettu.",
       "text": "Autonosa maalataan sähköstaattisella ruiskulla. Suutinlevyn potentiaali on $+60\\,\\text{kV}$ ja maadoitettu työkappale on $20\\,\\text{cm}$:n päässä. Suuttimesta lähtevät maalipisarat saavat positiivisen varauksen, ja ne kulkevat työkappaletta kohti. Oletetaan, että suutinlevyn ja työkappaleen välinen sähkökenttä on homogeeninen (kuva).\n\nYksi maalipisara:\n\n- massa $4{,}0 \\cdot 10^{-10}\\,\\text{kg}$\n- varaus $q = +6{,}0 \\cdot 10^{-13}\\,\\text{C}$\n- lähtee levosta suutinlevyltä\n\nMuita tietoja: ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$, putoamiskiihtyvyys $9{,}81\\,\\text{m/s}^2$ ja Coulombin lain vakio $k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$.",
       "figure": "fy6-sovella/fy6-s3-field",
       "parts": [
@@ -360,35 +360,35 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri sähkövoima pisaraan vaikuttaa? Arvioi, mitä muita voimia pisaraan vaikuttaa ja ovatko ne merkittäviä, ja arvioi, kestääkö ilma kentän.",
+          "text": "Pisara on matkalla suutinlevyltä alas kohti työkappaletta. Piirrä pisaran voimakuvio ja nimeä voimat. Laske sähköisen voiman suuruus ja arvioi, mitkä voimista ovat merkittäviä. Kestääkö ilma levyjen välisen kentän?",
           "answer": {
             "value": 1.8e-07,
             "unit": "N",
             "tolerance": 0.03
           },
           "criteria": [
-            {
-              "key": "equation",
-              "points": 1,
-              "detail": "Homogeenisessa kentässä $E = \\tfrac{U}{d}$ ja pisaraan vaikuttaa voima $F = qE$."
-            },
-            {
-              "key": "calculation",
-              "points": 1,
-              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
-            },
-            {
-              "key": "units_precision",
-              "points": 1,
-              "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$"
-            },
-            {
-              "text": "Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
-              "tag": "math",
-              "points": 1,
-              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
-            }
-          ]
+    {
+     "key": "fbd_directions",
+     "points": 1,
+     "detail": "Voimakuviossa sähköinen voima ja paino osoittavat alaspäin ja ilmanvastus ylöspäin, ja voimat on nimetty."
+    },
+    {
+     "key": "equation",
+     "points": 1,
+     "detail": "$E = U : d$ ja $F = qE$ on ratkaistu oikein."
+    },
+    {
+     "key": "units_precision",
+     "points": 1,
+     "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$ oikealla yksiköllä."
+    },
+    {
+     "text": "Vertasin pisaran painoa sähköiseen voimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
+     "tag": "math",
+     "points": 1,
+     "detail": "Painoa on verrattu sähköiseen voimaan, ilmanvastuksen merkitys on arvioitu (kasvaa nopeuden mukana) ja kenttää on verrattu läpilyöntilujuuteen."
+    }
+   ]
         },
         {
           "id": "b",
@@ -430,7 +430,7 @@ Judge the files below as the science reviewer (.claude/agents/science-reviewer.m
           "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta. Laske, kuinka suuri osa sähkökentän tekemästä työstä muuttuu liike-energiaksi, ja päättele, minne loput siirtyy.",
           "criteria": [
             {
-              "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähkövoima.",
+              "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähköinen voima.",
               "tag": "concept",
               "points": 1
             },
@@ -671,12 +671,12 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$, jotta pisteiden vähäine
 ### b)
 **Annettu:** a-kohdan suora, jolta luetaan pisteet $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$
 **Kysytty:** lähdejännite $E$ ja sisäinen resistanssi $R_\text{s}$
-**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suoran leikkauskohta pystyakselilla on virran arvolla nolla, jolloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
+**Periaate:** Mallin mukaan napajännite on $U = E - R_\text{s} I$. Suora leikkaa pystyakselin, kun virta on nolla. Silloin pariston sisällä ei synny jännitehäviötä, joten leikkauskohta on $E$. Kulmakerroin kertoo, kuinka paljon napajännite laskee virran kasvaessa, joten se on $-R_\text{s}$.
 **Kuvaajan lukeminen:** Kulmakerroin luetaan piirretyn suoran kahdesta kaukana toisistaan olevasta pisteestä eikä vierekkäisistä mittauspisteistä: $(0{,}10\,\text{A};\ 4{,}48\,\text{V})$ ja $(0{,}60\,\text{A};\ 3{,}88\,\text{V})$. Niiden välillä $\Delta I = 0{,}50\,\text{A}$ ja $\Delta U = -0{,}60\,\text{V}$ (kuvaajan kulmakertoimen kolmio). Suora leikkaa pystyakselin kohdassa $4{,}60\,\text{V}$.
 **Kaava:** $$\begin{aligned} U &= E - R_\text{s} I \\ \dfrac{\Delta U}{\Delta I} &= -R_\text{s} \\ R_\text{s} &= -\dfrac{\Delta U}{\Delta I} \\ E &= U + R_\text{s} I \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännite on voltteina ja virta ampeereina, ja $1\,\text{V/A} = 1\,\Omega$.
 **Sijoitus:** $R_\text{s} = -\dfrac{-0{,}60\,\text{V}}{0{,}50\,\text{A}} = 1{,}2\,\Omega$ ja $E = 4{,}48\,\text{V} + 1{,}2\,\Omega \cdot 0{,}10\,\text{A} = 4{,}48\,\text{V} + 0{,}12\,\text{V} = 4{,}60\,\text{V}$
-**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajalta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
+**Vastaus:** $E \approx 4{,}6\,\text{V}$ ja $R_\text{s} \approx 1{,}2\,\Omega$, kaksi merkitsevää numeroa, koska kulmakerroin luetaan kuvaajasta eikä sitä voi lukea tarkemmin kuin kahden numeron tarkkuudella.
 **Järkevyys:** Lähdejännite on hieman pariston nimellisjännitettä $4{,}5\,\text{V}$ suurempi, mikä sopii uudelle paristolle. Sisäinen resistanssi on ohmin luokkaa, kuten litteillä taskulamppuparistoilla. Oikosulkuvirta olisi $\dfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$.
 
 ### c)
@@ -700,7 +700,7 @@ Koska aika ja virta kasvavat yhtä aikaa, ajan vaikutus sekoittuu kulmakertoimee
 
 Lämpeneminen muuttaa myös $R_\text{s}$:ää mittauksen aikana (yleensä pienentää sitä), joten sen vaikutuksen suunta on epävarma.
 
-Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin ensin tuoreella paristolla.
+Lähdejännitteeseen vaikutus on pieni, koska pienimmän virran mittaus tehtiin ensimmäisenä, kun paristo oli vielä tuore.
 
 *Ryöminnän suuruus.* Ryömintä tarkoittaa jännitteen hidasta muutosta ajan kuluessa silloin, kun virta pysyy samana, ja ryöminnän suuruutta kuvaa jännitteen muutosnopeus eli muutos aikayksikössä. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa, joka on vain alle millimetri sekunnissa (noin $0{,}07\,\text{mm/s}$ kuparijohtimessa, jonka poikkipinta-ala on $0{,}5\,\text{mm}^2$ ja virta $0{,}5\,\text{A}$). Ryömintä osoittaa, että malli on idealisoitu: se käsittelee $E$:tä ja $R_\text{s}$:ää vakioina, vaikka todellinen paristo purkautuu ja lämpenee mittauksen aikana. Uusi mittaus virralla $0{,}10\,\text{A}$ antoi $4{,}45\,\text{V}$ eli $0{,}03\,\text{V}$ vähemmän kuin sarjan alussa. Sarjassa oli kuusi lukemaa, kukin noin minuutin ajan, joten jännitteen muutosnopeus on noin $\dfrac{0{,}03\,\text{V}}{6\,\text{min}} \approx 0{,}005\,\text{V/min}$. Pahimmillaan viimeinen piste on siis noin $0{,}03\,\text{V}$ liian alhaalla, ja kulmakerroin on liian suuri enintään $\dfrac{0{,}03\,\text{V}}{0{,}50\,\text{A}} = 0{,}06\,\Omega$.
 
@@ -780,23 +780,27 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 - Rinnankytkennän resistanssi lasketaan summana $6{,}0\,\Omega + 12\,\Omega$ tai korvaavaksi resistanssiksi saadaan käänteisluku, jota ei muuteta takaisin ($\tfrac{1}{4{,}0\,\Omega} = 0{,}25\,\text{S}$ kirjoitetaan resistanssiksi $0{,}25\,\Omega$).
 - Lamppujen jännitteeksi otetaan koko akuston jännite $12{,}0\,\text{V}$, ja kaapelin jännitehäviö unohdetaan.
 - c-kohdassa päätellään, että lamppu A ei muutu lainkaan, koska se on rinnan: unohdetaan, että kaapeli on sarjassa.
-- d-kohdassa sulakkeen ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
+- d-kohdassa sulakkeen nimellisvirran ylittyminen todetaan, mutta sulakkeen tarkoitusta kaapelin suojaajana ei selitetä.
 
 ## fy6-s3
 
 ### a)
 **Annettu:** potentiaaliero $U = 60\,\text{kV} = 6{,}0 \cdot 10^{4}\,\text{V}$, etäisyys $d = 20\,\text{cm}$, varaus $q = 6{,}0 \cdot 10^{-13}\,\text{C}$ ja massa $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$
-**Kysytty:** pisaraan vaikuttava sähkövoima $F$, painon merkitys ja kipinöinnin mahdollisuus
-**Periaate:** Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaaliero jaettuna etäisyydellä. Positiivisesti varautuneeseen pisaraan vaikuttaa kentän suuntainen voima, joten pisara kulkee kohti pienempää potentiaalia eli maadoitettua työkappaletta. Painon merkitys arvioidaan vertaamalla sitä sähkövoimaan, ja kipinöinti kentän voimakkuutta ilman läpilyöntilujuuteen.
+**Kysytty:** pisaran voimakuvio, sähköisen voiman suuruus $F$, voimien merkitys ja se, kestääkö ilma kentän
+**Periaate:** Voimakuviossa pisaraan vaikuttavat sähköinen voima $F = qE$ alaspäin, paino $G = mg$ alaspäin ja ilmanvastus liikkeen suuntaa vastaan eli ylöspäin.
+
+<svg …figure from figures.py…>
+
+Levyjen välissä on homogeeninen sähkökenttä, jonka voimakkuus on potentiaaliero jaettuna etäisyydellä.
 **Kaava:** $E = \dfrac{U}{d}$ ja $F = qE$
 **Muunnokset:** $20\,\text{cm} = 0{,}20\,\text{m}$ ja $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6{,}0 \cdot 10^{4}\,\text{V}$.
-**Sijoitus:** $E = \dfrac{6{,}0 \cdot 10^{4}\,\text{V}}{0{,}20\,\text{m}} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
+**Sijoitus:** $E = U : d = 60\,\text{kV} : 0{,}20\,\text{m} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = qE = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
 **Vastaus:** $F \approx 1{,}8 \cdot 10^{-7}\,\text{N}$ kentän suuntaan kohti työkappaletta, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pisaran paino on $mg = 4{,}0 \cdot 10^{-10}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}9 \cdot 10^{-9}\,\text{N}$, eli vain noin $2\,\%$ sähkövoimasta, joten painon voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kentän voimakkuus $$3{,}0 \cdot 10^{5}\,\text{V/m} = 0{,}30\,\text{MV/m}$$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten kipinöintiä ei synny.
+**Järkevyys:** Paino on noin $3{,}9 \cdot 10^{-9}\,\text{N}$ eli noin $2\,\%$ sähköisestä voimasta, joten sen voi jättää pois. Ilmanvastus on lähdössä nolla, mutta kasvaa nopeuden mukana ja on lopulta merkittävä. Kenttä $0{,}30\,\text{MV/m}$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten ilma kestää sen.
 
 ### b)
 **Annettu:** $q = 6{,}0 \cdot 10^{-13}\,\text{C}$, $U = 6{,}0 \cdot 10^{4}\,\text{V}$, $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$ ja pisara lähtee levosta
-**Kysytty:** pisaran nopeus $v$ osuessaan työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
+**Kysytty:** pisaran nopeus $v$, kun pisara osuu työkappaleeseen; oletus: paino ja ilmanvastus jätetään pois
 **Periaate:** Sähkökentän pisaraan tekemä työ on varaus kertaa potentiaaliero, $W = qU$, ja se kasvattaa pisaran liike-energiaa. Paino ja ilmanvastus jätetään pois, joten muita voimia ei ole. Tällä tavalla riittää tietää potentiaaliero, eikä kentän voimakkuutta tai kiihtyvyyttä tarvita.
 **Kaava:** $$\begin{aligned} W &= qU \\ W &= \Delta E_\text{k} = \dfrac{1}{2} m v^2 - 0 \\ qU &= \dfrac{1}{2} m v^2 \\ v &= \sqrt{\dfrac{2 q U}{m}} \end{aligned}$$
 **Muunnokset:** Ei tarvita, kaikki suureet ovat perusyksiköissä; $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
@@ -806,7 +810,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 
 ### c)
 **Kysytty:** miksi mitattu osumanopeus $5{,}0\,\text{m/s}$ on paljon pienempi kuin b-kohdan tulos ja minne sähkökentän tekemä työ jää
-**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähkövoima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
+**Periaate:** B-kohdan malli jätti ilmanvastuksen pois. Ilmanvastus vaikuttaa pisaran liikkeen suuntaa vastaan, ja sen tekemä työ on negatiivista. Kun pisaran nopeus kasvaa, ilmanvastus kasvaa, ja pisara etenee nopeudella, jolla ilmanvastus ja sähköinen voima ovat likimain yhtä suuret. Energian säilymisen mukaan sähkökentän tekemä työ ei häviä, vaan se siirtyy muualle.
 **Mallivastaus:** *Selitys.* B-kohdan nopeus $13\,\text{m/s}$ olisi mahdollinen vain tyhjiössä. Ilmassa ilmanvastus rajoittaa nopeuden paljon pienemmäksi, joten b-kohdan tulos on pisaran suurin mahdollinen nopeus eli yläraja.
 
 *Laskenta.* Pisaran todellinen liike-energia on $$\begin{aligned} \dfrac{1}{2} m v^2 &= \dfrac{1}{2} \cdot 4{,}0 \cdot 10^{-10}\,\text{kg} \\ &\cdot (5{,}0\,\text{m/s})^2 \\ &= 5{,}0 \cdot 10^{-9}\,\text{J} \end{aligned}$$. Sähkökentän tekemä työ on $3{,}6 \cdot 10^{-8}\,\text{J}$, joten liike-energiaksi päätyy vain $\dfrac{5{,}0 \cdot 10^{-9}\,\text{J}}{3{,}6 \cdot 10^{-8}\,\text{J}} \approx 14\,\%$.
@@ -830,7 +834,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 - b-kohdan voi ratkaista myös kiihtyvyydestä: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ ja $v = \sqrt{2 a d}$, kunhan ratkaisu perustuu a-kohdan voimaan ja matkaan $0{,}20\,\text{m}$. Täyttää rastit *Käytin energiaperiaatetta tai voiman…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ### Yleisiä virheitä
-- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kenttä saadaan väärin tuhatkertaisena tai tuhannesosana.
+- Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kentän voimakkuudeksi saadaan tuhatkertainen arvo tai tuhannesosa oikeasta.
 - Voimaksi lasketaan $U : d$, jolloin kentän voimakkuus sekoitetaan voimaan.
 - b-kohdassa käytetään kaavaa $v = \sqrt{2 a d}$ kiihtyvyydellä $g$ tai lasketaan työ painosta.
 - Pisaran energian ilmoitetaan "häviävän" tai "hukkuvan"; energia siirtyy ilmaan, jonka sisäenergia kasvaa, ja sieltä lämpönä ympäristöön.
@@ -990,6 +994,7 @@ solutions.md. Three are task figures (the measuring circuit of s1, the lamp circ
 no answer; fy6-s1-graph is the model graph of s1 a. Circuit diagrams with IEC symbols: resistor a rectangle, cell a long
 thin (+) and a short thick (-) plate, lamp a circle with a cross, meters circles with their letter, fuse a rectangle with
 a line through it; conventional current + -> - in violet (#7048e8) as in the other FY6 chapters; field lines green."""
+from fbd import FBD, BODY
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, HOT, HOT_LIGHT, COLD, GLASS, GOOD, n
 
 CUR = "#7048e8"     # conventional current
@@ -1049,7 +1054,7 @@ def new(fid, h, label):
 # --- fy6-s1 task figure: the measuring circuit -------------------------------------------------------------------
 def circuit1():
     f = new("fy6-s1-circuit", 310, "Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plusnapa ylhäällä. "
-            "Plusnavalta johdin kulkee ylhäällä ampeerimittarin A kautta oikealle ja alas säädettävän vastuksen R kautta takaisin "
+            "Plusnavalta johdin kulkee ylhäällä virtamittarin A kautta oikealle ja alas säädettävän vastuksen R kautta takaisin "
             "miinusnavalle. Jännitemittari V on kytketty suoraan pariston napojen väliin. Violetit nuolet näyttävät virran I "
             "suunnan plusnavalta kuorman kautta miinusnavalle.")
     xb, xv, xr, top, bot = 90, 200, 500, 70, 270
@@ -1149,8 +1154,24 @@ def field3():
     return f.svg()
 
 
-FIGURES = {"fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
+# --- fy6-s3 a, model free-body diagram: the droplet in flight; lengths show only which is longest and shortest -----
+def forces3():
+    f = Fig("fy6-s3-forces", 296, "Voimakuvio, nuolet eivät ole mittakaavassa: maalipisara pienenä ympyränä. Pisarasta lähtee alaspäin kaksi voimaa: pitkä sähköinen voima F ja selvästi lyhyempi paino G keskipisteestä. Ilmanvastus F v osoittaa ylöspäin, ja sen nuolen kärki koskettaa pisaraa alhaalta.", width=300)
+    cx, cy, r, dx = 150, 60, 55, 44
+    f.circle(cx, cy, r, BODY, INK, 2.5)                      # a round droplet; FBD's rectangle is only its bounding box
+    d = FBD(f, 1, body=(cx, cy, 2 * r, 2 * r), a_dir=(0, -1), draw_body=False)        # drawn lengths, not newtons
+    d.force("F", (0, -200), (cx - 28, cy), "electric", lab=(-26, -10))
+    d.force("G", (0, -85), (cx, cy), "gravity", lab=(26, -8))
+    d.force("F_v", (0, 95), (cx + dx, cy + (r * r - dx * dx) ** 0.5), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}",
+            lab=(24, -10), push=True)
+    d.draw()
+    f.tex(150, 283, r"\text{Nuolet eivät ole mittakaavassa.}", "middle", INK, size=18, w=300)
+    return f.svg()
+
+
+FIGURES = {"fy6-s3-forces": forces3, "fy6-s1-circuit": circuit1, "fy6-s1-graph": graph1, "fy6-s2-circuit": circuit2, "fy6-s3-field": field3}
 REUSE = {
+    "fy6-s3-forces": "reveals: the model free-body diagram of task fy6-s3 a (its solution)",
     "fy6-s1-circuit": "safe: the measuring circuit of the battery experiment (task fy6-s1)",
     "fy6-s1-graph": "reveals: the model graph, line and values of task fy6-s1 a and b (its solution)",
     "fy6-s2-circuit": "safe: the cable, fuse and two lamps with their ratings, no results (task fy6-s2)",

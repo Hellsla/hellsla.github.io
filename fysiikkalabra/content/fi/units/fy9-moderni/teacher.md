@@ -12,7 +12,7 @@
 Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys vastaa yhtä lukua:
 
 - Kysymys 1: intensiteetti ei muuta fotonin energiaa (luku *Valosähköinen ilmiö ja fotoni*).
-- Kysymys 2: atomi absorboi vain tasojen erotuksen suuruisen fotonin (luku *Vetyatomin energiatasot ja Bohrin malli*).
+- Kysymys 2: atomi absorboi vain fotonin, jonka energia on tasojen erotus (luku *Vetyatomin energiatasot ja Bohrin malli*).
 - Kysymys 3: LEDin kynnysjännite ja valon väri (luku *LEDin valo ja Planckin vakion mittaaminen*).
 - Kysymys 4: hajoaminen puolittaa jäljellä olevan (luku *Hajoamislaki ja puoliintumisaika*).
 - Kysymys 5: beeta miinus -hajoamisen tytärydin (luku *Atomiydin ja radioaktiivinen hajoaminen*).

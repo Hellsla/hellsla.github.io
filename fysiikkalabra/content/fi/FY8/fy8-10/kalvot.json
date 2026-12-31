@@ -172,7 +172,7 @@
      "p": "**C:** kasvaa ensin jyrkästi, on suurin keskiraskailla ytimillä ja pienenee loivasti raskaimpia kohti."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee. Älä paljasta ennen simulaatiota, jos haluat oppilaiden löytävän muodon itse."
+   "notes": "Jokainen valitsee ja perustelee. Älä paljasta ennen simulaatiota, jos haluat opiskelijoiden löytävän muodon itse."
   },
   {
    "type": "kokeile",
@@ -246,7 +246,7 @@
      "f": false
     }
    ],
-   "notes": "Miksi raskailla pienempi: vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä, protonien sähköinen hylkiminen koko ytimen yli."
+   "notes": "Miksi arvo on raskailla ytimillä pienempi: vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä, protonien sähköinen hylkiminen koko ytimen yli."
   },
   {
    "type": "esimerkki",

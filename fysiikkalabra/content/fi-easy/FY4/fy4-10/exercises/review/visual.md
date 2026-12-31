@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 44be28d3678cd357
+CONTENT-HASH: b3c39d3b61a55dbe
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy4-10-L3-04 Mallivastaus — "nopeus oli ollut tulosta suurempi" is the wrong mood — "Silloin sen todellinen nopeus olisi ollut tulosta suurempi."
+(none)
 
 ## Checked
-- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
-- Details opened, 390 and 1280 px: L3-01 Sijoitus (0,2018 m = 20,18 cm), L3-04 Järkevyys and the relabelled Mallivastaus, L3-05 Sijoitus (1,958).
-- Rows aligned, nothing clipped, no KaTeX errors or horizontal overflow.
+- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava) and the two "cannot be assumed to be conserved" sentences: language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

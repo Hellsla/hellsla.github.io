@@ -23,7 +23,7 @@ A &= \dfrac{3{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m} \cdot 1{,}10\,\text{m}}{11{
 \end{aligned}
 $$ ja $h = \dfrac{2{,}933 \cdot 10^{-8}\,\text{m}^2}{3{,}0 \cdot 10^{-3}\,\text{m}} = 9{,}78 \cdot 10^{-6}\,\text{m} = 9{,}78\,\mu\text{m}$
 **Vastaus:** Raidan paksuus on $h \approx 9{,}8\,\mu\text{m}$ eli noin sadasosamillimetri. Tarkkuus on kaksi merkitsevää numeroa kuten resistiivisyydessä ja leveydessä.
-**Järkevyys:** Johdinraita on painettu lasin pintaan, ja se on hyvin ohut kalvo. Siksi muutaman mikrometrin paksuus on uskottava. Jos raita olisi millimetrin paksuinen, sen resistanssi olisi sata kertaa pienempi, ja virta olisi liian suuri.
+**Järkevyys:** Johdinraita on painettu lasin pintaan, ja se on hyvin ohut kalvo. Siksi muutaman mikrometrin paksuus on uskottava. Jos raita olisi millimetrin paksuinen, sen resistanssi olisi vain noin sadasosa tästä, ja virta olisi liian suuri.
 
 ### c)
 **Kysytty:** miten virta ja teho muuttuvat, kun yksi raita katkeaa, ja lämpeneekö lasi ehjien raitojen kohdalta yhtä hyvin kuin ennen
@@ -66,7 +66,7 @@ $$, ja $\tfrac{(12{,}38\,\text{V})^2}{1{,}125\,\Omega} \approx 136\,\text{W}$. T
 **Muunnokset:** $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh}$ ja $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$
 **Sijoitus:** $W = 36\,\text{V} \cdot 10{,}4\,\text{Ah} = 374{,}4\,\text{Wh} = 374{,}4 \cdot 3600\,\text{J} = 1{,}348 \cdot 10^{6}\,\text{J}$
 **Vastaus:** $W \approx 374\,\text{Wh} \approx 1{,}35\,\text{MJ}$, kolme merkitsevää numeroa kuten kapasiteetissa $10{,}4\,\text{Ah}$.
-**Järkevyys:** Puhelimen akussa on noin $15\,\text{Wh}$ ja kannettavan tietokoneen akussa noin $50\,\text{Wh}$. Potkulaudan akussa on siis yhtä paljon energiaa kuin muutamassa kannettavan tietokoneen akussa. Se sopii ajoneuvolle.
+**Järkevyys:** Puhelimen akussa on noin $15\,\text{Wh}$ ja kannettavan tietokoneen akussa noin $50\,\text{Wh}$. Potkulaudan akussa on siis yhtä paljon energiaa kuin seitsemässä tai kahdeksassa kannettavan tietokoneen akussa. Se sopii ajoneuvolle.
 
 ### b)
 **Annettu:** kapasiteetti $Q = 10{,}4\,\text{Ah}$, keskimääräinen virta $I = 7{,}5\,\text{A}$, nopeus $v = 20\,\text{km/h}$
@@ -341,7 +341,7 @@ Virtalain mukaan ryhmän johdossa kulkee näiden virtojen summa $12{,}4\,\text{A
 
 ### c)
 **Kysytty:** pitääkö väite 3 paikkansa, ja kuinka suuri jännite on linnun jalkojen välillä
-**Periaate:** Virtaa kehon läpi ajaa potentiaaliero eli jännite niiden kahden kohdan välillä, joissa keho koskettaa johdinta (luku *Kirchhoffin lait ja potentiaali virtapiirissä*). Johtimessa potentiaali laskee virran suuntaan $RI$:n verran. Lyhyen johtimen palan resistanssi on $R = \rho\,\tfrac{l}{A}$ (luku *Resistanssi ja Ohmin laki*).
+**Periaate:** Kehon läpi kulkevan virran aiheuttaa potentiaaliero eli jännite niiden kahden kohdan välillä, joissa keho koskettaa johdinta (luku *Kirchhoffin lait ja potentiaali virtapiirissä*). Johtimessa potentiaali laskee virran suuntaan $RI$:n verran. Lyhyen johtimen palan resistanssi on $R = \rho\,\tfrac{l}{A}$ (luku *Resistanssi ja Ohmin laki*).
 **Mallivastaus:** Väite pitää paikkansa. Linnun jalkojen välinen johdon pala on $4{,}0\,\text{cm}$ pitkä. Sen resistanssi on $$
 \begin{aligned}
 &2{,}7 \cdot 10^{-8}\,\Omega\cdot\text{m} \cdot \tfrac{0{,}040\,\text{m}}{400 \cdot 10^{-6}\,\text{m}^2} \\
@@ -424,7 +424,7 @@ $$ ja $t = \dfrac{6{,}914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\te
 **Muunnokset:** $1{,}6\,\text{kWh} = 1600\,\text{Wh}$, $1\,\text{vrk} = 24\,\text{h}$ ja $14\,\text{snt/kWh} = 0{,}14\,\text{€/kWh}$
 **Sijoitus:** $P = \dfrac{1600\,\text{Wh}}{24\,\text{h}} = 66{,}7\,\text{W}$, vuodessa $365 \cdot 1{,}6\,\text{kWh} = 584\,\text{kWh}$ ja $K = 0{,}14\,\tfrac{\text{€}}{\text{kWh}} \cdot 584\,\text{kWh} = 81{,}8\,\text{€}$
 **Vastaus:** Häviöiden keskimääräinen teho on $P \approx 67\,\text{W}$, ja häviöt maksavat noin $82\,\text{€}$ vuodessa. Tarkkuus on kaksi merkitsevää numeroa kuten häviössä $1{,}6\,\text{kWh}$ ja hinnassa $14\,\text{snt/kWh}$.
-**Järkevyys:** Häviöteho on vain $2\,\%$ vastuksen tehosta. Häviö jatkuu kuitenkin koko ajan, yöt ja päivät. Siksi vuodessa häviöenergiaa kertyy yhtä paljon kuin kuukauden lämpimään veteen tarvitaan. Talvella häviölämpö lämmittää taloa, joten se ei mene kokonaan hukkaan.
+**Järkevyys:** Häviöteho on vain $2\,\%$ vastuksen tehosta. Häviö jatkuu kuitenkin koko ajan, yöt ja päivät. Siksi vuodessa häviöihin kuluu yhtä paljon energiaa kuin noin $30$ täyden varaajan lämmittämiseen. Talvella häviölämpö lämmittää taloa, joten se ei mene kokonaan hukkaan.
 
 ### c)
 **Annettu:** teho $P = 3{,}0\,\text{kW}$ jännitteellä $U = 230\,\text{V}$, uusi jännite $U' = 220\,\text{V}$, resistanssi oletetaan samaksi
@@ -552,7 +552,7 @@ $$
 - a-kohdassa resistanssi otetaan käyrän kulmakertoimesta tai lasketaan $R = I/U$, jolloin tulos on käänteisluku $0{,}105\,\text{S}$ eikä resistanssi.
 - b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain ”käyrä kaartuu” ilman lämpenemistä.
 - c-kohdassa vastus kytketään lampun kanssa rinnan, tai vastuksen jännitteeksi otetaan $4{,}0\,\text{V}$ eikä $1{,}0\,\text{V}$.
-- d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun osuus jaetaan vastuksen tehosta ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaistehosta.
+- d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun teho jaetaan vastuksen teholla ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaisteholla.
 
 ### Hyväksytään myös
 - c-kohdassa vastuksen resistanssi voidaan laskea myös koko piirin resistanssista: $$

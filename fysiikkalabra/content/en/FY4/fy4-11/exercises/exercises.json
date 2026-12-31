@@ -334,7 +334,7 @@
   {
    "id": "fy4-11-L3-02",
    "level": 3,
-   "text": "A car collides at $50.0\\,\\text{km/h}$. A $70.0\\,\\text{kg}$ passenger wearing a belt moves, relative to the car and with the car, a total of $0.600\\,\\text{m}$ before stopping. Assume that their deceleration is constant. How large is the average force on the passenger?",
+   "text": "A car collides at $50.0\\,\\text{km/h}$. From the start of the collision until coming to a stop, a $70.0\\,\\text{kg}$ passenger wearing a belt moves a total of $0.600\\,\\text{m}$ relative to the road. Assume that their deceleration is constant. How large is the average force on the passenger?",
    "answer": 11252.572016460907,
    "unit": "N",
    "tolerance": 0.02

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4c3f67117162f219
+CONTENT-HASH: 813c49c81abf8aa7
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: added model-or-measurement question is answered by the model answer and covered by a criterion; figures legible.
+Johdannon esimerkki (jään sulaminen kylmälaukussa), kylmälaukun mallihuomautus (lämpöä tulee myös kannen raoista) sekä kiuastehtävän kriteeri (0,20 kg, 20 °C, noin 13 % nykyisestä energiasta): kriteeri on havaittava ja vastaa mallivastausta (67 kJ ja 452 kJ).

@@ -306,7 +306,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model. Then return to the question at the start: why are exactly four lines clearly visible in the light of a hydrogen lamp? What happens to the transitions that end on levels $n = 1$ and $n = 3$?",
+      "prompt": "Compare your predictions with the values of the model. Then return to the question at the start: why are exactly four lines clearly visible in the light of a hydrogen lamp? In which part of the spectrum are the lines produced by transitions to the levels $n = 1$ and $n = 3$?",
       "predictions": [
         "ennuste-1",
         "ennuste-2",

@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3b1ffff2fe18533c
+CONTENT-HASH: 5171d3df96a56405
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (reasonableness); shared page generator, being fixed elsewhere.
+None.
 
 ## Checked
-- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy, both variants (6). The new lorry sentence (road, driving wheels) is natural in all three; no red macro, clipping or broken formula.
+- Read 10 changed rows (fi, fi-easy): variantit/res-kn/tilanne/hinaaja; variantit/res-kn/tilanne/kuorma; variantit/res-kn/tilanne/traktori; variantit/res-n/tilanne/kelkka; variantit/res-n/tilanne/laatikko and others.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

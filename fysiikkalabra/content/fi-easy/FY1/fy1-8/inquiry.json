@@ -24,7 +24,7 @@
       "type": "choice",
       "optional": true,
       "title": "Kertaa: keskiarvo",
-      "prompt": "Oppilas mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
+      "prompt": "Opiskelija mittaa saman ajan kolmesti ja saa $2{,}0\\,\\text{s}$, $2{,}2\\,\\text{s}$ ja $1{,}8\\,\\text{s}$. Mikä on mittaustulosten keskiarvo?",
       "choices": [
         {
           "text": "$2{,}2\\,\\text{s}$",
@@ -69,7 +69,7 @@
         },
         {
           "text": "Satunnaisen vaihtelun takia kumpaankaan tulokseen ei voi luottaa.",
-          "feedback": "Satunnainen vaihtelu ei tee mittauksesta arvotonta. Se arvioidaan epävarmuudella. Sitä pienennetään toistoilla ja pidemmällä mittausajalla. Ryhmän B tulos on tarkka noin $\\pm 0{,}01\\,\\text{m/s}$, ja ryhmän A tulos on hyvin epätarkka."
+          "feedback": "Satunnainen vaihtelu ei tee mittauksesta arvotonta. Vaihtelun suuruutta kuvataan epävarmuudella. Sen vaikutusta pienennetään toistoilla ja pidemmällä mittausajalla. Ryhmän B tulos on tarkka noin $\\pm 0{,}01\\,\\text{m/s}$, ja ryhmän A tulos on hyvin epätarkka."
         }
       ]
     },
@@ -87,7 +87,7 @@
         "choices": [
           {
             "text": "Nopeus kasvaa matkan mukana, koska lyhimmällä matkalla se on $0{,}39\\,\\text{m/s}$ ja pidemmillä $0{,}42\\,\\text{m/s}$.",
-            "feedback": "Ero $0{,}03\\,\\text{m/s}$ on pienempi kuin lyhimmän matkan epävarmuus: $\\varepsilon = 12\\,\\%$ tarkoittaa noin $\\pm 0{,}05\\,\\text{m/s}$. Kolmella pisimmällä matkalla nopeus ei kasva lainkaan. Ero ei siis näytä muutokselta vaan mittauksen heitolta."
+            "feedback": "Ero $0{,}03\\,\\text{m/s}$ on pienempi kuin lyhimmän matkan epävarmuus: $\\varepsilon = 12\\,\\%$ tarkoittaa noin $\\pm 0{,}05\\,\\text{m/s}$. Kolmella pisimmällä matkalla nopeus ei kasva lainkaan. Ero ei siis näytä muutokselta vaan mittaustulosten satunnaiselta vaihtelulta."
           },
           {
             "text": "Nopeus on kaikilla matkoilla sama epävarmuuden rajoissa, noin $0{,}42\\,\\text{m/s}$. Epävarmuus on suurin lyhimmällä matkalla.",
@@ -96,7 +96,7 @@
           },
           {
             "text": "Nopeudesta ei voi sanoa mitään, koska saman matkan kolme aikaa eroavat toisistaan.",
-            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo, kuinka paljon tulos voi heittää. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
+            "feedback": "Toistojen ero ei estä päättelyä. Se on epävarmuuden mitta. Puolet vaihteluvälistä $\\Delta t$ kertoo likimain, kuinka paljon tulos voi poiketa keskiarvosta. Sen perusteella voi arvioida, mitkä erot ovat todellisia."
           }
         ]
       }
@@ -189,7 +189,7 @@
       "type": "choice",
       "optional": true,
       "title": "Etsi virhe",
-      "prompt": "Oppilas suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
+      "prompt": "Opiskelija suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$.",
@@ -198,7 +198,7 @@
         },
         {
           "text": "Kaava on väärä: matka pitäisi laskea jakamalla epävarmuus nopeudella.",
-          "feedback": "Kaava on oikein. Lyhin aika on $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ ja matka $s = v\\,t_\\text{min}$. Jos epävarmuus jaettaisiin nopeudella, tuloksella ei olisi matkan yksikköä."
+          "feedback": "Kaava on oikein. Lyhin aika on $t_\\text{min} = \\Delta t : \\varepsilon_\\text{max}$ ja matka $s = v\\,t_\\text{min}$. Jos epävarmuus jaettaisiin nopeudella, tuloksen yksikkö olisi $\\text{s}^2/\\text{m}$. Se ei ole matkan yksikkö."
         },
         {
           "text": "Epävarmuus pitäisi muuttaa millisekunneiksi ennen sijoitusta.",
@@ -212,7 +212,7 @@
       "type": "numeric",
       "optional": true,
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Oppilaat mittaavat käsikellolla kävelyvauhtia, noin $1{,}4\\,\\text{m/s}$. Ajan epävarmuus on $0{,}3\\,\\text{s}$, ja suhteellisen epävarmuuden pitää olla enintään $3{,}0\\,\\%$. Kuinka pitkä on lyhin kelvollinen mittausmatka? Vastaa metreinä.",
+      "prompt": "Opiskelijat mittaavat käsikellolla kävelyvauhtia, noin $1{,}4\\,\\text{m/s}$. Ajan epävarmuus on $0{,}3\\,\\text{s}$, ja suhteellisen epävarmuuden pitää olla enintään $3{,}0\\,\\%$. Kuinka pitkä on lyhin kelvollinen mittausmatka? Vastaa metreinä.",
       "answer": 14,
       "unit": "m",
       "tolerance": 0.02,
@@ -240,7 +240,7 @@
       "core": true,
       "title": "Suunnittele oma tutkimus",
       "prompt": "Valitse jokin ilmiö, jota voit tutkia koulussa tai kotona. Ilmiön suureiden pitää olla mitattavissa. Esimerkkejä ovat kävelyn tai pallon vierimisen nopeus, veden jäähtyminen kupissa tai kumilenkin venyminen. Kirjoita suunnitelma. Siinä on nämä osat: tutkimuskysymys, hypoteesi, muutettava, mitattava ja vakioitavat muuttujat, mittausalue ja toistot sekä se, miten teet pöytäkirjan.",
-      "model": "Tutkimuskysymys: miten pallon vierimiseen kuluva aika riippuu matkasta tasaisella lattialla? Pallo päästetään aina samasta kohdasta lyhyen lähtörampin yli. Aika alkaa, kun pallo ohittaa lattialle merkityn alkuviivan. Silloin vauhti on jo tasaantunut. Hypoteesi: pallon nopeus lattialla pysyy likimain vakiona. Siksi kulkuaika on suoraan verrannollinen matkaan, $s = vt$. Jos nopeus $s : t$ pienenee selvästi, kun matka kasvaa, hypoteesi on väärä. Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\\,\\text{m}$ viidellä tasavälisellä arvolla). Mitattava muuttuja on aika käsikellolla. Vakioidaan pallo, rampin korkeus ja lähtökohta, alusta sekä lähtötapa (pallo päästetään irti ilman työntöä). Esikokeessa pallon nopeus on noin $0{,}4\\,\\text{m/s}$. Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia. Koe testaa siis myös sen, onko nopeus riittävän vakio. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Lyhimmällä matkalla aikaa pitää siis olla vähintään $4\\,\\text{s}$, jotta suhteellinen epävarmuus on enintään $5\\,\\%$. Matka $1{,}6\\,\\text{m}$ antaa ajan $4\\,\\text{s}$. Teen jokaisesta matkasta kolme toistoa. Kirjaan pöytäkirjaan jokaisen lukeman yksikköineen sekä havainnot, kuten ”pallo osui seinään”. Esikoe kertoo, onko matka riittävä.",
+      "model": "Tutkimuskysymys: miten pallon vierimiseen kuluva aika riippuu matkasta tasaisella lattialla? Pallo päästetään aina samasta kohdasta vierimään alas lyhyttä lähtöramppia. Ajanotto alkaa, kun pallo ohittaa lattialle merkityn alkuviivan. Silloin vauhti on jo tasaantunut. Hypoteesi: pallon nopeus lattialla pysyy likimain vakiona. Siksi kulkuaika on suoraan verrannollinen matkaan, $s = vt$. Jos nopeus $s : t$ pienenee selvästi, kun matka kasvaa, hypoteesi on väärä. Muutettava muuttuja on matka alkuviivasta (esimerkiksi $1{,}6$–$3{,}2\\,\\text{m}$ viidellä tasavälisellä arvolla). Mitattava muuttuja on aika käsikellolla. Vakioidaan pallo, rampin korkeus ja lähtökohta, alusta sekä lähtötapa (pallo päästetään irti ilman työntöä). Esikokeessa pallon nopeus on noin $0{,}4\\,\\text{m/s}$. Oikea pallo hidastuu vierimisen aikana hieman vierimisvastuksen takia. Koe testaa siis myös sen, onko nopeus riittävän vakio. Ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Lyhimmällä matkalla aikaa pitää siis olla vähintään $4\\,\\text{s}$, jotta suhteellinen epävarmuus on enintään $5\\,\\%$. Matka $1{,}6\\,\\text{m}$ antaa ajan $4\\,\\text{s}$. Teen jokaisesta matkasta kolme toistoa. Kirjaan pöytäkirjaan jokaisen lukeman yksikköineen sekä havainnot, kuten ”pallo osui seinään”. Esikoe kertoo, onko matka riittävä.",
       "criteria": [
         "Kysymys on mitattavissa, ja hypoteesista seuraa ennuste, joka voi osoittautua vääräksi.",
         "Nimesin muutettavan, mitattavan ja vähintään kaksi vakioitavaa muuttujaa.",
@@ -307,7 +307,7 @@
           "feedback": "Jos matkan lisäksi vaihdetaan esimerkiksi paristoja tai alustaa, ajan muutosta ei voi enää yhdistää yhteen syyhyn. Kerrallaan muutetaan vain yhtä muuttujaa. Muut pidetään samoina."
         },
         {
-          "text": "Vakioiden pitämistä ei tarvita, jos jokainen mittaus toistetaan useita kertoja.",
+          "text": "Muuttujia ei tarvitse vakioida, jos jokainen mittaus toistetaan useita kertoja.",
           "feedback": "Toisto pienentää satunnaisvirheen vaikutusta. Se ei korjaa sitä, että esimerkiksi paristojen varaus muuttuu mittauksesta toiseen. Muuttuva paristojen varaus voi vääristää kaikkia tuloksia samaan suuntaan."
         }
       ]
@@ -317,7 +317,7 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Epävarmuuden laskeminen",
-      "prompt": "Oppilas mittaa kävelyajan viisi kertaa: $9{,}8\\,\\text{s}$, $10{,}2\\,\\text{s}$, $10{,}0\\,\\text{s}$, $9{,}9\\,\\text{s}$ ja $10{,}1\\,\\text{s}$. Tässä harjoituksessa epävarmuus arvioidaan yksinkertaisesti ja varovaisesti: se on puolet vaihteluvälistä. Mikä on tuloksen suhteellinen epävarmuus prosentteina, kun epävarmuutena käytetään tätä arviota?",
+      "prompt": "Opiskelija mittaa kävelyajan viisi kertaa: $9{,}8\\,\\text{s}$, $10{,}2\\,\\text{s}$, $10{,}0\\,\\text{s}$, $9{,}9\\,\\text{s}$ ja $10{,}1\\,\\text{s}$. Tässä harjoituksessa epävarmuus arvioidaan yksinkertaisesti ja varovaisesti: se on puolet vaihteluvälistä. Mikä on tuloksen suhteellinen epävarmuus prosentteina, kun epävarmuutena käytetään tätä arviota?",
       "answer": 2.0,
       "unit": "%",
       "tolerance": 0.02,
@@ -344,12 +344,12 @@
       "type": "explain",
       "optional": true,
       "title": "4. Selitä johtopäätös",
-      "prompt": "Oppilaan raportin johtopäätös on tämä: ”Hypoteesi todistettiin oikeaksi, koska mittaus antoi nopeuden $0{,}42\\,\\text{m/s}$ kuten ennustettiin.” Selitä, mikä väitteessä on liian vahvaa. Kerro myös, miten johtopäätös pitäisi muotoilla.",
+      "prompt": "Opiskelijan raportin johtopäätös on tämä: ”Hypoteesi todistettiin oikeaksi, koska mittaus antoi nopeuden $0{,}42\\,\\text{m/s}$ kuten ennustettiin.” Selitä, mikä väitteessä on liian vahvaa. Kerro myös, miten johtopäätös pitäisi muotoilla.",
       "criteria": [
-        "Sanon, että yksi koe ei todista hypoteesia, vaan antaa sille tukea tai kumoaa sen.",
-        "Mainitsen, että tulokseen kuuluu epävarmuus ja että johtopäätös on vain niin vahva kuin aineisto.",
-        "Muotoilen johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
-        "Mainitsen, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
+        "Sanoin, että yksi koe ei todista hypoteesia, vaan antaa sille tukea tai kumoaa sen.",
+        "Mainitsin, että tulokseen kuuluu epävarmuus ja että johtopäätös on vain niin vahva kuin aineisto.",
+        "Muotoilin johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
+        "Mainitsin, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
       ],
       "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa hypoteesille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa. Se voi myös kumota hypoteesin. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$. Tulosta pitää myös verrata ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla. On kerrottava myös, mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
     },

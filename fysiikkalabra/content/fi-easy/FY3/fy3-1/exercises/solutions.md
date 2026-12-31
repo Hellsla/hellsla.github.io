@@ -76,12 +76,12 @@ $$
 **Muunnokset:** Ei tarvita: massa supistuu, ja molemmat kiihtyvyydet ovat samassa yksikössä.
 **Sijoitus:** $N = \dfrac{9{,}81\,\text{m/s}^2}{1{,}62\,\text{m/s}^2} \approx 6{,}06$
 **Vastaus:** $6{,}1$ kananmunaa, kaksi merkitsevää numeroa.
-**Järkevyys:** Kuussa paino on noin kuudesosa Maan painosta. Siksi munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
+**Järkevyys:** Kuussa paino on noin kuudesosa siitä, mitä se on Maassa. Siksi munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
 
 ## fy3-1-L2-03
 **Annettu:** $m = 145\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
 **Kysytty:** painon pieneneminen $\Delta G = G_\text{Maa} - G_\text{Kuu}$ newtoneina
-**Periaate:** Massa on sama molemmissa paikoissa. Paino on kummassakin $G = m g$, ja $g$ on sen paikan arvo. Erotus saadaan vähentämällä Kuun paino Maan painosta.
+**Periaate:** Massa on sama molemmissa paikoissa. Paino on kummassakin $G = m g$, ja $g$ on sen paikan arvo. Erotus on paino Maassa miinus paino Kuussa.
 **Kaava:** $$\begin{aligned} \Delta G &= G_\text{Maa} - G_\text{Kuu} \\
 G_\text{Maa} &= m g_\text{Maa} \\
 G_\text{Kuu} &= m g_\text{Kuu} \\
@@ -92,7 +92,7 @@ $$
 **Muunnokset:** Massa on kilogrammoina ja $g$-arvot yksikössä $\text{m/s}^2$, joten tulos tulee newtoneina eikä muunnoksia tarvita.
 **Sijoitus:** $$\begin{aligned} \Delta G &= 145\,\text{kg} \\ &\cdot (9{,}81\,\text{m/s}^2 - 1{,}62\,\text{m/s}^2) \\ &= 145\,\text{kg} \cdot 8{,}19\,\text{m/s}^2 \\ &= 1187{,}55\,\text{N} \end{aligned}$$
 **Vastaus:** $1190\,\text{N}$, kolme merkitsevää numeroa kuten massassa $145\,\text{kg}$.
-**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$. Erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ Maan painosta. Paino siis pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
+**Järkevyys:** Maassa paino on noin $145 \cdot 9{,}81\,\text{N} \approx 1422\,\text{N}$ ja Kuussa noin $145 \cdot 1{,}62\,\text{N} \approx 235\,\text{N}$. Erotus on $1422\,\text{N} - 235\,\text{N} \approx 1187\,\text{N}$. Kuussa paino on $\dfrac{1{,}62}{9{,}81} \approx \dfrac{1}{6}$ siitä, mitä se on Maassa. Paino siis pienenee noin $\dfrac{5}{6}$ eli $83\,\%$.
 
 ## fy3-1-L2-04
 **Annettu:** $m = 0{,}20\,\text{kg}$ ja sen venymä $x_1 = 1{,}5\,\text{cm}$ Maassa; uusi venymä $x = 4{,}5\,\text{cm}$; taulukosta $g = 9{,}81\,\text{m/s}^2$
@@ -157,7 +157,7 @@ $$
 ## fy3-1-L1-06
 **Kysytty:** miten astronautin massa ja paino muuttuvat, kun hän siirtyy Maasta Kuuhun.
 **Periaate:** Massa kertoo, kuinka paljon ainetta kappaleessa on. Aineen määrä pysyy samana, vaikka paikka vaihtuu. Paino $G = m g$ on voima. Se kertoo, kuinka voimakas on taivaankappaleen ja kappaleen välinen vuorovaikutus. Paino riippuu paikan $g$:stä. Kuun $g = 1{,}62\,\text{m/s}^2$ on pienempi kuin Maan $9{,}81\,\text{m/s}^2$.
-**Mallivastaus:** Astronautin massa pysyy samana, koska hänessä on yhtä paljon ainetta kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi. Kuussa paino on noin kuudesosa Maan painosta. Väite, että massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, että paino ei muutu, unohtaa sen, että Kuussa $g$ on erilainen.
+**Mallivastaus:** Astronautin massa pysyy samana, koska hänessä on yhtä paljon ainetta kuin Maassa. Hänen painonsa pienenee, koska Kuun ja astronautin välinen vuorovaikutus on heikompi. Kuussa paino on noin kuudesosa siitä, mitä se on Maassa. Väite, että massa pienenee, sekoittaa aineen määrän ja vuorovaikutuksen voimakkuuden. Väite, että paino ei muutu, unohtaa sen, että Kuussa $g$ on erilainen.
 
 ## fy3-1-L1-07
 **Kysytty:** minkä kahden kappaleen välistä vuorovaikutusta kirjan paino kuvaa.
@@ -204,9 +204,9 @@ $$
 
 ## fy3-1-L2-07
 **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
+**Kysytty:** a) virhe opiskelijan päättelyssä; b) kappaleen massa $m$ kilogrammoina
 **Periaate:** Voimamittari mittaa voimaa. Jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Newtoneina oleva lukema on siis paino $G$, ei massa. Massan saa painosta vasta, kun tietää paikan $g$:n: $G = m g$.
-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
+**Mallivastaus a):** Opiskelija on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
 **Kaava:** $$\begin{aligned} G &= m g \\
 m &= \dfrac{G}{g}
 \end{aligned}
@@ -214,7 +214,7 @@ $$
 **Muunnokset:** Muunnoksia ei tarvita: $1\,\text{N} = 1\,\text{kg} \cdot \text{m/s}^2$, joten $\dfrac{\text{N}}{\text{m/s}^2}$ on kilogramma.
 **Sijoitus:** $m = \dfrac{4{,}9\,\text{N}}{9{,}81\,\text{m/s}^2} = 0{,}4995\,\text{kg}$
 **Vastaus:** $0{,}50\,\text{kg}$, kaksi merkitsevää numeroa kuten painossa $4{,}9\,\text{N}$.
-**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$. Siksi $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Oppilaan arvo $4{,}9\,\text{kg}$ painaisi Maassa noin $48\,\text{N}$. Se ei vastaa lukemaa.
+**Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$. Siksi $4{,}9\,\text{N}$ vastaa noin $0{,}5\,\text{kg}$:n massaa. Palautuslasku: $$\begin{aligned} &0{,}50\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 4{,}9\,\text{N} \end{aligned}$$. Jos kappaleen massa olisi $4{,}9\,\text{kg}$, sen paino Maassa olisi noin $48\,\text{N}$. Se ei vastaa lukemaa.
 
 ## fy3-1-L3-04
 **Annettu:** Maassa $(m;\ x)$: $(0{,}10\,\text{kg};\ 1{,}1\,\text{cm})$, $(0{,}20;\ 2{,}1)$, $(0{,}30;\ 3{,}2)$, $(0{,}40;\ 4{,}1)$, $(0{,}50;\ 5{,}2)$, $(0{,}60\,\text{kg};\ 6{,}1\,\text{cm})$; tuntemattomalla taivaankappaleella $m_\text{X} = 0{,}50\,\text{kg}$ ja $x_\text{X} = 1{,}9\,\text{cm}$; $g_\text{Maa} = 9{,}81\,\text{m/s}^2$

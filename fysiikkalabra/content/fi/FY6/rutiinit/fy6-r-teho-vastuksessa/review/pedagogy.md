@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7ceb96ff39640c12
+CONTENT-HASH: 829c30a92ed0948c
 
 ## Blocking
-- Ei.
+None.
 
 ## Polish
-- Järkevyys-kohta resistanssivariantissa (V²:W = ohmi) on vain yksikkötarkistus.
+None.
 
 ## Checked
-Diff: fi-easy:n Järkevyys täsmennetty ("Samalla jännitteellä"), nyt vastaa fi-tekstiä. Kolme varianttia ja virhepalautteet ennallaan.
+Batch delta review of the FY6 language pass: a case ending; new wording is correct and readable. The rest stands on the previous PASS.

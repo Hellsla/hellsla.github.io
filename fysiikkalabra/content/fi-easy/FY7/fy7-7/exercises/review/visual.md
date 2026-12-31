@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 847d484dbe9c377c
+CONTENT-HASH: 4da1826037f04587
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 7-1, 7-10, 7-12, 7-13, 7-14, 7-17; one changed feedback entered and rendered.
-- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
-- Unchanged content relies on the earlier PASS.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

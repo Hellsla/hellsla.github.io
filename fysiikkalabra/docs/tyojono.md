@@ -179,3 +179,7 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 
 ## 120. Sanastopalkki FY14:lle ja TSC:lle: mallikalvot (opettaja 2026-12-28 ”Sanastopalkkm tarvitsee myös fy14 ja tsc”, ”Ei verkkosivuille vaan kalvoille”)
 - 120.2 FY14:n ranskankieliset esitykset (fr-bonjour, fr-cadarache, fr-cafe, fr-lire, fr-nombres) on hyväksytty (B 1203), #2249 odottaa yhdistämistä; muut FY14- ja TSC-esitykset on tehty (B 1124, B 1131, B 1149, B 1150, B 1173–1175, B 1178, B 1179 ja B 1181).
+
+## 124. CI:n `plan`-työn nopeutus (koordinaattori 2026-12-30)
+Varattu: claude/124-ci-plan-nopeutus
+`plan` rakentaa pään ja vertailukohdan sivuston rinnakkain samalla koneella (ajo 52794511456: noin 48 min), ja muut työt odottavat sitä. Lyhennetään poistamatta yhtään testiä tai tarkistusta. Jaettu muutos, yhdistetään yksin. Ensimmäinen korjaus (#2259): `build.py` 2237 s → 706 s istunnossa. Jäljellä: seuraavat hitaat kohdat, sitten tarvittaessa töiden jako; docs-ohitusehdotus odottaa opettajaa (`docs/audits/2026-12-30-124-ci-plan/README.md`).

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4433b6d5d45b80e0
+CONTENT-HASH: f1452c459ae0d7c5
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: 'Mallissa käy toisin / juuri näin' feedback and the added model-assumption request match criteria and model answer; figures legible.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: da22c973cf4d3314
+CONTENT-HASH: 35a1bbc2bae28da0
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-Delta-katselmointi: virta-variantin rajoite vastaus <= 25 mA on LEDille realistinen ja jättää vaihtelua (U, U_D, R). Testisyöte 25,0 mA oikein. Virhekaavat ja tekstit ennallaan.
+Batch delta review of the FY6 language pass: case endings and "Sarjaankytkennässä"; new wording is correct and readable. The rest stands on the previous PASS.

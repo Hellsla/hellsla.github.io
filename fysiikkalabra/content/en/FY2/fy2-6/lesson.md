@@ -98,7 +98,7 @@ Different ways of producing energy are compared with the same questions:
 - **Cost:** how much it costs to produce the electricity.
 - **Power:** how large a single power plant is.
 - **Transportability:** whether the energy source can be brought to the plant, like fuel, or whether the plant has to be built where the wind or flowing water is.
-- **Storability:** fuel and a water reservoir can be stored, but wind and solar radiation cannot.
+- **Storability:** fuel can be stored and water can be collected in a reservoir, but wind and solar radiation cannot be stored.
 - **Safety:** the effect and risk of an accident.
 - **Environment:** emissions, land use, nature and waste.
 
@@ -210,7 +210,7 @@ The wind varies, so the plant does not produce at its rated power all the time. 
 ### Orders of magnitude
 The power of one power plant can be a thousand times greater than that of another. This is why orders of magnitude are compared using powers of ten. On the horizontal axis of the figure, each step from one vertical line to the next is a factor of ten, so the distance between the points tells you how many factors of ten the power increases by.
 
-<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="The powers of single power plants on one horizontal logarithmic axis, where each step is ten times the one before: the solar panels of a house about 5 kW, a wind turbine about 5 MW, a large hydro plant about 100 MW and Olkiluoto 3 about 1600 MW. Each plant&#x27;s name is at the end of a leader above its own point. The place of a point gives the power of ten of the plant&#x27;s power, so Olkiluoto 3 is about 320 times a wind turbine although its point is only two and a half steps further right." style="max-width:100%;font-size:24px">
+<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="The powers of single power plants on one horizontal logarithmic axis, where each step is ten times the one before: the solar panels of a house about 5 kW, a wind turbine about 5 MW, a large hydro plant about 100 MW and Olkiluoto 3 about 1600 MW. Each plant&#x27;s name is at the end of a leader above its own point. The place of a point gives the power of ten of the plant&#x27;s power, so the power of Olkiluoto 3 is about 320 times that of a wind turbine, although its point is only two and a half steps further right." style="max-width:100%;font-size:24px">
   <line x1="44" y1="24" x2="44" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="122" y1="24" x2="122" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="200" y1="24" x2="200" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

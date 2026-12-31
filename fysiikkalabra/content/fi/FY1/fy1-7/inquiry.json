@@ -30,7 +30,7 @@
     {
      "text": "$6{,}4\\cdot10^{-5}\\,\\text{m}^3$",
      "correct": true,
-     "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi, ja tilavuudessa se on kolmannessa potenssissa, joten myös kymmenpotenssi: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
+     "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi, ja tilavuudessa se korotetaan kolmanteen potenssiin, joten myös kymmenpotenssi korotetaan kolmanteen: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
     },
     {
      "text": "$64\\,\\text{m}^3$",
@@ -56,7 +56,7 @@
    "choices": [
     {
      "text": "$94\\,\\text{g}$, koska tilavuus kasvaa $40\\,\\text{cm}^3$ ja massakin kasvaa saman luvun verran.",
-     "feedback": "Massa ei kasva yhtä monta grammaa kuin tilavuus kasvaa kuutiosenttimetrejä. Alumiinin jokaista kuutiosenttimetriä kohti on massaa $54\\,\\text{g} : 20\\,\\text{cm}^3 = 2{,}7\\,\\text{g/cm}^3$, joten $40\\,\\text{cm}^3$ lisää massaa $108\\,\\text{g}$, ja yhteensä $162\\,\\text{g}$."
+     "feedback": "Massa ei kasva yhtä monta grammaa kuin tilavuus kasvaa kuutiosenttimetrejä. Alumiinin jokaista kuutiosenttimetriä kohti on massaa $54\\,\\text{g} : 20\\,\\text{cm}^3 = 2{,}7\\,\\text{g/cm}^3$, joten kun tilavuus kasvaa $40\\,\\text{cm}^3$, massa kasvaa $108\\,\\text{g}$ ja on yhteensä $162\\,\\text{g}$."
     },
     {
      "text": "$162\\,\\text{g}$, koska tilavuus kolminkertaistuu ja siksi myös massa kolminkertaistuu.",
@@ -83,7 +83,7 @@
    "prompt": "Alumiini- ja rautapalojen massat ja tilavuudet mitataan, ja tulokset piirretään samaan koordinaatistoon, jossa vaaka-akselilla on tilavuus ja pystyakselilla massa. Millaiset suorat saadaan?",
    "choices": [
     {
-     "text": "Kaksi samaa suoraa, koska kumpikin aine on metallia.",
+     "text": "Sama suora kummallekin aineelle, koska kumpikin on metallia.",
      "figure": "fy1-7/opt-same",
      "feedback": "Ainelaji ratkaisee, ei se, onko aine metallia. Alumiinin tiheys on $2{,}70\\,\\text{g/cm}^3$ ja raudan $7{,}87\\,\\text{g/cm}^3$, joten samalla tilavuudella raudan massa on lähes kolminkertainen ja sen suora on jyrkempi."
     },
@@ -91,7 +91,7 @@
      "text": "Kaksi origon kautta kulkevaa suoraa, ja rautasuora on jyrkempi.",
      "figure": "fy1-7/opt-steeper",
      "correct": true,
-     "feedback": "Oikein. Nollatilavuudessa massa on nolla, joten suorat lähtevät origosta. Kulmakerroin on tiheys, ja raudan tiheys $7{,}87\\,\\text{g/cm}^3$ on suurempi kuin alumiinin $2{,}70\\,\\text{g/cm}^3$, joten samalla tilavuudella rautapalan massa on suurempi ja sen suora jyrkempi."
+     "feedback": "Oikein. Kun tilavuus on nolla, myös massa on nolla, joten suorat lähtevät origosta. Kulmakerroin on tiheys, ja raudan tiheys $7{,}87\\,\\text{g/cm}^3$ on suurempi kuin alumiinin $2{,}70\\,\\text{g/cm}^3$, joten samalla tilavuudella rautapalan massa on suurempi ja sen suora jyrkempi."
     },
     {
      "text": "Kaksi suoraa, jotka eivät kulje origon kautta, koska jokaisella kappaleella on aina jokin vähimmäismassa.",
@@ -142,10 +142,10 @@
    "type": "interpret",
    "title": "Tuntematon metalli",
    "source": "simulated",
-   "text": "Taulukossa on esimerkkiaineisto tuntemattomasta metallista tehdyistä paloista. Luvut ovat *esimerkkiarvoja*. Tiheys on massan ja tilavuuden suoran kulmakerroin. Sen voi lukea kuvaajasta tai laskea kahden kaukana toisistaan olevan rivin erotusten suhteena $\\Delta m : \\Delta V$. Kahden pisteen käyttö on nopea likiarvo; luotettavin arvo on kaikkiin pisteisiin sovitetun suoran kulmakerroin (luvun teoriaosa).\n\n**Piirrä itse** paperille tai vihkoon koordinaatisto, jossa vaaka-akselilla on $V$ ($\\text{cm}^3$) ja pystyakselilla $m$ (g), molemmat akselit nollasta alkaen. Merkitse taulukon viisi pistettä ja piirrä origon kautta kulkeva suora, joka sopii pisteisiin mahdollisimman hyvin.\n\n| Pala | $V$ ($\\text{cm}^3$) | $m$ (g) |\n|---|---|---|\n| 1 | 5,0 | 45,1 |\n| 2 | 10,0 | 89,2 |\n| 3 | 15,0 | 135,0 |\n| 4 | 20,0 | 178,9 |\n| 5 | 25,0 | 224,3 |",
+   "text": "Taulukossa on esimerkkiaineisto tuntemattomasta metallista tehdyistä paloista. Luvut ovat *esimerkkiarvoja*. Tiheys on massa–tilavuuskuvaajan suoran kulmakerroin. Sen voi lukea kuvaajasta tai laskea kahden kaukana toisistaan olevan rivin erotusten suhteena $\\Delta m : \\Delta V$. Kahdesta pisteestä saa nopeasti likiarvon; luotettavin arvo on kaikkiin pisteisiin sovitetun suoran kulmakerroin (luvun teoriaosa).\n\n**Piirrä itse** paperille tai vihkoon koordinaatisto, jossa vaaka-akselilla on $V$ ($\\text{cm}^3$) ja pystyakselilla $m$ (g), molemmat akselit nollasta alkaen. Merkitse taulukon viisi pistettä ja piirrä origon kautta kulkeva suora, joka sopii pisteisiin mahdollisimman hyvin.\n\n| Pala | $V$ ($\\text{cm}^3$) | $m$ (g) |\n|---|---|---|\n| 1 | 5,0 | 45,1 |\n| 2 | 10,0 | 89,2 |\n| 3 | 15,0 | 135,0 |\n| 4 | 20,0 | 178,9 |\n| 5 | 25,0 | 224,3 |",
    "question": {
     "type": "numeric",
-    "prompt": "Lue piirtämäsi suoran kulmakerroin kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi suoran alku- ja loppupäästä (tässä aineistossa ensimmäinen ja viimeinen rivi), kaavalla $\\rho = \\Delta m : \\Delta V$. Vertaa tulosta lopuksi kirjan taulukkoon (luvun teoriaosa): alumiini $2{,}70$, rauta $7{,}87$, kupari $8{,}96$, lyijy $11{,}3$ ja kulta $19{,}3\\,\\text{g/cm}^3$ ja nimeä metalli. Vastaa yksikössä $\\text{g/cm}^3$.",
+    "prompt": "Määritä piirtämäsi suoran kulmakerroin $\\rho = \\Delta m : \\Delta V$ kahdesta kaukana toisistaan olevasta pisteestä. Valitse pisteet esimerkiksi suoran alku- ja loppupäästä (tässä aineistossa ensimmäinen ja viimeinen rivi). Vertaa tulosta lopuksi luvun teoriaosan taulukon tiheyksiin (alumiini $2{,}70$, rauta $7{,}87$, kupari $8{,}96$, lyijy $11{,}3$ ja kulta $19{,}3\\,\\text{g/cm}^3$) ja nimeä metalli. Vastaa yksikössä $\\text{g/cm}^3$.",
     "answer": 8.96,
     "unit": "g/cm³",
     "tolerance": 0.02,
@@ -183,7 +183,7 @@
       "feedback": "Kun tilavuus on nolla, kokonaismassa on silti $42{,}1\\,\\text{g}$, ja suhteet $m_\\text{yht} : V$ ovat $2{,}9$, $1{,}8$, $1{,}5$ ja $1{,}3\\,\\text{g/cm}^3$, eli ne eivät ole vakioita. Verrannollisessa riippuvuudessa suora kulkisi origon kautta."
      },
      {
-      "text": "Kokonaismassa ei ole suoraan verrannollinen: se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
+      "text": "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen: se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
       "correct": true,
       "feedback": "Oikein. Lisäykset ovat $15{,}8$, $15{,}6$, $16{,}1$ ja $15{,}5\\,\\text{g}$. Tilavuus ja massa riippuvat toisistaan lineaarisesti: $m_\\text{yht} = \\rho V + m_0$. Suoran kulmakerroin $$\\begin{aligned} &(105{,}1 - 42{,}1)\\,\\text{g} \\\\ &: 80\\,\\text{cm}^3 \\\\ &\\approx 0{,}79\\,\\text{g/cm}^3 \\end{aligned}$$ on nesteen tiheys, ja suoran ja pystyakselin leikkauskohta $m_0 \\approx 42\\,\\text{g}$ on mittalasin massa."
      },
@@ -203,8 +203,8 @@
    "stage": "tutki",
    "type": "explain",
    "title": "Johtopäätös: miten massa ja tilavuus liittyvät?",
-   "prompt": "Kirjoita kolmen taulukon perusteella: Mistä tiedät, että alumiinipalojen massa on suoraan verrannollinen tilavuuteen? Miten tuntemattoman metallin tiheys saatiin? Kumpi suora, alumiinin vai tuntemattoman metallin, olisi koordinaatistossa jyrkempi ja miksi? Mitä pitää tehdä, jos nestettä mitataan astiassa? Miksi tulokset eivät osu täsmälleen samalle suoralle? Mitä Pohdinnan kuutioista siis kannattaa mitata?",
-   "model": "Alumiinipaloissa suhde $m : V$ oli joka rivillä noin $2{,}7\\,\\text{g/cm}^3$, joten massa on suoraan verrannollinen tilavuuteen ja suhde on aineen tiheys. Tuntemattoman metallin tiheys saatiin kahden kaukana toisistaan olevan pisteen erotuksista, $$\\begin{aligned} \\rho &= \\Delta m : \\Delta V \\\\ &= 179{,}2\\,\\text{g} : 20{,}0\\,\\text{cm}^3 \\\\ &= 8{,}96\\,\\text{g/cm}^3 \\end{aligned}$$, ja se vastasi kuparia. Kuparin suora on alumiinin suoraa jyrkempi, koska sen tiheys eli kulmakerroin on suurempi. Nesteen kokonaismassa astian kanssa ei ole verrannollinen tilavuuteen, koska tyhjän astian massa on mukana. Siksi astian massa pitää vähentää kokonaismassasta tai tiheys pitää lukea suoran kulmakertoimesta, jolloin astian massa on suoran ja pystyakselin leikkauskohta. Aineistot olivat esimerkkiarvoja, joissa oli pientä mittausvirhettä. Kuutioiden aine voidaan siis päätellä mittaamalla massa ja tilavuus ja laskemalla niistä tiheys.",
+   "prompt": "Vastaa kolmen taulukon perusteella näihin kysymyksiin: Mistä tiedät, että alumiinipalojen massa on suoraan verrannollinen tilavuuteen? Miten tuntemattoman metallin tiheys saatiin? Kumpi suora, alumiinin vai tuntemattoman metallin, olisi koordinaatistossa jyrkempi ja miksi? Mitä pitää tehdä, jos nestettä mitataan astiassa? Miksi tulokset eivät osu täsmälleen samalle suoralle? Mitä Pohdinnan kuutioista siis kannattaa mitata?",
+   "model": "Alumiinipaloissa suhde $m : V$ oli joka rivillä noin $2{,}7\\,\\text{g/cm}^3$, joten massa on suoraan verrannollinen tilavuuteen ja suhde on aineen tiheys. Tuntemattoman metallin tiheys saatiin kahden kaukana toisistaan olevan pisteen erotuksista, $$\\begin{aligned} \\rho &= \\Delta m : \\Delta V \\\\ &= 179{,}2\\,\\text{g} : 20{,}0\\,\\text{cm}^3 \\\\ &= 8{,}96\\,\\text{g/cm}^3 \\end{aligned}$$, ja se vastasi kuparia. Kuparin suora on alumiinin suoraa jyrkempi, koska sen tiheys eli kulmakerroin on suurempi. Nesteen ja astian yhteismassa ei ole verrannollinen tilavuuteen, koska tyhjän astian massa on mukana. Siksi astian massa pitää vähentää kokonaismassasta tai tiheys pitää lukea suoran kulmakertoimesta, jolloin astian massa on suoran ja pystyakselin leikkauskohta. Aineistot olivat esimerkkiarvoja, joissa oli pientä mittausvirhettä. Kuutioiden aine voidaan siis päätellä mittaamalla massa ja tilavuus ja laskemalla niistä tiheys.",
    "criteria": [
     "Perustelin verrannollisuuden suhteella $m : V$, en pelkällä massan kasvulla.",
     "Laskin tiheyden kahden kaukana toisistaan olevan pisteen avulla tai suhteena $m : V$.",
@@ -274,7 +274,7 @@
    "mistakes": [
     {
      "value": 2.67,
-     "feedback": "Tuloksesi on oikea, jos se on yksikössä $\\text{g/cm}^3$. Kysytään kuitenkin yksikössä $\\text{kg/m}^3$, ja $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
+     "feedback": "Tuloksesi on oikea, jos se on yksikössä $\\text{g/cm}^3$. Tiheys kysytään kuitenkin yksikössä $\\text{kg/m}^3$, ja $1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$."
     },
     {
      "value": 984,
@@ -285,13 +285,13 @@
      "feedback": "Massa on grammoina ja tilavuus kuutiometreinä, joten yksiköt ovat eri järjestelmistä. Muunna massa kilogrammoiksi: $187\\,\\text{g} = 0{,}187\\,\\text{kg}$."
     }
    ],
-   "solution": "**Annettu:** kiven massa $m = 187\\,\\text{g}$; veden lukema ennen $V_1 = 120\\,\\text{ml}$ ja jälkeen $V_2 = 190\\,\\text{ml}$\n\n**Kysytty:** kiven aineen tiheys $\\rho$ yksikössä $\\text{kg/m}^3$\n\n**Periaate:** Upotettu kivi syrjäyttää oman tilavuutensa verran vettä, joten kiven tilavuus on lukemien erotus. Tiheys on massa jaettuna tilavuudella.\n\n**Kaava:** $V = V_2 - V_1$ ja $\\rho = \\dfrac{m}{V} = \\dfrac{m}{V_2 - V_1}$\n\n**Muunnokset:** $V = 190\\,\\text{ml} - 120\\,\\text{ml} = 70\\,\\text{ml} = 70\\,\\text{cm}^3 = 70 \\cdot 10^{-6}\\,\\text{m}^3 = 7{,}0 \\cdot 10^{-5}\\,\\text{m}^3$ ja $m = 187\\,\\text{g} = 187 \\cdot 10^{-3}\\,\\text{kg} = 0{,}187\\,\\text{kg}$.\n\n**Sijoitus:** $\\rho = \\dfrac{0{,}187\\,\\text{kg}}{7{,}0 \\cdot 10^{-5}\\,\\text{m}^3} = 2671\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Vastaus:** $2{,}7 \\cdot 10^3\\,\\tfrac{\\text{kg}}{\\text{m}^3}$, kaksi merkitsevää numeroa, koska lukemat luetaan $1\\,\\text{ml}$:n tarkkuudella, joten lukemien erotus $70\\,\\text{ml}$ tunnetaan vain kahden numeron tarkkuudella.\n\n**Järkevyys:** Kivet ovat tavallisesti noin 2,5–3-kertaisen tiheitä veteen verrattuna, ja $2{,}7 \\cdot 10^3\\,\\text{kg/m}^3$ on tällä välillä. Arvio: $190\\,\\text{g}$ ja $70\\,\\text{cm}^3$ antaisivat noin $2{,}7\\,\\text{g/cm}^3$."
+   "solution": "**Annettu:** kiven massa $m = 187\\,\\text{g}$; veden lukema ennen $V_1 = 120\\,\\text{ml}$ ja jälkeen $V_2 = 190\\,\\text{ml}$\n\n**Kysytty:** kiven aineen tiheys $\\rho$ yksikössä $\\text{kg/m}^3$\n\n**Periaate:** Upotettu kivi syrjäyttää oman tilavuutensa verran vettä, joten kiven tilavuus on lukemien erotus. Tiheys on massa jaettuna tilavuudella.\n\n**Kaava:** $V = V_2 - V_1$ ja $\\rho = \\dfrac{m}{V} = \\dfrac{m}{V_2 - V_1}$\n\n**Muunnokset:** $V = 190\\,\\text{ml} - 120\\,\\text{ml} = 70\\,\\text{ml} = 70\\,\\text{cm}^3 = 70 \\cdot 10^{-6}\\,\\text{m}^3 = 7{,}0 \\cdot 10^{-5}\\,\\text{m}^3$ ja $m = 187\\,\\text{g} = 187 \\cdot 10^{-3}\\,\\text{kg} = 0{,}187\\,\\text{kg}$.\n\n**Sijoitus:** $\\rho = \\dfrac{0{,}187\\,\\text{kg}}{7{,}0 \\cdot 10^{-5}\\,\\text{m}^3} = 2671\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Vastaus:** $2{,}7 \\cdot 10^3\\,\\tfrac{\\text{kg}}{\\text{m}^3}$, kaksi merkitsevää numeroa, koska lukemat luetaan $1\\,\\text{ml}$:n tarkkuudella, joten lukemien erotus $70\\,\\text{ml}$ tunnetaan vain kahden numeron tarkkuudella.\n\n**Järkevyys:** Kiven tiheys on tavallisesti noin 2,5–3 kertaa veden tiheys, ja $2{,}7 \\cdot 10^3\\,\\text{kg/m}^3$ on tällä välillä. Arvio: $190\\,\\text{g}$ ja $70\\,\\text{cm}^3$ antaisivat noin $2{,}7\\,\\text{g/cm}^3$."
   },
   {
    "id": "harjoitukset",
    "stage": "sovella",
    "type": "exercises",
-   "text": "Harjoittele kolmella tasolla. Tason 1 tehtävät käyttävät kaavaa $\\rho = m : V$ suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käsitellään mittaustuloksia, ja taso 3 vaatii päättelyä."
+   "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään kaavaa $\\rho = m : V$ suoraan, tason 2 tehtävissä muunnetaan yksiköitä tai käsitellään mittaustuloksia, ja taso 3 vaatii päättelyä."
   },
   {
    "id": "tarkistus-1",
@@ -341,7 +341,7 @@
     },
     {
      "text": "Massa kaksinkertaistuu ja tiheys puolittuu.",
-     "feedback": "Tiheys ei puolitu. Kun tilavuus kaksinkertaistuu ja massa kaksinkertaistuu, suhde $\\rho = m : V$ pysyy samana. Tiheys pienenisi, jos tilavuus kasvaisi suhteessa enemmän kuin massa, esimerkiksi ilman että massa kasvaa."
+     "feedback": "Tiheys ei puolitu. Kun tilavuus kaksinkertaistuu ja massa kaksinkertaistuu, suhde $\\rho = m : V$ pysyy samana. Tiheys pienenisi, jos tilavuus kasvaisi suhteessa enemmän kuin massa, esimerkiksi jos tilavuus kasvaisi mutta massa ei."
     }
    ]
   },
@@ -379,10 +379,10 @@
    "optional": true,
    "prompt": "Opiskelija mittaa tuntemattoman metallipalan massan ja tilavuuden ja laskee tiheydeksi $8{,}9\\,\\text{g/cm}^3$. Hän sanoo: ”Pala on kuparia.” Selitä, miksi tiheys on hyvä tapa tunnistaa aine ja miksi päätelmä ei silti ole täysin varma.",
    "criteria": [
-    "Sanon, että tiheys on aineen ominaisuus, joka ei riipu kappaleen koosta.",
-    "Vertaan tulosta taulukkoarvoon: kuparin tiheys on $8{,}96\\,\\text{g/cm}^3$.",
-    "Mainitsen mittausepävarmuuden: tulos poikkeaa taulukkoarvosta hieman, ja tilavuuden mittaus rajoittaa tarkkuutta.",
-    "Mainitsen, että eri aineilla voi olla lähes sama tiheys tai että pala voi olla seos."
+    "Sanoin, että tiheys on aineen ominaisuus, joka ei riipu kappaleen koosta.",
+    "Vertasin tulosta taulukkoarvoon: kuparin tiheys on $8{,}96\\,\\text{g/cm}^3$.",
+    "Mainitsin mittausepävarmuuden: tulos poikkeaa taulukkoarvosta hieman, ja tilavuuden mittaus rajoittaa tarkkuutta.",
+    "Mainitsin, että eri aineilla voi olla lähes sama tiheys tai että pala voi olla seos."
    ],
    "model": "Tiheys $\\rho = m : V$ on aineen ominaisuus: saman aineen suuri ja pieni pala antavat saman tuloksen. Siksi mitattua tiheyttä voi verrata taulukkoarvoihin. Tulos $8{,}9\\,\\text{g/cm}^3$ on hyvin lähellä kuparin arvoa $8{,}96\\,\\text{g/cm}^3$, joten kupari on todennäköinen. Päätelmä ei ole varma, koska mittaustuloksissa on aina epävarmuutta, erityisesti tilavuudessa, ja koska muutkin aineet tai seokset voivat olla tiheydeltään lähellä samaa arvoa. Varmuutta lisäävät muut havainnot, kuten väri tai magneettisuus: esimerkiksi nikkelin tiheys ($8{,}91\\,\\text{g/cm}^3$) on lähes sama kuin kuparin, mutta nikkeli on magneettinen."
   },

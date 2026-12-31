@@ -17,7 +17,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "Leikkikentän karuselli pyörii tasaisesti. Aino seisoo aivan reunalla, Eetu keskitangon vieressä. Kumpikin tekee kierroksen samassa ajassa, mutta Aino tuntee tuulen kasvoillaan ja joutuu pitämään kaiteesta kaksin käsin kiinni, kun Eetu seisoo melkein rennosti. Kun Ainon ote lipsahtaa, hän putoaa hiekalle.",
-      "question": "Jos karusellin kaikki kohdat tekevät kierroksen yhtä nopeasti, miksi reunalla liikutaan lujempaa, ja mihin suuntaan otteensa menettänyt lähtee?"
+      "question": "Jos karusellin kaikki kohdat tekevät kierroksen samassa ajassa, miksi reunalla liikutaan lujempaa, ja mihin suuntaan otteensa menettänyt lähtee?"
     },
     {
       "id": "kertaus",
@@ -83,7 +83,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: reunalla vai keskellä",
-      "prompt": "Karuselli tekee yhden kierroksen $4{,}0\\,\\text{s}$:ssa. Eetu seisoo $1{,}0\\,\\text{m}$:n päässä keskipisteestä ja Aino $2{,}0\\,\\text{m}$:n päässä. Miten Ainon ratanopeus suhtautuu Eetun ratanopeuteen?",
+      "prompt": "Karuselli tekee yhden kierroksen $4{,}0\\,\\text{s}$:ssa. Eetu seisoo $1{,}0\\,\\text{m}$:n päässä keskipisteestä ja Aino $2{,}0\\,\\text{m}$:n päässä. Kuinka suuri Ainon ratanopeus on Eetun ratanopeuteen verrattuna?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -109,8 +109,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Pyöritä naruun sidottua kiekkoa jäällä, katkaise naru ja vertaa nopeusvektoreita. Oikea tai alempi paneeli näyttää, miten nopeus muuttuu.",
-      "howto": "Säädä radan säde $r$ ja kierrosaika $T$ ja paina *Käynnistä*. Sininen nuoli kiekon kohdalla on nopeus $\\overline{v}$. Valinta *Näytä aiemmat nopeudet* jättää kuvaan kiekon paikat ja nopeudet kahdentoista yhtä pitkän aikavälin päästä viimeisen kierroksen ajalta. Kun kiekko kiertää, sama painike muuttuu muotoon *Katkaise naru*, joka päästää kiekon irti; kiekko pysähtyy kaukalon laitaan, ja lukemiin tulevat kulma $\\alpha$ reitin ja narun suunnan välillä sekä vauhti $v_\\text{irti}$ katkeamisen jälkeen. Paneeli *Nopeuden muutos* piirtää nopeuden $\\overline{v}_1$ kahdestoistaosakierroksen takaa ja nykyisen nopeuden $\\overline{v}_2$ samasta pisteestä; musta nuoli on nopeuden muutos $\\Delta\\overline{v}$. Kun muutat säädintä, kiekko palaa alkuun. *Nopeus* muuttaa vain animaation tahtia, ei mitään lukemaa; hidas tahti auttaa valitsemaan katkaisukohdan.",
+      "text": "Pyöritä naruun sidottua kiekkoa jäällä, katkaise naru ja vertaa nopeusvektoreita. Paneeli *Nopeuden muutos* näyttää, miten nopeus muuttuu.",
+      "howto": "Säädä radan säde $r$ ja kierrosaika $T$ ja paina *Käynnistä*. Sininen nuoli kiekon kohdalla on nopeus $\\overline{v}$. Valinta *Näytä aiemmat nopeudet* jättää kuvaan kiekon paikat ja nopeudet viimeisen kierroksen ajalta. Ne on merkitty kaksitoista kertaa kierroksessa yhtä pitkin aikavälein. Kun kiekko kiertää, sama painike muuttuu muotoon *Katkaise naru*, joka päästää kiekon irti; kiekko pysähtyy kaukalon laitaan, ja lukemiin tulevat kulma $\\alpha$ reitin ja narun suunnan välillä sekä vauhti $v_\\text{irti}$ katkeamisen jälkeen. Paneeli *Nopeuden muutos* piirtää samasta pisteestä kaksi nopeutta: $\\overline{v}_1$ on kiekon nopeus kahdestoistaosakierrosta aikaisemmin ja $\\overline{v}_2$ nykyinen nopeus; musta nuoli on nopeuden muutos $\\Delta\\overline{v}$. Kun muutat säädintä, kiekko palaa alkuun. *Nopeus* muuttaa vain animaation tahtia, ei mitään lukemaa; hidas tahti auttaa valitsemaan katkaisukohdan.",
       "model": "Kiekko liukuu vaakasuoralla jäällä ilman kitkaa ja ilmanvastusta. Naru pitää kiekon ympyräradalla, ja vauhti pysyy samana: liike on tasaista ympyräliikettä. Kun naru katkeaa, kiekkoon ei vaikuta vaakasuunnassa voimaa, joten se jatkaa suoraan tasaisella nopeudella. Pystysuorat voimat, paino ja jään tukivoima, kumoavat toisensa, eikä niitä piirretä. Paneelin *Nopeuden muutos* nuolilla on oma mittakaavansa: nopeusvektori piirretään aina yhtä pitkänä, joten paneeli näyttää suunnan muutoksen suhteessa vauhtiin. Kaikki luvut ovat mallin arvoja.",
       "calc": "Pyörimistaajuus on $f = \\tfrac{1}{T}$ ja ratanopeus $v = \\tfrac{2\\pi r}{T}$. Kiekon paikka lasketaan joka hetki ympyrältä, jonka säde on $r$, niin että yksi kierros kestää ajan $T$. Kuljettu matka on $s = v t$, ja $N$ on täysien kierrosten määrä ennen katkeamista. Katkeamisen jälkeen paikka on katkeamiskohta plus $\\overline{v}\\,\\Delta t$. Kulma $\\alpha$ lasketaan kiekon todellisesta siirtymästä katkeamisen jälkeen ja narun suunnasta katkeamishetkellä, ja $v_\\text{irti}$ on siirtymän pituus jaettuna kuluneella ajalla. Paneelin $|\\Delta\\overline{v}|$ on vektorin $\\overline{v}_2 - \\overline{v}_1$ pituus, kun nopeuksien väli on $\\Delta t = \\tfrac{T}{12}$. Katkeamisen jälkeen $\\overline{v}_1$ on aikaisintaan katkeamishetken nopeus, joten muutos on heti nolla."
     },
@@ -119,7 +119,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: naru katkeaa",
-      "intro": "Testaa ennuste 1. Kierrosaika pysyy vakiona. Valitse säde, paina *Käynnistä* ja sitten haluamassasi kohdassa samaa painiketta, jossa lukee nyt *Katkaise naru*. Katkaise naru selvästi eri kohdissa rataa, esimerkiksi kun kiekko on radan ylä- ja vasemmassa reunassa, ja tarkkaile, mihin suuntaan kiekko lähtee kussakin kohdassa. Kun kiekko on pysähtynyt laitaan, kirjaa mittaus: taulukkoon tulevat kulma $\\alpha$ reitin ja narun suunnan välillä, ratanopeus $v$ ennen katkeamista ja vauhti $v_\\text{irti}$ sen jälkeen. Toista eri katkaisukohdissa ainakin kahdella eri säteellä, jotta näet, riippuuko lähtösuunta katkaisukohdasta vai säteestä; säteen muuttaminen palauttaa kiekon alkuun.",
+      "intro": "Testaa ennuste 1. Kierrosaika pysyy vakiona. Valitse säde, paina *Käynnistä* ja sitten haluamassasi kohdassa samaa painiketta, jossa lukee nyt *Katkaise naru*. Katkaise naru selvästi eri kohdissa rataa, esimerkiksi kun kiekko on radan ylä- ja vasemmassa reunassa, ja tarkkaile, mihin suuntaan kiekko lähtee kussakin kohdassa. Kun kiekko on pysähtynyt laitaan, kirjaa mittaus: taulukkoon tulevat kulma $\\alpha$ reitin ja narun suunnan välillä, ratanopeus $v$ ennen katkeamista ja vauhti $v_\\text{irti}$ sen jälkeen. Toista eri katkaisukohdissa ainakin kahdella eri säteellä, jotta näet, riippuuko kulma $\\alpha$ katkaisukohdasta tai säteestä; säteen muuttaminen palauttaa kiekon alkuun.",
       "initial": {
         "r": 2,
         "T": 4
@@ -327,7 +327,7 @@
           "feedback": "Laskit oikein, mutta vastasit yksikössä $\\text{m/s}$. Muunna kilometreiksi sekunnissa: $1\\,\\text{m} = 0{,}001\\,\\text{km}$."
         }
       ],
-      "solution": "**Annettu:** radan säde $r = 1{,}50 \\cdot 10^{11}\\,\\text{m}$, kierrosaika $T = 365\\,\\text{vrk}$\n\n**Kysytty:** Maan ratanopeus $v$ yksikössä $\\text{km/s}$\n\n**Periaate:** Maa kiertää Aurinkoa lähes ympyrärataa lähes tasaisella vauhdilla, joten sitä voidaan mallintaa tasaisena ympyräliikkeenä. Yhdellä kierroksella se kulkee radan kehän $2\\pi r$ ajassa $T$.\n\n**Kaava:**\n\n$$v = \\frac{2\\pi r}{T}$$\n\n**Muunnokset:** $T = 365\\,\\text{vrk} = 365 \\cdot 24 \\cdot 3600\\,\\text{s} = 3{,}1536 \\cdot 10^{7}\\,\\text{s}$. Lopuksi $1\\,\\text{m} = 0{,}001\\,\\text{km}$.\n\n**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 1{,}50 \\cdot 10^{11}\\,\\text{m}}{3{,}1536 \\cdot 10^{7}\\,\\text{s}} = \\dfrac{9{,}425 \\cdot 10^{11}\\,\\text{m}}{3{,}1536 \\cdot 10^{7}\\,\\text{s}} = 29\\,886\\,\\text{m/s} = 29{,}886\\,\\text{km/s}$\n\n**Vastaus:** $29{,}9\\,\\text{km/s}$, kolme merkitsevää numeroa kuten radan säteessä $1{,}50 \\cdot 10^{11}\\,\\text{m}$.\n\n**Järkevyys:** Radan kehä on noin $9{,}4 \\cdot 10^{8}\\,\\text{km}$, ja vuodessa on noin $3{,}2 \\cdot 10^{7}\\,\\text{s}$, joten vauhti on noin $30\\,\\text{km}$ sekunnissa eli yli $100\\,000\\,\\text{km/h}$. Maa kulkee siis noin sata kertaa nopeammin kuin matkustajalentokone, mikä sopii planeetan rataan.",
+      "solution": "**Annettu:** radan säde $r = 1{,}50 \\cdot 10^{11}\\,\\text{m}$, kierrosaika $T = 365\\,\\text{vrk}$\n\n**Kysytty:** Maan ratanopeus $v$ yksikössä $\\text{km/s}$\n\n**Periaate:** Maa kiertää Aurinkoa lähes ympyrärataa lähes tasaisella vauhdilla, joten sitä voidaan mallintaa tasaisena ympyräliikkeenä. Yhdellä kierroksella se kulkee radan kehän $2\\pi r$ ajassa $T$.\n\n**Kaava:**\n\n$$v = \\frac{2\\pi r}{T}$$\n\n**Muunnokset:** $T = 365\\,\\text{vrk} = 365 \\cdot 24 \\cdot 3600\\,\\text{s} = 3{,}1536 \\cdot 10^{7}\\,\\text{s}$. Lopuksi $1\\,\\text{m} = 0{,}001\\,\\text{km}$.\n\n**Sijoitus:** $v = \\dfrac{2\\pi \\cdot 1{,}50 \\cdot 10^{11}\\,\\text{m}}{3{,}1536 \\cdot 10^{7}\\,\\text{s}} = \\dfrac{9{,}425 \\cdot 10^{11}\\,\\text{m}}{3{,}1536 \\cdot 10^{7}\\,\\text{s}} = 29\\,886\\,\\text{m/s} = 29{,}886\\,\\text{km/s}$\n\n**Vastaus:** $29{,}9\\,\\text{km/s}$, kolme merkitsevää numeroa kuten radan säteessä $1{,}50 \\cdot 10^{11}\\,\\text{m}$.\n\n**Järkevyys:** Radan kehä on noin $9{,}4 \\cdot 10^{8}\\,\\text{km}$, ja vuodessa on noin $3{,}2 \\cdot 10^{7}\\,\\text{s}$, joten vauhti on noin $30\\,\\text{km}$ sekunnissa eli yli $100\\,000\\,\\text{km/h}$. Maa kulkee siis noin sata kertaa niin nopeasti kuin matkustajalentokone, mikä sopii planeetan rataan.",
       "optional": true
     },
     {
@@ -354,7 +354,7 @@
         },
         {
           "text": "Auto ei kiihdy, koska kiihtyvyys tarkoittaa aina vauhdin kasvamista.",
-          "feedback": "Kiihtyvyys tarkoittaa nopeuden muutosta, ja nopeus muuttuu myös silloin, kun vain sen suunta muuttuu. Vauhdin kasvu on vain yksi tapa muuttaa nopeutta."
+          "feedback": "Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, ja nopeus muuttuu myös silloin, kun vain sen suunta muuttuu. Vauhdin kasvu on vain yksi tapa muuttaa nopeutta."
         },
         {
           "text": "Auton nopeus osoittaa koko ajan kohti liikenneympyrän keskipistettä.",
@@ -383,7 +383,7 @@
         },
         {
           "value": 4320,
-          "feedback": "Käytit pyörimistaajuutena kierroksia minuutissa. Muunna ensin sekunteihin: $f = \\tfrac{11\\,000}{60\\,\\text{s}}$."
+          "feedback": "Käytit pyörimistaajuutena kierroksia minuutissa. Muunna se ensin kierroksiksi sekunnissa: $f = \\tfrac{11\\,000}{60\\,\\text{s}}$."
         }
       ],
       "solution": "**Annettu:** laikan halkaisija $d = 125\\,\\text{mm}$, pyörimistaajuus $f = 11\\,000\\,\\tfrac{1}{\\text{min}}$\n\n**Kysytty:** laikan reunan ratanopeus $v$ yksikössä $\\text{m/s}$\n\n**Periaate:** Laikan reuna on tasaisessa ympyräliikkeessä, jonka säde on puolet halkaisijasta. Joka kierroksella reuna kulkee kehän pituisen matkan $2\\pi r = \\pi d$, ja kierroksia on $f$ aikayksikössä.\n\n**Kaava:** $v = 2\\pi r f$ ja $r = \\tfrac{d}{2}$, josta\n\n$$v = \\pi d f$$\n\n**Muunnokset:** $d = 125\\,\\text{mm} = 125 \\cdot 0{,}001\\,\\text{m} = 0{,}125\\,\\text{m}$ ja $f = 11\\,000\\,\\tfrac{1}{\\text{min}} = \\dfrac{11\\,000}{60\\,\\text{s}} = 183{,}33\\,\\tfrac{1}{\\text{s}}$\n\n**Sijoitus:** $v = \\pi \\cdot 0{,}125\\,\\text{m} \\cdot 183{,}33\\,\\tfrac{1}{\\text{s}} = 0{,}3927\\,\\text{m} \\cdot 183{,}33\\,\\tfrac{1}{\\text{s}} = 71{,}99\\,\\text{m/s}$\n\n**Vastaus:** $72{,}0\\,\\text{m/s}$, kolme merkitsevää numeroa kuten halkaisijassa $125\\,\\text{mm}$.\n\n**Järkevyys:** Kehä on noin $0{,}4\\,\\text{m}$, ja laikka pyörii noin $180$ kierrosta sekunnissa, joten reuna kulkee noin $0{,}4\\,\\text{m} \\cdot 180 \\approx 72\\,\\text{m}$ sekunnissa eli noin $260\\,\\text{km/h}$. Hiomalaikoissa on merkintä suurimmasta sallitusta ratanopeudesta, tyypillisesti $80\\,\\text{m/s}$, joten tulos on uskottava."
@@ -392,12 +392,12 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Moukarinheittäjä pyörittää moukaria kahvasta ja päästää siitä irti. Ylhäältä katsottuna moukari kiertää ennen irrotusta lähes ympyrärataa. Mihin suuntaan moukari lähtee irrotushetkellä, ja miksi heittäjän on osattava ajoittaa irrotus oikein, jotta moukari lentää sektoriin?",
       "criteria": [
-        "Sanon, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin.",
-        "Perustelen sen sillä, että irrotuksen jälkeen vaijeri ei enää vedä moukaria, joten vaakasuunnassa ei vaikuta voimaa ja moukari jatkaa irrotushetken nopeudella.",
-        "Selitän, että nopeuden suunta kääntyy ympyräradalla koko ajan, joten lähtösuunta riippuu siitä, missä kohdassa rataa irrotus tapahtuu."
+        "Sanoin, että moukari lähtee irrotushetkellä radan tangentin suuntaan eli kohtisuoraan vaijeria vastaan, ei suoraan ulospäin.",
+        "Perustelin sen sillä, että irrotuksen jälkeen vaijeri ei enää vedä moukaria, joten vaakasuunnassa ei vaikuta voimaa ja moukari jatkaa irrotushetken nopeudella.",
+        "Selitin, että nopeuden suunta kääntyy ympyräradalla koko ajan, joten lähtösuunta riippuu siitä, missä kohdassa rataa irrotus tapahtuu."
       ],
       "model": "Moukarin nopeus on joka hetki radan tangentin suuntainen. Kun heittäjä päästää irti, vaijeri lakkaa vetämästä moukaria kohti keskipistettä, eikä vaakasuunnassa vaikuta enää voimaa (ilmanvastus on pieni). Newtonin ensimmäisen lain mukaan moukari jatkaa vaakasuunnassa irrotushetken nopeudella eli tangentin suuntaan, ei suoraan poispäin heittäjästä. Koska tangentin suunta kääntyy kierroksen aikana koko ajan, moukari lentää sektoriin vain, jos irrotus tapahtuu siinä kohdassa rataa, jossa tangentti osoittaa sektoriin.",
       "optional": true

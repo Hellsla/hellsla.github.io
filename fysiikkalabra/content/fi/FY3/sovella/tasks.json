@@ -7,7 +7,7 @@
       "rasti": true,
       "source": "example",
       "source_note": "Aineisto on laskettu mallista ja pyöristetty mittauksen tapaan, eikä se ole oikean mittauksen tulos.",
-      "text": "Opiskelijat rakensivat aurinkokeräimen: matalan mustan laatikon, jonka päällä on lasilevy. Laatikossa on $4{,}00\\,\\text{kg}$ vettä. Keräin käännetään kohti aurinkoa. Mittarin mukaan auringonsäteilyn intensiteetti eli teho pinta-alaa kohti on $800\\,\\text{W/m}^2$: $800\\,\\text{W}$ jokaista auringon suuntaa vastaan kohtisuoraa neliömetriä kohti, ja keräimen pinta-ala tähän suuntaan on $0{,}50\\,\\text{m}^2$. Vettä sekoitetaan koko ajan, ja sen lämpötila mitataan $5\\,\\text{min}$:n välein. Ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$.\n\n| $t\\ (\\text{min})$ | $T\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $0$ | $20{,}0$ |\n| $5$ | $24{,}1$ |\n| $10$ | $28{,}0$ |\n| $15$ | $31{,}6$ |\n| $20$ | $35{,}0$ |\n| $25$ | $38{,}0$ |\n| $30$ | $40{,}9$ |\n| $35$ | $43{,}8$ |\n| $40$ | $46{,}2$ |\n| $45$ | $48{,}5$ |\n| $50$ | $50{,}7$ |\n| $55$ | $52{,}8$ |\n| $60$ | $54{,}7$ |",
+      "text": "Opiskelijat rakensivat aurinkokeräimen: matalan mustan laatikon, jonka päällä on lasilevy. Laatikossa on $4{,}00\\,\\text{kg}$ vettä. Keräin käännetään kohti aurinkoa. Mittarin mukaan auringonsäteilyn intensiteetti eli teho pinta-alaa kohti on $800\\,\\text{W/m}^2$, kun pinta on kohtisuorassa säteitä vastaan. Keräin on kohtisuorassa säteitä vastaan, ja sen pinta-ala on $0{,}50\\,\\text{m}^2$. Vettä sekoitetaan koko ajan, ja sen lämpötila mitataan $5\\,\\text{min}$:n välein. Ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$.\n\n| $t\\ (\\text{min})$ | $T\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $0$ | $20{,}0$ |\n| $5$ | $24{,}1$ |\n| $10$ | $28{,}0$ |\n| $15$ | $31{,}6$ |\n| $20$ | $35{,}0$ |\n| $25$ | $38{,}0$ |\n| $30$ | $40{,}9$ |\n| $35$ | $43{,}8$ |\n| $40$ | $46{,}2$ |\n| $45$ | $48{,}5$ |\n| $50$ | $50{,}7$ |\n| $55$ | $52{,}8$ |\n| $60$ | $54{,}7$ |",
       "parts": [
         {
           "id": "a",
@@ -358,7 +358,7 @@
           "id": "c",
           "kind": "calc",
           "points": 5,
-          "text": "Sukeltajan säiliön tilavuus on $12{,}0\\,\\textsf{l}$, ja sen painemittari näyttää ylipainetta $200\\,\\text{bar}$, missä $1\\,\\text{bar} = 100\\,\\text{kPa}$. Sukeltaja kuluttaa $15{,}0\\,\\text{m}$:n syvyydessä minuutissa $20\\,\\textsf{l}$ ilmaa sen syvyyden paineessa. Nousu aloitetaan, kun mittari näyttää $50\\,\\text{bar}$. Oleta, että ilma on yhtä lämmintä säiliössä ja keuhkoissa. Kuinka kauan sukeltaja voi olla tässä syvyydessä?",
+          "text": "Sukeltajan säiliön tilavuus on $12{,}0\\,\\textsf{l}$, ja sen painemittari näyttää ylipainetta $200\\,\\text{bar}$, missä $1\\,\\text{bar} = 100\\,\\text{kPa}$. Sukeltaja kuluttaa $15{,}0\\,\\text{m}$:n syvyydessä $20\\,\\textsf{l}$ ilmaa minuutissa, kun ilman tilavuus mitataan tämän syvyyden paineessa. Nousu aloitetaan, kun mittari näyttää $50\\,\\text{bar}$. Oleta, että ilma on yhtä lämmintä säiliössä ja keuhkoissa. Kuinka kauan sukeltaja voi olla tässä syvyydessä?",
           "answer": {
             "value": 36,
             "unit": "min",
@@ -383,7 +383,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Esimerkiksi: pinnalla sama ilma riittäisi noin $2{,}5$ kertaa pidempään, koska syvyydessä paine on noin $2{,}5$-kertainen."
+              "detail": "Esimerkiksi: pinnalla sama ilma riittäisi noin $2{,}5$-kertaisen ajan, koska syvyydessä paine on noin $2{,}5$-kertainen."
             },
             {
               "key": "units_precision",

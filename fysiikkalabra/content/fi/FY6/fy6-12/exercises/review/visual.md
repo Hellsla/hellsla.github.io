@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 952bc6220fea6e0c
+CONTENT-HASH: 87fd41da89b25d3f
 
 ## Blocking
--
+None.
 
 ## Polish
--
+None.
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-12.html: L3-05. Contact sheets not reopened.
+Batch delta review of the FY6 language pass: every changed task, choice, feedback and solution row of this set read in context for Finnish, terms and typography; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

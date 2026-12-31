@@ -15,7 +15,7 @@ Voima $60\,\text{N}$ kohdistuu pinta-alalle $2{,}0\,\text{cm}^2$. Kuinka suuri o
 $p = \dfrac{F}{A}$, joten $p = \dfrac{60\,\text{N}}{2{,}0 \cdot 10^{-4}\,\text{m}^2}$. Se on $3{,}0 \cdot 10^{5}\,\text{Pa} = 300\,\text{kPa}$.
 ```
 
-<svg data-fig="pressure-area" viewBox="0 0 600 380" role="img" aria-label="Sama voima F kohdistuu samanlaiseen tiiliskiveen kahdella tavalla. Vasemmalla tiili on pystyssä ja koskettaa alustaa pienellä alalla A1. Silloin paine p1 = F/A1 on suuri. Oikealla tiili on kyljellään ja koskettaa alustaa kolme kertaa suuremmalla alalla A2 = 3 A1. Silloin paine p2 = F/A2 on kolmasosa vasemman paineesta. Voimanuolet ovat yhtä pitkät. Kosketusalat ovat mittakaavassa, kuva on muuten kaaviokuva." style="max-width:100%;font-size:24px">
+<svg data-fig="pressure-area" viewBox="0 0 600 380" role="img" aria-label="Sama voima F kohdistuu samanlaiseen tiiliskiveen kahdella tavalla. Vasemmalla tiili on pystyssä ja koskettaa alustaa pienellä alalla A1. Silloin paine p1 = F/A1 on suuri. Oikealla tiili on kyljellään ja koskettaa alustaa kolminkertaisella alalla A2 = 3 A1. Silloin paine p2 = F/A2 on kolmasosa vasemmanpuoleisen tiilen paineesta. Voimanuolet ovat yhtä pitkät. Kosketusalat ovat mittakaavassa, kuva on muuten kaaviokuva." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-4-pressure-area.webp" x="0" y="0" width="600" height="387.5" preserveAspectRatio="none"/>
   <foreignObject x="96" y="9.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pystyssä}$</div></foreignObject>
   <foreignObject x="164" y="71.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$F$</div></foreignObject>
@@ -194,7 +194,7 @@ Kolmas virhe on unohtaa ilmanpaine. Pelkkä $\rho g h$ antaa vain ylipaineen. Ko
 ## Tiivistelmä
 - Paine on voima pinta-alaa kohti: $p = F/A$. Yksikkö on pascal, $1\,\text{Pa} = 1\,\text{N/m}^2$, ja $1\,\text{kPa} = 1000\,\text{Pa}$.
 - Nesteessä paine kasvaa syvyyden mukana: $p = p_0 + \rho g h$. Termi $\rho g h$ on hydrostaattinen paine. Se riippuu syvyydestä, tiheydestä ja putoamiskiihtyvyydestä, ei astian muodosta.
-- Paineen aiheuttama voima on kohtisuorassa pintaa vastaan. Nesteessä paine vaikuttaa joka suuntaan.
+- Paineen aiheuttama voima on kohtisuorassa pintaa vastaan. Levossa olevassa nesteessä paine vaikuttaa joka suuntaan yhtä suurena.
 - Ilmanpaine on merenpinnan tasolla noin $101\,\text{kPa}$. Vedessä paine kasvaa noin yhden ilmanpaineen verran jokaista kymmentä metriä kohti.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: sukeltaja on syvällä järvessä. Vesi tummuu syvemmälle mentäessä. Ilmakuplat nousevat pintaan. Sukeltajan ranteessa on syvyys- ja painemittari." style="max-width:100%;font-size:24px">

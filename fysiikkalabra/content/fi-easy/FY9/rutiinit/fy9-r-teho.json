@@ -4,7 +4,7 @@
  "variantit": {
   "teho-w": {
    "tilanne": {
-    "lamppu": "LED-lamppu muuttaa sähköenergiaa valoksi ja sisäenergiaksi. Aikana ${{t}}\\,\\text{s}$ energiaa muuttuu ${{E}}\\,\\text{J}$.",
+    "lamppu": "LED-lamppu muuttaa sähköenergiaa valoksi ja sisäenergiaksi. Ajassa ${{t}}\\,\\text{s}$ energiaa muuttuu ${{E}}\\,\\text{J}$.",
     "moottori": "Sähkömoottori tekee työtä ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$.",
     "laturi": "Puhelimen laturi siirtää akkuun sähköenergiaa ${{E}}\\,\\text{J}$ ajassa ${{t}}\\,\\text{s}$."
    },
@@ -79,7 +79,7 @@
   "teho-kw-ei-kilo": "Tulos on watteina. Kun energia on kilojouleina ja aika sekunteina, teho on suoraan kilowatteina: $1\\,\\text{kJ/s}=1\\,\\text{kW}$.",
   "teho-min-ei-minuutteja": "Aika on vielä minuutteina. Muunna se sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$, jolloin jakajassa on $60\\,\\Delta t$.",
   "teho-min-ei-kilo": "Energia on vielä kilojouleina. Muunna se jouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$, jolloin osoittajassa on $1000\\,\\Delta E$.",
-  "teho-min-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla ajan luku 60:llä, ja se tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
+  "teho-min-60-vaarin": "Kerroin 60 meni väärin päin. Minuutit muutetaan sekunneiksi kertomalla luvulla 60, ja aika tulee jakajaan: $P=\\Delta E/(60\\,\\Delta t)$.",
   "teho-min-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$.",
   "teho-kwh-ei-minuutteja": "Aika on vielä minuutteina. Muunna se tunneiksi: $1\\,\\text{min}=\\dfrac{1}{60}\\,\\text{h}$, jolloin jakajassa on $\\dfrac{\\Delta t}{60}$.",
   "teho-kwh-tulo": "Energian ja ajan tulo ei ole teho. Teho on energia jaettuna ajalla: $P=\\Delta E/\\Delta t$."

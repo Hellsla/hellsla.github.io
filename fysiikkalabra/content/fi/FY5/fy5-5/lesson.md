@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Isaac Newton päätteli 1600-luvulla, että sama vuorovaikutus, joka saa omenan putoamaan, pitää myös Kuun radallaan. Tätä vuorovaikutusta kutsutaan **gravitaatioksi**: jokainen kappale, jolla on massaa, vetää jokaista muuta kappaletta puoleensa. Sinä ja pulpettisi vedätte toisianne, samoin kaksi vierekkäin istuvaa opiskelijaa. Arjessa tätä ei huomaa, koska voima on hyvin pieni, ellei toinen kappaleista ole valtava. Kahden ihmisen, $70\,\text{kg}$ ja $60\,\text{kg}$, välinen gravitaatiovoima metrin etäisyydellä on vain noin $0{,}28\,\mu\text{N}$. Maan veto saman ihmisen kohdalla on lähes $700\,\text{N}$.
+Isaac Newton päätteli 1600-luvulla, että sama vuorovaikutus, joka saa omenan putoamaan, pitää myös Kuun radallaan. Tätä vuorovaikutusta kutsutaan **gravitaatioksi**: jokainen kappale, jolla on massaa, vetää jokaista muuta kappaletta puoleensa. Sinä ja pulpettisi vedätte toisianne, samoin kaksi vierekkäin istuvaa opiskelijaa. Arjessa tätä ei huomaa, koska voima on hyvin pieni, ellei toinen kappaleista ole valtava. Kahden ihmisen, $70\,\text{kg}$ ja $60\,\text{kg}$, välinen gravitaatiovoima metrin etäisyydellä on vain noin $0{,}28\,\mu\text{N}$. Maa taas vetää heistä raskaampaa lähes $700\,\text{N}$:n voimalla.
 
 Gravitaatio on vuorovaikutus, joten siihen pätee Newtonin kolmas laki. Maa vetää omenaa voimalla $\overline{F}_1$, ja omena vetää Maata yhtä suurella mutta vastakkaissuuntaisella voimalla $\overline{F}_2$. Suurempi kappale ei vedä pienempää voimakkaammin kuin pienempi suurempaa: voimat ovat aina yhtä suuret, $F_1 = F_2$.
 
@@ -28,7 +28,7 @@ Ero on kiihtyvyyksissä. Newtonin toisen lain mukaan kappaleen kiihtyvyys on $a 
 ```pysahdy
 Maa ja Kuu vetävät toisiaan yhtä suurella gravitaatiovoimalla. Kumpi kiihtyy enemmän?
 ---
-Kuu. Kiihtyvyys on $a = \tfrac{F}{m}$, ja samalla voimalla pienempimassainen Kuu kiihtyy enemmän kuin Maa.
+Kuu. Kiihtyvyys on $a = \tfrac{F}{m}$, ja sama voima kiihdyttää Kuuta enemmän kuin Maata, koska Kuun massa on pienempi.
 ```
 
 ## Kaava: Newtonin gravitaatiolaki

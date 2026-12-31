@@ -79,7 +79,7 @@
      "f": false
     },
     {
-     "p": "**B:** litra bensiiniä, noin kolminkertaisesti",
+     "p": "**B:** litra bensiiniä, noin kolme kertaa niin paljon",
      "f": false
     },
     {
@@ -144,7 +144,7 @@
      "math": "2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J} = 2500\\,\\text{J}"
     },
     {
-     "p": "Takaisin päin: $3000\\,\\text{J} = 3\\,\\text{kJ}$."
+     "p": "Takaisinpäin: $3000\\,\\text{J} = 3\\,\\text{kJ}$."
     },
     {
      "p": "Laske yhteen vasta, kun energiat ovat **samassa yksikössä**."
@@ -194,7 +194,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Kuinka pitkän ajan ihmiskunnan koko energiankäyttö on yhtä suuri kuin **yhden tunnin** auringonsäteily Maahan?",
+     "p": "Kuinka pitkän ajan ihmiskunnan koko energiankäyttöä vastaa energia, joka Auringosta tulee Maahan **yhdessä tunnissa**?",
      "f": false
     },
     {

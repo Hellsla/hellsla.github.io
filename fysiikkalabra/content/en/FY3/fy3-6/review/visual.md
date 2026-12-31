@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 883ce92defb72082
+CONTENT-HASH: 0cf3e2e02ad141da
 
 ## Blocking
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-batch delta review: sim-390, figures 1–4, opened conclusion (390).
+- Delta (kierros6): Koe 2:n ohje (kaksi virkettä massoista); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 5-exp2-en-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

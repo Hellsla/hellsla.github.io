@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ea61980127c27abf
+CONTENT-HASH: a99ae64a58d29f2a
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta judged: the principle of L1-08 and the answer line of L1-09.
-- L1-08: average power is the converted energy divided by the time even if the rate varies; the task asks for average power; 3,6 MJ : 120 s = 30 kW.
-- L1-09: 5,0 · 735,5 W · 1800 s = 6,62 MJ; the removed sentence was only about the answer tolerance.
-- The task states steady full power, so E = Pt holds.
-- Hash the same at the start and the end.
+compact delta review: 2.0 kW x 1.5 h = 3.0 kWh, 1.5 times the one-hour 2.0 kWh; 9 W for 365 d = 78.8 kWh, about 80 kWh.

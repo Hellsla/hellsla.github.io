@@ -289,7 +289,7 @@
     {
       "id": "fy5-1-L2-07",
       "level": 2,
-      "text": "Oppilas määrittää momentin, jolla hän kiristää mutteria kiintoavaimella. Hän vetää avaimen vartta kohtisuoraan $90\\,\\text{N}$:n voimalla. Hän mittaa mittanauhalla etäisyyden avaimen pään uloimmasta reunasta käteen: $0{,}270\\,\\text{m}$. Mutterin keskikohta eli kiertoakseli on kuitenkin $0{,}030\\,\\text{m}$:n päässä tästä reunasta kohti kättä. Oppilas laskee $M = 90\\,\\text{N}\\cdot 0{,}270\\,\\text{m} = 24{,}3\\,\\text{Nm}$.\n\na) Mikä virhe oppilaan laskussa on?\n\nb) Kuinka suuri on voiman momentti mutterin akselin suhteen oikein laskettuna?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Opiskelija määrittää momentin, jolla hän kiristää mutteria kiintoavaimella. Hän vetää avaimen vartta kohtisuoraan $90\\,\\text{N}$:n voimalla. Hän mittaa mittanauhalla etäisyyden avaimen pään uloimmasta reunasta käteen: $0{,}270\\,\\text{m}$. Mutterin keskikohta eli kiertoakseli on kuitenkin $0{,}030\\,\\text{m}$:n päässä tästä reunasta kohti kättä. Opiskelija laskee $M = 90\\,\\text{N}\\cdot 0{,}270\\,\\text{m} = 24{,}3\\,\\text{Nm}$.\n\na) Mikä virhe opiskelijan laskussa on?\n\nb) Kuinka suuri on voiman momentti mutterin akselin suhteen oikein laskettuna?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "error"
       ],
@@ -298,7 +298,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 27, "feedback": "Mittaus alkaa avaimen päästä. Akseli on kuitenkin muualla. Piirrä kuva. Onko matka akselista käteen pidempi vai lyhyempi kuin mitattu matka?"},
-        {"value": 24.3, "feedback": "Tämä on oppilaan tulos, ja siinä on virhe. Mistä kohdasta varsi pitää mitata?"}
+        {"value": 24.3, "feedback": "Tämä on opiskelijan tulos, ja siinä on virhe. Mistä kohdasta varsi pitää mitata?"}
       ]
     }
   ],

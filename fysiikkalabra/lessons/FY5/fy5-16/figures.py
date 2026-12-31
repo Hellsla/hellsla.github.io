@@ -226,7 +226,7 @@ def hero():
     """The chapter's opening illustration: an outdoor concert at dusk, speaker stacks, a crowd, one listener with ear muffs."""
     f = H.hero("fy516-hero", "Kuvitus: ulkoilmakonsertti iltahämärissä. Lavan molemmin puolin on korkeat kaiutintornit, "
                "joista lähtee ääniaaltojen kaaria yleisöä kohti. Lavalla esiintyjä nostaa kädet ylös valokeilojen alla. "
-               "Etualalla yleisöä selin katsojaan, ja keskellä yhdellä kuulijalla on punaiset kuulosuojaimet.")
+               "Etualalla yleisöä selin katsojaan, ja keskellä yhdellä kuulijalla on punaiset kuulonsuojaimet.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy516h-sky", COLD, HEAT_LIGHT))
     H.forest(f, 380, 60, 34, IRON, seed=4)
     f.rect(0, 380, 1200, 220, H.grad(f, "fy516h-ground", GOOD, SAND_DARK))

@@ -306,7 +306,7 @@ Ympyröidyt kohdat ovat suoran kaksi pistettä. Niistä luetaan c-kohdan kulmake
 ### a)
 **Kysytty:** pitääkö väite 1 paikkansa, ja mistä tuulivoimalan teho riippuu
 **Periaate:** Tuulen teho on sen ilman liike-energia, joka virtaa roottorin läpi sekunnissa. Voimala muuttaa siitä osuuden $\eta$ sähköksi: $P = \tfrac12 \eta \rho A v^3$ (luku *Vesi- ja tuulivoima energian muuntajina*).
-**Mallivastaus:** Väite on väärä, koska siinä oletetaan, että teho on verrannollinen tuulen nopeuteen. Teho riippuu nopeudesta kahdella tavalla. Ensinnäkin jokaisella ilmakilogrammalla on liike-energiaa $\tfrac12 v^2$, ja se kasvaa nopeuden neliössä. Toiseksi roottorin läpi virtaa sekunnissa ilmaa massa $\rho A v$, ja se kasvaa nopeuden mukana.
+**Mallivastaus:** Väite on väärä, koska siinä oletetaan, että teho on verrannollinen tuulen nopeuteen. Teho riippuu nopeudesta kahdella tavalla. Ensinnäkin jokaisella ilmakilogrammalla on liike-energiaa $\tfrac12 v^2$, ja se on verrannollinen nopeuden neliöön. Toiseksi roottorin läpi virtaa sekunnissa ilmaa massa $\rho A v$, ja se kasvaa nopeuden mukana.
 
 Siksi teho on verrannollinen nopeuden kuutioon. Kun nopeus kasvaa $6\,\text{m/s}$:sta $9\,\text{m/s}$:iin, teho kasvaa kertoimella $\dfrac{P_2}{P_1} = \left(\dfrac{v_2}{v_1}\right)^3 = \left(\tfrac{9}{6}\right)^3 = 3{,}375$. Teho kasvaa siis noin $240\,\%$ eikä $50\,\%$. Tämä pätee, kun hyötysuhde pysyy suunnilleen samana ja voimala ei vielä käy nimellisteholla. Nimellistehon yläpuolella lapoja käännetään, ja tehoa rajoitetaan.
 

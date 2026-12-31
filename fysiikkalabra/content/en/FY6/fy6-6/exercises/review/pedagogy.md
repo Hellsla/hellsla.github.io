@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c0fb8bbf847d669d
+CONTENT-HASH: ad5b9682083f4662
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: limit and power wording, extra current digit and significant-figure reasons are consistent and followable.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (L2-04 palaute (rivi 56)); task, solution and criteria agree. The rest stands on the previous PASS.

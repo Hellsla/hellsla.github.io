@@ -16,13 +16,13 @@
       "stage": "herata",
       "type": "hook",
       "text": "Liikennevaloissa seisoo vierekkäin kaksi samanlaista puutavara-autoa. Toinen on tyhjä, toinen täynnä tukkeja. Valo vaihtuu vihreäksi, ja molemmissa autoissa moottori vetää yhtä suurella voimalla. Muutamassa sekunnissa tyhjä auto on selvästi edellä.",
-      "question": "Mikä ratkaisee, kuinka nopeasti kappaleen nopeus muuttuu, ja miksi sama moottori ei vie lastattua autoa yhtä nopeasti vauhtiin?"
+      "question": "Mikä ratkaisee, kuinka nopeasti kappaleen nopeus muuttuu, ja miksi sama moottori ei kiihdytä lastattua autoa yhtä nopeasti?"
     },
     {
       "id": "kertaus",
       "stage": "herata",
       "type": "choice",
-      "title": "Kertaa: voimat paikallaan olevaan kappaleeseen",
+      "title": "Kertaa: paikallaan olevaan kappaleeseen vaikuttavat voimat",
       "fbd": "identify",
       "prompt": "Täysi puutavara-auto seisoo punaisissa valoissa paikallaan vaakasuoralla tiellä. Mitkä voimat autoon vaikuttavat?",
       "choices": [
@@ -55,17 +55,17 @@
       "prompt": "Kärry lähtee levosta vaakasuoralla radalla, jolla kitka on hyvin pieni. Naru vetää sitä vakiovoimalla. Mitä kärryn liikkeelle tapahtuu, kun vetävä voima kaksinkertaistetaan ja massa pysyy samana?",
       "choices": [
         {
-          "text": "Kiihtyvyys kaksinkertaistuu: nopeus kasvaa joka sekunti kaksi kertaa enemmän.",
+          "text": "Kiihtyvyys kaksinkertaistuu: nopeus kasvaa joka sekunti kaksi kertaa niin paljon.",
           "correct": true,
           "feedback": "Oikein. Mallin arvoissa $1{,}0\\,\\text{kg}$:n kärryn kiihtyvyys on $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$. Kiihtyvyys on suoraan verrannollinen kokonaisvoimaan."
         },
         {
-          "text": "Kärry saavuttaa kaksi kertaa suuremman nopeuden ja jatkaa sitten tasaisesti.",
+          "text": "Kärry saavuttaa kaksi kertaa niin suuren nopeuden ja jatkaa sitten tasaisesti.",
           "feedback": "Vakiovoima ei anna vakionopeutta. Kuvaajassa nopeus kasvaa koko ajan tasaisesti, eikä se asetu mihinkään arvoon. Voima muuttaa nopeutta: kaksinkertainen voima kaksinkertaistaa kiihtyvyyden, mallin arvoissa $1{,}0\\,\\text{m/s}^2$:stä $2{,}0\\,\\text{m/s}^2$:een."
         },
         {
           "text": "Kiihtyvyys ei muutu, koska se riippuu vain kärryn massasta.",
-          "feedback": "Massa vaikuttaa kiihtyvyyteen, mutta niin vaikuttaa voimakin. Mallin arvoissa sama $1{,}0\\,\\text{kg}$:n kärry kiihtyy $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$."
+          "feedback": "Massa vaikuttaa kiihtyvyyteen, mutta niin vaikuttaa voimakin. Mallin arvoissa saman $1{,}0\\,\\text{kg}$:n kärryn kiihtyvyys on $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$."
         }
       ]
     },
@@ -84,7 +84,7 @@
         {
           "text": "Kiihtyvyys puolittuu.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa kiihtyvyys on $2{,}0\\,\\text{m/s}^2$ massalla $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{m/s}^2$ massalla $1{,}0\\,\\text{kg}$. Sama voima muuttaa kaksi kertaa massiivisemman kappaleen nopeutta puolet hitaammin."
+          "feedback": "Oikein. Mallin arvoissa kiihtyvyys on $2{,}0\\,\\text{m/s}^2$ massalla $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{m/s}^2$ massalla $1{,}0\\,\\text{kg}$. Kun massa kaksinkertaistuu, sama voima antaa kappaleelle vain puolet alkuperäisestä kiihtyvyydestä."
         },
         {
           "text": "Kiihtyvyys pysyy samana, koska vetävä voima on sama.",
@@ -118,7 +118,7 @@
           "feedback": "Kiihtyvyys ei osoita liikkeen vaan nopeuden muutoksen suuntaan. Kärryn nopeus oikealle pienenee, joten muutos osoittaa vasemmalle. Mallin arvoissa kiihtyvyys on $-2{,}0\\,\\text{m/s}^2$ jo ennen pysähtymistä."
         },
         {
-          "text": "Kiihtyvyys on nolla siihen asti, kunnes kärry pysähtyy, ja osoittaa sitten vasemmalle.",
+          "text": "Kiihtyvyys on nolla, kunnes kärry pysähtyy, ja osoittaa sitten vasemmalle.",
           "feedback": "Jos kiihtyvyys olisi nolla, nopeus ei muuttuisi eikä kärry pysähtyisi. Kuvaajassa nopeus pienenee heti, kun naru alkaa vetää. Mallin arvoissa kiihtyvyys on $-2{,}0\\,\\text{m/s}^2$ koko ajan."
         }
       ]
@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vetävä voima muuttuu",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee massan $1{,}0\\,\\text{kg}$ ja kärryn levosta, ja naru vetää oikealle. Muuta vain voimaa $F$. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun ajo on päättynyt. Kokeile ainakin voimia $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{N}$.",
+      "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: massa on $1{,}0\\,\\text{kg}$, kärry lähtee levosta ja naru vetää oikealle. Muuta vain voimaa $F$. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun ajo on päättynyt. Kokeile ainakin voimia $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{N}$.",
       "initial": {
         "alku": "levosta",
         "suunta": "oikea",
@@ -188,7 +188,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: massa muuttuu",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee voiman $1{,}0\\,\\text{N}$ ja kärryn levosta, ja naru vetää oikealle. Muuta vain massaa $m$. Paina *Käynnistä* ja kirjaa mittaus jokaisella massalla.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: voima on $1{,}0\\,\\text{N}$, kärry lähtee levosta ja naru vetää oikealle. Muuta vain massaa $m$. Paina *Käynnistä* ja kirjaa mittaus jokaisella massalla.",
       "initial": {
         "alku": "levosta",
         "suunta": "oikea",
@@ -239,7 +239,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: voima liikettä vastaan",
-      "intro": "Testaa kolmas ennuste. Alkutila valitsee voiman $2{,}0\\,\\text{N}$, massan $1{,}0\\,\\text{kg}$ ja kärryn, joka liikkuu alussa oikealle. Muuta vain narun suuntaa. Seuraa ajon aikana sinistä ja oranssia nuolta ja kuvaajan pisteitä. Kirjaa mittaus kummallakin suunnalla.",
+      "intro": "Testaa kolmas ennuste. Paina *Alkutila*: voima on $2{,}0\\,\\text{N}$, massa on $1{,}0\\,\\text{kg}$ ja kärry liikkuu alussa oikealle. Muuta vain narun suuntaa. Seuraa ajon aikana sinistä ja oranssia nuolta ja kuvaajan pisteitä. Kirjaa mittaus kummallakin suunnalla.",
       "initial": {
         "alku": "vauhdissa",
         "suunta": "oikea",
@@ -320,12 +320,12 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, miten kärryn kiihtyvyys riippuu kokonaisvoimasta ja massasta. Selitä sitten, miksi lastattu kuorma-auto kiihtyy hitaammin kuin tyhjä, kun tien voima renkaisiin on sama.",
       "criteria": [
-        "Vastaus kertoo, että kiihtyvyys kaksinkertaistuu, kun kokonaisvoima kaksinkertaistuu ja massa pysyy samana.",
-        "Vastaus kertoo, että kiihtyvyys puolittuu, kun massa kaksinkertaistuu ja voima pysyy samana.",
-        "Vastaus käyttää omia simulaation lukemia, esimerkiksi kahta kiihtyvyyttä ja niiden suhdetta.",
-        "Vastaus selittää kuorma-auton hitaamman kiihtymisen suuremmalla massalla eikä painolla, jonka tien tukivoima kumoaa."
+        "Kerroin, että kiihtyvyys kaksinkertaistuu, kun kokonaisvoima kaksinkertaistuu ja massa pysyy samana.",
+        "Kerroin, että kiihtyvyys puolittuu, kun massa kaksinkertaistuu ja voima pysyy samana.",
+        "Käytin omia simulaation lukemia, esimerkiksi kahta kiihtyvyyttä ja niiden suhdetta.",
+        "Selitin kuorma-auton hitaamman kiihtymisen suuremmalla massalla enkä painolla, jonka tien tukivoima kumoaa."
       ],
-      "model": "Kokeessa 1 massa oli $1{,}0\\,\\text{kg}$. Mallin arvoissa kiihtyvyys oli $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$: kaksinkertainen kokonaisvoima antoi kaksinkertaisen kiihtyvyyden. Kokeessa 2 voima oli $1{,}0\\,\\text{N}$. Kiihtyvyys oli $2{,}0\\,\\text{m/s}^2$ massalla $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{m/s}^2$ massalla $1{,}0\\,\\text{kg}$: kaksinkertainen massa puolitti kiihtyvyyden. Kiihtyvyys on siis verrannollinen kokonaisvoimaan ja kääntäen verrannollinen massaan, $a = \\dfrac{\\Sigma F}{m}$. Lastatun kuorma-auton massa on moninkertainen tyhjään verrattuna. Kun tien voima renkaisiin on sama, kiihtyvyys on yhtä monta kertaa pienempi. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen."
+      "model": "Kokeessa 1 massa oli $1{,}0\\,\\text{kg}$. Mallin arvoissa kiihtyvyys oli $1{,}0\\,\\text{m/s}^2$ voimalla $1{,}0\\,\\text{N}$ ja $2{,}0\\,\\text{m/s}^2$ voimalla $2{,}0\\,\\text{N}$: kaksinkertainen kokonaisvoima antoi kaksinkertaisen kiihtyvyyden. Kokeessa 2 voima oli $1{,}0\\,\\text{N}$. Kiihtyvyys oli $2{,}0\\,\\text{m/s}^2$ massalla $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{m/s}^2$ massalla $1{,}0\\,\\text{kg}$: kaksinkertainen massa puolitti kiihtyvyyden. Kiihtyvyys on siis verrannollinen kokonaisvoimaan ja kääntäen verrannollinen massaan, $a = \\dfrac{\\Sigma F}{m}$. Lastatun kuorma-auton massa on moninkertainen tyhjään verrattuna. Kun tien voima renkaisiin on sama, kiihtyvyys pienenee samassa suhteessa kuin massa kasvaa. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen."
     },
     {
       "id": "theory",
@@ -474,7 +474,7 @@
           "feedback": "Laskit voimat yhteen. Jarruttava voima osoittaa työntöä vastaan, joten sen etumerkki on negatiivinen: $\\Sigma F = 30\\,\\text{N} - 12\\,\\text{N} = 18\\,\\text{N}$."
         }
       ],
-      "solution": "**Annettu:** $m = 18\\,\\text{kg}$, työntövoima $F = 30\\,\\text{N}$ vaakasuoraan, jarruttavat voimat yhteensä $F_\\mu = 12\\,\\text{N}$\n\n**Kysytty:** kärryn kiihtyvyys $a$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Kärryn kiihtyvyyden määrää kokonaisvoima Newtonin toisen lain mukaan. Pystysuunnassa kärry ei kiihdy, joten vain vaakasuorat voimat jäävät kokonaisvoimaan.\n\n**Voimakuvio:** Kärry suorakulmiona, positiivinen suunta työnnön suuntaan. Paino $\\overline{G}$ keskipisteestä alas ja lattian tukivoima $\\overline{N}$ alapinnasta ylös, yhtä pitkinä. Työntövoima $\\overline{F}$ eteenpäin ja jarruttava voima $\\overline{F}_\\mu$ alapinnan reunasta taaksepäin, työntövoimaa lyhyempänä.\n```voimakuvio\npinta 0\nG 176,58\nN 176,58\nF 30 oikea työntö\nF_mu 12 vasen\na oikea\n```\n\n**Kaava:** $F - F_\\mu = ma$, joten $a = \\dfrac{F - F_\\mu}{m}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, ja $\\tfrac{\\text{N}}{\\text{kg}} = \\tfrac{\\text{m}}{\\text{s}^2}$, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{30\\,\\text{N} - 12\\,\\text{N}}{18\\,\\text{kg}} = \\dfrac{18\\,\\text{N}}{18\\,\\text{kg}} = 1{,}0\\,\\text{m/s}^2$\n\n**Vastaus:** $1{,}0\\,\\text{m/s}^2$ työnnön suuntaan, kaksi merkitsevää numeroa kuten lähtötiedoissa $30\\,\\text{N}$, $12\\,\\text{N}$ ja $18\\,\\text{kg}$.\n\n**Järkevyys:** Ilman jarruttavia voimia kiihtyvyys olisi $30\\,\\text{N} : 18\\,\\text{kg} \\approx 1{,}7\\,\\text{m/s}^2$, joten kitka pienentää sitä, kuten pitää. Kiihtyvyys $1\\,\\text{m/s}^2$ tarkoittaa, että kärryn nopeus kasvaa sekunnissa $1\\,\\text{m/s}$:lla, mikä sopii reippaaseen työntöön."
+      "solution": "**Annettu:** $m = 18\\,\\text{kg}$, työntövoima $F = 30\\,\\text{N}$ vaakasuoraan, jarruttavat voimat yhteensä $F_\\mu = 12\\,\\text{N}$\n\n**Kysytty:** kärryn kiihtyvyys $a$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Kärryn kiihtyvyyden määrää kokonaisvoima Newtonin toisen lain mukaan. Pystysuunnassa kärry ei kiihdy, joten vain vaakasuorat voimat jäävät kokonaisvoimaan.\n\n**Voimakuvio:** Kärry suorakulmiona, positiivinen suunta työnnön suuntaan. Paino $\\overline{G}$ keskipisteestä alas ja lattian tukivoima $\\overline{N}$ alapinnasta ylös, yhtä pitkinä. Työntövoima $\\overline{F}$ eteenpäin ja jarruttava voima $\\overline{F}_\\mu$ alapinnan reunasta taaksepäin, työntövoimaa lyhyempänä.\n```voimakuvio\npinta 0\nG 176,58\nN 176,58\nF 30 oikea työntö\nF_mu 12 vasen\na oikea\n```\n\n**Kaava:** $F - F_\\mu = ma$, joten $a = \\dfrac{F - F_\\mu}{m}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, ja $\\tfrac{\\text{N}}{\\text{kg}} = \\tfrac{\\text{m}}{\\text{s}^2}$, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $a = \\dfrac{30\\,\\text{N} - 12\\,\\text{N}}{18\\,\\text{kg}} = \\dfrac{18\\,\\text{N}}{18\\,\\text{kg}} = 1{,}0\\,\\text{m/s}^2$\n\n**Vastaus:** $1{,}0\\,\\text{m/s}^2$ työnnön suuntaan, kaksi merkitsevää numeroa kuten lähtötiedoissa $30\\,\\text{N}$, $12\\,\\text{N}$ ja $18\\,\\text{kg}$.\n\n**Järkevyys:** Ilman jarruttavia voimia kiihtyvyys olisi $30\\,\\text{N} : 18\\,\\text{kg} \\approx 1{,}7\\,\\text{m/s}^2$, joten kitka pienentää sitä, kuten pitää. Kiihtyvyys $1\\,\\text{m/s}^2$ tarkoittaa, että kärryn nopeus kasvaa joka sekunti $1\\,\\text{m/s}$, mikä sopii reippaaseen työntöön."
     },
     {
       "id": "check-3",

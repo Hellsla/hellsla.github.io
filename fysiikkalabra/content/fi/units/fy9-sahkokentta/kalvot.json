@@ -8,7 +8,7 @@
   {"type": "ennusta", "id": "ennuste", "title": "Millainen on sähkökenttä pisteessä P?", "cols": "c46",
    "left": [{"p": "Kaksi yhtä suurta positiivista varausta. P on täsmälleen niiden puolivälissä.", "f": false},
      {"options": [{"text": "Nolla", "right": true}, {"text": "Osoittaa oikealle"}, {"text": "Osoittaa vasemmalle"}], "f": false},
-     {"p": "**Nolla:** kummankin varauksen kenttä on yhtä voimakas ja ne osoittavat vastakkaisiin suuntiin."}],
+     {"p": "**Nolla:** varausten kentät ovat yhtä voimakkaat ja osoittavat vastakkaisiin suuntiin."}],
    "right": [{"fig": "kalvo/kaksi", "f": false}],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kentät lasketaan yhteen vektoreina."},
 
@@ -16,7 +16,7 @@
    "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
      {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
      {"symbols": [["$Q$", "varaus ($\\text{C}$)"], ["$Q_1$, $Q_2$", "varausten suuruudet ($\\text{C}$)"], ["$r$", "etäisyys ($\\text{m}$)"], ["$E$", "kentän voimakkuus ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
-     {"p": "**Positiiviseen** varaukseen voima osoittaa kentän suuntaan, **negatiiviseen** kenttää vastaan."}],
+     {"p": "**Positiiviseen** varaukseen kohdistuva voima osoittaa kentän suuntaan, **negatiiviseen** kohdistuva kenttää vastaan."}],
    "right": [{"fig": "kalvo/voima", "f": false}]},
 
   {"type": "muistiinpano", "id": "potentiaali", "title": "Potentiaali ja energia", "cols": "c46",
@@ -41,7 +41,7 @@
    "left": [{"p": "**LED** johtaa päästösuuntaan, ja sen jännite $U_\\text{D}$ pysyy lähes samana.", "f": false},
      {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},
      {"p": "**Sulake** suojaa johtoa, **vikavirtasuoja** ihmistä."},
-     {"p": "Vaara syntyy kehon kautta kulkevasta virrasta, jonka ajaa kahden kohdan välinen jännite: $I = \\tfrac{U}{R}$."}],
+     {"p": "Vaara syntyy kehon kautta kulkevasta virrasta, jonka kehon kahden kohdan välinen jännite aiheuttaa: $I = \\tfrac{U}{R}$."}],
    "right": [{"fig": "fy9-sahkokentta/etuvastus", "f": false}]},
 
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
@@ -49,7 +49,7 @@
    "notes": "Kysy ensin luokalta: mikä tehtävän sana tai kuva kertoo lain?"},
 
   {"type": "pohdi", "id": "virhe-suunta", "title": "Virhe 1: onko voima aina kentän suuntainen?", "cols": "c46",
-   "left": [{"p": "Kenttä osoittaa oikealle. Mihin suuntaan voima osoittaa negatiiviseen varaukseen?", "f": false},
+   "left": [{"p": "Kenttä osoittaa oikealle. Mihin suuntaan negatiiviseen varaukseen kohdistuva voima osoittaa?", "f": false},
      {"p": "**Vasemmalle.** $\\overline{F} = Q\\overline{E}$, ja $Q$ on negatiivinen.", "f": "x"},
      {"p": "Kenttäviivat näyttävät voiman suunnan vain positiiviselle varaukselle."}],
    "right": [{"fig": "kalvo/voima-q", "f": false}]},

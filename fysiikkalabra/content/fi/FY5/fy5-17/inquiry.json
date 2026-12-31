@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "noin $10\\,\\text{cm}$",
-          "feedback": "Tulo $$\\begin{aligned} v t &= 1540\\,\\text{m/s} \\cdot 65\\,\\mu\\text{s} \\\\ &\\approx 0{,}10\\,\\text{m} \\end{aligned}$$ on koko matka, jonka pulssi kulki. Pulssi kulki kuitenkin rajapintaan ja takaisin, joten rajapinta on puolet tästä, noin $5{,}0\\,\\text{cm}$:n syvyydellä: $d = \\tfrac{vt}{2}$."
+          "feedback": "Tulo $$\\begin{aligned} v t &= 1540\\,\\text{m/s} \\cdot 65\\,\\mu\\text{s} \\\\ &\\approx 0{,}10\\,\\text{m} \\end{aligned}$$ on koko matka, jonka pulssi kulki. Pulssi kulki kuitenkin rajapintaan ja takaisin, joten rajapinnan syvyys on puolet tästä eli noin $5{,}0\\,\\text{cm}$: $d = \\tfrac{vt}{2}$."
         },
         {
           "text": "noin $5{,}0\\,\\text{cm}$",
@@ -106,7 +106,7 @@
       "type": "interpret",
       "title": "Tutki: kuinka paljon heijastuu?",
       "source": "model",
-      "text": "Taulukossa on, kuinka suuri osa ultraäänipulssin energiasta heijastuu kohtisuoraan osuvana eri rajapinnoilta. Prosentit on laskettu aineiden tyypillisistä akustisista ominaisuuksista, ja ne ovat likiarvoja. Taulukossa on myös äänen nopeus aineissa.\n\n| Rajapinta | Heijastuu noin |\n| --- | --- |\n| geeli – iho | $0{,}2\\,\\%$ |\n| rasva – lihas | $1\\,\\%$ |\n| pehmytkudos – luu | $40\\,\\%$ |\n| ilma – iho | $99{,}9\\,\\%$ |\n\n| Aine | Äänen nopeus |\n| --- | --- |\n| ilma | $343\\,\\text{m/s}$ |\n| rasva | $1450\\,\\text{m/s}$ |\n| pehmytkudos keskimäärin | $1540\\,\\text{m/s}$ |\n| lihas | $1580\\,\\text{m/s}$ |\n| luu | noin $3500\\,\\text{m/s}$ |",
+      "text": "Taulukossa on, kuinka suuri osa ultraäänipulssin energiasta heijastuu eri rajapinnoilta, kun pulssi osuu rajapintaan kohtisuorasti. Prosentit on laskettu aineiden tyypillisistä akustisista ominaisuuksista, ja ne ovat likiarvoja. Taulukossa on myös äänen nopeus aineissa.\n\n| Rajapinta | Heijastuu noin |\n| --- | --- |\n| geeli – iho | $0{,}2\\,\\%$ |\n| rasva – lihas | $1\\,\\%$ |\n| pehmytkudos – luu | $40\\,\\%$ |\n| ilma – iho | $99{,}9\\,\\%$ |\n\n| Aine | Äänen nopeus |\n| --- | --- |\n| ilma | $343\\,\\text{m/s}$ |\n| rasva | $1450\\,\\text{m/s}$ |\n| pehmytkudos keskimäärin | $1540\\,\\text{m/s}$ |\n| lihas | $1580\\,\\text{m/s}$ |\n| luu | noin $3500\\,\\text{m/s}$ |",
       "question": {
         "type": "choice",
         "prompt": "Kaikukuvassa näkyy usein luun pinta kirkkaana viivana ja sen alla musta varjo, josta ei palaa kaikuja. Mikä taulukon tieto selittää tämän parhaiten?",
@@ -169,7 +169,7 @@
       "text": "Maanjäristyksestä lähtee kaksi Maan sisäosien läpi etenevää aaltoa: P-aalto ja S-aalto. Kuvaajassa on kolmen aseman seismogrammit samasta järistyksestä. Asemat ovat eri etäisyyksillä järistyksestä, ja aika on laskettu järistyksen hetkestä. Arvot on laskettu mallista, jossa aallot kulkevat suoraan ja tasaisilla nopeuksilla.",
       "question": {
         "type": "numeric",
-        "prompt": "Lue jokaiselta asemalta P- ja S-aallon saapumisaikojen ero $\\Delta t$. Miten se riippuu aseman etäisyydestä? Kuinka monta kilometriä etäisyyttä vastaa yksi sekunti aikaeroa? Vastaa yksikössä km/s.",
+        "prompt": "Lue jokaiselta asemalta P- ja S-aallon saapumisaikojen ero $\\Delta t$. Miten se riippuu aseman etäisyydestä? Kuinka monta kilometriä etäisyys kasvaa, kun aikaero kasvaa yhden sekunnin? Anna tulos kilometreinä sekuntia kohti (km/s).",
         "answer": 8.4,
         "unit": "km/s",
         "tolerance": 0.03,
@@ -236,7 +236,7 @@
       "mistakes": [
         {
           "value": 88.7,
-          "feedback": "Sijoitit syvyyden kilometreinä yhtälöön $v = \\sqrt{gh}$. Koska $g$ on yksikössä $\\text{m/s}^2$, syvyys on oltava metreinä: $h = 4000\\,\\text{m}$."
+          "feedback": "Sijoitit syvyyden kilometreinä yhtälöön $v = \\sqrt{gh}$. Koska $g$ on yksikössä $\\text{m/s}^2$, syvyyden on oltava metreinä: $h = 4000\\,\\text{m}$."
         },
         {
           "value": 168,
@@ -259,7 +259,7 @@
         {
           "text": "Aikaero on kulkuaikojen erotus $\\Delta t = \\tfrac{d}{v_\\text{S}} - \\tfrac{d}{v_\\text{P}}$, joten oikea tulos on $d = 168\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Oikein. Opiskelijan tulo $(v_\\text{P} - v_\\text{S})\\,\\Delta t$ on aaltojen välinen matka $20\\,\\text{s}$ järistyksen jälkeen, ei aseman etäisyys. Aikaero syntyy koko matkalta, ja kulkuajat ovat matka jaettuna nopeudella. Kun $d$ ratkaistaan yhtälöstä $\\Delta t = \\tfrac{d}{v_\\text{S}} - \\tfrac{d}{v_\\text{P}}$, saadaan $d = 8{,}4\\,\\tfrac{\\text{km}}{\\text{s}} \\cdot 20\\,\\text{s} = 168\\,\\text{km}$. Tarkistus: P-aalto kulkee sen $28\\,\\text{s}$:ssa ja S-aalto $48\\,\\text{s}$:ssa."
+          "feedback": "Oikein. Opiskelijan tulo $(v_\\text{P} - v_\\text{S})\\,\\Delta t$ on aaltojen välinen matka $20\\,\\text{s}$ järistyksen jälkeen, ei aseman etäisyys. Aikaero syntyy koko matkalta, ja kulkuajat ovat matka jaettuna nopeudella. Kun $d$ ratkaistaan yhtälöstä $\\Delta t = \\tfrac{d}{v_\\text{S}} - \\tfrac{d}{v_\\text{P}}$, saadaan $d = 8{,}4\\,\\tfrac{\\text{km}}{\\text{s}} \\cdot 20\\,\\text{s} = 168\\,\\text{km}$. Tarkistus: P-aalto kulkee tämän matkan $28\\,\\text{s}$:ssa ja S-aalto $48\\,\\text{s}$:ssa."
         },
         {
           "text": "Nopeudet olisi pitänyt muuttaa metreiksi sekunnissa ennen kuin ne sijoitetaan yhtälöön.",
@@ -323,7 +323,7 @@
           "feedback": "Tämä on koko matka, jonka pulssi kulkee. Pulssi kulkee silmän läpi kahdesti, joten silmän pituus on puolet tästä."
         }
       ],
-      "solution": "**Annettu:** kaikujen aikaero $\\Delta t = 31{,}0\\,\\mu\\text{s}$, äänen nopeus silmässä $v = 1550\\,\\text{m/s}$\n\n**Kysytty:** silmän pituus $d$ senttimetreinä\n\n**Periaate:** Kaikujen aikaero on aika, jossa pulssi kulkee sarveiskalvolta verkkokalvolle ja takaisin, joten se kulkee silmän pituuden kahdesti. Nopeus oletetaan samaksi koko matkalla.\n\n**Kaava:** $2d = v \\Delta t$, joten $d = \\dfrac{v \\Delta t}{2}$\n\n**Muunnokset:** $31{,}0\\,\\mu\\text{s} = 31{,}0 \\cdot 10^{-6}\\,\\text{s}$; lopuksi $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Sijoitus:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31{,}0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0{,}024\\,025\\,\\text{m} = 2{,}40\\,\\text{cm}$\n\n**Vastaus:** $2{,}40\\,\\text{cm}$, kolme merkitsevää numeroa kuten aikaerossa $31{,}0\\,\\mu\\text{s}$.\n\n**Järkevyys:** Aikuisen silmämuna on halkaisijaltaan noin $2{,}4\\,\\text{cm}$, joten tulos on uskottava. Jos olisi unohtanut paluumatkan, silmä olisi ollut lähes $5\\,\\text{cm}$ pitkä, mikä on selvästi liikaa."
+      "solution": "**Annettu:** kaikujen aikaero $\\Delta t = 31{,}0\\,\\mu\\text{s}$, äänen nopeus silmässä $v = 1550\\,\\text{m/s}$\n\n**Kysytty:** silmän pituus $d$ senttimetreinä\n\n**Periaate:** Kaikujen aikaero on aika, jossa pulssi kulkee sarveiskalvolta verkkokalvolle ja takaisin, joten se kulkee silmän pituuden kahdesti. Nopeus oletetaan samaksi koko matkalla.\n\n**Kaava:** $2d = v \\Delta t$, joten $d = \\dfrac{v \\Delta t}{2}$\n\n**Muunnokset:** $31{,}0\\,\\mu\\text{s} = 31{,}0 \\cdot 10^{-6}\\,\\text{s}$; lopuksi $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Sijoitus:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31{,}0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0{,}024\\,025\\,\\text{m} = 2{,}40\\,\\text{cm}$\n\n**Vastaus:** $2{,}40\\,\\text{cm}$, kolme merkitsevää numeroa kuten aikaerossa $31{,}0\\,\\mu\\text{s}$.\n\n**Järkevyys:** Aikuisen silmämuna on halkaisijaltaan noin $2{,}4\\,\\text{cm}$, joten tulos on uskottava. Jos paluumatka olisi unohtunut, silmän pituudeksi olisi saatu lähes $5\\,\\text{cm}$, mikä on selvästi liikaa."
     },
     {
       "id": "tarkistus-3",
@@ -333,10 +333,10 @@
       "prompt": "Sydän kuvataan tavallisesti noin $3\\,\\text{MHz}$:n anturilla, mutta ranteen jänne noin $12\\,\\text{MHz}$:n anturilla. Selitä, miksi taajuudet valitaan näin. Käytä käsitteitä aallonpituus ja vaimeneminen.",
       "model": "Aallonpituus on $\\lambda = \\tfrac{v}{f}$, joten $12\\,\\text{MHz}$:n ultraäänen aallonpituus kudoksessa on noin $0{,}13\\,\\text{mm}$ ja $3\\,\\text{MHz}$:n noin $0{,}5\\,\\text{mm}$. Pienimmät erottuvat yksityiskohdat ovat muutaman aallonpituuden kokoisia, joten suurempi taajuus antaa tarkemman kuvan. Vaimeneminen kasvaa kuitenkin likimain suoraan verrannollisesti taajuuteen, joten $12\\,\\text{MHz}$:n pulssi heikkenee nopeasti eikä sen kaiku palaa muutamaa senttimetriä syvemmältä. Jänne on aivan ihon alla, joten sen kuvaamiseen riittää pieni syvyys ja voidaan käyttää suurta taajuutta. Sydän ulottuu yli $10\\,\\text{cm}$:n syvyyteen, joten käytetään pientä taajuutta, joka ulottuu sinne asti, ja tarkkuudesta joudutaan tinkimään.",
       "criteria": [
-        "Vastaus kertoo, että suurempi taajuus tarkoittaa lyhyempää aallonpituutta ($\\lambda = \\tfrac{v}{f}$) ja siksi tarkempaa kuvaa.",
-        "Vastaus kertoo, että vaimeneminen kasvaa taajuuden kasvaessa, joten suurtaajuinen ultraääni ei ulotu syvälle.",
-        "Vastaus kytkee valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
-        "Vastaus toteaa, että valinta on kompromissi tarkkuuden ja kuvaussyvyyden välillä."
+        "Kerroin, että suurempi taajuus tarkoittaa lyhyempää aallonpituutta ($\\lambda = \\tfrac{v}{f}$) ja siksi tarkempaa kuvaa.",
+        "Kerroin, että vaimeneminen kasvaa taajuuden kasvaessa, joten suurtaajuinen ultraääni ei ulotu syvälle.",
+        "Kytkin valinnat kohteiden syvyyteen: jänne on pinnan lähellä, sydän syvällä.",
+        "Totesin, että valinta on kompromissi tarkkuuden ja kuvaussyvyyden välillä."
       ]
     },
     {

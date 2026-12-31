@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 71373405539f3f78
+CONTENT-HASH: ac2a129edf069da6
 
 ## Blocking
+- none
 
 ## Polish
+- inquiry.json:268 — "nuolen N2 pitäisi olla pidempi kuin nuolen N1" is heavy — "nuolen N2 pitäisi olla nuolta N1 pidempi"
 
 ## Checked
-- Delta: the one changed feedback sentence (Ennuste 2, correct choice, inquiry.json).
-- Captures: open-ennusta-1280-1 and -2, stage-ennusta-390-2 (card layout intact; feedback not open in them).
-- The feedback paragraph itself rendered from preview/fy5-2.html at 390 and 1280 px (forced visible, KaTeX): maths, decimal commas and wrapping fine, Finnish natural.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson, exit ticket, kalvot); theory-1280-1 and -2 (tipping, moment-point paragraphs).

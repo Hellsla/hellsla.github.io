@@ -62,7 +62,7 @@
         },
         {
           "text": "Nopeus kasvaa tasaisesti $9{,}81\\,\\text{m/s}$ joka sekunti koko pudotuksen ajan.",
-          "feedback": "Näin kävisi ilman ilmaa: $40\\,\\text{s}$:ssa nopeus olisi lähes $400\\,\\text{m/s}$. Kuvaajassa nopeus kuitenkin tasaantuu, mallin arvoissa $60\\,\\text{kg}$:n hyppääjällä noin $47{,}6\\,\\text{m/s}$:iin, koska ilmanvastus kasvaa nopeuden kasvaessa ja pienentää kokonaisvoimaa.",
+          "feedback": "Näin kävisi ilman ilmanvastusta: $40\\,\\text{s}$:ssa nopeus olisi lähes $400\\,\\text{m/s}$. Kuvaajassa nopeus kuitenkin tasaantuu, mallin arvoissa $60\\,\\text{kg}$:n hyppääjällä noin $47{,}6\\,\\text{m/s}$:iin, koska ilmanvastus kasvaa nopeuden kasvaessa ja pienentää kokonaisvoimaa.",
           "figure": "fy4-14/pred-line"
         },
         {
@@ -120,7 +120,7 @@
         {
           "text": "Hän liikkuu yhä alaspäin, mutta hidastuu nopeasti, koska kokonaisvoima osoittaa ylös.",
           "correct": true,
-          "feedback": "Oikein. Mallin arvoissa ilmanvastus kasvaa varjon auetessa hetkeksi noin $3{,}9\\,\\text{kN}$:iin, viisinkertaiseksi painoon verrattuna. Kokonaisvoima osoittaa ylös, ja nopeus pienenee, mutta kuvaajassa nopeus pysyy koko ajan positiivisena eli alaspäin."
+          "feedback": "Oikein. Mallin arvoissa ilmanvastus kasvaa varjon auetessa hetkeksi noin $3{,}9\\,\\text{kN}$:iin eli viisi kertaa painon suuruiseksi. Kokonaisvoima osoittaa ylös, ja nopeus pienenee, mutta kuvaajassa nopeus pysyy koko ajan positiivisena eli alaspäin."
         },
         {
           "text": "Hän nousee hetken ylöspäin ja alkaa sitten taas pudota hitaasti.",
@@ -138,7 +138,7 @@
       "type": "sim",
       "text": "Simulaatiossa laskuvarjohyppääjä putoaa lentokoneesta. Vasemmalla ovat tilannekuva ja nopeuden kuvaaja, oikealla hyppääjän voimakuvio, jossa paino ja ilmanvastus ovat samassa mittakaavassa.",
       "howto": "Valitse hyppääjän massa varusteineen, asento ja se, avataanko varjo $20\\,\\text{s}$:n kohdalla. Paina *Käynnistä*. Hyppy kestää $40\\,\\text{s}$ mallin aikaa; *Tauko* pysäyttää sen ja *Jatka* jatkaa. Hypyn päätyttyä lukemiin tulevat nopeus hypyn lopussa ja hypyn suurin ilmanvastus. *Alusta* palauttaa hyppääjän koneen ovelle. *Nopeus* hidastaa tai nopeuttaa vain esitystä, ei lukemia: valitse *hidas*, kun haluat seurata varjon avautumista. Jos voimanuoli ei mahdu voimakuvioon, se katkaistaan kahdella vinoviivalla, ja sen arvo näkyy lukemissa.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Hyppääjään vaikuttavat vain paino $\\overline{G}$ ja ilmanvastus $\\overline{F}_\\text{v}$. Hyppääjä lähtee ilman suhteen levosta (koneen vauhti jätetään huomiotta). Ilma on tyyntä, ja sen tiheys on mallissa sama kaikilla korkeuksilla; ilmassa vaikuttavaa nostetta ei oteta huomioon. Ilmanvastus lasketaan mallista $F_\\text{v} = kv^2$, jossa vakio $k$ riippuu asennosta ja varjosta: vatsa alaspäin $0{,}26\\,\\text{kg/m}$, pää edellä $0{,}10\\,\\text{kg/m}$ ja avatun varjon varassa $30\\,\\text{kg/m}$. Varjo avautuu $3{,}0\\,\\text{s}$:ssa. Tätä mallia ei tarvitse osata: luvussa ilmanvastus käsitellään laadullisesti. Putoamisessa ennen varjon avaamista ilmanvastuksen nuoli päättyy alapintaan, johon ilma painaa; varjon auettua se lähtee yläpinnasta, koska varjo vetää hyppääjää ylhäältä.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Hyppääjään vaikuttavat vain paino $\\overline{G}$ ja ilmanvastus $\\overline{F}_\\text{v}$. Hyppääjä lähtee ilman suhteen levosta (koneen vauhti jätetään huomiotta). Ilma on tyyntä, ja sen tiheys on mallissa sama kaikilla korkeuksilla; ilmassa vaikuttavaa nostetta ei oteta huomioon. Ilmanvastus lasketaan mallista $F_\\text{v} = kv^2$, jossa vakio $k$ riippuu asennosta ja varjosta: vatsa alaspäin $0{,}26\\,\\text{kg/m}$, pää edellä $0{,}10\\,\\text{kg/m}$ ja avatun varjon varassa $30\\,\\text{kg/m}$. Varjo avautuu $3{,}0\\,\\text{s}$:ssa. Tätä mallia ei tarvitse osata: luvussa ilmanvastus käsitellään laadullisesti. Putoamisessa ennen varjon avaamista ilmanvastuksen nuoli päättyy alapintaan, johon ilma painaa; varjon auettua se lähtee yläpinnasta, koska varjo vetää hyppääjää ylhäältä. Simulaatiossa varjon voi avata myös pää edellä, jolloin nykäys on paljon tavallista suurempi. Oikeassa hypyssä näin ei tehdä: ennen varjon avaamista hyppääjä kääntyy vatsa alaspäin ja hidastaa vauhtia.",
       "calc": "Positiivinen suunta on alas. Kokonaisvoima on $\\Sigma F = G - F_\\text{v}$, missä $G = mg$ ja $g = 9{,}81\\,\\text{m/s}^2$, ja kiihtyvyys on $a = \\dfrac{\\Sigma F}{m}$. Negatiivinen $\\Sigma F$ tai $a$ osoittaa ylös. Simulaatio laskee liikkeen $2\\,\\text{ms}$:n askelin: joka askeleella nopeus muuttuu kiihtyvyyden ja askeleen pituuden tulon verran. Kuvaajaan piirretään nopeus $0{,}5\\,\\text{s}$:n välein."
     },
     {
@@ -146,7 +146,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: massa ja loppunopeus",
-      "intro": "Testaa ennusteet 1 ja 2. Alkutila valitsee asennon vatsa alaspäin ja varjon, jota ei avata. Muuta vain massaa. Paina *Käynnistä* ja seuraa kuvaajaa ja voimakuviota koko hypyn ajan. Kirjaa mittaus, kun hyppy on päättynyt. Kokeile ainakin massoja $60\\,\\text{kg}$ ja $100\\,\\text{kg}$.",
+      "intro": "Testaa ennusteet 1 ja 2. Paina *Alkutila*: hyppääjän asento on vatsa alaspäin, eikä varjoa avata. Muuta vain massaa. Paina *Käynnistä* ja seuraa kuvaajaa ja voimakuviota koko hypyn ajan. Kirjaa mittaus, kun hyppy on päättynyt. Kokeile ainakin massoja $60\\,\\text{kg}$ ja $100\\,\\text{kg}$.",
       "initial": {
         "asento": "vatsa",
         "varjo": "ei",
@@ -216,7 +216,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: varjo aukeaa",
-      "intro": "Testaa ennuste 3. Alkutila valitsee massan $80\\,\\text{kg}$ ja asennon vatsa alaspäin. Muuta vain varjon asetusta. Tee hyppy ensin niin, ettei varjoa avata, ja sitten niin, että se avataan $20\\,\\text{s}$:n kohdalla. Valitse varjon auetessa *hidas* ja seuraa voimakuviota sekä nopeus- ja kiihtyvyysnuolta. Kirjaa mittaus kummastakin hypystä.",
+      "intro": "Testaa ennuste 3. Paina *Alkutila*: massa on $80\\,\\text{kg}$ ja asento on vatsa alaspäin. Muuta vain varjon asetusta. Tee hyppy ensin niin, ettei varjoa avata, ja sitten niin, että se avataan $20\\,\\text{s}$:n kohdalla. Valitse varjon auetessa *hidas* ja seuraa voimakuviota sekä nopeus- ja kiihtyvyysnuolta. Kirjaa mittaus kummastakin hypystä.",
       "initial": {
         "m": "80",
         "asento": "vatsa",
@@ -264,7 +264,7 @@
       "min": 2,
       "question": {
         "type": "choice",
-        "prompt": "Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa paino. Mitä tämä kertoo hyppääjän liikkeestä varjon auetessa?",
+        "prompt": "Kun varjo avataan, hypyn suurin ilmanvastus on taulukossa noin viisi kertaa painon suuruinen. Mitä tämä kertoo hyppääjän liikkeestä varjon auetessa?",
         "choices": [
           {
             "text": "Kokonaisvoima osoittaa ylös, joten hyppääjä hidastuu, vaikka liikkuu yhä alas.",
@@ -288,7 +288,7 @@
       "type": "experiment",
       "title": "Koe 3: asento",
       "optional": true,
-      "intro": "Tutki, miten asento vaikuttaa. Alkutila valitsee massan $80\\,\\text{kg}$ ja varjon, jota ei avata. Muuta vain asentoa ja kirjaa mittaus kummastakin hypystä hypyn päätyttyä. Kumpi asento antaa suuremman loppunopeuden, ja miksi?",
+      "intro": "Tutki, miten asento vaikuttaa. Paina *Alkutila*: massa on $80\\,\\text{kg}$, eikä varjoa avata. Muuta vain asentoa ja kirjaa mittaus kummastakin hypystä hypyn päätyttyä. Kumpi asento antaa suuremman loppunopeuden, ja miksi?",
       "initial": {
         "m": "80",
         "varjo": "ei",
@@ -342,12 +342,12 @@
       ],
       "prompt": "Selitä simulaation lukemien avulla, miksi hyppääjän nopeus lakkaa kasvamasta, miksi raskaamman hyppääjän loppunopeus on suurempi ja mitä voimille tapahtuu, kun varjo aukeaa.",
       "criteria": [
-        "Vastaus kertoo, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla.",
-        "Vastaus käyttää omia simulaation lukemia: hypyn lopussa $F_\\text{v} = G$, ja $100\\,\\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\\,\\text{kg}$:n.",
-        "Vastaus selittää suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden.",
-        "Vastaus kertoo, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas."
+        "Kerroin, että ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on yhtä suuri kuin paino, ja silloin kokonaisvoima on nolla.",
+        "Käytin itse simulaatiosta lukemiani arvoja: hypyn lopussa $F_\\text{v} = G$, ja $100\\,\\text{kg}$:n hyppääjän loppunopeus on suurempi kuin $60\\,\\text{kg}$:n.",
+        "Selitin suuremman loppunopeuden suuremmalla painolla, jonka kumoaminen vaatii suuremman ilmanvastuksen ja siksi suuremman nopeuden.",
+        "Kerroin, että varjon auetessa ilmanvastus on painoa suurempi, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu liikkuen yhä alas."
       ],
-      "model": "Kokeessa 1 nopeus kasvoi aluksi nopeasti ja tasaantui sitten. Mallin arvoissa $60\\,\\text{kg}$:n hyppääjän nopeus hypyn lopussa oli $47{,}6\\,\\text{m/s}$ ja $100\\,\\text{kg}$:n hyppääjän $61{,}4\\,\\text{m/s}$. Kummallakin ilmanvastus oli lopussa yhtä suuri kuin paino, $589\\,\\text{N}$ ja $981\\,\\text{N}$. Ilmanvastus kasvaa nopeuden mukana, ja kun se on kasvanut painon suuruiseksi, kokonaisvoima on nolla eikä nopeus enää muutu. Raskaamman hyppääjän paino on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi, ja se vaatii suuremman nopeuden. Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\\,\\text{kN}$:iin, noin viisinkertaiseksi painoon $785\\,\\text{N}$ verrattuna. Kokonaisvoima osoitti ylös, ja hyppääjä hidastui liikkuen koko ajan alaspäin, kunnes nopeus asettui noin $5{,}1\\,\\text{m/s}$:iin."
+      "model": "Kokeessa 1 nopeus kasvoi aluksi nopeasti ja tasaantui sitten. Mallin arvoissa $60\\,\\text{kg}$:n hyppääjän nopeus hypyn lopussa oli $47{,}6\\,\\text{m/s}$ ja $100\\,\\text{kg}$:n hyppääjän $61{,}4\\,\\text{m/s}$. Kummallakin ilmanvastus oli lopussa yhtä suuri kuin paino, $589\\,\\text{N}$ ja $981\\,\\text{N}$. Ilmanvastus kasvaa nopeuden mukana, ja kun se on kasvanut painon suuruiseksi, kokonaisvoima on nolla eikä nopeus enää muutu. Raskaamman hyppääjän paino on suurempi, joten ilmanvastuksen on kasvettava suuremmaksi, ja se vaatii suuremman nopeuden. Kokeessa 2 varjon avaaminen kasvatti ilmanvastuksen hetkeksi noin $3{,}9\\,\\text{kN}$:iin eli noin viisi kertaa painon ($785\\,\\text{N}$) suuruiseksi. Kokonaisvoima osoitti ylös, ja hyppääjä hidastui liikkuen koko ajan alaspäin, kunnes nopeus asettui noin $5{,}1\\,\\text{m/s}$:iin."
     },
     {
       "id": "theory",
@@ -442,10 +442,10 @@
         },
         {
           "value": 735.75,
-          "feedback": "Tämä on lautailijan paino. Pystysuoraan putoavalla rajanopeudella $F_\\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä."
+          "feedback": "Tämä on lautailijan paino. Kun kappale putoaa pystysuoraan rajanopeudella, $F_\\text{v} = G$, mutta rinteessä ilmanvastus kumoaa vain osan painon rinteen suuntaisesta komponentista, koska myös kitka vastustaa liikettä."
         }
       ],
-      "solution": "**Annettu:** $m = 75{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $\\alpha = 30{,}0^\\circ$, kitkavoima $F_\\mu = 64{,}0\\,\\text{N}$, nopeus on vakio; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten Newtonin toisen lain mukaan kokonaisvoima on nolla sekä rinteen suunnassa että sitä vastaan kohtisuorassa. Rinteen suunnassa painon komponentti vie alamäkeen, kitka ja ilmanvastus vastustavat liikettä. Rajanopeus on se nopeus, jolla nämä kumoavat toisensa.\n\n**Voimakuvio:** Lautailija suorakulmiona rinteen suuntaisesti, positiivinen $x$-suunta alamäkeen. Paino $\\overline{G}$ keskipisteestä pystysuoraan alas, lumen tukivoima $\\overline{N}$ alapinnasta kohtisuoraan rinnettä vastaan, kitkavoima $\\overline{F}_\\mu$ alapinnan reunasta ylämäkeen ja ilmanvastus $\\overline{F}_\\text{v}$ ylämäkeen. Painon komponentit katkoviivoin.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Kaava:** $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$, joten $F_\\text{v} = mg\\sin\\alpha - F_\\mu$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma on asteina laskimen asteasetuksella, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $$\\begin{aligned} &F_\\text{v} \\\\ &= 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ \\\\ &- 64{,}0\\,\\text{N} \\\\ &= 367{,}875\\,\\text{N} - 64{,}0\\,\\text{N} \\\\ &= 303{,}875\\,\\text{N} \\end{aligned}$$\n\n**Vastaus:** $304\\,\\text{N}$ ylämäkeen, kolme merkitsevää numeroa kuten massassa $75{,}0\\,\\text{kg}$, kulmassa $30{,}0^\\circ$ ja kitkavoimassa $64{,}0\\,\\text{N}$.\n\n**Järkevyys:** Kun $\\sin 30^\\circ = 0{,}5$, painon rinteen suuntainen komponentti on puolet painosta $736\\,\\text{N}$ eli noin $370\\,\\text{N}$. Ilmanvastus kumoaa siitä sen osan, jota kitka ei kumoa, ja jää siksi painoa paljon pienemmäksi. Ilman kitkaa ilmanvastus olisi rajanopeudella $368\\,\\text{N}$."
+      "solution": "**Annettu:** $m = 75{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $\\alpha = 30{,}0^\\circ$, kitkavoima $F_\\mu = 64{,}0\\,\\text{N}$, nopeus on vakio; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** ilmanvastus $F_\\text{v}$ yksikössä $\\text{N}$\n\n**Periaate:** Nopeus on vakio, joten Newtonin toisen lain mukaan kokonaisvoima on nolla sekä rinteen suunnassa että sitä vastaan kohtisuorassa. Rinteen suunnassa painon komponentti vie alamäkeen, kitka ja ilmanvastus vastustavat liikettä. Rajanopeus on se nopeus, jolla nämä kumoavat toisensa.\n\n**Voimakuvio:** Lautailija suorakulmiona rinteen suuntaisesti, positiivinen $x$-suunta alamäkeen. Paino $\\overline{G}$ keskipisteestä pystysuoraan alas, lumen tukivoima $\\overline{N}$ alapinnasta kohtisuoraan rinnettä vastaan, kitkavoima $\\overline{F}_\\mu$ alapinnan reunasta ylämäkeen ja ilmanvastus $\\overline{F}_\\text{v}$ ylämäkeen. Painon komponentit katkoviivoin.\n```voimakuvio\npinta -30\nG 735,75\nN 637,2\nF_mu 64,0 ylös\nF_v 303,875 150\na 0\nakselit -30\nkomponentit G\n```\n\n**Kaava:** $mg\\sin\\alpha - F_\\mu - F_\\text{v} = 0$, joten $F_\\text{v} = mg\\sin\\alpha - F_\\mu$\n\n**Muunnokset:** Suureet ovat SI-yksiköissä, ja kulma syötetään laskimeen asteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $$\\begin{aligned} &F_\\text{v} \\\\ &= 75{,}0\\,\\text{kg}\\cdot 9{,}81\\,\\text{m/s}^2\\cdot\\sin 30{,}0^\\circ \\\\ &- 64{,}0\\,\\text{N} \\\\ &= 367{,}875\\,\\text{N} - 64{,}0\\,\\text{N} \\\\ &= 303{,}875\\,\\text{N} \\end{aligned}$$\n\n**Vastaus:** $304\\,\\text{N}$ ylämäkeen, kolme merkitsevää numeroa kuten massassa $75{,}0\\,\\text{kg}$, kulmassa $30{,}0^\\circ$ ja kitkavoimassa $64{,}0\\,\\text{N}$.\n\n**Järkevyys:** Kun $\\sin 30^\\circ = 0{,}5$, painon rinteen suuntainen komponentti on puolet painosta $736\\,\\text{N}$ eli noin $370\\,\\text{N}$. Ilmanvastus kumoaa siitä sen osan, jota kitka ei kumoa, ja jää siksi painoa paljon pienemmäksi. Ilman kitkaa ilmanvastus olisi rajanopeudella $368\\,\\text{N}$."
     },
     {
       "id": "tehtavat",
@@ -520,7 +520,7 @@
       "fbd": "draw",
       "draw": true,
       "model_figure": "fy4-14/malli-alas",
-      "prompt": "Kumipallo heitetään korkealta sillalta suoraan alas niin suurella nopeudella, että se on suurempi kuin pallon rajanopeus. Pallo putoaa yhä alas, mutta hidastuu. Piirrä pallon voimakuvio paperille: pallo suorakulmiona ja jokainen voima vaikutuskohdastaan. Merkitse nopeuden ja kiihtyvyyden suunnat erikseen kuvion viereen. Kirjoita sitten liikeyhtälö, kun positiivinen suunta on alas.",
+      "prompt": "Kumipallo heitetään korkealta sillalta suoraan alas nopeudella, joka on suurempi kuin pallon rajanopeus. Pallo putoaa yhä alas, mutta hidastuu. Piirrä pallon voimakuvio paperille: pallo suorakulmiona ja jokainen voima vaikutuskohdastaan. Merkitse nopeuden ja kiihtyvyyden suunnat erikseen kuvion viereen. Kirjoita sitten liikeyhtälö, kun positiivinen suunta on alas.",
       "criteria": [
         {
           "key": "fbd_object",

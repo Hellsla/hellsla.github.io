@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0b8d25c3f8db29aa
+CONTENT-HASH: 91fb189ff3c816b3
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of Esimerkki 3 with the 12000 feedback, hints and solution open.
+Batch delta review of the FY6 language pass: the lesson sentences (charge count, insulators), the inquiry how-to and intros and the five first-person criteria, in context. The rest stands on the previous PASS.

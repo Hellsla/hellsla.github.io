@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5eb3cb28184e121c
+CONTENT-HASH: e22c9d4b09ce92c8
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: the prompt's new last sentence agrees with the criterion on model values and the model answer's end. Experiment 2 is now core: the criteria on particle, speed and double charge rest on it; U and d are locked and only the particle varies, so it isolates the charge and mass. Recomputed 309 and 13 262 km/s, 500 and 1000 eV, 20 000 and 5000 V/m, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: Part A rows 30, 47, +34: sqrt(1000) = 32 and 42 km/s : 1.33 km/s = 32; the proton gets 500 eV at either plate distance, so "Ei saa" answers the new slide question.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The other rows of this item were judged in the first round of the batch; the rest stands on the previous PASS and was not read again.

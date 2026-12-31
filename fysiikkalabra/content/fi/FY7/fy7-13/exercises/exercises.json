@@ -124,13 +124,13 @@
       "unit": "°",
       "tolerance": 0.02,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Spektriviivoja*."
+        "Arvo löytyy MAFY-taulukosta *Spektriviivoja*."
       ]
     },
     {
       "id": "fy7-13-L1-10",
       "level": 1,
-      "text": "Punainen laser, jonka aallonpituus on $633\\,\\text{nm}$, valaisee kaksoisrakoa, jonka rakojen väli on $0{,}20\\,\\text{mm}$. Varjostin on $2{,}0\\,\\text{m}$:n päässä raoista. Arvioi ensin päässä, minkä suuruusluokkaa on vierekkäisten kirkkaiden juovien etäisyys varjostimella metreinä.",
+      "text": "Punainen laser, jonka aallonpituus on $633\\,\\text{nm}$, valaisee kaksoisrakoa, jonka rakojen väli on $0{,}20\\,\\text{mm}$. Varjostin on $2{,}0\\,\\text{m}$:n päässä raoista. Arvioi ensin päässä, mitä suuruusluokkaa vierekkäisten kirkkaiden juovien etäisyys varjostimella on metreinä.",
       "kind": [
         "model",
         "reasoning"
@@ -289,7 +289,7 @@
           "feedback": "Väärin: kun $L$ pienenee, myös $x$ pienenee. Sama $\\Delta x$ on silloin suurempi osa etäisyydestä, joten suhteellinen epävarmuus kasvaa."
         },
         {
-          "text": "Käytetään harvempaa hilaa, koska silloin maksimit ovat lähempänä ja virhe jakautuu useammalle.",
+          "text": "Käytetään harvempaa hilaa, koska silloin maksimit ovat lähempänä toisiaan ja virhe jakautuu useammalle maksimille.",
           "feedback": "Väärin: harvemmalla hilalla kulmat ja siten $x$ pienenevät, joten sama $\\Delta x$ on suurempi osa etäisyydestä. Virhe ei jakaudu mihinkään."
         },
         {
@@ -369,7 +369,7 @@
     {
       "id": "fy7-13-L3-01",
       "level": 3,
-      "text": "Hilaan osuu kohtisuoraan valkoista valoa, jossa on kaikkia aallonpituuksia välillä $400$–$700\\,\\text{nm}$. Toisen kertaluvun spektrin punaisen reunan ($700\\,\\text{nm}$) kanssa samaan suuntaan osuu kolmannen kertaluvun maksimi, jonka aallonpituus on toinen. Kuinka suuri tämä aallonpituus on? Mitä tulos kertoo toisen ja kolmannen kertaluvun spektreistä? Anna vastaus nanometreinä.",
+      "text": "Hilaan osuu kohtisuoraan valkoista valoa, jossa on kaikkia aallonpituuksia välillä $400$–$700\\,\\text{nm}$. Toisen kertaluvun spektrin punaisen reunan ($700\\,\\text{nm}$) kanssa samaan suuntaan osuu jonkin toisen aallonpituuden kolmannen kertaluvun maksimi. Kuinka suuri tämä aallonpituus on? Mitä tulos kertoo toisen ja kolmannen kertaluvun spektreistä? Anna vastaus nanometreinä.",
       "answer": 466.6667,
       "unit": "nm",
       "tolerance": 0.02,

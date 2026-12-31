@@ -239,7 +239,7 @@
       "id": "fy8-5-L2-06",
       "level": 2,
       "core": true,
-      "text": "Kuvassa on molemmista päistä kiinnitetyn kielen kolme ensimmäistä seisovaa aaltoa. Kielen pituus on $L = 0{,}80\\,\\text{m}$ ja aallon nopeus kielessä $v = 64\\,\\text{m/s}$.\n\na) Mikä on kunkin kuvan tilan aallonpituus $\\lambda$?\n\nb) Laske kunkin tilan taajuus $f$.\n\nc) Perustele laskemiesi taajuuksien avulla, miksi tila, jossa on enemmän solmuja, vastaa suurempaa taajuutta, ja kerro, mitä tämä kertoo atomin elektronin tiloista.\n\nAnna b)-kohdan tulos vastauslaatikkoon sen tilan osalta, jossa on kaksi solmua.",
+      "text": "Kuvassa on molemmista päistä kiinnitetyn kielen kolme ensimmäistä seisovaa aaltoa. Kielen pituus on $L = 0{,}80\\,\\text{m}$ ja aallon nopeus kielessä $v = 64\\,\\text{m/s}$.\n\na) Mikä on kunkin kuvassa olevan tilan aallonpituus $\\lambda$?\n\nb) Laske kunkin tilan taajuus $f$.\n\nc) Perustele laskemiesi taajuuksien avulla, miksi taajuus on sitä suurempi, mitä enemmän tilassa on solmuja, ja kerro, mitä tämä kertoo atomin elektronin tiloista.\n\nAnna vastauslaatikkoon b)-kohdasta sen tilan taajuus, jossa on kaksi solmua.",
       "kind": [
         "graph",
         "concept"
@@ -253,7 +253,7 @@
       "id": "fy8-5-L2-07",
       "level": 2,
       "core": true,
-      "text": "Oppilas katsoo vetyatomin $1\\text{s}$-orbitaalin kuvaa, jonka raja on $90\\,\\%$:n raja, ja päättelee: ”Raja on seinä. Elektroni pysyy aina rajan sisällä, joten yksikään mittaus ei osu sen ulkopuolelle.” Simulaatiossa $2000$:sta mittauksesta kuitenkin $205$ osuu rajan ulkopuolelle. Mikä on oppilaan päättelyn virhe?",
+      "text": "Opiskelija katsoo vetyatomin $1\\text{s}$-orbitaalin kuvaa, jonka raja on $90\\,\\%$:n raja, ja päättelee: ”Raja on seinä. Elektroni pysyy aina rajan sisällä, joten yksikään mittaus ei osu sen ulkopuolelle.” Simulaatiossa $2000$:sta mittauksesta kuitenkin $205$ osuu rajan ulkopuolelle. Mikä on opiskelijan päättelyn virhe?",
       "kind": [
         "error",
         "concept"
@@ -273,7 +273,7 @@
         },
         {
           "text": "Elektroni kiitää niin nopeasti, että se ehtii välillä rajan ulkopuolelle, vaikka se pysyy suurimman osan ajasta rajan sisällä.",
-          "feedback": "Osumat eivät johdu elektronin nopeasta kiitämisestä. Jokainen mittaus antaa yhden pisteen, ja ulkopuolen osumat kuuluvat aaltomallin todennäköisyysjakaumaan."
+          "feedback": "Osumat eivät johdu siitä, että elektroni kiitäisi nopeasti. Jokainen mittaus antaa yhden pisteen, ja ulkopuolen osumat kuuluvat aaltomallin todennäköisyysjakaumaan."
         },
         {
           "text": "Ulkopuolen osumat ovat mittausvirheitä, jotka katoaisivat, jos mittauslaite olisi riittävän tarkka, joten raja olisi silloin seinä.",
@@ -298,7 +298,7 @@
     {
       "id": "fy8-5-L2-09",
       "level": 2,
-      "text": "Kuvassa on vetyatomin energiatasot kuorilta $n = 1$–$4$ ja niiden orbitaalit laatikoina. Nuoli näyttää siirtymän $4\\text{s}$-orbitaalilta $2\\text{p}$-orbitaalille, ja siirtymässä atomi lähettää fotonin. Käytä vakioita $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$ sekä muunnosta $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue kuvasta tilojen $4\\text{s}$ ja $2\\text{p}$ energiat ja laske fotonin energia $E_\\text{f}$ elektronivoltteina.\n\nb) Laske fotonin aallonpituus $\\lambda$.\n\nc) Laske kuvan perusteella, kuinka monta orbitaalia kuorella $n = 4$ on, ja perustele, miksi fotonin aallonpituus olisi sama, jos elektroni lähtisi $4\\text{d}$-orbitaalilta.\n\nAnna b)-kohdan tulos vastauslaatikkoon nanometreinä.",
+      "text": "Kuvassa ovat vetyatomin kuorten $n = 1$–$4$ energiatasot ja niiden orbitaalit laatikoina. Nuoli näyttää siirtymän $4\\text{s}$-orbitaalilta $2\\text{p}$-orbitaalille, ja siirtymässä atomi lähettää fotonin. Käytä vakioita $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$ sekä muunnosta $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\na) Lue kuvasta tilojen $4\\text{s}$ ja $2\\text{p}$ energiat ja laske fotonin energia $E_\\text{f}$ elektronivoltteina.\n\nb) Laske fotonin aallonpituus $\\lambda$.\n\nc) Laske kuvan perusteella, kuinka monta orbitaalia kuorella $n = 4$ on, ja perustele, miksi fotonin aallonpituus olisi sama, jos elektroni lähtisi $4\\text{d}$-orbitaalilta.\n\nAnna b)-kohdan tulos vastauslaatikkoon nanometreinä.",
       "kind": [
         "graph",
         "model"
@@ -341,7 +341,7 @@
     {
       "id": "fy8-5-L3-04",
       "level": 3,
-      "text": "Vetykaasun emissiospektrin näkyvät viivat syntyvät, kun atomin elektroni siirtyy ylemmältä kuorelta kuorelle $n = 2$. Taulukossa on neljän viivan aallonpituudet $\\lambda$.\n\nVetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, mutta viivojen alkukuoria ei tunneta.\n\na) Laske kunkin viivan fotonin energia $E_\\text{f}$ elektronivoltteina.\n\nb) Päättele jokaiselle viivalle alkukuoren numero $n$ ratkaisemalla se yhtälöstä $E_\\text{f} = E_n - E_2$. Perustele, miksi tulosten pitää olla kokonaislukuja.\n\nc) Piirrä kuvaaja, jonka vaaka-akselilla on $\\tfrac{1}{4} - \\tfrac{1}{n^2}$ ja pystyakselilla $E_\\text{f}$, ja sovita pisteisiin suora. Määritä suoran kulmakerroin ja kerro, mitä se ilmaisee.\n\nd) Ennusta seuraavan viivan, kuoresta $n = 7$ lähtevän siirtymän, aallonpituus.\n\nAnna c)-kohdan kulmakerroin vastauslaatikkoon elektronivoltteina.",
+      "text": "Vetykaasun emissiospektrin näkyvät viivat syntyvät, kun atomin elektroni siirtyy ylemmältä kuorelta kuorelle $n = 2$. Taulukossa on neljän viivan aallonpituudet $\\lambda$.\n\nVetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, mutta viivojen alkukuoria ei tunneta.\n\na) Laske kunkin viivan fotonin energia $E_\\text{f}$ elektronivoltteina.\n\nb) Päättele jokaiselle viivalle alkukuoren numero $n$ ratkaisemalla se yhtälöstä $E_\\text{f} = E_n - E_2$. Perustele, miksi tulosten pitää olla kokonaislukuja.\n\nc) Piirrä kuvaaja, jonka vaaka-akselilla on $\\tfrac{1}{4} - \\tfrac{1}{n^2}$ ja pystyakselilla $E_\\text{f}$, ja sovita pisteisiin suora. Määritä suoran kulmakerroin ja kerro, mitä se ilmaisee.\n\nd) Ennusta seuraavan viivan aallonpituus. Viiva syntyy siirtymässä, joka alkaa kuorelta $n = 7$.\n\nAnna c)-kohdan kulmakerroin vastauslaatikkoon elektronivoltteina.",
       "kind": [
         "data",
         "graph",
@@ -380,7 +380,7 @@
     {
       "id": "fy8-5-L3-05",
       "level": 3,
-      "text": "Taulukossa on kolmen alkalimetallin ensimmäinen ionisaatioenergia $E_\\text{i}$, eli pienin energia, joka tarvitaan irrottamaan uloin elektroni perustilassa olevasta atomista. Lähde: NIST Atomic Spectra Database.\n\nNatriumatomi absorboi valoa, kun sen valenssielektroni siirtyy perustilasta ylemmälle tilalle. Siirtymän energia on $2{,}10\\,\\text{eV}$.\n\na) Kirjoita natriumatomin ($Z = 11$) perustilan elektronikonfiguraatio ja perustele, miksi uloimmalla kuorella on vain yksi elektroni.\n\nb) Selitä taulukon perusteella, miksi ionisaatioenergia pienenee litiumista kaliumiin, vaikka ytimen varaus kasvaa. Käytä kuoria ja elektronien keskinäistä hylkimistä.\n\nc) Siirtymä on $3\\text{s} \\to 3\\text{p}$. Laske sen fotonin aallonpituus, joka siirtää natriumin valenssielektronin tilalta $3\\text{s}$ tilalle $3\\text{p}$.\n\nd) Laske, mitä aallonpituutta lyhyempi fotoni voi irrottaa natriumin valenssielektronin atomista, ja päättele, riittääkö c)-kohdan fotonin energia siihen.\n\nAnna c)-kohdan tulos vastauslaatikkoon nanometreinä.",
+      "text": "Taulukossa on kolmen alkalimetallin ensimmäinen ionisaatioenergia $E_\\text{i}$, eli pienin energia, joka tarvitaan irrottamaan uloin elektroni perustilassa olevasta atomista. Lähde: NIST Atomic Spectra Database.\n\nNatriumatomi absorboi valoa, kun sen valenssielektroni siirtyy perustilasta ylempään tilaan. Siirtymän energia on $2{,}10\\,\\text{eV}$.\n\na) Kirjoita natriumatomin ($Z = 11$) perustilan elektronikonfiguraatio ja perustele, miksi uloimmalla kuorella on vain yksi elektroni.\n\nb) Selitä taulukon perusteella, miksi ionisaatioenergia pienenee litiumista kaliumiin, vaikka ytimen varaus kasvaa. Käytä kuoria ja elektronien keskinäistä hylkimistä.\n\nc) Siirtymä on $3\\text{s} \\to 3\\text{p}$. Laske sen fotonin aallonpituus, joka siirtää natriumin valenssielektronin tilasta $3\\text{s}$ tilaan $3\\text{p}$.\n\nd) Laske suurin aallonpituus, jolla fotoni voi vielä irrottaa natriumin valenssielektronin atomista, ja päättele, riittääkö c)-kohdan fotonin energia siihen.\n\nAnna c)-kohdan tulos vastauslaatikkoon nanometreinä.",
       "kind": [
         "data",
         "model",

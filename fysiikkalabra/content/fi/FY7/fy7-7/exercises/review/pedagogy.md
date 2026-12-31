@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8638894a62624fc2
+CONTENT-HASH: df1715b51fdbd6aa
 
 ## Blocking
 
 ## Polish
-- content/fi/FY7/fy7-7/exercises/solutions.md (L2-01, Järkevyys) — 'samaa suuruusluokkaa kuin 23 V' on löysä vertailu — 'joten e₀ ≈ 24 V, lähellä tulosta 23 V.'
 
 ## Checked
-- Delta: 2π-virhepalaute nimeää nyt huippuarvon kaavan ja taajuuden merkityksen.
-- Vastauslauseet ja 'Taulukon lukeminen' kunnossa.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+B 1220 content corrections, items 68–75, delta: rms-value option, answer and model answer; more precise and consistent.

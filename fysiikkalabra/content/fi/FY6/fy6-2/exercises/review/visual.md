@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ff2de421c4b5ba65
+CONTENT-HASH: 8c927d3cd16787d3
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] solutions.md 2-23 Järkevyys, 390 px — the opening bracket of “(2,29 Ω : 117,71 Ω = …)” is left alone at the end of a line — write it as its own sentence.
+None.
 
 ## Checked
-- Delta review of the diff.
-- Own 390 px element captures from a fresh preview build (all details opened): tasks 2-3, 2-21, 2-23 (task, answer and solution opened) and the changed choice figures fig-6–9-390. Changed units, rounding and wording render correctly; nothing clipped.
+Batch delta review of the FY6 language pass: the meter tasks, feedback and solutions, including the range-changing order. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

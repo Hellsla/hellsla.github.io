@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 97a844ea6dee61a3
+CONTENT-HASH: ecec168dd3f02c15
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] exercises.json fy3-14-L2-07: "Opiskelija mittaa … Oppilas laski" reads like two people — write "Opiskelija laski".
+None.
 
 ## Checked
-- Delta. Own element captures at 390 px from the current preview page, every solution open: L2-01 whole card.
-- Exercise figures at 390 px: L1-03 energy bars.
-- Changed maths renders, nothing clipped or overflowing in these captures; decimal comma, short clear sentences; Finnish wording reads naturally apart from any point above.
-- 1280 px captures not opened for this delta.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- Delta (kierros6): Järkevyys-rivin loppu (800 W:n kuumennin); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 7-reason-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

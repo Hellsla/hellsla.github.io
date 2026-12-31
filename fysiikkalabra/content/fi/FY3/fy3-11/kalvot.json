@@ -429,7 +429,7 @@
   {
    "type": "tilanne",
    "id": "pumppu",
-   "title": "Lämpöpumppu: kone päinvastoin",
+   "title": "Lämpöpumppu toimii päinvastoin kuin lämpövoimakone",
    "box": "Sovellus",
    "cols": "c46",
    "left": [
@@ -465,7 +465,7 @@
   {
    "type": "tilanne",
    "id": "kooste",
-   "title": "Kolme asiaa mukaan",
+   "title": "Muista nämä kolme asiaa",
    "box": "Kooste",
    "cols": "c46",
    "left": [

@@ -6,7 +6,7 @@
    "tilanne": {
     "*": "The noise level at a worker's ear is $L={{L}}\\,\\text{dB(A)}$. The upper action value $85\\,\\text{dB(A)}$ corresponds to eight hours of exposure, and every $3\\,\\text{dB}$ increase halves the time."
    },
-   "kysymys": "What is the reference exposure time at this noise level?",
+   "kysymys": "What is the reference exposure time, that is, the time in which the exposure reaches the upper action value at this noise level?",
    "ratkaisu": [
     "**Given and asked.** Given: $L={{L}}\\,\\text{dB(A)}$, $L_0=85\\,\\text{dB(A)}$, $t_0=8\\,\\text{h}$. Asked: the reference time $t_\\text{v}$",
     "**Principle.** Every $3\\,\\text{dB}$ more doubles the sound energy, so the same dose is reached in half the time.",

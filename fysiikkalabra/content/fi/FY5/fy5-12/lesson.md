@@ -62,7 +62,7 @@ Solmuviivalla aallot eivät kumoa toisiaan aina täysin. Vertaa kahta pistettä,
 Aallot kumoavat toisensa kokonaan vain, kun ne saapuvat vastakkaisvaiheisina ja niiden amplitudit ovat yhtä suuret.
 
 ## Kaava: Vahvistavan ja heikentävän interferenssin ehto
-Se, kumpaa interferenssi pisteessä P on, riippuu siitä, kuinka paljon pidemmän matkan toinen aalto on kulkenut. **Matkaero** on lähteiden etäisyyksien erotus pisteestä P:
+Se, kumpaa interferenssi pisteessä P on, riippuu siitä, kuinka paljon pidemmän matkan toinen aalto on kulkenut. **Matkaero** on niiden matkojen erotus, jotka aallot kulkevat lähteistä pisteeseen P:
 ```latex
 \Delta s = |s_1 - s_2|
 ```
@@ -83,7 +83,7 @@ Lähteet lähettävät harjan samalla hetkellä, joten kauempaa tuleva aalto on 
 ```latex
 \Delta s = n\lambda, \quad n = 0, 1, 2, \ldots
 ```
-missä $\lambda$ on aallonpituus ($\text{m}$) ja $n$ kokonaisluku. Summa-aallon amplitudi on silloin aaltojen amplitudien summa, yhtä suurilla amplitudeilla $2A$. Jos matkaero on puolikkaan verran yli kokonaisen määrän aallonpituuksia, harja kohtaa pohjan, ja interferenssi on heikentävä:
+missä $\lambda$ on aallonpituus ($\text{m}$) ja $n$ kokonaisluku. Summa-aallon amplitudi on silloin aaltojen amplitudien summa, yhtä suurilla amplitudeilla $2A$. Jos matkaero on puoli aallonpituutta suurempi kuin jokin kokonainen määrä aallonpituuksia, harja kohtaa pohjan, ja interferenssi on heikentävä:
 ```latex
 \Delta s = \left(n + \tfrac{1}{2}\right)\lambda, \quad n = 0, 1, 2, \ldots
 ```
@@ -117,7 +117,7 @@ Summa-aallon amplitudi on silloin amplitudien erotus. Yhtä suuret amplitudit ku
 <figure class="unit-photo"><img src="pics/fy5/ripple-model-two-sources.webp" alt="Laskettu kuva vedenpinnasta ylhäältä katsottuna. Ylhäällä keskellä on kaksi valkoista pistettä, aaltolähteet. Niistä leviää renkaita, jotka muodostavat ruutumaisen kuvion. Kuviossa erottuu alaspäin viuhkana leviäviä tasaisen harmaita viivoja, ja niiden välissä on voimakkaita vaaleita ja tummia juovia."><figcaption>Laskettu mallikuva kahden samassa vaiheessa värähtelevän lähteen interferenssistä aaltoaltaassa, kun lähteiden etäisyys on kolme aallonpituutta. Vaaleat kohdat ovat aallonharjoja ja tummat aallonpohjia. Vahvistavan interferenssin suunnissa harjat ja pohjat erottuvat voimakkaina, ja niiden välissä on tasaisen harmaita solmuviivoja, joilla aallot kumoavat toisensa.</figcaption></figure>
 
 ### Kuvion viivat
-Jokaista lukua $n = 1, 2, \ldots$ vastaa kuviossa yksi viiva keskinormaalin kummallakin puolella; $n = 0$ on vahvistavassa tapauksessa keskinormaali itse ja heikentävässä kaksi keskinormaalia lähintä solmuviivaa. Lähteiden keskinormaalilla eli suoralla, jonka jokainen piste on yhtä kaukana molemmista lähteistä, matkaero on nolla. Siellä interferenssi on vahvistava kaikilla taajuuksilla. Matkaero ei voi olla suurempi kuin lähteiden välinen etäisyys $d$, koska kolmion sivu on lyhyempi kuin kahden muun sivun summa. Siksi viivoja on vain rajallinen määrä. Kun aallonpituus pienenee eli taajuus kasvaa, ehdot täyttyvät pienemmillä matkaeroilla, ja viivat tihenevät.
+Jokaista lukua $n = 1, 2, \ldots$ vastaa kuviossa yksi viiva keskinormaalin kummallakin puolella. Luku $n = 0$ vastaa vahvistavassa tapauksessa keskinormaalia itseään ja heikentävässä tapauksessa kahta keskinormaalia lähintä solmuviivaa. Lähteiden keskinormaalilla eli suoralla, jonka jokainen piste on yhtä kaukana molemmista lähteistä, matkaero on nolla. Siellä interferenssi on vahvistava kaikilla taajuuksilla. Matkaero ei voi olla suurempi kuin lähteiden välinen etäisyys $d$, koska kolmion sivu on lyhyempi kuin kahden muun sivun summa. Siksi viivoja on vain rajallinen määrä. Kun aallonpituus pienenee eli taajuus kasvaa, ehdot täyttyvät pienemmillä matkaeroilla, ja viivat tihenevät.
 
 Ratkaisevaa on siis matkaeron ja aallonpituuden suhde $\tfrac{\Delta s}{\lambda}$, ei matkaero yksin. Sama piste voi olla yhdellä taajuudella hiljainen ja toisella voimakkaan äänen kohta. Heikentävä interferenssi ei hävitä energiaa: sitä siirtyy solmuviivoille vähemmän ja vahvistavan interferenssin kohtiin vastaavasti enemmän.
 
@@ -209,7 +209,7 @@ Kysytään, onko interferenssi kuulijan kohdalla vahvistava vai heikentävä.
 ## Yleinen virhekäsitys
 Moni ajattelee, että kohtaavat aallot törmäävät toisiinsa ja kimpoavat takaisin tai tuhoavat toisensa. Aallot kuitenkin kulkevat toistensa läpi: kohtaamisen aikana poikkeamat lasketaan yhteen, ja sen jälkeen kumpikin aalto jatkaa muuttumattomana. Kun vastakkaiset pulssit kumoavat toisensa, naru on hetken suora, mutta se liikkuu, ja pulssit ilmestyvät uudelleen.
 
-Toinen yleinen virhe on pitää matkaeroa $\Delta s = \lambda$ heikentävänä, koska toinen aalto on kulkenut "pidemmän matkan". Kokonaisen aallonpituuden jälkeen aalto on kuitenkin taas samassa vaiheessa, joten interferenssi on vahvistava. Heikentävä interferenssi vaatii puolikkaan aallonpituuden lisäyksen: $\tfrac{1}{2}\lambda$, $\tfrac{3}{2}\lambda$, $\tfrac{5}{2}\lambda$ ja niin edelleen.
+Toinen yleinen virhe on pitää matkaeroa $\Delta s = \lambda$ heikentävänä, koska toinen aalto on kulkenut ”pidemmän matkan”. Kokonaisen aallonpituuden jälkeen aalto on kuitenkin taas samassa vaiheessa, joten interferenssi on vahvistava. Heikentävä interferenssi vaatii puolikkaan aallonpituuden lisäyksen: $\tfrac{1}{2}\lambda$, $\tfrac{3}{2}\lambda$, $\tfrac{5}{2}\lambda$ ja niin edelleen.
 
 ## Tiivistelmä
 - Superpositioperiaate: samassa kohdassa olevien aaltojen poikkeamat lasketaan yhteen etumerkkeineen, $y = y_1 + y_2$. Aallot kulkevat toistensa läpi ja jatkavat muuttumattomina.

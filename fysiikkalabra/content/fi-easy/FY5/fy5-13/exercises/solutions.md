@@ -214,7 +214,7 @@ Lisäksi suljetun putken perustaajuus on puolet avoimen putken perustaajuudesta.
 **Kaava:** $$\begin{aligned} \lambda_1 &= 2L \\ f_1 &= \dfrac{v}{\lambda_1} = \dfrac{v}{2L} \\ \Delta f &= f_{1,\text{He}} - f_{1,\text{ilma}} \\ &= \dfrac{v_\text{He} - v_\text{ilma}}{2L} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Pituus on metreinä ja nopeudet metreinä sekunnissa.
 **Sijoitus:** $f_{1,\text{He}} = \dfrac{971\,\text{m/s}}{2 \cdot 0{,}50\,\text{m}} = 971\,\text{Hz}$ ja $f_{1,\text{ilma}} = \dfrac{331{,}5\,\text{m/s}}{1{,}00\,\text{m}} = 331{,}5\,\text{Hz}$, joten $\Delta f = 971\,\text{Hz} - 331{,}5\,\text{Hz} = 639{,}5\,\text{Hz}$
-**Vastaus:** $6{,}4 \cdot 10^{2}\,\text{Hz}$ eli noin $640\,\text{Hz}$, kaksi merkitsevää numeroa kuten pituudessa $0{,}50\,\text{m}$. Taulukon arvot ovat $971\,\text{m/s}$ ja $331{,}5\,\text{m/s}$; eri taulukoiden arvot eroavat vähän, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $6{,}4 \cdot 10^{2}\,\text{Hz}$ eli noin $640\,\text{Hz}$, kaksi merkitsevää numeroa kuten pituudessa $0{,}50\,\text{m}$. Taulukon arvot ovat $971\,\text{m/s}$ ja $331{,}5\,\text{m/s}$; eri taulukoiden arvot eroavat vähän, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Heliumissa ääni etenee $971 : 331{,}5 = 2{,}93$-kertaisella nopeudella. Perustaajuus on yhtä moninkertainen: $971\,\text{Hz} : 331{,}5\,\text{Hz} = 2{,}93$. Sävel nousee lähes kolminkertaiseksi, noin puolitoista oktaavia. Ihmisen ääntä se ei muuta samalla tavalla: heliumia hengittäneen ääni kuulostaa oudolta, koska ääniväylän resonanssitaajuudet nousevat, kun taas äänihuulten perustaajuus ei juuri muutu. Erotus on positiivinen, kuten pitääkin, koska helium on ilmaa kevyempi kaasu.
 
 ## fy5-13-L2-09

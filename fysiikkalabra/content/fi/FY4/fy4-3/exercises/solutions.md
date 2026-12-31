@@ -102,7 +102,7 @@ a 0
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13{,}0\,\text{N}$
 **Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
-**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää: pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna.
+**Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää: pöytään kohdistuu sen painon suuruinen voima alemman kirjan välityksellä.
 
 ## fy4-3-L2-02
 **Annettu:** uimarin voima veteen $F_{\text{UV}} = 65\,\text{N}$ taaksepäin, uimarin paino $720\,\text{N}$ ja veden noste yhtä suuri, uimari ui suoraan vaakasuunnassa tasaisella nopeudella
@@ -234,9 +234,9 @@ a 0
 ## fy4-3-L2-05
 **Annettu:** köysi on paikallaan; taulukosta anturin A suurin lukema $F_\text{A} = 4{,}8\,\text{N}$ hetkellä $t = 1{,}0\,\text{s}$, jolloin anturi B näyttää $4{,}8\,\text{N}$
 **Kysytty:** seinän voima köyteen $F_\text{S}$ yksikössä $\text{N}$ hetkellä, jolloin $F_\text{A}$ on suurin
-**Periaate:** Köysi on levossa, joten ensimmäisen lain mukaan siihen vaikuttavien voimien summa on nolla: seinän voima köyteen on yhtä suuri kuin oppilaan voima köyteen. Kolmannen lain mukaan köysi vetää anturia A ja seinää yhtä suurilla voimilla kuin ne köyttä, joten antureiden lukemat ovat yhtä suuret joka hetki.
+**Periaate:** Köysi on levossa, joten ensimmäisen lain mukaan siihen vaikuttavien voimien summa on nolla: seinän voima köyteen on yhtä suuri kuin opiskelijan voima köyteen. Kolmannen lain mukaan köysi vetää anturia A ja seinää yhtä suurilla voimilla kuin ne köyttä, joten antureiden lukemat ovat yhtä suuret joka hetki.
 **Kuvaajan lukeminen:** Taulukosta luetaan rivi, jolla $F_\text{A}$ on suurin: $t = 1{,}0\,\text{s}$, $F_\text{A} = 4{,}8\,\text{N}$. Samalla rivillä $F_\text{B} = 4{,}8\,\text{N}$. Muilla riveillä lukemat eroavat enintään $0{,}1\,\text{N}$, mikä on mittauksen satunnaisvaihtelua, ei fysikaalista eroa.
-**Voimakuvio:** Köysi pitkänä suorakulmiona, positiivinen suunta seinää kohti. Oppilaan voima $\overline{F}_\text{A}$ köyden vasemmasta päästä vasemmalle ja seinän voima $\overline{F}_\text{S}$ oikeasta päästä oikealle, yhtä pitkinä.
+**Voimakuvio:** Köysi pitkänä suorakulmiona, positiivinen suunta seinää kohti. Opiskelijan voima $\overline{F}_\text{A}$ köyden vasemmasta päästä vasemmalle ja seinän voima $\overline{F}_\text{S}$ oikeasta päästä oikealle, yhtä pitkinä.
 ```voimakuvio
 F_A 4,8 vasen
 F_S 4,8 oikea
@@ -261,9 +261,9 @@ $s = 0{,}500\,\text{m/s}\cdot 6{,}0\,\text{s} = 3{,}0\,\text{m}$.
 **Järkevyys:** Nopeus on noin $0{,}5\,\text{m/s}$, joten $6\,\text{s}$:ssa kuljetaan noin $3\,\text{m}$. Radan pituuden on siis oltava vähintään tämän verran.
 
 ## fy4-3-L2-07
-**Kysytty:** mikä virhe oppilaan päättelyssä on.
+**Kysytty:** mikä virhe opiskelijan päättelyssä on.
 **Periaate:** Newtonin kolmannen lain voima ja vastavoima ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin. Kappaleen liikkeen ratkaisee vain siihen itseensä vaikuttavien voimien summa.
-**Mallivastaus:** Oppilas ottaa huomioon kaksi voimaa, nyrkin voiman seinään ja seinän voiman nyrkkiin, mutta ne vaikuttavat eri kappaleisiin. Nyrkin voima seinään vaikuttaa seinään, joten se ei kumoa mitään nyrkkiin vaikuttavaa. Nyrkkiin vaikuttaa seinän voima, ja se on nyrkin liikettä vastaan, joten nyrkki hidastuu ja pysähtyy.
+**Mallivastaus:** Opiskelija ottaa huomioon kaksi voimaa, nyrkin voiman seinään ja seinän voiman nyrkkiin, mutta ne vaikuttavat eri kappaleisiin. Nyrkin voima seinään vaikuttaa seinään, joten se ei kumoa mitään nyrkkiin vaikuttavaa. Nyrkkiin vaikuttaa seinän voima, ja se on nyrkin liikettä vastaan, joten nyrkki hidastuu ja pysähtyy.
 
 Voimat ovat silti yhtä suuret, vaikka seinä ei liiku, ja ne syntyvät yhtä aikaa. Liikkeen ylläpitämiseen ei tarvita voimaa.
 
@@ -278,13 +278,13 @@ Voimat ovat silti yhtä suuret, vaikka seinä ei liiku, ja ne syntyvät yhtä ai
 **Sijoitus:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ ja
 $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin. Voimat on annettu newtonin tarkkuudella, joten summassa on kolme merkitsevää numeroa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset, mutta ne vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat, ja hevosen liikkeen vain hevoseen vaikuttavat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
-**Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, joten koko järjestelmä liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
+**Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, joten koko systeemi liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
 
 ## fy4-3-L3-05
 **Annettu:** taulukosta nopeus ja köyden voima; hetkillä $t = 4{,}0\,\text{s}$, $5{,}0\,\text{s}$ ja $6{,}0\,\text{s}$ nopeudet $0{,}70$; $0{,}71$ ja $0{,}70\,\text{m/s}$ sekä voimat $3{,}4$; $3{,}5$ ja $3{,}3\,\text{N}$; alussa $F = 5{,}1\,\text{N}$ ja $v = 0$ (esimerkkiaineisto)
 **Kysytty:** a) milloin kokonaisvoima on nolla; b) kitkavoima $F_\text{k}$ yksikössä $\text{N}$; c) miksi alussa $F > F_\text{k}$
-**Periaate:** Kun kärryn nopeus on vakio, ensimmäisen lain mukaan kokonaisvoima on nolla, joten köyden voima ja kitka ovat yhtä suuret. Jos nopeus muuttuu, kokonaisvoima ei ole nolla. Kolmannen lain mukaan kärry vetää köyttä yhtä suurella voimalla kuin köysi kärryä. Oppilasta ei vedä kärry vaan köysi.
-**Kuvaajan lukeminen:** Nopeus kasvaa hetkestä $t = 0$ alkaen arvosta $0$ arvoon $0{,}69\,\text{m/s}$ ja pysyy sitten hetkistä $t = 4{,}0\,\text{s}$ alkaen lähes samana, noin $0{,}70\,\text{m/s}$. Kokonaisvoima on nolla hetkistä $t = 4{,}0\,\text{s}$ alkaen. Näiden kolmen hetken anturilukemat ovat $3{,}4\,\text{N}$, $3{,}5\,\text{N}$ ja $3{,}3\,\text{N}$.
+**Periaate:** Kun kärryn nopeus on vakio, ensimmäisen lain mukaan kokonaisvoima on nolla, joten köyden voima ja kitka ovat yhtä suuret. Jos nopeus muuttuu, kokonaisvoima ei ole nolla. Kolmannen lain mukaan kärry vetää köyttä yhtä suurella voimalla kuin köysi kärryä. Opiskelijaa ei vedä kärry vaan köysi.
+**Kuvaajan lukeminen:** Nopeus kasvaa hetkestä $t = 0$ alkaen arvosta $0$ arvoon $0{,}69\,\text{m/s}$ ja pysyy sitten hetkestä $t = 4{,}0\,\text{s}$ alkaen lähes samana, noin $0{,}70\,\text{m/s}$. Kokonaisvoima on nolla hetkestä $t = 4{,}0\,\text{s}$ alkaen. Näiden kolmen hetken anturilukemat ovat $3{,}4\,\text{N}$, $3{,}5\,\text{N}$ ja $3{,}3\,\text{N}$.
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta liikkeen suuntaan, tilanne tasaisen nopeuden aikana. Köyden voima $\overline{F}_\text{ka}$ eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin, yhtä pitkinä. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa. Kärryn massaa ei ole annettu, joten painon ja tukivoiman nuolten pituus on valittu.
 ```voimakuvio
 pinta 0
@@ -298,15 +298,15 @@ a 0
 **Muunnokset:** Voimat ovat newtoneina ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** Lukemien summa $F_1 + F_2 + F_3$ on $10{,}2\,\text{N}$, joten
 $F_\text{k} = \dfrac{10{,}2\,\text{N}}{3} = 3{,}40\,\text{N}$.
-**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli hetkestä $t = 4{,}0\,\text{s}$ alkaen. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa, ja alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää oppilaan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
+**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli hetkestä $t = 4{,}0\,\text{s}$ alkaen. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa, ja alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää opiskelijan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
 **Järkevyys:** Voima pienenee $5{,}1\,\text{N}$:sta kohti $3{,}4\,\text{N}$:a samalla, kun kiihtyminen loppuu. Kitka $3{,}4\,\text{N}$ on pienempi kuin alun voima, joten kärry on kiihtynyt, ja yhtä suuri kuin tasaisen vauhdin voima, joten nopeus ei enää muutu.
 
 ## fy4-3-L2-08
 **Kysytty:** kuinka suuri on henkilöauton voima kuorma-autoon $F_{\text{HK}}$ verrattuna kuorma-auton voimaan henkilöautoon $F_{\text{KH}}$ törmäyksen aikana, ja miksi.
 **Periaate:** Voima kuvaa kahden kappaleen vuorovaikutusta. Törmäyksessä autot koskettavat toisiaan, joten kyse on yhdestä vuorovaikutuksesta, jonka kaksi voimaa vaikuttavat eri kappaleisiin. Newtonin kolmannen lain mukaan $\overline{F}_{\text{KH}} = -\overline{F}_{\text{HK}}$, joten voimat ovat yhtä suuret ja vastakkaissuuntaiset riippumatta autojen massoista tai siitä, kumpi liikkui.
-**Mallivastaus:** Voimat ovat yhtä suuret, $F_{\text{HK}} = F_{\text{KH}}$, koska ne ovat saman vuorovaikutuksen voima ja vastavoima. Kuorma-auto työntää henkilöautoa taaksepäin peruutuksen suuntaan, ja henkilöauto työntää kuorma-autoa yhtä suurella voimalla vastakkaiseen suuntaan koko törmäyksen ajan. Massat $12\,\text{t}$ ja $1{,}2\,\text{t}$ eivät muuta tätä: vastaus $F_{\text{HK}} = \tfrac{1}{10}\,F_{\text{KH}}$ pitää voimaa kappaleen ominaisuutena, joka kasvaa massan mukana.
+**Mallivastaus:** Voimat ovat yhtä suuret, $F_{\text{HK}} = F_{\text{KH}}$, koska ne ovat saman vuorovaikutuksen voima ja vastavoima. Kuorma-auto työntää henkilöautoa taaksepäin peruutuksen suuntaan, ja henkilöauto työntää kuorma-autoa yhtä suurella voimalla vastakkaiseen suuntaan koko törmäyksen ajan. Massat $12\,\text{t}$ ja $1{,}2\,\text{t}$ eivät muuta tätä: vastaus $F_{\text{HK}} = \tfrac{1}{10}\,F_{\text{KH}}$ perustuu siihen, että voimaa pidetään kappaleen ominaisuutena, joka kasvaa massan mukana.
 
-Vastaus $F_{\text{HK}} = 0$ olettaa, että vain liikkuva kappale voi työntää, vaikka voima syntyy kosketuksesta eikä vaadi liikettä. Perustelu ”voimat kumoavat toisensa” on väärä, vaikka voimat ovatkin yhtä suuret: $\overline{F}_{\text{KH}}$ vaikuttaa henkilöautoon ja $\overline{F}_{\text{HK}}$ kuorma-autoon, eikä eri kappaleisiin vaikuttavia voimia lasketa yhteen. Henkilöauton liikkeen muutoksen ratkaisevat vain henkilöautoon vaikuttavat voimat.
+Vastauksessa $F_{\text{HK}} = 0$ oletetaan, että vain liikkuva kappale voi työntää, vaikka voima syntyy kosketuksesta eikä vaadi liikettä. Perustelu ”voimat kumoavat toisensa” on väärä, vaikka voimat ovatkin yhtä suuret: $\overline{F}_{\text{KH}}$ vaikuttaa henkilöautoon ja $\overline{F}_{\text{HK}}$ kuorma-autoon, eikä eri kappaleisiin vaikuttavia voimia lasketa yhteen. Henkilöauton liikkeen muutoksen ratkaisevat vain henkilöautoon vaikuttavat voimat.
 
 Tarkistus: jos henkilöauton voima olisi pienempi, vuorovaikutuksella olisi kaksi eri suuruista puolta, mikä on ristiriidassa kolmannen lain kanssa.
 
@@ -329,5 +329,5 @@ Tarkistus: jos henkilöauton voima olisi pienempi, vuorovaikutuksella olisi kaks
 **Kaava:** $\Delta t = t_2 - t_1$
 **Muunnokset:** Ajat ovat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $\Delta t = 0{,}15\,\text{s} - 0{,}05\,\text{s} = 0{,}10\,\text{s}$
-**Vastaus:** $0{,}10\,\text{s}$, kuvaajan mittapisteväli on $0{,}01\,\text{s}$, joten aika luetaan noin sadasosasekunnin tarkkuudella.
+**Vastaus:** $0{,}10\,\text{s}$, kuvaajan mittauspisteiden väli on $0{,}01\,\text{s}$, joten aika luetaan noin sadasosasekunnin tarkkuudella.
 **Järkevyys:** Kärryjen törmäys kestää murto-osan sekunnista, ja voima kasvaa huippuunsa ($4{,}0\,\text{N}$) kosketuksen puolivälissä hetkellä $0{,}10\,\text{s}$, mikä on keskellä väliä $0{,}05\,\text{s}\ldots 0{,}15\,\text{s}$. Kummallakin kärryllä aika on sama, koska voimat ovat kolmannen lain pari.

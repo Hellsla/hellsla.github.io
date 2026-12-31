@@ -111,7 +111,7 @@
 
 ### Yleisiä virheitä
 - Kaikkien pisteiden kautta sovitetaan suora, ja lämpenemisnopeudeksi saadaan koko mittauksen keskiarvo $0{,}58\,\text{K/min}$. Silloin teho on liian pieni, koska myöhemmin osa tehosta menee häviöihin.
-- Kulmakerroin jätetään yksikköön $\text{K/min}$, ja tehoksi saadaan $60$ kertaa liian suuri luku.
+- Kulmakerroin jätetään yksikköön $\text{K/min}$, ja tehoksi saadaan $60$-kertainen luku oikeaan verrattuna.
 - Hyötysuhteessa verrataan veden saamaa energiaa koko tunnin aikana tulevaan säteilyyn, vaikka häviöt muuttuvat koko ajan.
 - d-kohdassa selitetään hidastuminen vain sanalla "häviöt" kertomatta, miksi ne kasvavat lämpötilan noustessa.
 
@@ -128,7 +128,7 @@ Taulukossa on kiehumislämpötila vain $5\,{}^\circ\text{C}$:n välein, joten v�
 
 **Sijoitus:** $p = 101\,\text{kPa} + 80\,\text{kPa} = 181\,\text{kPa}$, joka on rivien $169{,}2\,\text{kPa}$ ja $198{,}7\,\text{kPa}$ välissä. $T = 115\,{}^\circ\text{C} + 5\,{}^\circ\text{C} \cdot \dfrac{11{,}8\,\text{kPa}}{29{,}5\,\text{kPa}} = 115\,{}^\circ\text{C} + 2{,}0\,{}^\circ\text{C} = 117\,{}^\circ\text{C}$
 **Vastaus:** $T \approx 117\,{}^\circ\text{C}$ asteen tarkkuudella: venttiilin ylipaine on annettu kahden numeron tarkkuudella, ja taulukon arvojen välillä käyrä kaartuu hieman.
-**Järkevyys:** Lämpötila on taulukon $115\,{}^\circ\text{C}$:n ja $120\,{}^\circ\text{C}$:n välissä ja lähempänä $115\,{}^\circ\text{C}$:ta, kuten paineen paikka niiden välissä. Jos ylipaine $80\,\text{kPa}$ olisi luettu taulukosta sellaisenaan, kiehumislämpötilaksi olisi saatu alle $95\,{}^\circ\text{C}$, mikä on mahdotonta kattilalle, jonka paine on ulkoilmaa suurempi.
+**Järkevyys:** Lämpötila on taulukon $115\,{}^\circ\text{C}$:n ja $120\,{}^\circ\text{C}$:n välissä ja lähempänä $115\,{}^\circ\text{C}$:ta, koska painekin on lähempänä alemman rivin painetta. Jos ylipaine $80\,\text{kPa}$ olisi luettu taulukosta sellaisenaan, kiehumislämpötilaksi olisi saatu alle $95\,{}^\circ\text{C}$, mikä on mahdotonta kattilalle, jonka paine on ulkoilmaa suurempi.
 
 ### b)
 **Kysytty:** miksi kiehumislämpötila on korkeampi ja miksi ruoka kypsyy nopeammin
@@ -151,7 +151,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 ### d)
 **Annettu:** veden lämpötila $117\,{}^\circ\text{C}$, kiehumislämpötila ulkoilman paineessa $100\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2{,}26 \cdot 10^6\,\text{J/kg}$
 **Kysytty:** mitä tapahtuu ja kuinka suuri osa $\dfrac{m_\text{h}}{m}$ vedestä höyrystyy
-**Periaate:** Kun kansi avataan, kattilan paine laskee heti ulkoilman paineeseen, jolloin kiehumislämpötila laskee $100\,{}^\circ\text{C}$:seen. Vesi on $17\,{}^\circ\text{C}$ kuumempaa kuin kiehumislämpötilansa, joten se kiehuu rajusti koko tilavuudeltaan, kunnes se on jäähtynyt $100\,{}^\circ\text{C}$:seen. Energia säilyy: höyrystymiseen tarvittava energia tulee veden omasta jäähtymisestä. Höyrystyvä osa on pieni, joten jäähtyvän veden massana voi käyttää koko massaa $m$.
+**Periaate:** Kun kansi avataan, kattilan paine laskee heti ulkoilman paineeseen, jolloin kiehumislämpötila laskee $100\,{}^\circ\text{C}$:seen. Vesi on $17\,{}^\circ\text{C}$ kuumempaa kuin kiehumislämpötilansa, joten se kiehuu rajusti koko tilavuudessaan, kunnes se on jäähtynyt $100\,{}^\circ\text{C}$:seen. Energia säilyy: höyrystymiseen tarvittava energia tulee veden omasta jäähtymisestä. Höyrystyvä osa on pieni, joten jäähtyvän veden massana voi käyttää koko massaa $m$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\ Q_\text{luovutettu} &= c m \Delta T \\ Q_\text{vastaanotettu} &= r m_\text{h} \\ c m \Delta T &= r m_\text{h} \\ \dfrac{m_\text{h}}{m} &= \dfrac{c \Delta T}{r} \end{aligned}$$
 **Muunnokset:** $\Delta T = 117\,{}^\circ\text{C} - 100\,{}^\circ\text{C} = 17\,\text{K}$ ja $r = 2{,}26 \cdot 10^6\,\text{J/kg}$
 **Sijoitus:** $\dfrac{m_\text{h}}{m} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 17\,\text{K}}{2{,}26 \cdot 10^6\,\text{J/kg}} = 0{,}032$
@@ -178,7 +178,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Muunnokset:** $p_0 = 101\,\text{kPa} = 101\,000\,\text{Pa}$, $T_1 = (6{,}0 + 273{,}15)\,\text{K} = 279{,}15\,\text{K}$ ja $T_2 = (20{,}0 + 273{,}15)\,\text{K} = 293{,}15\,\text{K}$. Tilavuus voi jäädä kuutiosenttimetreiksi, koska yhtälössä on tilavuuksien suhde.
 **Sijoitus:** $$\begin{aligned} p_1 &= 101\,000\,\text{Pa} \\ &+ 1000\,\text{kg/m}^3 \cdot 9{,}81\,\text{m/s}^2 \cdot 15{,}0\,\text{m} \\ &= 248\,150\,\text{Pa} \end{aligned}$$ ja $$\begin{aligned} V_2 &= 4{,}0\,\text{cm}^3 \cdot \dfrac{248\,150\,\text{Pa}}{101\,000\,\text{Pa}} \cdot \dfrac{293{,}15\,\text{K}}{279{,}15\,\text{K}} \\ &= 10{,}3\,\text{cm}^3 \end{aligned}$$
 **Vastaus:** $V_2 \approx 10\,\text{cm}^3$, kaksi merkitsevää numeroa kuten tilavuudessa $4{,}0\,\text{cm}^3$.
-**Järkevyys:** Paine pienenee noustessa noin $2{,}5$-osaan, joten tilavuus kasvaa noin $2{,}5$-kertaiseksi, ja lämpeneminen kasvattaa sitä vielä noin $5\,\%$. Kuplien kasvu noustessa näkyy myös sukellusvideoissa.
+**Järkevyys:** Syvyydessä paine on noin $2{,}5$-kertainen pinnan paineeseen verrattuna, joten kuplan tilavuus kasvaa noustessa noin $2{,}5$-kertaiseksi, ja lämpeneminen kasvattaa sitä vielä noin $5\,\%$. Kuplien kasvu noustessa näkyy myös sukellusvideoissa.
 
 ### b)
 **Annettu:** keuhkot täynnä ilmaa, $V_1 = 6{,}0\,\textsf{l}$, paineessa $p_1 = 248\,\text{kPa}$ ja pinnan paine $p_2 = 101\,\text{kPa}$
@@ -188,7 +188,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Muunnokset:** Ei tarvita, paineiden suhteessa yksiköt supistuvat.
 **Sijoitus:** $V_2 = 6{,}0\,\textsf{l} \cdot \dfrac{248\,\text{kPa}}{101\,\text{kPa}} = 14{,}7\,\textsf{l}$
 **Vastaus:** Ilma laajenisi noin $15\,\textsf{l}$:aan (kaksi merkitsevää numeroa kuten $6{,}0\,\textsf{l}$). Keuhkoihin mahtuu vain tehtävässä annettu $6{,}0\,\textsf{l}$, joten pidätetty ilma venyttäisi niitä ja voisi repiä keuhkokudoksen. Noustessa ei saa koskaan pidättää hengitystä: hengitetään normaalisti koko nousun ajan, jolloin laajeneva ilma pääsee ulos keuhkoista.
-**Järkevyys:** Tilavuus kasvaa samassa suhteessa kuin a-kohdan kupla, paitsi lämpenemisen osuutta: keuhkojen lämpötila ei muutu.
+**Järkevyys:** Tilavuus kasvaa lähes samassa suhteessa kuin a-kohdan kuplan tilavuus. Vain lämpenemisen osuus puuttuu, koska keuhkojen lämpötila ei muutu.
 
 ### c)
 **Annettu:** säiliön tilavuus $V_\text{s} = 12{,}0\,\textsf{l}$, mittarin lukemat $200\,\text{bar}$ ja $50\,\text{bar}$ ylipainetta, kulutus $q = 20\,\textsf{l}/\text{min}$ syvyyden paineessa $p = 248\,\text{kPa}$
@@ -198,7 +198,7 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Muunnokset:** $\Delta p_\text{s} = 200\,\text{bar} - 50\,\text{bar} = 150\,\text{bar} = 150 \cdot 100\,\text{kPa} = 15\,000\,\text{kPa}$. Tilavuudet voivat jäädä litroiksi.
 **Sijoitus:** $V = \dfrac{15\,000\,\text{kPa} \cdot 12{,}0\,\textsf{l}}{248\,\text{kPa}} = 725\,\textsf{l}$ ja $t = \dfrac{725\,\textsf{l}}{20\,\textsf{l}/\text{min}} = 36\,\text{min}$
 **Vastaus:** $t \approx 36\,\text{min}$, kaksi merkitsevää numeroa kuten kulutuksessa $20\,\textsf{l}/\text{min}$.
-**Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$ kertaa pidempään, noin $89\,\text{min}$, koska jokainen hengenveto vie syvyydessä $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
+**Järkevyys:** Pinnalla sama ilma riittäisi $2{,}5$-kertaisen ajan, noin $89\,\text{min}$, koska jokainen hengenveto vie syvyydessä $2{,}5$-kertaisen ilmamäärän. Noin puolen tunnin sukellus vastaa tavallisia harrastajien sukelluksia.
 
 ### d)
 **Kysytty:** kaksi oletusta, niiden vaikutuksen suunta ja tuloksen käyttö

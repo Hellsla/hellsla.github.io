@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 47d68225ef076c85
+CONTENT-HASH: 50ccfed0317c99b5
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: three wording changes (interaction, held force meter, bottle mass ignored) clear and consistent; figure captures legible.
+Ennusteen 9,0 N -valinnan palaute: kaksi lyhyttä virkettä, selkokielinen; nimeää virheen ja vastaa muiden valintojen palautteita. Sanamuoto ”joka ilmaisee venymän” (ei enää ”kertoo”) poistaa kertomisen kaksimerkityksisyyden.

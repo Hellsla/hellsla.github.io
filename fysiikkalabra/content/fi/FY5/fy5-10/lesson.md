@@ -9,14 +9,14 @@
 ## Ydinajatus
 
 ### Aalto on etenevä häiriö
-Kun narun päätä heilautetaan ylös, käsi vetää mukanaan narun lähintä kohtaa. Jännittynyt naru vetää puolestaan seuraavaa kohtaa ja se taas seuraavaa, joten jokainen kohta lähtee liikkeelle hieman myöhemmin kuin edellinen. Näin poikkeama tasapainoasemasta eli häiriö etenee narussa kättä kauemmas. **Mekaaninen aaltoliike** on häiriön etenemistä väliaineessa. Väliaineen hiukkaset värähtelevät vain tasapainoasemansa ympärillä eivätkä kulje aallon mukana. Kaasussa molekyylit liikkuvat lisäksi satunnaisesti lämpöliikkeen vuoksi, mutta aalto ei kuljeta niitä mukanaan. Ideaalisessa aaltomallissa aalto kuljettaa siis energiaa lähteestä kauemmas, mutta ei ainetta. Siksi narun toisessa päässä oleva kello voi kilahtaa, vaikka mikään narun kohta ei kulje kädestä kelloon asti. Todellisissa aalloissa voi olla myös pientä nettokuljetusta: esimerkiksi veden pinta-aallossa vesihiukkaset kiertävät lähes suljettua rataa, mutta kelluva esine ajautuu hitaasti aallon suuntaan.
+Kun narun päätä heilautetaan ylös, käsi vetää mukanaan narun lähintä kohtaa. Jännittynyt naru vetää puolestaan seuraavaa kohtaa ja se taas seuraavaa, joten jokainen kohta lähtee liikkeelle hieman myöhemmin kuin edellinen. Näin poikkeama tasapainoasemasta eli häiriö etenee narussa yhä kauemmas kädestä. **Mekaaninen aaltoliike** on häiriön etenemistä väliaineessa. Väliaineen hiukkaset värähtelevät vain tasapainoasemansa ympärillä eivätkä kulje aallon mukana. Kaasussa molekyylit liikkuvat lisäksi satunnaisesti lämpöliikkeen vuoksi, mutta aalto ei kuljeta niitä mukanaan. Ideaalisessa aaltomallissa aalto kuljettaa siis energiaa lähteestä kauemmas, mutta ei ainetta. Siksi narun toisessa päässä oleva kello voi kilahtaa, vaikka mikään narun kohta ei kulje kädestä kelloon asti. Todellisissa aalloissa voi olla myös pientä nettokuljetusta: esimerkiksi veden pinta-aallossa vesihiukkaset kiertävät lähes suljettua rataa, mutta kelluva esine ajautuu hitaasti aallon suuntaan.
 
 Mekaaninen aalto tarvitsee väliaineen, kuten narun, jousen, veden tai ilman. Yksi heilautus synnyttää **pulssin**, yksittäisen kummun, joka etenee narussa. Kun kättä heilutetaan tasaisesti ylös ja alas, syntyy jaksollinen aalto, jossa harjat ja pohjat toistuvat. Siinä narun jokainen kohta värähtelee samalla taajuudella $f$ kuin käsi. Jaksonaika $T$, taajuus $f$ ja amplitudi $A$ tarkoittavat samaa kuin luvussa *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi*. Kun aalto saapuu narun päähän, se heijastuu takaisin; heijastumista tarkastellaan luvussa *Aalto kohtaa esteen tai raon*.
 
 ```pysahdy
 Käsi heiluttaa narun päätä taajuudella $2{,}0\,\text{Hz}$. Millä taajuudella värähtelee narun kohta, joka on metrin päässä kädestä?
 ---
-Se värähtelee samalla taajuudella $2{,}0\,\text{Hz}$. Jokainen narun kohta värähtelee samalla taajuudella kuin käsi, vaikka kohta liikahtaa myöhemmin.
+Se värähtelee samalla taajuudella $2{,}0\,\text{Hz}$. Jokainen narun kohta värähtelee samalla taajuudella kuin käsi, vaikka se lähtee liikkeelle myöhemmin.
 ```
 
 ### Poikittainen ja pitkittäinen aalto
@@ -170,7 +170,7 @@ Kysytään aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä köyden jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö köydessä pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
+**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä köyden jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö köyteen pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
 
 <!-- vaihe -->
 

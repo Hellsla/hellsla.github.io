@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a3cd740fdbd9d436
+CONTENT-HASH: 646c4d93e4910bfd
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(ei ole)
+None.
 
 ## Polish
-- Aiemmat Polish-kohdat ennallaan; ei estä.
+None.
 
 ## Checked
-- Muutos: jaakaappi-konteksti monikkoon ("Jääpaloihin" / "ice cubes") fi, en ja fi-easy; kieliopti ja tilanne kunnossa, ei uusia virheitä.
-- Numerot, yksiköt ja rakenne ennallaan; fi/en/fi-easy täsmäävät.
+- 10 changed template rows read.
+- boiling tilanne sentences and vaporisation-to-melting ratio 6,8 row read.

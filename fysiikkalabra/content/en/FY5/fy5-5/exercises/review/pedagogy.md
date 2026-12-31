@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 95cf2d7cf05c3b80
+CONTENT-HASH: 4a4f68e5a2952f41
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: L3-01 solutions now use m_M in the second-root equation, the same symbol as in Given and Formula.
-- No m_K remains in the solutions or exercises.
-- The sentence still explains why the second root is rejected.
+- Batch delta review: solutions.md L196: "much lighter body" keeps the force-acceleration argument; the mass ratio follows in the same sentence.

@@ -2,7 +2,7 @@
 
 > **Miksi** näppätty kitaran kieli soi tietyllä sävelkorkeudella, ja miksi sävel nousee, kun kieltä kiristetään tai sen värähtelevää osaa lyhennetään painamalla kieli otelautaa vasten?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: akustinen kitara makaa avatussa kotelossaan ylhäältä katsottuna. Kaulalla on kapo, joka painaa kielet otelautaa vasten kolmannen nauhan kohdalta. Yksi kielistä on näpätty, ja se värähtelee: kieli on suurimmillaan kapon ja tallan puolivälissä ja pysyy paikallaan kummassakin päässä, ja sen liikealue näkyy vaaleansinisenä. Kotelo on puulattialla, ja sen vieressä on plektra." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: akustinen kitara makaa avatussa kotelossaan ylhäältä katsottuna. Kaulalla on kapo, joka painaa kielet otelautaa vasten kolmannen nauhan kohdalta. Yksi kielistä on näpätty, ja se värähtelee: kielen poikkeama on suurimmillaan kapon ja tallan puolivälissä, ja kielen päät pysyvät paikallaan. Kielen liikealue näkyy vaaleansinisenä. Kotelo on puulattialla, ja sen vieressä on plektra." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-13-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

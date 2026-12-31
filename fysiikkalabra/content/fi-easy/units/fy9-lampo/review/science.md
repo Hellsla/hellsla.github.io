@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f447a3631a533eec
+CONTENT-HASH: 3186fbf66bbb382f
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei huomautettavaa.
+None.
 
 ## Polish
-- s9 (aiempi, yhä auki), `sovella/solutions.md`: ratkaisussa 70 % = 0,70, 40 m³ ja 20 °C, tehtävässä 70,0 %, 40,0 m³ ja 20,0 °C. Kirjoita 0,700 ja 40,0 m³, jotta kolmen numeron peruste näkyy.
+None.
 
 ## Checked
-- T = θ + 273,15 K: yksikkö sopii muuttujaluetteloon (T kelvineinä, θ celsiusasteina) ja samaan kaavaan yksikössä fy9-kaasut sekä tiedostoon `docs/fy9/kaavanimet.tsv`. Lause lämpötilaeroista ja suhteista pitää yhä paikkansa.
+- Changed comparisons checked by hand: ratios of heat capacities and pressures as in the task data (water/copper 10.8).
+- All changed easy-Finnish sentences read old against new. No statement became false and no condition was lost.
+- Round 2, s8 a: 50.1 kJ / 3.78 kJ = 13, more than ten times: right.

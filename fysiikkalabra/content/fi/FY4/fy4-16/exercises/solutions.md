@@ -29,7 +29,7 @@ a ylös
 **Muunnokset:** $2{,}10\,\text{kN} = 2{,}10\cdot 1000\,\text{N} = 2100\,\text{N}$; tulos muutetaan lopuksi takaisin kilonewtoneiksi.
 **Sijoitus:** $\Sigma F = 2100\,\text{N} - 90{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 2100\,\text{N} - 882{,}9\,\text{N} = 1217{,}1\,\text{N} \approx 1{,}22\,\text{kN}$
 **Vastaus:** $1{,}22\,\text{kN}$ ylöspäin, kolme merkitsevää numeroa kuten massassa $90{,}0\,\text{kg}$ ja ilmanvastuksessa $2{,}10\,\text{kN}$.
-**Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa paino $883\,\text{N}$, joten ylöspäin jää noin $1{,}4$ painon verran eli noin $1{,}2\,\text{kN}$. Kokonaisvoima osoittaa ylös, vaikka hyppääjä liikkuu alas, joten hän hidastuu.
+**Järkevyys:** Ilmanvastus on noin $2{,}4$ kertaa painon ($883\,\text{N}$) suuruinen, joten ylöspäin osoittava kokonaisvoima on noin $1{,}4$ kertaa painon suuruinen eli noin $1{,}2\,\text{kN}$. Kokonaisvoima osoittaa ylös, vaikka hyppääjä liikkuu alas, joten hän hidastuu.
 
 ## fy4-16-L1-03
 **Annettu:** korkeusero $h = 3{,}20\,\text{m}$, alkunopeus $v_1 = 0$, kitka ja ilmanvastus jätetään huomiotta; $g = 9{,}81\,\text{m/s}^2$
@@ -107,7 +107,7 @@ a ylös
 ## fy4-16-L2-02
 **Annettu:** $L = 18{,}0\,\text{m}$, $\alpha = 12{,}0^\circ$, $v_1 = 0$, $v_2 = 5{,}10\,\text{m/s}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** liukukitkakerroin $\mu$ (yksikötön)
-**Periaate:** Nopeus tunnetaan rinteen alussa ja lopussa, joten käytetään energiaperiaatetta. Paino tekee työtä potentiaalienergian kautta, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. Kitkavoima saadaan voimakuviosta.
+**Periaate:** Nopeus tunnetaan rinteen alussa ja lopussa, joten käytetään energiaperiaatetta. Painon työ otetaan huomioon potentiaalienergian muutoksena, tukivoima ei tee työtä, ja liukukitka tekee negatiivisen työn koko rinteen matkalla. Kitkavoima saadaan voimakuviosta.
 **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan rinteestä ulos. Paino $\overline{G}$ keskipisteestä suoraan alas, tukivoima $\overline{N}$ alapinnasta kohtisuoraan rinteestä ulos ja liukukitka $\overline{F}_\mu$ alapinnan ylemmästä kulmasta rinnettä ylös. $y$-suunnassa $N = mg\cos\alpha$, joten $F_\mu = \mu mg\cos\alpha$.
 ```voimakuvio
 pinta -12
@@ -198,7 +198,7 @@ a alas
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $v = \left(9{,}81\,\text{m/s}^2 - \dfrac{650\,\text{N}}{75{,}0\,\text{kg}}\right)\cdot 2{,}0\,\text{s} = 1{,}1433\,\text{m/s}^2\cdot 2{,}0\,\text{s} = 2{,}287\,\text{m/s}$
 **Vastaus:** $2{,}3\,\text{m/s}$ alaspäin, kaksi merkitsevää numeroa kuten kuvaajasta luetussa ajassa $2{,}0\,\text{s}$.
-**Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ häviää noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. Tavallisen hissin nopeus on $1$–$3\,\text{m/s}$.
+**Järkevyys:** Hidastusvaiheessa lukema on $800\,\text{N}$, joten hidastuvuus on $$\begin{aligned} &(800 - 735{,}75)\,\text{N} \\ &: 75{,}0\,\text{kg} \\ &\approx 0{,}86\,\text{m/s}^2 \end{aligned}$$, ja nopeus $2{,}3\,\text{m/s}$ pienenee nollaan noin $2{,}7\,\text{s}$:ssa, mikä vastaa kuvaajan hidastusvaihetta noin hetkestä $6{,}0\,\text{s}$ hetkeen $8{,}7\,\text{s}$. Tavallisen hissin nopeus on $1$–$3\,\text{m/s}$.
 
 ## fy4-16-L3-03
 **Annettu:** $m = 70{,}0\,\text{kg}$, $v_1 = 50{,}0\,\text{m/s}$, $v_2 = 6{,}0\,\text{m/s}$, pudotus $h = 60{,}0\,\text{m}$, ilmanvastus oletetaan vakioksi; $g = 9{,}81\,\text{m/s}^2$
@@ -215,11 +215,11 @@ v alas
 **Muunnokset:** Lasketaan newtoneina ja muutetaan lopuksi kilonewtoneiksi: $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** $E_{\text{k}0} = \tfrac12\cdot 70{,}0\,\text{kg}\cdot(50{,}0\,\text{m/s})^2 = 87\,500\,\text{J}$ ja $E_\text{k} = \tfrac12\cdot 70{,}0\,\text{kg}\cdot(6{,}0\,\text{m/s})^2 = 1260\,\text{J}$, joten $$\begin{aligned} &F_\text{v} = 70{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\ &+ \dfrac{87\,500\,\text{J} - 1260\,\text{J}}{60{,}0\,\text{m}} \\ &= 686{,}7\,\text{N} + 1437{,}3\,\text{N} \\ &= 2124\,\text{N} \\ &\approx 2{,}12\,\text{kN} \end{aligned}$$
 **Vastaus:** $2{,}12\,\text{kN}$ ylöspäin, kolme merkitsevää numeroa kuten massassa $70{,}0\,\text{kg}$, nopeudessa $50{,}0\,\text{m/s}$ ja matkassa $60{,}0\,\text{m}$.
-**Järkevyys:** Ilmanvastus on noin kolme kertaa paino $687\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. Liikeyhtälöstä hidastuvuus on $$\begin{aligned}&(2124 - 687)\,\text{N} : 70{,}0\,\text{kg} \\ &\approx 20{,}5\,\text{m/s}^2\end{aligned}$$, ja silloin $\tfrac12(v_1^2 - v_2^2) : a \approx 1232 : 20{,}5 \approx 60\,\text{m}$, kuten tehtävässä.
+**Järkevyys:** Ilmanvastus on noin kolme kertaa painon ($687\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu, kuten pitää. Liikeyhtälöstä hidastuvuus on $$\begin{aligned}&(2124 - 687)\,\text{N} : 70{,}0\,\text{kg} \\ &\approx 20{,}5\,\text{m/s}^2\end{aligned}$$, ja silloin $\tfrac12(v_1^2 - v_2^2) : a \approx 1232 : 20{,}5 \approx 60\,\text{m}$, kuten tehtävässä.
 
 
 ## fy4-16-L1-06
-**Kysytty:** miten vaa'an lukema on verrattuna lukemaan, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen.
+**Kysytty:** onko vaa'an lukema suurempi, pienempi vai yhtä suuri kuin levossa, kun ylöspäin liikkuva hissi hidastaa pysähtyäkseen.
 **Periaate:** Vaaka mittaa tukivoimaa $N$. Tukivoima ja paino määräävät kiihtyvyyden Newtonin toisen lain mukaan, ei liikkeen suunta. Ylöspäin liikkuva hissi, joka hidastaa, kiihtyy alaspäin, joten kokonaisvoima osoittaa alas.
 **Mallivastaus:** Vaa'an lukema on pienempi kuin levossa. Kun positiivinen suunta on alas, $mg - N = ma$, joten $N = m(g - a)$ on pienempi kuin paino $mg$.
 
@@ -237,9 +237,9 @@ Väite, että se säilyisi, koska paino ja ilmanvastus kumoavat toisensa, sekoit
 Mekaaninen energia ei kasva, koska painon työ vain muuttaa potentiaalienergiaa ja ilmanvastus vie saman määrän pois.
 
 ## fy4-16-L1-08
-**Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; oppilaan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** oppilaan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$
-**Periaate:** Liukukitka on $F_\mu = \mu N$, ja tukivoima $N$ saadaan voimakuviosta rinteen suuntaa vastaan kohtisuorassa. Pulkka ei kiihdy tähän suuntaan, joten tukivoima kumoaa vain painon rinnettä vastaan kohtisuoran komponentin. Oppilas oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla.
+**Annettu:** $m = 20{,}0\,\text{kg}$, $\alpha = 30{,}0\,{}^\circ$, $\mu = 0{,}200$, pulkka liukuu rinnettä alas; opiskelijan tulos $39{,}2\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** opiskelijan virhe ja oikea liukukitkavoima $F_\mu$ yksikössä $\text{N}$
+**Periaate:** Liukukitka on $F_\mu = \mu N$, ja tukivoima $N$ saadaan voimakuviosta rinteen suuntaa vastaan kohtisuorassa. Pulkka ei kiihdy tähän suuntaan, joten tukivoima kumoaa vain painon rinnettä vastaan kohtisuoran komponentin. Opiskelija oletti, että tukivoima kumoaa koko painon, mikä pätee vain vaakasuoralla pinnalla.
 **Voimakuvio:** Pulkka suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan rinteestä ulos. Paino $\overline{G}$ keskipisteestä suoraan alas, tukivoima $\overline{N}$ alapinnasta kohtisuoraan rinteestä ulos, painoa lyhyempänä, ja liukukitka $\overline{F}_\mu$ alapinnan ylemmästä kulmasta rinnettä ylös. Painon komponentit katkoviivoin.
 ```voimakuvio
 pinta -30
@@ -250,11 +250,11 @@ a alas
 akselit -30
 komponentit G
 ```
-**Kaava:** Liukukitka $F_\mu = \mu N$. Kohtisuoraan rinnettä ei kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$
+**Kaava:** Liukukitka $F_\mu = \mu N$. Rinnettä vastaan kohtisuorassa suunnassa ei ole kiihtyvyyttä, joten $\Sigma F_y = 0$: $N - mg\cos\alpha = 0$ ja $N = mg\cos\alpha$, joten $F_\mu = \mu N = \mu mg\cos\alpha$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 20{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2\cdot\cos 30{,}0\,{}^\circ = 169{,}9\,\text{N}$, joten $F_\mu = 0{,}200\cdot 169{,}9\,\text{N} = 33{,}98\,\text{N}$
-**Vastaus:** $34{,}0\,\text{N}$ rinnettä ylös. Oppilaan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. Kolme merkitsevää numeroa kuten massassa $20{,}0\,\text{kg}$ ja kulmassa $30{,}0\,{}^\circ$.
-**Järkevyys:** Rinteellä tukivoima on pienempi kuin paino $196{,}2\,\text{N}$, koska painon rinteen suuntainen osa ei paina pintaa vasten. Oppilaan tulos $39{,}2\,\text{N}$ on liian suuri tekijällä $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. Painon rinteen suuntainen komponentti on $mg\sin\alpha = 98{,}1\,\text{N}$, joten pulkka kiihtyy alas, kuten pitää.
+**Vastaus:** $34{,}0\,\text{N}$ rinnettä ylös. Opiskelijan virhe oli kirjoittaa $N = mg$ rinteellä; oikein $N = mg\cos\alpha$. Kolme merkitsevää numeroa kuten massassa $20{,}0\,\text{kg}$ ja kulmassa $30{,}0\,{}^\circ$.
+**Järkevyys:** Rinteellä tukivoima on pienempi kuin paino $196{,}2\,\text{N}$, koska painon rinteen suuntainen osa ei paina pintaa vasten. Opiskelijan tulos $39{,}2\,\text{N}$ on $1 : \cos 30{,}0\,{}^\circ \approx 1{,}15$ kertaa oikean tuloksen suuruinen, ja $34{,}0\,\text{N}\cdot 1{,}155 \approx 39{,}2\,\text{N}$. Painon rinteen suuntainen komponentti on $mg\sin\alpha = 98{,}1\,\text{N}$, joten pulkka kiihtyy alas, kuten pitää.
 
 ## fy4-16-L2-05
 **Annettu:** $m = 62{,}0\,\text{kg}$; taulukosta $v = 0$ hetkellä $t = 0$ ja $v = 1{,}20\,\text{m/s}$ hetkellä $t = 3{,}0\,\text{s}$; $g = 9{,}81\,\text{m/s}^2$
@@ -291,7 +291,7 @@ a vasen
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu pois.
 **Sijoitus:** $\left|a\right| = \dfrac{3{,}62\,\text{m/s} - 0{,}46\,\text{m/s}}{4{,}5\,\text{s} - 0{,}5\,\text{s}} = 0{,}790\,\text{m/s}^2$ ja $\mu = \dfrac{0{,}790\,\text{m/s}^2}{9{,}81\,\text{m/s}^2} = 0{,}0805$
 **Vastaus:** $0{,}081$, kaksi merkitsevää numeroa kuten viimeisen sekunnin matkassa $0{,}46\,\text{m}$.
-**Järkevyys:** Muiden välien keskinopeudet ovat $2{,}76\,\text{m/s}$, $2{,}05\,\text{m/s}$ ja $1{,}14\,\text{m/s}$, ja ne pienenevät noin $0{,}8\,\text{m/s}$ sekunnissa, joten hidastuvuus on lähes vakio kuten kitkan aiheuttamassa liikkeessä pitääkin. Kerroin $0{,}08$ on pieni, kuten liukuvalle pulkalle lumella pitääkin, ja se on pienempi kuin $1$.
+**Järkevyys:** Muiden välien keskinopeudet ovat $2{,}76\,\text{m/s}$, $2{,}05\,\text{m/s}$ ja $1{,}14\,\text{m/s}$, ja ne pienenevät noin $0{,}8\,\text{m/s}$ sekunnissa, joten hidastuvuus on lähes vakio kuten kitkan aiheuttamassa liikkeessä pitääkin. Kerroin $0{,}08$ on pieni, kuten lumella liukuvan pulkan kitkakertoimen pitääkin olla, ja se on pienempi kuin $1$.
 
 ## fy4-16-L2-07
 **Annettu:** viisi kulmaa $17{,}5\,{}^\circ$, $18{,}0\,{}^\circ$, $18{,}5\,{}^\circ$, $17{,}0\,{}^\circ$ ja $18{,}0\,{}^\circ$; tönäisty laatikko liukuu tasaisella nopeudella
@@ -316,14 +316,14 @@ komponentit G
 ## fy4-16-L3-04
 **Annettu:** rinne $\alpha = 14{,}0\,{}^\circ$, $\mu_1 = 0{,}060$; tasainen osa $\mu_2 = 0{,}150$; aita $25{,}0\,\text{m}$ rinteen juuresta ja pulkan on pysähdyttävä vähintään $5{,}0\,\text{m}$ sitä ennen, joten tasaisen osan pituus $d = 25{,}0\,\text{m} - 5{,}0\,\text{m} = 20{,}0\,\text{m}$; $v_1 = 0$ ja lopussa $v_2 = 0$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** b) rinteen suurin pituus $L$ yksikössä $\text{m}$; c) nopeus $v$ rinteen juurella
-**Periaate:** Pulkka on alussa ja lopussa levossa, joten käytetään energiaperiaatetta koko matkalle. Potentiaalienergian väheneminen kuluu kitkan tekemään negatiiviseen työhön, ensin rinteessä ja sitten tasaisella. Tukivoima ei tee työtä. Rinteessä kitkavoima saadaan voimakuviosta, ja sen työ on $-\mu_1 mg\cos\alpha\cdot L$. Pidempi rinne antaisi enemmän vauhtia, joten suurimmalla sallitulla pituudella pulkka pysähtyy juuri $5{,}0\,\text{m}$ ennen aitaa.
+**Periaate:** Pulkka on alussa ja lopussa levossa, joten käytetään energiaperiaatetta koko matkalle. Kitka muuttaa potentiaalienergian sisäenergiaksi, ensin rinteessä ja sitten tasaisella. Tukivoima ei tee työtä. Rinteessä kitkavoima saadaan voimakuviosta, ja sen työ on $-\mu_1 mg\cos\alpha\cdot L$. Pidempi rinne antaisi enemmän vauhtia, joten suurimmalla sallitulla pituudella pulkka pysähtyy juuri $5{,}0\,\text{m}$ ennen aitaa.
 **Voimakuvio:** Rinteessä pulkka suorakulmiona rinteen suuntaisesti: paino $\overline{G}$ keskipisteestä suoraan alas, tukivoima $\overline{N}$ kohtisuoraan rinteestä ulos, $N = mg\cos\alpha$, ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Tasaisella paino alas, tukivoima ylös yhtä pitkänä ja kitka taaksepäin, ja kitka on siellä suurempi, koska $\mu_2 > \mu_1$. Nopeutta ei piirretä voimaksi.
 <svg data-fig="fy4-16/kitka-tosi"></svg>
 **Kaava:** Energiaperiaate koko matkalle, nollataso tasaiselle: alussa $E_\text{alku} = mgh$, kun $h = L\sin\alpha$, ja lopussa levossa $E_\text{loppu} = 0$. Kitkan työ on $W_\mu = -F_\mu s$ ja $F_\mu = \mu N$: rinteessä $N = mg\cos\alpha$, tasaisella $N = mg$. Siis $E_\text{alku} + W_{\mu 1} + W_{\mu 2} = E_\text{loppu}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, joten $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. Rinteen juurella $E_\text{alku} + W_{\mu 1} = E_\text{k}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, joten $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja kitkakertoimet ovat yksiköttömiä. Massa supistuu pois molemmista yhtälöistä.
 **Sijoitus:** Sulkulauseke on $\sin 14{,}0\,{}^\circ - 0{,}060\cdot\cos 14{,}0\,{}^\circ = 0{,}2419 - 0{,}0582 = 0{,}1837$, joten $L = \dfrac{0{,}150\cdot 20{,}0\,\text{m}}{0{,}1837} = 16{,}33\,\text{m}$. Juurella $v = \sqrt{2\cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16{,}33\,\text{m}\cdot 0{,}1837} = 7{,}67\,\text{m/s}$
 **Vastaus:** b) $16\,\text{m}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}060$; c) $7{,}7\,\text{m/s}$. Massa supistuu pois, koska sekä paino että kitka ovat verrannollisia massaan: raskaampi lapsi saa suuremman liike-energian mutta myös suuremman kitkavoiman, ja nopeus on sama.
-**Järkevyys:** Rinteen korkeus on $h = 16{,}33\,\text{m}\cdot\sin 14{,}0\,{}^\circ = 3{,}95\,\text{m}$ ja vaakamatka $$\begin{aligned} &16{,}33\,\text{m}\cdot\cos 14{,}0\,{}^\circ \\ &= 15{,}85\,\text{m} \end{aligned}$$. Kitka kuluttaa rinteessä korkeuden verran $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. Tasaisella pysähtymismatka on $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7{,}67\,\text{m/s})^2}{2\cdot 0{,}150\cdot 9{,}81\,\text{m/s}^2} = 20{,}0\,\text{m}$. Liukuva pulkka kiihtyy rinteessä alas, koska $\tan 14{,}0\,{}^\circ = 0{,}249 > \mu_1$. Laskettu suurin pituus $16{,}3\,\text{m}$ pätee vain tehtävän oletuksilla.
+**Järkevyys:** Rinteen korkeus on $h = 16{,}33\,\text{m}\cdot\sin 14{,}0\,{}^\circ = 3{,}95\,\text{m}$ ja vaakamatka $$\begin{aligned} &16{,}33\,\text{m}\cdot\cos 14{,}0\,{}^\circ \\ &= 15{,}85\,\text{m} \end{aligned}$$. Kitkan kuluttama energia vastaa rinteessä korkeuseroa $0{,}060\cdot 15{,}85\,\text{m} = 0{,}95\,\text{m}$ ja tasaisella korkeuseroa $0{,}150\cdot 20{,}0\,\text{m} = 3{,}00\,\text{m}$, yhteensä $3{,}95\,\text{m}$ kuten pitää. Tasaisella pysähtymismatka on $\dfrac{v^2}{2\mu_2 g} = \dfrac{(7{,}67\,\text{m/s})^2}{2\cdot 0{,}150\cdot 9{,}81\,\text{m/s}^2} = 20{,}0\,\text{m}$. Liukuva pulkka kiihtyy rinteessä alas, koska $\tan 14{,}0\,{}^\circ = 0{,}249 > \mu_1$. Laskettu suurin pituus $16{,}3\,\text{m}$ pätee vain tehtävän oletuksilla.
 
 Lumen todellinen kitkakerroin vaihtelee esimerkiksi lämpötilan, jään, lumen laadun ja pulkan pohjan mukaan, ja jo hieman pienempi kitkakerroin pidentäisi liukumatkaa. Siksi mallia ei voi käyttää suoraan todellisen pulkkamäen turvallisuussuunnitteluun.
 
@@ -343,7 +343,7 @@ v alas
 **Muunnokset:** Lasketaan newtoneina ja muutetaan lopuksi kilonewtoneiksi: $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** a) Välien matkat ovat $18{,}95\,\text{m}$, $12{,}475\,\text{m}$, $8{,}625\,\text{m}$, $6{,}35\,\text{m}$, $5{,}00\,\text{m}$ ja $4{,}225\,\text{m}$. Summa on $h = 55{,}625\,\text{m}$. b) Liike-energiat ovat $E_{\text{k}0} = \tfrac12\cdot 78{,}0\,\text{kg}\cdot(46{,}0\,\text{m/s})^2 = 82\,524\,\text{J}$ ja $E_\text{k} = \tfrac12\cdot 78{,}0\,\text{kg}\cdot(7{,}9\,\text{m/s})^2 = 2434\,\text{J}$, joten $$\begin{aligned} &F_\text{v} = 78{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \\ &+ \dfrac{82\,524\,\text{J} - 2434\,\text{J}}{55{,}625\,\text{m}} \\ &= 765{,}2\,\text{N} + 1439{,}8\,\text{N} \\ &= 2205\,\text{N} \end{aligned}$$. c) Välillä $3{,}0$–$4{,}0\,\text{s}$ nopeus pienenee $7{,}9\,\text{m/s}$:sta $6{,}8\,\text{m/s}$:iin, joten $a = \dfrac{6{,}8 - 7{,}9}{1{,}0}\,\text{m/s}^2 = -1{,}1\,\text{m/s}^2$ eli kiihtyvyys osoittaa ylös ja $F_\text{v} = 78{,}0\,\text{kg}\cdot(9{,}81 + 1{,}1)\,\text{m/s}^2 = 851\,\text{N}$
 **Vastaus:** b) $2{,}2\,\text{kN}$ ylöspäin, kaksi merkitsevää numeroa kuten nopeudessa $7{,}9\,\text{m/s}$; a) $h = 55{,}6\,\text{m}$; c) ilmanvastus on painoa suurempi, koska nopeus pienenee ja kiihtyvyys osoittaa ylös.
-**Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa paino $765\,\text{N}$, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu.
+**Järkevyys:** Keskimääräinen ilmanvastus on noin $2{,}9$ kertaa painon ($765\,\text{N}$) suuruinen, joten kokonaisvoima osoittaa ylös ja hyppääjä hidastuu.
 
 Aikakeskiarvo liikeyhtälöstä on pienempi: keskikiihtyvyys on $\dfrac{46{,}0 - 7{,}9}{3{,}0}\,\text{m/s}^2 = 12{,}7\,\text{m/s}^2$, jolloin $$\begin{aligned} &F_\text{v} \\ &\approx 78{,}0\,\text{kg}\cdot(9{,}81 \\ &+ 12{,}7)\,\text{m/s}^2 \\ &\approx 1{,}76\,\text{kN} \end{aligned}$$.
 
@@ -371,7 +371,7 @@ Matka $80\,\text{m}$ korkeudelta $8{,}00\,\text{m}$ olisi mittausalueen ulkopuol
 ## fy4-16-L2-09
 **Annettu:** $m = 60{,}0\,\text{kg}$; kuvaajasta tukivoima hidastusvaiheessa $N = 550\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** hissin kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Ihmiseen vaikuttavat paino alas ja tukivoima ylös, ja niiden summa antaa kiihtyvyyden Newtonin toisen lain mukaan. Hississä paino on levyn lukema vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta.
+**Periaate:** Ihmiseen vaikuttavat paino alas ja tukivoima ylös, ja niiden summa antaa kiihtyvyyden Newtonin toisen lain mukaan. Hississä levyn lukema on painon suuruinen vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta.
 **Kuvaajan lukeminen:** Alussa ja tasaisessa liikkeessä lukema on noin $589\,\text{N}$, ihmisen paino. Hetkestä $9{,}0\,\text{s}$ alkaen lukema on ruudukkoviivalla $550\,\text{N}$, painoa pienempi, ja pysyy siinä noin hetkeen $12{,}2\,\text{s}$. Silloin kiihtyvyys osoittaa alas: ylöspäin liikkuva hissi hidastaa.
 **Voimakuvio:** Ihminen suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja levyn tukivoima $\overline{N}$ alapinnasta ylös, painoa lyhyempänä. Kiihtyvyys osoittaa alas.
 ```voimakuvio

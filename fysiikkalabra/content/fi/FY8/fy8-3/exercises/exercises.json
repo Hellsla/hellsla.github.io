@@ -57,7 +57,7 @@
       "id": "fy8-3-L1-06",
       "level": 1,
       "core": true,
-      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$, joissa lukujen pari kertoo lähtötason ja päätetason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
+      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$, joissa lukujen pari kertoo lähtötason ja päätetason. Missä siirtymässä syntyvän fotonin aallonpituus on lyhin?",
       "kind": [
         "concept"
       ],
@@ -80,7 +80,7 @@
         },
         {
           "text": "$2 \\to 1$, koska perustilaan päättyvä siirtymä on aina suurin hyppy ja antaa suurimman energian.",
-          "feedback": "Perustilaan päättyviä siirtymiä on monta, ja niistä suurin energiaero on lähtötasolta, joka on korkeammalla. Erotus $E_2 - E_1 = 10{,}2\\,\\text{eV}$ on pienempi kuin $E_4 - E_1 = 12{,}75\\,\\text{eV}$, joten $2 \\to 1$ antaa pidemmän aallonpituuden."
+          "feedback": "Perustilaan päättyviä siirtymiä on monta, ja niiden energiaero on sitä suurempi, mitä korkeammalta tasolta siirtymä alkaa. Erotus $E_2 - E_1 = 10{,}2\\,\\text{eV}$ on pienempi kuin $E_4 - E_1 = 12{,}75\\,\\text{eV}$, joten $2 \\to 1$ antaa pidemmän aallonpituuden."
         }
       ]
     },
@@ -195,7 +195,7 @@
       "id": "fy8-3-L2-06",
       "level": 2,
       "core": true,
-      "text": "Kuvassa on kuvitteellisen atomin energiatasokaavio. Atomi on perustilassa $E_1$. Atomiin lähetetään viisi eri aallonpituuden fotonia, ja taulukossa on niiden aallonpituudet. Atomi absorboi fotonin vain, jos fotonin energia vastaa jotakin perustilasta ylemmän tason erotusta ($\\pm 0{,}05\\,\\text{eV}$). Kuinka monta taulukon fotonia atomi absorboi?\n\nLaske fotonien energiat ja vertaa niitä kaaviosta luettuihin energiaeroihin. Vastaa laatikkoon absorboituvien fotonien lukumäärä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
+      "text": "Kuvassa on kuvitteellisen atomin energiatasokaavio. Atomi on perustilassa $E_1$. Atomiin lähetetään viisi eri aallonpituuden fotonia, ja taulukossa on niiden aallonpituudet. Atomi absorboi fotonin vain, jos fotonin energia vastaa jonkin ylemmän tason ja perustilan energioiden erotusta ($\\pm 0{,}05\\,\\text{eV}$). Kuinka monta taulukon fotonia atomi absorboi?\n\nLaske fotonien energiat ja vertaa niitä kaaviosta luettuihin energiaeroihin. Vastaa laatikkoon absorboituvien fotonien lukumäärä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "figure": "fy8-3/levels-task",
       "kind": [
         "data",
@@ -239,7 +239,7 @@
     {
       "id": "fy8-3-L2-07",
       "level": 2,
-      "text": "Oppilas ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa kauempana ytimestä kuin perustilassa, joten syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
+      "text": "Opiskelija ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa niin kaukana ytimestä kuin perustilassa, joten syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
       "kind": [
         "error"
       ],
@@ -320,7 +320,7 @@
           "feedback": "Tämä syntyy, kun $13{,}6$ sijoitetaan kaavaan sellaisenaan: $v = 5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus. Elektronivoltti on muunnettava jouleiksi: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2E_\\text{k}/m}$. Elektronivoltit muunnetaan ensin jouleiksi.",
@@ -346,7 +346,7 @@
     {
       "id": "fy8-3-L3-01",
       "level": 3,
-      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Purkausputkessa elektronit, joiden liike-energia on $12{,}5\\,\\text{eV}$, törmäävät perustilassa oleviin vetyatomeihin. Törmäyksessä atomi voi ottaa elektronilta vain sen energiaosuuden, joka vastaa jotakin sen tasoparin erotusta.\n\nKuinka monta eri aallonpituutta virittyneet atomit voivat lähettää palatessaan perustilaan, kun mukaan lasketaan myös välitasojen kautta kulkevat siirtymät? Laske eri tasoparit, joiden välillä siirtymä on mahdollinen: jokainen tasopari antaa yhden aallonpituuden.",
+      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Purkausputkessa elektronit, joiden liike-energia on $12{,}5\\,\\text{eV}$, törmäävät perustilassa oleviin vetyatomeihin. Törmäyksessä atomi voi ottaa elektronilta vain sen energiaosuuden, joka vastaa jonkin tasoparin energioiden erotusta.\n\nKuinka monta eri aallonpituutta virittyneet atomit voivat lähettää palatessaan perustilaan, kun mukaan lasketaan myös välitasojen kautta kulkevat siirtymät? Laske eri tasoparit, joiden välillä siirtymä on mahdollinen: jokainen tasopari antaa yhden aallonpituuden.",
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
@@ -372,13 +372,13 @@
       "unit": "eV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10.2, "feedback": "Tämä on fotonin energia. Toisen atomin elektroni on sidottu: mitä irrottaminen maksaa?"}
+        {"value": 10.2, "feedback": "Tämä on fotonin energia. Toisen atomin elektroni on sidottu: kuinka paljon energiaa irrottaminen vaatii?"}
       ]
     },
     {
       "id": "fy8-3-L3-04",
       "level": 3,
-      "text": "Kaukaisen kaasupilven spektristä mitattiin kolme emissioviivaa. Pilvessä on vain vetyatomeja, joiden energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Kaikki kolme viivaa syntyvät siirtymissä, jotka päättyvät samalle tasolle, mutta lähtötasot ovat eri tasoja. Aallonpituuksien epävarmuus on $\\pm 1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat ja päättele, mille tasolle $n$ siirtymät päättyvät, ja perustele, miksi muut tasot eivät käy. Selvitä myös jokaisen viivan lähtötaso.\n\nb) Kuinka suuri taajuus fotonilla vähintään on oltava, jotta se ionisoi atomin siitä tasosta, jolle siirtymät päättyvät? Missä spektrin osassa tämä raja-aallonpituus on?\n\nVastaa laatikkoon kohdan b) taajuus terahertseinä.",
+      "text": "Kaukaisen kaasupilven spektristä mitattiin kolme emissioviivaa. Pilvessä on vain vetyatomeja, joiden energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Kaikki kolme viivaa syntyvät siirtymissä, jotka päättyvät samalle tasolle, mutta alkavat eri tasoilta. Aallonpituuksien epävarmuus on $\\pm 1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat ja päättele, mille tasolle $n$ siirtymät päättyvät, ja perustele, miksi muut tasot eivät käy. Selvitä myös jokaisen viivan lähtötaso.\n\nb) Kuinka suuri fotonin taajuuden on vähintään oltava, jotta fotoni ionisoi atomin, jonka elektroni on sillä tasolla, jolle siirtymät päättyvät? Missä spektrin osassa tätä taajuutta vastaava aallonpituus on?\n\nVastaa laatikkoon kohdan b) taajuus terahertseinä.",
       "kind": [
         "data",
         "reasoning",

@@ -26,7 +26,7 @@
 **Muunnokset:** $R = 2{,}3\,\text{k}\Omega = 2{,}3 \cdot 1000\,\Omega = 2300\,\Omega$; tulos ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2300\,\Omega} = 0{,}100\,\text{A} = 100\,\text{mA}$
 **Vastaus:** $100\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $2{,}3\,\text{k}\Omega$.
-**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virran lukuarvo on kymmenesosa ampeereina eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten märin käsin kosketus on hengenvaarallinen.
+**Järkevyys:** Resistanssin $2300\,\Omega$ lukuarvo on kymmenkertainen jännitteen $230\,\text{V}$ lukuarvoon verrattuna, joten virta on kymmenesosa ampeerista eli noin $0{,}1\,\text{A}$. Virta on kaksinkertainen kammiovärinän vaaran rajaan noin $50\,\text{mA}$ verrattuna, joten koskettaminen märin käsin on hengenvaarallista.
 
 ## fy6-15-L1-04
 **Annettu:** kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 50\,\text{k}\Omega$
@@ -36,7 +36,7 @@
 **Muunnokset:** $R = 50\,\text{k}\Omega = 50 \cdot 1000\,\Omega = 50\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{50\,000\,\Omega} = 0{,}0046\,\text{A} = 4{,}6\,\text{mA}$
 **Vastaus:** $4{,}6\,\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $50\,\text{k}\Omega$.
-**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan; muuten virta ohittaa kengät. Kenkiä ei pidä pitää suojana.
+**Järkevyys:** Virta tuntuu selvästi, koska se on lähes kymmenkertainen tuntokynnykseen $0{,}5\,\text{mA}$ verrattuna, mutta se jää alle irrottamiskynnyksen $10\,\text{mA}$. Märin käsin resistanssi voi olla kymmenesosa tai vähemmän, jolloin virta on vähintään kymmenkertainen. Tulos pätee vain ehjillä, kuivilla kengillä ja kuivalla lattialla, kun ihminen ei koske samalla mihinkään maadoitettuun, kuten hanaan. Jos hän koskee, virta ohittaa kengät. Kenkiä ei saa pitää suojana.
 
 ## fy6-15-L1-05
 **Annettu:** johtimien resistanssi $R = 0{,}20\,\Omega$, virta $I = 16\,\text{A}$
@@ -46,7 +46,7 @@
 **Muunnokset:** Ei tarvita: $1\,\Omega \cdot (1\,\text{A})^2 = 1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$.
 **Sijoitus:** $P = 0{,}20\,\Omega \cdot (16\,\text{A})^2 = 0{,}20\,\Omega \cdot 256\,\text{A}^2 = 51{,}2\,\text{W}$
 **Vastaus:** $51\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa ja virrassa.
-**Järkevyys:** Teho on kuin pienen hehkulampun, mutta se jakautuu koko johdon pituudelle, joten ehjä johto lämpenee vain vähän. Jos johto on kelalla tiukasti rullattuna, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumeta vaarallisesti.
+**Järkevyys:** Teho on yhtä suuri kuin pienen hehkulampun teho, mutta se jakautuu koko johdon pituudelle, joten ehjä johto lämpenee vain vähän. Jos johto on kelalla tiukasti rullattuna, siitä siirtyy energiaa lämpönä ympäristöön huonosti, ja johto voi kuumeta vaarallisesti.
 
 ## fy6-15-L1-06
 **Kysytty:** mikä väite suojamaadoituksen tehtävästä on oikein
@@ -55,7 +55,7 @@
 
 ## fy6-15-L1-07
 **Kysytty:** mikä väite suojausluokan II laitteesta on oikein
-**Periaate:** Suojausluokka kertoo, miten laite suojaa käyttäjää sähköiskulta. Luokan I laitteen metallirunko on suojamaadoitettu, luokan II laitteessa on kaksinkertainen tai vahvistettu eristys ja luokan III laite toimii pienellä suojajännitteellä. Luokan II suoja on siis eristyksessä: yksi eristysvika ei vielä tuo verkkojännitettä kuoreen.
+**Periaate:** Suojausluokka kertoo, miten laite suojaa käyttäjää sähköiskulta. Luokan I laitteen metallirunko on suojamaadoitettu, luokan II laitteessa on kaksinkertainen tai vahvistettu eristys ja luokan III laite toimii pienellä suojajännitteellä. Luokan II suojaus perustuu siis eristykseen: yksi eristysvika ei vielä tuo verkkojännitettä kuoreen.
 **Mallivastaus:** Oikea väite on se, jonka mukaan laitteessa on kaksinkertainen eristys, joten kuori ei tule jännitteiseksi yhden vian takia. Väite maadoitetusta metallirungosta on väärä, koska se kuvaa luokkaa I. Väite pienestä suojajännitteestä on väärä, koska se kuvaa luokkaa III. Väite vesitiiviistä kuoresta on väärä, koska suojausluokka kertoo suojasta sähköiskua vastaan eikä kosteudenkestosta.
 
 ## fy6-15-L1-08
@@ -85,7 +85,7 @@ Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla kuten resist
 
 Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
 
-Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
+Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: ne eivät suojaa, jos lattia on märkä, kenkä on vaurioitunut tai ihminen koskee samalla hanaan, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
 
 ## fy6-15-L2-01
 **Annettu:** nimellisvirta $I_\text{s} = 16\,\text{A}$, jännite $U = 230\,\text{V}$, päällä olevat tehot $P_1 = 2000\,\text{W}$ ja $P_2 = 1200\,\text{W}$
@@ -105,7 +105,7 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 **Muunnokset:** Ei tarvita: kaikki suureet ovat perusyksiköissä.
 **Sijoitus:** $I = \dfrac{2000\,\text{W}}{230\,\text{V}} = 8{,}696\,\text{A}$ ja $P_\text{j} = 0{,}30\,\Omega \cdot (8{,}696\,\text{A})^2 = 22{,}68\,\text{W}$
 **Vastaus:** $23\,\text{W}$, kaksi merkitsevää numeroa kuten resistanssissa $0{,}30\,\Omega$.
-**Järkevyys:** Johdon jännite on $RI = 0{,}30\,\Omega \cdot 8{,}7\,\text{A} \approx 2{,}6\,\text{V}$, hyvin pieni verrattuna $230\,\text{V}$:iin, joten oletus pitää. Johdossa kuluu noin $1\,\%$ patterin tehosta, mikä on vähän mutta riittää lämmittämään kelalle rullattua johtoa.
+**Järkevyys:** Johdon jännite on $RI = 0{,}30\,\Omega \cdot 8{,}7\,\text{A} \approx 2{,}6\,\text{V}$, hyvin pieni verrattuna $230\,\text{V}$:iin, joten oletus pitää. Johdon lämpöteho on noin $1\,\%$ patterin tehosta, mikä on vähän mutta riittää lämmittämään kelalle rullattua johtoa.
 
 ## fy6-15-L2-03
 **Annettu:** jännite $U = 90\,\text{kV}$, ilman läpilyöntilujuus $E_\text{max} = 3{,}0\,\text{MV/m}$, tasainen kenttä
@@ -115,7 +115,7 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 **Muunnokset:** $U = 90\,\text{kV} = 90 \cdot 1000\,\text{V} = 90\,000\,\text{V}$; $E_\text{max} = 3{,}0\,\text{MV/m} = 3{,}0 \cdot 1\,000\,000\,\text{V/m}$; $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $d = \dfrac{90\,000\,\text{V}}{3\,000\,000\,\text{V/m}} = 0{,}030\,\text{m} = 3{,}0\,\text{cm}$
 **Vastaus:** $3{,}0\,\text{cm}$, kaksi merkitsevää numeroa kuten läpilyöntilujuudessa $3{,}0\,\text{MV/m}$.
-**Järkevyys:** Yksi megavoltti metriä kohti on yksi kilovoltti millimetriä kohti, joten ilma kestää noin $3\,\text{kV}$ millimetriltä ja $90\,\text{kV}$ vaatii $30\,\text{mm}$. Todelliset turvaetäisyydet ovat metrejä, koska ohuen johtimen lähellä kenttä on paljon tasaista voimakkaampi, kosteus ja lika heikentävät ilmaa ja verkossa voi esiintyä ylijännitteitä; laskettu väli on vain laskennallinen alaraja.
+**Järkevyys:** Yksi megavoltti metriä kohti on yksi kilovoltti millimetriä kohti, joten ilma kestää noin $3\,\text{kV}$ millimetriltä ja $90\,\text{kV}$ vaatii $30\,\text{mm}$. Todelliset turvaetäisyydet ovat metrejä, koska ohuen johtimen lähellä kenttä on paljon voimakkaampi kuin tasainen kenttä, kosteus ja lika heikentävät eristystä ja verkossa voi esiintyä ylijännitteitä; laskettu väli on vain laskennallinen alaraja.
 
 ## fy6-15-L2-04
 **Annettu:** virtatien resistanssi $R = 1{,}5\,\text{k}\Omega$, suurin sallittu virta $I = 10\,\text{mA}$
@@ -129,10 +129,10 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 
 ## fy6-15-L2-05
 **Annettu:** kosketusjännite $U = 230\,\text{V}$; resistanssit taulukosta: $R_1 = 55\,\text{k}\Omega$ (kuiva iho, kumikengät), $R_2 = 12\,\text{k}\Omega$ (kuiva iho, paljaat jalat), $R_3 = 2{,}4\,\text{k}\Omega$ (märät kädet), $R_4 = 0{,}90\,\text{k}\Omega$ (kylpyammeessa)
-**Kysytty:** a) virta $I$ jokaisessa tilanteessa ja sen vaikutus; b) kylpyammeen ja kumikenkien virtojen suhde $I_4 : I_1$
+**Kysytty:** a) virta $I$ jokaisessa tilanteessa ja sen vaikutus; b) kylpyammeessa ja kumikengät jalassa kulkevien virtojen suhde $I_4 : I_1$
 **Periaate:** Keho on osa virtapiiriä kosketuskohdan ja maan välillä, joten kehon läpi kulkeva virta saadaan Ohmin laista virtatien resistanssin avulla. Virran vaikutus luetaan sen suuruudesta kynnysarvojen mukaan. Jännite on joka tilanteessa sama, joten virrat ovat kääntäen verrannollisia resistansseihin.
 **Kaava:** $I = \dfrac{U}{R}$ ja $\dfrac{I_4}{I_1} = \dfrac{U / R_4}{U / R_1} = \dfrac{R_1}{R_4}$
-**Muunnokset:** $R_1 = 55\,\text{k}\Omega = 55 \cdot 1000\,\Omega = 55\,000\,\Omega$, vastaavasti $R_2 = 12\,000\,\Omega$, $R_3 = 2400\,\Omega$ ja $R_4 = 900\,\Omega$; virrat ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$. Suhteessa kiloohmit supistuvat.
+**Muunnokset:** $R_1 = 55\,\text{k}\Omega = 55 \cdot 1000\,\Omega = 55\,000\,\Omega$, vastaavasti $R_2 = 12\,000\,\Omega$, $R_3 = 2400\,\Omega$ ja $R_4 = 900\,\Omega$; virrat ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$. Suhteessa kilo-ohmit supistuvat.
 **Sijoitus:** $I_1 = \dfrac{230\,\text{V}}{55\,000\,\Omega} = 4{,}2\,\text{mA}$, $I_2 = \dfrac{230\,\text{V}}{12\,000\,\Omega} = 19{,}2\,\text{mA}$, $I_3 = \dfrac{230\,\text{V}}{2400\,\Omega} = 95{,}8\,\text{mA}$, $I_4 = \dfrac{230\,\text{V}}{900\,\Omega} = 255{,}6\,\text{mA}$ ja $\dfrac{I_4}{I_1} = \dfrac{55\,\text{k}\Omega}{0{,}90\,\text{k}\Omega} = 61{,}11$
 **Vastaus:** noin $61$-kertainen, kaksi merkitsevää numeroa kuten resistanssissa $0{,}90\,\text{k}\Omega$. Kohta a): kumikengillä $4{,}2\,\text{mA}$ tuntuu mutta jää alle irrottamiskynnyksen; paljain jaloin $19\,\text{mA}$ ylittää irrottamiskynnyksen, joten ote ei välttämättä irtoa; märin käsin $96\,\text{mA}$ ja kylpyammeessa $256\,\text{mA}$ ylittävät kammiovärinän vaaran rajan.
 **Järkevyys:** Arvio: $55 : 0{,}9 \approx 60$. Sama suhde saadaan virroista, $256\,\text{mA} : 4{,}2\,\text{mA} \approx 61$. Kaikki neljä virtaa ovat tuntokynnystä $0{,}5\,\text{mA}$ suurempia, ja virta kasvaa tilanteesta toiseen samassa järjestyksessä kuin resistanssi pienenee. Kosteus ja paljas iho kasvattavat samalla jännitteellä virran yli kuusikymmenkertaiseksi.
@@ -150,11 +150,11 @@ Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näill�
 ## fy6-15-L2-07
 **Annettu:** sulake $16\,\text{A}$, kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 2{,}00\,\text{k}\Omega$
 **Kysytty:** a) virhe opiskelijan väitteessä ja laite, joka katkaisee pienen virran; b) kehon läpi kulkeva virta $I$ milliampeereina
-**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmenen ampeerin suuruusluokkaa. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereita eli satoja kertoja pienempi, joten sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
+**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmenen ampeerin suuruusluokkaa. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereita eli enintään muutama sadasosa siitä, joten sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
 **Kaava:** $U = RI$, josta $I = \dfrac{U}{R}$
 **Muunnokset:** $R = 2{,}00\,\text{k}\Omega = 2{,}00 \cdot 1000\,\Omega = 2000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2000\,\Omega} = 0{,}115\,\text{A} = 115\,\text{mA}$
-**Vastaus:** $115\,\text{mA}$, kolme merkitsevää numeroa kuten jännitteessä ja resistanssissa. Opiskelijan virhe on, että sulake suojaisi ihmistä: sulake ei huomaa kehon läpi kulkevaa virtaa, koska sen nimellisvirta $16\,\text{A}$ on moninkertainen kehon virtaan verrattuna. Ihmistä sulake suojaa vain yhdessä suojamaadoituksen kanssa. Kehon kautta kulkevan virran katkaisee vikavirtasuoja.
+**Vastaus:** $115\,\text{mA}$, kolme merkitsevää numeroa kuten jännitteessä ja resistanssissa. Opiskelija luulee virheellisesti, että sulake suojaa ihmistä: sulake ei huomaa kehon läpi kulkevaa virtaa, koska sen nimellisvirta $16\,\text{A}$ on moninkertainen kehon virtaan verrattuna. Ihmistä sulake suojaa vain yhdessä suojamaadoituksen kanssa. Kehon kautta kulkevan virran katkaisee vikavirtasuoja.
 **Järkevyys:** Sulakkeen virta $16\,\text{A}$ on $16\,\text{A} : 0{,}115\,\text{A} \approx 139$-kertainen kehon virtaan verrattuna, joten sulake ei laukea. Virta $115\,\text{mA}$ on yli kaksinkertainen kammiovärinän vaaran rajaan $50\,\text{mA}$ nähden, ja se on myös moninkertainen vikavirtasuojan laukaisuvirtaan $30\,\text{mA}$ nähden, joten vikavirtasuoja laukeaisi.
 
 ## fy6-15-L2-08
@@ -186,7 +186,7 @@ Ryhmällä on silloin kaksi syöttöä: sähkökeskus ja paneeli.
 **Sijoitus:** $I = \dfrac{800\,\text{W}}{230\,\text{V}} = 3{,}478\,\text{A} \approx 3{,}48\,\text{A}$
 **Kohta c):** Seuraava selitys perustuu luvun fysiikkaan ja tehtävän kahteen vaaraan.
 
-Tulipalon vaara: sulake on ryhmän alussa sähkökeskuksessa, joten se mittaa vain keskukselta tulevan virran.
+Tulipalon vaara: sulake on ryhmän alussa sähkökeskuksessa, joten sen läpi kulkee vain keskukselta tuleva virta.
 
 Oletetaan, että paneelin pistorasia on keskuksen ja ryhmän muiden laitteiden välissä.
 
@@ -239,7 +239,7 @@ Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähk�
 **Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0{,}007302\,\text{A} = 7{,}3\,\text{mA}$
 **Vastaus:** $7{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
-**Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$, mutta virta tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Raja on suuntaa antava, ja joillakin ihmisillä se on pienempi. Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan, joten kengät eivät ole suoja.
+**Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$, mutta virta tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Raja on suuntaa antava, ja joillakin ihmisillä se on pienempi. Jos lattia olisi märkä, kenkä vaurioitunut tai ihminen koskisi samalla esimerkiksi hanaan tai maadoitettuun laitteeseen, kengät eivät enää rajoittaisi virtaa. Siksi kenkiä ei saa pitää suojana.
 
 ## fy6-15-L3-03
 **Annettu:** kuvaajan $(r, V)$ maan potentiaali; jalat etäisyyksillä $r_1 = 2{,}0\,\text{m}$ ja $r_2 = 3{,}0\,\text{m}$; virtatien resistanssi $R = 4{,}0\,\text{k}\Omega$
@@ -262,19 +262,19 @@ Kauempana käyrä loivenee: kohtien $4{,}0\,\text{m}$ ja $6{,}0\,\text{m}$ väli
 **Annettu:** johtimien resistanssi $R = 0{,}40\,\Omega$; taulukosta virrat $I = 4{,}0$; $8{,}0$; $12{,}0$; $16{,}0\,\text{A}$ ja lämpötilan nousut $\Delta T = 2{,}1$; $7{,}6$; $17{,}2$; $30{,}4\,\text{K}$; eristeen raja $\Delta T_\text{max} = 50\,\text{K}$
 **Kysytty:** a) kulmakerroin $k$ yksikössä $\text{K/W}$; b) virta $I_\text{max}$, jolla lämpötilan nousu on $50\,\text{K}$, ampeereina; c) riittävätkö $16\,\text{A}$:n ja $25\,\text{A}$:n sulakkeet
 **Periaate:** Johtimen resistanssissa kehittyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*). Kun lämpötila on vakiintunut, johto luovuttaa ympäristöön saman tehon, jonka siinä kehittyy, ja mittaus osoittaa lämpötilan nousun kasvavan tehon mukana. Jos pisteet $(P, \Delta T)$ ovat suoralla origon kautta, $\Delta T = kP$ eli lämpötilan nousu on suoraan verrannollinen tehoon. Kun tehoa ei kehity, johto on ympäristön lämpötilassa, joten suora kulkee origon kautta.
-**Kuvaajan lukeminen:** Pisteet $(P, \Delta T)$ ovat $(6{,}4\,\text{W};\ 2{,}1\,\text{K})$, $(25{,}6\,\text{W};\ 7{,}6\,\text{K})$, $(57{,}6\,\text{W};\ 17{,}2\,\text{K})$ ja $(102{,}4\,\text{W};\ 30{,}4\,\text{K})$. Ne asettuvat lähes suoralle, joka kulkee origon kautta: suhteet $\Delta T : P$ ovat $0{,}33$; $0{,}30$; $0{,}30$ ja $0{,}30\,\text{K/W}$ (ensimmäinen poikkeaa, koska pienen lämpötilan nousun lukemistarkkuus on huonompi). Kulmakerroin luetaan sovitetulta suoralta, esimerkiksi pisteestä $(100\,\text{W};\ 29{,}7\,\text{K})$: $k = 29{,}7\,\text{K} : 100\,\text{W} \approx 0{,}30\,\text{K/W}$. Laskimen sovitus antaa $0{,}2974\,\text{K/W}$.
+**Kuvaajan lukeminen:** Pisteet $(P, \Delta T)$ ovat $(6{,}4\,\text{W};\ 2{,}1\,\text{K})$, $(25{,}6\,\text{W};\ 7{,}6\,\text{K})$, $(57{,}6\,\text{W};\ 17{,}2\,\text{K})$ ja $(102{,}4\,\text{W};\ 30{,}4\,\text{K})$. Ne asettuvat lähes suoralle, joka kulkee origon kautta: suhteet $\Delta T : P$ ovat $0{,}33$; $0{,}30$; $0{,}30$ ja $0{,}30\,\text{K/W}$ (ensimmäinen poikkeaa, koska pienen lämpötilan nousun lukematarkkuus on huonompi). Kulmakerroin luetaan sovitetulta suoralta, esimerkiksi pisteestä $(100\,\text{W};\ 29{,}7\,\text{K})$: $k = 29{,}7\,\text{K} : 100\,\text{W} \approx 0{,}30\,\text{K/W}$. Laskimen sovitus antaa $0{,}2974\,\text{K/W}$.
 **Kaava:** $$\begin{aligned} P &= RI^2 \\ \Delta T &= kP \\ &= kRI^2 \\ I_\text{max}^2 &= \dfrac{\Delta T_\text{max}}{kR} \\ I_\text{max} &= \sqrt{\dfrac{\Delta T_\text{max}}{kR}} \end{aligned}$$
-**Muunnokset:** Ei tarvita: lämpötilan nousu on sama kelvineinä ja celsiusasteina, ja $1\,\text{K/W}$ on suoraan taulukon yksiköistä.
+**Muunnokset:** Ei tarvita: lämpötilan nousu on sama kelvineinä ja celsiusasteina, ja tuloksen yksikkö $1\,\text{K/W}$ saadaan suoraan taulukon yksiköistä.
 **Sijoitus:** Virta on $I_\text{max} = \sqrt{\dfrac{50\,\text{K}}{0{,}2974\,\text{K/W} \cdot 0{,}40\,\Omega}} = \sqrt{420{,}3\,\text{A}^2} = 20{,}50\,\text{A}$
-**Vastaus:** $20\,\text{A}$, kaksi merkitsevää numeroa kuten rajassa $50\,\text{K}$ (kohta a: $k \approx 0{,}30\,\text{K/W}$). Raja-arvo pyöristetään alaspäin, jotta raja ei ylity. c) Virralla $16\,\text{A}$ lämpötilan nousu on $$\begin{aligned} \Delta T &= 0{,}2974 \cdot 0{,}40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, alle rajan $50\,\text{K}$, ja $16\,\text{A}$ on pienempi kuin johdon sallima noin $20\,\text{A}$, joten $16\,\text{A}$:n sulake sopii tälle johdolle. Virralla $25\,\text{A}$ nousu olisi $0{,}2974 \cdot 0{,}40 \cdot 25^2\,\text{K} = 74\,\text{K}$, yli rajan, joten $25\,\text{A}$:n sulake ei suojaisi johtoa: johto saisi kuumentua vaarallisen kuumaksi, ennen kuin sulake laukeaa.
-**Järkevyys:** Tarkistus: virralla $20{,}5\,\text{A}$ teho on $0{,}40 \cdot 20{,}5^2\,\text{W} = 168\,\text{W}$ ja nousu $0{,}2974 \cdot 168\,\text{K} = 50\,\text{K}$. Raja $20{,}5\,\text{A}$ on mitatun suurimman virran $16\,\text{A}$ ulkopuolella, joten se on ekstrapolaatio. Virta kasvaa tekijällä $20{,}5 : 16 = 1{,}28$, joten teho ja lämpötilan nousu kasvavat tekijällä $1{,}28^2 = 1{,}64$, joten $30{,}4\,\text{K} \cdot 1{,}64 = 50\,\text{K}$.
+**Vastaus:** $20\,\text{A}$, kaksi merkitsevää numeroa kuten rajassa $50\,\text{K}$ (kohta a: $k \approx 0{,}30\,\text{K/W}$). Raja-arvo pyöristetään alaspäin, jotta raja ei ylity. c) Virralla $16\,\text{A}$ lämpötilan nousu on $$\begin{aligned} \Delta T &= 0{,}2974 \cdot 0{,}40 \cdot 16^2\,\text{K} \\ &= 30\,\text{K} \end{aligned}$$, alle rajan $50\,\text{K}$, ja $16\,\text{A}$ on pienempi kuin johdon sallima noin $20\,\text{A}$, joten $16\,\text{A}$:n sulake sopii tälle johdolle. Virralla $25\,\text{A}$ nousu olisi $0{,}2974 \cdot 0{,}40 \cdot 25^2\,\text{K} = 74\,\text{K}$, yli rajan, joten $25\,\text{A}$:n sulake ei suojaisi johtoa: johto ehtisi kuumeta vaarallisesti, ennen kuin sulake laukeaa.
+**Järkevyys:** Tarkistus: virralla $20{,}5\,\text{A}$ teho on $0{,}40 \cdot 20{,}5^2\,\text{W} = 168\,\text{W}$ ja nousu $0{,}2974 \cdot 168\,\text{K} = 50\,\text{K}$. Raja $20{,}5\,\text{A}$ on suurempi kuin suurin mitattu virta $16\,\text{A}$, joten se on ekstrapolaatio. Virta kasvaa $20{,}5 : 16 = 1{,}28$-kertaiseksi, joten teho ja lämpötilan nousu kasvavat $1{,}28^2 = 1{,}64$-kertaisiksi, joten $30{,}4\,\text{K} \cdot 1{,}64 = 50\,\text{K}$.
 
 ## fy6-15-L3-05
 **Annettu:** jännite $U = 230\,\text{V}$, kehon virtatien resistanssi $R_\text{k} = 1{,}5\,\text{k}\Omega$, vikavirtasuojan laukaisuraja $30\,\text{mA}$; eristysresistanssit taulukosta: $R_\text{e} = 900$; $120$; $40$; $12$ ja $4{,}0\,\text{k}\Omega$ viikoilla 1, 3, 5, 7 ja 9
-**Kysytty:** a) ihmisen läpi kulkeva virta $I$ jokaisena viikkona; b) viikko, jona vikavirtasuoja laukeaa, ja miksi se ei yksin riitä; c) suurin $R_\text{e}$, jolla vikavirtasuoja laukeaa, kiloohmeina
-**Periaate:** Vuoto kulkee vaihejohtimesta eristyksen läpi runkoon, rungosta ihmisen läpi maahan ja takaisin, joten resistanssit $R_\text{e}$ ja $R_\text{k}$ ovat sarjassa ja koko virtatien resistanssi on niiden summa (luku *Vastusten sarja- ja rinnankytkennät*). Sama virta kulkee ihmisen ja vikavirtasuojan läpi, ja se saadaan Ohmin laista. Vikavirtasuoja laukeaa, kun virta ylittää $I_\text{raja} = 30\,\text{mA}$, joten rajatilanteessa $R_\text{e} + R_\text{k} = U : I_\text{raja}$.
+**Kysytty:** a) ihmisen läpi kulkeva virta $I$ jokaisena viikkona; b) viikko, jona vikavirtasuoja laukeaa, ja miksi se ei yksin riitä; c) suurin $R_\text{e}$, jolla vikavirtasuoja laukeaa, kilo-ohmeina
+**Periaate:** Vuotovirta kulkee vaihejohtimesta eristyksen läpi runkoon, rungosta ihmisen läpi maahan ja takaisin, joten resistanssit $R_\text{e}$ ja $R_\text{k}$ ovat sarjassa ja koko virtatien resistanssi on niiden summa (luku *Vastusten sarja- ja rinnankytkennät*). Sama virta kulkee ihmisen ja vikavirtasuojan läpi, ja se saadaan Ohmin laista. Vikavirtasuoja laukeaa, kun virta ylittää $I_\text{raja} = 30\,\text{mA}$, joten rajatilanteessa $R_\text{e} + R_\text{k} = U : I_\text{raja}$.
 **Kaava:** $$\begin{aligned} U_\text{e} &= R_\text{e}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{e} + U_\text{k} \\ &= (R_\text{e} + R_\text{k})I \\ I_\text{raja} &= \dfrac{U}{R_\text{e} + R_\text{k}} \\ R_\text{e} &= \dfrac{U}{I_\text{raja}} - R_\text{k} \end{aligned}$$
-**Muunnokset:** $R_\text{k} = 1{,}5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{raja} = 30\,\text{mA} = 0{,}030\,\text{A}$; esimerkiksi $R_\text{e} = 900\,\text{k}\Omega = 900\,000\,\Omega$; virrat ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$; tulos ohmeista kiloohmeiksi: $1\,\text{k}\Omega = 1000\,\Omega$.
+**Muunnokset:** $R_\text{k} = 1{,}5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{raja} = 30\,\text{mA} = 0{,}030\,\text{A}$; esimerkiksi $R_\text{e} = 900\,\text{k}\Omega = 900\,000\,\Omega$; virrat ampeereista milliampeereiksi: $1\,\text{A} = 1000\,\text{mA}$; tulos ohmeista kilo-ohmeiksi: $1\,\text{k}\Omega = 1000\,\Omega$.
 **Sijoitus:** Rajalla $R_\text{e} = \dfrac{230\,\text{V}}{0{,}030\,\text{A}} - 1500\,\Omega = 7667\,\Omega - 1500\,\Omega = 6167\,\Omega = 6{,}167\,\text{k}\Omega$. Virrat: viikko 1: $\dfrac{230\,\text{V}}{900\,000\,\Omega + 1500\,\Omega} = 0{,}26\,\text{mA}$; viikko 3: $\dfrac{230\,\text{V}}{121\,500\,\Omega} = 1{,}9\,\text{mA}$; viikko 5: $\dfrac{230\,\text{V}}{41\,500\,\Omega} = 5{,}5\,\text{mA}$; viikko 7: $\dfrac{230\,\text{V}}{13\,500\,\Omega} = 17{,}0\,\text{mA}$; viikko 9: $\dfrac{230\,\text{V}}{5500\,\Omega} = 41{,}8\,\text{mA}$
 **Vastaus:** $6{,}1\,\text{k}\Omega$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$. Raja-arvo pyöristetään alaspäin, jotta raja ei ylity.
 

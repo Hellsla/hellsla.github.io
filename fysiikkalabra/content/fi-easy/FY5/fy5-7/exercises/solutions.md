@@ -67,9 +67,9 @@ Lukujen suora vertaaminen ($3{,}0$ on suurempi kuin $0{,}25$) on virhe, koska ne
 **Järkevyys:** Jaksonaika on $\tfrac{1}{1{,}6\,\text{Hz}} = 0{,}625\,\text{s}$, ja $40 \cdot 0{,}625\,\text{s} = 25\,\text{s}$. Toinen tarkistus: sekunnissa tulee $1{,}6$ värähdystä, joten $25\,\text{s}$:ssa niitä tulee $1{,}6 \cdot 25 = 40$.
 
 ## fy5-7-L1-08
-**Kysytty:** miten jaksonaika muuttuu, kun taajuus kaksinkertaistuu, ja missä oppilaan väite on väärin.
-**Periaate:** Taajuus ja jaksonaika ovat toistensa käänteislukuja: $f = \tfrac{1}{T}$. Kun taajuus kasvaa, yhtä värähdystä kohti jää vähemmän aikaa. Jaksonaika pienenee siis samassa suhteessa. Oppilas luuli suureita verrannollisiksi, vaikka toinen on toisen käänteisluku.
-**Mallivastaus:** Jos taajuus kaksinkertaistuu, esimerkiksi $2{,}0\,\text{Hz}$:stä $4{,}0\,\text{Hz}$:iin, jaksonaika puolittuu $0{,}50\,\text{s}$:sta $0{,}25\,\text{s}$:iin, koska $T = \tfrac{1}{f}$. Oppilaan väite on väärä. Nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa.
+**Kysytty:** miten jaksonaika muuttuu, kun taajuus kaksinkertaistuu, ja missä opiskelijan väite on väärin.
+**Periaate:** Taajuus ja jaksonaika ovat toistensa käänteislukuja: $f = \tfrac{1}{T}$. Kun taajuus kasvaa, yhtä värähdystä kohti jää vähemmän aikaa. Jaksonaika pienenee siis samassa suhteessa. Opiskelija luuli suureita verrannollisiksi, vaikka toinen on toisen käänteisluku.
+**Mallivastaus:** Jos taajuus kaksinkertaistuu, esimerkiksi $2{,}0\,\text{Hz}$:stä $4{,}0\,\text{Hz}$:iin, jaksonaika puolittuu $0{,}50\,\text{s}$:sta $0{,}25\,\text{s}$:iin, koska $T = \tfrac{1}{f}$. Opiskelijan väite on väärä. Nopeampi värähtely tarkoittaa suurempaa taajuutta mutta lyhyempää jaksonaikaa.
 
 Jos taajuus muuttuu, jaksonaika muuttuu aina sen mukana. Ne ovat toistensa käänteislukuja, joten ne eivät voi muuttua toisistaan riippumatta. Se ei myöskään kasva sen takia, että värähdyksiä on enemmän. Jaksonaika on yhden värähdyksen kesto eikä kaikkien värähdysten yhteinen aika.
 
@@ -138,15 +138,15 @@ Käsin ajanotossa virhe on samaa suuruusluokkaa riippumatta heilahdusten määr�
 **Järkevyys:** Jaksonaika $1{,}51\,\text{s}$ on lähellä jokaista yksittäistä mittausta jaettuna kymmenellä ($1{,}48\,\text{s}$ … $1{,}54\,\text{s}$). Heilurin tavallinen jaksonaika on muutama sekunti tai alle, joten tulos on uskottava.
 
 ## fy5-7-L2-07
-**Annettu:** tasapainoaseman ohitukset hetkinä $0{,}00\,\text{s}$ (ylös), $0{,}37\,\text{s}$ (alas), $0{,}75\,\text{s}$ (ylös), $1{,}12\,\text{s}$ (alas) ja $1{,}49\,\text{s}$ (ylös). Oppilaan tulos on $T = 0{,}37\,\text{s}$.
-**Kysytty:** oppilaan virhe ja oikea taajuus $f$ hertseinä
+**Annettu:** tasapainoaseman ohitukset hetkinä $0{,}00\,\text{s}$ (ylös), $0{,}37\,\text{s}$ (alas), $0{,}75\,\text{s}$ (ylös), $1{,}12\,\text{s}$ (alas) ja $1{,}49\,\text{s}$ (ylös). Opiskelijan tulos on $T = 0{,}37\,\text{s}$.
+**Kysytty:** opiskelijan virhe ja oikea taajuus $f$ hertseinä
 **Periaate:** Jaksonaika on aika, jonka kuluttua kappale on samassa paikassa ja liikkuu samaan suuntaan. Peräkkäisissä ohituksissa suunta vaihtuu (taulukossa ylös ja alas vuorotellen). Niiden väli on siis vain puoli jaksoa. Täysi jakso mitataan samansuuntaisten ohitusten väliltä.
 **Kuvaajan lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$. Ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
 **Kaava:** $$\begin{aligned} t_5 - t_1 &= 2T \\ T &= \dfrac{t_5 - t_1}{2} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina.
 **Sijoitus:** Ylöspäin ohitukset ovat hetkinä $t_1 = 0{,}00\,\text{s}$, $t_3 = 0{,}75\,\text{s}$ ja $t_5 = 1{,}49\,\text{s}$. Niiden välillä on kaksi jaksoa. $T = \dfrac{1{,}49\,\text{s} - 0{,}00\,\text{s}}{2} = 0{,}745\,\text{s}$ ja $f = \dfrac{1}{0{,}745\,\text{s}} = 1{,}342\,\text{Hz}$
-**Vastaus:** $1{,}34\,\text{Hz}$, kolme merkitsevää numeroa kuten taulukon ajoissa. Oppilas käytti jaksonaikana puolta jaksoa, joten hänen taajuutensa oli kaksinkertainen.
-**Järkevyys:** Peräkkäisten ohitusten välit ovat $0{,}37\,\text{s}$, $0{,}38\,\text{s}$, $0{,}37\,\text{s}$ ja $0{,}37\,\text{s}$. Kaikki ovat noin puolet arvosta $0{,}745\,\text{s}$. Oikea jaksonaika on siis kaksi kertaa oppilaan luku, ja oikea taajuus on likimain puolet oppilaan taajuudesta $2{,}7\,\text{Hz}$.
+**Vastaus:** $1{,}34\,\text{Hz}$, kolme merkitsevää numeroa kuten taulukon ajoissa. Opiskelija käytti jaksonaikana puolta jaksoa, joten hänen taajuutensa oli kaksinkertainen.
+**Järkevyys:** Peräkkäisten ohitusten välit ovat $0{,}37\,\text{s}$, $0{,}38\,\text{s}$, $0{,}37\,\text{s}$ ja $0{,}37\,\text{s}$. Kaikki ovat noin puolet arvosta $0{,}745\,\text{s}$. Oikea jaksonaika on siis kaksi kertaa opiskelijan luku, ja oikea taajuus on likimain puolet opiskelijan taajuudesta $2{,}7\,\text{Hz}$.
 
 ## fy5-7-L3-01
 **Annettu:** jaksonaika $T = 1{,}2\,\text{s}$, ajanotto alkaa tasapainoaseman ohituksesta ylöspäin, kysytty korkeus $x = \tfrac{A}{2}$

@@ -20,7 +20,7 @@ missä $Q$ on kappaleen varauksen suuruus ($\text{C}$), $n$ ylimääräisten tai
 ```pysahdy
 Voiko kappaleen varaus olla $0{,}5e$ eli puolet alkeisvarauksesta?
 ---
-Ei voi. Varaus on aina kokonaisluku kertaa alkeisvaraus, $Q = ne$, koska siirtyvät vain kokonaiset elektronit.
+Ei voi. Varaus on aina kokonaisluku kertaa alkeisvaraus, $Q = ne$, koska vain kokonaisia elektroneja voi siirtyä.
 ```
 
 ### Varauksen säilyminen
@@ -69,9 +69,9 @@ Eristeessä elektronit eivät pääse liikkumaan vapaasti paikasta toiseen, mutt
 Kun varausta siirtyy paikasta toiseen, kulkee sähkövirta. Johtimessa virta on poikkileikkauksen läpi aikayksikössä kulkeva varaus, $I = Q : t$ (luku *Virtapiiri, sähkövirta ja jännite*). Sama pätee kipinään ja salamaan. Kun kosketat kuivana talvipäivänä ovenkahvaa, kehostasi purkautuu kipinässä varaus, joka on tyypillisesti alle mikrocoulombin. Purkaus kestää vain noin mikrosekunnin, joten virta on hetken ampeerin luokkaa, vaikka siirtynyt varaus on pieni.
 
 ### Varauksen ympärillä on sähkökenttä
-Varattu kappale vaikuttaa toiseen varattuun kappaleeseen koskematta siihen. Tämä kuvataan sähkökentällä: varaus muuttaa ympäröivää tilaa niin, että toiseen varaukseen kohdistuu siinä sähköinen voima. Kenttää havainnollistetaan kenttäviivoilla. Kenttäviivan suunta on suunta, johon pieneen positiiviseen testivaraukseen kohdistuva voima osoittaa; negatiiviseen varaukseen voima osoittaa kenttäviivaa vastaan.
+Varattu kappale vaikuttaa toiseen varattuun kappaleeseen koskematta siihen. Tätä kuvataan sähkökentän avulla: varaus muuttaa ympäröivää tilaa niin, että toiseen varaukseen kohdistuu siinä sähköinen voima. Kenttää havainnollistetaan kenttäviivoilla. Kenttäviivan suunta on suunta, johon pieneen positiiviseen testivaraukseen kohdistuva voima osoittaa; negatiiviseen varaukseen voima osoittaa kenttäviivaa vastaan.
 
-**Pistevaraus** on varattu kappale, jonka koko on pieni verrattuna tarkasteltaviin etäisyyksiin. Positiivisesta pistevarauksesta kenttäviivat lähtevät säteittäin ulospäin, ja negatiiviseen pistevaraukseen ne tulevat säteittäin sisäänpäin. Lähellä varausta viivat ovat tiheässä ja kenttä on voimakas; kauempana viivat harvenevat ja kenttä heikkenee. Kentän voimakkuutta käsitellään laskemalla luvussa *Homogeeninen sähkökenttä*.
+**Pistevaraus** on varattu kappale, jonka koko on pieni verrattuna tarkasteltaviin etäisyyksiin. Positiivisesta pistevarauksesta kenttäviivat lähtevät säteittäin ulospäin, ja negatiiviseen pistevaraukseen ne tulevat säteittäin sisäänpäin. Lähellä varausta viivat ovat tiheässä ja kenttä on voimakas; kauempana viivat harvenevat ja kenttä heikkenee. Kentän voimakkuuden laskemista käsitellään luvussa *Homogeeninen sähkökenttä*.
 
 <svg data-fig="kentta" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa, kaksi paneelia. Vasemmalla positiivinen pistevaraus, jonka ympärillä on kahdeksan säteittäistä kenttäviivaa, nuolet varauksesta poispäin. Oikealla negatiivinen pistevaraus, jonka kenttäviivojen nuolet osoittavat varausta kohti. Kummankin oikealla puolella on pieni positiivinen testivaraus, ja punainen voimanuoli osoittaa kenttäviivan suuntaan: positiivisesta varauksesta poispäin ja negatiivista varausta kohti. Kenttäviivat ovat vihreitä, voimanuoli punainen. Viivat ovat lähellä varausta tiheässä ja harvenevat kauempana." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-kentta.webp" x="-1.3" y="-1.3" width="603" height="353" preserveAspectRatio="none"/>
@@ -82,7 +82,7 @@ Varattu kappale vaikuttaa toiseen varattuun kappaleeseen koskematta siihen. Täm
   <foreignObject x="12" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kenttäviiva}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/balloons-repel.webp" alt="Kaksi keltaista ilmapalloa roikkuu ohuista langoista vihreän liitutaulun edessä; pallot ovat erillään, ja langat ovat vinossa."><figcaption>Kaksi samalla tavalla varattua ilmapalloa työntää toisiaan poispäin, joten langat kääntyvät vinoon. Jokaiseen palloon vaikuttavat painovoima, langan jännitysvoima ja toisen pallon sähköinen voima.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/balloons-repel.webp" alt="Kaksi keltaista ilmapalloa roikkuu ohuista langoista vihreän liitutaulun edessä; pallot ovat erillään, ja langat ovat vinossa."><figcaption>Kaksi samalla tavalla varattua ilmapalloa työntää toisiaan poispäin, joten langat kääntyvät vinoon. Kumpaankin palloon vaikuttavat painovoima, langan jännitysvoima ja toisen pallon sähköinen voima.</figcaption></figure>
 
 ## Kaava: Coulombin laki
 Kahden pistevarauksen välisen sähköisen voiman suuruus on suoraan verrannollinen varausten tuloon ja kääntäen verrannollinen niiden välisen etäisyyden neliöön. Tämä on **Coulombin laki**:
@@ -98,7 +98,7 @@ Voima on $F = k\,\lvert q_1 q_2 \rvert : r^2$. Siis $F = 9{,}0 \cdot 10^{9} \cdo
 ```
 
 ### Voima ja vastavoima
-Coulombin laki antaa voiman suuruuden. Voiman suunta päätellään varausten merkeistä: voimat ovat varausten välisellä suoralla, ja samanmerkkiset varaukset hylkivät, erimerkkiset vetävät toisiaan puoleensa. Varaus $q_1$ vaikuttaa varaukseen $q_2$ voimalla $\overline{F}_{12}$ ja varaus $q_2$ varaukseen $q_1$ voimalla $\overline{F}_{21}$. Ne ovat voima ja vastavoima, $\overline{F}_{12} = -\overline{F}_{21}$ (luku *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*), joten ne ovat yhtä suuret ja vastakkaissuuntaiset myös silloin, kun varaukset ovat eri suuret. Lain kaavassa varaukset ovat symmetrisesti, joten sama $F$ vaikuttaa kumpaankin varaukseen.
+Coulombin laki antaa voiman suuruuden. Voiman suunta päätellään varausten merkeistä: voimat ovat varausten välisellä suoralla, ja samanmerkkiset varaukset hylkivät, erimerkkiset vetävät toisiaan puoleensa. Varaus $q_1$ vaikuttaa varaukseen $q_2$ voimalla $\overline{F}_{12}$ ja varaus $q_2$ varaukseen $q_1$ voimalla $\overline{F}_{21}$. Ne ovat voima ja vastavoima, $\overline{F}_{12} = -\overline{F}_{21}$ (luku *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*), joten ne ovat yhtä suuret ja vastakkaissuuntaiset myös silloin, kun varaukset ovat eri suuret. Lain kaavassa varaukset ovat samassa asemassa, joten sama $F$ vaikuttaa kumpaankin varaukseen.
 
 <svg data-fig="coulomb" viewBox="0 0 600 364" role="img" aria-label="Kaavakuva, ei mittakaavassa. Ylhäällä samanmerkkiset varaukset q1 ja q2, molemmat positiivisia: varaukseen q1 vaikuttava voima F21 osoittaa vasemmalle poispäin q2:sta ja varaukseen q2 vaikuttava voima F12 oikealle poispäin q1:stä, joten varaukset hylkivät toisiaan. Alhaalla erimerkkiset varaukset, q1 positiivinen ja q2 negatiivinen: voimat osoittavat toisiaan kohti, joten varaukset vetävät toisiaan puoleensa. Kaikki neljä voimanuolta ovat yhtä pitkiä. Alimpana varausten keskipisteiden välinen etäisyys r." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-coulomb.webp" x="0" y="0" width="600" height="373.8" preserveAspectRatio="none"/>
@@ -165,7 +165,7 @@ Voima riippuu etäisyydestä voimakkaasti. Kun etäisyys kaksinkertaistuu, nimit
 </svg>
 
 ### Usean varauksen voimat
-Kun varaukseen vaikuttaa useampi muu varaus, jokaisen varauksen voima lasketaan Coulombin lailla erikseen, kuin muita ei olisi. Varaukseen vaikuttava kokonaisvoima on näiden voimien vektorisumma:
+Kun varaukseen vaikuttaa useampi muu varaus, jokaisen varauksen voima lasketaan Coulombin lailla erikseen, ikään kuin muita ei olisi. Varaukseen vaikuttava kokonaisvoima on näiden voimien vektorisumma:
 ```latex
 \overline{F} = \overline{F}_1 + \overline{F}_2
 ```
@@ -229,9 +229,9 @@ Kuvassa keskimmäiseen varaukseen vaikuttavat voimat ovat ylemmässä tilanteess
 </svg>
 
 ```pysahdy
-Kolme varausta on samalla suoralla. Keskimmäiseen varaukseen vaikuttavat kaksi yhtä suurta samanmerkkistä varausta, kumpikin yhtä kaukana. Mikä on kokonaisvoima?
+Kolme varausta on samalla suoralla. Keskimmäiseen varaukseen vaikuttaa kaksi yhtä suurta samanmerkkistä varausta, kumpikin yhtä kaukana. Mikä on kokonaisvoima?
 ---
-Nolla. Kumpikin varaus vaikuttaa keskimmäiseen vastakkaiselta puolelta, ja molemmat joko hylkivät tai vetävät sitä. Voimat ovat yhtä suuret ja vastakkaissuuntaiset, joten ne kumoavat toisensa ja $\overline{F} = \overline{0}$.
+Nolla. Varaukset vaikuttavat keskimmäiseen sen vastakkaisilta puolilta, ja molemmat joko hylkivät tai vetävät sitä. Voimat ovat yhtä suuret ja vastakkaissuuntaiset, joten ne kumoavat toisensa ja $\overline{F} = \overline{0}$.
 ```
 
 ## Esimerkki
@@ -279,7 +279,7 @@ F = k\,\frac{\lvert q_1 q_2 \rvert}{r^2}
 **Järkevyys.** Pyöristetyillä luvuilla $10^{10} \cdot 10^{-16} : 0{,}004 \approx 2{,}5 \cdot 10^{-4}$, joten suuruusluokka on oikea. Voima on yhtä suuri kuin noin $24\,\text{mg}$:n massan paino, siis pieni, mutta se riittää liikuttamaan kevyitä kappaleita. Puolet lyhyemmällä etäisyydellä voima olisi nelinkertainen, $0{,}96\,\text{mN}$.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että suurempi varaus vaikuttaa pienempään suuremmalla voimalla kuin pienempi suurempaan. Varausten väliset voimat ovat kuitenkin voima ja vastavoima: ne ovat aina yhtä suuret ja vastakkaissuuntaiset. Coulombin laissa on varausten tulo, joten kummankin varauksen kaksinkertaistaminen nelinkertaistaa saman voiman, joka vaikuttaa molempiin.
+Moni ajattelee, että suurempi varaus vaikuttaa pienempään suuremmalla voimalla kuin pienempi suurempaan. Varausten väliset voimat ovat kuitenkin voima ja vastavoima: ne ovat aina yhtä suuret ja vastakkaissuuntaiset. Coulombin laissa on varausten tulo, joten kummankin varauksen kaksinkertaistaminen nelinkertaistaa voiman, joka kohdistuu yhtä suurena molempiin varauksiin.
 
 Toinen virhe on ajatella, että neutraaliin kappaleeseen ei vaikuta sähköinen voima. Varattu kappale vetää neutraalia kappaletta puoleensa, koska influenssi tai polarisoituminen tuo vastakkaismerkkisen varauksen lähemmäs kuin samanmerkkisen. Kolmas virhe on luulla, että hankaus synnyttää varausta. Hankaus vain siirtää elektroneja kappaleesta toiseen, ja kokonaisvaraus säilyy.
 
@@ -289,4 +289,4 @@ Toinen virhe on ajatella, että neutraaliin kappaleeseen ei vaikuta sähköinen 
 - Influenssissa varattu kappale siirtää johteen varauksia ja eristeessä polarisoi molekyylit, joten varattu kappale vetää neutraalia kappaletta puoleensa.
 - Sähkövirta on varauksen siirtymistä, $I = Q : t$.
 - Pistevarauksen kenttäviivat ovat säteittäisiä: positiivisesta ulospäin ja negatiiviseen sisäänpäin, ja kenttä heikkenee etäisyyden kasvaessa.
-- Coulombin laki $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$: kaksinkertainen etäisyys antaa neljäsosan voimasta. Voima ja vastavoima ovat yhtä suuret, ja usean varauksen voimat lasketaan yhteen vektoreina.
+- Coulombin laki $F = k\,\tfrac{\lvert q_1 q_2 \rvert}{r^2}$: kaksinkertaisella etäisyydellä voima on neljäsosa. Voima ja vastavoima ovat yhtä suuret, ja usean varauksen voimat lasketaan yhteen vektoreina.

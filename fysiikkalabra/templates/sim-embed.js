@@ -540,7 +540,6 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     }
   }
   Embedded.__fysiikkalabra = true;
-  window.addEventListener('DOMContentLoaded', () => expandable(document.getElementById('sim')));
   const expandable = (box) => {
     if (!box || box.querySelector(':scope > .sim-expand')) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'sim-expand';
@@ -616,6 +615,9 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     });
     if (new URLSearchParams(location.search).has('demo')) { toggle(true); setDemo(true); }
   };
+  // a lesson page loads this file after the page (templates/sim-load.js), when DOMContentLoaded is already past
+  const addExpand = () => expandable(document.getElementById('sim'));
+  if (document.readyState === 'loading') window.addEventListener('DOMContentLoaded', addExpand); else addExpand();
   window.p5 = Embedded;
 })();
 

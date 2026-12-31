@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Illalla puhelimen akussa on jäljellä $10\\,\\%$. Kun puhelin kytketään laturiin, varaustaso nousee puolessa tunnissa noin puoleen. Viimeiset kymmenen prosenttia vievät kuitenkin lähes yhtä kauan kuin koko alkuosa, ja puhelin tuntuu latauksen aikana lämpimältä. Laturi on koko ajan sama.",
+      "text": "Illalla puhelimen akussa on jäljellä $10\\,\\%$. Kun puhelin kytketään laturiin, varaustaso nousee puolessa tunnissa noin puoleen. Viimeisten kymmenen prosentin lataaminen kestää kuitenkin lähes yhtä kauan kuin koko alkuosan, ja puhelin tuntuu latauksen aikana lämpimältä. Laturi on koko ajan sama.",
       "question": "Mikä latauksen aikana muuttuu niin, että lataus hidastuu loppua kohti, vaikka laturi pysyy samana?"
     },
     {
@@ -115,7 +115,7 @@
       "text": "Siirrä latauksen kestoa ja muuta laturin jännitettä, resistanssia ja alkutilaa. Seuraa virtaa, jännitteitä, varaustasoa ja energiaa.",
       "howto": "*Latauksen kesto* $t$ näyttää tilanteen, kun laturi on ollut kytkettynä $t$ tuntia. Kuvaaja näyttää koko latauksen virran haaleana ja kuluneen osan vahvana, ja nykyhetki on rengastettu. *Laturin jännite* $U_\\text{lat}$ ja *laturin ja johtojen resistanssi* $R$ asetetaan liukusäätimillä. *Varaustaso alussa* kertoo, kuinka suuri osa kapasiteetista on käytettävissä latauksen alkaessa. Violetit nuolet näyttävät virran suunnan sovitusti plusnavalta miinusnavalle, vihreä täyttö kennon varaustason ja oranssi hehku sen, kuinka paljon sähköenergiaa muuttuu kennon sisäisessä resistanssissa sisäenergiaksi. Negatiivinen virta tarkoittaa, että kenno purkautuu laturiin.",
       "model": "Akkukennon kapasiteetti on $2{,}0\\,\\text{Ah}$ ja sisäinen resistanssi $R_\\text{s} = 0{,}10\\,\\Omega$. Kennon lähdejännite kasvaa tasaisesti varaustason mukana, $3{,}40\\,\\text{V}$:sta tyhjänä $4{,}20\\,\\text{V}$:iin täytenä; todellisen litiumioniakun lähdejännite muuttuu epätasaisemmin. Laturin jännite pysyy vakiona, ja kun kenno on täynnä, laturi katkaisee virran. Laturissa ei ole diodia, joten liian pieni laturin jännite purkaa kennoa, kunnes kennon lähdejännite on laskenut laturin jännitteeseen; vasta alle $3{,}40\\,\\text{V}$:n laturi tyhjentää sen. Todellinen puhelimen laturi lataa ensin vakiovirralla ja vasta loppuvaiheessa vakiojännitteellä. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
-      "calc": "Jännitelain mukaan $U_\\text{lat} - RI - R_\\text{s} I - E = 0$, joten\n\n$$I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}$$\n\nKun kennon läpi kulkee varaus, sen lähdejännite kasvaa $0{,}40\\,\\text{V}$ ampeerituntia kohti, ja virta pienenee sitä mukaa kuin kenno latautuu. Malli laskee virran ja lähdejännitteen yhdessä latauksen alusta hetkeen $t$. Napajännite on $U = E + R_\\text{s} I$. Laturi antaa energian $W_\\text{lat} = U_\\text{lat}\\,\\Delta Q$, kun kennon läpi on kulkenut varaus $\\Delta Q$. Kennoon varastoituu kemiallisena energiana lähdejännitteen osuus, ja erotus muuttuu resistanssien $R$ ja $R_\\text{s}$ sisäenergiaksi. Hyötysuhde on $\\eta = W_\\text{akku} : W_\\text{lat}$."
+      "calc": "Jännitelain mukaan $U_\\text{lat} - RI - R_\\text{s} I - E = 0$, joten\n\n$$I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}$$\n\nKun kennon läpi kulkee varaus, sen lähdejännite kasvaa $0{,}40\\,\\text{V}$ ampeerituntia kohti, ja virta pienenee sitä mukaa kuin kenno latautuu. Malli laskee virran ja lähdejännitteen yhdessä latauksen alusta hetkeen $t$. Napajännite on $U = E + R_\\text{s} I$. Laturi antaa energian $W_\\text{lat} = U_\\text{lat}\\,\\Delta Q$, kun kennon läpi on kulkenut varaus $\\Delta Q$. Kennoon varastoituu kemiallisena energiana lähdejännitettä vastaava osa tästä energiasta, ja erotus muuttuu resistanssien $R$ ja $R_\\text{s}$ sisäenergiaksi. Hyötysuhde on $\\eta = W_\\text{akku} : W_\\text{lat}$."
     },
     {
       "id": "koe-1",
@@ -259,8 +259,8 @@
       "type": "explain",
       "optional": true,
       "title": "Selittääkö malli puhelimen latauksen?",
-      "prompt": "Luvun alun puhelimessa varaustaso nousi $10\\,\\%$:sta noin $50\\,\\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Etsi simulaatiolla, kuinka kauan lataus $10\\,\\%$:sta noin $50\\,\\%$:iin kestää ja kuinka kauan $90\\,\\%$:sta täyteen. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
-      "model": "a) Kun varaustaso alussa on $10\\,\\%$, se on $0{,}5\\,\\text{h}$:n kuluttua $52\\,\\%$. Kun alku on $90\\,\\%$, varaustaso on $0{,}2\\,\\text{h}$:n kuluttua $97\\,\\%$, ja $0{,}3\\,\\text{h}$:n kohdalla kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei: viimeiset kymmenen prosenttia kestävät noin $0{,}3\\,\\text{h}$ eli selvästi vähemmän kuin $0{,}5\\,\\text{h}$.\n\nb) Esimerkiksi jännitteellä $4{,}3\\,\\text{V}$ lataus $10\\,\\%$:sta $50\\,\\%$:iin kestää hieman yli $0{,}6\\,\\text{h}$ ($0{,}6\\,\\text{h}$:n kohdalla $49\\,\\%$), ja viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\\,\\text{h}$. Virta on $I = (U_\\text{lat} - E) : (R + R_\\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\\,\\text{V}$:a, joten erotus $U_\\text{lat} - E$ on pieni: $4{,}5\\,\\text{V}$:n laturilla se on täydessä kennossa $0{,}3\\,\\text{V}$ ja $4{,}3\\,\\text{V}$:n laturilla vain $0{,}1\\,\\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\\,\\text{V}$ tai $0{,}82\\,\\text{V}$, joten sama $0{,}2\\,\\text{V}$:n muutos vaikuttaa vähän.\n\nc) Esimerkiksi: malli pitää laturin jännitteen vakiona koko ajan, mutta oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Mallin kennon lähdejännite kasvaa myös tasaisesti, oikean ei. Tarkistusta varten kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja, joten vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta.",
+      "prompt": "Luvun alussa puhelimen varaustaso nousi $10\\,\\%$:sta noin $50\\,\\%$:iin puolessa tunnissa, mutta viimeiset kymmenen prosenttia kestivät lähes yhtä kauan.\n\na) Aseta laturin jännitteeksi $4{,}5\\,\\text{V}$ ja resistanssiksi $0{,}4\\,\\Omega$. Aseta varaustasoksi alussa ensin $10\\,\\%$ ja kirjaa, millä latauksen kestolla varaustaso on noin $50\\,\\%$. Aseta sitten varaustasoksi alussa $90\\,\\%$ ja kirjaa, millä kestolla kenno on täynnä. Kumpi alun väitteistä toteutuu mallissa?\n\nb) Muuta vain laturin jännitettä niin, että viimeiset kymmenen prosenttia kestävät vähintään yhtä kauan kuin lataus $10\\,\\%$:sta $50\\,\\%$:iin. Selitä jännitelain avulla, miksi muutos vaikuttaa enemmän latauksen loppuun kuin alkuun.\n\nc) Nimeä yksi asia, jossa malli eroaa oikeasta puhelimen laturista. Mitä mittaisit oikeasta puhelimesta, jotta voisit tarkistaa mallin?",
+      "model": "a) Kun varaustaso alussa on $10\\,\\%$, se on $0{,}5\\,\\text{h}$:n kuluttua $52\\,\\%$. Kun varaustaso alussa on $90\\,\\%$, se on $0{,}2\\,\\text{h}$:n kuluttua $97\\,\\%$, ja $0{,}3\\,\\text{h}$:n kohdalla kenno on täynnä. Ensimmäinen väite toteutuu, toinen ei: viimeiset kymmenen prosenttia kestävät noin $0{,}3\\,\\text{h}$ eli selvästi vähemmän kuin $0{,}5\\,\\text{h}$.\n\nb) Esimerkiksi jännitteellä $4{,}3\\,\\text{V}$ lataus $10\\,\\%$:sta $50\\,\\%$:iin kestää hieman yli $0{,}6\\,\\text{h}$ ($0{,}6\\,\\text{h}$:n kohdalla $49\\,\\%$), ja viimeiset kymmenen prosenttia kestävät $0{,}7$–$0{,}8\\,\\text{h}$. Virta on $I = (U_\\text{lat} - E) : (R + R_\\text{s})$. Lopussa lähdejännite on lähellä $4{,}2\\,\\text{V}$:a, joten erotus $U_\\text{lat} - E$ on pieni: $4{,}5\\,\\text{V}$:n laturilla se on täydessä kennossa $0{,}3\\,\\text{V}$ ja $4{,}3\\,\\text{V}$:n laturilla vain $0{,}1\\,\\text{V}$. Virta pienenee siis lopussa kolmasosaan. Alussa erotus on suuri, $1{,}02\\,\\text{V}$ tai $0{,}82\\,\\text{V}$, joten sama $0{,}2\\,\\text{V}$:n muutos vaikuttaa vähän.\n\nc) Esimerkiksi: malli pitää laturin jännitteen vakiona koko ajan, mutta oikea laturi lataa ensin vakiovirralla ja vasta lopussa vakiojännitteellä. Mallin kennon lähdejännite kasvaa myös tasaisesti, oikean ei. Tarkistusta varten kirjaisin puhelimen varaustason esimerkiksi viiden minuutin välein ja piirtäisin sen ajan funktiona. Simulaation luvut ovat mallin arvoja, joten vasta mittaus kertoo, kuinka hyvin malli kuvaa puhelinta.",
       "criteria": [
         "Luin molemmat latausajat simulaatiosta ja vertasin niitä alun väitteisiin.",
         "Löysin jännitteen, jolla loppu kestää vähintään yhtä kauan.",
@@ -280,11 +280,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten latausvirta ja kennon lähdejännite muuttuivat latauksen aikana, ja miksi virta pieneni? Millä ehdolla kenno latautuu, ja mitä tapahtui, kun ehto ei täyttynyt? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Latauksen aikana kennon lähdejännite kasvoi $3{,}40\\,\\text{V}$:sta noin $4{,}17\\,\\text{V}$:iin puolessatoista tunnissa, ja samalla virta pieneni $2{,}2\\,\\text{A}$:sta noin $0{,}66\\,\\text{A}$:iin. Laturin jännite pysyi $4{,}5\\,\\text{V}$:ssa, joten laturin jännitteen ja lähdejännitteen erotus pieneni, ja virta pieneni sen mukana. Siksi lataus hidastuu loppua kohti. Kokeessa 2 kenno latautui vain, kun laturin jännite oli suurempi kuin kennon lähdejännite $4{,}04\\,\\text{V}$. Kun laturin jännite oli pienempi, virta muuttui negatiiviseksi, esimerkiksi $-0{,}88\\,\\text{A}$ jännitteellä $3{,}6\\,\\text{V}$, ja kenno purkautui laturiin. Arvot ovat yksinkertaistetun mallin laskemia: mallin kennon lähdejännite kasvaa tasaisesti varaustason mukana. Todellisen litiumioniakun latausta ohjaa lisäksi elektroniikka, joka pitää ensin virran ja lopuksi jännitteen likimain vakiona.",
       "criteria": [
-        "Vastaus kertoo taulukon luvuilla, että virta pieneni ja lähdejännite kasvoi latauksen aikana.",
-        "Vastaus selittää virran pienenemisen laturin jännitteen ja lähdejännitteen erotuksen pienenemisellä.",
-        "Vastaus kertoo, että kenno latautuu vain, kun laturin jännite on suurempi kuin kennon lähdejännite.",
-        "Vastaus kertoo, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin taulukon luvuilla, että virta pieneni ja lähdejännite kasvoi latauksen aikana.",
+        "Selitin virran pienenemisen laturin jännitteen ja lähdejännitteen erotuksen pienenemisellä.",
+        "Kerroin, että kenno latautuu vain, kun laturin jännite on suurempi kuin kennon lähdejännite.",
+        "Kerroin, että liian pienellä laturin jännitteellä virta kääntyy ja kenno purkautuu.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -302,7 +302,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja latauspiirin jännitelakiin. Palaa sitten alun kysymykseen: miksi puhelimen viimeiset prosentit latautuvat hitaasti, ja miksi puhelin lämpenee latauksen aikana?",
+      "prompt": "Vertaa ennusteitasi kokeissa saamiisi mallin arvoihin ja latauspiirin jännitelakiin. Palaa sitten alun kysymykseen: miksi puhelimen viimeiset prosentit latautuvat hitaasti, ja miksi puhelin lämpenee latauksen aikana?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -343,7 +343,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Varavirtalähteen kapasiteetiksi on merkitty $10\\,000\\,\\text{mAh}$, ja sen kennojen nimellisjännite on $3{,}7\\,\\text{V}$. Puhelimen akun kapasiteetti on $4000\\,\\text{mAh}$ ja nimellisjännite $3{,}85\\,\\text{V}$. Siirrossa $30\\,\\%$ energiasta muuttuu jännitteenmuuntimen, johtojen ja akkujen sisäenergiaksi. Kuinka monen puhelimen akun täyden latauksen verran energiaa varavirtalähteestä saadaan, kun häviöt otetaan huomioon? Vastaa latauskertoina.",
+      "prompt": "Varavirtalähteen kapasiteetiksi on merkitty $10\\,000\\,\\text{mAh}$, ja sen kennojen nimellisjännite on $3{,}7\\,\\text{V}$. Puhelimen akun kapasiteetti on $4000\\,\\text{mAh}$ ja nimellisjännite $3{,}85\\,\\text{V}$. Siirrossa $30\\,\\%$ energiasta muuttuu jännitteenmuuntimen, johtojen ja akkujen sisäenergiaksi. Kuinka monta kertaa puhelimen akun voi ladata tyhjästä täyteen varavirtalähteen energialla, kun häviöt otetaan huomioon? Vastaa yhden desimaalin tarkkuudella.",
       "answer": 1.68,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -363,6 +363,10 @@
         },
         {
           "value": 1.75,
+          "feedback": "Otit häviöt huomioon, mutta vertasit milliampeeritunteja. Akkujen jännitteet ovat erisuuret, joten vertaa energioita $W = UQ$."
+        },
+        {
+          "value": 1.8,
           "feedback": "Otit häviöt huomioon, mutta vertasit milliampeeritunteja. Akkujen jännitteet ovat erisuuret, joten vertaa energioita $W = UQ$."
         }
       ],
@@ -433,11 +437,11 @@
       "title": "3. Selitä latauksen häviöt",
       "optional": true,
       "prompt": "Selitä energian avulla, miksi akkuun varastoituu vähemmän energiaa kuin laturi antaa. Miksi pikalataus suurella virralla lämmittää akkua enemmän kuin hidas lataus?",
-      "model": "Laturi antaa jokaista akun läpi kulkevaa varausyksikköä kohti energiaa laturin jännitteen verran, mutta akkuun varastoituu kemiallisena energiana vain lähdejännitteen osuus. Erotus muuttuu laturin, johtojen ja akun sisäisen resistanssin sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Siksi latauksen hyötysuhde on alle $100\\,\\%$. Pikalatauksessa laturin jännitteen ja lähdejännitteen erotus on suurempi, jotta virta olisi suuri. Silloin jokaista varausyksikköä kohti sisäenergiaksi muuttuu enemmän energiaa, ja akun sisäisessä resistanssissa teho $R_\\text{s} I^2$ kasvaa virran neliön mukana, joten akku lämpenee enemmän.",
+      "model": "Laturi antaa jokaista akun läpi kulkevaa varausyksikköä kohti energiaa laturin jännitteen verran, mutta akkuun varastoituu kemiallisena energiana vain lähdejännitettä vastaava osa tästä energiasta. Erotus muuttuu laturin, johtojen ja akun sisäisen resistanssin sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Siksi latauksen hyötysuhde on alle $100\\,\\%$. Pikalatauksessa laturin jännitteen ja lähdejännitteen erotus on suurempi, jotta virta olisi suuri. Silloin jokaista varausyksikköä kohti sisäenergiaksi muuttuu enemmän energiaa, ja akun sisäisessä resistanssissa teho $R_\\text{s} I^2$ kasvaa virran neliön mukana, joten akku lämpenee enemmän.",
       "criteria": [
-        "Vastaus kertoo, että laturi antaa energiaa laturin jännitteen mukaan ja akkuun varastoituu vain lähdejännitteen osuus.",
-        "Vastaus kertoo, että erotus muuttuu resistanssien sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
-        "Vastaus perustelee pikalatauksen lämpenemisen suuremmalla virralla ja sisäisen resistanssin teholla $R_\\text{s} I^2$ tai suuremmalla jännite-erolla."
+        "Kerroin, että laturi antaa energiaa laturin jännitteen mukaan ja akkuun varastoituu vain lähdejännitettä vastaava osa energiasta.",
+        "Kerroin, että erotus muuttuu resistanssien sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
+        "Perustelin pikalatauksen lämpenemisen suuremmalla virralla ja sisäisen resistanssin teholla $R_\\text{s} I^2$ tai suuremmalla jännite-erolla."
       ]
     },
     {

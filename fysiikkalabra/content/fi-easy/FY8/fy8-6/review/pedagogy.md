@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f87827ceae7fe5d5
+CONTENT-HASH: 8a99e1191896128d
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- batch delta review: the soft-threshold wording agrees across prediction feedback, explain model, Kynnysjännite paragraph and summary; feedback lead-ins and spelling fine; simulation and U-I figure captures legible, colours labelled.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

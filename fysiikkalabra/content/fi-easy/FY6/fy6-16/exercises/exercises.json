@@ -92,7 +92,7 @@
       "id": "fy6-16-L1-08",
       "level": 1,
       "core": true,
-      "text": "Latauskaapelin johtimien yhteenlaskettu resistanssi on $0{,}25\\,\\Omega$. Latausvirta on $16\\,\\text{A}$. Kuinka suuri teho muuttuu kaapelissa sisäenergiaksi eli lämmittää kaapelia? Vastaa watteina.",
+      "text": "Latauskaapelin johtimien yhteenlaskettu resistanssi on $0{,}25\\,\\Omega$. Latausvirta on $16\\,\\text{A}$. Kuinka suurella teholla sähköenergiaa muuttuu kaapelin sisäenergiaksi? Vastaa watteina.",
       "answer": 64.0,
       "unit": "W",
       "tolerance": 0.02,

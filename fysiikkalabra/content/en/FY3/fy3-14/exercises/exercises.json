@@ -29,7 +29,7 @@
     {
       "id": "fy3-14-L1-04",
       "level": 1,
-      "text": "Ice at $0\\,{}^\\circ\\text{C}$ is melted with a heater that transfers $60\\,\\text{kJ}$ of heat to the ice. How many grams of ice have time to melt, when all the heat is used for melting? Give the answer in grams. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
+      "text": "Ice at $0\\,{}^\\circ\\text{C}$ is melted with a heater that transfers $60\\,\\text{kJ}$ of heat to the ice. How many grams of ice melt when all the heat is used for melting? Give the answer in grams. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 180,
       "unit": "g",
       "tolerance": 0.02

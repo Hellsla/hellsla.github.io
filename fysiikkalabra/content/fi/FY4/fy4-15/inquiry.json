@@ -25,19 +25,19 @@
       "type": "choice",
       "title": "Kertaa: liike-energia",
       "optional": true,
-      "prompt": "Tuulen nopeus kasvaa $5\\,\\text{m/s}$:sta $10\\,\\text{m/s}$:iin. Kuinka monta kertaa suurempi on yhden ilmakuution liike-energia kovemmalla tuulella?",
+      "prompt": "Tuulen nopeus kasvaa $5\\,\\text{m/s}$:sta $10\\,\\text{m/s}$:iin. Kuinka moninkertaiseksi yhden ilmakuutiometrin liike-energia kasvaa?",
       "choices": [
         {
-          "text": "Neljä kertaa suurempi, koska liike-energia riippuu nopeuden neliöstä.",
+          "text": "Nelinkertaiseksi, koska liike-energia riippuu nopeuden neliöstä.",
           "correct": true,
           "feedback": "Oikein. Luvussa *Liike-energia, potentiaalienergia ja mekaaninen energia* opit, että $E_\\text{k} = \\tfrac{1}{2}mv^2$. Kun $v$ kaksinkertaistuu, $v^2$ nelinkertaistuu. Tässä luvussa sama neliö selittää osan tuulivoimalan tehosta."
         },
         {
-          "text": "Kaksi kertaa suurempi, koska nopeus kaksinkertaistuu.",
-          "feedback": "Liike-energia ei ole verrannollinen nopeuteen vaan sen neliöön: $E_\\text{k} = \\tfrac{1}{2}mv^2$. Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa suuremman liike-energian."
+          "text": "Kaksinkertaiseksi, koska nopeus kaksinkertaistuu.",
+          "feedback": "Liike-energia ei ole verrannollinen nopeuteen vaan sen neliöön: $E_\\text{k} = \\tfrac{1}{2}mv^2$. Kaksinkertainen nopeus antaa $2^2 = 4$ kertaa niin suuren liike-energian."
         },
         {
-          "text": "Kahdeksan kertaa suurempi, koska nopeus on kaavassa kolmannessa potenssissa.",
+          "text": "Kahdeksankertaiseksi, koska nopeus on kaavassa kolmannessa potenssissa.",
           "feedback": "Liike-energian kaavassa nopeus on toisessa potenssissa, $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten kerroin on $2^2 = 4$. Kysymys koskee yhtä ilmakuutiota, jonka massa on sama kummallakin tuulella."
         }
       ]
@@ -51,20 +51,20 @@
       "reveal": {
         "after": "theory"
       },
-      "prompt": "Tuulivoimalan tehoa mitataan kahdella tuulen nopeudella, $5\\,\\text{m/s}$ ja $10\\,\\text{m/s}$. Kumpikin on pienempi kuin nopeus, jolla voimala saavuttaa suurimman tehonsa. Kuinka monta kertaa suurempi on sähköteho voimakkaammalla tuulella?",
+      "prompt": "Tuulivoimalan tehoa mitataan kahdella tuulen nopeudella, $5\\,\\text{m/s}$ ja $10\\,\\text{m/s}$. Kumpikin on pienempi kuin nopeus, jolla voimala saavuttaa suurimman tehonsa. Kuinka moninkertainen sähköteho on voimakkaammalla tuulella heikompaan verrattuna?",
       "choices": [
         {
-          "text": "Noin kaksi kertaa, koska tuulen nopeus kaksinkertaistuu.",
-          "feedback": "Tehokäyrässä teho kasvaa $144\\,\\text{kW}$:sta $1285\\,\\text{kW}$:iin, lähes yhdeksänkertaiseksi. Kaksinkertainen tuuli tuo roottorin läpi sekunnissa kaksi kertaa enemmän ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia."
+          "text": "Noin kaksinkertainen, koska tuulen nopeus kaksinkertaistuu.",
+          "feedback": "Tehokäyrässä teho kasvaa $144\\,\\text{kW}$:sta $1285\\,\\text{kW}$:iin, lähes yhdeksänkertaiseksi. Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja lisäksi jokaisella ilmakilogrammalla on nelinkertainen liike-energia."
         },
         {
-          "text": "Noin neljä kertaa, koska liike-energia riippuu nopeuden neliöstä.",
-          "feedback": "Neliö selittää vain osan. Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa myös kaksi kertaa enemmän ilmaa, joten teho kasvaa $2 \\cdot 4 = 8$ -kertaiseksi. Tehokäyrässä kerroin on $1285 : 144 \\approx 8{,}9$."
+          "text": "Noin nelinkertainen, koska liike-energia riippuu nopeuden neliöstä.",
+          "feedback": "Neliö selittää vain osan. Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa myös kaksi kertaa niin paljon ilmaa, joten teho kasvaa $2 \\cdot 4 = 8$ -kertaiseksi. Tehokäyrässä kerroin on $1285 : 144 \\approx 8{,}9$."
         },
         {
-          "text": "Noin kahdeksan kertaa, koska sekä ilman määrä että sen liike-energia kasvavat.",
+          "text": "Noin kahdeksankertainen, koska sekä ilman määrä että sen liike-energia kasvavat.",
           "correct": true,
-          "feedback": "Oikein. Sekunnissa roottorin läpi virtaa kaksi kertaa enemmän ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \\cdot 4 = 8$. Tehokäyrässä kerroin on $1285 : 144 \\approx 8{,}9$, koska hyötysuhde on suuremmalla tuulella vähän parempi."
+          "feedback": "Oikein. Sekunnissa roottorin läpi virtaa kaksi kertaa niin paljon ilmaa, ja jokaisella kilogrammalla on nelinkertainen liike-energia: $2 \\cdot 4 = 8$. Tehokäyrässä kerroin on $1285 : 144 \\approx 8{,}9$, koska hyötysuhde on suuremmalla tuulella vähän parempi."
         },
         {
           "text": "Lähes yhtä suuri, koska generaattori pyörii aina samalla tahdilla.",
@@ -82,24 +82,24 @@
       "reveal": {
         "after": "theory"
       },
-      "prompt": "Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa suurempi. Mikä selitys on mielestäsi oikea?",
+      "prompt": "Sama Vuoksen vesi virtaa sekä Tainionkosken että Imatran voimalaitoksen läpi, mutta Imatran teho on noin kolme kertaa niin suuri kuin Tainionkosken. Mikä selitys on mielestäsi oikea?",
       "choices": [
         {
           "text": "Imatralla vesi putoaa korkeammalta, joten jokainen kuutiometri antaa enemmän energiaa.",
           "correct": true,
-          "feedback": "Oikein. Imatran putouskorkeus on $24\\,\\text{m}$ ja Tainionkosken $7{,}8\\,\\text{m}$, noin kolme kertaa pienempi. Veden potentiaalienergia $mgh$ on verrannollinen putouskorkeuteen, joten samalla virtaamalla teho on kolminkertainen."
+          "feedback": "Oikein. Imatran putouskorkeus on $24\\,\\text{m}$ ja Tainionkosken $7{,}8\\,\\text{m}$ eli noin kolmasosa siitä. Veden potentiaalienergia $mgh$ on verrannollinen putouskorkeuteen, joten samalla virtaamalla teho on kolminkertainen."
         },
         {
           "text": "Imatralla vettä virtaa sekunnissa enemmän, koska koski on jyrkempi ja vesi nopeampaa.",
           "feedback": "Sama vesi virtaa molempien voimalaitosten läpi, joten sekunnissa virtaava vesimäärä eli virtaama on lähes sama. Ero syntyy putouskorkeudesta: Imatralla $24\\,\\text{m}$, Tainionkoskella $7{,}8\\,\\text{m}$."
         },
         {
-          "text": "Imatran turbiinien hyötysuhde on noin kolme kertaa parempi kuin Tainionkosken.",
-          "feedback": "Hyötysuhde on enintään $100\\,\\%$, ja suurilla vesivoimaloilla se on noin $90\\,\\%$. Kolminkertainen hyötysuhde on mahdoton. Ero syntyy putouskorkeudesta: Imatralla vesi putoaa noin kolme kertaa korkeammalta."
+          "text": "Imatran turbiinien hyötysuhde on noin kolme kertaa niin suuri kuin Tainionkosken.",
+          "feedback": "Hyötysuhde on enintään $100\\,\\%$, ja suurilla vesivoimaloilla se on noin $90\\,\\%$. Kolminkertainen hyötysuhde on mahdoton. Ero syntyy putouskorkeudesta: Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella."
         },
         {
           "text": "Imatralla on enemmän turbiineja, ja jokainen turbiini tuottaa lisää energiaa.",
-          "feedback": "Turbiini ei tuota energiaa vaan muuntaa veden energiaa. Jos sama vesi jaetaan useammalle turbiinille, kukin saa vähemmän vettä. Ero syntyy siitä, että Imatralla vesi putoaa noin kolme kertaa korkeammalta."
+          "feedback": "Turbiini ei tuota energiaa vaan muuntaa veden energiaa. Jos sama vesi jaetaan useammalle turbiinille, kukin saa vähemmän vettä. Ero syntyy siitä, että Imatralla veden putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkoskella."
         }
       ]
     },
@@ -114,7 +114,7 @@
       "text": "Valmistaja ilmoittaa tuulivoimalan sähkötehon $P$ eri tuulen nopeuksilla $v$. Taulukko ja kuvaaja ovat voimalasta, jonka roottorin halkaisija on $82\\,\\text{m}$.\n\n| $v$ (m/s) | $P$ (kW) |\n|---|---|\n| $3$ | $0$ |\n| $4$ | $28$ |\n| $5$ | $144$ |\n| $6$ | $309$ |\n| $7$ | $511$ |\n| $8$ | $758$ |\n| $9$ | $1017$ |\n| $10$ | $1285$ |\n| $11$ | $1504$ |\n| $12$ | $1637$ |\n| $13$ | $1650$ |\n| $16$ | $1650$ |\n| $20$ | $1650$ |",
       "question": {
         "type": "numeric",
-        "prompt": "Kuinka monta kertaa suurempi on sähköteho tuulen nopeudella $10\\,\\text{m/s}$ kuin nopeudella $5\\,\\text{m/s}$?",
+        "prompt": "Kuinka monta kertaa niin suuri sähköteho on tuulen nopeudella $10\\,\\text{m/s}$ kuin nopeudella $5\\,\\text{m/s}$?",
         "answer": 8.9236,
         "unit": "",
         "tolerance": 0.02,
@@ -130,10 +130,10 @@
           },
           {
             "value": 1141,
-            "feedback": "Tämä on tehojen erotus kilowatteina. Kysytään, kuinka monta kertaa suurempi teho on: jaa tehot, $1285\\,\\text{kW} : 144\\,\\text{kW}$."
+            "feedback": "Tämä on tehojen erotus kilowatteina. Kysytään, kuinka moninkertainen teho on: jaa tehot, $1285\\,\\text{kW} : 144\\,\\text{kW}$."
           }
         ],
-        "solution": "**Annettu:** taulukosta $P_{5} = 144\\,\\text{kW}$, kun $v = 5\\,\\text{m/s}$, ja $P_{10} = 1285\\,\\text{kW}$, kun $v = 10\\,\\text{m/s}$\n\n**Kysytty:** kuinka monta kertaa suurempi $P_{10}$ on kuin $P_{5}$, suhdeluku $x$ ilman yksikköä\n\n**Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. Tehot ovat samaa voimalaa, joten ero johtuu vain tuulen nopeudesta.\n\n**Kaava:** $P_{10} = x P_{5}$, joten $x = \\dfrac{P_{10}}{P_{5}}$\n\n**Muunnokset:** Kumpikin teho on kilowatteina, joten yksikkö supistuu eikä muunnoksia tarvita.\n\n**Sijoitus:** $x = \\dfrac{1285\\,\\text{kW}}{144\\,\\text{kW}} = 8{,}924$\n\n**Vastaus:** $8{,}92$, kolme merkitsevää numeroa kuten tehossa $144\\,\\text{kW}$. Teho kasvaa lähes yhdeksänkertaiseksi, kun tuulen nopeus kaksinkertaistuu.\n\n**Järkevyys:** Jos teho olisi verrannollinen nopeuteen, kerroin olisi $2$, ja jos nopeuden neliöön, $4$. Tulos on lähellä lukua $2^3 = 8$, joten teho kasvaa suunnilleen nopeuden kolmannessa potenssissa."
+        "solution": "**Annettu:** taulukosta $P_{5} = 144\\,\\text{kW}$, kun $v = 5\\,\\text{m/s}$, ja $P_{10} = 1285\\,\\text{kW}$, kun $v = 10\\,\\text{m/s}$\n\n**Kysytty:** kuinka moninkertainen $P_{10}$ on tehoon $P_{5}$ verrattuna, suhdeluku $x$ ilman yksikköä\n\n**Periaate:** Kertoimen saa, kun suurempi teho jaetaan pienemmällä. Tehot ovat samaa voimalaa, joten ero johtuu vain tuulen nopeudesta.\n\n**Kaava:** $P_{10} = x P_{5}$, joten $x = \\dfrac{P_{10}}{P_{5}}$\n\n**Muunnokset:** Kumpikin teho on kilowatteina, joten yksikkö supistuu eikä muunnoksia tarvita.\n\n**Sijoitus:** $x = \\dfrac{1285\\,\\text{kW}}{144\\,\\text{kW}} = 8{,}924$\n\n**Vastaus:** $8{,}92$, kolme merkitsevää numeroa kuten tehossa $144\\,\\text{kW}$. Teho kasvaa lähes yhdeksänkertaiseksi, kun tuulen nopeus kaksinkertaistuu.\n\n**Järkevyys:** Jos teho olisi verrannollinen nopeuteen, kerroin olisi $2$, ja jos nopeuden neliöön, $4$. Tulos on lähellä lukua $2^3 = 8$, joten teho kasvaa suunnilleen nopeuden kolmannessa potenssissa."
       }
     },
     {
@@ -154,7 +154,7 @@
             "feedback": "Oikein. $192\\,\\text{MW} : 24\\,\\text{m} = 8{,}0\\,\\text{MW/m}$ ja $62\\,\\text{MW} : 7{,}8\\,\\text{m} \\approx 7{,}9\\,\\text{MW/m}$. Kun vesimäärä sekunnissa on sama, kolminkertainen pudotus antaa kolminkertaisen tehon."
           },
           {
-            "text": "Imatran suhde on noin kolme kertaa suurempi, joten Imatra käyttää vettä paremmin hyödyksi.",
+            "text": "Imatran suhde on noin kolme kertaa niin suuri kuin Tainionkosken, joten Imatra käyttää vettä paremmin hyödyksi.",
             "feedback": "Laske uudelleen: $192\\,\\text{MW} : 24\\,\\text{m} = 8{,}0\\,\\text{MW/m}$ ja $62\\,\\text{MW} : 7{,}8\\,\\text{m} \\approx 7{,}9\\,\\text{MW/m}$. Suhteet ovat lähes samat. Imatran suurempi teho johtuu suuremmasta putouskorkeudesta, ei paremmasta hyötysuhteesta."
           },
           {
@@ -171,12 +171,12 @@
       "title": "Johtopäätös",
       "prompt": "Selitä aineistojen avulla, mistä vesivoimalan ja tuulivoimalan teho riippuvat. Käytä perustelussa potentiaali- ja liike-energiaa.",
       "criteria": [
-        "Vastaus kertoo, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelee sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella.",
-        "Vastaus selittää, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$).",
-        "Vastaus kertoo, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käyttää taulukon arvoja.",
-        "Vastaus selittää kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa enemmän ja jokaisella kilogrammalla on nelinkertainen liike-energia."
+        "Kerroin, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelin sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella.",
+        "Selitin, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$).",
+        "Kerroin, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käytin taulukon arvoja.",
+        "Selitin kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa niin paljon ja jokaisella kilogrammalla on nelinkertainen liike-energia."
       ],
-      "model": "Vuoksen vesi virtaa sekä Tainionkosken että Imatran läpi, joten virtaama on lähes sama. Imatran putouskorkeus $24\\,\\text{m}$ on noin kolme kertaa Tainionkosken $7{,}8\\,\\text{m}$, ja Imatran teho $192\\,\\text{MW}$ on noin kolme kertaa Tainionkosken $62\\,\\text{MW}$. Teho on siis verrannollinen putouskorkeuteen, koska jokaisen vesikilogramman potentiaalienergia $mgh$ on verrannollinen korkeuteen. Lisäksi teho kasvaa, kun sekunnissa putoavaa vettä on enemmän. Tuulivoimalan teho kasvaa tuulen nopeudesta $5\\,\\text{m/s}$ nopeuteen $10\\,\\text{m/s}$ $144\\,\\text{kW}$:sta $1285\\,\\text{kW}$:iin eli noin $8{,}9$-kertaiseksi. Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$ neljä kertaa enemmän, joten teho kasvaa noin $2 \\cdot 4 = 8$ -kertaiseksi."
+      "model": "Vuoksen vesi virtaa sekä Tainionkosken että Imatran läpi, joten virtaama on lähes sama. Imatran putouskorkeus $24\\,\\text{m}$ on noin kolme kertaa niin suuri kuin Tainionkosken $7{,}8\\,\\text{m}$, ja Imatran teho $192\\,\\text{MW}$ on noin kolme kertaa niin suuri kuin Tainionkosken $62\\,\\text{MW}$. Teho on siis verrannollinen putouskorkeuteen, koska jokaisen vesikilogramman potentiaalienergia $mgh$ on verrannollinen korkeuteen. Lisäksi teho kasvaa, kun sekunnissa putoavaa vettä on enemmän. Tuulivoimalan teho kasvaa tuulen nopeudesta $5\\,\\text{m/s}$ nopeuteen $10\\,\\text{m/s}$ $144\\,\\text{kW}$:sta $1285\\,\\text{kW}$:iin eli noin $8{,}9$-kertaiseksi. Kun tuulen nopeus kaksinkertaistuu, roottorin läpi virtaa sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$ neljä kertaa niin paljon, joten teho kasvaa noin $2 \\cdot 4 = 8$ -kertaiseksi."
     },
     {
       "id": "theory",
@@ -262,7 +262,7 @@
           "feedback": "Kerroit hyötysuhteella. Koska vain osa veden tehosta muuttuu sähköksi, vettä tarvitaan enemmän kuin ilman häviöitä: hyötysuhteella jaetaan, $Q = \\dfrac{P}{\\eta\\rho g h}$."
         }
       ],
-      "solution": "**Annettu:** korkeusero $h = 1{,}40\\,\\text{km}$, hyötysuhde $\\eta = 0{,}850$, sähköteho $P = 75{,}0\\,\\text{MW}$; veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** virtaama $Q$ yksikössä $\\text{m}^3\\text{/s}$\n\n**Periaate:** Alas virtaava vesi menettää potentiaalienergiaa, ja voimala muuttaa siitä sähköksi osuuden $\\eta$. Pumppuvoimala toimii sähköä tuottaessaan kuin tavallinen vesivoimala, joten käytetään vesivoimalan tehon kaavaa.\n\n**Kaava:** $P = \\eta\\rho Q g h$, joten $Q = \\dfrac{P}{\\eta\\rho g h}$\n\n**Muunnokset:** $h = 1{,}40\\,\\text{km} = 1{,}40 \\cdot 1000\\,\\text{m} = 1400\\,\\text{m}$ ja $P = 75{,}0\\,\\text{MW} = 75{,}0 \\cdot 10^{6}\\,\\text{W}$\n\n**Sijoitus:** Yksiköt ovat SI-yksiköitä, ja $\\tfrac{\\text{W}}{\\text{kg/m}^3 \\cdot \\text{m/s}^2 \\cdot \\text{m}} = \\tfrac{\\text{m}^3}{\\text{s}}$, joten $Q = \\dfrac{75{,}0 \\cdot 10^{6}}{0{,}850 \\cdot 1000 \\cdot 9{,}81 \\cdot 1400}\\,\\tfrac{\\text{m}^3}{\\text{s}} = 6{,}4246\\,\\tfrac{\\text{m}^3}{\\text{s}}$\n\n**Vastaus:** $6{,}42\\,\\text{m}^3\\text{/s}$, kolme merkitsevää numeroa kuten korkeuserossa $1{,}40\\,\\text{km}$, hyötysuhteessa $0{,}850$ ja tehossa $75{,}0\\,\\text{MW}$.\n\n**Järkevyys:** Imatralla sama teho vaatisi noin $75 : 192$ suurimmasta virtaamasta $900\\,\\text{m}^3\\text{/s}$ eli yli $300\\,\\text{m}^3\\text{/s}$. Putouskorkeus on tässä noin $58$ kertaa Imatran $24\\,\\text{m}$, joten virtaamaa tarvitaan kymmeniä kertoja vähemmän."
+      "solution": "**Annettu:** korkeusero $h = 1{,}40\\,\\text{km}$, hyötysuhde $\\eta = 0{,}850$, sähköteho $P = 75{,}0\\,\\text{MW}$; veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** virtaama $Q$ yksikössä $\\text{m}^3\\text{/s}$\n\n**Periaate:** Alas virtaava vesi menettää potentiaalienergiaa, ja voimala muuttaa siitä sähköksi osuuden $\\eta$. Pumppuvoimala toimii sähköä tuottaessaan kuin tavallinen vesivoimala, joten käytetään vesivoimalan tehon kaavaa.\n\n**Kaava:** $P = \\eta\\rho Q g h$, joten $Q = \\dfrac{P}{\\eta\\rho g h}$\n\n**Muunnokset:** $h = 1{,}40\\,\\text{km} = 1{,}40 \\cdot 1000\\,\\text{m} = 1400\\,\\text{m}$ ja $P = 75{,}0\\,\\text{MW} = 75{,}0 \\cdot 10^{6}\\,\\text{W}$\n\n**Sijoitus:** Yksiköt ovat SI-yksiköitä, ja $\\tfrac{\\text{W}}{\\text{kg/m}^3 \\cdot \\text{m/s}^2 \\cdot \\text{m}} = \\tfrac{\\text{m}^3}{\\text{s}}$, joten $Q = \\dfrac{75{,}0 \\cdot 10^{6}}{0{,}850 \\cdot 1000 \\cdot 9{,}81 \\cdot 1400}\\,\\tfrac{\\text{m}^3}{\\text{s}} = 6{,}4246\\,\\tfrac{\\text{m}^3}{\\text{s}}$\n\n**Vastaus:** $6{,}42\\,\\text{m}^3\\text{/s}$, kolme merkitsevää numeroa kuten korkeuserossa $1{,}40\\,\\text{km}$, hyötysuhteessa $0{,}850$ ja tehossa $75{,}0\\,\\text{MW}$.\n\n**Järkevyys:** Imatralla sama teho vaatisi noin $75 : 192$ suurimmasta virtaamasta $900\\,\\text{m}^3\\text{/s}$ eli yli $300\\,\\text{m}^3\\text{/s}$. Putouskorkeus on tässä noin $58$ kertaa niin suuri kuin Imatralla ($24\\,\\text{m}$), joten samaan tehoon riittää vain murto-osa Imatralla tarvittavasta virtaamasta."
     },
     {
       "id": "tehtavat",
@@ -327,14 +327,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "3. Selitä",
-      "prompt": "Kaksi samanlaista tuulivoimalaa on eri paikoissa. Ensimmäisen paikan tuuli puhaltaa tasaisesti nopeudella $6\\,\\text{m/s}$ ja toisen nopeudella $8\\,\\text{m/s}$. Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa suuremman tehon, vaikka tuuli on vain kolmanneksen voimakkaampi.",
+      "prompt": "Kaksi samanlaista tuulivoimalaa on eri paikoissa. Ensimmäisen paikan tuuli puhaltaa tasaisesti nopeudella $6\\,\\text{m/s}$ ja toisen nopeudella $8\\,\\text{m/s}$. Selitä tuulen liike-energian avulla, miksi toinen voimala tuottaa yli kaksi kertaa niin suuren tehon kuin ensimmäinen, vaikka tuuli on vain kolmanneksen voimakkaampi.",
       "criteria": [
-        "Vastaus kertoo, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$.",
-        "Vastaus kertoo, että jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$ suhteessa $(8 : 6)^2$ enemmän.",
-        "Vastaus yhdistää nämä tehoksi $P \\propto v^3$ ja laskee kertoimen $(8 : 6)^3 \\approx 2{,}4$.",
-        "Vastaus mainitsee ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa."
+        "Kerroin, että suuremmalla tuulen nopeudella roottorin läpi virtaa sekunnissa enemmän ilmaa, suhteessa $8 : 6$.",
+        "Kerroin, että jokaisen ilmakilogramman liike-energia $\\tfrac{1}{2}mv^2$ kasvaa suhteessa $(8 : 6)^2$.",
+        "Yhdistin nämä tehoksi $P \\propto v^3$ ja laskin kertoimen $(8 : 6)^3 \\approx 2{,}4$.",
+        "Mainitsin ehdon: voimalat ovat samanlaiset (sama roottori ja hyötysuhde), ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa."
       ],
-      "model": "Tuulivoimalan teho on roottorin läpi sekunnissa virtaavan ilman liike-energiasta saatu osuus. Kun tuuli on $8\\,\\text{m/s}$ eikä $6\\,\\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \\approx 1{,}33$ kertaa enemmän ilmaa. Lisäksi jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$, joka on $(8 : 6)^2 \\approx 1{,}78$ kertaa suurempi. Teho kasvaa siis $(8 : 6)^3 \\approx 2{,}4$ -kertaiseksi. Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuuli on pienempi kuin nopeus, jolla voimala saavuttaa nimellistehonsa."
+      "model": "Tuulivoimalan teho on roottorin läpi sekunnissa virtaavan ilman liike-energiasta saatu osuus. Kun tuuli on $8\\,\\text{m/s}$ eikä $6\\,\\text{m/s}$, roottorin läpi virtaa sekunnissa $8 : 6 \\approx 1{,}33$ kertaa niin paljon ilmaa. Lisäksi jokaisen ilmakilogramman liike-energia $\\tfrac{1}{2}mv^2$ on $(8 : 6)^2 \\approx 1{,}78$ kertaa niin suuri. Teho kasvaa siis $(8 : 6)^3 \\approx 2{,}4$ -kertaiseksi. Tämä pätee, kun voimalat ovat samanlaiset eli roottorin pinta-ala ja hyötysuhde ovat samat, ja tuulen nopeus on pienempi kuin se nopeus, jolla voimala saavuttaa nimellistehonsa."
     },
     {
       "id": "lahtolippu",

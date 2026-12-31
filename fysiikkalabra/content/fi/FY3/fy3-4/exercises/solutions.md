@@ -46,7 +46,7 @@
 **Muunnokset:** Muunnoksia ei tarvita, koska kaikki suureet ovat SI-yksiköissä ja tulos kysytään pascaleina.
 **Sijoitus:** $\Delta p = 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}45\,\text{m} = 4414{,}5\,\text{Pa}$
 **Vastaus:** $4400\,\text{Pa}$, kaksi merkitsevää numeroa kuten syvyydessä $0{,}45\,\text{m}$.
-**Järkevyys:** Vesi lisää painetta noin $10\,\text{kPa}$ metriä kohti, joten alle puolessa metrissä paine on noin $4{,}5\,\text{kPa}$. Tulos on vain noin $4\,\%$ ilmanpaineesta, eli pohja ei tunne suurta ylipainetta.
+**Järkevyys:** Vesi lisää painetta noin $10\,\text{kPa}$ metriä kohti, joten alle puolessa metrissä paine on noin $4{,}5\,\text{kPa}$. Tulos on vain noin $4\,\%$ ilmanpaineesta, eli pohjaan ei kohdistu suurta ylipainetta.
 
 ## fy3-4-L2-01
 **Annettu:** voima $F = 600\,\text{N}$, koron kosketusala $A = 1{,}5\,\text{cm}^2$
@@ -56,7 +56,7 @@
 **Muunnokset:** $1\,\text{cm}^2 = (0{,}01\,\text{m})^2 = 10^{-4}\,\text{m}^2$, joten $A = 1{,}5 \cdot 10^{-4}\,\text{m}^2$. Lopuksi $1\,\text{MPa} = 10^6\,\text{Pa}$.
 **Sijoitus:** $p = \dfrac{600\,\text{N}}{1{,}5 \cdot 10^{-4}\,\text{m}^2} = 4\,000\,000\,\text{Pa} = 4{,}0\,\text{MPa}$
 **Vastaus:** $4{,}0\,\text{MPa}$, kaksi merkitsevää numeroa kuten alassa $1{,}5\,\text{cm}^2$.
-**Järkevyys:** Paine on noin $4{,}0\,\text{MPa} / 0{,}101\,\text{MPa} \approx 40$ ilmanpainetta. Paljas jalkapohja, jonka ala on noin $200\,\text{cm}^2$, antaisi vain noin $600\,\text{N} / 0{,}02\,\text{m}^2 = 30\,\text{kPa}$, joten koron paine on yli sata kertaa suurempi. Siksi korko jättää lommon parkettiin.
+**Järkevyys:** Paine on noin $4{,}0\,\text{MPa} / 0{,}101\,\text{MPa} \approx 40$ ilmanpainetta. Paljaan jalkapohjan ala on noin $200\,\text{cm}^2$, joten sen paine olisi vain noin $600\,\text{N} / 0{,}02\,\text{m}^2 = 30\,\text{kPa}$. Koron paine on siihen verrattuna yli satakertainen. Siksi korko jättää lommon parkettiin.
 
 ## fy3-4-L2-02
 **Annettu:** ylipaine $\Delta p = 350\,\text{kPa}$, $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$
@@ -112,11 +112,11 @@
 ## fy3-4-L3-03
 **Annettu:** vesikerros $h_2 = 1{,}60\,\text{m}$, $\rho_2 = 1000\,\text{kg/m}^3$; sen päällä öljykerros $h_1 = 0{,}40\,\text{m}$, $\rho_1 = 850\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** ylipaine $\Delta p$ kaivon pohjalla kilopascaleina
-**Periaate:** Nesteet ovat levossa, ja pohjaa painaa koko niiden päällä oleva nestepatsas. Koska tiheys vaihtuu rajapinnalla, kummankin kerroksen hydrostaattinen paine lasketaan omalla tiheydellään ja korkeudellaan, ja paineet lasketaan yhteen. Ylipaine tarkoittaa, että ilmanpainetta ei lasketa mukaan.
+**Periaate:** Nesteet ovat levossa, ja pohjaa painaa koko sen päällä oleva nestepatsas. Koska tiheys vaihtuu rajapinnalla, kummankin kerroksen hydrostaattinen paine lasketaan omalla tiheydellään ja korkeudellaan, ja paineet lasketaan yhteen. Ylipaine tarkoittaa, että ilmanpainetta ei lasketa mukaan.
 **Kaava:** $$\begin{aligned} \Delta p_1 &= \rho_1 g h_1 \\ \Delta p_2 &= \rho_2 g h_2 \\ \Delta p &= \Delta p_1 + \Delta p_2 \\ &= \rho_1 g h_1 + \rho_2 g h_2 \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten paine tulee pascaleina. Lopuksi $1\,\text{kPa} = 1000\,\text{Pa}$.
 **Sijoitus:** $\rho_1 g h_1 = 850\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}40\,\text{m} = 3335{,}4\,\text{Pa}$; $\rho_2 g h_2 = 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1{,}60\,\text{m} = 15\,696\,\text{Pa}$; $\Delta p = 3335{,}4\,\text{Pa} + 15\,696\,\text{Pa} = 19\,031{,}4\,\text{Pa}$
-**Vastaus:** $19{,}0\,\text{kPa}$. Summassa desimaalit määräytyvät epätarkimman termin mukaan: öljykerroksen $3{,}3\,\text{kPa}$ (paksuus $0{,}40\,\text{m}$, kaksi numeroa) on tarkka desimaalin tarkkuudella, joten $3{,}3 + 15{,}7 = 19{,}0\,\text{kPa}$.
+**Vastaus:** $19{,}0\,\text{kPa}$. Summassa desimaalien määrä määräytyy epätarkimman termin mukaan: öljykerroksen paine $3{,}3\,\text{kPa}$ (paksuus $0{,}40\,\text{m}$, kaksi numeroa) tunnetaan yhden desimaalin tarkkuudella, joten $3{,}3 + 15{,}7 = 19{,}0\,\text{kPa}$.
 **Järkevyys:** Jos koko $2{,}00\,\text{m}$ olisi vettä, ylipaine olisi $$\begin{aligned} &1000 \cdot 9{,}81 \cdot 2{,}00 \\ &= 19\,620\,\text{Pa} \end{aligned}$$. Öljy on kevyempää, joten tulos on pienempi: ero on $$\begin{aligned} &(1000 - 850) \cdot 9{,}81 \cdot 0{,}40\,\text{Pa} \\ &= 588{,}6\,\text{Pa} \end{aligned}$$ ja $$\begin{aligned} &19\,620 - 588{,}6 \\ &= 19\,031{,}4\,\text{Pa} \end{aligned}$$, kuten laskettiin.
 
 ## fy3-4-L1-06
@@ -172,12 +172,12 @@ $$\begin{aligned} p_0 &= 148{,}63\,\text{kPa} - 9{,}78\,\tfrac{\text{kPa}}{\text
 **Muunnokset:** Korkeus senttimetreistä metreiksi: $14{,}5\,\text{cm} = 14{,}5 : 100\,\text{m} = 0{,}145\,\text{m}$. Lopuksi $1\,\text{kPa} = 1000\,\text{Pa}$.
 **Sijoitus:** a) Summa on $$\begin{aligned} &14{,}2\,\text{cm} + 14{,}8\,\text{cm} + 14{,}5\,\text{cm} \\ &= 43{,}5\,\text{cm} \end{aligned}$$, joten $\Delta h_{\text{ka}} = 43{,}5\,\text{cm} : 3 = 14{,}5\,\text{cm}$. b) $\Delta p = 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}145\,\text{m} = 1422{,}45\,\text{Pa} = 1{,}42\,\text{kPa}$. c) $p = 101\,\text{kPa} + 1{,}42\,\text{kPa} = 102{,}42\,\text{kPa}$
 **Vastaus:** b) $1{,}42\,\text{kPa}$, kolme merkitsevää numeroa kuten korkeuserossa $14{,}5\,\text{cm}$. Kohdassa c) kokonaispaine on $102\,\text{kPa}$, koska ilmanpaine $101\,\text{kPa}$ on annettu kolmella numerolla. Kaasun puoleinen pinta on alempana, koska kaasun paine on suurempi kuin ilmanpaine ja se painaa nestettä alas omassa haarassaan, kunnes korkeuseron vesipatsas tasapainottaa ylipaineen.
-**Järkevyys:** Vesipatsas $10\,\text{cm}$ vastaa noin $1\,\text{kPa}$, joten $14{,}5\,\text{cm}$ vastaa noin $1{,}4\,\text{kPa}$. Ylipaine on vain noin $1{,}4\,\%$ ilmanpaineesta ($1{,}42/101 = 0{,}014$), mikä sopii pieneen korkeuseroon.
+**Järkevyys:** $10\,\text{cm}$:n vesipatsas vastaa noin $1\,\text{kPa}$:n painetta, joten $14{,}5\,\text{cm}$ vastaa noin $1{,}4\,\text{kPa}$:a. Ylipaine on vain noin $1{,}4\,\%$ ilmanpaineesta ($1{,}42/101 = 0{,}014$), mikä sopii pieneen korkeuseroon.
 
 ## fy3-4-L3-04
 **Annettu:** syvyys $20{,}0\,\text{m}$; kerrokset: $5{,}0\,\text{m}$ ($998{,}2\,\text{kg/m}^3$), $10{,}0\,\text{m}$ ($999{,}7\,\text{kg/m}^3$) ja $5{,}0\,\text{m}$ ($1000{,}0\,\text{kg/m}^3$); mittarin epävarmuus $\pm 0{,}5\,\text{kPa}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** a) hydrostaattinen paine $\Delta p_{\text{a}}$ kerroksittain; b) paine vakiotiheydellä ja sen ero kohtaan a) $\delta p$ kilopascaleina; c) näkyykö ero ja syvyysvirhe
-**Periaate:** Jokainen kerros lisää painetta määrän $\rho_i g d_i$, ja kerrosten paineet lasketaan yhteen, koska kerrokset ovat päällekkäin. Jos tiheyttä pidetään vakiona, käytetään koko syvyydelle yhtä tiheyttä $\rho = 1000\,\text{kg/m}^3$. Ero on havaittavissa vain, jos se on suurempi kuin mittarin epävarmuus.
+**Periaate:** Jokainen kerros lisää painetta määrällä $\rho_i g d_i$, ja kerrosten paineet lasketaan yhteen, koska kerrokset ovat päällekkäin. Jos tiheyttä pidetään vakiona, käytetään koko syvyydelle yhtä tiheyttä $\rho = 1000\,\text{kg/m}^3$. Ero on havaittavissa vain, jos se on suurempi kuin mittarin epävarmuus.
 **Taulukon lukeminen:** Taulukosta luetaan kunkin kerroksen paksuus $d_i$ ja tiheys $\rho_i$; paksuuksien summa on mittarin syvyys $20{,}0\,\text{m}$.
 **Kaava:** a) $$\begin{aligned} \Delta p_i &= \rho_i g d_i \\ \Delta p_{\text{a}} &= \Delta p_1 + \Delta p_2 + \Delta p_3 \\ &= g\,(\rho_1 d_1 + \rho_2 d_2 + \rho_3 d_3) \end{aligned}$$ b) $$\begin{aligned} \Delta p_{\text{b}} &= \rho g h \\ \delta p &= \Delta p_{\text{b}} - \Delta p_{\text{a}} \end{aligned}$$ c) $$\begin{aligned} h' &= \dfrac{\Delta p_{\text{a}}}{\rho g} \\ \delta h &= h - h' \\ &= h - \dfrac{\Delta p_{\text{a}}}{\rho g} \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten paineet tulevat pascaleina. Lopuksi $1\,\text{kPa} = 1000\,\text{Pa}$.
@@ -225,7 +225,7 @@ Kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus
 **Kaava:** $p = p_0 + \rho g h$; tuntematon $p$ on jo yksin vasemmalla puolella
 **Muunnokset:** Tiheys $$\begin{aligned} &1{,}02 \cdot 10^{3}\,\text{kg/m}^3 \\ &= 1020\,\text{kg/m}^3 \end{aligned}$$. Hydrostaattinen paine lasketaan pascaleina ja muutetaan kilopascaleiksi: $1\,\text{kPa} = 1000\,\text{Pa}$.
 **Sijoitus:** $\rho g h = 1020\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 25{,}0\,\text{m} = 250\,155\,\text{Pa} = 250{,}2\,\text{kPa}$; $p = 101\,\text{kPa} + 250{,}2\,\text{kPa} = 351{,}2\,\text{kPa}$
-**Vastaus:** $p \approx 351\,\text{kPa}$, kolme merkitsevää numeroa kuten syvyydessä $25{,}0\,\text{m}$, ilmanpaineessa ja tiheydessä. Tiheys $\rho = 1{,}02 \cdot 10^{3}\,\text{kg/m}^3$ on MAFY-taulukosta *Tiheyksiä: Nesteiden tiheyksiä*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $p \approx 351\,\text{kPa}$, kolme merkitsevää numeroa kuten syvyydessä $25{,}0\,\text{m}$, ilmanpaineessa ja tiheydessä. Tiheys $\rho = 1{,}02 \cdot 10^{3}\,\text{kg/m}^3$ on MAFY-taulukosta *Tiheyksiä: Nesteiden tiheyksiä*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Arvio: $10\,\text{m}$ vettä lisää paineeseen noin $100\,\text{kPa}$, joten $25\,\text{m}$ lisää noin $250\,\text{kPa}$. Siihen lisätään ilmanpaine noin $100\,\text{kPa}$, ja yhteensä saadaan noin $350\,\text{kPa}$ eli noin $3{,}5$ ilmanpainetta.
 
 ## fy3-4-L2-08
@@ -237,10 +237,10 @@ Kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus
 **Muunnokset:** $15\,\dfrac{\text{kPa}}{\text{m}} = 15\,000\,\dfrac{\text{Pa}}{\text{m}}$, ja $1\,\text{Pa} = 1\,\dfrac{\text{kg}}{\text{m} \cdot \text{s}^2}$, joten $\dfrac{\text{Pa/m}}{\text{m/s}^2}$ on $\text{kg/m}^3$.
 **Sijoitus:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9{,}81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
 **Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$, kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1470$–$1590\,\text{kg/m}^3$ hyväksytään.
-**Järkevyys:** Nesteen A kulmakerroin on $10\,\text{kPa/m}$ ja sen tiheys $\dfrac{10\,000}{9{,}81} \approx 1020\,\text{kg/m}^3$ eli lähes veden. Neste B on jyrkempi, $1{,}5$-kertainen, joten sen tiheys on $1{,}5$-kertainen: noin $$\begin{aligned} &1{,}5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
+**Järkevyys:** Nesteen A kulmakerroin on $10\,\text{kPa/m}$ ja sen tiheys $\dfrac{10\,000}{9{,}81} \approx 1020\,\text{kg/m}^3$ eli lähes veden. Nesteen B suora on jyrkempi: kulmakerroin on $1{,}5$-kertainen, joten myös tiheys on $1{,}5$-kertainen: noin $$\begin{aligned} &1{,}5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
 
 ## fy3-4-L2-09
-**Kysytty:** voiman $F$ suuruusluokka, jolla ilmakehä painaa vaakasuoran kämmenen päältä.
+**Kysytty:** sen voiman $F$ suuruusluokka, jolla ilmakehä painaa vaakasuoraa kämmentä ylhäältä päin.
 
 **Periaate:** Ilmanpaine on pintaa vastaan kohtisuora voima jaettuna pinta-alalla, $p = \tfrac{F}{A}$. Vaakasuoran kämmenen pinnalla ilmakehän paine kohdistuu pintaan kohtisuoraan, joten voima saadaan paineesta ja pinta-alasta.
 
@@ -258,4 +258,4 @@ Kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus
 
 **Vastaus:** $10^{3}\,\text{N}$.
 
-**Järkevyys:** Ääriarvoilla ($A = 70\ldots130\,\text{cm}^2$, $p = 95\ldots105\,\text{kPa}$) voima on $665\ldots1370\,\text{N}$ eli aina sama suuruusluokka. Voima vastaa noin sadan kilon massan painoa. Kämmen ei murru, koska ilma painaa myös kämmenen alta yhtä suurella paineella, joten voimat kumoavat toisensa.
+**Järkevyys:** Ääriarvoilla ($A = 70\ldots130\,\text{cm}^2$, $p = 95\ldots105\,\text{kPa}$) voima on $665\ldots1370\,\text{N}$ eli aina sama suuruusluokka. Voima vastaa noin sadan kilon massan painoa. Kämmen ei murru, koska ilma painaa sitä myös alhaalta päin yhtä suurella paineella, joten voimat kumoavat toisensa.

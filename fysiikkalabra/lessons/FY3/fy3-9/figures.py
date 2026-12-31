@@ -124,7 +124,7 @@ def iso_processes():
     f = Fig("fy39-iso", 412, "Kaksi tilanmuutosta, kaaviokuva. Vasemmalla isobaarinen: sylinterin mäntää kuormittaa "
             "vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus "
             "kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun "
-            "astian tilavuus V pysyy samana, ja kaasun lämmetessä paineenmittarin viisari kääntyy suuremman paineen "
+            "astian tilavuus V pysyy samana, ja kaasun lämmetessä painemittarin viisari kääntyy suuremman paineen "
             "p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan.")
     base, wall_top = 340, 110
     f.tex(150, 26, r"\text{isobaarinen}", "middle")

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 847d484dbe9c377c
+CONTENT-HASH: 4da1826037f04587
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ None.
 - Wind power: 2.254 GW, 27.0 %; the wrong reason for two figures is gone.
 - "Taulukon lukeminen" matches the task; T = 24 ms.
 - Slow and fast push: 2.0 mV and 0.50 mV are mean voltages, now said.
+- Delta B 1220 (the lines above are earlier rounds; only its rows were judged): rms value defined by equal average power in a resistor; 230 V · √2 = 325 V; the answer equals the correct option; same as the Finnish.

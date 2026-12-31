@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2e7254e27d73dba2
+CONTENT-HASH: 869117323902bc2a
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- lm-kmh kelkkailija: en says "A child with a sledge", fi "Kelkkailijan ja kelkan"; 80 kg suits a sledger, not a child.
+None.
 
 ## Checked
-All 12 `testit` recomputed with own formulas (Decimal, half up, 3 s.f.): all match. Both error formulas of each variant recomputed for those inputs; answers and error values of the 21 sample rows match too. Units, conversions, seven steps and feedback read in fi, en and fi-easy. Masses and speeds are realistic in all nine contexts (ball and puck masses match the sports' rules). Feedback matches each error formula.
+- From km/h to m/s the number is divided by 3.6: right.

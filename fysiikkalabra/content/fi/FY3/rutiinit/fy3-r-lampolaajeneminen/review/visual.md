@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b00d81a0dc43143b
+CONTENT-HASH: dd8ca6c54243ac8b
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta: diff removing variant "alfa" (graph, its text, its two feedbacks) and rewording "miinus"; only "pidentyma" remains.
-- rev/shots fi-, en-, fe-fy3-r-lampolaajeneminen.png (rebuilt, 360 px, solution open).
-- Own captures of the "miinus" and "vain-kesa" feedback, 3 languages, 360 px (scratchpad rv/r4).
-- Sweep, 3 languages, 360/390/1280 px, repeated draws: no picture left, no overflow (solutions closed), no page errors.
-
-## Scores
-illustrations 4 (no picture) · typography 4 · Finnish 4 · accessibility 4
+Diffin muutetut rivit (ei kuvakaappauksia).

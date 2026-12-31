@@ -151,7 +151,7 @@ Kysytään lämpöenergiaa $E_\text{lämpö}$. Kitka muuttaa laskun aikana mekaa
 
 <!-- vaihe -->
 
-**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla energia on jakautunut kahtia. Osa on liike-energiaa ja osa on lämpöenergiaa. Kitka on muuttanut osan energiasta lämpöenergiaksi.
+**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla energia on jakautunut kahteen osaan. Osa on liike-energiaa ja osa on lämpöenergiaa. Kitka on muuttanut osan energiasta lämpöenergiaksi.
 
 <!-- vaihe -->
 
@@ -166,7 +166,7 @@ E_\text{lämpö} &= E_\text{p} - E_\text{k}
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten se sijoitetaan yksikön paikalle: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
+**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten kilon paikalle sijoitetaan luku tuhat: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
 
 <!-- vaihe -->
 

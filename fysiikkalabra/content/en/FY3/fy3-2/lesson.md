@@ -37,7 +37,7 @@ In Joule's experiment the water was not heated, but it got warmer. What caused t
 The work done by the falling weight turned the paddle wheel and increased the internal energy of the water.
 ```
 
-<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Diagram of Joule&#x27;s experiment. A falling weight pulls a string that passes over a pulley and turns a paddle wheel in a vessel of water. The force of the weight does work over the falling distance h, and the paddle wheel warms the water: work increases the internal energy of the water." style="max-width:100%;font-size:24px">
+<svg data-fig="joule" viewBox="0 0 600 340" role="img" aria-label="Diagram of Joule&#x27;s experiment. A falling weight pulls a string that passes over a pulley and turns a paddle wheel in a vessel of water. The force of the weight does work over the falling distance h, and the paddle wheel stirs the water: work increases the internal energy of the water." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-joule.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
   <foreignObject x="127.5" y="15.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{work} \to \text{internal energy}$</div></foreignObject>
   <foreignObject x="291" y="165.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{weight}$</div></foreignObject>

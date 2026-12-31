@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6021b4090e1fe48c
+CONTENT-HASH: 1dc6db5db9085b4c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] rutiini-jarjistys.png — the letter d touches the lower edge of the ground band — move the dimension line and label a few units down.
+- none
 
 ## Checked
-- Round 2 delta (diff from 203731f0ca). New picture opened at full size and in fi and fi-easy captures: waves now spread into the ground, d sits on its dimension line and is legible, nothing clipped. fi-easy unit sentence fixed.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: 'saapuu myöhemmin', seen rendered. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

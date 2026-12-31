@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bdcfe0c86a876e60
+CONTENT-HASH: 5298fc55c52dd5d9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] for science: solutions.md, 1-14 (L2-05) Järkevyys — the check uses $0{,}605\,\text{m/s}$ although Sijoitus and Vastaus show only $0{,}61\,\text{m/s}$ — show $0{,}606$ or the unrounded slope in Sijoitus, so the reader sees where the value comes from.
+(none)
 
 ## Checked
-- Delta: own captures from preview/ of cards 1-20 (L3-02), 1-14 (L2-05), 1-17 (L2-08), solutions open, 390 px (all read); 1280 px measured only.
-- Changed Järkevyys, graph reading, Sijoitus and precision sentences render; 1-17 graph legible; no .katex-error, no horizontal overflow.
+- batch delta review, round 3: the Opiskelija/Opiskelijan line (crop fy4-1-0); opened at 390 px from the rebuilt page (scratchpad/kv/r3m.png): correct, no raw LaTeX or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

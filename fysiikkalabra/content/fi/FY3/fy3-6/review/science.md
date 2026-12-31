@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: 796aa415bd7a96d0
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: recomputed 26,8 and 44,0 °C (8,5 and 30 kJ, 160 and 838 J/K), 40,0, 55,0 and 63,1 °C; feedback wording is right for model values, one correct option each; the added request for a model assumption matches the model answer and criterion 4.
+Kierros 6: kokeen 2 ohje. Vain kuuman veden massa muuttuu, ja esimerkkimassat antavat 40,0, 55,0 ja 63,1 °C; alkulämpötilojen keskiarvo 55 °C saadaan massalla 0,50 kg. "Ainakin kahdella massalla" vastaa asetusta min = 2, ja johtopäätöstehtävä sopii ohjeeseen.

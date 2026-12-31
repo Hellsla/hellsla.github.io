@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fd74322ab1e92fc8
+CONTENT-HASH: 40b1128cff9541a4
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- r2 < r1 always, so N2 is always the larger; a student may learn the pattern instead of the torque condition.
+- none
 
 ## Checked
-Round 1 Blocking fixed: the picture is wordless (en capture). The text now says the supports are on opposite sides of the centre of gravity. Changed fi/en captures and texts, split formulas.
+- Batch delta review: unit case endings in two stems.

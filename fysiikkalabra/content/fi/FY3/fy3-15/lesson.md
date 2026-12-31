@@ -11,7 +11,7 @@ Voimalaitos ei tuota energiaa vaan muuttaa sitä. Polttoaineen kemiallinen energ
 
 <figure class="unit-photo"><img src="pics/fy3/iru-turbine-generator.webp" alt="Voimalaitoksen konesalissa betonitason päällä on sininen generaattori ja siihen liitetty turbiini putkineen. Tasolla seisoo työntekijä huomioliivissä."><figcaption>Irun voimalaitoksen jätteenpolttoyksikön turbiini ja generaattori Tallinnan lähellä Virossa. Turbiini muuttaa höyryn energiaa pyörimisen liike-energiaksi, ja generaattori muuttaa sen sähköenergiaksi.</figcaption></figure>
 
-Lauhdevoimalaitoksessa ketju on polttoaine, kattila, turbiini ja lauhdutin, generaattori ja muuntaja, sähköverkko. Kattilassa polttoaineen energia siirtyy höyryyn, ja osa poistuu savukaasujen mukana. Turbiinissa höyry laajenee ja pyörittää generaattoria, ja lauhduttimessa höyry tiivistyy takaisin vedeksi. Lauhduttimen kautta siirtyy mereen noin puolet polttoaineen energiasta. Kuva näyttää esimerkkilaitoksen, jonka kaistojen leveydet on piirretty mittakaavassa.
+Lauhdevoimalaitoksessa ketju on polttoaine, kattila, turbiini ja lauhdutin, generaattori ja muuntaja, sähköverkko. Kattilassa polttoaineen energia siirtyy höyryyn, ja osa poistuu savukaasujen mukana. Turbiinissa höyry laajenee ja pyörittää generaattoria, ja lauhduttimessa höyry tiivistyy takaisin vedeksi. Lauhduttimen kautta siirtyy mereen noin puolet polttoaineen energiasta. Kuvassa on esimerkkilaitoksen energiaketju. Kaistojen leveydet on piirretty mittakaavassa.
 
 <svg data-fig="sankey" viewBox="0 0 600 400" role="img" aria-label="Virtauskaavio (Sankey) lauhdevoimalaitoksen energiaketjusta. Polttoaineen teho 500 MW kulkee vasemmalta oikealle kaistana, joka kapenee vaihe vaiheelta. Kattilassa savukaasujen mukana menee 40 MW, turbiinissa ja lauhduttimessa lämpönä mereen 248 MW ja generaattorissa ja muuntajassa 12 MW. Sähköä saadaan 200 MW, eli 40 prosenttia polttoaineen tehosta. Kaistojen ja nuolten leveydet ovat mittakaavassa, 100 MW on 40 pikseliä." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-15-sankey.webp" x="0" y="1.2" width="597" height="405.5" preserveAspectRatio="none"/>
@@ -83,7 +83,7 @@ Kokonaishyötysuhde nousee yhteistuotannossa jopa 85–$90\,\%$:iin, mutta sähk
 ```pysahdy
 Yhteistuotantolaitoksen kokonaishyötysuhde on $85\,\%$. Onko sen tuotto yhtä arvokasta kuin $85\,\%$ sähkönä?
 ---
-Ei ole. Sähköä voi käyttää mihin tahansa ja siirtää kauas, mutta kaukolämpö on lähinnä rakennusten lämmitykseen ja ulottuu vain kaupunkiin.
+Ei ole. Sähköä voi käyttää mihin tahansa ja siirtää kauas, mutta kaukolämpöä käytetään lähinnä rakennusten lämmitykseen, ja sen verkko ulottuu vain kaupunkiin.
 ```
 
 <figure class="unit-photo"><img src="pics/fy3/nesjavellir.webp" alt="Vihreässä laaksossa vuorten keskellä on valkoisia voimalaitosrakennuksia, ja yhdestä nousee korkea valkoinen pilvi."><figcaption>Nesjavellirin geoterminen voimalaitos Islannissa tuottaa sähköä ja kaukolämpöä. Voimalaitokselta nouseva pilvi on tiivistynyttä vesihöyryä, joka vie hukkalämpöä ympäristöön.</figcaption></figure>
@@ -108,7 +108,7 @@ Sijoittamalla ylempi yhtälö alempaan saadaan koko ketjun hyötysuhde:
 ```latex
 \eta = \frac{P_3}{P_\text{o}} = \eta_1\,\eta_2\,\eta_3
 ```
-missä $\eta_1$, $\eta_2$ ja $\eta_3$ ovat vaiheiden hyötysuhteet (kattila, höyrykierto, generaattori ja muuntaja) ja $P_3$ on sähköteho eli laitoksen antoteho $P_\text{a}$. Hyötysuhteet kerrotaan keskenään, ei lasketa yhteen. Todellisessa voimalaitoksessa jokainen tekijä on pienempi kuin 1, joten ketjun hyötysuhde on pienempi kuin heikoimman vaiheen. Kuvassa pylväät $P_1$, $P_2$ ja $P_3$ saadaan edellisestä pylväästä kertomalla se vaiheen hyötysuhteella $\eta_1$, $\eta_2$ tai $\eta_3$.
+missä $\eta_1$, $\eta_2$ ja $\eta_3$ ovat vaiheiden hyötysuhteet (kattila, höyrykierto, generaattori ja muuntaja) ja $P_3$ on sähköteho eli laitoksen antoteho $P_\text{a}$. Hyötysuhteet kerrotaan keskenään, ei lasketa yhteen. Todellisessa voimalaitoksessa jokainen tekijä on pienempi kuin 1, joten ketjun hyötysuhde on pienempi kuin heikoimman vaiheen. Kuvassa tehot $P_1$, $P_2$ ja $P_3$ saadaan kertomalla edellisen pylvään teho vaiheen hyötysuhteella $\eta_1$, $\eta_2$ tai $\eta_3$.
 
 <svg viewBox="0 0 600 480" role="img" aria-label="Pylväskuvaaja siitä, miten teho pienenee energiaketjussa. Polttoaineteho P_o on 500 MW, kattilan jälkeen P1 on 460 MW, höyrykierron jälkeen P2 on 212 MW ja generaattorin ja muuntajan jälkeen P3 on 200 MW. Jokainen pylväs on edellistä matalampi, ja pylvään päällä oleva vaalea katkoviivalla rajattu osa on edellisessä vaiheessa hukkaan mennyt teho, ja jokaiseen on merkitty häviö: kattilassa 40 MW, höyrykierrossa 248 MW ja generaattorissa ja muuntajassa 12 MW. Vaiheiden hyötysuhteet ovat 0,92, 0,46 ja 0,945, ja niiden tulo on 0,40. Pylväät ovat mittakaavassa." style="max-width:100%;font-size:24px">
   <defs><linearGradient id="fy315-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc078"/><stop offset="1" stop-color="#e8590c"/></linearGradient></defs>

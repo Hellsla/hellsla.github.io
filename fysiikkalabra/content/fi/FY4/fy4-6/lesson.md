@@ -230,7 +230,7 @@ G_x &= G\sin\alpha \\
 G_y &= G\cos\alpha
 \end{aligned}
 ```
-missä $G_x$ on rinteen suuntainen komponentti (N) ja $G_y$ pintaa vastaan kohtisuora komponentti (N). Painon ja komponentin $G_y$ välinen kulma on sama $\alpha$ kuin rinteen kaltevuuskulma, koska kumpikin on kohtisuorassa omaa vastinsuoraansa vastaan: paino vaakatasoa ja $G_y$ rinnettä.
+missä $G_x$ on rinteen suuntainen komponentti (N) ja $G_y$ pintaa vastaan kohtisuora komponentti (N). Painon ja komponentin $G_y$ välinen kulma on sama $\alpha$ kuin rinteen kaltevuuskulma, koska paino on kohtisuorassa vaakatasoa vastaan ja $G_y$ kohtisuorassa rinnettä vastaan.
 
 <svg data-fig="kalteva" viewBox="0 0 600 380" role="img" aria-label="Kaksi kuvaa. Vasemmalla tilannekuva: laatikko on paikallaan puisella lankulla, joka nousee oikealle kulmassa alfa vaakatasoon nähden. Oikealla laatikon voimakuvio, laatikko kallistettuna suorakulmiona kuten lankulla: paino G keskipisteestä suoraan alas, tukivoima N alapinnasta kohtisuoraan pintaa vastaan ulospäin ja lepokitka alapinnan ylemmästä kulmasta pinnan suuntaisesti ylös rinnettä. Painon komponentit on piirretty katkoviivoin keskipisteestä: G x rinnettä alas ja G y kohtisuoraan pintaa kohti. Painon ja komponentin G y välinen kulma on alfa. Komponentti G y on yhtä pitkä kuin tukivoima ja G x yhtä pitkä kuin kitkavoima." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-6-kalteva.webp" x="0" y="0" width="600" height="386.2" preserveAspectRatio="none"/>

@@ -107,7 +107,7 @@ The cars move on together, so the collision is perfectly inelastic.
 
 In the horizontal direction the external forces do not change the momentum, so the horizontal momentum is conserved, and the collision is perfectly inelastic.
 
-(2) The swing: only the weight does work on the block and the bullet, because the force of the string is perpendicular to the motion and air resistance is neglected, so the mechanical energy is conserved. Kinetic energy cannot be used across the collision, because the collision is inelastic.
+(2) The swing: only the weight does work on the block and the bullet, because the force of the string is perpendicular to the motion and air resistance is neglected, so the mechanical energy is conserved. Kinetic energy cannot be assumed to be conserved in the collision, because the collision is inelastic.
 **Formula:** In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and the block is at rest at first, so $mv = (m + M)\,v'$ and $v' = \dfrac{mv}{m + M}$. In the swing the mechanical energy is conserved: $E_\text{k,start} + E_\text{p,start}$ equals $E_\text{k,end} + E_\text{p,end}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$, so $\tfrac12 (m + M)\,v'^2 + 0$ equals $0 + (m + M)\,gh$ and $h = \dfrac{v'^2}{2 \cdot g}$
 **Conversions:** $m = 10\,\text{g} = 0.010\,\text{kg}$, and finally $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $v' = \dfrac{0.010\,\text{kg} \cdot 400\,\text{m/s}}{2.010\,\text{kg}} = 1.990\,\text{m/s}$ and $h = \dfrac{(1.990\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.2018\,\text{m} = 20.18\,\text{cm}$
@@ -254,12 +254,12 @@ The correct answer is line 3. Check: when A bounces backwards, the momentum of B
 **Find:** the velocity of car A before the collision $v_\text{A}$ in $\text{km/h}$ and a conclusion about the claim
 **Principle:** The problem has two phases. (1) Sliding after the collision: the forces acting on the cars are the weight $\overline{G}$ downwards, the normal force $\overline{N}$ upwards and sliding friction $\overline{F}_\mu$ against the motion.
 
-The weight and the normal force cancel each other, so $N = (m_\text{A} + m_\text{B})\,g$ and the magnitude of the friction force is $\mu N$. Only friction does work, so according to the work–energy principle the kinetic energy changes into the work done by friction.
+The weight and the normal force cancel each other, so $N = (m_\text{A} + m_\text{B})\,g$ and the magnitude of the friction force is $\mu N$. Only friction does work, so according to the work–energy principle the decrease in kinetic energy is equal to the absolute value of the work done by friction.
 
 (2) The collision: we choose the direction of motion of car A as the positive direction. Friction and air resistance are neglected for the short time of the collision, so the total momentum is conserved.
 
-The cars stick together, so the collision is perfectly inelastic, and kinetic energy cannot be used across the collision.
-**Formula:** In the sliding the kinetic energy changes into the work done by friction: $E_\text{k} = W$, where $E_\text{k} = \tfrac12 mv^2$, $W = F_\mu s$, $F_\mu = \mu N$ and $N = (m_\text{A} + m_\text{B})\,g$, so $\tfrac12 (m_\text{A} + m_\text{B})\,v'^2 = \mu\,(m_\text{A} + m_\text{B})\,g\,s$ and $v' = \sqrt{2 \mu g s}$. In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v'$ and $v_\text{A} = \dfrac{(m_\text{A} + m_\text{B})\,v'}{m_\text{A}}$
+The cars stick together, so the collision is perfectly inelastic, and kinetic energy cannot be assumed to be conserved in it.
+**Formula:** In the sliding the decrease in kinetic energy is equal to the absolute value of the work done by friction: $E_\text{k} = W$, where $E_\text{k} = \tfrac12 mv^2$, $W = F_\mu s$, $F_\mu = \mu N$ and $N = (m_\text{A} + m_\text{B})\,g$, so $\tfrac12 (m_\text{A} + m_\text{B})\,v'^2 = \mu\,(m_\text{A} + m_\text{B})\,g\,s$ and $v' = \sqrt{2 \mu g s}$. In the collision $p_\text{before} = p_\text{after}$, where $p = mv$ and $v_\text{B} = 0$, so $m_\text{A} v_\text{A} = (m_\text{A} + m_\text{B})\,v'$ and $v_\text{A} = \dfrac{(m_\text{A} + m_\text{B})\,v'}{m_\text{A}}$
 **Conversions:** $m_\text{A} + m_\text{B} = 1100\,\text{kg} + 1400\,\text{kg} = 2500\,\text{kg}$, and finally $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** a) $v' = \sqrt{2 \cdot 0.60 \cdot 9.81\,\text{m/s}^2 \cdot 8.0\,\text{m}} = \sqrt{94.18}\,\text{m/s} = 9.704\,\text{m/s}$. The mass cancels out of the equation.
 

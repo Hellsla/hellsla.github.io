@@ -116,7 +116,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 \end{aligned}$$
 **Muunnokset:** Molemmat lämpötilat muutetaan kelvineiksi lisäämällä $273{,}15$: $T_\text{yö} = (-173 + 273{,}15)\,\text{K} = 100{,}15\,\text{K}$ ja $T_\text{päivä} = (127 + 273{,}15)\,\text{K} = 400{,}15\,\text{K}$.
 **Sijoitus:** $\dfrac{T_\text{päivä}}{T_\text{yö}} = \dfrac{400{,}15\,\text{K}}{100{,}15\,\text{K}} = 3{,}9955$
-**Vastaus:** $4{,}00$ kertaa. Lämpötilat on annettu täysinä asteina. Siksi kelvinlämpötilat $100\,\text{K}$ ja $400\,\text{K}$ tunnetaan kelvinin tarkkuudella. Kummassakin on kolme merkitsevää numeroa, joten myös osamäärässä on kolme.
+**Vastaus:** $4{,}00$. Lämpötilat on annettu täysinä asteina. Siksi kelvinlämpötilat $100\,\text{K}$ ja $400\,\text{K}$ tunnetaan kelvinin tarkkuudella. Kummassakin on kolme merkitsevää numeroa, joten myös osamäärässä on kolme.
 **Järkevyys:** Kelvineinä lämpötilat ovat noin $100\,\text{K}$ ja $400\,\text{K}$. Suhde on siis noin $4$. Päiväpuoli on lämpimämpi, joten suhde on yli $1$. Celsiusasteiden suhde olisi $\tfrac{127}{-173} \approx -0{,}73$. Sellainen vertailu ei ole järkevä.
 
 ## fy3-3-L2-05
@@ -141,7 +141,7 @@ $$\begin{aligned}
 \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
 \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
 \end{aligned}$$
-**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
+**Vastaus:** $1{,}7$. Vastauksessa on kaksi merkitsevää numeroa, kuten laskussa $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
 **Järkevyys:** Jäähtyvän veden lasku hidastuu. Siksi suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$ eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
@@ -293,5 +293,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään.
+**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Lukemavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään.
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

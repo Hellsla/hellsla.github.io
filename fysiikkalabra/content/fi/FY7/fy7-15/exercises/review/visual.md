@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 17878c660ef09ea0
+CONTENT-HASH: 90e466a0e4befe3c
 
 ## Blocking
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-15.html with the solutions open (changed steps only).
-- Cards: 15-17, 15-24 with the newly shown approved figure polarisaattorit-ratkaisu (also enlarged: labels legible, nothing clipped).
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; open L3-1280-7 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

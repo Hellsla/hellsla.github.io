@@ -1,0 +1,387 @@
+{
+ "title": "Bonjour ! Esittele itsesi",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**Tervehdi** ja esittele itsesi",
+    "**Tu** vai **vous**?",
+    "Ranskan äänteet suomenkieliselle"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Yksi pieni sana",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi yksi pieni sana, bonjour, voi ratkaista, miten koko keskustelu Ranskassa alkaa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "tilanne",
+   "id": "iter",
+   "title": "Vierailu ITERiin",
+   "left": [
+    {
+     "p": "Kuvittele, että luokkasi vierailee **ITERissä**, kansainvälisessä fuusiokoelaitoksessa, jota rakennetaan (marraskuussa 2026) Cadarachen tutkimuskeskuksen viereen Provencessa.",
+     "f": false
+    },
+    {
+     "p": "Muutama kohteliaasti sanottu ranskankielinen fraasi avaa ovia.",
+     "f": true
+    },
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Harjoittelutilanne: vierailua ei ole varattu.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "evening",
+   "title": "Hotellissa",
+   "left": [
+    {
+     "p": "On ilta. **Miten tervehdit tuntematonta aikuista vastaanotossa?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "Salut !"
+      },
+      {
+       "text": "Bonsoir, madame.",
+       "right": true
+      },
+      {
+       "text": "Bonjour, madame."
+      }
+     ]
+    },
+    {
+     "p": "**B.** Bonsoir on iltatervehdys sekä tavatessa että lähtiessä. Salut sopii vain kavereille ja ikätovereille.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tuvous",
+   "title": "Tu vai vous?",
+   "left": [
+    {
+     "p": "**Tu** on yhdelle hyvin tuntemallesi: ystävälle, perheenjäsenelle, luokkakaverille, lapselle.",
+     "f": false
+    },
+    {
+     "p": "**Vous** on tuntemattomalle aikuiselle sekä muodollisiin tilanteisiin ja työtilanteisiin: vastaanottovirkailijalle, insinöörille, professorille.",
+     "f": true
+    },
+    {
+     "p": "**Vous** on myös ainoa sana kahdelle tai useammalle.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/who",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "engineer",
+   "title": "Tapaat insinöörin",
+   "left": [
+    {
+     "p": "**Tu vai vous? Ja milloin saa vaihtaa?**",
+     "f": false
+    },
+    {
+     "p": "Aloita jokaisen aikuisen kanssa **vous**-muodolla.",
+     "f": "g1"
+    },
+    {
+     "p": "Vaihda **tu**-muotoon vain, kun toinen ehdottaa sitä. Takaisin tu-muodosta vous-muotoon palataan harvoin.",
+     "f": "g2"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/change",
+     "f": "g2"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "greetings",
+   "title": "Kolme tervehdystä",
+   "left": [
+    {
+     "p": "**Bonjour**: kenelle tahansa päivällä. Kohteliaasti lisää madame tai monsieur.",
+     "f": false
+    },
+    {
+     "p": "**Bonsoir**: illalla sekä tavatessa että lähtiessä.",
+     "f": true
+    },
+    {
+     "p": "**Salut**: hei ja heippa, vain kavereille ja ikätovereille.",
+     "f": true
+    },
+    {
+     "p": "Ranskassa sanotaan bonjour ennen mitään muuta. Ilman sitä aloittaminen voi kuulostaa töykeältä.",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/greetings",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ask",
+   "title": "Kysy: tu vai vous",
+   "left": [
+    {
+     "p": "**tu** · **vous**",
+     "f": false
+    },
+    {
+     "p": "**Comment tu t’appelles ? · Comment vous appelez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mikä sinun nimesi / teidän nimenne on?",
+     "f": false
+    },
+    {
+     "p": "**Comment ça va ? · Comment allez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mitä kuuluu?",
+     "f": false
+    },
+    {
+     "p": "**Tu viens d’où ? · D’où venez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Mistä olet / olette kotoisin?",
+     "f": false
+    },
+    {
+     "p": "**Tu habites où ? · Où habitez-vous ?**",
+     "f": false
+    },
+    {
+     "p": "Missä asut / asutte?",
+     "f": false
+    },
+    {
+     "p": "**Tu parles anglais ? · Parlez-vous anglais ?**",
+     "f": false
+    },
+    {
+     "p": "Puhutko / puhutteko englantia?",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "answer",
+   "title": "Vastaa",
+   "left": [
+    {
+     "symbols": [
+      [
+       "Je m’appelle …",
+       "Nimeni on …"
+      ],
+      [
+       "Ça va bien, merci.",
+       "Hyvää, kiitos."
+      ],
+      [
+       "Je vais bien, merci.",
+       "Voin hyvin, kiitos. (vous-muotoon)"
+      ],
+      [
+       "Je parle un peu français.",
+       "Puhun vähän ranskaa."
+      ],
+      [
+       "Je viens de Finlande.",
+       "Olen Suomesta."
+      ],
+      [
+       "Je suis finlandais(e).",
+       "Olen suomalainen."
+      ],
+      [
+       "J’habite à Espoo.",
+       "Asun Espoossa."
+      ]
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "silent",
+   "title": "Mykät loppukirjaimet",
+   "left": [
+    {
+     "p": "Useimmat sanan lopun konsonantit ovat mykkiä, samoin pidempien sanojen loppu-e (ei sanoissa je tai le).",
+     "f": false
+    },
+    {
+     "p": "Isot kirjaimet ovat painollinen tavu. ã on nasaalivokaali.",
+     "f": true
+    },
+    {
+     "p": "Lopun c, r, f tai l äännetään usein, kuten sanan bonsoir r.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/silent",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "finn",
+   "title": "Yksi kirjain, kaksi ääntämystä",
+   "left": [
+    {
+     "p": "**Miksi finlandais (poika) ja finlandaise (tyttö) kuulostavat erilaisilta?**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/finland",
+     "f": true
+    },
+    {
+     "p": "Sanassa finlandais s on mykkä. Sanassa finlandaise s ei ole enää sanan lopussa, joten se kuuluu z-äänenä.",
+     "f": true
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "nasal",
+   "title": "R-äänne ja nasaalivokaalit",
+   "left": [
+    {
+     "p": "Ranskan **r** muodostetaan kurkussa, kuin pehmeä kurlaus: Bonjour, merci, au revoir.",
+     "f": false
+    },
+    {
+     "p": "Kun **an, en, on, in, un** on sanan lopussa tai muun konsonantin kuin n:n tai m:n edellä, ilma kulkee nenän kautta eikä n:ää äännetä: bonjour, bien, Finlande, un peu.",
+     "f": "g1"
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/nasal",
+     "f": "g1"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "liaison",
+   "title": "Liaison eli sidonta",
+   "left": [
+    {
+     "p": "Mykkä loppukonsonantti **sidotaan** usein seuraavaan sanaan, kun se alkaa vokaalilla tai mykällä h:lla.",
+     "f": false
+    },
+    {
+     "p": "Sanan vous ja verbin välissä sidonta on pakollinen, ja s ääntyy kuin z.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/liaison",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "friendly",
+   "title": "Suomalaiselle tutut äänteet",
+   "left": [
+    {
+     "p": "u, ou, eu ja é ovat lähellä suomen äänteitä.",
+     "f": false
+    },
+    {
+     "p": "Sanojen je ja bonjour j on kuin englannin sanan pleasure s.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/finnish",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "safe",
+   "title": "Kun et ole varma",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "Valitse **Bonjour** ja **vous**: hieman liian kohtelias on harvoin virhe.",
+     "f": false
+    }
+   ],
+   "pen": false,
+   "layout": "hero"
+  }
+ ]
+}

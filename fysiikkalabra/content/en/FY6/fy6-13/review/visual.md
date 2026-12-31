@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d4c8105063c3b635
+CONTENT-HASH: 2480d3ab8bcdbe10
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-13-sim-390, fig-1–5, 8–11-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Conclusion card and of the changed theory paragraph ($300\,\text{V}$).
+Batch delta review of the B 1220 content corrections (en): the two "proportional to the product" sentences (rows 65, 66), formulas intact. Read in context. The rest stands on the previous PASS.

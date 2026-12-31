@@ -1,0 +1,9 @@
+[
+ {
+  "avain": "sims.fy6-4.selite",
+  "tiedosto": "lang/fi.json",
+  "tunnus": "fy6-4/22",
+  "nyt": "Pisteiden nopeus kuvaa virran suuruutta, suunta on sovittu virran suunta plusnavasta miinusnapaan.",
+  "ehdotus": "Pisteiden nopeus kuvaa virran suuruutta. Pisteet liikkuvat sovitun virran suuntaan plusnavasta miinusnapaan."
+ }
+]

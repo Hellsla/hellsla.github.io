@@ -24,7 +24,7 @@
       "stage": "herata",
       "type": "choice",
       "title": "Kertaa: aallonpituus ja taajuus hehkuvassa raudassa",
-      "prompt": "Hehkuvan raudan punaisen valon aallonpituus on $700\\,\\text{nm}$ ja violetin valon $400\\,\\text{nm}$. Molempien nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Kumpi valo on taajuudeltaan suurempi?",
+      "prompt": "Hehkuvan raudan punaisen valon aallonpituus on $700\\,\\text{nm}$ ja violetin valon $400\\,\\text{nm}$. Molempien nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Kumman valon taajuus on suurempi?",
       "choices": [
         {
           "text": "Violetti, koska sen aallonpituus on lyhyempi.",
@@ -119,7 +119,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: huipun paikka ja lämpötila",
-      "intro": "Testaa ennuste 1. Aallonpituusalue on lyhyet aallonpituudet; muuta vain lämpötilaa. Kirjaa ainakin lämpötilat $3000\\,\\text{K}$, $4500\\,\\text{K}$ ja $6000\\,\\text{K}$, halutessasi muitakin. Laske jokaiselle riville tulo $\\lambda_\\text{max} T$.",
+      "intro": "Testaa ennuste 1. Aallonpituusalue on lyhyet aallonpituudet; muuta vain lämpötilaa. Kirjaa mittaukset ainakin lämpötiloissa $3000\\,\\text{K}$, $4500\\,\\text{K}$ ja $6000\\,\\text{K}$, halutessasi muissakin. Laske jokaiselle riville tulo $\\lambda_\\text{max} T$.",
       "initial": {
         "T": 3000,
         "alue": "lyhyt"
@@ -154,7 +154,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kylmät kappaleet",
-      "intro": "Testaa ennuste 2. Aallonpituusalue on nyt pitkät aallonpituudet. Kirjaa huoneenlämpö $300\\,\\text{K}$ ja ainakin yksi lämpötila väliltä $600$–$900\\,\\text{K}$. Katso Lukemat-riviltä myös näkyvän valon osuus ja hehkun väri.",
+      "intro": "Testaa ennuste 2. Aallonpituusalue on nyt pitkät aallonpituudet. Kirjaa mittaukset huoneenlämmössä $300\\,\\text{K}$ ja ainakin yhdessä lämpötilassa väliltä $600$–$900\\,\\text{K}$. Katso Lukemat-riviltä myös näkyvän valon osuus ja hehkun väri.",
       "initial": {
         "T": 300,
         "alue": "pitka"
@@ -340,12 +340,12 @@
       "type": "explain",
       "title": "3. Selitä: Aurinko ja ihminen",
       "prompt": "Selitä, miksi Auringon säteilyn spektrin huippu on näkyvän valon alueella mutta ihmisen kehon säteilyn huippu infrapuna-alueella. Selitä myös, miksi lämpökamera näkee ihmisen pimeässä, vaikka silmä ei näe.",
-      "model": "Sekä Aurinko että ihmisen iho säteilevät likimain kuin musta kappale, jonka spektri riippuu vain pintalämpötilasta. Wienin siirtymälain $\\lambda_\\text{max} T = b$ mukaan huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan. Auringon pinta on noin $5800\\,\\text{K}$, joten huippu on noin $500\\,\\text{nm}$:n kohdalla näkyvän valon alueella. Iho on noin $307\\,\\text{K}$ eli noin $19$ kertaa kylmempi, joten huippu on noin $19$ kertaa pidemmällä aallonpituudella, noin $9{,}4\\,\\mu\\text{m}$:n kohdalla infrapuna-alueella. Ihminen säteilee siis itse, myös pimeässä, mutta lähes kaikki säteily on infrapunaa, jota silmä ei havaitse. Lämpökamera mittaa infrapunasäteilyä aallonpituuksilla noin $8$–$14\\,\\mu\\text{m}$, joten se näkee ihmisen ilman valoa.",
+      "model": "Sekä Aurinko että ihmisen iho säteilevät likimain kuin musta kappale, jonka spektri riippuu vain pintalämpötilasta. Wienin siirtymälain $\\lambda_\\text{max} T = b$ mukaan huipun aallonpituus on kääntäen verrannollinen absoluuttiseen lämpötilaan. Auringon pinta on noin $5800\\,\\text{K}$, joten huippu on noin $500\\,\\text{nm}$:n kohdalla näkyvän valon alueella. Ihon lämpötila on noin $307\\,\\text{K}$. Auringon pintalämpötila on siis noin $19$-kertainen ihon lämpötilaan verrattuna, joten ihon säteilyn huipun aallonpituus on noin $19$-kertainen Auringon huippuun verrattuna. Huippu on noin $9{,}4\\,\\mu\\text{m}$:n kohdalla infrapuna-alueella. Ihminen säteilee siis itse, myös pimeässä, mutta lähes kaikki säteily on infrapunaa, jota silmä ei havaitse. Lämpökamera mittaa infrapunasäteilyä aallonpituuksilla noin $8$–$14\\,\\mu\\text{m}$, joten se näkee ihmisen ilman valoa.",
       "criteria": [
-        "Kerron, että spektrin huipun paikka riippuu vain pintalämpötilasta ja kuumemman kappaleen huippu on lyhyemmällä aallonpituudella.",
-        "Käytän Wienin siirtymälakia tai vertaan lämpötiloja kelvineinä: noin $5800\\,\\text{K}$ ja $307\\,\\text{K}$.",
-        "Selitän, että ihminen säteilee itse ja että säteily on lähes kokonaan infrapunaa, jota silmä ei näe.",
-        "Kerron, että lämpökamera havaitsee infrapunasäteilyä ja siksi näkee ihmisen ilman valoa."
+        "Kerroin, että spektrin huipun paikka riippuu vain pintalämpötilasta ja kuumemman kappaleen huippu on lyhyemmällä aallonpituudella.",
+        "Käytin Wienin siirtymälakia tai vertasin lämpötiloja kelvineinä: noin $5800\\,\\text{K}$ ja $307\\,\\text{K}$.",
+        "Selitin, että ihminen säteilee itse ja että säteily on lähes kokonaan infrapunaa, jota silmä ei näe.",
+        "Kerroin, että lämpökamera havaitsee infrapunasäteilyä ja siksi näkee ihmisen ilman valoa."
       ],
       "optional": true
     },

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 143b048efeb851d2
+CONTENT-HASH: b4c1ed5e8db0a849
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy: "ominaislämpökapasiteetti" ja "ominaissulamislämpö" voisi selittää ensimmäisellä kerralla.
+None.
 
 ## Checked
-- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
-- Delta: astian lämpenemisen ja häviöiden rajaus lisätty kaikkiin konteksteihin ja kieliin; selkeä.
-- Hash alussa ja lopussa 143b048efeb851d2.
+Lumen tilanneteksti.

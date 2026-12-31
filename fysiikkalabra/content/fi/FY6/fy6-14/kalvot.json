@@ -23,7 +23,7 @@
   {
    "type": "tilanne",
    "id": "miksi",
-   "title": "Miksi LED syttyy vain toisin päin?",
+   "title": "Miksi LED syttyy vain oikein päin kytkettynä?",
    "cols": "c64",
    "left": [
     {
@@ -260,7 +260,7 @@
      "f": false
     },
     {
-     "p": "**b)** Kuinka suuri teho muuttuu vastuksessa sen sisäenergiaksi?",
+     "p": "**b)** Kuinka suurella teholla sähköenergiaa muuttuu vastuksen sisäenergiaksi?",
      "f": false
     }
    ],

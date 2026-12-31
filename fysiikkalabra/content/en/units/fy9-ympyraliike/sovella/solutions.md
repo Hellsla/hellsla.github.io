@@ -1,9 +1,9 @@
 ## fy9-ympyraliike-s1
 
 ### a)
-**Given:** mass of the trailer $m_\text{t} = 165\,\text{kg}$ and centre of gravity at the distance $r_\text{t} = 0.58\,\text{m}$ in front of the axle; mass of the boat and the motor $m_\text{b} = 430\,\text{kg}$ and centre of gravity at the distance $r_\text{b} = 0.12\,\text{m}$ in front of the axle; coupling at the distance $r_\text{k} = 3.25\,\text{m}$ in front of the axle; $g = 9.81\,\text{m/s}^2$
-**Find:** the vertical force $F$ of the coupling on the drawbar and the nose weight $F : g$
-**Principle:** Choose the trailer and the boat together as the body. In the free-body diagram the forces on them are the weight of the trailer $\overline{G}_\text{t}$ and the weight of the boat $\overline{G}_\text{b}$ down from the centres of gravity, the normal force of the ground $\overline{N}$ up at the wheels and the force of the coupling $\overline{F}$ up at the end of the drawbar. At rest the horizontal force of the coupling is zero.
+**Given:** mass of the trailer $m_\text{t} = 165\,\text{kg}$ and centre of gravity at the distance $r_\text{t} = 0.58\,\text{m}$ in front of the axle; mass of the boat and the motor $m_\text{b} = 430\,\text{kg}$ and centre of gravity at the distance $r_\text{b} = 0.12\,\text{m}$ in front of the axle; tow hitch at the distance $r_\text{k} = 3.25\,\text{m}$ in front of the axle; $g = 9.81\,\text{m/s}^2$
+**Find:** the vertical force $F$ of the tow hitch on the drawbar and the nose weight $F : g$
+**Principle:** Choose the trailer and the boat together as the body. In the free-body diagram the forces on them are the weight of the trailer $\overline{G}_\text{t}$ and the weight of the boat $\overline{G}_\text{b}$ down from the centres of gravity, the normal force of the ground $\overline{N}$ up at the wheels and the force of the tow hitch $\overline{F}$ up at the end of the drawbar. At rest the horizontal force of the tow hitch is zero.
 
 The trailer is at rest, so it is in equilibrium: the sum of the forces and the sum of the moments are zero. The axle is chosen as the pivot point, so the lever arm of the unknown normal force is zero. The forces are vertical and the distances horizontal, so the distances are the lever arms of the forces (chapter *Equilibrium of a body: forces and moments*).
 **Formula:** $F r_\text{k} - m_\text{t} g\, r_\text{t} - m_\text{b} g\, r_\text{b} = 0$, so $F = \dfrac{(m_\text{t} r_\text{t} + m_\text{b} r_\text{b})\,g}{r_\text{k}}$ and the nose weight is $m_\text{n} = \dfrac{F}{g} = \dfrac{m_\text{t} r_\text{t} + m_\text{b} r_\text{b}}{r_\text{k}}$
@@ -18,17 +18,17 @@ The trailer is at rest, so it is in equilibrium: the sum of the forces and the s
 \end{aligned}
 $$, so $F = \dfrac{1445\,\text{N} \cdot \text{m}}{3.25\,\text{m}} = 444.6\,\text{N}$, and the nose weight is $\dfrac{444.6\,\text{N}}{9.81\,\text{m/s}^2} = 45.3\,\text{kg}$.
 **Answer:** $F \approx 440\,\text{N}$ and the nose weight about $45\,\text{kg}$, two significant figures like the distances of the centres of gravity $0.58\,\text{m}$ and $0.12\,\text{m}$. The nose weight is below the lower limit of the instructions, $50\,\text{kg}$.
-**Reasonableness:** The common centre of gravity is $\tfrac{147.3\,\text{kg} \cdot \text{m}}{595\,\text{kg}} \approx 0.25\,\text{m}$ in front of the axle, that is, about $\tfrac{0.25}{3.25} \approx 8\,\%$ of the distance of the coupling. So the coupling carries about $8\,\%$ of the total mass $595\,\text{kg}$, about $45\,\text{kg}$, as found.
+**Reasonableness:** The common centre of gravity is $\tfrac{147.3\,\text{kg} \cdot \text{m}}{595\,\text{kg}} \approx 0.25\,\text{m}$ in front of the axle, that is, about $\tfrac{0.25}{3.25} \approx 8\,\%$ of the distance of the tow hitch. So the tow hitch carries about $8\,\%$ of the total mass $595\,\text{kg}$, about $45\,\text{kg}$, as found.
 
 ### b)
 **Given:** from part a $F = 444.6\,\text{N}$; masses $m_\text{t} = 165\,\text{kg}$ and $m_\text{b} = 430\,\text{kg}$; $g = 9.81\,\text{m/s}^2$
 **Find:** the normal force $N$ of the ground on the wheels
-**Principle:** The trailer is at rest, so the sum of the vertical forces is zero: the upward normal force and the force of the coupling together carry the weights of the trailer and the boat (chapter *Equilibrium of a body: forces and moments*).
+**Principle:** The trailer is at rest, so the sum of the vertical forces is zero: the upward normal force and the force of the tow hitch together carry the weights of the trailer and the boat (chapter *Equilibrium of a body: forces and moments*).
 **Formula:** $N + F - (m_\text{t} + m_\text{b})g = 0$, so $N = (m_\text{t} + m_\text{b})g - F$
 **Conversions:** Finally $1\,\text{N} = 0.001\,\text{kN}$.
 **Substitution:** $N = 595\,\text{kg} \cdot 9.81\,\text{m/s}^2 - 444.6\,\text{N} = 5837\,\text{N} - 444.6\,\text{N} = 5392\,\text{N} = 5.39\,\text{kN}$
 **Answer:** $N \approx 5.39\,\text{kN}$, three significant figures, because most of it comes from the weight, whose masses are given to three figures.
-**Reasonableness:** The wheels carry $\tfrac{5392}{5837} \approx 92\,\%$ of the weight, because the common centre of gravity is close to the axle. The normal force corresponds to a mass of about $550\,\text{kg}$, and the masses total $595\,\text{kg}$: the coupling and the wheels together carry the whole weight.
+**Reasonableness:** The wheels carry $\tfrac{5392}{5837} \approx 92\,\%$ of the weight, because the common centre of gravity is close to the axle. The normal force corresponds to a mass of about $550\,\text{kg}$, and the masses total $595\,\text{kg}$: the tow hitch and the wheels together carry the whole weight.
 
 ### c)
 **Given:** target nose weight $m_\text{n} = 60\,\text{kg}$; the masses and distances of part a; the boat moved forwards by $\Delta x$
@@ -45,18 +45,18 @@ m_\text{b} \Delta x &= 195\,\text{kg} \cdot \text{m} \\
 \end{aligned}
 $$, so $\Delta x = \dfrac{47.7\,\text{kg} \cdot \text{m}}{430\,\text{kg}} = 0.1109\,\text{m} = 0.1109 \cdot 100\,\text{cm} = 11.1\,\text{cm}$
 **Answer:** The boat is moved about $11\,\text{cm}$ forwards, two significant figures like the distances of the centres of gravity.
-**Reasonableness:** When $430\,\text{kg}$ moves $0.111\,\text{m}$, the moment grows by $47.7\,\text{kg} \cdot \text{m}$, and divided by the lever arm of the coupling, $3.25\,\text{m}$, it adds $\tfrac{47.7}{3.25}\,\text{kg} \approx 15\,\text{kg}$ to the nose weight: $45\,\text{kg} + 15\,\text{kg} = 60\,\text{kg}$. A small move is enough, because the boat is heavy.
+**Reasonableness:** When $430\,\text{kg}$ moves $0.111\,\text{m}$, the moment grows by $47.7\,\text{kg} \cdot \text{m}$, and divided by the lever arm of the tow hitch, $3.25\,\text{m}$, it adds $\tfrac{47.7}{3.25}\,\text{kg} \approx 15\,\text{kg}$ to the nose weight: $45\,\text{kg} + 15\,\text{kg} = 60\,\text{kg}$. A small move is enough, because the boat is heavy.
 
 ### d)
 **Find:** how $30\,\text{kg}$ loaded behind the axle changes the nose weight, and why too small a nose weight is dangerous
-**Principle:** A weight behind the axle turns the trailer about the axle in the opposite direction to the weights in front of the axle, so it reduces the moment the coupling has to provide (chapter *Equilibrium of a body: forces and moments*).
-**Model answer:** The moment of the load about the axle is $30\,\text{kg} \cdot g \cdot 1.40\,\text{m}$, and it reduces the moment of the coupling force. The nose weight decreases by $\tfrac{30\,\text{kg} \cdot 1.40\,\text{m}}{3.25\,\text{m}} \approx 13\,\text{kg}$, from the $45\,\text{kg}$ of part a to about $32\,\text{kg}$. If there were even more load at the back, the common centre of gravity of the trailer and the load would move behind the axle.
+**Principle:** A weight behind the axle turns the trailer about the axle in the opposite direction to the weights in front of the axle, so it reduces the moment the tow hitch has to provide (chapter *Equilibrium of a body: forces and moments*).
+**Model answer:** The moment of the load about the axle is $30\,\text{kg} \cdot g \cdot 1.40\,\text{m}$, and it reduces the moment of the tow hitch force. The nose weight decreases by $\tfrac{30\,\text{kg} \cdot 1.40\,\text{m}}{3.25\,\text{m}} \approx 13\,\text{kg}$, from the $45\,\text{kg}$ of part a to about $32\,\text{kg}$. If there were even more load at the back, the common centre of gravity of the trailer and the load would move behind the axle.
 
-Then the nose weight would be negative: the coupling would have to pull the drawbar down, and the trailer would lift the rear of the car. The normal force on the rear wheels, and so the upper limit of their static friction, would decrease, and the grip in braking and on bends weakens. A small positive nose weight keeps the centre of gravity of the trailer in front of the axle. That is why a heavy load is placed at the axle or a little in front of it.
+Then the nose weight would be negative: the tow hitch would have to pull the drawbar down, and the trailer would lift the rear of the car. The normal force on the rear wheels, and so the upper limit of their static friction, would decrease, and the grip in braking and on bends weakens. A small positive nose weight keeps the centre of gravity of the trailer in front of the axle. That is why a heavy load is placed at the axle or a little in front of it.
 
 ### Yleisiä virheitä
-- Moments are taken about the coupling, but the normal force $N$ is not included, or both $N$ and its lever arm about the axle are written into the moment condition.
-- Distances are measured from the wrong place: the distances of the centres of gravity are from the axle, and the lever arm of the coupling force is $3.25\,\text{m}$, not $3.25\,\text{m} - 0.58\,\text{m}$.
+- Moments are taken about the tow hitch, but the normal force $N$ is not included, or both $N$ and its lever arm about the axle are written into the moment condition.
+- Distances are measured from the wrong place: the distances of the centres of gravity are from the axle, and the lever arm of the tow hitch force is $3.25\,\text{m}$, not $3.25\,\text{m} - 0.58\,\text{m}$.
 - The nose weight is given with newtons and mass mixed up: $445\,\text{N}$ is not $445\,\text{kg}$.
 - In part d the weight loaded behind the axle is added to the nose weight, although its moment is in the opposite direction.
 

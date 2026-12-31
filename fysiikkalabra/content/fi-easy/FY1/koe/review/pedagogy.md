@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 682971fb0af6d95f
+CONTENT-HASH: c64e97405e5d90bb
 
 ## Blocking
 None.
@@ -10,4 +10,7 @@ None.
 - Still open, not rechecked: k5 b, the aluminium tick gives the copper alternative only in the detail.
 
 ## Checked
-Mode: delta. Parts 1 e and 1 j, their solutions, the common-mistake line and skill fy1-8: e tests scale and order of magnitude (2.7e5, so 10^5; 10^27 is a real exponent error); j tests variable control with plausible distractors (only repeats, changing ball, changing floor) and its justification repairs each. No answer shown before the solution is opened; legible at 390 px.
+- Delta of the FY1 language edit only: git diff origin/main HEAD of this folder, each changed sentence read in the diff and in context where its meaning depends on it.
+- Meaning, numbers, answers and points are unchanged; nothing new is disclosed before the student acts.
+- Not checked: unchanged text, figures, captures, phone layout, physics (science review).
+- Two changes in k5 criteria ("kolmasosa mitatusta tiheydestä"; "ero välin ylärajaan on pieni"): both clearer than before.

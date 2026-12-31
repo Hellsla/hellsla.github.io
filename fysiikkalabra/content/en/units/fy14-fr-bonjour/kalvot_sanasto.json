@@ -1,0 +1,17 @@
+{"slides": {
+  "title": [["fr-bonjour"], ["fr-tu"], ["fr-vous"]],
+  "why": [["fr-bonjour"]],
+  "iter": [["research-centre"]],
+  "evening": [],
+  "tuvous": [["fr-tu"], ["fr-vous"]],
+  "engineer": [["fr-tu"], ["fr-vous"]],
+  "greetings": [["fr-bonjour"], ["fr-bonsoir", "left2"], ["fr-salut", "left3"]],
+  "ask": [],
+  "answer": [],
+  "silent": [["silent-letter"]],
+  "finn": [],
+  "nasal": [["nasal-vowel"]],
+  "liaison": [["fr-liaison"]],
+  "friendly": [],
+  "safe": [["fr-bonjour"], ["fr-vous"]]
+}}

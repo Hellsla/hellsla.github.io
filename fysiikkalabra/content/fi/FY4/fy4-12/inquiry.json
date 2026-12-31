@@ -82,7 +82,7 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "Auto lähtee levosta kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Pyöräilijä on $16\\,\\text{m}$ auton edellä ja ajaa tasaisella nopeudella $6{,}0\\,\\text{m/s}$. Auto saavuttaa pyöräilijän ja ohittaa hänet. Miten kappaleiden nopeudet ovat keskenään ohitushetkellä?",
+      "prompt": "Auto lähtee levosta kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Pyöräilijä on $16\\,\\text{m}$ auton edellä ja ajaa tasaisella nopeudella $6{,}0\\,\\text{m/s}$. Auto saavuttaa pyöräilijän ja ohittaa hänet. Kumpi on ohitushetkellä nopeampi, vai ovatko nopeudet yhtä suuret?",
       "choices": [
         {
           "text": "Auton nopeus on pienempi kuin pyöräilijän, koska auto lähti levosta.",
@@ -99,7 +99,7 @@
         },
         {
           "text": "Nopeuksia ei voi verrata, ennen kuin tiedetään, missä ohitus tapahtuu.",
-          "feedback": "Nopeudet voi verrata heti, kun tunnetaan hetki: se on se hetki, jolloin paikat ovat samat. Paikka ei vaikuta siihen, kumpi kappale on nopeampi. Mallin arvoissa ohitushetkellä auto on nopeampi."
+          "feedback": "Nopeuksia voi verrata heti, kun ohitushetki tunnetaan: se on hetki, jolloin paikat ovat samat. Paikka ei vaikuta siihen, kumpi kappale on nopeampi. Mallin arvoissa ohitushetkellä auto on nopeampi."
         }
       ]
     },
@@ -153,7 +153,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kohtaaminen vastakkain",
-      "intro": "Testaa ennuste 1. Alkutila valitsee tapauksen 1, jossa kappaleet liikkuvat vastakkain. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 5{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$, ja etsi hetki, jolloin kappaleet ovat samassa paikassa.",
+      "intro": "Testaa ennuste 1. Paina *Alkutila*: näkyviin tulee tapaus 1, jossa kappaleet liikkuvat vastakkain. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 5{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$, ja etsi hetki, jolloin kappaleet ovat samassa paikassa.",
       "initial": {
         "tapaus": "1",
         "t": 0
@@ -205,7 +205,7 @@
             "feedback": "Tämä on kohtaamishetki sekunteina. Kysyttiin paikkaa, joten lue paikkasarake samalta riviltä."
           }
         ],
-        "solution": "**Annettu:** taulukosta hetkellä $t = 10\\,\\text{s}$ kappaleiden paikat $x_\\text{A} = 50\\,\\text{m}$ ja $x_\\text{B} = 50\\,\\text{m}$; paikkojen ero $x_\\text{B} - x_\\text{A} = 0$\n\n**Kysytty:** kohtaamispaikka $x$ yksikössä $\\text{m}$\n\n**Periaate:** Kappaleet kohtaavat, kun ne ovat samassa paikassa samalla hetkellä eli $x_\\text{A} = x_\\text{B}$. Taulukossa se on rivi, jolla paikkojen ero on nolla, ja kohtaamispaikka luetaan samalta riviltä.\n\n**Kaava:** $x_\\text{A} = x_\\text{B}$, eli $10 + 4{,}0\\,t = 70 - 2{,}0\\,t$. Ajaksi tulee $t = \\dfrac{70\\,\\text{m} - 10\\,\\text{m}}{4{,}0\\,\\text{m/s} + 2{,}0\\,\\text{m/s}}$, ja paikaksi $x = x_{0\\text{A}} + v_\\text{A}\\,t$\n\n**Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $t = \\dfrac{60\\,\\text{m}}{6{,}0\\,\\text{m/s}} = 10\\,\\text{s}$ ja $x = 10\\,\\text{m} + 4{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 50\\,\\text{m}$\n\n**Vastaus:** $50\\,\\text{m}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** B:n paikka on $$\\begin{aligned} &70\\,\\text{m} - 2{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} \\\\ &= 50\\,\\text{m} \\end{aligned}$$, sama kuin A:n. Kohtaamispaikka on alkupaikkojen $10\\,\\text{m}$ ja $70\\,\\text{m}$ välissä. A on kulkenut $40\\,\\text{m}$ ja B $20\\,\\text{m}$, kaksi kertaa lyhyemmän matkan, koska B on kaksi kertaa hitaampi."
+        "solution": "**Annettu:** taulukosta hetkellä $t = 10\\,\\text{s}$ kappaleiden paikat $x_\\text{A} = 50\\,\\text{m}$ ja $x_\\text{B} = 50\\,\\text{m}$; paikkojen ero $x_\\text{B} - x_\\text{A} = 0$\n\n**Kysytty:** kohtaamispaikka $x$ yksikössä $\\text{m}$\n\n**Periaate:** Kappaleet kohtaavat, kun ne ovat samassa paikassa samalla hetkellä eli $x_\\text{A} = x_\\text{B}$. Taulukossa se on rivi, jolla paikkojen ero on nolla, ja kohtaamispaikka luetaan samalta riviltä.\n\n**Kaava:** $x_\\text{A} = x_\\text{B}$, eli $10 + 4{,}0\\,t = 70 - 2{,}0\\,t$. Ajaksi tulee $t = \\dfrac{70\\,\\text{m} - 10\\,\\text{m}}{4{,}0\\,\\text{m/s} + 2{,}0\\,\\text{m/s}}$, ja paikaksi $x = x_{0\\text{A}} + v_\\text{A}\\,t$\n\n**Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $t = \\dfrac{60\\,\\text{m}}{6{,}0\\,\\text{m/s}} = 10\\,\\text{s}$ ja $x = 10\\,\\text{m} + 4{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} = 50\\,\\text{m}$\n\n**Vastaus:** $50\\,\\text{m}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** B:n paikka on $$\\begin{aligned} &70\\,\\text{m} - 2{,}0\\,\\text{m/s} \\cdot 10\\,\\text{s} \\\\ &= 50\\,\\text{m} \\end{aligned}$$, sama kuin A:n. Kohtaamispaikka on alkupaikkojen $10\\,\\text{m}$ ja $70\\,\\text{m}$ välissä. A on kulkenut $40\\,\\text{m}$ ja B $20\\,\\text{m}$ eli puolet A:n matkasta, koska B:n nopeus on puolet A:n nopeudesta."
       }
     },
     {
@@ -213,7 +213,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: auto lähtee levosta",
-      "intro": "Testaa ennusteet 2 ja 3. Alkutila valitsee tapauksen 3: auto lähtee levosta ja pyöräilijä on $16\\,\\text{m}$ edellä. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 3{,}0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 12\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa, ja katso, mitä etumatkalle tapahtuu.",
+      "intro": "Testaa ennusteet 2 ja 3. Paina *Alkutila*: näkyviin tulee tapaus 3: auto lähtee levosta ja pyöräilijä on $16\\,\\text{m}$ edellä. Kirjaa lukemat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 3{,}0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 12\\,\\text{s}$. Etsi hetki, jolloin kappaleet ovat samassa paikassa, ja katso, mitä etumatkalle tapahtuu.",
       "initial": {
         "tapaus": "3",
         "t": 0
@@ -381,10 +381,10 @@
       "title": "Johtopäätös",
       "prompt": "Selitä omin sanoin taulukoidesi avulla, miksi auto on ohitushetkellä nopeampi kuin pyöräilijä, vaikka kappaleet ovat silloin samassa paikassa. Käytä sanoja paikka, nopeus ja etumatka.",
       "criteria": [
-        "Sanon, että kohtaaminen tarkoittaa samaa paikkaa samalla hetkellä, ei samaa nopeutta.",
-        "Sanon, että auto oli aluksi pyöräilijää hitaampi, joten etumatka kasvoi, kunnes nopeudet olivat yhtä suuret.",
-        "Sanon, että sen jälkeen auto oli nopeampi ja pienensi etumatkaa, kunnes se oli nolla: silloin auto on nopeampi.",
-        "Viittaan taulukkoni lukemiin, esimerkiksi nopeuksiin $16\\,\\text{m/s}$ ja $6{,}0\\,\\text{m/s}$ ohitushetkellä."
+        "Sanoin, että kohtaaminen tarkoittaa samaa paikkaa samalla hetkellä, ei samaa nopeutta.",
+        "Sanoin, että auto oli aluksi pyöräilijää hitaampi, joten etumatka kasvoi, kunnes nopeudet olivat yhtä suuret.",
+        "Sanoin, että sen jälkeen auto oli nopeampi ja pienensi etumatkaa, kunnes se oli nolla: silloin auto oli nopeampi.",
+        "Viittasin taulukkoni lukemiin, esimerkiksi nopeuksiin $16\\,\\text{m/s}$ ja $6{,}0\\,\\text{m/s}$ ohitushetkellä."
       ],
       "model": "Kohtaamisessa vain paikat ovat samat: $x_\\text{A} = x_\\text{B}$. Mallin arvoissa auto lähtee levosta ja on aluksi pyöräilijää hitaampi, joten pyöräilijän etumatka kasvaa $16\\,\\text{m}$:stä. Hetkellä $3{,}0\\,\\text{s}$ nopeudet ovat molemmat $6{,}0\\,\\text{m/s}$ ja etumatka on suurimmillaan, $25\\,\\text{m}$. Sen jälkeen auto on nopeampi ja pienentää etumatkaa. Jotta etumatka ehtii nollautua, auton täytyy olla nopeampi siihen asti, ja ohitushetkellä $8{,}0\\,\\text{s}$ auton nopeus on $16\\,\\text{m/s}$ ja pyöräilijän $6{,}0\\,\\text{m/s}$."
     },
@@ -450,7 +450,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Moottoripyörä seisoo viivalla. Samalla hetkellä kuorma-auto ajaa viivan ohi tasaisella nopeudella $12\\,\\text{m/s}$. Moottoripyörä lähtee liikkeelle samaan suuntaan ja kiihtyy tasaisesti kiihtyvyydellä $3{,}0\\,\\text{m/s}^2$. Mikä on moottoripyörän nopeus, kun se saavuttaa kuorma-auton? Vastaa yksikössä m/s.",
+      "prompt": "Moottoripyörä seisoo viivalla. Se lähtee liikkeelle samalla hetkellä, kun kuorma-auto ajaa viivan ohi tasaisella nopeudella $12\\,\\text{m/s}$. Moottoripyörä kulkee samaan suuntaan kuin kuorma-auto ja kiihtyy tasaisesti kiihtyvyydellä $3{,}0\\,\\text{m/s}^2$. Mikä on moottoripyörän nopeus, kun se saavuttaa kuorma-auton? Vastaa yksikössä m/s.",
       "answer": 24,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -535,7 +535,7 @@
           "feedback": "Jaoit matkan vain B:n nopeudella. A liikkuu myös, joten välimatka pienenee molempien nopeuksien summalla $5{,}0\\,\\text{m/s}$."
         }
       ],
-      "solution": "**Annettu:** kappale A: $x_{0\\text{A}} = 0$, $v_\\text{A} = 2{,}0\\,\\text{m/s}$; kappale B: $x_{0\\text{B}} = 30\\,\\text{m}$, $v_\\text{B} = -3{,}0\\,\\text{m/s}$; molemmat tasaisia\n\n**Kysytty:** kohtaamishetki $t$ yksikössä $\\text{s}$\n\n**Periaate:** Kappaleet kohtaavat, kun ne ovat samassa paikassa: $x_\\text{A} = x_\\text{B}$. Molemmat liikkuvat tasaisesti, joten $x = x_0 + v\\,t$ kummallekin. B:n nopeus on negatiivinen, koska se tulee A:ta vastaan.\n\n**Kaava:** $x_{0\\text{A}} + v_\\text{A}\\,t = x_{0\\text{B}} + v_\\text{B}\\,t$, joten $t = \\dfrac{x_{0\\text{B}} - x_{0\\text{A}}}{v_\\text{A} - v_\\text{B}}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $t = \\dfrac{30\\,\\text{m} - 0}{2{,}0\\,\\text{m/s} - (-3{,}0\\,\\text{m/s})} = \\dfrac{30\\,\\text{m}}{5{,}0\\,\\text{m/s}} = 6{,}0\\,\\text{s}$\n\n**Vastaus:** $6{,}0\\,\\text{s}$, kaksi merkitsevää numeroa kuten nopeuksissa.\n\n**Järkevyys:** Kappaleet lähestyvät toisiaan nopeudella $$\\begin{aligned} &2{,}0\\,\\text{m/s} + 3{,}0\\,\\text{m/s} \\\\ &= 5{,}0\\,\\text{m/s} \\end{aligned}$$, joten $30\\,\\text{m}$ kuluu ajassa $6{,}0\\,\\text{s}$. Paikat: $x_\\text{A} = 2{,}0\\,\\text{m/s} \\cdot 6{,}0\\,\\text{s} = 12\\,\\text{m}$ ja $x_\\text{B} = 30\\,\\text{m} - 3{,}0\\,\\text{m/s} \\cdot 6{,}0\\,\\text{s} = 12\\,\\text{m}$."
+      "solution": "**Annettu:** kappale A: $x_{0\\text{A}} = 0$, $v_\\text{A} = 2{,}0\\,\\text{m/s}$; kappale B: $x_{0\\text{B}} = 30\\,\\text{m}$, $v_\\text{B} = -3{,}0\\,\\text{m/s}$; molemmat tasaisia\n\n**Kysytty:** kohtaamishetki $t$ yksikössä $\\text{s}$\n\n**Periaate:** Kappaleet kohtaavat, kun ne ovat samassa paikassa: $x_\\text{A} = x_\\text{B}$. Molemmat liikkuvat tasaisesti, joten $x = x_0 + v\\,t$ kummallekin. B:n nopeus on negatiivinen, koska se tulee A:ta vastaan.\n\n**Kaava:** $x_{0\\text{A}} + v_\\text{A}\\,t = x_{0\\text{B}} + v_\\text{B}\\,t$, joten $t = \\dfrac{x_{0\\text{B}} - x_{0\\text{A}}}{v_\\text{A} - v_\\text{B}}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $t = \\dfrac{30\\,\\text{m} - 0}{2{,}0\\,\\text{m/s} - (-3{,}0\\,\\text{m/s})} = \\dfrac{30\\,\\text{m}}{5{,}0\\,\\text{m/s}} = 6{,}0\\,\\text{s}$\n\n**Vastaus:** $6{,}0\\,\\text{s}$, kaksi merkitsevää numeroa kuten nopeuksissa.\n\n**Järkevyys:** Kappaleet lähestyvät toisiaan nopeudella $$\\begin{aligned} &2{,}0\\,\\text{m/s} + 3{,}0\\,\\text{m/s} \\\\ &= 5{,}0\\,\\text{m/s} \\end{aligned}$$, joten välimatka $30\\,\\text{m}$ pienenee nollaan ajassa $6{,}0\\,\\text{s}$. Paikat: $x_\\text{A} = 2{,}0\\,\\text{m/s} \\cdot 6{,}0\\,\\text{s} = 12\\,\\text{m}$ ja $x_\\text{B} = 30\\,\\text{m} - 3{,}0\\,\\text{m/s} \\cdot 6{,}0\\,\\text{s} = 12\\,\\text{m}$."
     },
     {
       "id": "check-3",
@@ -545,10 +545,10 @@
       "title": "3. Selitä",
       "prompt": "Auto lähtee levosta, kun pyöräilijä on sen edellä. Selitä omin sanoin, milloin pyöräilijän etumatka on suurimmillaan ja miksi ohitus tapahtuu vasta sen jälkeen.",
       "criteria": [
-        "Sanon, että etumatka kasvaa niin kauan kuin pyöräilijä on nopeampi kuin auto.",
-        "Sanon, että etumatka on suurimmillaan hetkellä, jolloin nopeudet ovat yhtä suuret.",
-        "Sanon, että sen jälkeen auto on nopeampi ja pienentää etumatkaa, ja ohitus on hetki, jolloin etumatka on nolla.",
-        "Erotan toisistaan hetken, jolloin nopeudet ovat samat, ja hetken, jolloin paikat ovat samat."
+        "Sanoin, että etumatka kasvaa niin kauan kuin pyöräilijä on nopeampi kuin auto.",
+        "Sanoin, että etumatka on suurimmillaan hetkellä, jolloin nopeudet ovat yhtä suuret.",
+        "Sanoin, että sen jälkeen auto on nopeampi ja pienentää etumatkaa, ja ohitus on hetki, jolloin etumatka on nolla.",
+        "Erotin toisistaan hetken, jolloin nopeudet ovat samat, ja hetken, jolloin paikat ovat samat."
       ],
       "model": "Auto lähtee levosta, joten se on aluksi hitaampi kuin tasaisella nopeudella ajava pyöräilijä. Niin kauan kuin pyöräilijä on nopeampi, hän etenee autoa enemmän ja etumatka kasvaa. Kun auton nopeus on kasvanut yhtä suureksi kuin pyöräilijän, etumatka ei enää kasva: se on suurimmillaan. Sen jälkeen auto on nopeampi ja pienentää etumatkaa. Ohitus tapahtuu vasta, kun etumatka on kulunut loppuun, joten silloin paikat ovat samat ja auto on nopeampi. Nopeuksien yhtäsuuruus ja paikkojen yhtäsuuruus ovat siis eri hetkiä."
     },

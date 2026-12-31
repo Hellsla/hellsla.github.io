@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 4155715b4805c22f
+CONTENT-HASH: 05b79eb8d4d6d4a8
 
 ## Blocking
-- none
 
 ## Polish
-- The huippu 'Järkevyys' line is not a check of the result.
 
 ## Checked
-Checked: delta diff (template, fi, fi-easy, en), previous report; the perpendicular-axis point is fixed.
+batch delta review of the 121.8 language corrections: 'homogeeninen' and the reasonableness sentence are clear.

@@ -58,10 +58,10 @@
  },
  "virheet": {
   "u2-ei-muunnosta": "Ensiöjännite on kilovoltteina. Muunna se voltteiksi ennen sijoitusta: $1\\,\\text{kV}=1000\\,\\text{V}$.",
-  "u2-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten vähempikierroksisessa käämissä jännite on pienempi.",
+  "u2-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten jännite on pienempi käämissä, jossa on vähemmän kierroksia.",
   "i2-kaanteinen": "Suhde on väärin päin. Virrat ovat kääntäen verrannollisia kierrosmääriin: $I_1/I_2=N_2/N_1$.",
   "i2-pelkka-suhde": "Tulos on pelkkä kierrosten suhde. Kerro ensiövirta tällä suhteella.",
   "u1-ei-muunnosta": "Tulos on vielä voltteina. Muunna se kilovolteiksi: $1\\,\\text{V}=0{,}001\\,\\text{kV}$.",
-  "u1-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten suurempikierroksisessa käämissä jännite on suurempi."
+  "u1-kaanteinen": "Kierrosten suhde on väärin päin. Jännitteiden suhde on $U_2/U_1=N_2/N_1$, joten jännite on suurempi käämissä, jossa on enemmän kierroksia."
  }
 }

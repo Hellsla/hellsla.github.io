@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 62b6322139637438
+CONTENT-HASH: 498bdedf4fa9e1ca
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "paino" → "punnus" L3-02:ssa erottaa kappaleen painosta voimana ja parantaa selkeyttä.
-- Ratkaisujen 25,48 cm ja ≈-merkit ovat johdonmukaisia; vastaukset ennallaan.
-- Kuvakaappauksia ei avattu.
+Sanamuutokset oppilas/opiskelija ja järkevyyslause tehtävissä ja ratkaisuissa.

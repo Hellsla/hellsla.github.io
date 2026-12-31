@@ -255,7 +255,7 @@
           {
             "text": "The points lie roughly on a line: the speed is about $0.5\\,\\text{m/s}$ and the initial position about $0.4\\,\\text{m}$, so position is not proportional to time.",
             "correct": true,
-            "feedback": "Correct. From the times $1.0\\,\\text{s}$ and $5.0\\,\\text{s}$, $\\Delta s = 1.9\\,\\text{m}$ and $\\Delta t = 4.0\\,\\text{s}$, so $v \\approx 0.5\\,\\text{m/s}$, and the line cuts the $s$-axis at about $0.4\\,\\text{m}$. The quotient $s : t$ decreases ($0.90$, $0.75$, $0.63$, $0.63$ and $0.56\\,\\text{m/s}$), so position is not directly proportional to time. The points deviate from the line because of measurement uncertainty."
+            "feedback": "Correct. For example, the points $(0\\,\\text{s};\\ 0.4\\,\\text{m})$ and $(5.0\\,\\text{s};\\ 2.9\\,\\text{m})$ are read from the line. They give $\\Delta s = 2.5\\,\\text{m}$ and $\\Delta t = 5.0\\,\\text{s}$, so $v \\approx 0.5\\,\\text{m/s}$, and the line cuts the $s$-axis at about $0.4\\,\\text{m}$. The quotient $s : t$ decreases ($0.90$, $0.75$, $0.63$, $0.63$ and $0.56\\,\\text{m/s}$), so position is not directly proportional to time. The points deviate from the line because of measurement uncertainty."
           },
           {
             "text": "The points are not exactly on a line, so the motion is not uniform.",

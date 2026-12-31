@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3cd9198977ef04bf
+CONTENT-HASH: b84a0036296583f2
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:404 fy2-7-L2-11 — carried: the over-3 rule is only in the solution, not in the task text; the key does not depend on it.
-- solutions.md:386 fy2-7-L2-11 — "parikymmentä gigajoulea (noin 16 GJ)": 15.8 GJ is nearer fifteen — "noin 16 gigajoulea" alone is enough (C).
+- solutions.md, L2-11, Järkevyys — carried: "parikymmentä gigajoulea (noin 16 GJ)": 15.8 GJ is nearer fifteen (C).
 
 ## Checked
-- Delta judged: three changed lines of the voltage-table solution and the Järkevyys of L2-11 in solutions.md.
-- Voltage table: "jaetaan luvulla k" now matches the formula k = previous : next; 16 : 4.0 = 4.0 : 1.0 = 1.0 : 0.25 = 4.0, so 0.25 MW : 4.0 = 0.0625 MW.
-- Half the current gives a quarter of the loss (loss follows the current squared at the same resistance): right.
-- 16 MW : 0.0625 MW = 256 and 320 kV : 20 kV = 16, 16² = 256: "256. osaan" is right.
-- L2-11: 0.5 kW for 8760 h = 4380 kWh = 15.8 GJ; range 7.9 to 28 GJ. The earlier "kymmeniä gigajouleja" is corrected.
-- exercises.json: the packet gives only "text change approved by the teacher" without a diff; its content was not judged here.
-- The unchanged tasks were not read again.
+- Delta judged: L2-07 (opiskelija), the L2-10 caption time and L3-05 a.
+- L3-05 recomputed: 1016 MWh fed in, 42.09 MWh lost in the network, 4.14 %; the new "verkossa häviävä energia" asks what the solution gives.
+- L2-07: exactly one correct option; the quoted claim is unchanged.
+- L2-10: 10:48 agrees with the task text.
+- The other Level 2 and 3 numeric answers recomputed from the task data also agree.
+- figures.json: approved text change without a diff; not judged.
 - Hash the same at the start and at the end.

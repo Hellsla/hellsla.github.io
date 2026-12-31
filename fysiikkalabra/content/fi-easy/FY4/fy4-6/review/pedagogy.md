@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: cbf3c72d8cdfb3d6
+CONTENT-HASH: d33671fbcbb2a224
 
 ## Blocking
 
 ## Polish
-- Column "tulos $F$" is vaguer than "keskiarvo $F$", the word step 4 uses.
 
 ## Checked
-batch delta review: the koe-oikea record prompt now asks for readings and mu in each situation (matches step 6 and criterion 2); the renamed table row matches the weights in the task and the 0.400 to 0.800 kg mass; no new disclosure.
+batch delta review: fy4-6 [fi-easy] lesson: Paina Alkutila -johdannot: lyhyet lauseet, painike ja lopputulos kerrotaan.

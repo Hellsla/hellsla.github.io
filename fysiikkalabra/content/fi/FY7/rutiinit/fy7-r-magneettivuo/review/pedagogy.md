@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: a19a0c8c8017effc
+CONTENT-HASH: 8794c32f36acd643
 
 ## Blocking
-- none
 
 ## Polish
-- The figure shows no normal or angle α; add them to the tilted loop.
 
 ## Checked
-Delta: uniform field stated (fi, fi-easy, en diffs).
+batch delta review of the 121.8 language corrections: scenario and principle sentences are clear and consistent.

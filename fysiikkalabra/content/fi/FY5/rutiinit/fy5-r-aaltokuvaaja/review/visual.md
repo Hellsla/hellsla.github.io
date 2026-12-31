@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fe56295905fab97f
+CONTENT-HASH: 260cbabdbc1ca586
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] content/fi kuva_alt — "Harjat, korkeudella 4 cm, ovat kohdissa …" is slightly stiff — "Harjat ovat 4 cm:n korkeudella kohdissa …".
+- none
 
 ## Checked
-- Delta review of the invisible kuva_alt text only (d8086b3a3f; fi, en, fi-easy, all six variants): language, punctuation, decimal marks, units, minus signs. No captures opened: nothing visible changed.
+- Batch delta review: changed situation and 'matka huipusta' wording (feedback judged from diff). Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

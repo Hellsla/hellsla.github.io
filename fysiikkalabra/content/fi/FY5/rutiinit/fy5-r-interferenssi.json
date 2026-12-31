@@ -4,9 +4,9 @@
  "variantit": {
   "vahvistava": {
    "tilanne": {
-    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
-    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
-    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$."
+    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$.",
+    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$.",
+    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$."
    },
    "kysymys": "Millainen interferenssi pisteessä P on?",
    "vaihtoehdot": {
@@ -26,9 +26,9 @@
   },
   "heikentava": {
    "tilanne": {
-    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
-    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$.",
-    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Piste P on $s_1={{s1}}\\,\\text{m}$ päässä lähteestä $S_1$ ja $s_2={{s2}}\\,\\text{m}$ päässä lähteestä $S_2$."
+    "l400": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$.",
+    "l600": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$.",
+    "l900": "Kaksi samassa vaiheessa värähtelevää lähdettä lähettää aaltoja, joiden aallonpituus on ${{l}}\\,\\text{m}$. Pisteen P etäisyys lähteestä $S_1$ on $s_1={{s1}}\\,\\text{m}$, ja sen etäisyys lähteestä $S_2$ on $s_2={{s2}}\\,\\text{m}$."
    },
    "kysymys": "Millainen interferenssi pisteessä P on?",
    "vaihtoehdot": {
@@ -41,13 +41,13 @@
     "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
     "**Muunnokset.** Muunnoksia ei tarvita.",
     "**Sijoitus.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
-    "**Vastaus.** Interferenssi on heikentävä: osamäärä on kokonaisluku ja puoli.",
+    "**Vastaus.** Interferenssi on heikentävä: osamäärä on puoli enemmän kuin kokonaisluku.",
     "**Järkevyys.** Aallot saapuvat vastakkaisissa vaiheissa, harja pohjan kanssa."
    ],
    "kuva_alt": "Kaksi lähdettä S1 ja S2 ja piste P, etäisyydet s1 ja s2 niistä pisteeseen P."
   }
  },
  "virheet": {
-  "vaarin": "Laske matkaero ja jaa se aallonpituudella: kokonaisluku tarkoittaa vahvistavaa, kokonaisluku ja puoli heikentävää."
+  "vaarin": "Laske matkaero ja jaa se aallonpituudella: kokonaisluku tarkoittaa vahvistavaa interferenssiä. Jos osamäärä on puoli enemmän kuin kokonaisluku, interferenssi on heikentävä."
  }
 }

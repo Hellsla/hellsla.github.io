@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 17878c660ef09ea0
+CONTENT-HASH: 90e466a0e4befe3c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: vastaus 51° (kaksi merkitsevää numeroa) hyväksytään: answer 50,8, toleranssi 0,03.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: suodin to suodatin in the shop-window task and solution; consistent.

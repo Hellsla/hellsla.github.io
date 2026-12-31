@@ -478,13 +478,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Ystäväsi ehdottaa: ”Rakennetaan niin hyvä voimalaitos, ettei se tarvitse lauhdutinta lainkaan. Silloin kaikki polttoaineen energia muuttuu sähköksi.” Selitä, miksi tämä ei onnistu. Kerro myös, miten lauhduttimen lämmön voi silti käyttää hyödyksi.",
       "criteria": [
-        "Sanon, että lämpövoimakoneen on aina luovutettava osa lämmöstä kylmempään ympäristöön (toinen pääsääntö). Siksi $\\eta < 100\\,\\%$.",
-        "Käytän energian säilymistä: $Q_1 = W + Q_2$. Luovutettu lämpö on se osa, joka ei muutu työksi.",
-        "Erotan häviöiden vähentämisen (kitka) siitä, että lämpöä on luovutettava periaatteessakin.",
-        "Kerron, että yhteistuotannossa luovutettu lämpö johdetaan kaukolämpöverkkoon. Silloin kokonaishyötysuhde nousee 85–$90\\,\\%$:iin."
+        "Kerroin, että lämpövoimakoneen on aina luovutettava osa lämmöstä kylmempään ympäristöön (toinen pääsääntö). Siksi $\\eta < 100\\,\\%$.",
+        "Käytin energian säilymistä: $Q_1 = W + Q_2$. Luovutettu lämpö on se osa, joka ei muutu työksi.",
+        "Erotin häviöiden vähentämisen (kitka) siitä, että lämpöä on luovutettava periaatteessakin.",
+        "Kerroin, että yhteistuotannossa luovutettu lämpö johdetaan kaukolämpöverkkoon. Silloin kokonaishyötysuhde nousee 85–$90\\,\\%$:iin."
       ],
       "model": "Lämpövoimakone muuttaa lämpöä työksi vain, kun se luovuttaa osan lämmöstä kylmempään ympäristöön. Tämä on termodynamiikan toinen pääsääntö. Simulaation mäntä näytti syyn. Mäntä saadaan takaisin pienemmällä työllä kuin se nousi vain, jos kaasu jäähdytetään. Voimalaitoksessa lauhdutin tekee saman. Ilman sitä höyry ei tiivistyisi takaisin vedeksi, eikä kierto jatkuisi. Energia säilyy, $Q_1 = W + Q_2$. Siksi sähköksi muuttuva osa $W$ on aina pienempi kuin polttoaineesta saatu lämpö $Q_1$. Kitkan vähentäminen nostaa hyötysuhdetta jonkin verran, mutta luovutettavaa lämpöä $Q_2$ ei voi poistaa. Lauhduttimen lämmön voi kuitenkin johtaa mereen laskemisen sijaan kaukolämpöverkkoon. Tällainen yhteistuotantolaitos saa polttoaineen energiasta hyödyksi sähkönä ja lämpönä yhteensä 85–$90\\,\\%$. Tämä on kokonaishyötysuhde. Lämpöä $Q_2$ luovutetaan yhä, mutta se käytetään hyödyksi. Sähköä ei saada enempää."
     },

@@ -1,6 +1,6 @@
 [
  {
-  "q": "Muunna $54\\,\\text{km/h}$ yksikköön $\\text{m/s}$ sijoittamalla.",
+  "q": "Muunna $54\\,\\text{km/h}$ yksikköön $\\text{m/s}$ ja kirjoita muunnoksen välivaihe näkyviin.",
   "a": "$$\n\\begin{aligned}\n&54\\,\\text{km/h} \\\\\n&= \\dfrac{54 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\\\\n&= 15\\,\\text{m/s}\n\\end{aligned}\n$$."
  },
  {

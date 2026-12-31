@@ -41,7 +41,7 @@
      "left": [
        {"p": "**Kentän suunta** on se, johon kompassin neulan pohjoispää osoittaa.", "f": false},
        {"p": "Magneetin ulkopuolella viivat kulkevat $\\text{N} \\to \\text{S}$, sisällä $\\text{S} \\to \\text{N}$."},
-       {"p": "Viivat ovat **suljettuja silmukoita**, eivätkä ne leikkaa."},
+       {"p": "Viivat ovat **suljettuja silmukoita**, eivätkä ne leikkaa toisiaan."},
        {"p": "Tiheät viivat: **voimakas** kenttä."}
      ],
      "right": [{"fig": "kalvo/field", "crop": "8 8 584 364", "f": false}]},

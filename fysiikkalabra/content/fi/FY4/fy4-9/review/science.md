@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 68ec180371ccae5f
+CONTENT-HASH: 55d742a50765e825
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: the changed sentence of the simulation's model box ("liike-energia kuluu puskurin pysyvään muodonmuutokseen ja muuttuu sisäenergiaksi") is right: deformation is no longer called a form of energy, the cart stops in the crumpling bumper, and the wording follows the guardrails (internal energy, not heat); the rest of the box is unchanged, no choice or number is touched.
+- delta review, B 1220: item 37 (exp-3): in this experiment the cart always stops (locked setting), so "record when the cart has stopped" is possible at every mass; impulse equals m times 2.0 m/s, so it is proportional to the mass.

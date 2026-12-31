@@ -98,7 +98,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Toista palloa kosketetaan hetken kolmannella samanlaisella pallolla, jossa ei ole varausta. Sitten kolmas pallo viedään pois. Kuinka suuri sähköinen voima palloihin vaikuttaisi, jos niiden etäisyys olisi edelleen $8{,}0\\,\\text{cm}$? Ovatko pallojen voimat yhtä suuret?",
+          "text": "Toista palloa kosketetaan hetken kolmannella samanlaisella pallolla, jossa ei ole varausta. Sitten kolmas pallo viedään pois. Kuinka suuri sähköinen voima palloihin vaikuttaisi, jos niiden etäisyys olisi edelleen $8{,}0\\,\\text{cm}$? Ovatko palloihin kohdistuvat voimat yhtä suuret?",
           "hints": [
             "Mitä varaukselle tapahtuu, kun varattu pallo koskettaa samanlaista palloa, jossa ei ole varausta? Mikä suure säilyy? Miten varaus jakautuu kahden samanlaisen pallon kesken?",
             "Varaus säilyy. Coulombin voiman suuruus on $F_\\text{s} = k\\dfrac{Q_1 Q_2}{r^2}$. Tässä $Q_1$ ja $Q_2$ ovat pallojen varaukset.",
@@ -281,7 +281,7 @@
           "hints": [
             "Kondensaattori irrotetaan lähteestä. Silloin varaus ei voi mennä minnekään. Mikä suure ei siis voi muuttua? Mitä lasilevy muuttaa?",
             "Irrotetun kondensaattorin varaus $Q$ pysyy samana. Lasi kasvattaa kapasitanssin $\\varepsilon_\\text{r}$-kertaiseksi: $C' = \\varepsilon_\\text{r}C$. Jännite on $U' = \\dfrac{Q}{C'}$. Energia on $W' = \\tfrac12 QU'$.",
-            "Laske ensin uusi kapasitanssi $C'$. Laske sitten jännite $U'$ a-kohdan varauksella. Voit myös selvittää symbolein, kuinka monta kertaa pienempi $U'$ on kuin $U$. Laske lopuksi energia ja vertaa sitä b-kohdan energiaan."
+            "Laske ensin uusi kapasitanssi $C'$. Laske sitten jännite $U'$ a-kohdan varauksella. Voit myös selvittää symbolein, kuinka suuri osa $U'$ on jännitteestä $U$. Laske lopuksi energia ja vertaa sitä b-kohdan energiaan."
           ],
           "answer": [
             {

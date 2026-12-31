@@ -233,7 +233,7 @@ Kohta b:
 
 ## fy5-5-L2-06
 **Annettu:** $M = 1{,}50\,\text{kg}$ ja $m = 20{,}0\,\text{g}$; mittaukset $(r, F)$: $(4{,}0\,\text{cm};\ 1{,}29\,\text{nN})$, $(5{,}0\,\text{cm};\ 0{,}80\,\text{nN})$, $(6{,}0\,\text{cm};\ 0{,}56\,\text{nN})$, $(8{,}0\,\text{cm};\ 0{,}31\,\text{nN})$
-**Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto
+**Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan muoto, kun $F$ esitetään suureen $\tfrac{1}{r^2}$ funktiona
 **Periaate:** Pallot ovat pallosymmetrisiä eli joka suuntaan samanlaisia, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Kun $\gamma$ ratkaistaan, jokaisesta mittauksesta saadaan oma arvo. Satunnaista vaihtelua pienennetään ottamalla arvojen keskiarvo.
 **Kuvaajan lukeminen:** Taulukosta luetaan jokaiselta riviltä etäisyys $r$ ja voima $F$. Sen jälkeen yksiköt muunnetaan SI-yksiköiksi.
 **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ \gamma &= \dfrac{F r^2}{M m} \\ \gamma_\text{ka} &= \dfrac{\gamma_1 + \gamma_2 + \gamma_3 + \gamma_4}{4} \end{aligned}$$
@@ -251,7 +251,7 @@ Kohta b:
 Arvojen summa on $26{,}88 \cdot 10^{-11}$, joten keskiarvo on $\gamma_\text{ka} = \tfrac{26{,}88}{4} \cdot 10^{-11} = 6{,}72 \cdot 10^{-11}$ (yksikkö $\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$).
 **Vastaus:** $\gamma_\text{ka} \approx 6{,}72 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. Etäisyyksissä ja useimmissa voimissa on kaksi merkitsevää numeroa. Siksi tulos on luotettava kahden numeron tarkkuudella: $6{,}7 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. Kolmas numero on mukana vain vertailua varten. Tunnettu arvo $6{,}674 \cdot 10^{-11}$ eroaa tuloksesta noin $0{,}7\,\%$.
 
-Kohta b: koska $F = \gamma M m \cdot \tfrac{1}{r^2}$, kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ pitäisi olla suora, joka kulkee origon kautta. Sen kulmakerroin on $\gamma M m \approx 2{,}0 \cdot 10^{-12}\,\text{N}\cdot\text{m}^2$. Kuvaaja $(r, F)$ taas on laskeva käyrä, ei suora.
+Kohta b: koska $F = \gamma M m \cdot \tfrac{1}{r^2}$, voiman $F$ kuvaajan suureen $\tfrac{1}{r^2}$ funktiona pitäisi olla suora, joka kulkee origon kautta. Sen kulmakerroin on $\gamma M m \approx 2{,}0 \cdot 10^{-12}\,\text{N}\cdot\text{m}^2$. Kuvaaja $(r, F)$ taas on laskeva käyrä, ei suora.
 **Järkevyys:** Yksittäiset arvot ovat välillä $6{,}61 \cdot 10^{-11}$ ja $6{,}88 \cdot 10^{-11}$. Ne ovat enintään noin $2{,}5\,\%$ keskiarvosta. Se on pieni satunnainen vaihtelu kokeessa, jossa voimat ovat nanonewtonien luokkaa. Keskiarvo on lähellä tunnettua arvoa, joten mittaus tukee gravitaatiolakia. Tarkistus: $F$ pienenee, kun $r$ kasvaa $4{,}0\,\text{cm}$:sta $8{,}0\,\text{cm}$:iin. Arvo $1{,}29\,\text{nN}$ on noin nelinkertainen arvoon $0{,}31\,\text{nN}$ verrattuna, kuten pitääkin.
 
 ## fy5-5-L2-07
@@ -274,7 +274,7 @@ p_5 &= 3{,}984 \cdot 10^{14}
 \end{aligned}
 ```
 Tulojen summa on $19{,}944 \cdot 10^{14}$, joten keskiarvo on $\tfrac{19{,}944}{5} \cdot 10^{14} = 3{,}989 \cdot 10^{14}$ (yksikkö $\text{m}^3/\text{s}^2$).
-**Vastaus:** keskiarvo on $3{,}99 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, kolme merkitsevää numeroa kuten kentän voimakkuuksissa. Kohta b: tulo vastaa suuretta $\gamma M$. Se pysyy likimain vakiona. Tämä osoittaa, että $g$ on kääntäen verrannollinen etäisyyden neliöön Maan keskipisteestä. Jos piirretään $g$ suhteessa $\tfrac{1}{(R + h)^2}$, pisteet ovat suoralla. Suora kulkee origon kautta, ja sen kulmakerroin on $\gamma M$.
+**Vastaus:** keskiarvo on $3{,}99 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, kolme merkitsevää numeroa kuten kentän voimakkuuksissa. Kohta b: tulo vastaa suuretta $\gamma M$. Se pysyy likimain vakiona. Tämä osoittaa, että $g$ on kääntäen verrannollinen etäisyyden neliöön Maan keskipisteestä. Jos $g$ piirretään suureen $\tfrac{1}{(R + h)^2}$ funktiona, pisteet ovat suoralla. Suora kulkee origon kautta, ja sen kulmakerroin on $\gamma M$.
 **Järkevyys:** Tulot poikkeavat toisistaan noin $0{,}2\,\%$. Tunnetuilla arvoilla $\gamma M \approx 3{,}98 \cdot 10^{14}\,\text{m}^3/\text{s}^2$, mikä vastaa keskiarvoa. Kenttä pienenee korkeuden mukana. Korkeudella $3000\,\text{km}$ se on enää alle puolet pinta-arvosta, koska $\left(\tfrac{6378}{9378}\right)^2 \approx 0{,}46$.
 
 ## fy5-5-L3-04

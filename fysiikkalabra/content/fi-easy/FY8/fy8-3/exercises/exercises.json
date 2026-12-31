@@ -239,7 +239,7 @@
     {
       "id": "fy8-3-L2-07",
       "level": 2,
-      "text": "Oppilas ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa kauempana ytimestä kuin perustilassa. Siksi syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
+      "text": "Opiskelija ratkaisee tehtävän: ”Vetyatomin elektroni siirtyy tasolta $n = 5$ perustilaan. Radalla $n = 5$ elektroni on $5^2 = 25$ kertaa kauempana ytimestä kuin perustilassa. Siksi syntyvän fotonin energia on $25$ kertaa perustilan ionisaatioenergia $13{,}6\\,\\text{eV}$ eli $340\\,\\text{eV}$.” Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske fotonin energia oikein.\n\nVastaa laatikkoon kohdan b) tulos elektronivoltteina.",
       "kind": [
         "error"
       ],
@@ -320,7 +320,7 @@
           "feedback": "Tämä tulee, kun luku $13{,}6$ sijoitetaan kaavaan sellaisenaan: $v = 5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus. Elektronivoltti pitää muuttaa jouleiksi: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2E_\\text{k}/m}$. Elektronivoltit muutetaan ensin jouleiksi.",

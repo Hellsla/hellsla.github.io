@@ -471,7 +471,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Pitkässä jatkojohdossa käytetään paksumpia kuparijohtimia kuin lyhyessä, vaikka laitteet olisivat samat. Selitä miksi. Käytä sanoja resistanssi ja resistiivisyys.",
       "criteria": [
         "Totean, että johtimen resistanssi on $R = \\rho l : A$ ja että se kasvaa pituuden mukana.",

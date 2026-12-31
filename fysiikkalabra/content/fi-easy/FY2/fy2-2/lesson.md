@@ -177,7 +177,7 @@ Moni ajattelee, että energia kuluu loppuun, kun vauhti hidastuu tai akku tyhjen
 Toinen virhe on laskea yhteen energioita eri yksiköissä. Esimerkiksi $1{,}5\,\text{MJ} + 300\,\text{kJ} = 301{,}5$ on väärin. Etuliite on kerroin. Muunna energiat siis ensin samaan yksikköön.
 
 ## Tiivistelmä
-- Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteily, kemiallinen energia, liike-energia ja lämpöenergia.
+- Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteilyenergiasta kemialliseksi energiaksi, sitten liike-energiaksi ja lopulta lämpöenergiaksi.
 - Energia säilyy (luku *Energialajit ja energian säilyminen*). Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi. Lämpöenergia siirtyy lämpönä ympäristöön.
 - Energian yksikkö on joule (J). Etuliitteet: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ ja $1\,\text{TJ} = 1000\,\text{GJ}$.
 - Etuliite korvataan arvollaan: $2{,}5\,\text{kJ} = 2{,}5 \cdot 1000\,\text{J}$. Energioita lasketaan yhteen samassa yksikössä.

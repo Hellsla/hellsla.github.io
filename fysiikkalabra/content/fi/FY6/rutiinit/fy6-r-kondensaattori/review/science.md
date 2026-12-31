@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 51c365e8d71616cb
+CONTENT-HASH: a26b7a1d394f169c
 
 ## Blocking
-
 None.
 
 ## Polish
-
-- `kapasitanssi-kerto` now catches the product with conversions; the product of the bare numbers (mC times V) gets only general feedback.
+None.
 
 ## Checked
-
-- Delta review: one error formula changed (`kapasitanssi-kerto`: Q·U → Q·U·1000); texts unchanged.
-- Q in mC times 10⁻³, multiplied by U and expressed in µF (10⁶) is Q·U·1000: right. The feedback "Varaus on kerrottu jännitteellä" describes this slip.
-- In no row does the bare product Q·U come within 2 % of the answer, so that slip is never accepted.
-- All 863 rows of the regenerated table and all 14 tests recomputed with my own formulas: 0 mismatches.
-- Two error values of one row differ by at least 2.3 % (`suurin-jannite`), so each gets its own feedback.
+- Batch delta review of the FY6 language pass: "sähkökentän voimakkuus" exceeds the breakdown strength: the right quantity, same meaning. Placeholders, values and error keys did not change; the English and plain Finnish texts are unchanged and say the same.
+- The rest stands on the previous PASS and was not read again.

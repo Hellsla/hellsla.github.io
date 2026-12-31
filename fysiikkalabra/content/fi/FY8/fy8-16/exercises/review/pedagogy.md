@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 369bce76b40bc4f6
-
-Round: 2
-Mode: delta
+CONTENT-HASH: 7313fca654da5a92
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta: "niin kauan kuin" without a comma is correct; the reasoning is unchanged.
-- Hash identical at start and end.
+batch delta review: L2-05 'a)-kohdan'; clear, natural and consistent.

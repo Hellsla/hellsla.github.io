@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d5089f8c695dbfb2
+CONTENT-HASH: 27f79bfaacc9139a
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta: merkitsevien numeroiden perustelut ovat selkeitä myös vähennyslaskussa ($9\,\text{kJ}$).
-- 'Kokonaishyötysuhde' ja 'suurin valoteho' ovat ymmärrettäviä tässä yhteydessä.
+compact delta review: kysymys ja annetut tiedot selkeitä.

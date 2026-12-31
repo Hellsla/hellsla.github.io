@@ -119,7 +119,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the same voltage, six LEDs",
-      "intro": "Test prediction 1. The voltage is locked at $2.20\\,\\text{V}$; change only the LED. Record the current for each of the six LEDs, at least five. Which LEDs light up, and what is their order?",
+      "intro": "Test prediction 1. The voltage is locked at $2.20\\,\\text{V}$; change only the LED. Record the current for all six LEDs if you can, but for at least five. Which LEDs light up, and what is their order from the greatest current to the smallest?",
       "initial": {
         "lambda": 630,
         "U": 2.2
@@ -222,10 +222,10 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Write on the basis of your tables: in what order did the LEDs light up at the same voltage? How did the current of the red LED change as the voltage grew? Explain with the energy of a photon why an LED of a shorter wavelength needs a greater voltage.",
-      "model": "At the voltage $2.20\\,\\text{V}$ the current of the red LED was $17.8\\,\\text{mA}$, that of the orange one $13.9\\,\\text{mA}$, that of the yellow one $11.1\\,\\text{mA}$ and that of the green one only $0.11\\,\\text{mA}$; the blue and violet ones did not conduct at all. The shorter the wavelength, the greater the voltage that was needed. The current of the red LED was almost zero up to about $1.9\\,\\text{V}$ and then grew linearly, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$. The extension of the straight part cut the voltage axis at about $1.88\\,\\text{V}$: that is the threshold voltage of the red LED. Explanation: the voltage $U$ gives an electron the energy $eU$, and the electron creates a photon only when this energy is approximately the energy of the photon, $hf$. The energy of a photon of a shorter wavelength is greater, so the threshold voltage is also greater. The values are calculated by the model.",
+      "prompt": "Write on the basis of your tables: which LEDs lit up at the same voltage, and what is their order from the greatest current to the smallest? How did the current of the red LED change as the voltage grew? Explain with the energy of a photon why an LED of a shorter wavelength needs a greater voltage.",
+      "model": "At the voltage $2.20\\,\\text{V}$ the red, orange and yellow LEDs lit up: the current of the red one was $17.8\\,\\text{mA}$, that of the orange one $13.9\\,\\text{mA}$ and that of the yellow one $11.1\\,\\text{mA}$. The current of the green LED was only $0.11\\,\\text{mA}$, and the blue and violet ones conducted practically not at all. The shorter the wavelength, the greater the voltage that was needed. The current of the red LED was almost zero up to about $1.9\\,\\text{V}$ and then grew linearly, by about $5.6\\,\\text{mA}$ for every $0.10\\,\\text{V}$. The extension of the straight part cut the voltage axis at about $1.88\\,\\text{V}$: that is the threshold voltage of the red LED. Explanation: the voltage $U$ gives an electron the energy $eU$, and the electron creates a photon only when this energy is approximately the energy of the photon, $hf$. The energy of a photon of a shorter wavelength is greater, so the threshold voltage is also greater. The values are calculated by the model.",
       "criteria": [
-        "I stated that at the same voltage the red LED conducted the most and the blue and violet ones not at all, and I gave the numbers from the table.",
+        "I stated which LEDs lit up and what their order is by current, and I gave the numbers from the table.",
         "I stated that the current was almost zero up to the threshold voltage and then grew almost linearly.",
         "I stated how the threshold voltage is obtained from the extension of the straight part of the graph.",
         "I explained that the energy $eU$ of the electron must be approximately the energy $hf$ of the photon, which is greater at a short wavelength."

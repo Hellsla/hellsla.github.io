@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 25a444e96b3da196
+CONTENT-HASH: b9a0668a09dc1368
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Round 2: diff of the three round-1/2 commits for this template.
-- rev/shots fi-, en-, fe-fy3-r-kokonaispaine.png (rebuilt, 360 px, solution open).
-- Own Playwright captures of the variants at 360 px (scratchpad rv/r2).
-- Sweep, 3 languages, 360/390/1280 px, solutions open: no overflow, no page errors.
-
-## Scores
-illustrations 4 (no picture) · typography 4 · Finnish 4 · accessibility 4
+- Delta (kierros6): painemittarilause kolmessa tilanteessa (fi, fi-easy, en); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 11-rut-jarvi-fi-390/-1280, 11-rut-meri-fi-390/-1280, 11-rut-sailio-fi-390/-1280; 11-rut-jarvi-fi-easy-390/-1280, 11-rut-meri-fi-easy-390/-1280, 11-rut-sailio-fi-easy-390/-1280; 11-rut-jarvi-en-390/-1280, 11-rut-meri-en-390/-1280, 11-rut-sailio-en-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

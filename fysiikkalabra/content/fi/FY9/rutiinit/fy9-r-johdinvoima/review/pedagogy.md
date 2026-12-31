@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d9d61d50a67968a6
+CONTENT-HASH: 253d8087efa04d5d
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- `voima` at 360 px: the Sijoitus line wraps between $10^{-2}\,\text{m}$ and the last factor; acceptable, each quantity stays whole.
+None.
 
 ## Checked
-Round 2 delta (diff from 923a5309, fi, fi-easy, en); one skill per card, feedback unchanged; rebuilt 360 px captures sampled. Järkevyys no longer mentions a bench experiment in the motor context; fi-easy force sentence is clearer.
+- 2 changed template rows read.
+- millitesla feedback read.

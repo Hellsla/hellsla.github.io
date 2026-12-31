@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4e5516febf4f3a99
+CONTENT-HASH: efc2763b39fb00fa
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json sim `model` — two consecutive sentences open with "Kuun etäisyydellä" — second: "Samassa näkymässä Maa on piirretty selvyyden vuoksi suuremmaksi kuin mittakaavassa."
-- [Minor] sim, Moon distance with the default v = 7 km/s (live render; not from this diff) — the Earth is hidden under the satellite sprite — keep the Earth drawn on top or set a slower v with that height.
+- lesson.md:149 — "putoaa vapaasti ... ja se putoaa samalla kiihtyvyydellä" repeats the verb — "kappaleeseen vaikuttaa vain gravitaatio, ja sen kiihtyvyys on sama kuin ympäristön."
 
 ## Checked
-- batch delta review: sim-390, live renders at Moon distance (v = 7,00 and 1,00 km/s; long F/m value fits), contact-1 (figures), fig-row-1280.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+- Batch delta review: weightlessness definition on the slide, the lesson text and the summary: natural, same wording throughout the changed places (Finnish). Text only; no new captures, as the packet says.

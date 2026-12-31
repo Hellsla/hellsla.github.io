@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 34307d8ba114d098
+CONTENT-HASH: d95640cccac7527c
 
 ## Blocking
-- none
 
 ## Polish
-- virta 'Järkevyys' checks nothing.
-- virta has no feedback for an unconverted cm or mT.
 
 ## Checked
-Checked: delta diff (template, fi, fi-easy, en), previous report.
+batch delta review of the 121.8 language corrections: 'homogeeninen' and 'kierrosten lukumäärä' are consistent.

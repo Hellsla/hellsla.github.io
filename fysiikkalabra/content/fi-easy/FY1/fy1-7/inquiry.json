@@ -183,7 +183,7 @@
             "feedback": "Kun tilavuus on nolla, kokonaismassa on silti $42{,}1\\,\\text{g}$. Suhteet $m_\\text{yht} : V$ ovat $2{,}9$, $1{,}8$, $1{,}5$ ja $1{,}3\\,\\text{g/cm}^3$, eli ne eivät ole vakioita. Verrannollisessa riippuvuudessa suora kulkisi origon kautta."
           },
           {
-            "text": "Kokonaismassa ei ole suoraan verrannollinen. Se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
+            "text": "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen. Se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
             "correct": true,
             "feedback": "Oikein. Lisäykset ovat $15{,}8$, $15{,}6$, $16{,}1$ ja $15{,}5\\,\\text{g}$. Tilavuus ja massa riippuvat toisistaan lineaarisesti: $m_\\text{yht} = \\rho V + m_0$. Suoran kulmakerroin $$\\begin{aligned} &(105{,}1 - 42{,}1)\\,\\text{g} \\\\ &: 80\\,\\text{cm}^3 \\\\ &\\approx 0{,}79\\,\\text{g/cm}^3 \\end{aligned}$$ on nesteen tiheys. Suoran ja pystyakselin leikkauskohta $m_0 \\approx 42\\,\\text{g}$ on mittalasin massa."
           },
@@ -379,10 +379,10 @@
       "optional": true,
       "prompt": "Opiskelija mittaa tuntemattoman metallipalan massan ja tilavuuden. Hän laskee tiheydeksi $8{,}9\\,\\text{g/cm}^3$ ja sanoo: ”Pala on kuparia.” Selitä, miksi tiheys on hyvä tapa tunnistaa aine. Selitä myös, miksi päätelmä ei silti ole täysin varma.",
       "criteria": [
-        "Sanon, että tiheys on aineen ominaisuus, joka ei riipu kappaleen koosta.",
-        "Vertaan tulosta taulukkoarvoon: kuparin tiheys on $8{,}96\\,\\text{g/cm}^3$.",
-        "Mainitsen mittausepävarmuuden: tulos poikkeaa taulukkoarvosta hieman, ja tilavuuden mittaus rajoittaa tarkkuutta.",
-        "Mainitsen, että eri aineilla voi olla lähes sama tiheys tai että pala voi olla seos."
+        "Sanoin, että tiheys on aineen ominaisuus, joka ei riipu kappaleen koosta.",
+        "Vertasin tulosta taulukkoarvoon: kuparin tiheys on $8{,}96\\,\\text{g/cm}^3$.",
+        "Mainitsin mittausepävarmuuden: tulos poikkeaa taulukkoarvosta hieman, ja tilavuuden mittaus rajoittaa tarkkuutta.",
+        "Mainitsin, että eri aineilla voi olla lähes sama tiheys tai että pala voi olla seos."
       ],
       "model": "Tiheys $\\rho = m : V$ on aineen ominaisuus. Saman aineen suuri ja pieni pala antavat saman tuloksen. Siksi mitattua tiheyttä voi verrata taulukkoarvoihin. Tulos $8{,}9\\,\\text{g/cm}^3$ on hyvin lähellä kuparin arvoa $8{,}96\\,\\text{g/cm}^3$, joten kupari on todennäköinen. Päätelmä ei ole varma. Mittaustuloksissa on aina epävarmuutta, erityisesti tilavuudessa. Lisäksi muiden aineiden tai seosten tiheys voi olla lähellä samaa arvoa. Varmuutta lisäävät muut havainnot, kuten väri tai magneettisuus. Esimerkiksi nikkelin tiheys ($8{,}91\\,\\text{g/cm}^3$) on lähes sama kuin kuparin tiheys. Nikkeli on kuitenkin magneettinen, eli magneetti vetää sitä puoleensa."
     },

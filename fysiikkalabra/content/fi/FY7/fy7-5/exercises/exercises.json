@@ -64,11 +64,11 @@
    "choices": [
     {
      "text": "Vuo on niin suuri, että käämin johdin ei kykene johtamaan jännitettä.",
-     "feedback": "Vuon suuruus ei estä jännitteen syntyä. Jännite riippuu vuon muutosnopeudesta, ei vuon arvosta; suurikin vuo antaa nollajännitteen, jos se ei muutu."
+     "feedback": "Vuon suuruus ei estä jännitteen syntyä. Jännite riippuu vuon muutosnopeudesta, ei vuon arvosta; suurikaan vuo ei synnytä jännitettä, jos vuo ei muutu."
     },
     {
      "text": "Käämissä ei kulje virtaa, ja jännite tarvitsisi syntyäkseen virran.",
-     "feedback": "Syy ja seuraus ovat toisinpäin: jännite syntyy vuon muutoksesta, ja suljetussa piirissä se synnyttää virran. Virran puuttuminen johtuu siitä, ettei jännitettä synny."
+     "feedback": "Syy ja seuraus ovat toisin päin: jännite syntyy vuon muutoksesta, ja suljetussa piirissä se synnyttää virran. Virran puuttuminen johtuu siitä, ettei jännitettä synny."
     },
     {
      "text": "Vuo ei muutu, ja jännite riippuu vain vuon muutosnopeudesta.",
@@ -84,7 +84,7 @@
   {
    "id": "fy7-5-L1-07",
    "level": 1,
-   "text": "Käämin kierrosluku on $120$, ja kun käämiin työnnetään magneetti, sen päiden välille syntyy $0{,}90\\,\\text{V}$:n induktiojännite.\n\nToinen käämi on muuten samanlainen (sama pinta-ala), mutta siinä on $300$ kierrosta. Magneetti työnnetään siihen samalla tavalla ja yhtä nopeasti. Kuinka suuri induktiojännite toisen käämin päiden välille syntyy?",
+   "text": "Käämissä on $120$ kierrosta, ja kun käämiin työnnetään magneetti, käämin päiden välille syntyy $0{,}90\\,\\text{V}$:n induktiojännite.\n\nToinen käämi on muuten samanlainen (sama pinta-ala), mutta siinä on $300$ kierrosta. Magneetti työnnetään siihen samalla tavalla ja yhtä nopeasti. Kuinka suuri induktiojännite toisen käämin päiden välille syntyy?",
    "answer": 2.3,
    "unit": "V",
    "tolerance": 0.03,
@@ -232,7 +232,7 @@
     "experiment",
     "graph"
    ],
-   "text": "Oppilaat tutkivat, miten induktiojännite riippuu liikkeen nopeudesta. Vaakasuorilla kiskoilla liikutetaan metallitankoa tasaisella vauhdilla $v$ kiskojen tasoa vastaan kohtisuorassa homogeenisessa magneettikentässä, ja tangon päiden välinen jännite $e$ mitataan.\n\nTanko ja kenttä ovat kohtisuorassa, ja kiskojen väli eli tangon kentässä oleva pituus on $0{,}20\\,\\text{m}$. Taulukossa on esimerkkiaineisto.\n\nPiirrä mittauspisteet $(v, e)$-koordinaatistoon ja sovita pisteisiin origon kautta kulkeva suora. Kuinka suuri on kentän magneettivuon tiheys? Käytä apuna suoran kulmakerrointa.",
+   "text": "Opiskelijat tutkivat, miten induktiojännite riippuu liikkeen nopeudesta. Vaakasuorilla kiskoilla liikutetaan metallitankoa tasaisella vauhdilla $v$ kiskojen tasoa vastaan kohtisuorassa homogeenisessa magneettikentässä, ja tangon päiden välinen jännite $e$ mitataan.\n\nTanko ja kenttä ovat kohtisuorassa toisiaan vastaan, ja kiskojen väli eli tangon kentässä oleva pituus on $0{,}20\\,\\text{m}$. Taulukossa on esimerkkiaineisto.\n\nPiirrä mittauspisteet $(v, e)$-koordinaatistoon ja sovita pisteisiin origon kautta kulkeva suora. Kuinka suuri on kentän magneettivuon tiheys? Käytä apuna suoran kulmakerrointa.",
    "answer": 0.15,
    "unit": "T",
    "tolerance": 0.04,

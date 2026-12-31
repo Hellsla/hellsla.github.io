@@ -115,7 +115,7 @@
      "p": "Mitä suurempi virta, sitä enemmän johdin lämpenee."
     },
     {
-     "p": "Siksi pitkä matka siirretään **suurella jännitteellä**: virta ja häviö pysyvät pieninä."
+     "p": "Siksi sähkö siirretään pitkät matkat **suurella jännitteellä**: virta ja häviö pysyvät pieninä."
     }
    ],
    "right": [
@@ -167,7 +167,7 @@
      "p": "Jäähtynyt vesi palaa **paluuputkessa**."
     },
     {
-     "p": "Paksu eriste pienentää lämmön karkaamista maahan."
+     "p": "Paksu eriste vähentää lämmön karkaamista maahan."
     }
    ],
    "right": [
@@ -259,7 +259,7 @@
      "p": "Kuumasta vedestä siirtyy energiaa lämpönä putkien läpi."
     },
     {
-     "p": "Häviö on käyttäjälle hyödytöntä, mutta energia säilyy."
+     "p": "Käyttäjä ei voi hyödyntää häviöenergiaa, mutta energia säilyy."
     }
    ],
    "right": [

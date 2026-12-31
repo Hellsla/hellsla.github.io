@@ -93,7 +93,7 @@ $$ ja $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{4{,}0851 \c
 
 ## fy8-2-L2-02
 **Annettu:** malliatomin energiatilat $E_1 = 0$, $E_2 = 1{,}85\,\text{eV}$ ja $E_3 = 4{,}00\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** pisimmän viivan aallonpituus $\lambda_\text{max}$ nanometreinä
+**Kysytty:** viivojen aallonpituuksista pisin, $\lambda_\text{max}$, nanometreinä
 **Periaate:** Jokainen tilapari antaa yhden viivan. Viivan fotonin energia on tilojen erotus. Aallonpituus on kääntäen verrannollinen energiaan, joten pisin aallonpituus syntyy pienimmästä erotuksesta. Erotukset ovat $E_2 - E_1 = 1{,}85\,\text{eV}$, $E_3 - E_2 = 2{,}15\,\text{eV}$ ja $E_3 - E_1 = 4{,}00\,\text{eV}$. Pienin niistä on $1{,}85\,\text{eV}$.
 **Kaava:** $$\begin{aligned} \Delta E_\text{min} &= hf_\text{min} \\
 c &= f_\text{min}\lambda_\text{max} \\
@@ -224,7 +224,7 @@ $$ ja $E_\text{UV} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cd
 Erotukset ovat eri alkuaineilla erilaiset, joten myös fotonien aallonpituudet ja spektriviivat ovat erilaiset. Siksi alkuaineen voi tunnistaa spektristä kuin sormenjäljestä.
 
 ## fy8-2-L1-08
-**Kysytty:** mikä on virhe oppilaan päättelyssä, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
+**Kysytty:** mikä on virhe opiskelijan päättelyssä, kun hän päättelee siirtymän $n = 2 \to n = 3$ lähettävän fotonin.
 **Periaate:** Tilan $n = 3$ energia $-1{,}51\,\text{eV}$ on suurempi kuin tilan $n = 2$ energia $-3{,}40\,\text{eV}$. Siirtymässä atomin energia siis kasvaa. Energia säilyy, joten lisäenergian täytyy tulla jostakin. Atomi saa sen absorboimalla fotonin. Atomista lähtee fotoni vain, kun atomi siirtyy ylemmästä tilasta alempaan.
 **Mallivastaus:** Erotuksen lukuarvo $1{,}89\,\text{eV}$ on oikein. Kun atomi siirtyy alemmasta tilasta ylempään, se absorboi fotonin eikä lähetä sitä. Fotonin energian täytyy olla täsmälleen tämä erotus. Fotonin energia on tilojen erotus eikä summa. Erotusta ei jaeta Planckin vakiolla, koska erotus on jo fotonin energia. Energia $1{,}89\,\text{eV}$ on näkyvää punaista valoa. Se ei ole liian pieni valoksi.
 

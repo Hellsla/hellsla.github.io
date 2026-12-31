@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7200cdcbc6ada389
+CONTENT-HASH: b0e4adf743fdf7db
 
 ## Blocking
 None.
@@ -11,9 +11,4 @@ None.
 - solutions.md, s3 d: the closing sentences ("The calculated time is a rough estimate …") sit inside the temperature bullet; in the Finnish they are a paragraph of their own.
 
 ## Checked
-- Delta since the last PASS (b21aed0cbc65a37d, which is the hash of the committed version): one line, solutions.md s2 d, Substitution, result 0.031 → 0.032. Diff read in full; tasks.json, answers.py and figures.py are unchanged.
-- Recomputed: 4190 · 17 / 2.26·10^6 = 0.03152, which rounds to 0.032. The new value is right and the old one was a rounding error. answers.py gives 0.0315.
-- What the line touches in s2 d still agrees: "about 3 %", the tick's 0.03, about 40 g (43 g), 2.4 mol and about 70 l of steam (74 l). With r = 2.21·10^6 J/kg the fraction is 0.0322, so "the results do not change" holds.
-- With 116–118 °C, which the solution accepts, the fraction is 0.030–0.033, inside the tolerance.
-- s2 a and c, the inputs of d, recomputed: 117.0 °C and 0.127 kg.
-- The other tasks are unchanged and were not reviewed again; the other Polish items are carried over from the previous report.
+Round 6: s1, task text. The intensity 800 W/m² is for a surface perpendicular to the rays, and the collector is perpendicular, so 800 · 0.50 = 400 W and η = 237/400 = 0.59 hold. Solution b and c, the criterion and the assumption on the meter reading match the new text. The Polish items were checked to be still in the files and are carried over.

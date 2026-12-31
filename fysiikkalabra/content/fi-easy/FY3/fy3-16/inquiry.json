@@ -164,7 +164,7 @@
       "type": "explain",
       "title": "Johtopäätös: mikä määrää, kauanko jää kestää?",
       "prompt": "Kirjoita kuvaajan ja taulukon perusteella lyhyesti kolme asiaa. Miksi lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa niin kauan? Mihin seinän läpi tullut energia kuluu? Miten kestoaika riippuu lämpötilaerosta? Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
-      "model": "Niin kauan kuin jäätä on, sisälämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa. Seinän läpi tuleva energia kuluu jään sulattamiseen eikä nosta lämpötilaa. Tasanteen aikana energiaa tulee $Pt \\approx 334\\,\\text{kJ}$. Se on $1{,}0\\,\\text{kg}$:n jään sulamislämpö $sm$. Taulukon jokaisella rivillä $Pt$ on sama, joten $t = \\dfrac{sm}{UA\\,\\Delta T}$. Kestoaika on siis kääntäen verrannollinen lämpötilaeroon. Kun $\\Delta T$ kolminkertaistuu ($12\\,\\text{K} \\to 36\\,\\text{K}$), aika kolmannestuu ($8{,}6\\,\\text{h} \\to 2{,}9\\,\\text{h}$). Arvot on laskettu mallilla, joka olettaa sisälämpötilan tasaiseksi. Oikeassa laukussa jää sulaisi epätasaisesti ja kansi vuotaisi enemmän.",
+      "model": "Niin kauan kuin jäätä on, sisälämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa. Seinän läpi tuleva energia kuluu jään sulattamiseen eikä nosta lämpötilaa. Tasanteen aikana energiaa tulee $Pt \\approx 334\\,\\text{kJ}$. Se on $1{,}0\\,\\text{kg}$:n jään sulamislämpö $sm$. Taulukon jokaisella rivillä $Pt$ on sama, joten $t = \\dfrac{sm}{UA\\,\\Delta T}$. Kestoaika on siis kääntäen verrannollinen lämpötilaeroon. Kun $\\Delta T$ kolminkertaistuu ($12\\,\\text{K} \\to 36\\,\\text{K}$), aika kolmannestuu ($8{,}6\\,\\text{h} \\to 2{,}9\\,\\text{h}$). Arvot on laskettu mallilla, joka olettaa sisälämpötilan tasaiseksi. Oikeassa laukussa jää sulaisi epätasaisesti ja lämpöä tulisi sisään myös kannen raoista.",
       "criteria": [
         "Selitin tasanteen: energia kuluu sulamiseen, ei lämpötilan nostoon.",
         "Totesin, että $Pt$ on vakio ja yhtä suuri kuin $sm$.",
@@ -375,13 +375,13 @@
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Löylyvettä heitetään $25\\,\\text{kg}$:n kiuaskiville. Selitä energian säilymisen ja olomuodon muutoksen avulla, miksi kivien lämpötila laskee heti. Selitä myös, miksi löyly tuntuu kuumalta iholla. Miksi tämä ei toimisi, jos veden höyrystyminen ei vaatisi energiaa?",
       "criteria": [
-        "Sanon, että vesi saa energian kivistä, joten kivien sisäenergia ja lämpötila pienenevät.",
-        "Selitän, että suurin osa energiasta kuluu höyrystymiseen, $Q = rm$. Selitän myös, että höyrystymisen aikana lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa.",
-        "Selitän, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään. Siksi ihon lämpeneminen on suurta.",
-        "Totean, että jos höyrystyminen ei vaatisi energiaa, kivet jäähtyisivät vain veden lämmittämiseen kuluvan pienen energian verran (esimerkiksi $0{,}20\\,\\text{kg}$:lla $20\\,{}^\\circ\\text{C}$:n vettä noin $13\\,\\%$)."
+        "Kerroin, että vesi saa energian kivistä, joten kivien sisäenergia ja lämpötila pienenevät.",
+        "Selitin, että suurin osa energiasta kuluu höyrystymiseen, $Q = rm$. Selitin myös, että höyrystymisen aikana lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa.",
+        "Selitin, että höyry tiivistyy iholle ja luovuttaa saman energian, jonka se otti höyrystyessään. Siksi ihon lämpeneminen on suurta.",
+        "Totesin, että jos höyrystyminen ei vaatisi energiaa, kivet jäähtyisivät vain veden lämmittämiseen kuluvan pienen energian verran (esimerkiksi kun vettä on $0{,}20\\,\\text{kg}$ ja sen lämpötila on aluksi $20\\,{}^\\circ\\text{C}$, energiaa kuluisi vain noin $13\\,\\%$ nykyisestä)."
       ],
       "model": "Löylyvesi saa tarvitsemansa energian kuumista kivistä. Kivien sisäenergia ja lämpötila siis pienenevät. Esimerkiksi $0{,}20\\,\\text{kg}$:n veden lämmittäminen $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii vain $67\\,\\text{kJ}$. Höyrystyminen vaatii $452\\,\\text{kJ}$, koska jokaisen kilogramman höyrystäminen vie $2260\\,\\text{kJ}$. Höyrystymisen aikana vesi pysyy $100\\,{}^\\circ\\text{C}$:ssa. Energia kuluu olomuodon muutokseen eikä nosta lämpötilaa. Siksi kivet jäähtyvät. Kun höyry tiivistyy iholle, se luovuttaa takaisin saman energian, jonka se otti höyrystyessään. Siksi iho lämpenee voimakkaasti. Jos höyrystyminen ei vaatisi energiaa, kivien lämpötila laskisi paljon vähemmän. Höyry ei toisi iholle juuri mitään lisäenergiaa.",
       "optional": true

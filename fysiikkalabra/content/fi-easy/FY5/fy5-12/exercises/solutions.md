@@ -198,7 +198,7 @@ Niiden välissä on voimakkaan äänen kohta $\Delta s = \lambda$. Toinen kohta 
 **Järkevyys:** Aallonpituus $0{,}400\,\text{m}$ on selvästi pienempi kuin kaiuttimien väli $1{,}00\,\text{m}$. Siksi matkaero voi saavuttaa arvon $\tfrac{3}{2}\lambda = 0{,}60\,\text{m} < d$, ja hiljaisia kohtia on ainakin kaksi. Arvio $\Delta s \approx \dfrac{dy}{L} = \dfrac{1{,}00\,\text{m} \cdot 0{,}82\,\text{m}}{4{,}00\,\text{m}} = 0{,}205\,\text{m}$ on lähellä tarkkaa arvoa $0{,}1994\,\text{m}$.
 
 ## fy5-12-L2-08
-**Kysytty:** mikä oppilaan päättelyn riveistä on väärin, kun selvitetään, onko interferenssi pisteessä P vahvistava vai heikentävä.
+**Kysytty:** mikä opiskelijan päättelyn riveistä on väärin, kun selvitetään, onko interferenssi pisteessä P vahvistava vai heikentävä.
 **Periaate:** Lähteet värähtelevät samassa vaiheessa samalla taajuudella. Siksi interferenssin laadun ratkaisee matkaeron ja aallonpituuden suhde $\tfrac{\Delta s}{\lambda}$. Jos $\Delta s = n\lambda$, aallot saapuvat samassa vaiheessa ja interferenssi on vahvistava. Jos $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$, harja kohtaa pohjan ja interferenssi on heikentävä. Päättelyn voi tarkistaa rivi riviltä: aallonpituus, matkaero, suhde ja päätelmä.
 **Mallivastaus:** Rivi 1 on oikein:
 

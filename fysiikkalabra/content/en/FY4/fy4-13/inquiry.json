@@ -120,7 +120,7 @@
       "type": "experiment",
       "title": "Experiment 1: the mass of the cart changes",
       "fbd": "equations",
-      "intro": "Test the prediction. The initial state selects a cart and a hanging mass of $0.50\\,\\text{kg}$ and weight $4.9\\,\\text{N}$. Change only the mass $m_1$ of the cart. Record a measurement with the masses $0.50\\,\\text{kg}$, $1.0\\,\\text{kg}$ and $1.5\\,\\text{kg}$ and each time compare the arrow $\\overline{T}_2$ with the arrow $\\overline{G}_2$ in the free-body diagram of the hanging mass: how large a part of the weight is the tension? The scale of the diagram changes when the mass changes, so compare only arrows of the same diagram and read the magnitudes of the forces from the table.",
+      "intro": "Test the prediction. Press *Set up*: a cart and a hanging body appear. The hanging body has a mass of $0.50\\,\\text{kg}$ and weight $4.9\\,\\text{N}$. Change only the mass $m_1$ of the cart. Record a measurement with the masses $0.50\\,\\text{kg}$, $1.0\\,\\text{kg}$ and $1.5\\,\\text{kg}$ and each time compare the arrow $\\overline{T}_2$ with the arrow $\\overline{G}_2$ in the free-body diagram of the hanging mass: how large a part of the weight is the tension? The scale of the diagram changes when the mass changes, so compare only arrows of the same diagram and read the magnitudes of the forces from the table.",
       "initial": {
         "tapa": "karry",
         "m2": "0.5",
@@ -193,7 +193,7 @@
       "title": "Experiment 2: two hanging bodies",
       "optional": true,
       "fbd": "equations",
-      "intro": "Test the second prediction. The initial state selects two hanging bodies, the mass $m_2$ of one of them is $0.50\\,\\text{kg}$. Change only the mass $m_1$. Record a measurement with the masses $0.30\\,\\text{kg}$, $0.50\\,\\text{kg}$ and $1.0\\,\\text{kg}$ and compare the tension with the weights of the bodies.",
+      "intro": "Test the second prediction. Press *Set up*: two hanging bodies appear. The mass $m_2$ of one of them is $0.50\\,\\text{kg}$. Change only the mass $m_1$. Record a measurement with the masses $0.30\\,\\text{kg}$, $0.50\\,\\text{kg}$ and $1.0\\,\\text{kg}$ and compare the tension with the weights of the bodies.",
       "initial": {
         "tapa": "kaksi",
         "m2": "0.5",

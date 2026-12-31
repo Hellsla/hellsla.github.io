@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 08e1571b353a1cbd
+CONTENT-HASH: ae77020bdd1d2035
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: time-interval conversion, table-reading step, figure-count reasons and figure descriptions are clear.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the cable power question. The rest stands on the previous PASS.

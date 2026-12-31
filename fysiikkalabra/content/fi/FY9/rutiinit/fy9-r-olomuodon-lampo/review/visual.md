@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a3cd740fdbd9d436
+CONTENT-HASH: 646c4d93e4910bfd
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(ei ole)
+None.
 
 ## Polish
-- Aiemmat Polish-kohdat ennallaan; ei estä.
+None.
 
 ## Checked
-- Muutos: jaakaappi-konteksti monikkoon ("Jääpaloihin" / "ice cubes") fi, en ja fi-easy; kieliopti ja tilanne kunnossa, ei uusia virheitä.
-- Numerot, yksiköt ja rakenne ennallaan; fi/en/fi-easy täsmäävät.
+- Read 6 changed rows (fi, fi-easy): variantit/olomuoto-hoyrystyminen-mj/tilanne/kattila; variantit/olomuoto-hoyrystyminen-mj/tilanne/teollisuus; variantit/olomuoto-hoyrystyminen-q/ratkaisu/6; variantit/olomuoto-hoyrystyminen-q/tilanne/keitto; variantit/olomuoto-hoyrystyminen-q/tilanne/kuivuu.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

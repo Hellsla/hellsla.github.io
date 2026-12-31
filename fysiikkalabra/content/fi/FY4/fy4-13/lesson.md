@@ -2,7 +2,7 @@
 
 > **Miksi** pöydän reunalta riippuva punnus putoaa hitaammin kuin vapaasti pudotessaan, kun se vetää langalla pöydällä olevaa kärryä mukanaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: fysiikan luokan pöytä. Pöydällä on kärry, jonka päällä on kaksi metallipunnusta. Kärryyn sidottu lanka kulkee pöydän reunalla olevan väkipyörän yli, ja langan toisessa päässä roikkuu yksi metallipunnus. Pöydällä on mitta-asteikko ja sekuntikello, ja oppilas seisoo pöydän vieressä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: fysiikan luokan pöytä. Pöydällä on kärry, jonka päällä on kaksi metallipunnusta. Kärryyn sidottu lanka kulkee pöydän reunalla olevan väkipyörän yli, ja langan toisessa päässä roikkuu yksi metallipunnus. Pöydällä on mitta-asteikko ja sekuntikello, ja opiskelija seisoo pöydän vieressä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-13-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -199,7 +199,7 @@ Kysytään kiihtyvyyttä $a$ ja langan jännitysvoimaa $T$.
 
 <!-- vaihe -->
 
-**Voimakuvio.** Kummallekin kappaleelle on oma voimakuvio. Kärryn positiivinen suunta on oikealle ja punnuksen alas. Pystysuunnassa kärry ei kiihdy, joten $N = G_1$. Vaakasuunnassa kärryä vetää vain $\overline{T}_1$. Punnukseen vaikuttavat $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
+**Voimakuvio.** Kummallakin kappaleella on oma voimakuvio. Kärryn positiivinen suunta on oikealle ja punnuksen alas. Pystysuunnassa kärry ei kiihdy, joten $N = G_1$. Vaakasuunnassa kärryä vetää vain $\overline{T}_1$. Punnukseen vaikuttavat $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 
 <svg data-fig="esimerkki" viewBox="0 0 600 640" role="img" aria-label="Esimerkin kärry ja riippuva punnus. Vasemmalla tilannekuva: pöydällä oleva kärry, lanka väkipyörän yli riippuvaan punnukseen, ja kärryn yllä sininen nopeus ja oranssi kiihtyvyys oikealle. Oikealla ylhäällä kärryn voimakuvio: paino G1 alas, yhtä pitkä tukivoima N ylös ja jännitysvoima T1 oikealle. Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät." style="max-width:100%;font-size:24px">
   <foreignObject x="77.5" y="7.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{tilannekuva}$</div></foreignObject>
@@ -298,5 +298,5 @@ Toinen virhe on pitää voimia $\overline{T}_1$ ja $\overline{T}_2$ voimana ja v
 - Langalla tai väkipyörän yli kytketyillä kappaleilla on kummallakin oma voimakuvio ja oma liikeyhtälö $\Sigma F = ma$, ja positiivinen suunta valitaan kappaleelle kiihtyvyyden suuntaan tai oletetaan, jos suuntaa ei tiedetä: negatiivinen ratkaisu kertoo, että kiihtyvyys on vastakkainen.
 - Kevyt, venymätön lanka ja kevyt, kitkaton, paikallaan oleva väkipyörä antavat kappaleille saman kiihtyvyyden suuruuden $a$ ja samansuuruiset jännitysvoimat $T_1 = T_2 = T$.
 - Kärrylle ja riippuvalle punnukselle, kun pöydän kitka ja ilmanvastus jätetään huomiotta, $a = \frac{m_2}{m_1 + m_2}\,g$ ja $T = \frac{m_1 m_2}{m_1 + m_2}\,g$. Kahdelle riippuvalle kappaleelle $a = \frac{m_2 - m_1}{m_1 + m_2}\,g$ ja $T = \frac{2 m_1 m_2}{m_1 + m_2}\,g$.
-- Kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino: kärryn ja punnuksen tapauksessa $T < m_2 g$, ja kahdella riippuvalla kappaleella $T$ on painojen välissä.
+- Kun riippuva kappale kiihtyy, langan jännitysvoima ei ole yhtä suuri kuin kappaleen paino: kärryn ja punnuksen tapauksessa $T < m_2 g$, ja kahdella riippuvalla kappaleella $T$ on painojen välissä.
 - Jännitysvoimat $\overline{T}_1$ ja $\overline{T}_2$ vaikuttavat eri kappaleisiin eivätkä ole voima ja vastavoima.

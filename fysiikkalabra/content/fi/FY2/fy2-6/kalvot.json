@@ -286,7 +286,7 @@
      "f": false
     },
     {
-     "p": "Olkiluoto 3 on noin $320$ kertaa $5\\,\\text{MW}$:n tuulivoimala."
+     "p": "Olkiluoto 3:n nimellisteho on noin $320$-kertainen $5\\,\\text{MW}$:n tuulivoimalaan verrattuna."
     },
     {
      "p": "Arvot ovat suuntaa antavia."
@@ -403,7 +403,7 @@
      "h": "a) Mikä on keskiteho, ja kuinka suuri osa nimellistehosta se on?"
     },
     {
-     "h": "b) Kuinka monen $18\\,\\text{MWh}$ vuodessa kuluttavan omakotitalon vuosikulutusta tuotanto vastaa?"
+     "h": "b) Omakotitalo kuluttaa sähköä $18\\,\\text{MWh}$ vuodessa. Kuinka monen tällaisen talon kulutusta tuotanto vastaa?"
     }
    ],
    "right": [

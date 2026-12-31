@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fbc8a707c3745eb5
+CONTENT-HASH: 73ac20c07d2d98e2
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- (aiemmin avoin) content/fi/units/fy9-harjoituskoe/inquiry.json (Osa I:n aloitusteksti) ja teacher.md (rivit 3, 19, 20, 21, 31): pisteyksikkö on yhä muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on `$2\,\text{p}$`.
-- (aiemmin avoin) tekstivastine (figures.py): vasemman kuvion nopeusnuolta v ei mainita, vaikka oikean sanotaan olevan "pidempi"; myös merkinnät F_v < G ja F_v = G puuttuvat.
+None.
 
 ## Checked
-- unit.md: "yksiköineen" -> "yksikköineen" on oikea komitatiivin muoto (vahva aste) Osien II ja III ohjeessa ja Osan I pisteytyksessä (B 869:n kohta "vastaus yksikköineen" on johdonmukainen).
+- 88 changed fi rows in the list read.
+- Feedbacks osa1-2, 1-5, 1-7 still address their own option; reworded part texts (s4, s6, s11) ask the same quantity; exam instructions and time plan are clear.
+- Round 6 change: s4 e solution now says a short circuit or fire can follow; criterion says the cord is unwound. True, clear and safe.

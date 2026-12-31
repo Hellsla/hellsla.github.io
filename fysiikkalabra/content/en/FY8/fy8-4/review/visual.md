@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f49a4859cd10d9c
+CONTENT-HASH: f31c603b0eb8b850
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, prediction 2, faint-fringes feedback — "In the model, something different happens: if the fringes only became fainter, …" announces an event but gives a hypothetical — "In the model, something different happens: the dark fringe disappears completely. If the fringes only became fainter, …" (then drop "and the dark fringe was gone").
+- none
 
 ## Checked
-batch delta review: selita-390 1, 2, 4, 5, theory-1280-2, open-ennusta-1280-1, contact-1; changed theory paragraphs, wave-function notation and Compton figure render without clipping; feedback wording read from the diff.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.

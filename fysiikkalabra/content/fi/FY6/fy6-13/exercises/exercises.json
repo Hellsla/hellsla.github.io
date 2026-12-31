@@ -32,7 +32,7 @@
       "id": "fy6-13-L1-04",
       "level": 1,
       "core": true,
-      "text": "Levykondensaattorin levyjen pinta-ala on $0{,}025\\,\\text{m}^2$, ja levyjen välissä on ilmaa $1{,}0\\,\\text{mm}$:n paksuudelta. Mikä on kondensaattorin kapasitanssi? Vastaa pikofaradeina.",
+      "text": "Levykondensaattorin levyjen pinta-ala on $0{,}025\\,\\text{m}^2$, ja levyjen välissä on $1{,}0\\,\\text{mm}$ ilmaa. Mikä on kondensaattorin kapasitanssi? Vastaa pikofaradeina.",
       "answer": 221.35,
       "unit": "pF",
       "tolerance": 0.02
@@ -66,7 +66,7 @@
         },
         {
           "text": "Se pienenee, koska suurempi jännite rasittaa levyjä ja heikentää varastointikykyä.",
-          "feedback": "Kapasitanssi ei heikkene jännitteen kasvaessa. Se riippuu vain rakenteesta; rasitus on merkitystä vasta, kun kenttä lähestyy eristeen läpilyöntilujuutta."
+          "feedback": "Kapasitanssi ei heikkene jännitteen kasvaessa. Se riippuu vain rakenteesta; rasituksella on merkitystä vasta, kun kenttä lähestyy eristeen läpilyöntilujuutta."
         },
         {
           "text": "Se nelinkertaistuu, koska kondensaattorin energia riippuu jännitteen neliöstä.",
@@ -93,7 +93,7 @@
       "choices": [
         {
           "text": "Se kasvaa, koska kapasitanssi kasvaa ja varaus pysyy samana.",
-          "feedback": "Varaus pysyy samana oikein, mutta jännite on $U = \\tfrac{Q}{C}$. Kun $C$ kasvaa ja $Q$ pysyy samana, jännite pienenee eikä kasva."
+          "feedback": "On totta, että varaus pysyy samana, mutta jännite on $U = \\tfrac{Q}{C}$. Kun $C$ kasvaa ja $Q$ pysyy samana, jännite pienenee eikä kasva."
         },
         {
           "text": "Se pysyy samana, koska jännite määräytyy lähteestä, jolla kondensaattori ladattiin.",
@@ -145,12 +145,12 @@
         {
           "text": "Latauksen päätyttyä virta kulkee levyjen välisen eristeen läpi samalla tavalla kuin johtimissa.",
           "true": false,
-          "feedback": "Väärin: tämä on käsitys, että virta kulkee kondensaattorin läpi kuin johtimen. Eriste ei johda sähköä, joten varaus ei kulje sen läpi, ja virta kulkee johtimissa vain, kun levyjen varaus muuttuu. Latauksen lopussa virta on nolla."
+          "feedback": "Väärin: väite perustuu virheelliseen käsitykseen, että virta kulkisi kondensaattorin läpi kuten johtimen läpi. Eriste ei johda sähköä, joten varaus ei kulje sen läpi, ja virta kulkee johtimissa vain, kun levyjen varaus muuttuu. Latauksen lopussa virta on nolla."
         },
         {
           "text": "Jos kondensaattori ladattaisiin $24\\,\\text{V}$:n jännitteeseen, sen kapasitanssi olisi kaksinkertainen.",
           "true": false,
-          "feedback": "Väärin: tämä olettaa, että kapasitanssi kasvaa jännitteen mukana. Kaksinkertainen jännite tuo kaksinkertaisen varauksen, joten suhde $C = \\tfrac{Q}{U}$ pysyy arvossa $100\\,\\mu\\text{F}$."
+          "feedback": "Väärin: väitteessä oletetaan, että kapasitanssi kasvaa jännitteen mukana. Kaksinkertainen jännite tuo kaksinkertaisen varauksen, joten suhde $C = \\tfrac{Q}{U}$ pysyy arvossa $100\\,\\mu\\text{F}$."
         },
         {
           "text": "Kondensaattoriin on varastoitunut energiaa $14{,}4\\,\\text{mJ}$.",
@@ -173,7 +173,7 @@
       "unit": "nF",
       "tolerance": 0.05,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Eristeiden suhteellisia permittiivisyyksiä*."
+        "Arvo löytyy MAFY-taulukosta *Eristeiden suhteellisia permittiivisyyksiä*."
       ]
     },
     {
@@ -190,7 +190,7 @@
       "choices": [
         {
           "text": "$10^{-2}\\,\\text{J}$",
-          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U$, joten $W = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$ eli $0{,}015\\,\\text{J}$. Energia kasvaa jännitteen neliönä, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
+          "feedback": "Virhe: jännitettä ei ole korotettu toiseen potenssiin, $W = \\tfrac{1}{2} C U$, joten $W = 0{,}5 \\cdot 10^{-4}\\,\\text{F} \\cdot 300\\,\\text{V}$ eli $0{,}015\\,\\text{J}$. Energia on verrannollinen jännitteen neliöön, joten oikea kaava on $W = \\tfrac{1}{2} C U^2$."
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
@@ -370,7 +370,7 @@
     {
       "id": "fy6-13-L2-07",
       "level": 2,
-      "text": "Oppilas ratkaisee tehtävän: \"Kondensaattorin kapasitanssi on $220\\,\\mu\\text{F}$, ja se ladataan $24\\,\\text{V}$:n jännitelähteellä. Lähde siirtää kondensaattoriin varauksen $Q = CU = 5{,}28\\,\\text{mC}$ ja antaa energian $QU = 127\\,\\text{mJ}$. Kondensaattoriin varastoituu koko tämä energia, joten $W = 127\\,\\text{mJ}$.\"\n\na) Mikä virhe oppilaan päättelyssä on? Perustele lyhyesti.\n\nb) Laske kondensaattoriin varastoituva energia oikein millijouleina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Opiskelija ratkaisee tehtävän: \"Kondensaattorin kapasitanssi on $220\\,\\mu\\text{F}$, ja se ladataan $24\\,\\text{V}$:n jännitelähteellä. Lähde siirtää kondensaattoriin varauksen $Q = CU = 5{,}28\\,\\text{mC}$ ja antaa energian $QU = 127\\,\\text{mJ}$. Kondensaattoriin varastoituu koko tämä energia, joten $W = 127\\,\\text{mJ}$.\"\n\na) Mikä virhe opiskelijan päättelyssä on? Perustele lyhyesti.\n\nb) Laske kondensaattoriin varastoituva energia oikein millijouleina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "error",
         "reasoning"
@@ -379,26 +379,26 @@
       "unit": "mJ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 127, "feedback": "Sait saman tuloksen kuin oppilas. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+        {"value": 127, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä paikkaansa, ja laske energia uudelleen."}
       ]
     },
     {
       "id": "fy6-13-L2-08",
       "level": 2,
-      "text": "Kuvaajassa on toisen kondensaattorin jännite sen varauksen funktiona latauksen aikana. Kuinka paljon energiaa kondensaattoriin varastoituu, kun se ladataan jännitteeseen $7{,}0\\,\\text{V}$? Selvitä kapasitanssi kuvaajasta. Vastaa mikrojouleina.",
+      "text": "Kuvaajassa on kondensaattorin jännite sen varauksen funktiona latauksen aikana. Kuinka paljon energiaa kondensaattoriin varastoituu, kun se ladataan jännitteeseen $7{,}0\\,\\text{V}$? Selvitä kapasitanssi kuvaajasta. Vastaa mikrojouleina.",
       "figure": "fy6-13/ex-qu2",
       "answer": 367.5,
       "unit": "µJ",
       "tolerance": 0.02,
       "mistakes": [
         {"value": 735, "feedback": "Kondensaattorin jännite kasvaa latauksen aikana nollasta loppuarvoon. Katso kuvaajan alle jäävän alueen muotoa."},
-        {"value": 420, "feedback": "Lue varaus siitä kohdasta, jossa jännite on kysytty, älä suoran päästä."}
+        {"value": 420, "feedback": "Lue varaus siitä kohdasta, jossa jännite on tehtävässä annetun suuruinen, älä suoran päästä."}
       ]
     },
     {
       "id": "fy6-13-L2-09",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/capacitor-lab-basics\" target=\"_blank\" rel=\"noopener\">PhET – Capacitor Lab: Basics (Kondensaattorilaboratorio: Perusteet)</a>\n\nMiten kondensaattori varastoi energiaa? Tutki kondensaattorin ominaisuuksia simulaatiolla. Simulaatio toimii selaimessa ilman asennusta. Siinä on levykondensaattori, joka on kytketty paristoon. Pariston jännitettä, levyjen välimatkaa ja levyjen pinta-alaa voi muuttaa, ja simulaatio voi näyttää kapasitanssin, levyn varauksen ja varastoituneen energian.\n\na) Tutki, miten kondensaattorin varaus riippuu jännitteestä, kun levyjen välimatka ja pinta-ala pysyvät samoina. Tutki sitten, miten levyjen välimatka vaikuttaa kapasitanssiin. Kirjaa kummastakin vähintään kolme arvoparia ja kuvaile riippuvuus.\n\nb) Elektroniikassa käytetyn kondensaattorin kapasitanssi on $1000\\,\\mu\\text{F}$ ja jännite $12\\,\\text{V}$. Laske kondensaattoriin varastoitunut energia.\n\nc) Kuinka varastoitunut energia muuttuu, jos jännite kaksinkertaistetaan kapasitanssin pysyessä vakiona? Perustele kaavalla ja tarkista päätelmäsi simulaatiolla.\n\nd) Vertaa kondensaattoria ja akkua energian varastointimenetelminä. Arvioi, millaisiin käyttötarkoituksiin kumpikin sopii.\n\nVastauslaatikkoon tulee kohdan b) energia millijouleina.",
+      "text": "Aineisto: <a href=\"https://phet.colorado.edu/fi/simulations/capacitor-lab-basics\" target=\"_blank\" rel=\"noopener\">PhET – Capacitor Lab: Basics (Kondensaattorilaboratorio: Perusteet)</a>\n\nMiten kondensaattori varastoi energiaa? Tutki kondensaattorin ominaisuuksia simulaatiolla. Simulaatio toimii selaimessa ilman asennusta. Siinä on levykondensaattori, joka on kytketty paristoon. Pariston jännitettä, levyjen välimatkaa ja levyjen pinta-alaa voi muuttaa, ja simulaatio voi näyttää kapasitanssin, levyn varauksen ja varastoituneen energian.\n\na) Tutki, miten kondensaattorin varaus riippuu jännitteestä, kun levyjen välimatka ja pinta-ala pysyvät samoina. Tutki sitten, miten levyjen välimatka vaikuttaa kapasitanssiin. Kirjaa kummastakin vähintään kolme arvoparia ja kuvaile riippuvuus.\n\nb) Elektroniikassa käytetyn kondensaattorin kapasitanssi on $1000\\,\\mu\\text{F}$ ja jännite $12\\,\\text{V}$. Laske kondensaattoriin varastoitunut energia.\n\nc) Kuinka varastoitunut energia muuttuu, jos jännite kaksinkertaistetaan kapasitanssin pysyessä vakiona? Perustele kaavalla ja tarkista päätelmäsi simulaatiolla.\n\nd) Vertaa kondensaattoria ja akkua energiavarastoina. Arvioi, millaisiin käyttötarkoituksiin kumpikin sopii.\n\nVastauslaatikkoon tulee kohdan b) energia millijouleina.",
       "kind": [
         "data",
         "model",
@@ -428,7 +428,7 @@
     {
       "id": "fy6-13-L3-02",
       "level": 3,
-      "text": "Ilmaeristeinen kondensaattori, jonka kapasitanssi on $220\\,\\text{pF}$, on kytketty $1{,}5\\,\\text{kV}$:n jännitelähteeseen. Levyjen väli täytetään lasilevyllä, jonka suhteellinen permittiivisyys on $5{,}6$, ja lähde pysyy koko ajan kytkettynä. Kuinka suuri varaus lähteestä siirtyy kondensaattoriin lisää? Vastaa mikrocoulombeina.",
+      "text": "Ilmaeristeinen kondensaattori, jonka kapasitanssi on $220\\,\\text{pF}$, on kytketty $1{,}5\\,\\text{kV}$:n jännitelähteeseen. Levyjen väli täytetään lasilevyllä, jonka suhteellinen permittiivisyys on $5{,}6$, ja lähde pysyy koko ajan kytkettynä. Kuinka paljon lisää varausta lähteestä siirtyy kondensaattoriin? Vastaa mikrocoulombeina.",
       "answer": 1.518,
       "unit": "µC",
       "tolerance": 0.02,
@@ -447,7 +447,7 @@
     {
       "id": "fy6-13-L3-04",
       "level": 3,
-      "text": "Sydäniskurin kondensaattori ladataan vakiovirralla $15\\,\\text{mA}$. Taulukossa on kondensaattorin jännite latauksen aikana (esimerkkiaineisto). Isku annetaan, kun jännite on $1{,}8\\,\\text{kV}$, ja kondensaattori purkautuu potilaan läpi $5{,}0\\,\\text{ms}$:ssa.\n\nVakiovirralla varaus kasvaa tasaisesti, $Q = It$, joten jännite on suoraan verrannollinen aikaan.\n\na) Määritä kapasitanssi taulukon pisteisiin sovitetun, origon kautta kulkevan suoran kulmakertoimen avulla.\n\nb) Laske iskussa vapautuva keskimääräinen teho kilowatteina.\n\nc) Kuinka kauan lataus kestää $1{,}8\\,\\text{kV}$:iin? Miksi laitteen kondensaattoriin ei saa koskea silloinkaan, kun laite on irrotettu verkosta?\n\nVastauslaatikkoon tulee kohdan b) tulos. Perustele kohta c) kirjallisesti.",
+      "text": "Sydäniskurin kondensaattori ladataan vakiovirralla $15\\,\\text{mA}$. Taulukossa on kondensaattorin jännite latauksen aikana (esimerkkiaineisto). Isku annetaan, kun jännite on $1{,}8\\,\\text{kV}$, ja kondensaattori purkautuu potilaan läpi $5{,}0\\,\\text{ms}$:ssa.\n\nVakiovirralla varaus kasvaa tasaisesti, $Q = It$, joten jännite on suoraan verrannollinen aikaan.\n\na) Määritä kapasitanssi taulukon pisteisiin sovitetun, origon kautta kulkevan suoran kulmakertoimen avulla.\n\nb) Laske iskun keskimääräinen teho kilowatteina.\n\nc) Kuinka kauan kestää ladata kondensaattori $1{,}8\\,\\text{kV}$:n jännitteeseen? Miksi laitteen kondensaattoriin ei saa koskea silloinkaan, kun laite on irrotettu verkosta?\n\nVastauslaatikkoon tulee kohdan b) tulos. Perustele kohta c) kirjallisesti.",
       "kind": [
         "data",
         "model",

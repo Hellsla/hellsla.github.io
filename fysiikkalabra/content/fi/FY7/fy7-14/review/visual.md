@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cb66240ba08d1be6
+CONTENT-HASH: e0923e04d289b6b4
 
 ## Blocking
+- none
 
 ## Polish
+- inquiry.json:339: ”kalvo on ohuin mahdollinen, kun lähes olemattoman ohutta kalvoa ei oteta huomioon” → ”kalvo on niin ohut kuin mahdollista, mutta ei kuitenkaan lähes olemattoman ohut”.
 
 ## Checked
-- captures regenerated for this hash; opened sim-390, sim-1280, lab-1280.
-- delta: the canvas ½λ label now darker pink, legible at both widths, no overlap; layout unchanged.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; slides 02, 03; ennusta-390-1; tutki-390-1; selita-390-5, -6 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

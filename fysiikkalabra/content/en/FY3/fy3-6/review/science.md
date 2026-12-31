@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 883ce92defb72082
+CONTENT-HASH: 0cf3e2e02ad141da
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: recomputed final temperatures 44.0, 26.8, 40.0, 55.0 and 63.1 °C, heat capacities 838 and 160 J/K; the model answer names an assumption (no heat to the surroundings), as the new question asks. Numbers and claims match the Finnish text; hash the same at the start and the end.
+Round 6: instruction of experiment 2. Only the mass of the hot water varies; the example masses give 40.0, 55.0 and 63.1 °C, and the mean of the initial temperatures, 55 °C, comes at 0.50 kg. "At least two masses" matches min = 2. Same as the Finnish.

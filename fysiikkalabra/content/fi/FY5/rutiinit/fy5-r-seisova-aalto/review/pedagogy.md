@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7798bb07ef290857
+CONTENT-HASH: 2bae69f5ffc04167
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- The check "f is n times the fundamental" restates the formula.
+- none
 
 ## Checked
-Two, three and four loop pictures are wordless, legible, needed to answer and described with the loop count. Formulas are simplified (v/L, 3v/2L, 2v/L). Feedback for the fundamental and whole-wavelength errors still fits each loop count.
+- Batch delta review: 'puolikasta' half-wavelength hint; gives no answer.

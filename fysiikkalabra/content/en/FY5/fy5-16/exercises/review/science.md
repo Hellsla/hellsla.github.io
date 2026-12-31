@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d499830091e2707a
+CONTENT-HASH: 6948904dedceae7b
 
 ## Blocking
-None.
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: wording only; no answer, unit, tolerance or formula changed in the diff.
-- Action values: hearing protectors must be used when the upper action value is reached or exceeded; the noise-control programme and the marking of areas are required when it is exceeded. The task and its solution say the same.
-- "Reference dose" is the energy dose of the upper action value over eight hours; the wording matches the 3 dB halving used in the solutions.
-- I did not open the source page or the regulation in this round.
-- Hash the same at the end.
+- Batch delta review: solutions.md:266 (en), fy5-16-L3-05 part b, the new reason for two significant figures. Part b uses only the levels 112, 6, 8 and 85 dB and the 8 h reference time, not the 3.0 h concert, so the old reason (the duration) was wrong and the new one is right: 0.5 dB in the level changes the time 1.59 h to 1.41-1.78 h, so more than two figures is not justified. Recomputed: 100 dB, 92 dB, 1.59 h (1.6 h), 190 %, 47 %. Answer key 1.6 h and task text agree; no number or condition changed.
