@@ -375,6 +375,86 @@ with sync_playwright() as pw:
     cw = d.locator(".siirto-qr canvas").evaluate("c => c.getBoundingClientRect().width")
     small = d.evaluate("() => [...document.querySelectorAll('.siirto button')].filter((e) => e.offsetParent && e.getBoundingClientRect().height < 40).map((e) => e.textContent)")
     expect("QR 360 px: no horizontal scroll, the code at least 200 px wide, every button at least 40 px high, keyboard works", ov <= 0 and cw >= 200 and not small, (ov, cw, small))
+    # ---- chemistry works as physics does (work queue 121.10): saved, shown, moved, apart from the physics data ----
+    k = b.new_context(accept_downloads=True).new_page()
+    errors = []; k.on("pageerror", lambda e: errors.append(str(e)))
+    KE1 = BASE + "ke/KE1.html"
+    k.goto(KE1); k.evaluate("localStorage.clear()"); k.reload(); k.wait_for_timeout(500)
+    expect("KE1: Oma eteneminen, Oma itsearvio, the work tools and Siirrä edistyminen are behind Näytä edistyminen; no Jatka before a start",
+           k.locator(".my-toggle").is_visible() and k.locator("#oma-tyo button").count() == 2 and k.locator("#jatka").is_hidden())
+    k.locator(".my-toggle").click(); k.wait_for_selector("#oma-itsearvio .sm-grid")
+    n_cols = k.locator("#oma-itsearvio .sm-col").count()
+    published = len(list((SITE / "ke").glob("ke1-*.html")))
+    expect("KE1: the grid has one column per published chapter", n_cols == published and published >= 1, (n_cols, published))
+    k.goto(BASE + "ke/ke1-3.html"); k.wait_for_timeout(500)
+    rows = k.locator("#itsearvio-tavoitteet fieldset.sa-rate")
+    expect("ke1-3: the self-assessment of the goals is on the page, one row per goal", rows.count() == 3, rows.count())
+    rows.first.evaluate("(f) => { const r = f.querySelector('input[value=b]'); r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); }")
+    k.reload(); k.wait_for_timeout(500)
+    expect("ke1-3: the chosen level is there after a reload", rows.first.locator("input[value=b]").is_checked())
+    expect("ke1-3: no KaTeX errors", k.locator(".katex-error").count() == 0)
+    k.evaluate("() => document.getElementById('tutki').scrollIntoView()"); k.wait_for_timeout(600)
+    k.evaluate("() => localStorage.setItem('ruukkilabra:ke1-3', JSON.stringify({ done: ['herata'], of: 7 }))")
+    k.goto(KE1); k.wait_for_timeout(700)
+    k.locator(".my-toggle").click(); k.wait_for_selector("#oma-itsearvio .sm-grid")
+    expect("KE1: the level is in the grid and counted", k.locator('#oma-itsearvio .sm-cell[data-level="b"]').count() == 1 and "1/" in k.locator("#oma-itsearvio .sm-count").text_content(), k.locator("#oma-itsearvio .sm-count").text_content())
+    go = k.locator("#jatka a.resume-go")
+    href = go.get_attribute("href") if go.count() else ""
+    expect("KE1: Jatka leads to the chapter opened last", k.locator("#jatka").is_visible() and href.startswith("ke1-3.html") and (SITE / "ke" / href.split("#")[0]).is_file(), href)
+    got = dump(k)
+    expect("chemistry keeps its own 'opened last'; the physics one is not written", "ruukkilabra:viimeisin-ke" in got and "ruukkilabra:viimeisin" not in got, list(got))
+    k.goto(BASE + "index.html"); k.wait_for_timeout(500)
+    expect("the physics front page shows no chemistry chapter", "ke1-" not in (k.locator("#jatka").inner_html() or ""))
+    k.goto(BASE + "ke/index.html"); k.wait_for_timeout(500)
+    expect("the chemistry front page goes on with the chapter", (k.locator("#jatka a.button").get_attribute("href") or "").startswith("ke1-3.html"))
+    k.goto(BASE + "ke/haku.html"); k.wait_for_selector("#haku-q"); k.fill("#haku-q", "atomin"); k.wait_for_timeout(800)
+    expect("chemistry search finds a chemistry chapter", k.locator('#haku-r a[href^="ke1-"]').count() > 0, k.locator("#haku-r").inner_html()[:300])
+    # the transfer: the whole work of this module to another browser
+    k.goto(KE1); k.wait_for_timeout(500)
+    one = export(k); f = json.loads(one.read_text())
+    expect("KE1: the file says scope KE1 and holds chemistry only", f["scope"] == ["KE1"] and "ke1-3" in f["data"]["self"] and "fy" not in json.dumps(f["data"]), f["scope"])
+    d.goto(KE1); seed(d, {}); d.reload(); upload(d, one); d.wait_for_selector(".siirto-preview:not([hidden])")
+    with d.expect_navigation():
+        d.get_by_role("button", name="Yhdistä").click()
+    d.wait_for_load_state("load"); d.wait_for_timeout(700); d.locator(".my-toggle").click(); d.wait_for_selector("#oma-itsearvio .sm-grid")
+    expect("another browser shows the brought self-assessment in the grid", d.locator('#oma-itsearvio .sm-cell[data-level="b"]').count() == 1)
+    # an old physics file (no chemistry in it), replace: the chemistry data stays
+    keep = {"ruukkilabra:ke1-3": {"done": ["herata"], "of": 7}, "ruukkilabra:itsearvio:ke1-3": {"v": 1, "items": {"tavoite-1": {"level": "a", "history": [["a", T1]]}}},
+            "ruukkilabra:tarkistettu": {"ke1-3-L1-01": {"parts": [0], "of": 1, "done": T1}}}
+    old_all = TMP / "old-physics.json"; old_all.write_text(pack({"stages": {"fi": {"fy3-4": {"done": ["herata"], "of": 7}}}, "self": {"fy3-4": {"tavoite-1": {"level": "c", "history": [["c", T1]]}}}, "tasks": {"tasks": {"fy3-4-L1-01": {"t": T1, "how": "checked"}}, "ticks": {"done": {}, "log": []}}}))
+    d.goto(BASE + "tietosuoja.html"); seed(d, keep); d.reload(); upload(d, old_all); d.wait_for_selector(".siirto-preview:not([hidden])")
+    d.locator(".siirto-replace > summary").click(); d.get_by_label("Ymmärrän, että nykyinen edistymiseni korvataan").check()
+    with d.expect_navigation():
+        d.get_by_role("button", name="Korvaa", exact=True).click()
+    d.wait_for_load_state("load"); d.wait_for_timeout(500); m = dump(d)
+    expect("replace with a physics file leaves the chemistry data", all(json.loads(m.get(x, "null")) == v for x, v in keep.items() if x != "ruukkilabra:tarkistettu") and "ke1-3-L1-01" in m.get("ruukkilabra:tarkistettu", "") and "ruukkilabra:fy3-4" in m, list(m))
+    # everything: both subjects in one file
+    seed(d, {**keep, "ruukkilabra:fy3-4": {"done": ["herata"], "of": 7}}); d.reload()
+    fa = json.loads(export(d).read_text())
+    expect("the whole export holds both subjects", "ke1-3" in fa["data"]["stages"]["fi"] and "fy3-4" in fa["data"]["stages"]["fi"], fa["data"].get("stages"))
+    # en and fi-easy
+    for pre in ("en/", "fi-easy/"):
+        k.goto(BASE + pre + "ke/ke1-3.html"); k.evaluate("localStorage.clear()"); k.reload(); k.wait_for_timeout(400)
+        k.evaluate("(p) => localStorage.setItem('ruukkilabra:' + p + 'ke1-3', JSON.stringify({ done: ['herata'], of: 7 }))", pre)
+        k.goto(BASE + pre + "ke/ke1-3.html"); k.wait_for_timeout(300); k.evaluate("() => document.getElementById('tutki').scrollIntoView()"); k.wait_for_timeout(600)
+        k.goto(BASE + pre + "ke/KE1.html"); k.wait_for_timeout(600)
+        h = k.locator("#jatka a.resume-go").get_attribute("href") if k.locator("#jatka a.resume-go").count() else ""
+        expect(f"{pre}: Jatka, self-assessment and the progress view on KE1", h.startswith("ke1-3.html") and k.locator(".my-toggle").is_visible() and (SITE / pre / "ke" / h.split("#")[0]).is_file(), h)
+    # widths and accessibility, with data
+    from axe_playwright_python.sync_playwright import Axe
+    seed(k, keep)
+    for w in (390, 768, 1280):
+        k.set_viewport_size({"width": w, "height": 900})
+        for page in ("ke/KE1.html", "ke/ke1-3.html", "ke/index.html", "ke/haku.html"):
+            k.goto(BASE + page); k.wait_for_timeout(500)
+            if k.locator(".my-toggle").count(): k.locator(".my-toggle").click(); k.wait_for_timeout(300)
+            if page == "ke/ke1-3.html": k.evaluate("() => document.getElementById('itsearvio-tavoitteet').scrollIntoView()"); k.wait_for_timeout(200)
+            ov = k.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
+            expect(f"{page} {w}px: no horizontal scroll", ov <= 0, ov)
+            if w == 390:
+                v = [(x["id"], len(x["nodes"]), x["nodes"][0]["html"][:120]) for x in Axe().run(k, options={"runOnly": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]}).response["violations"]]
+                expect(f"{page} {w}px: axe (WCAG A/AA)", not v, v)
+    expect("no script errors on the chemistry pages", not errors, errors[:3])
     b.close()
 
 # the format of the golden coach row is valmentaja.js's own
