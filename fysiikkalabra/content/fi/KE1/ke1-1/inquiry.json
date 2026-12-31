@@ -299,7 +299,7 @@
    "prompt": "Puhdistusaineen pakkauksessa ei ole yhtään varoitusmerkkiä. Mitä voit päätellä?",
    "choices": [
     {
-     "text": "Sitä ei yleensä ole luokiteltu vakavasti vaaralliseksi, mutta se voi silti aiheuttaa haittaa.",
+     "text": "Tuotetta ei yleensä ole luokiteltu vakavasti vaaralliseksi, mutta se voi silti aiheuttaa haittaa.",
      "feedback": "Oikein. Merkin puuttuminen ei tee tuotteesta täysin vaaratonta, joten etiketin lausekkeet kannattaa lukea.",
      "correct": true
     },

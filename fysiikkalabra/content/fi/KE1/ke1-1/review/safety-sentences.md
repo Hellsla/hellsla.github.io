@@ -1,9 +1,24 @@
 # ke1-1: turvallisuuslauseet (opettajalle ennen julkaisua)
 
-Viranomaisten sivuja (Tukes, THL, HUS Myrkytystietokeskus, ECHA, EUR-Lex) ei voitu avata tässä istunnossa (verkko estää), joten mitään lausetta ei ole tarkistettu viranomaislähteestä. Myrkytystietokeskuksen numeroa, hätänumeroa 112 eikä virallisia H- tai P-lausekkeita käytetä. Keksityillä etiketeillä tekstit ovat omin sanoin kirjoitettuja, eivät virallisia sanamuotoja.
+Avattu 2026-12-31: ova.ttl.fi (varoitusmerkit-clp, natriumhydroksidi, etikkahappo), www.hus.fi (Myrkytystietokeskus, sivu päivitetty 21.12.2026) ja www.efsa.europa.eu (aspartaami). Tukesia, THL:ää ja EUR-Lexiä ei avattu. "Ei lähdettä" tarkoittaa, ettei lausetta ole tarkistettu viranomaislähteestä. Keksittyjen etikettien nimet ja aineet ovat keksittyjä; etiketteihin kirjoitetut H- ja P-lausekkeet ovat OVA-sivun sanamuotoja sanasta sanaan.
 
-"Ei lähdettä" tarkoittaa: ei tarkistettu 2026-12-31. KE1 luvussa 6 opettajan hyväksymä sanamuoto on merkitty.
-
+- ”Aloita huuhtelu mahdollisimman nopeasti ja huuhtele silmiä vedellä noin 15 min. Jos aine on syövyttävä, huuhtele vähintään 30 min.” (Silmä) — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Hakeudu lääkäriin, jos silmään kehittyy huuhtelun jälkeen voimakasta kipua, turvotusta, valonarkuutta tai kyynelvuotoa.” — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Riisu saastuneet vaatteet ja huuhtele ihoa vedellä. Jos aine on syövyttävä, huuhtele 30–60 min.” (Iho) — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Hakeudu lääkäriin, jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu.” — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Myrkytystietokeskus neuvoo ympäri vuorokauden numerossa 0800 147 111.” — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Henkeä uhkaavassa tilanteessa soita hätänumeroon 112.” — lesson.md "Jos ainetta joutuu silmään tai iholle" — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa.” (H314) — figures.py etiketti — OVA [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta.” (P280) — figures.py etiketti ja t-etiketti — OVA [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”Ärsyttää voimakkaasti silmiä.” (H319) — figures.py t-etiketti — OVA [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”JOS KEMIKAALIA JOUTUU SILMIIN: Huuhdo huolellisesti vedellä usean minuutin ajan. Poista piilolinssit, jos sen voi tehdä helposti. Jatka huuhtomista.” (P305+P351+P338) — figures.py t-roiske — OVA [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”JOS KEMIKAALIA JOUTUU IHOLLE (tai hiuksiin): Riisu saastunut vaatetus välittömästi. Huuhdo/suihkuta iho vedellä.” (P303+P361+P353) — figures.py t-roiske — OVA [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”Riisun paidan heti ja huuhtelen käsivartta vedellä 30–60 min.” — exercises.json L2-07 vastaus, solutions.md L2-07 — OVA P303+P361+P353 [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31] ja HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu, hakeudun lääkäriin.” — solutions.md L2-07 — HUS [https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus, luettu 2026-12-31]
+- ”Oikein: etiketti neuvoo riisumaan vaatteen heti. Aine on syövyttävä, joten ihoa huuhdellaan 30–60 min.” — exercises.json L2-07 palaute — OVA ja HUS kuten yllä
+- ”Etiketti neuvoo riisumaan saastuneen vaatteen välittömästi.” — exercises.json L2-07 palaute — OVA P303+P361+P353 [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]
+- ”Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan iho vedellä.” — exercises.json L2-07 palaute — OVA P303+P361+P353
+- ”EFSA:n mukaan tämä ADI ei koske fenyyliketonuriaa (PKU) sairastavia.” — solutions.md L2-01 — EFSA [https://www.efsa.europa.eu/en/topics/topic/aspartame, luettu 2026-12-31]
 - ”Lue vain suljettujen pakkausten etikettejä.” — inquiry.json koe-pakkaus — B 1168 (suunnitelma, opettajan hyväksymä kotitutkimus)
 - ”Älä avaa, haista, maista tai sekoita tuotteita.” — inquiry.json koe-pakkaus — suunnitelman turvallisuuskohta (B 1168); ei ulkoista lähdettä
 - ”Jätä tuotteet paikoilleen. Jos niitä pitää siirtää, pyydä aikuista.” — inquiry.json koe-pakkaus — suunnitelman turvallisuuskohta; ei ulkoista lähdettä
@@ -16,12 +31,6 @@ Viranomaisten sivuja (Tukes, THL, HUS Myrkytystietokeskus, ECHA, EUR-Lex) ei voi
 - ”Merkin puuttuminen ei tee tuotteesta täysin vaaratonta, joten etiketin lausekkeet kannattaa lukea.” — inquiry.json check-1 palaute — ei lähdettä
 - ”Herkästi syttyvä aine voi saada tulipalon leviämään nopeasti.” — lesson.md kuvateksti — ei lähdettä
 - ”Suojakäsine suojaa ihoa, kun pulloja käsitellään laboratoriossa.” — lesson.md kuvateksti — ei lähdettä
-- ”Syövyttää ihoa ja silmiä. Käytä suojakäsineitä ja suojalaseja.” — figures.py etiketti (keksitty etiketti) — omin sanoin, ei virallinen H/P-lauseke
-- ”Ärsyttää silmiä. Käytä suojalaseja.” — figures.py t-etiketti (keksitty etiketti) — omin sanoin
-- ”Jos ainetta joutuu silmään: huuhtele heti runsaalla vedellä usean minuutin ajan ja hae apua.” — figures.py t-roiske (keksitty etiketti, omin sanoin) — vrt. ke1-6:n hyväksytty ”huuhtele silmää heti runsaalla vedellä”; kestoa ja ”hae apua” -osaa ei tarkistettu
-- ”Jos ainetta joutuu iholle: riisu kastunut vaate heti ja huuhtele iho vedellä.” — figures.py t-roiske (keksitty etiketti, omin sanoin) — ei lähdettä
-- ”Otan kastuneen paidan heti pois ja huuhtelen käsivarren vedellä.” — exercises.json L2-07 vastaus — sama kuin ihoa koskeva ohje yllä
-- ”Riisun kastuneen paidan heti ja huuhtelen käsivarren vedellä, koska etiketti neuvoo näin. Kerron myös aikuiselle tai opettajalle.” — solutions.md L2-07 — ei lähdettä
 - ”Ainetta ei käytetä avotulen lähellä.” — solutions.md L1-01 — ei lähdettä
 - ”Aine pidetään poissa avotulen läheltä.” — inquiry.json laji-1 palaute — ei lähdettä
 - ”Ympäristölle vaarallista ainetta ei kaadeta viemäriin, vaan jäte käsitellään ohjeen mukaan.” — inquiry.json laji-3 palaute — ei lähdettä
@@ -31,11 +40,8 @@ Viranomaisten sivuja (Tukes, THL, HUS Myrkytystietokeskus, ECHA, EUR-Lex) ei voi
 - ”Myös ainetta A on silti käytettävä etiketin ohjeen mukaan.” — solutions.md L3-04 — ei lähdettä
 - ”Opettaja hyväksyy ohjeen ennen työn aloittamista.” — solutions.md L3-03 — ei lähdettä
 - ”Varoitusmerkki kertoo todellisen vaaraluokituksen, ja se pitää lukea aina.” — exercises.json L3-01 palaute — ei lähdettä
-- ”Oikein: ihoa koskevan ohjeen mukaan kastunut vaate riisutaan heti ja iho huuhdellaan.” — exercises.json L2-07 palaute — keksitty etiketti
-- ”Etiketti neuvoo riisumaan kastuneen vaatteen. Muuten aine jää ihoa vasten.” — exercises.json L2-07 palaute — keksitty etiketti
-- ”Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan vedellä.” — exercises.json L2-07 palaute — keksitty etiketti
 - ”Se on silmiä koskeva ohje. Nyt ainetta on iholla.” — exercises.json L2-07 palaute — ei lähdettä
 - ”Vaarallisempaa ainetta ei kannata valita, jos hyötyä ei ole.” — exercises.json L3-04 palaute — ei lähdettä
 - ”Vaara on oikein. Syttyvääkään nestettä ei kaadeta viemäriin, mutta tärkeintä on pitää aine poissa avotulen läheltä.” — inquiry.json laji-1 palaute — ei lähdettä
 
-Lisäksi pakkausmerkkien vaarakuvaukset (lesson.md, taulukko) ja huomiosanojen merkitys: CLP-asetus, vakiintunutta tietoa; asetusta ei voitu avata.
+Varoitusmerkkien viralliset nimet (taulukko ja kuva) ovat OVA-sivulta [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]. Merkkien vaarakuvaukset ja se, että Vaara on vakavampi kuin Varoitus, sekä CLP:n soveltamisalan poikkeukset (lääkkeet, kosmetiikka, elintarvikkeet) eivät ole tällä sivulla: ei tarkistettu.

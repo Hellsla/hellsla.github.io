@@ -237,8 +237,8 @@
   {
    "id": "ke1-1-L2-01",
    "level": 2,
-   "text": "Keksityn säilöntäaineen ADI-arvo on $6{,}0\\,\\text{mg/kg}$ vuorokaudessa. Yhdessä juomalasillisessa on ainetta $80\\,\\text{mg}$. Kuinka monta kokonaista lasillista ihminen, jonka massa on $45\\,\\text{kg}$, voi arvon mukaan juoda enintään vuorokaudessa?",
-   "answer": 3,
+   "text": "Euroopan elintarviketurvallisuusviranomaisen EFSA:n arvion mukaan makeutusaine aspartaamin ADI-arvo on $40\\,\\text{mg/kg}$ vuorokaudessa. Keksityn juoman yhdessä lasillisessa on aspartaamia $210\\,\\text{mg}$. Kuinka monta kokonaista lasillista ihminen, jonka massa on $48\\,\\text{kg}$, voi arvon mukaan juoda enintään vuorokaudessa?",
+   "answer": 9,
    "unit": "lasillista",
    "tolerance": 0.02,
    "kind": [
@@ -414,8 +414,8 @@
   {
    "id": "ke1-1-L2-07",
    "level": 2,
-   "text": "Uunia pestessä puhdistusainetta roiskui käsivarrelle, ja paidan hiha kastui. Kuvassa on tuotteen etiketti. Mitä teet etiketin mukaan?",
-   "answer": "Otan kastuneen paidan heti pois ja huuhtelen käsivarren vedellä.",
+   "text": "Uunia pestessä puhdistusainetta roiskui käsivarrelle, ja paidan hiha kastui. Kuvassa on tuotteen etiketti. Mitä teet?",
+   "answer": "Riisun paidan heti ja huuhtelen käsivartta vedellä $30\\text{–}60\\,\\text{min}$.",
    "unit": "",
    "tolerance": 0.02,
    "kind": [
@@ -426,20 +426,20 @@
    "figure": "ke1-1/t-roiske",
    "choices": [
     {
-     "text": "Otan kastuneen paidan heti pois ja huuhtelen käsivarren vedellä.",
-     "feedback": "Oikein: ihoa koskevan ohjeen mukaan kastunut vaate riisutaan heti ja iho huuhdellaan.",
+     "text": "Riisun paidan heti ja huuhtelen käsivartta vedellä $30\\text{–}60\\,\\text{min}$.",
+     "feedback": "Oikein: etiketti neuvoo riisumaan vaatteen heti. Aine on syövyttävä, joten ihoa huuhdellaan $30\\text{–}60\\,\\text{min}$.",
      "correct": true
     },
     {
-     "text": "Huuhtelen kastuneen hihan vedellä ja pidän paidan päällä.",
-     "feedback": "Etiketti neuvoo riisumaan kastuneen vaatteen. Muuten aine jää ihoa vasten."
+     "text": "Huuhtelen märän hihan nopeasti vedellä ja pidän paidan päällä.",
+     "feedback": "Etiketti neuvoo riisumaan saastuneen vaatteen välittömästi."
     },
     {
-     "text": "Pyyhin käsivarren paperilla ja jatkan siivousta.",
-     "feedback": "Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan vedellä."
+     "text": "Pyyhin käsivarren kuivaksi paperilla ja jatkan uunin pesemistä.",
+     "feedback": "Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan iho vedellä."
     },
     {
-     "text": "Huuhtelen silmät vedellä usean minuutin ajan.",
+     "text": "Huuhtelen silmiä vedellä $30\\,\\text{min}$ ja pidän paidan päällä.",
      "feedback": "Se on silmiä koskeva ohje. Nyt ainetta on iholla."
     }
    ]

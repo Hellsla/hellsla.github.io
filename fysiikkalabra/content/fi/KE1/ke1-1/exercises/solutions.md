@@ -31,7 +31,7 @@
 ## ke1-1-L1-07
 **Kysytty:** etiketin kohta, jossa neuvotaan suojautumaan
 **Periaate:** Turvalauseke neuvoo suojautumisessa.
-**Mallivastaus:** Numero $5$, koska siinä neuvotaan käyttämään suojalaseja.
+**Mallivastaus:** Numero $5$, koska siinä neuvotaan käyttämään silmiensuojainta.
 
 ## ke1-1-L1-08
 **Annettu:** $m(\text{aine}) = 450\,\text{mg}$
@@ -45,14 +45,14 @@
 
 
 ## ke1-1-L2-01
-**Annettu:** $\text{ADI} = 6{,}0\,\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\text{ihminen}) = 45\,\text{kg}$ ja yhdessä lasillisessa $m(\text{lasi}) = 80\,\text{mg}$
+**Annettu:** $\text{ADI} = 40\,\text{mg/kg}$ vuorokaudessa (aspartaami, [EFSA, 10. joulukuuta 2013](https://www.efsa.europa.eu/en/press/news/131210)), $m(\text{ihminen}) = 48\,\text{kg}$ ja yhdessä lasillisessa $m(\text{lasi}) = 210\,\text{mg}$ (keksitty määrä)
 **Kysytty:** kokonaisten lasillisten suurin lukumäärä $N$
-**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten päivän suurin määrä saadaan kertomalla ADI massalla. Jokaisessa lasillisessa on yhtä paljon ainetta, joten lukumäärä saadaan jakamalla.
+**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten päivän suurin määrä saadaan kertomalla ADI massalla. Jokaisessa lasillisessa on yhtä paljon ainetta, joten lukumäärä saadaan jakamalla. EFSA:n mukaan tämä ADI ei koske fenyyliketonuriaa (PKU) sairastavia.
 **Kaava:** $N = \dfrac{\text{ADI} \cdot m(\text{ihminen})}{m(\text{lasi})}$, pyöristettynä alaspäin kokonaisluvuksi.
 **Muunnokset:** Ei tarvita: massat ovat milligrammoina, ja kilogrammat supistuvat.
-**Sijoitus:** $$\begin{aligned} &N = \frac{\text{ADI} \cdot m(\text{ihminen})}{m(\text{lasi})} \\ &= \frac{6{,}0\,\text{mg/kg} \cdot 45\,\text{kg}}{80\,\text{mg}} \\ &= \frac{270\,\text{mg}}{80\,\text{mg}} \\ &= 3{,}375 \end{aligned}$$
-**Vastaus:** $3$ lasillista. Tulos pyöristetään alaspäin, koska neljäs lasillinen ylittäisi päivärajan.
-**Järkevyys:** Kolmessa lasillisessa on $240\,\text{mg}$, mikä on alle rajan $270\,\text{mg}$. Neljässä olisi $320\,\text{mg}$.
+**Sijoitus:** $$\begin{aligned} &N = \frac{\text{ADI} \cdot m(\text{ihminen})}{m(\text{lasi})} \\ &= \frac{40\,\text{mg/kg} \cdot 48\,\text{kg}}{210\,\text{mg}} \\ &= \frac{1920\,\text{mg}}{210\,\text{mg}} \\ &\approx 9{,}14 \end{aligned}$$
+**Vastaus:** $9\,\text{lasillista}$. Tulos pyöristetään alaspäin, koska kymmenes lasillinen ylittäisi päivärajan.
+**Järkevyys:** Yhdeksässä lasillisessa on $1890\,\text{mg}$, mikä on alle rajan $1920\,\text{mg}$. Kymmenessä olisi $2100\,\text{mg}$.
 
 
 ## ke1-1-L2-02
@@ -87,8 +87,8 @@
 
 ## ke1-1-L2-07
 **Kysytty:** toiminta roiskeen jälkeen
-**Periaate:** Etiketin turvalauseke kertoo, miten toimitaan vahingossa. Nyt ainetta on iholla ja vaatteessa, joten valitaan ihoa koskeva ohje.
-**Mallivastaus:** Riisun kastuneen paidan heti ja huuhtelen käsivarren vedellä, koska etiketti neuvoo näin. Kerron myös aikuiselle tai opettajalle.
+**Periaate:** Nyt ainetta on iholla ja vaatteessa, joten valitaan etiketin ihoa koskeva ohje. Syövyttävän aineen huuhteluaika on [HUS Myrkytystietokeskuksen ohjeessa](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus).
+**Mallivastaus:** Riisun kastuneen paidan heti ja huuhtelen käsivartta vedellä $30\text{–}60\,\text{min}$. Jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu, hakeudun lääkäriin.
 
 
 ## ke1-1-L3-01

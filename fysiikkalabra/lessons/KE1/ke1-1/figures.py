@@ -142,13 +142,13 @@ def hero():
     return f.svg()
 
 
-MARKS = [("explos", "GHS01", ("räjähtävä", "pommi")), ("flamme", "GHS02", ("liekki",)), ("rondflam", "GHS03", ("liekki", "ympyrän päällä")),
-         ("bottle", "GHS04", ("kaasupullo",)), ("acid", "GHS05", ("syövyttävyys",)), ("skull", "GHS06", ("pääkallo ja", "ristikkäiset luut")),
-         ("exclam", "GHS07", ("huutomerkki",)), ("silhouette", "GHS08", ("terveysvaara",)), ("pollu", "GHS09", ("ympäristö",))]
+MARKS = [("explos", "GHS01", ("räjähtävä",)), ("flamme", "GHS02", ("palovaarallinen",)), ("rondflam", "GHS03", ("hapettava",)),
+         ("bottle", "GHS04", ("paineen alainen", "kaasu")), ("acid", "GHS05", ("syövyttävä",)), ("skull", "GHS06", ("välittömästi", "myrkyllinen")),
+         ("exclam", "GHS07", ("haitallinen/", "ärsyttävä/", "herkistävä")), ("silhouette", "GHS08", ("vakava", "terveysvaara")), ("pollu", "GHS09", ("ympäristövaara",))]
 
 
 def merkit():
-    f = Fig("ke11-merkit", 720, "Yhdeksän varoitusmerkkiä kolmessa rivissä. Jokainen on punareunainen, kärjellään seisova neliö, jonka sisällä on musta kuva: GHS01 räjähtävä pommi, GHS02 liekki, GHS03 liekki ympyrän päällä, GHS04 kaasupullo, GHS05 syövyttävyys, GHS06 pääkallo ja ristikkäiset luut, GHS07 huutomerkki, GHS08 terveysvaara ja GHS09 ympäristö.")
+    f = Fig("ke11-merkit", 744, "Yhdeksän varoitusmerkkiä kolmessa rivissä. Jokainen on punareunainen, kärjellään seisova neliö, jonka sisällä on musta kuva: GHS01 räjähtävä (kuvana räjähtävä pommi), GHS02 palovaarallinen (liekki), GHS03 hapettava (liekki ympyrän päällä), GHS04 paineen alainen kaasu (kaasupullo), GHS05 syövyttävä (neste syövyttää kättä ja pintaa), GHS06 välittömästi myrkyllinen (pääkallo ja luut), GHS07 haitallinen/ärsyttävä/herkistävä (huutomerkki), GHS08 vakava terveysvaara (ihmishahmo) ja GHS09 ympäristövaara (puu ja kala).")
     for i, (name, code, lines) in enumerate(MARKS):
         cx, y = 100 + 200 * (i % 3), 16 + 232 * (i // 3)
         ghs(f, name, cx - 62, y, 124)
@@ -163,19 +163,19 @@ def etiketti_draw(f, x, y, w, h):
 
 
 def etiketti():
-    f = Fig("ke11-etiketti", 470, "Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke ja turvalauseke.")
-    etiketti_draw(f, 20, 20, 340, 430)
+    f = Fig("ke11-etiketti", 570, "Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa sekä turvalauseke Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta.")
+    etiketti_draw(f, 20, 20, 340, 530)
     words(f, 190, 56, "Putkenavaaja", "middle", 260)
     f.line(44, 84, 336, 84, RULE, 2)
     words(f, 190, 110, "sisältää natriumhydroksidia", "middle", 320)
     f.tex(190, 142, r"20\,\%", "middle", w=90)
     ghs(f, "acid", 135, 164, 110)
     words(f, 190, 302, "VAARA", "middle", 120)
-    words(f, 190, 344, "Syövyttää ihoa ja silmiä.", "middle", 320)
-    words(f, 190, 394, "Käytä suojakäsineitä", "middle", 300)
-    words(f, 190, 424, "ja suojalaseja.", "middle", 300)
+    for y, text in ((344, "Voimakkaasti ihoa"), (374, "syövyttävää ja silmiä"), (404, "vaurioittavaa."),
+                    (448, "Käytä suojakäsineitä/"), (478, "suojavaatetusta/"), (508, "silmiensuojainta/"), (538, "kasvonsuojainta.")):
+        words(f, 190, y - 4, text, "middle", 320)
     for y, lines, x2 in ((56, ("nimi",), 280), (142, ("aine ja", "pitoisuus"), 232), (218, ("varoitus-", "merkki"), 252),
-                         (302, ("huomiosana",), 250), (344, ("vaaralauseke",), 340), (409, ("turvalauseke",), 320)):
+                         (302, ("huomiosana",), 250), (370, ("vaaralauseke",), 340), (489, ("turvalauseke",), 320)):
         label_line(f, 396, y, x2, y)
         for k, line in enumerate(lines):
             words(f, 404, y + 28 * (k - (len(lines) - 1) / 2), line, "start", 190)
@@ -269,8 +269,8 @@ def t_suojaimet():
 
 
 def t_etiketti():
-    f = Fig("ke11-t-etiketti", 470, "Keksityn puhdistusaineen etiketti, jossa viisi aluetta on numeroitu 1–5: 1 tuotteen nimi, 2 aineen nimi ja pitoisuus, 3 varoitusmerkki ja sana Varoitus, 4 lause Ärsyttää silmiä, 5 lause Käytä suojalaseja.")
-    etiketti_draw(f, 90, 14, 480, 442)
+    f = Fig("ke11-t-etiketti", 520, "Keksityn puhdistusaineen etiketti, jossa viisi aluetta on numeroitu 1–5: 1 tuotteen nimi, 2 aineen nimi ja pitoisuus, 3 varoitusmerkki ja sana Varoitus, 4 lause Ärsyttää voimakkaasti silmiä, 5 lause Käytä suojakäsineitä/suojavaatetusta/silmiensuojainta/kasvonsuojainta.")
+    etiketti_draw(f, 90, 14, 480, 492)
     words(f, 330, 52, "Kirkas-pesu", "middle", 300, size=28)
     f.line(120, 82, 540, 82, RULE, 2)
     words(f, 330, 110, r"sisältää sitruunahappoa 15 \%", "middle", 420, size=28)
@@ -278,12 +278,13 @@ def t_etiketti():
     ghs(f, "exclam", 190, 156, 120)
     words(f, 420, 216, "Varoitus", "middle", 150, size=28)
     f.line(120, 296, 540, 296, RULE, 2)
-    words(f, 330, 330, "Ärsyttää silmiä.", "middle", 300, size=28)
+    words(f, 330, 330, "Ärsyttää voimakkaasti silmiä.", "middle", 420, size=28)
     f.line(120, 366, 540, 366, RULE, 2)
-    words(f, 330, 408, "Käytä suojalaseja.", "middle", 300, size=28)
-    for y, k in ((52, "1"), (110, "2"), (216, "3"), (330, "4"), (408, "5")):
+    for y, text in ((402, "Käytä suojakäsineitä/suojavaatetusta/"), (444, "silmiensuojainta/kasvonsuojainta.")):
+        words(f, 330, y, text, "middle", 460, size=26)
+    for y, k in ((52, "1"), (110, "2"), (216, "3"), (330, "4"), (423, "5")):
         number(f, 50, y, k)
-        f.line(70, y, 110, y, MUTED, 2, "6 5")
+        f.line(70, y, 96, y, MUTED, 2, "6 5")
     return f.svg()
 
 
@@ -300,15 +301,17 @@ def t_kaksi():
 
 
 def t_roiske():
-    f = Fig("ke11-t-roiske", 510, "Keksityn puhdistusaineen etiketti, jossa on syövyttävyyden merkki, sana Vaara ja ohje: Jos ainetta joutuu silmään, huuhtele heti runsaalla vedellä usean minuutin ajan ja hae apua. Jos ainetta joutuu iholle, riisu kastunut vaate heti ja huuhtele iho vedellä.")
-    etiketti_draw(f, 20, 14, 560, 482)
+    f = Fig("ke11-t-roiske", 620, "Keksityn puhdistusaineen etiketti, jossa on syövyttävyyden merkki, sana Vaara ja kaksi turvalauseketta. Jos kemikaalia joutuu silmiin: Huuhdo huolellisesti vedellä usean minuutin ajan. Poista piilolinssit, jos sen voi tehdä helposti. Jatka huuhtomista. Jos kemikaalia joutuu iholle (tai hiuksiin): Riisu saastunut vaatetus välittömästi. Huuhdo/suihkuta iho vedellä.")
+    etiketti_draw(f, 20, 14, 560, 592)
     words(f, 300, 52, "Uunipesu", "middle", 300, size=30)
     ghs(f, "acid", 110, 82, 130)
     words(f, 390, 147, "Vaara", "middle", 180, size=30)
     f.line(50, 228, 550, 228, RULE, 2)
-    for y, text in ((258, "Jos ainetta joutuu silmään:"), (292, "huuhtele heti runsaalla vedellä"), (326, "usean minuutin ajan ja hae apua."),
-                    (384, "Jos ainetta joutuu iholle:"), (418, "riisu kastunut vaate heti"), (452, "ja huuhtele iho vedellä.")):
-        words(f, 300, y, text, "middle", 540, size=28)
+    for y, text in ((258, "JOS KEMIKAALIA JOUTUU SILMIIN:"), (292, "Huuhdo huolellisesti vedellä usean"), (326, "minuutin ajan. Poista piilolinssit,"),
+                    (360, "jos sen voi tehdä helposti."), (394, "Jatka huuhtomista."),
+                    (448, "JOS KEMIKAALIA JOUTUU IHOLLE"), (482, "(tai hiuksiin): Riisu saastunut"), (516, "vaatetus välittömästi."),
+                    (550, "Huuhdo/suihkuta iho vedellä.")):
+        words(f, 300, y, text, "middle", 540, size=26)
     return f.svg()
 
 
