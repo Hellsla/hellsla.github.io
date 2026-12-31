@@ -79,12 +79,35 @@
     return d;
   };
 
+  // Closing gives back the place: the column's button has the focus again and the page is where it was at the opening
+  let back = 0;
+  const mark = () => box.querySelectorAll('.oh-col').forEach((x) => x.setAttribute('aria-expanded', String(x.dataset.ch === chosen)));
+  const close = () => {
+    const col = document.getElementById('oh-col-' + chosen);
+    chosen = null; mark(); drawPanel();
+    window.scrollTo({ top: back, behavior: 'instant' });
+    if (col) col.focus({ preventScroll: true });
+  };
+  // Opening shows the panel: the focus to its heading, and the page moves only as far as is needed, the heading never past the top
+  const show = () => {
+    const head = panel.querySelector('h3');
+    if (!head) return;
+    head.focus({ preventScroll: true });
+    const r = panel.getBoundingClientRect(), top = parseFloat(getComputedStyle(panel).scrollMarginTop) || 0;
+    const by = Math.min(r.bottom - window.innerHeight, r.top - top);
+    if (by > 0) window.scrollBy({ top: by, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  };
+  panel.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); close(); } });
   const drawPanel = () => {
     const ch = chapters().find((c) => c.id === chosen), map = ch && D.chapters[ch.id];
     panel.hidden = !map;
     if (!map) { panel.replaceChildren(); return; }
     const all = records();
-    panel.replaceChildren(el('h3', null, map.title), ...ch.goals.slice(0, map.goals.length).map((text, i) => goalRow(ch, map, i + 1, text, all)));
+    const head = el('div', 'oh-head'), h = el('h3', null, map.title), x = el('button', 'oh-close', '×'), goals = el('div', 'oh-goals');
+    h.id = 'oh-goal-h'; h.tabIndex = -1; x.type = 'button'; x.setAttribute('aria-label', String(L.siirto_qr_close || '')); x.addEventListener('click', close);
+    panel.setAttribute('role', 'region'); panel.setAttribute('aria-labelledby', h.id);
+    head.append(h, x); goals.append(...ch.goals.slice(0, map.goals.length).map((text, i) => goalRow(ch, map, i + 1, text, all)));
+    panel.replaceChildren(head, goals);
   };
 
   // the grid of omaarvio.js: every cell placed by hand, so that a button can lie over a chapter's whole column
@@ -103,9 +126,10 @@
       b.dataset.ch = ch.id; b.id = 'oh-col-' + ch.id; b.setAttribute('aria-label', S('mx_col', { ch: ch.n })); b.setAttribute('aria-controls', panel.id);
       b.setAttribute('aria-expanded', String(chosen === ch.id));
       b.addEventListener('click', () => {
+        if (chosen === null) back = window.scrollY;
         chosen = chosen === ch.id ? null : ch.id;
-        grid.querySelectorAll('.oh-col').forEach((x) => x.setAttribute('aria-expanded', String(x.dataset.ch === chosen)));
-        drawPanel();
+        mark(); drawPanel();
+        if (chosen) show();
       });
       grid.append(b);
     });
@@ -217,7 +241,10 @@
 
   let focused = '';
   document.addEventListener('focusin', (e) => { focused = /^oh-(col|goal)-/.test(e.target.id || '') ? e.target.id : ''; });
-  const draw = () => { upgrade(); const map = box.querySelector('.sm-map'); if (map && panel.previousElementSibling !== map) map.after(panel); drawPanel(); drawResults(); drawToday();
+  // with the trial on, the panel is a row of its own under the two cards (class oh-on lays them out, site.css)
+  const draw = () => { upgrade(); const row = document.querySelector('#omat-tiedot > .my-row');
+    if (row) { row.parentElement.classList.add('oh-on'); if (panel.previousElementSibling !== row) row.after(panel); }
+    drawPanel(); drawResults(); drawToday();
     const back = focused && document.activeElement === document.body && document.getElementById(focused);
     if (back) back.focus({ preventScroll: true });
   };

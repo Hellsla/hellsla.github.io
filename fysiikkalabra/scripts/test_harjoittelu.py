@@ -251,6 +251,28 @@ with sync_playwright() as pw:
     page.set_viewport_size({"width": 390, "height": 900})
     expect("390 px: no horizontal scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"))
     page.set_viewport_size({"width": 1280, "height": 900})
+    # the open panel is a row of its own under the two cards (not inside the self-assessment card)
+    box = lambda sel: page.eval_on_selector(sel, "(e) => { const b = e.getBoundingClientRect(); return [Math.round(b.left), Math.round(b.right), Math.round(b.top + scrollY), Math.round(b.bottom + scrollY)]; }")
+    row, pan, siirto = box("#omat-tiedot > .my-row"), box("#oh-paneeli"), box("#omat-tiedot > .siirto")
+    tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
+    cards = page.eval_on_selector_all("#omat-tiedot > .my-row > section", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().bottom))")
+    expect("1280 px: the panel under the cards at full width, three goals side by side",
+           pan[:2] == row[:2] and pan[2] >= row[3] and len(set(tops)) == 1, (row, pan, tops))
+    expect("the cards are level and Siirrä edistyminen lines up with them", len(set(cards)) == 1 and siirto[:2] == row[:2] and siirto[2] >= pan[3], (cards, row, siirto))
+    page.focus(".oh-goal summary"); page.keyboard.press("Escape")
+    expect("Escape closes the panel and gives the focus back to the chapter's column",
+           not page.is_visible("#oh-paneeli") and page.evaluate("() => document.activeElement.id") == "oh-col-fy4-1" and page.get_attribute("#oh-col-fy4-1", "aria-expanded") == "false")
+    page.click("#oh-col-fy4-1")
+    page.wait_for_timeout(700)                                        # the scroll to the panel is smooth
+    seen = page.evaluate("() => { const a = document.activeElement, b = a.getBoundingClientRect(); return [a.tagName, a.id, Math.round(b.top), innerHeight]; }")
+    expect("opening moves the focus to the panel's heading, in view", seen[:2] == ["H3", "oh-goal-h"] and 0 <= seen[2] < seen[3], seen)
+    page.click(".oh-close")
+    expect("the close button closes it", not page.is_visible("#oh-paneeli"))
+    page.click("#oh-col-fy4-1")
+    page.set_viewport_size({"width": 390, "height": 900})
+    tops = page.eval_on_selector_all(".oh-goal", "(l) => l.map((x) => Math.round(x.getBoundingClientRect().top))")
+    expect("390 px: the goals one under another, no horizontal scroll", len(set(tops)) == 3 and page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"), tops)
+    page.set_viewport_size({"width": 1280, "height": 900})
     # ---- step 5: Tänään sinulle and Muistatko vielä?, only inside Näytä edistyminen ----
     def ago(n):
         return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
