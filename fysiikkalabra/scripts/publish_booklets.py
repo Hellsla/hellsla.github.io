@@ -13,6 +13,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def course_books(course, a):
     failed = []
+    for f in pathlib.Path(a.out).glob(f".parts-{course}-*.json"):   # a cut noted by an earlier run does not steer this one
+        f.unlink()
     for lang in ("fi", "en"):
         cmd = [sys.executable, str(ROOT / "scripts/print_book.py"), course, "--lang", lang, "--out", a.out] + (["--publish"] if a.publish else [])
         t = time.time()

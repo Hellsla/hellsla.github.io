@@ -94,18 +94,30 @@ table{background:#fff!important;overflow:visible!important}
    on the CI machine, so it could neither be searched nor checked (test_print_book.py) */
 .stop-think-label{letter-spacing:0!important}
 /* a box never splits over two pages (a box taller than a page still breaks, there is no other way) */
-blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,details.opt,.worked .step,.fig,
+blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,.worked .step,.fig,
 figure,.book-qr,.stop-think{break-inside:avoid}
-.book-box{margin:1em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm;break-inside:avoid}
+.book-box{margin:.7em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm}
 .book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
 main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
-/* a box taller than about half a page may break (print_book.py marks it): moved whole it left a page nearly empty */
+/* a long box may go on over the page at a natural place (teacher 2026-12-31: no large empty space): between the items or rows
+   of a list, inside a paragraph with three lines on each side. A formula card, a picture with its caption, a calculation,
+   a "Pysähdy ja mieti" box and a step stay whole. */
+main p,main li,main blockquote{orphans:3;widows:3}
+.book-box li{break-inside:avoid}
+.book-box p{orphans:2;widows:2}
+/* an item that holds a list of its own may go on over the page: the site's print rule kept the whole of it together */
+main li:has(ul,ol){break-inside:auto!important}
+/* only a box taller than a page may break (print_book.py marks it): there is no other way (2026-12-31) */
 .book-may-break{break-inside:auto!important}
 .intro-row{flex-direction:column!important}svg{max-width:100%;height:auto}img{max-width:100%}
 .book-qr{display:flex;gap:4mm;align-items:center;margin:0 0 3mm;padding:2.5mm 3mm;border:1px solid #bbb;border-radius:2mm;break-inside:avoid}
 .book-qr svg{width:21mm;height:21mm;flex:none}.book-qr p{margin:0;font-size:8.5pt!important;line-height:1.35}
-.book-qr .u{font-family:monospace;word-break:break-all}
+.book-qr .u{font-family:monospace;word-break:normal;overflow-wrap:normal}
+/* the QR code and the address stand beside the chapter's opening illustration (teacher 2026-12-09, B 326), not above it */
+.book-hero{display:flex;flex-direction:row;gap:3mm;align-items:center;break-inside:avoid;width:100%}
+.book-hero>.intro-media{flex:0 0 70mm;min-width:0}
+.book-hero>.book-qr{flex:1 1 0;min-width:0;box-sizing:border-box;gap:2mm;margin:0;padding:1.5mm}
 /* ONE SIZE SYSTEM (teacher 2026-12-07, B 308; work queue 65.3). Before: a page had 12.4, 13, 14, 16, 17 and 18 px next to each
    other (Pohjatiedot 17 px, the opening hook 17 px, the question 18 px, the goals list 12.4 px). Now five sizes, all in pt:
    title 15 / section 12 / subsection 10.5 / text 9.3 (body, lists, boxes, goals, Pohjatiedot, hook, question, example, table)
@@ -118,11 +130,52 @@ main .prior-n{line-height:1.6!important}
 main h2.intro-h,.intro-aside h2{font-size:9.3pt!important;line-height:1.3!important}   /* the small caps label of a box: text size, bold, spaced */
 main h3,main h4,main .worked .step-label,main .example-label{font-size:10.5pt!important}
 main .question,main .hook{font-weight:500}
+/* a photograph stands clear of the text above it, and its source line is the size of the caption, not larger (2026-12-31) */
+figure.unit-photo{margin:1.2em auto .8em!important}
+main figcaption .photo-credit{font-size:inherit!important}
+/* a calculation in rows is printed the size of the other display formulas, not smaller (2026-12-31) */
+main .eq-chain .katex{font-size:1.21em!important}
+/* a formula card is never cut in two; the last step of a worked example is not left alone on a page */
+.kaavat,.kaava-rivi{break-inside:avoid}
+/* a label at the very edge of a drawing keeps the tails of its letters */
+main svg.zoomable{overflow:clip!important;overflow-clip-margin:4px}
 /* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
 .prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
 .prior>summary{break-after:avoid}
+.prior li:last-child{break-before:avoid}
 .prior>ul{margin:0!important;padding-bottom:1mm!important}
+/* the Pohjatiedot list stays whole on the chapter's opening page */
 details.prior{break-inside:avoid}
+/* a concept card's bold term stays bold (the site's strong.kc-ready leaves the weight to the button, whose look is taken off) */
+main strong.kc-ready,main strong.kc-ready .kc-term-btn{font-weight:700!important}
+/* the chapter's opening takes less height: less padding in the Miksi box and in "Tällä tunnilla opit" */
+main .intro-head blockquote{padding:1.5mm 3mm!important}
+main .intro-aside{padding:1.5mm 3mm!important}main .intro-aside ul{margin:0!important}
+/* paper has nothing to press: no control height under a summary or a link, and less room between the blocks (2026-12-31) */
+main :is(summary,.prior-link,.prior-name){min-height:0!important}
+main .stage{margin:1em 0 0!important}main .stage>h2{margin-top:.4em!important}
+main .activity{margin-bottom:.5em!important}
+main .stop-think{margin:.6em 0!important;padding:1.5mm 3mm 1mm!important}main .stop-think-a summary{margin:0!important}
+main .intro-more{margin:2mm 0 0!important}
+main .prior{margin-bottom:.5em!important}main .prior>summary{padding:1mm 2.5mm 0!important}
+/* a Pohjatiedot row is one line where it fits: the name, then what it is used for */
+main .prior li{padding:.25em 0!important}
+/* a list of five rows or more is set tighter, so that it still fits on the opening page */
+main .prior:has(li:nth-child(5)) li{padding:.1em 0!important}
+main .prior:has(li:nth-child(5)) :is(li,.prior-link,.prior-name,.prior-use){line-height:1.22!important}
+main :is(.prior-link,.prior-name,.prior-use,.prior-tag,.prior-ref){display:inline!important;padding:0!important;margin:0 .6em 0 0!important}
+/* a Pohjatiedot box one or two lines too long for the opening page is set with closer lines, the text size unchanged; a longer
+   one goes on over the page between its rows, at least two on each side (2026-12-31) */
+main .prior.book-tight :is(li,summary,.prior-link,.prior-name,.prior-use){line-height:1.13!important}
+main .prior.book-tight li{padding:0!important}
+main details.prior.book-split{break-inside:auto!important}
+.prior.book-split li:nth-child(2){break-before:avoid}
+/* only for a page that would be less than half full (2026-12-31): a drawing and the photograph under it may stand on two pages,
+   and a solution step may break between its text and its calculation (never inside the calculation) */
+.fig.book-split,.worked .step.book-split{break-inside:auto!important}
+.fig.book-split>*{break-inside:avoid}
+/* an optional example box taller than a page has no frame: the frame of a split box ran empty to the foot of the page */
+main details.opt.book-open{border:0!important;background:none!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
 """
 
 
@@ -159,7 +212,236 @@ def _whiten_url(url):
     return bw.whiten_file(pathlib.Path(unquote(u.path)))
 
 
-def render_chapter(page, f, url, label):
+# A calculation split by hand into rows has a narrow (phone) and a wide form; the book uses the narrow one. When its first row is the
+# quantity alone ("s", with "= ..." under it), the wide form ("s = ...") is printed if it fits the column (teacher 2026-12-09, B 326).
+# the sentence that leads into a formula stays on its page, and the "missä ..." / "where ..." that explains it follows it
+KEEP_WITH_FORMULA = r"""() => {
+  // the neighbour that is printed: a formula may stand alone inside its paragraph, and its phone or wide twin is hidden
+  const near = (f, side) => {
+    for (let e = f; e && !e.matches('.step,.activity,main,article,section'); e = e.parentElement) {
+      let s = e[side];
+      while (s && !s.getClientRects().length) s = s[side];
+      if (s) return s;
+      if (e.parentElement && e.parentElement.matches('p') && e.parentElement.textContent.trim() !== e.textContent.trim()) return null;
+    }
+    return null;
+  };
+  // the last step of a worked example is not left alone on a page, when it and the one before fit on one together
+  for (const e of document.querySelectorAll('main .worked .step:last-of-type')) {
+    const prev = e.previousElementSibling;
+    if (prev && prev.matches('.step') && prev.offsetHeight + e.offsetHeight < 0.6 * 188 * 96 / 25.4) e.style.breakBefore = 'avoid';
+  }
+  for (const f of document.querySelectorAll('main .kaavat,main .katex-display,main .eq-chain')) {
+    if (!f.getClientRects().length) continue;
+    let before = near(f, 'previousElementSibling');
+    while (before && before.matches('.fig-row,.fig-text,.fig-flow')) before = before.lastElementChild;
+    let after = near(f, 'nextElementSibling');
+    while (after && after.matches('.fig-row,.fig-text,.fig-flow')) after = after.firstElementChild;   // text beside a figure is printed above it
+    if (before && before.matches('p')) {
+      before.style.breakAfter = 'avoid';
+      // Chromium does not carry the wish out of a box beside a figure: the formula's own block asks for it too
+      (f.closest('p,.kaavat,.eq-chain') || f).style.breakBefore = 'avoid';
+    }
+    if (after && after.matches('p') && /^\s*(missä|where|jossa)(?=\s)/i.test(after.textContent)) after.style.breakBefore = 'avoid';
+  }
+}"""
+
+LONE_FIRST_ROW = r"""() => { const rel = /=|\\approx|<|>|\\le(?![a-z])|\\ge(?![a-z])/;
+  for (const n of document.querySelectorAll('main .mj-narrow')) {
+    const w = n.previousElementSibling, a = n.querySelector('annotation');
+    if (!w || !w.classList.contains('mj-wide') || !a) continue;
+    const first = a.textContent.replace(/\\begin\{aligned\}/, '').split('\\\\')[0].replace(/&/g, '').trim();
+    // only a quantity alone: no number, sign or operation outside its subscript
+    if (!first || first.length > 30 || rel.test(first) || /[0-9+:-]|\\cdot|\\frac/.test(first.replace(/_(\{[^}]*\}|\w)/g, ''))) continue;
+    w.style.setProperty('display', 'block', 'important'); n.style.setProperty('display', 'none', 'important');
+    const k = w.querySelector('.katex-html');
+    if (!k || k.getBoundingClientRect().width > w.parentElement.getBoundingClientRect().width + .5) {
+      w.style.removeProperty('display'); n.style.removeProperty('display'); } } }"""
+
+# the address as a reader types it (B 326): without ".html"; the QR code keeps the full address
+def shown_url(url):
+    return url.replace("https://", "").removesuffix(".html")
+
+
+# Less empty paper (teacher 2026-12-31, "Vihkoissa ei saa olla noin paljon tyhjää"): a page ends early when the picture that
+# should come next does not fit. Each picture is tried after the paragraph that follows it and at 85 % of its width (the picture
+# only, never the text beside it); a change stays only when the chapter has fewer pages or less empty space.
+FILL_AIM = 0.92
+LOW_PAGE = 0.5          # a page before the chapter's last that is less full than this gets the stronger means too
+LABEL_FLOOR = 0.85 * 9.26    # pt: the smallest text a drawing has in print after the ordinary 15 % (its smallest label is 9.26 pt)
+FIT_MARK = r"""() => {
+  let n = 0;
+  const seen = (e) => e.getClientRects().length > 0;
+  // what may move: a picture with its caption and nothing else; a row that also holds text or a formula never moves
+  const pure = (e) => { const c = e.cloneNode(true); c.querySelectorAll('svg, figcaption, button').forEach((x) => x.remove());
+    return !c.textContent.trim() && !c.querySelector('p, ul, ol, li, table, h2, h3, h4, .kaavat, .katex'); };
+  for (const e of document.querySelectorAll('main .fig, main figure.unit-photo'))
+    if (seen(e) && !e.parentElement.closest('.fig, figure') && pure(e)) e.dataset.move = n++;
+  // what may shrink: the outermost drawing or photograph itself, not the small pictures inside it or a formula's
+  for (const e of document.querySelectorAll('main .fig svg, main .fig img, main .fig-row svg, main figure.unit-photo img'))
+    if (seen(e) && !e.parentElement.closest('svg, .katex') && e.getBoundingClientRect().width > 100) e.dataset.shrink = n++;
+  return [...document.querySelectorAll('[data-move],[data-shrink]')].flatMap((e) =>
+    [['move', e.dataset.move], ['shrink', e.dataset.shrink]].filter((x) => x[1] !== undefined).map(([how, i]) => [+i, how]));
+}"""
+FIT_MARK_LOW = r"""() => {
+  const steps = [...document.querySelectorAll('[data-shrink]')].map((e) => [+e.dataset.shrink, 'shrink20']);
+  [...document.querySelectorAll('main .fig')].filter((e) => e.querySelector(':scope > figure.unit-photo') && e.children.length > 1)
+    .forEach((e, i) => { e.dataset.pair = i; steps.push([i, 'pair20'], [i, 'pair']); });
+  [...document.querySelectorAll('main .worked .step')].forEach((e, i) => { e.dataset.step = i; steps.push([i, 'step']); });
+  return steps;
+}"""
+FIT_DO = r"""([i, how, floor]) => {
+  if (how === 'shrink20' || how === 'pair20') {
+    // up to 20 % narrower than the picture was, but its smallest label stays at least `floor` pt
+    const list = how === 'shrink20' ? [document.querySelector('[data-shrink="' + i + '"]')]
+      : [...document.querySelectorAll('[data-pair="' + i + '"] [data-shrink]')];
+    let done = false;
+    for (const e of list) {
+      const now = e.getBoundingClientRect().width;
+      const full = e.style.width ? now / 0.85 : now;
+      let label = 1e9;
+      const vb = e.viewBox && e.viewBox.baseVal;
+      if (vb && vb.width) for (const t of e.querySelectorAll('text, foreignObject .katex, foreignObject > div')) {
+        if (!t.textContent.trim() || (t.matches('foreignObject > div') && t.querySelector('.katex'))) continue;
+        label = Math.min(label, parseFloat(getComputedStyle(t).fontSize) * full / vb.width * 0.75); }
+      const want = full * Math.max(0.8, label < 1e9 ? floor / label : 0.8);
+      if (want >= now - 1) continue;
+      e.dataset.was = e.style.width; e.style.setProperty('width', want + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); done = true;
+    }
+    return done; }
+  const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'pair') { e.classList.add('book-split'); return true; }
+  if (how === 'step') {
+    // the break may fall between the step's text and its calculation: the wishes that held them together are lifted here
+    e.classList.add('book-split');
+    const all = [e, ...e.querySelectorAll('*')];
+    for (let s = e.nextElementSibling; s; s = s.nextElementSibling) all.push(s);
+    for (const x of all) for (const k of ['breakBefore', 'breakAfter'])
+      if (x.style && x.style[k]) { x.dataset[k] = x.style[k]; x.style[k] = ''; }
+    // a short lead such as "Substitution." is not left at the foot of a page without its calculation
+    for (const c of e.querySelectorAll('.eq-chain, .katex-display, .kaavat')) {
+      const lead = c.previousElementSibling;
+      if (lead && lead.matches('p') && !lead.matches('.step-label') && lead.textContent.trim().length < 60) {
+        lead.style.breakAfter = 'avoid'; lead.dataset.lead = '1'; } }
+    return true; }
+  if (how === 'shrink') { e.style.setProperty('width', 0.85 * e.getBoundingClientRect().width + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); return true; }
+  // past the one paragraph of running text that follows, and nothing else (2026-12-31: the order of the text never changes): not a
+  // heading, list, formula or box, not "missä ..." or a lead-in to a formula, and not when the words point at the picture's place
+  const next = e.nextElementSibling, near = (x) => x ? x.textContent : '';
+  if (!next || !next.matches('p') || next.querySelector('.katex-display, .eq-chain') || /^\s*(missä|jossa|where)(?=\s)/i.test(near(next)) || /:\s*$/.test(near(next))
+      || /(alla|yllä|edellä)\s*(olev|näky)|viereis|seuraava(ssa|n)? kuva|\b(below|above)\b/i.test(near(next) + near(e.previousElementSibling))) return false;
+  next.after(e); return true; }"""
+FIT_UNDO = r"""([i, how]) => {
+  if (how === 'shrink20' || how === 'pair20') {
+    for (const e of document.querySelectorAll('[data-was]')) {
+      if (e.dataset.was) e.style.setProperty('width', e.dataset.was, 'important'); else { e.style.removeProperty('width'); e.style.removeProperty('height'); }
+      delete e.dataset.was; }
+    return; }
+  const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'pair') { e.classList.remove('book-split'); return; }
+  if (how === 'step') {
+    e.classList.remove('book-split');
+    for (const x of e.querySelectorAll('[data-lead]')) { x.style.breakAfter = ''; delete x.dataset.lead; }
+    const all = [e, ...e.querySelectorAll('*')];
+    for (let s = e.nextElementSibling; s; s = s.nextElementSibling) all.push(s);
+    for (const x of all) for (const k of ['breakBefore', 'breakAfter'])
+      if (x.dataset && x.dataset[k]) { x.style[k] = x.dataset[k]; delete x.dataset[k]; }
+    return; }
+  if (how === 'shrink') { e.style.removeProperty('width'); e.style.removeProperty('height'); } else e.previousElementSibling.before(e); }"""
+
+
+def page_fills(pdf):
+    """How far down each A5 page of a printed chapter the content reaches, 0..1 of the text area (10 mm from the top, 188 mm high):
+    the lowest text, formula or drawing. A box's pale frame does not count, so empty paper inside a box is empty."""
+    import pypdfium2   # requirements-ci.txt
+    out = []
+    for pg in pypdfium2.PdfDocument(pdf):
+        img = pg.render(scale=1).to_pil().convert("L")
+        k = img.height / 210
+        box = img.crop((0, round(10 * k), img.width, round(199 * k))).point(lambda v: 255 if v < 170 else 0).getbbox()
+        out.append(min(1.0, box[3] / (188 * k)) if box else 0.0)
+    return out
+
+
+def emptiness(fills):
+    """(pages, the empty space of the pages before the last one below the aim): smaller is better."""
+    return len(fills), sum((FILL_AIM - v) ** 2 for v in fills[:-1] if v < FILL_AIM)
+
+
+def a5_pdf(page):
+    """The page as A5 pages. The site's "afterprint" closes what "beforeprint" opened (lesson.js): it is opened again, so that
+    the next render and the checks see the same page."""
+    pdf = page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
+    page.evaluate("() => window.dispatchEvent(new Event('beforeprint'))")
+    return pdf
+
+
+def low_pages(fills):
+    """The pages before the last one that are less than LOW_PAGE full."""
+    return sum(v < LOW_PAGE for v in fills[:-1])
+
+
+# the Pohjatiedot rows that are printed on the chapter's first page, of all of them
+def prior_on_first(pdf, names):
+    import pypdfium2
+    squash = lambda s: re.sub(r"[^a-zåäö]", "", s.lower())
+    first = squash(pypdfium2.PdfDocument(pdf)[0].get_textpage().get_text_range())
+    return sum(squash(n) in first for n in names)
+
+
+def fit_prior(page, pdf):
+    """The Pohjatiedot box on the opening page: closer lines when that is enough, else it goes on over the page between rows."""
+    names = page.evaluate("() => [...document.querySelectorAll('main details.prior li')].map((e) => (e.firstElementChild || e).textContent.trim())")
+    if not names or prior_on_first(pdf, names) == len(names):
+        return pdf
+    mark = lambda name, on: page.evaluate("([c, on]) => document.querySelector('main details.prior').classList.toggle(c, on)", [name, on])
+    mark("book-tight", True)
+    new = a5_pdf(page)
+    if prior_on_first(new, names) == len(names):
+        return new
+    mark("book-tight", False)
+    if len(names) < 4:
+        return pdf
+    mark("book-split", True)
+    new = a5_pdf(page)
+    if prior_on_first(new, names) >= 2 and len(page_fills(new)) <= len(page_fills(pdf)):
+        return new
+    mark("book-split", False)
+    return pdf
+
+
+def fit_pages(page, pdf):
+    best = emptiness(page_fills(pdf))
+    if best[1]:
+        for step in page.evaluate(FIT_MARK):
+            if not page.evaluate(FIT_DO, step):
+                continue
+            new = a5_pdf(page)
+            score = emptiness(page_fills(new))
+            if score < best:
+                pdf, best = new, score
+                if not best[1]:
+                    break
+            else:
+                page.evaluate(FIT_UNDO, step)
+    low = low_pages(page_fills(pdf))
+    if low:                      # the stronger means, only while a page is less than half full
+        for step in page.evaluate(FIT_MARK_LOW):
+            if not page.evaluate(FIT_DO, [*step, LABEL_FLOOR]):
+                continue
+            new = a5_pdf(page)
+            fills = page_fills(new)
+            if low_pages(fills) < low and len(fills) <= len(page_fills(pdf)):
+                pdf, low = new, low_pages(fills)
+                if not low:
+                    break
+            else:
+                page.evaluate(FIT_UNDO, step)
+    return pdf
+
+
+def render_chapter(page, f, url, label, probe=None):
+    """(the chapter title as HTML, its A5 pages as a PDF). probe: called with the page just before it is printed (the checks)."""
     page.goto(f.as_uri(), wait_until="networkidle")
     page.evaluate("() => window.dispatchEvent(new Event('beforeprint'))")
     # the title as HTML: a formula in it stays KaTeX (rule 1); the MathML copy is dropped so it is not printed twice
@@ -182,14 +464,18 @@ def render_chapter(page, f, url, label):
       d.replaceWith(box); } }""")
     page.add_style_tag(content=BOOK_CSS)
     box = (f'<div class="book-qr">{qr_svg(url)}<p>{html.escape(label)}:<br>'
-           f'<span class="u">{html.escape(url.replace("https://", ""))}</span></p></div>')
+           f'<span class="u">{html.escape(shown_url(url)).replace("/", "/<wbr>")}</span></p></div>')   # a line breaks only after a slash
     # measure in the printed column width: a kept-whole box taller than ~45 % of the page body may break instead
     page.emulate_media(media="print")
     page.set_viewport_size({"width": round(126 * 96 / 25.4), "height": 900})
-    page.evaluate("""() => { const limit = 0.45 * 188 * 96 / 25.4;
+    page.evaluate("""() => { const page = 188 * 96 / 25.4;
+      // a box shorter than a page is never split (teacher 2026-12-09, B 326)
       for (const el of document.querySelectorAll('main *'))
-        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > limit)
-          el.classList.add('book-may-break'); }""")
+        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > 0.97 * page)
+          el.classList.add('book-may-break');
+      for (const d of document.querySelectorAll('main details.opt'))
+        if (d.querySelector('.worked') && d.getBoundingClientRect().height > 0.97 * page) d.classList.add('book-open'); }""")
+    page.evaluate(KEEP_WITH_FORMULA)
     # photos as JPEG at print resolution (about 190 dpi over the column): Chromium otherwise embeds them as lossless PNG
     # at full size and a course book grows to 20-30 MB
     page.evaluate("""async () => {
@@ -226,9 +512,16 @@ def render_chapter(page, f, url, label):
       const vb = (svg.getAttribute('viewBox') || '').split(/[\\s,]+/).map(Number);
       for (const r of svg.querySelectorAll(':scope > rect, :scope > g > rect'))
         if (/^#f6f1e6$/i.test(r.getAttribute('fill') || '') && vb.length === 4 && +r.getAttribute('width') >= 0.9 * vb[2]) r.setAttribute('fill', '#fff'); } }""")
-    page.evaluate("(b) => { const h = document.querySelector('main h1'); "
-                  "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
-    return title, page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
+    page.evaluate("""(b) => { const h = document.querySelector('main h1');
+      const media = h.closest('.intro')?.querySelector('.intro-media');
+      if (!media) { (h.closest('.intro-head')?.querySelector('blockquote') || h).insertAdjacentHTML('afterend', b); return; }
+      const hero = document.createElement('div'); hero.className = 'book-hero'; media.before(hero);
+      hero.appendChild(media); hero.insertAdjacentHTML('beforeend', b); }""", box)
+    page.evaluate(LONE_FIRST_ROW)
+    pdf = fit_pages(page, fit_prior(page, a5_pdf(page)))
+    if probe:
+        probe(page)
+    return title, pdf
 
 
 FONTS = SITE / "vendor/fonts"
@@ -368,6 +661,20 @@ def chapter_pages(pdf):
     return pages
 
 
+def note_page(w, h):
+    """A page of 5 mm squares in light grey, without text: the filler pages before the back cover are pages to write on."""
+    buf = io.BytesIO()
+    c = canvas.Canvas(buf, pagesize=(w, h))
+    c.setStrokeGray(.84)
+    c.setLineWidth(.3)
+    step = 5 * MM
+    nx, ny = int((w - 22 * MM) // step), int((h - 24 * MM) // step)
+    x0, y0 = (w - nx * step) / 2, (h - ny * step) / 2
+    c.grid([x0 + i * step for i in range(nx + 1)], [y0 + i * step for i in range(ny + 1)])
+    c.save()
+    return PdfReader(buf).pages[0]
+
+
 def add_chapter(book, pages, start):
     """Adds a chapter's pages to `book` with their page numbers. The page is stamped after it is in the writer (pypdf 7 refuses
     to change a page that is not)."""
@@ -390,17 +697,28 @@ def write_book(book, path, chapter_texts):
         sys.exit(f"{pathlib.Path(path).name}: pages {lost} lost their content when the book was written")
 
 
-def choose_parts(course, lang, sizes, max_sheets):
+def parts_note(out, course, lang):
+    """Where a build into `out` notes its cut, so that the next language of a preview takes it as --publish would."""
+    return pathlib.Path(out) / f".parts-{course}-{lang}.json"
+
+
+def choose_parts(course, lang, sizes, max_sheets, preview=None):
     """The parts of the course as (first chapter, end chapter) pairs. The same parts in every language: when another language of
-    the course is published with the same limit and its parts still fit these page counts, they are kept."""
+    the course is published with the same limit and its parts still fit these page counts, they are kept. preview: the --out
+    folder of a build that does not publish; a cut noted there counts before the published one."""
     import booklets
     plan = bp.plan_parts(sizes, bp.module_starts(course), max_sheets)
-    for other in sorted({e["lang"] for e in booklets.load().values() if e["course"] == course and e["lang"] != lang}):
-        es = sorted((e for e in booklets.load().values() if e["course"] == course and e["lang"] == other and e.get("max_sheets") == max_sheets),
-                    key=lambda e: e["part"])
-        if not es:
-            continue
-        theirs = [(e["first"] - 1, e["last"]) for e in es]
+    cuts = {}
+    for e in sorted(booklets.load().values(), key=lambda e: e["part"]):
+        if e["course"] == course and e.get("max_sheets") == max_sheets:
+            cuts.setdefault(e["lang"], []).append((e["first"] - 1, e["last"]))
+    if preview:
+        for f in sorted(pathlib.Path(preview).glob(f".parts-{course}-*.json")):
+            note = json.loads(f.read_text())
+            if note["max_sheets"] == max_sheets:
+                cuts[f.stem.split(f".parts-{course}-")[1]] = [tuple(x) for x in note["parts"]]
+    for other in sorted(set(cuts) - {lang}):
+        theirs = cuts[other]
         if theirs[0][0] == 0 and theirs[-1][1] == len(sizes) and all(sum(sizes[a:b]) <= bp.capacity(max_sheets) for a, b in theirs):
             if theirs != plan:
                 print(f"{course}-{lang}: parts follow the published {other} book ({len(theirs)} parts)", file=sys.stderr)
@@ -441,7 +759,9 @@ def main():
         sizes = [len(r) for _, r in rendered]
         titles = [t for t, _ in rendered]
         starts = [1 + sum(sizes[:i]) for i in range(len(sizes))]       # chapter 1 is page 1
-        bounds = choose_parts(course, a.lang, sizes, a.max_sheets)
+        bounds = choose_parts(course, a.lang, sizes, a.max_sheets, preview=None if a.publish else out)
+        if not a.publish:
+            parts_note(out, course, a.lang).write_text(json.dumps({"max_sheets": a.max_sheets, "parts": bounds}))
         fronts = []
         today = datetime.date.today()                              # the cover's edition day and booklets.json's
         for k in range(1, len(bounds) + 1):
@@ -472,8 +792,8 @@ def main():
             texts.update({len(book.pages) + j: pg.extract_text() for j, pg in enumerate(rendered[i][1])})
             add_chapter(book, rendered[i][1], starts[i])
         n, pad = bp.part_pages(sum(sizes[fa:fb]))
-        for _ in range(pad):                     # blank filler pages, so that the back cover is the last page of the folded booklet
-            book.add_blank_page(width=w, height=h)
+        for _ in range(pad):                     # pages to write on, so that the back cover is the last page of the folded booklet
+            book.add_page(note_page(w, h))
         book.add_page(back.pages[0])
         assert len(book.pages) == n and n % 4 == 0 and n <= 4 * a.max_sheets, (course, k, len(book.pages), n)
         a5 = out / f"{course}-{a.lang}-osa{k}.pdf"
