@@ -1,16 +1,8 @@
 VERDICT: DONE
 
-- meta.json: glossary (elinkaari, kiertotalous, kemianteollisuus).
-- lesson.md: hero, theory with 3 photos, source lines, worked example (7 stages, shampoo life cycle).
-- inquiry.json: card sorting (explain with criteria), two investigations, invented advertisement, transfer, 3 checks.
-- exit-ticket.json: 1 question.
-- exercises/: 20 tasks (8+7+5), 8 with figures, solutions.
-- lessons/KE1/ke1-2/: figures.py, answers.py, lesson-answers.py, sim-spec.md (no sim).
-- glossary.json, example-names.json, scripts/ci_durations.json: ke1-2 entries only. lang/fi.json untouched. assets/pics/ke1 (photos) were already there.
+- lesson.md: lähderivi (Tulli/Tilastokeskus), pipettikuva laboranttikappaleen jälkeen, kaivoskappale, lähdetaulukko, esimerkin vaihe 5 (johdantolause, jotta luettelo näkyy luettelona) ja kierrätysrivi.
+- inquiry.json: lajittelun kriteeri, lääkäri (vain TTL:n sivun väitteet) ja hammashoitaja, siirron malli, pr-lahde-palaute.
+- exercises.json + solutions.md: L2-02 (koulutuksen valinta) ja L2-05 (siivoojan märkä työ; suojautumisväite, opettajan nähtäväksi) uusittu; L2-07, L3-01, L3-02, L3-04 sanamuodot.
+- figures.py: elinkaaressa yksi yhtenäinen vihreä nuoli, otsikko irti nuolesta ja puhelimesta.
 
-check_lesson.py: all ok. One lint warning: no display formula (chapter has no formula).
-
-Reviewers please check:
-- "Myös ammatillisen perustutkinnon jälkeen voi hakea korkeakouluun" (and the path map) is general knowledge, not among the brief's verified facts.
-- Ympäristötarkastaja and ohjelmoija statements are unsourced, and said so.
-- Pool attendant transfer task and pipette use are general knowledge.
+Ei korjattavissa täällä: scripts/build.py `example_md` poistaa tyhjän rivin, kun Sijoitus-vaihe (tai muu display-vaihe) alkaa suoraan luettelolla.

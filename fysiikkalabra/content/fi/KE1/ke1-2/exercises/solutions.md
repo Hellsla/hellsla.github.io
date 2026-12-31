@@ -44,9 +44,10 @@
 **Mallivastaus:** Vaihe 1 on jalostus, jossa malmista erotetaan ja puhdistetaan akun aineet. Vaihe 2 on kierrätys, jossa käytetty akku kerätään ja materiaaleja saadaan takaisin.
 
 ## ke1-2-L2-02
-**Kysytty:** ilmoituksen kemian taidot
-**Periaate:** Ilmoituksen tehtäväluettelo kertoo, mitä työssä tehdään.
-**Mallivastaus:** Liuosten valmistamista ja mittaustulosten kirjaamista. Lisäksi ilmoitus edellyttää näytteiden ottamista ja turvallisuusohjeiden noudattamista.
+**Kysytty:** ilmoituksen tehtäviin sopiva koulutus
+**Periaate:** Koulutusta valittaessa verrataan työn tehtäviä siihen, mihin ammattiin koulutus valmistaa.
+**Mallivastaus:** Laboratorioalan perustutkinto, koska siinä opitaan näytteiden ja liuosten käsittelyä. Ilmoituksessa otetaan näytteitä, valmistetaan liuoksia ja kirjataan tuloksia, ja tästä perustutkinnosta valmistuu laborantti.
+
 
 ## ke1-2-L2-03
 **Kysytty:** luotettavampi lähde ja perustelu
@@ -65,9 +66,10 @@
 **Järkevyys:** Osuus on hieman alle kolmasosa, ja kolmasosa $15{,}8\,\text{mrd €}$:sta on noin $5{,}3\,\text{mrd €}$. Tulos on sitä hiukan pienempi.
 
 ## ke1-2-L2-05
-**Kysytty:** pesuun liittyvä riski
-**Periaate:** Työterveyslaitos mainitsee lypsykoneen pesun ihoa ärsyttävänä märkänä työnä.
-**Mallivastaus:** Pesu on ihoa ärsyttävää märkää työtä. Maanviljelijän työssä on lisäksi heinä- ja viljapölyä.
+**Kysytty:** pesutyöhön sopiva varotoimi
+**Periaate:** Työterveyslaitoksen mukaan märkä työ voi ärsyttää ihoa, ja käsineet suojaavat ihoa kosteissa töissä.
+**Mallivastaus:** Käsineet ja käsien rasvaus, koska märkä työ ja pesuaine voivat ärsyttää ihoa. Siivooja tekee märkää työtä joka päivä, kuten maanviljelijä lypsykonetta pestessään.
+
 
 ## ke1-2-L2-06
 **Kysytty:** ehtoihin sopiva koulutus
@@ -82,7 +84,7 @@
 ## ke1-2-L3-01
 **Kysytty:** perusteltu kanta
 **Periaate:** Yhteiskunnallisessa kysymyksessä tosiasiat ja arvot ovat eri asioita, ja kumpaakin puolta on kuunneltava.
-**Mallivastaus:** Puolesta: akkuihin tarvitaan raaka-aineita sähköisiin laitteisiin ja autoihin, ja kaivos voi tuoda työpaikkoja. Vastaan: kaivos vaikuttaa vesistöihin ja luontoon ja voi haitata lähiseudun asukkaita. Kemian tietoa tarvitaan, jotta tiedetään, mitä aineita voi päästä veteen, miten paljon ja miten päästöjä voi vähentää. Oma kanta voi olla kumpi tahansa tai ehdollinen, kunhan sen perustelee. Kanta riippuu myös siitä, mitä pitää tärkeänä.
+**Mallivastaus:** Puolesta: akkuihin tarvitaan raaka-aineita sähköisiin laitteisiin ja autoihin, ja kaivos voi tuoda työpaikkoja. Vastaan: kaivos voi vaikuttaa vesistöihin ja luontoon ja haitata lähiseudun asukkaita. Kemian tietoa tarvitaan, jotta tiedetään, mitä aineita voi päästä veteen, miten paljon ja miten päästöjä voi vähentää. Oma kanta voi olla kumpi tahansa tai ehdollinen, kunhan sen perustelee. Kanta riippuu myös siitä, mitä pitää tärkeänä.
 
 ## ke1-2-L3-02
 **Kysytty:** mainosväitteiden arviointi
@@ -97,7 +99,7 @@
 ## ke1-2-L3-04
 **Kysytty:** päätelmät taulukosta
 **Periaate:** Osuus kertoo suhteen kokonaisuuteen, ei suuruutta euroina.
-**Mallivastaus:** Osuus kasvoi vuodesta 2000 vuoteen 2010 kaksinkertaiseksi ($10\,\%$ ja $20\,\%$), ja vuonna 2025 se oli taas $20\,\%$. Väliin jäävien vuosien osuutta taulukko ei kerro. Siitä ei voi päätellä viennin arvoa euroina, koska kokonaisviennin suuruutta ei anneta, eikä työllisten määrää. Julkaisija on alan oma järjestö, mutta luvut ovat Tullin tilastoista, joten ne voi tarkistaa.
+**Mallivastaus:** Osuus kasvoi vuodesta 2000 vuoteen 2010 kaksinkertaiseksi ($10\,\%$ ja $20\,\%$), ja myös vuonna 2025 se oli $20\,\%$. Väliin jäävien vuosien osuutta taulukko ei kerro. Siitä ei voi päätellä viennin arvoa euroina, koska kokonaisviennin suuruutta ei anneta, eikä työllisten määrää. Julkaisija on alan oma järjestö, mutta luvut ovat Tullin tilastoista, joten ne voi tarkistaa.
 
 ## ke1-2-L3-05
 **Kysytty:** tulevaisuuden osaaminen perusteluineen

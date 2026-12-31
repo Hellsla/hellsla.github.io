@@ -125,15 +125,15 @@ Kemiaa voi käyttää työssä ainakin neljällä tavalla. Sama työntekijä kä
 
 Esimerkiksi laborantti työskentelee teollisuuden tuotekehityksessä tai laadunvalvonnassa, yliopiston tutkimuksessa tai kunnan elintarvikevalvonnassa ja ympäristönsuojelussa. Hän mittaa nestemääriä esimerkiksi pipetillä, valmistaa liuoksia, ottaa näytteitä ja analysoi niitä. Prosessinhoitaja huolehtii siitä, että tehtaan valmistus sujuu oikein ja turvallisesti.
 
-Aineisiin liittyvistä riskeistä kertoo esimerkiksi [Työterveyslaitos](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit) (luettu 30. joulukuuta 2026). Kampaajan käsittelemät hiustuotteet voivat herkistää ihon. Maanviljelijän työssä lypsykoneen pesu on ihoa ärsyttävää märkää työtä. Palojen savukaasut ärsyttävät pelastajan hengitysteitä, ja siksi hän käyttää aina suojavarusteita.
-
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-pipetointirobotti.webp" alt="Laboratorion pipetointirobotti, jonka monta pipetin kärkeä täyttää näytelevyjen kuoppia."><figcaption>Laboratorion pipetointirobotti siirtää pieniä nestemääriä moneen näytekuoppaan samalla kertaa. Ihminen suunnittelee työn ja tulkitsee tulokset.</figcaption></figure>
+
+Aineisiin liittyvistä riskeistä kertoo esimerkiksi [Työterveyslaitos](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit) (luettu 30. joulukuuta 2026). Kampaajan käsittelemät hiustuotteet voivat herkistää ihon. Maanviljelijän työssä lypsykoneen pesu on ihoa ärsyttävää märkää työtä. Palojen savukaasut ärsyttävät pelastajan hengitysteitä, ja siksi hän käyttää aina suojavarusteita.
 
 ### Tuotteen elinkaari
 
 Tuotteella on **elinkaari**: raaka-aineista tehdään materiaaleja, niistä tuote, tuotetta käytetään, ja lopuksi se päätyy kierrätykseen tai jätteeksi. Puhelimen akun elinkaaressa kemiaa tarvitaan jokaisessa vaiheessa.
 
-<svg data-fig="akku" viewBox="0 0 600 400" role="img" aria-label="Puhelimen akun elinkaari viitenä vaiheena: kaivos, jalostus, valmistus, käyttö ja kierrätys. Nuolet kulkevat vaiheesta seuraavaan. Katkoviivanuoli palaa kierrätyksestä valmistukseen: osa materiaaleista käytetään uudelleen." style="max-width:100%;font-size:24px">
+<svg data-fig="akku" viewBox="0 0 600 400" role="img" aria-label="Puhelimen akun elinkaari viitenä vaiheena: kaivos, jalostus, valmistus, käyttö ja kierrätys. Nuolet kulkevat vaiheesta seuraavaan. Vihreä nuoli palaa kierrätyksestä valmistukseen: osa materiaaleista käytetään uudelleen." style="max-width:100%;font-size:24px">
   <path d="M40,150 Q70.0,67.5 107.5,90.0 Q137.5,78.75 160.0,150 Z" fill="#e9c98a" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M81.25,150 V127.5 Q100.0,103.5 118.75,127.5 V150 Z" fill="#1f2933" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M121.0,129.0 H154.0 L148.0,142.5 H127.0 Z" fill="#6c757d" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -178,10 +178,10 @@ Tuotteella on **elinkaari**: raaka-aineista tehdään materiaaleja, niistä tuot
   <path d="M502,262 L499,244.5 L513,248.5 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="385" y1="300" x2="247" y2="300" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
   <path d="M232,300 L248,293 L248,307 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="210" y1="262" x2="250" y2="238" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt" stroke-dasharray="10 8"/>
-  <line x1="250" y1="238" x2="410" y2="183" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M424,178 L411,190 L406.5,176.5 Z" fill="#2b8a3e" stroke-linejoin="round"/>
-  <foreignObject x="200" y="235.5" width="260" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{materiaalit uudelleen}$</span></div></foreignObject>
+  <line x1="210" y1="262" x2="410" y2="183.5" stroke="#2b8a3e" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M424,178 L411.5,190.5 L406.5,177 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="290" y="231.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\text{materiaalit}$</div></foreignObject>
+  <foreignObject x="290" y="259.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#2b8a3e">$\text{uudelleen}$</div></foreignObject>
 </svg>
 
 Kaivoksesta louhitaan malmia. Jalostuksessa siitä erotetaan ja puhdistetaan akkuun tarvittavat aineet (luvut *Puhtaat aineet ja seokset* ja *Erotusmenetelmät*). Valmistuksessa aineista kootaan akku. Käytön jälkeen akku kerätään erikseen, ja osa sen materiaaleista saadaan takaisin raaka-aineiksi.
@@ -190,7 +190,7 @@ Kaivoksesta louhitaan malmia. Jalostuksessa siitä erotetaan ja puhdistetaan akk
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-romuakut.webp" alt="Kuormalavalle pinottuja käytettyjä auton lyijyakkuja autotarvikeliikkeen pihassa."><figcaption>Kierrätystä varten kerättyjä auton lyijyakkuja. Ne eivät ole puhelinten akkuja, mutta myös ne kerätään erikseen.</figcaption></figure>
 
-Akkujen raaka-aineista keskustellaan yhteiskunnassa. Kaivoksen puolesta puhuvat esimerkiksi sähköisten laitteiden ja autojen tarvitsemat materiaalit sekä alueelle tulevat työpaikat. Vastaan puhuvat esimerkiksi kaivoksen vaikutukset vesistöihin, luontoon ja lähiseudun asukkaisiin. Kemian tieto auttaa arvioimaan, mitä vaikutuksia on ja miten niitä voi vähentää. Kannan valinta riippuu myös siitä, mitä kukin pitää tärkeänä.
+Akkujen raaka-aineista keskustellaan yhteiskunnassa. Kaivosta puoltaa esimerkiksi se, että sähkölaitteisiin ja sähköautoihin tarvitaan raaka-aineita ja että alueelle tulee työpaikkoja. Sitä vastaan puhuvat esimerkiksi kaivoksen vaikutukset vesistöihin, luontoon ja lähiseudun asukkaisiin. Kemian tieto auttaa arvioimaan, mitä vaikutuksia on ja miten niitä voi vähentää. Kannan valinta riippuu myös siitä, mitä kukin pitää tärkeänä.
 
 ### Kemianteollisuus Suomessa
 
@@ -226,7 +226,7 @@ Vuonna 2025 kemianteollisuuden tavaravienti oli $15{,}8\,\text{mrd €}$, eli $2
   <line x1="40" y1="10" x2="40" y2="576" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
 </svg>
 
-Lähde: [Kemianteollisuus ry, Ala numeroin](https://www.kemianteollisuus.fi/tietoa-alasta/ala-numeroin-graafit/) (kaaviot 23. kesäkuuta 2026, tilastot Tullilta). Kemianteollisuus ry on alan oma järjestö.
+Lähde: [Kemianteollisuus ry, Ala numeroin](https://www.kemianteollisuus.fi/tietoa-alasta/ala-numeroin-graafit/) (kaaviot 23. kesäkuuta 2026; vientitilastot Tullilta, henkilöstötilasto Tilastokeskukselta). Kemianteollisuus ry on alan oma järjestö.
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-2-kemikaalitehdas-oulu.webp" alt="Tehdasalue, jossa on säiliöitä, savupiippu, putkistoja ja nostureita."><figcaption>Osa Kemiran tehtaasta Oulun Takalaanilassa vuonna 2011.</figcaption></figure>
 
@@ -293,8 +293,8 @@ Ala- ja opintotietoa saa monesta paikasta: oppilaitoksen sivuilta, viranomaisilt
 
 | Kysy | Miksi se auttaa |
 |---|---|
-| Kuka julkaisee? | Vastuu näkyy. |
-| Miksi julkaisee? | Myyjällä on etu. |
+| Kuka julkaisee? | Näet, kuka vastaa tiedosta. |
+| Miksi julkaisee? | Julkaisijalla voi olla oma etu, esimerkiksi halu myydä. |
 | Milloin päivitetty? | Ehdot muuttuvat. |
 | Sama tieto muualla? | Virhe paljastuu. |
 
@@ -329,12 +329,12 @@ Kysytään työt, joissa tarvitaan kemiaa.
 
 <!-- vaihe -->
 
-**Sijoitus.**
+**Sijoitus.** Ketjun jokaiseen kohtaan sijoitetaan työ ja siihen liittyvä kemia:
 
 - raaka-aineet: öljynjalostamon tai peruskemian tehtaan prosessinhoitaja huolehtii puhdistamisesta
 - valmistus: laborantti mittaa, että jokaisen erän koostumus on oikea
 - käyttö: kampaaja käsittelee hiustuotteita ja suojaa ihonsa
-- kierrätys: kierrätyslaitoksen työntekijä lajittelee muovit, joiden aine on tunnettava
+- kierrätys: kierrätyslaitoksen työntekijä lajittelee muoveja, ja hänen on tunnistettava, mitä muovia ne ovat
 
 <!-- vaihe -->
 

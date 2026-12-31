@@ -163,15 +163,15 @@ def cycle(fid, label, names):
     f.arrow(368, 112, 432, 112, INK, 4, 16)
     f.arrow(520, 192, 502, 262, INK, 4, 16)
     f.arrow(385, 300, 232, 300, INK, 4, 16)
-    f.line(210, 262, 250, 238, GOOD, 4, "10 8")
-    f.arrow(250, 238, 424, 178, GOOD, 4, 16)
+    f.arrow(210, 262, 424, 178, GOOD, 4, 16)
     return f
 
 
 def akku():
     f = cycle("ke12-akku", "Puhelimen akun elinkaari viitenä vaiheena: kaivos, jalostus, valmistus, käyttö ja kierrätys. Nuolet "
-              "kulkevat vaiheesta seuraavaan. Katkoviivanuoli palaa kierrätyksestä valmistukseen: osa materiaaleista käytetään uudelleen.", NAMES)
-    f.tex(330, 250, r"\text{materiaalit uudelleen}", "middle", GOOD, w=260, bg=True)
+              "kulkevat vaiheesta seuraavaan. Vihreä nuoli palaa kierrätyksestä valmistukseen: osa materiaaleista käytetään uudelleen.", NAMES)
+    f.tex(360, 246, r"\text{materiaalit}", "middle", GOOD, w=140)
+    f.tex(360, 274, r"\text{uudelleen}", "middle", GOOD, w=140)
     return f.svg()
 
 

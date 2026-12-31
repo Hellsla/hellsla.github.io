@@ -261,27 +261,28 @@
   {
    "id": "ke1-2-L2-02",
    "level": 2,
-   "text": "Kuvan keksityssä ilmoituksessa haetaan laboranttia. Mitkä kemian taidot tehtäväluettelossa mainitaan?",
-   "answer": "Liuosten valmistamista ja mittaustulosten kirjaamista.",
+   "text": "Kuvan keksityssä ilmoituksessa haetaan työntekijää elintarvikelaboratorioon. Mikä koulutus vastaa ilmoituksen tehtäviä parhaiten, ja miksi?",
+   "answer": "Laboratorioalan perustutkinto, koska siinä opitaan näytteiden ja liuosten käsittelyä.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Liuosten valmistamista ja mittaustulosten kirjaamista.",
-     "feedback": "Oikein: ilmoituksessa mainitaan liuosten valmistaminen ja tulosten kirjaaminen.",
+     "text": "Laboratorioalan perustutkinto, koska siinä opitaan näytteiden ja liuosten käsittelyä.",
+     "feedback": "Oikein: ilmoituksen työssä otetaan näytteitä ja valmistetaan liuoksia, ja perustutkinnosta valmistuu laborantti.",
      "correct": true
     },
     {
-     "text": "Lääkkeiden määräämistä ja sairauksien tutkimista.",
-     "feedback": "Näitä ei mainita ilmoituksessa, ja ne kuuluvat lääkärille."
+     "text": "Prosessiteollisuuden perustutkinto, koska siinä opitaan ohjaamaan tehtaan valmistusta.",
+     "feedback": "Prosessinhoitaja huolehtii tehtaan valmistuksesta. Ilmoituksen työ on laboratoriossa: näytteitä, liuoksia ja mittaustuloksia."
     },
     {
-     "text": "Kaivoskoneiden huoltamista ja korjaamista.",
-     "feedback": "Ilmoituksessa ei puhuta kaivoksesta eikä koneista."
+     "text": "Insinöörin (AMK) tutkinto, koska laboratorioon pääsee vain korkeakoulututkinnolla.",
+     "feedback": "Laboratorioalan perustutkinnosta valmistuu laborantti, joten laboratorioon voi päästä ilman korkeakoulututkintoa."
     }
    ],
    "kind": [
-    "data"
+    "data",
+    "reasoning"
    ],
    "figure": "ke1-2/t-ilmoitus",
    "core": true
@@ -336,23 +337,23 @@
   {
    "id": "ke1-2-L2-05",
    "level": 2,
-   "text": "Maanviljelijä pesee lypsykoneen joka päivä. Mikä riski pesuun liittyy Työterveyslaitoksen mukaan?",
-   "answer": "Pesu on ihoa ärsyttävää märkää työtä.",
+   "text": "Siivooja pesee joka päivä lattioita ja pintoja laimennetulla pesuaineella. Mikä varotoimi sopii tähän työhön parhaiten, ja miksi?",
+   "answer": "Käsineet ja käsien rasvaus, koska märkä työ ja pesuaine voivat ärsyttää ihoa.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Pesu on ihoa ärsyttävää märkää työtä.",
-     "feedback": "Oikein: siksi ihoa kannattaa suojata.",
+     "text": "Käsineet ja käsien rasvaus, koska märkä työ ja pesuaine voivat ärsyttää ihoa.",
+     "feedback": "Oikein: päivittäinen märkä työ rasittaa ihoa, kuten lypsykoneen pesussakin. Käsineet ja rasvaus suojaavat sitä.",
      "correct": true
     },
     {
-     "text": "Pesuvesi muuttuu aina myrkylliseksi kaasuksi.",
-     "feedback": "Näin ei ole, eikä lähde väitä niin."
+     "text": "Pelkkä hengityksensuojain, koska pesutyössä vain keuhkot tarvitsevat suojaa.",
+     "feedback": "Märkä työ ja pesuaine koskettavat ennen kaikkea käsien ihoa, joten iho on suojattava."
     },
     {
-     "text": "Pesuaine muuttaa maidon heti lääkkeeksi.",
-     "feedback": "Pesuaineen ei kuulu päästä maitoon, eikä siitä tule lääkettä."
+     "text": "Varotoimia ei tarvita, koska laimennettu pesuaine ei voi ärsyttää ihoa.",
+     "feedback": "Laimennettukin pesuaine ja jatkuva vesi voivat ärsyttää ihoa, kun työtä tehdään joka päivä."
     }
    ],
    "kind": [
@@ -406,11 +407,11 @@
      "feedback": "Tämän voi tarkistaa tilastosta."
     },
     {
-     "text": "Jyväskylän yliopiston kemian koulutuksessa voi päästä sisään pääsykokeella.",
+     "text": "Jyväskylän yliopiston kemian koulutukseen voi päästä pääsykokeella.",
      "feedback": "Tämän voi tarkistaa päivätystä valintaperusteesta."
     },
     {
-     "text": "Pelastajan savukaasut ärsyttävät hengitysteitä.",
+     "text": "Palojen savukaasut ärsyttävät pelastajan hengitysteitä.",
      "feedback": "Tämän voi tarkistaa asiantuntijalähteestä, kuten Työterveyslaitokselta."
     }
    ],
@@ -425,7 +426,7 @@
   {
    "id": "ke1-2-L3-01",
    "level": 3,
-   "text": "Paikkakunnalle suunnitellaan kaivosta, josta saataisiin akkujen raaka-aineita. Ota asiaan perusteltu kanta. Kerro kaksi perustetta kummankin puolen puolesta ja mitä kemian tietoa tarvittaisiin ennen päätöstä.",
+   "text": "Paikkakunnalle suunnitellaan kaivosta, josta saataisiin akkujen raaka-aineita. Ota asiaan perusteltu kanta. Kerro kaksi perustetta kaivoksen puolesta ja kaksi sitä vastaan sekä se, mitä kemian tietoa tarvittaisiin ennen päätöstä.",
    "answer": "Oma kanta, kaksi perustetta molemmilta puolilta ja tarvittava kemian tieto.",
    "unit": "",
    "tolerance": 0.02,
@@ -437,7 +438,7 @@
    "id": "ke1-2-L3-02",
    "level": 3,
    "text": "Arvioi kuvan keksittyä mainosta. Mitkä väitteet ovat ongelmallisia ja miksi? Mitä haluaisit tietää ennen kuin uskot ne?",
-   "answer": "Kemikaaliton-väite on virheellinen, turvallisuus ja tutkijat jäävät perustelematta.",
+   "answer": "Kemikaaliton-väite on virheellinen, eikä turvallisuusväitettä tai tutkijoiden suositusta perustella.",
    "unit": "",
    "tolerance": 0.02,
    "kind": [
