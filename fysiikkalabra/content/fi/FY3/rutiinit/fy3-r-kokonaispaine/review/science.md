@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 25a444e96b3da196
+CONTENT-HASH: b9a0668a09dc1368
 
 ## Blocking
 None.
 
 ## Polish
-- `syvyys`, Järkevyys: "noin 10 kPa vastaa noin metriä" on glyserolille karkea (0,81 m). Suuruusluokan tarkistuksena riittää.
+None.
 
 ## Checked
-- Kierros 2 (delta kierroksesta 1). `rutiini-hash` alussa ja lopussa sama; tuore paketti on sama kuin annettu.
-- Uudet rivit laskettu: 8 testiä ja 600 riviä (1200 virhearvoa) täsmäävät omiin kaavoihini.
-- Säiliön syvyys on nyt enintään 15,0 m ja paine 125–280 kPa: realistinen. Koko pohjassa p 118–507 kPa, h 2,02–40,9 m.
-- `paine`: "10–12 kPa metriä kohti" pitää (9,8; 10,1; 12,4 kPa/m).
-- Uusi virhe `koko-paine` = p/(ρg): palaute (koko paine nesteen paineena, vähennä ilmanpaine) kuvaa juuri tämän arvon kolmella kielellä. `ilman-p0` jäi oikeaan varianttiin.
+Kierros 6, kaikki kielet (fi, fi-easy, en): syvyys-variantin kolme tilannetta. Sukeltajan mittari järvessä ja meressä sekä glyseroliin upotettu mittari ovat syvyydellä h, joten p = p₀ + ρgh ja h = (p − p₀)/(ρg) pätevät. Lukema on sanottu kokonaispaineeksi, ja ratkaisu, virhepalautteet ja kysymys "Kuinka syvällä mittari on?" vastaavat sitä. Kasvu metriä kohti 9,81, noin 10,1 ja 12,4 kPa sopii järkevyyskohtaan.

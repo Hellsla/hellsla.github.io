@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: da918e8c1b6e41da
+CONTENT-HASH: b0e9c00688fd5fa8
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: "suurin on noin 60 % suurempi kuin pienin" agrees with the listed ratios (50 and 31 N/m) and is easier to follow than the earlier wording.
-- The conclusion (not Hooke's law) still follows.
-- Diff and previous report only; no captures opened.
+- Batch delta review: Judged the 2 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.

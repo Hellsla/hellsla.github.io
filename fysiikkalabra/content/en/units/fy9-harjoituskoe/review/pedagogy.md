@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 61a69ec926e816f9
+CONTENT-HASH: bf761cf6b5298ad6
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,6 @@ None.
 None.
 
 ## Checked
-F_d is named "air resistance" at its first appearance in the coffee-filter solution, and the force diagrams, the graph axis, the model F_d = kv^2 and the rubric use the same symbol. Velocity arrows still read v. Captures: fy9-harjoituskoe-360.png; diff; text of preview/en/fy9-harjoituskoe.html.
+- 6 changed en rows in the list read.
+- Added solution figure description matches the fitted line data; net force, braking, gamma energy and particle range rows read.
+- Round 6 change: s4 e solution now says a short circuit or fire can follow; criterion says the cord is unwound. True, clear and safe.

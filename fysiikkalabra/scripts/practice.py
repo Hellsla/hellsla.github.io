@@ -51,6 +51,7 @@ TEXTS = ("tasks.json", "solutions.md")
 CODE = ("answers.py", "figures.py")
 KINDS = ("calc", "word", "graph", "own", "choice")
 EXAM = "/koe"                           # the example exam of a course: "<COURSE>/koe"
+KERTAUS = ROOT / "scripts" / "koe_kertaus.json"   # per exam task and choice part, the chapter a wrong answer is revised in (KOE-10); not in tasks.json, so no review goes stale
 STEPS = {"calc": ["Annettu", "Kysytty", "Periaate", "Kaava", "Muunnokset", "Sijoitus", "Vastaus", "Järkevyys"],
          "word": ["Kysytty", "Periaate", "Mallivastaus"],
          "graph": ["Kysytty", "Kuvaaja", "Mallivastaus"],
@@ -498,6 +499,13 @@ def number(n, prefix=None):
     return f"{prefix}-{n}" if prefix else str(n)
 
 
+def revise_html(task, p):
+    """Under a multiple-choice item of an example exam, the chapter to revise it in (scripts/koe_kertaus.json, work queue 117.6): hidden;
+    templates/selfassess.js shows it when the solution is open and the chosen option is wrong."""
+    lid = json.loads(KERTAUS.read_text()).get(task["id"], {}).get(p["id"]) if KERTAUS.is_file() else None
+    return f'<p class="mc-more" hidden>{i18n.t("practice.practise_more")} <a href="{lid}.html">{esc(chapter(lid))}</a></p>' if lid else ""
+
+
 def choice_html(task, p, inline):
     """A multiple-choice part: its options as radio buttons; the page scores it when the solution is opened."""
     name = f"{task['id']}-{p['id']}"
@@ -568,7 +576,7 @@ def _card(task, sols, md, solution_html, code=None, technique=""):
         a = long_check_field(code, task, p, sols) if code else None
         qid = f' id="{tid}-{p["id"]}-q"' if a else ""     # the field's aria-describedby (work queue 26a)
         return (f'<li><span class="part-id">{p["id"]})</span> <span class="part-text"{qid}>{inline(p["text"])}</span> <span class="pts">{T("practice.points", n=p["points"])}</span>{fig(p)}'
-                + (choice_html(task, p, inline) if p["kind"] == "choice" else "") + hints(p)
+                + (choice_html(task, p, inline) + revise_html(task, p) if p["kind"] == "choice" else "") + hints(p)
                 + (long_check_html(task, p, a, sols.get(tid, {}).get("parts", {}).get(p["id"])) if a else "") + '</li>')
     parts = "" if own else "<ol class=\"parts\">" + "".join(part_li(p) for p in task["parts"]) + "</ol>"
     if own:

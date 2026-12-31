@@ -63,7 +63,7 @@ Q_\text{v} &= s m_\text{j} + c_\text{v} (m_\text{v} + m_\text{j}) T \\
 Q_\text{v} - s m_\text{j} &= c_\text{v} (m_\text{v} + m_\text{j}) T \\
 T &= \dfrac{Q_\text{v} - s m_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
 \end{aligned}$$, kun $Q_\text{v} > s m_\text{j}$
-**Muunnokset:** Lämpötila on $0\,{}^\circ\text{C}$:sta mitattuna sama kelvineinä ja celsiusasteina. Siksi $T_\text{v} = 30\,{}^\circ\text{C}$ vastaa $30\,\text{K}$:n laskua. Sulamislämpö on $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
+**Muunnokset:** Lämpötilan muutos on sama kelvineinä ja celsiusasteina. Vesi jäähtyy $0\,{}^\circ\text{C}$:seen, joten $T_\text{v} = 30\,{}^\circ\text{C}$ vastaa $30\,\text{K}$:n laskua. Sulamislämpö on $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** $Q_\text{v} = 4190 \cdot 0{,}35 \cdot 30\,\text{J} = 43\,995\,\text{J}$ ja $s m_\text{j} = 334\,000 \cdot 0{,}060\,\text{J} = 20\,040\,\text{J}$. Koska $43\,995 > 20\,040$, kaikki jää sulaa. $T = \dfrac{43\,995\,\text{J} - 20\,040\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}41\,\text{kg}} = \dfrac{23\,955\,\text{J}}{1717{,}9\,\tfrac{\text{J}}{\text{K}}} = 13{,}94\,{}^\circ\text{C}$
 **Vastaus:** $14\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa. Veden massa $0{,}35\,\text{kg}$, sen lämpötila $30\,{}^\circ\text{C}$ ja jään massa $0{,}060\,\text{kg}$ ovat kaikki kahdella numerolla. Lämpömäärien erotus $43\,995 - 20\,040$ ei lisää numeroita.
 **Järkevyys:** Tulos on välillä $0\,{}^\circ\text{C}$ ja $30\,{}^\circ\text{C}$. Ilman sulamislämpöä tulos olisi $\dfrac{0{,}35 \cdot 30}{0{,}41} \approx 26\,{}^\circ\text{C}$. Sulaminen vie siis noin $85\,\%$ veden luovuttamasta lämmöstä. Energiatase: vesi luovuttaa $$\begin{aligned} &4190 \cdot 0{,}35 \cdot (30 - 13{,}944)\,\text{J} \\ &\approx 23{,}55\,\text{kJ} \end{aligned}$$. Jää ottaa $$\begin{aligned} &20\,040\,\text{J} + 4190 \cdot 0{,}060 \cdot 13{,}944\,\text{J} \\ &\approx 23{,}55\,\text{kJ} \end{aligned}$$. Taseet täsmäävät.
@@ -97,7 +97,7 @@ t &= \dfrac{c_\text{j} m \Delta T + s m}{P}
 $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\text{J}}{\text{s}}} \\ &= 177{,}5\,\text{s} \end{aligned}$$
 
 **Vastaus:** $180\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa. Massa $0{,}40\,\text{kg}$ ja lämpötilan muutos $10\,\text{K}$ ovat kahdella numerolla. Teho ja taulukkoarvot eivät rajoita tarkkuutta enempää.
-**Järkevyys:** Jään lämmittäminen vie vain $8400 / 142\,000 \approx 6\,\%$ kokonaisenergiasta. Loput kuluu sulattamiseen. Arvio: $0{,}4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ ja $134\,\text{kJ} / 0{,}8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. Noin kolme minuuttia on järkevä aika laitteelle, jonka koko on kuin vedenkeittimen.
+**Järkevyys:** Jään lämmittäminen vie vain $8400 / 142\,000 \approx 6\,\%$ kokonaisenergiasta. Loput kuluu sulattamiseen. Arvio: $0{,}4\,\text{kg} \cdot 334\,\tfrac{\text{kJ}}{\text{kg}} \approx 134\,\text{kJ}$ ja $134\,\text{kJ} / 0{,}8\,\tfrac{\text{kJ}}{\text{s}} \approx 170\,\text{s}$. Noin kolme minuuttia on järkevä aika $800\,\text{W}$:n kuumentimelle.
 
 ## fy3-14-L2-04
 **Annettu:** vesi $m_\text{v} = 0{,}200\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; jää $m_\text{j} = 0{,}0500\,\text{kg}$, $T_\text{j} = 0\,{}^\circ\text{C}$; lopputila $T = 8{,}1\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

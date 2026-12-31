@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0c80927c227cb204
+CONTENT-HASH: 328c47bb70e95856
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Own 390 px element captures of the built preview page, every solution open, no KaTeX errors, width 390: tasks 3-8 and 3-9 (both changed solutions).
+compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

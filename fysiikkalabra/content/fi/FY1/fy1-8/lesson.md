@@ -7,19 +7,19 @@
 </svg>
 
 ## Ydinajatus
-Fysiikka on kokeellinen tiede. Fysikaalisia väitteitä arvioidaan havaintojen ja mittausten avulla. Hyvän tutkimuksen menetelmät kuvataan niin tarkasti, että muut voivat koetella tuloksia ja mahdollisuuksien mukaan toistaa mittaukset. **Tutkimus** on järjestelmällinen tapa vastata kysymykseen mittaamalla. Se alkaa kysymyksestä ja päättyy johtopäätökseen, jonka mittaustulokset perustelevat. Hyvä tutkimus ei ole sellainen, jossa oletus osoittautuu oikeaksi, vaan sellainen, jossa mittaus voisi näyttää oletuksen vääräksi.
+Fysiikka on kokeellinen tiede. Fysikaalisia väitteitä arvioidaan havaintojen ja mittausten avulla. Hyvän tutkimuksen menetelmät kuvataan niin tarkasti, että muut voivat koetella tuloksia ja mahdollisuuksien mukaan toistaa mittaukset. **Tutkimus** on järjestelmällinen tapa vastata kysymykseen mittaamalla. Se alkaa kysymyksestä ja päättyy johtopäätökseen, jonka mittaustulokset perustelevat. Hyvä tutkimus ei ole sellainen, jossa oletus osoittautuu oikeaksi, vaan sellainen, jossa mittaus voisi osoittaa oletuksen vääräksi.
 
 <figure class="unit-photo"><img src="pics/fy1/ligo-scientists-laser-room.webp" alt="Kaksi suojapukuista tutkijaa seisoo valkoisessa puhdastilassa laserlaitteiston äärellä ja katsoo sitä mietteliäänä."><figcaption>Tutkijat tarkastelevat LIGO-gravitaatioaaltoilmaisimen laserlaitteistoa puhdastilassa Hanfordissa Yhdysvalloissa vuonna 2019.</figcaption></figure>
 
 ### Tutkimuskysymys ja hypoteesi
-Tutkimuskysymys on kysymys, johon mittaus voi vastata: ”Miten leluauton kulkuaika riippuu ajomatkan pituudesta?” Kysymys ”Mikä auto on paras?” ei kelpaa, koska sitä ei voi mitata.
+Tutkimuskysymys on kysymys, johon mittaus voi vastata: ”Miten leluauton kulkuaika riippuu ajomatkan pituudesta?” Kysymys ”Mikä auto on paras?” ei kelpaa, koska siihen ei voi vastata mittaamalla.
 
 **Hypoteesi** on perusteltu ja testattava ennuste, joka vastaa tutkimuskysymykseen. Esimerkiksi: ”Auto liikkuu radalla vakionopeudella, joten sen kulkema matka on suoraan verrannollinen aikaan, $s = vt$.” Hypoteesista pitää seurata jotain mitattavaa, joka voi osoittautua vääräksi. Ennuste ”auto kulkee jotenkin” ei ole hypoteesi, koska mikään mittaus ei kumoa sitä.
 
 ```pysahdy
 Ennuste on: ”Jos matka kaksinkertaistuu, kulkuaika kaksinkertaistuu.” Kelpaako se hypoteesiksi, ja miksi?
 ---
-Kelpaa. Siitä seuraa mitattava asia, ja mittaus voi näyttää sen vääräksi, jos aika ei kaksinkertaistu.
+Kelpaa. Siitä seuraa mitattava asia, ja mittaus voi osoittaa sen vääräksi, jos aika ei kaksinkertaistu.
 ```
 
 ### Muuttujat
@@ -91,7 +91,7 @@ Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta, ja se
 t &\ge \frac{\Delta t}{\varepsilon_\text{max}}
 \end{aligned}
 ```
-missä $\varepsilon$ on suhteellinen epävarmuus (ilmoitetaan usein prosentteina), $\Delta t$ ajan epävarmuus (s) ja $t$ mitattu aika (s). Epävarmuuden $\Delta t = 0{,}2\,\text{s}$ ja rajan $5\,\%$ yhdistelmällä aikaa pitää olla vähintään $4\,\text{s}$.
+missä $\varepsilon$ on suhteellinen epävarmuus (ilmoitetaan usein prosentteina), $\Delta t$ ajan epävarmuus (s) ja $t$ mitattu aika (s). Kun epävarmuus on $\Delta t = 0{,}2\,\text{s}$ ja raja $5\,\%$, mitattavan ajan pitää olla vähintään $4\,\text{s}$.
 
 <svg data-fig="epavarmuus" data-style="house" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja suhteellisesta epävarmuudesta ajan funktiona, kun ajan epävarmuus on 0,2 s: kun aika on 1 s, epävarmuus on 20 %, ja kun aika on 4 s, se on 5,0 %. Sen jälkeen käyrä laskee yhä loivemmin. Vihreä alue kuvaa mittauksia, joiden epävarmuus on enintään 5,0 %: ne vaativat vähintään 4 s:n ajan. Kuvaaja on mittakaavassa." style="max-width:100%;font-size:24px">
   <line x1="176" y1="286" x2="176" y2="54" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -139,7 +139,7 @@ missä $\varepsilon$ on suhteellinen epävarmuus (ilmoitetaan usein prosentteina
 </svg>
 
 ```pysahdy
-Ajan epävarmuus on $0{,}2\,\text{s}$ ja suhteellinen epävarmuus saa olla enintään $2{,}0\,\%$. Kuinka pitkä aika vähintään pitää mitata?
+Ajan epävarmuus on $0{,}2\,\text{s}$ ja suhteellinen epävarmuus saa olla enintään $2{,}0\,\%$. Kuinka pitkä mitattavan ajan pitää vähintään olla?
 ---
 Ajan pitää olla vähintään $t = \Delta t/\varepsilon_\text{max}$, joten $t = 0{,}2\,\text{s}/0{,}020 = 10\,\text{s}$.
 ```
@@ -147,7 +147,7 @@ Ajan pitää olla vähintään $t = \Delta t/\varepsilon_\text{max}$, joten $t =
 Tarvittava matka saadaan tasaisen liikkeen mallista $s = vt$. Jos mittaus tehdään usealla matkalla, mittauspisteisiin sovitetaan suora (luku *Graafinen esitys ja suoran sovittaminen*). Kun $t$ on vaaka-akselilla ja $s$ pystyakselilla, suoran kulmakerroin on nopeus $v$. Lyhin kelvollinen matka on se, jolla suhteellinen epävarmuus vielä pysyy valitussa rajassa $\varepsilon_\text{max}$. Sitä lyhyemmällä matkalla suhteellinen epävarmuus ylittää tämän rajan, ja tulos on liian epätarkka.
 
 ## Esimerkki
-Oppilaat tutkivat leluauton liikettä. Esikokeessa auton nopeus on noin $0{,}42\,\text{m/s}$. Aika mitataan käsikellolla, ja ajanoton epävarmuus on $\Delta t = 0{,}2\,\text{s}$. Ajanmittauksen suhteellinen epävarmuus halutaan enintään $5{,}0\,\%$. Kuinka pitkä matka auton pitää vähintään kulkea?
+Opiskelijat tutkivat leluauton liikettä. Esikokeessa auton nopeus on noin $0{,}42\,\text{m/s}$. Aika mitataan käsikellolla, ja ajanoton epävarmuus on $\Delta t = 0{,}2\,\text{s}$. Ajanmittauksen suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\,\%$. Kuinka pitkä matka auton pitää vähintään kulkea?
 
 <!-- vaihe -->
 
@@ -200,9 +200,9 @@ Moni ajattelee, että tutkimus on epäonnistunut, jos mittaus ei tue hypoteesia.
 Toinen yleinen virhe on pitää yhtä mittausta riittävänä. Yksi lukema ei kerro, kuinka paljon tulos vaihtelee, joten satunnaisvirheen aiheuttamaa hajontaa ei voi arvioida. Kolmas virhe on valita tulokseen sopivat mittaukset ja jättää muut pois: kaikki mittaukset kirjataan, ja poikkeava mittaus selitetään tai merkitään.
 
 ## Tiivistelmä
-- Tutkimus alkaa mitattavissa olevasta kysymyksestä ja testattavasta hypoteesista, joka voi osoittautua vääräksi.
+- Tutkimus alkaa kysymyksestä, johon voi vastata mittaamalla, ja testattavasta hypoteesista, joka voi osoittautua vääräksi.
 - Reilussa kokeessa muutetaan yhtä muuttujaa, mitataan toista ja pidetään muut vakioina.
-- Mittaus suunnitellaan etukäteen: mittausalue, pisteiden määrä, toistot ja vakioidut asiat. Esikoe tarkistaa suunnitelman.
-- Pöytäkirjaan kirjataan lukemat, yksiköt, välineet ja havainnot kokeen aikana. Mitään mittausta ei poisteta hiljaa.
+- Mittaus suunnitellaan etukäteen: mittausalue, pisteiden määrä, toistot ja vakioidut asiat. Suunnitelma tarkistetaan esikokeella.
+- Pöytäkirjaan kirjataan lukemat, yksiköt, välineet ja havainnot kokeen aikana. Mitään mittausta ei poisteta kertomatta siitä.
 - Suhteellinen epävarmuus $\varepsilon = \Delta t : t$ pienenee, kun mitattava aika kasvaa; siksi aikaa on oltava vähintään $\Delta t : \varepsilon_\text{max}$.
 - Raportti kertoo kysymyksen, menetelmän, tulokset, pohdinnan ja johtopäätöksen niin, että toinen voi toistaa tutkimuksen.

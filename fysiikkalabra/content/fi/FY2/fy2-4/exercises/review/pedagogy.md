@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3630c8b4c405c6b3
+CONTENT-HASH: b0805f6ef8b9aabf
 
 ## Blocking
 - none
@@ -8,7 +8,4 @@ CONTENT-HASH: 3630c8b4c405c6b3
 - none
 
 ## Checked
-- "Kokonaishyötysuhde" on selkeä ja tehtävänanto muuten ennallaan.
-- L1-01 ja häviötehtävän tarkkuusperustelut ovat seurattavia.
-- "Suurin valoteho" vastaa luvun käsitettä.
-- Toleranssimaininnan poisto ei jätä aukkoa kattilatehtävän ratkaisuun.
+- delta: L3-01 question still says what to compare and matches its solution; "opiskelija" wording, L2-05, L3-04 and L3-05 solutions are clear; no step or number lost.

@@ -33,7 +33,7 @@
     "**Muunnos.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ ja $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$. Kertoimet supistuvat.",
     "**Sijoitus.** $l=\\dfrac{ {{R}}\\,\\Omega\\cdot {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }{ {{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m} }$",
     "**Vastaus.** $l={{a}}\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa.",
-    "**Järkevyys.** $\\Omega\\cdot\\text{m}^2:(\\Omega\\cdot\\text{m})=\\text{m}$, joten yksikkö on pituus."
+    "**Järkevyys.** $\\Omega\\cdot\\text{m}^2:(\\Omega\\cdot\\text{m})=\\text{m}$, joten tuloksen yksikkö on pituuden yksikkö."
    ]
   }
  },

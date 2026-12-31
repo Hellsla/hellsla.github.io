@@ -13,10 +13,10 @@
 **Perustelu:** Tulo $\rho V$ on massa, joten $\dfrac{m}{\rho V}$ on yksikötön luku. Lausekkeen $\dfrac{m\,s}{\rho V t}$ yksikkö on siis sama kuin osamäärän $\dfrac{s}{t}$ eli $\text{m/s}$. Muiden lausekkeiden yksiköt ovat: $\dfrac{\rho V}{m\,t}$ antaa $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ antaa $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ ja $\dfrac{m\,t}{\rho V s}$ antaa $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
-**Perustelu:** $\dfrac{4{,}0 \cdot 10^{16}\,\text{m}}{1{,}50 \cdot 10^{11}\,\text{m}} \approx 2{,}7 \cdot 10^{5}$, joten suuruusluokka on $10^{5}$. Vaihtoehdossa $10^{27}$ eksponentit on laskettu yhteen eikä vähennetty. $10^{3}$ ja $10^{9}$ eivät vastaa suhdetta: tähtien väliset etäisyydet ovat satojatuhansia kertoja Maan ja Auringon etäisyyttä suurempia.
+**Perustelu:** $\dfrac{4{,}0 \cdot 10^{16}\,\text{m}}{1{,}50 \cdot 10^{11}\,\text{m}} \approx 2{,}7 \cdot 10^{5}$, joten suuruusluokka on $10^{5}$. Vaihtoehdossa $10^{27}$ eksponentit on laskettu yhteen eikä vähennetty. $10^{3}$ ja $10^{9}$ eivät vastaa suhdetta: tähtien väliset etäisyydet ovat satojatuhansia kertoja niin suuria kuin Maan ja Auringon välinen etäisyys.
 
 ### f)
-**Perustelu:** $\dfrac{12{,}6\,\text{km}}{0{,}75\,\text{h}} = 16{,}8\,\text{km/h}$. Aika on annettu kahdella merkitsevällä numerolla, joten tulos ilmoitetaan kahdella: $17\,\text{km/h}$. Vastaus $16{,}80\,\text{km/h}$ väittää tuloksen tunnetuksi paljon tarkemmin kuin lähtötiedot sallivat, ja $20\,\text{km/h}$ on pyöristetty liikaa.
+**Perustelu:** $\dfrac{12{,}6\,\text{km}}{0{,}75\,\text{h}} = 16{,}8\,\text{km/h}$. Aika on annettu kahdella merkitsevällä numerolla, joten tulos ilmoitetaan kahdella: $17\,\text{km/h}$. Vastauksen $16{,}80\,\text{km/h}$ mukaan tulos tunnettaisiin paljon tarkemmin kuin lähtötiedot sallivat, ja $20\,\text{km/h}$ on pyöristetty liikaa.
 
 ### g)
 **Perustelu:** Ryhmän A väli on $1{,}39$–$1{,}45\,\text{s}$ ja ryhmän B väli $1{,}43$–$1{,}51\,\text{s}$. Välit ovat osittain päällekkäin, joten tulokset voivat kumpikin olla oikeita: ne sopivat yhteen. Pienempi epävarmuus ei tee tuloksesta oikeaa, eikä kahden tuloksen erilaisuus yksin osoita ristiriitaa.
@@ -116,13 +116,13 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Lukema $6\,\t
 **Kaava:** $$\begin{aligned} L &= kt + b \\ kt &= L - b \\ t &= \dfrac{L - b}{k} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $t = \dfrac{2{,}0\,\text{cm} - 15{,}0\,\text{cm}}{-0{,}118\,\tfrac{\text{cm}}{\text{min}}} = \dfrac{-13{,}0\,\text{cm}}{-0{,}118\,\tfrac{\text{cm}}{\text{min}}} \approx 110\,\text{min}$
-**Vastaus:** Mallin mukaan kynttilä on $2{,}0\,\text{cm}$ pitkä noin $110\,\text{min}$ eli vajaan kahden tunnin kuluttua sytyttämisestä. Kaksi merkitsevää numeroa, kuten kulmakertoimessa.
+**Vastaus:** Mallin mukaan kynttilä on $2{,}0\,\text{cm}$ pitkä noin $110\,\text{min}$:n eli vajaan kahden tunnin kuluttua sytyttämisestä. Kaksi merkitsevää numeroa, kuten kulmakertoimessa.
 **Järkevyys:** Kynttilä lyhenee noin $6\,\text{cm}$ $50$ minuutissa, joten $13\,\text{cm}$:n lyheneminen vie hieman yli kaksinkertaisen ajan, noin $110\,\text{min}$.
 
 ### d)
 **Kysytty:** c-kohdan ennusteen luotettavuus
 **Periaate:** Malli on testattu vain mittausvälillä $0$–$50\,\text{min}$. Sen ulkopuolelle jatkaminen eli ekstrapolointi olettaa, että olosuhteet pysyvät samoina.
-**Mallivastaus:** Ennuste ulottuu yli kaksi kertaa mittausaikaa pidemmälle, joten mittaukset eivät osoita mallin pätevän siellä. Palamisnopeus voi muuttua: kynttilän alaosa voi olla paksumpi tai ohuempi, sydämen pituus ja liekin koko vaihtelevat, ja jos ikkuna avataan, veto nopeuttaa palamista. Ennuste on siksi karkea arvio, ehkä kymmenien minuuttien tarkkuudella, mutta ei minuutin tarkka.
+**Mallivastaus:** Ennustettu aika on yli kaksinkertainen mittausaikaan verrattuna, joten mittaukset eivät osoita mallin pätevän niin pitkälle. Palamisnopeus voi muuttua: kynttilän alaosa voi olla paksumpi tai ohuempi, sydämen pituus ja liekin koko vaihtelevat, ja jos ikkuna avataan, veto nopeuttaa palamista. Ennuste on siksi karkea arvio, ehkä kymmenien minuuttien tarkkuudella, mutta ei minuutin tarkka.
 
 ### Yleisiä virheitä
 - Kulmakerroin lasketaan kahdesta vierekkäisestä mittauspisteestä, jolloin yhden pisteen virhe vaikuttaa paljon.
@@ -211,7 +211,7 @@ Kohtaamispaikka on siis $s \approx (2{,}1 \pm 0{,}3)\,\text{km}$.
 Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$, eli yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan: suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$) ja samalla pienentää erotusnopeutta $v_\text{A} - v_\text{E}$, jolla Aaro kuroo etumatkaa umpeen (noin $7\,\%$). Kun molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, niiden suhteelliset epävarmuudet summautuvat: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan, joten sen suhteellinen epävarmuus on yhtä suuri, pyöristetyistä ääriarvoista laskettuna noin $14\,\%$.
 
 ### Yleisiä virheitä
-- Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan.
+- Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan kuin Elina.
 - Minuutit ja sekunnit sekoitetaan: $5{,}0\,\text{min}$ sijoitetaan lukuna $5{,}0$ nopeuden yksikön $\text{m/s}$ kanssa.
 - Aika ilmoitetaan Aaron lähdöstä kertomatta sitä.
 
@@ -229,7 +229,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 ### b)
 **Annettu:** opiskelijoiden $1$–$5$ tulokset $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$
 **Kysytty:** yhden heilahduksen kesto $T$ ja sen epävarmuus $\Delta T$
-**Periaate:** Toistojen keskiarvo on paras arvio. Tässä kurssissa tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona. Yksi heilahdus on kymmenesosa kymmenen heilahduksen ajasta, joten sekä keskiarvo että epävarmuus jaetaan kymmenellä.
+**Periaate:** Toistojen keskiarvo on paras arvio. Tällä kurssilla tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona. Yksi heilahdus on kymmenesosa kymmenen heilahduksen ajasta, joten sekä keskiarvo että epävarmuus jaetaan kymmenellä.
 **Kaava:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $\bar{t}_{10} = \dfrac{71{,}1\,\text{s}}{5} = 14{,}22\,\text{s}$ ja $\Delta t_{10} = \dfrac{14{,}5\,\text{s} - 13{,}9\,\text{s}}{2} = 0{,}3\,\text{s}$, joten $T = \dfrac{14{,}22\,\text{s}}{10} = 1{,}422\,\text{s}$ ja $\Delta T = \dfrac{0{,}3\,\text{s}}{10} = 0{,}03\,\text{s}$.
@@ -239,12 +239,12 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 ### c)
 **Kysytty:** miksi mitataan kymmenen heilahduksen kesto
 **Periaate:** Käsin otetun ajan suurin virhelähde on reaktioaika kellon käynnistyksessä ja pysäytyksessä.
-**Mallivastaus:** Reaktioajan vaihtelu, noin $0{,}1$–$0{,}2\,\text{s}$, on suunnilleen yhtä suuri mitattiinpa yksi tai kymmenen heilahdusta. Yhden heilahduksen $1{,}4\,\text{s}$:n ajasta se olisi $7$–$14\,\%$. Kun mitataan kymmenen heilahdusta ja jaetaan kymmenellä, sama virhe jakautuu kymmenelle heilahdukselle, ja virhe yhtä heilahdusta kohti on vain kymmenesosa. Suhteellinen epävarmuus pienenee siis kymmenesosaan.
+**Mallivastaus:** Reaktioajan vaihtelu, noin $0{,}1$–$0{,}2\,\text{s}$, on suunnilleen yhtä suuri, mitattiinpa yksi tai kymmenen heilahdusta. Yhden heilahduksen $1{,}4\,\text{s}$:n ajasta se olisi $7$–$14\,\%$. Kun mitataan kymmenen heilahdusta ja jaetaan kymmenellä, sama virhe jakautuu kymmenelle heilahdukselle, ja virhe yhtä heilahdusta kohti on vain kymmenesosa. Suhteellinen epävarmuus pienenee siis kymmenesosaan.
 
 ### d)
-**Kysytty:** virheen laji ja paljastuuko se toistamalla
+**Kysytty:** virheen laji ja se, paljastuuko virhe toistamalla
 **Periaate:** Satunnaisvirhe näkyy hajontana, systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
-**Mallivastaus:** Jos kello pysäytetään aina myöhässä, jokainen tulos on liian suuri: virhe on systemaattinen. Toistaminen ei paljasta sitä, koska tulokset eivät hajoa enempää, ja keskiarvo on yhtä lailla liian suuri. Virhe huomataan vertaamalla tulosta toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta tai valoportilla mitattuun aikaan, tai mittaamalla sama heiluri toisen opiskelijan kanssa.
+**Mallivastaus:** Jos kello pysäytetään aina myöhässä, jokainen tulos on liian suuri: virhe on systemaattinen. Toistaminen ei paljasta sitä, koska tulokset eivät hajoa enempää, ja keskiarvo on yhtä lailla liian suuri. Virhe huomataan vertaamalla tulosta toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta tai valoportilla mitattuun aikaan, tai siten, että myös toinen opiskelija mittaa saman heilurin ja tuloksia verrataan.
 
 ### Yleisiä virheitä
 - Karkea virhe otetaan mukaan keskiarvoon, jolloin keskiarvo ja epävarmuus kasvavat.
@@ -266,16 +266,16 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 ### b)
 **Kysytty:** todennäköisin metalli
 **Periaate:** Aine tunnistetaan vertaamalla mitattua tiheyttä taulukon arvoihin.
-**Mallivastaus:** Mitattu tiheys $7{,}7\,\text{g/cm}^3$ on lähimpänä teräksen tiheyttä $7{,}85\,\text{g/cm}^3$, joten ruuvit ovat todennäköisimmin terästä. Alumiini on selvästi poissuljettu, sillä sen tiheys $2{,}70\,\text{g/cm}^3$ on vain noin kolmasosa mitatusta. Messinki ja kupari ovat kauempana, mutta niiden erottaminen teräksestä riippuu mittauksen tarkkuudesta (c-kohta).
+**Mallivastaus:** Mitattu tiheys $7{,}7\,\text{g/cm}^3$ on lähimpänä teräksen tiheyttä $7{,}85\,\text{g/cm}^3$, joten ruuvit ovat todennäköisimmin terästä. Alumiini voidaan sulkea pois varmasti, sillä sen tiheys $2{,}70\,\text{g/cm}^3$ on vain noin kolmasosa mitatusta. Messinki ja kupari ovat kauempana, mutta niiden erottaminen teräksestä riippuu mittauksen tarkkuudesta (c-kohta).
 
 ### c)
-**Annettu:** lukemien epävarmuus $0{,}5\,\text{ml}$ kumpikin, $m = 96\,\text{g}$
+**Annettu:** kummankin lukeman epävarmuus $0{,}5\,\text{ml}$, $m = 96\,\text{g}$
 **Kysytty:** tiheyden vaihteluväli ja voiko messingin sulkea pois
 **Periaate:** Tilavuus on kahden lukeman erotus, joten pahimmassa tapauksessa molempien lukemien virheet kasvattavat tai pienentävät sitä samaan suuntaan. Tiheyden ääriarvot lasketaan tilavuuden ääriarvoilla.
 **Kaava:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0{,}5\,\text{ml} \end{aligned}$$
 **Muunnokset:** $\Delta V = 1{,}0\,\text{ml} = 1{,}0\,\text{cm}^3$, joten $V$ on $11{,}5$–$13{,}5\,\text{cm}^3$.
 **Sijoitus:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13{,}5\,\text{cm}^3} \approx 7{,}11\,\tfrac{\text{g}}{\text{cm}^3}$ ja $\rho_\text{max} = \dfrac{96\,\text{g}}{11{,}5\,\text{cm}^3} \approx 8{,}348\,\tfrac{\text{g}}{\text{cm}^3}$
-**Vastaus:** Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta vain niukasti. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
+**Vastaus:** Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\,\text{g/cm}^3$. Messingin tiheys $8{,}5\,\text{g/cm}^3$ on juuri välin ulkopuolella, joten messinki on epätodennäköinen, mutta ero välin ylärajaan on pieni. Varma erottelu teräksestä vaatisi tarkemman mittauksen.
 **Järkevyys:** Tilavuuden epävarmuus on $\tfrac{1{,}0}{12{,}5} = 8\,\%$, joten tiheydenkin epävarmuus on noin $8\,\%$ eli noin $0{,}6\,\text{g/cm}^3$, mikä sopii väliin.
 
 ### d)
@@ -381,9 +381,9 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 **Kysytty:** pallon nopeus kilometreinä tunnissa ja ennusteen luotettavuus
 **Periaate:** Oletetaan, että pallo putoaa edelleen mallin $v = gt$ mukaisesti eli että ilmanvastus pysyy merkityksettömänä.
 **Kaava:** $v = gt$
-**Muunnokset:** Tunnissa $3600\,\text{s}$, joten $1\,\tfrac{\text{m}}{\text{s}} = \tfrac{3600\,\text{m}}{1\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$.
+**Muunnokset:** Tunnissa on $3600\,\text{s}$, joten $1\,\tfrac{\text{m}}{\text{s}} = \tfrac{3600\,\text{m}}{1\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$.
 **Sijoitus:** $v = 9{,}7\,\tfrac{\text{m}}{\text{s}^2} \cdot 1{,}2\,\text{s} \approx 11{,}6\,\tfrac{\text{m}}{\text{s}}$ ja $11{,}6 \cdot 3{,}6\,\tfrac{\text{km}}{\text{h}} \approx 42\,\tfrac{\text{km}}{\text{h}}$
-**Vastaus:** Mallin mukaan $v \approx 42\,\text{km/h}$ (kaksi merkitsevää numeroa, kuten ajassa $1{,}2\,\text{s}$). Arvolla $9{,}81\,\text{m/s}^2$ saadaan sama tulos pyöristettynä. Ennuste on mittausalueen ulkopuolella: nopeus on noin kolminkertainen mitattuun suurimpaan verrattuna. Koska ilmanvastus kasvaa nopeuden kasvaessa, se hidastaa palloakin enemmän kuin mittauksissa, joten todellinen nopeus on todennäköisesti jonkin verran pienempi. Ennuste on hyvä suuruusluokka-arvio.
+**Vastaus:** Mallin mukaan $v \approx 42\,\text{km/h}$ (kaksi merkitsevää numeroa, kuten ajassa $1{,}2\,\text{s}$). Arvolla $9{,}81\,\text{m/s}^2$ saadaan sama tulos pyöristettynä. Ennuste on mittausalueen ulkopuolella: nopeus on noin kolminkertainen suurimpaan mitattuun nopeuteen verrattuna. Koska ilmanvastus kasvaa nopeuden kasvaessa, se hidastaa palloakin enemmän kuin mittauksissa, joten todellinen nopeus on todennäköisesti jonkin verran pienempi. Ennuste on hyvä suuruusluokka-arvio.
 **Järkevyys:** Nopeus kasvaa joka sekunti noin $35\,\text{km/h}$, joten $1{,}2\,\text{s}$:ssa noin $40\,\text{km/h}$ on uskottava.
 
 ### Yleisiä virheitä
@@ -480,10 +480,10 @@ Tässä $\Delta d$ on mitatun paksuuden epävarmuus.
 **Kaava:** $$\begin{aligned} V &= A \cdot d_1 \\ \rho &= \dfrac{m}{V} = \dfrac{m}{A \cdot d_1} \end{aligned}$$
 **Muunnokset:** $80\,\text{g} = 0{,}080\,\text{kg}$ ja $102\,\mu\text{m} = 102 \cdot 10^{-6}\,\text{m} = 1{,}02 \cdot 10^{-4}\,\text{m}$
 **Sijoitus:** $V = 1\,\text{m}^2 \cdot 1{,}02 \cdot 10^{-4}\,\text{m} = 1{,}02 \cdot 10^{-4}\,\text{m}^3$ ja $\rho = \dfrac{0{,}080\,\text{kg}}{1{,}02 \cdot 10^{-4}\,\text{m}^3} \approx 784\,\tfrac{\text{kg}}{\text{m}^3}$
-**Vastaus:** $\rho \approx 780\,\text{kg/m}^3$. Pakkauksen neliömassa $80\,\text{g/m}^2$ oletetaan tarkaksi (valmistajan toleranssia ei huomioida), joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus tekee tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin. Paperin tiheys on noin $80\,\%$ veden tiheydestä $1000\,\text{kg/m}^3$.
+**Vastaus:** $\rho \approx 780\,\text{kg/m}^3$. Pakkauksen neliömassa $80\,\text{g/m}^2$ oletetaan tarkaksi (valmistajan toleranssia ei huomioida), joten tarkkuutta rajoittaa arkin paksuus: sen noin $2\,\%$:n epävarmuus aiheuttaa tiheyteen noin $20\,\text{kg/m}^3$:n epävarmuuden, ja tulos pyöristetään kymmeniin. Paperin tiheys on noin $80\,\%$ veden tiheydestä $1000\,\text{kg/m}^3$.
 **Järkevyys:** Paperin kuidut ovat itse vettä tiheämpiä, mutta niiden välissä on ilmaa, joten paperin tiheys on pienempi kuin veden. Tulos on puun tiheyden luokkaa, mikä sopii, koska paperi tehdään puukuiduista.
 
 ### Yleisiä virheitä
 - Yksittäisen arkin paksuus yritetään mitata viivoittimella suoraan.
-- Mikrometrin ja millimetrin suhde muunnetaan väärin, esimerkiksi $0{,}102\,\text{mm} = 10{,}2\,\mu\text{m}$.
+- Millimetrit muunnetaan mikrometreiksi väärin, esimerkiksi $0{,}102\,\text{mm} = 10{,}2\,\mu\text{m}$.
 - Neliömassaa käytetään kuin tiheyttä, tai tilavuus lasketaan ilman paksuutta.

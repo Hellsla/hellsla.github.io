@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 952bc6220fea6e0c
+CONTENT-HASH: 87fd41da89b25d3f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "hilalle eli ohuelle metalliverkolle" opens the term at first use.
+Batch delta review of the FY6 language pass: the changed task texts and solutions in context; comparisons point the right way. The rest stands on the previous PASS.

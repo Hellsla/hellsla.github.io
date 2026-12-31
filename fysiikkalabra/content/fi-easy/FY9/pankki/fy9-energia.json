@@ -522,7 +522,7 @@
         "**Kuvaajan lukeminen:** tuulivoiman pylväs näyttää $20{,}2\\,\\text{TWh}$.",
         "**Periaate:** Osuus on osa jaettuna kokonaisuudella: $\\dfrac{E_\\text{tuuli}}{E_\\text{yht.}}$.",
         "**Sijoitus:** $\\dfrac{20{,}2\\,\\text{TWh}}{79{,}9\\,\\text{TWh}} = 0{,}253 = 25{,}3\\,\\%$.",
-        "**Järkevyys:** Tulos on noin neljäsosa kokonaisuudesta. Tuulivoiman pylväs on vähän ydinvoiman pylvästä lyhyempi."
+        "**Järkevyys:** Tulos on noin neljäsosa kokonaisuudesta. Tuulivoiman pylväs on noin kaksi kolmasosaa ydinvoiman pylväästä."
       ]
     },
     {
@@ -612,7 +612,7 @@
       ],
       "figure": "fy2-2/tikapuut-kohteet",
       "nimi": "Energia kymmenpotenssiasteikolta",
-      "kysymys": "Kuvan asteikolla jokainen pieni väli on kymmenkertainen edelliseen verrattuna. Teeveden kiehautus on kaksi pientä väliä merkinnän $1\\,\\text{kJ}$ oikealla puolella. Kuinka paljon energiaa kiehautukseen tarvitaan?",
+      "kysymys": "Kuvan asteikolla jokainen pieni väli tarkoittaa energian kasvamista kymmenkertaiseksi. Teeveden kiehautus on kaksi pientä väliä merkinnän $1\\,\\text{kJ}$ oikealla puolella. Kuinka paljon energiaa kiehautukseen tarvitaan?",
       "answer": 100,
       "unit": "kJ",
       "tolerance": 0.02,

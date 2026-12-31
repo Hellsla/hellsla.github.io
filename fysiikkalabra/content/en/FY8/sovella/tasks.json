@@ -68,7 +68,7 @@
             {
               "key": "assumptions",
               "points": 1,
-              "detail": "Assumption: all the energy is used for this excitation. In reality part of it goes to ionisation, to exciting nitrogen molecules and to other levels, so there are fewer excitations."
+              "detail": "Assumption: all the energy is used for this excitation. In reality part of it goes to ionisation, to exciting nitrogen molecules and other levels of the oxygen atom, so there are fewer excitations."
             }
           ]
         },
@@ -473,7 +473,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The radiation does not stop; its dose rate decreases to the order of magnitude of the background, and farther out it is soon lost in the random variation of the background. The reasoning is wrong, but distance is a good means of protection."
+              "detail": "The radiation does not stop; its dose rate decreases to the order of magnitude of the background, and farther out it can no longer be distinguished from the random variation of the background with this counting time. The reasoning is wrong, but distance is a good means of protection."
             }
           ]
         }

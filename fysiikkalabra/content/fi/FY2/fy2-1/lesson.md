@@ -2,7 +2,7 @@
 
 > **Miksi** pomppiva pallo pysähtyy lopulta lattialle?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: liikuntasalin puulattialla pomppiva pallo vasemmalta oikealle. Katkoviivoin piirretyt kaaret madaltuvat pomppu pomppulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: liikuntasalin puulattialla pomppiva pallo vasemmalta oikealle. Katkoviivoin piirretyt kaaret madaltuvat pomppu pompulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy2/fy2-1-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -149,7 +149,7 @@ Kysytään lämpöenergiaa $E_\text{lämpö}$, joksi kitka muuttaa mekaanista en
 
 <!-- vaihe -->
 
-**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla se on jakautunut liike-energiaan ja lämpöenergiaan, johon kitka on muuttanut osan siitä.
+**Periaate.** Systeemi on eristetty, joten energia säilyy: $E_\text{alussa} = E_\text{lopussa}$. Alussa kaikki energia on potentiaalienergiaa. Pohjalla osa siitä on liike-energiaa, ja kitka on muuttanut loput lämpöenergiaksi.
 
 <!-- vaihe -->
 
@@ -164,7 +164,7 @@ E_\text{lämpö} &= E_\text{p} - E_\text{k}
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten se sijoitetaan yksikön paikalle: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
+**Yksikkömuunnokset.** Liike-energia on annettu kilojouleina ja potentiaalienergia jouleina. Etuliite kilo tarkoittaa tuhatta, joten kilon paikalle sijoitetaan luku tuhat: $E_\text{k} = 0{,}72\,\text{kJ} = 0{,}72 \cdot 1000\,\text{J} = 720\,\text{J}$.
 
 <!-- vaihe -->
 

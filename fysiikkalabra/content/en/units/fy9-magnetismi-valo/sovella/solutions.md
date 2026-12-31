@@ -1120,7 +1120,7 @@ P_\text{max} &= \dfrac{(17.0\,\text{V})^2}{12\,\Omega} \\
 \end{aligned}
 $$
 **Answer:** The average power is $12\,\text{W}$ and the largest instantaneous power $24\,\text{W}$, two significant figures like the resistance.
-**Reasonableness:** The largest power is twice the average power: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. The power is the square of the voltage, and $\sin^2$ varies between zero and one, so its mean is $\tfrac12$.
+**Reasonableness:** The largest power is twice the average power: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. The power is proportional to the square of the voltage, and $\sin^2$ varies between zero and one, so its mean is $\tfrac12$.
 
 ### c)
 **Find:** why the effective value is not calculated as a mean, and what it means

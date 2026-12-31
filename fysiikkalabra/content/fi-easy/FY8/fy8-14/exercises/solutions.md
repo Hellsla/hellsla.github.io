@@ -330,9 +330,9 @@ b) $A_\text{hajoaminen} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{12{,}
 ## fy8-14-L2-07
 **Annettu:** läpi päästettävä osuus ${I : I_0} = 1{,}0\,\% = 0{,}010$, lyijyn puoliintumispaksuus $511\,\text{keV}$:n fotoneille $d_{1/2} = 3{,}9\,\text{mm}$ ja $140\,\text{keV}$:n fotoneille $0{,}26\,\text{mm}$
 
-**Kysytty:** oppilaan virhe ja lyijysuojan oikea paksuus $d$ millimetreinä
+**Kysytty:** opiskelijan virhe ja lyijysuojan oikea paksuus $d$ millimetreinä
 
-**Periaate:** Puoliintumispaksuus riippuu fotonien energiasta. Suojan on pysäytettävä $511\,\text{keV}$:n fotonit. Laskussa pitää siis käyttää niiden puoliintumispaksuutta $3{,}9\,\text{mm}$. Oppilas käytti $140\,\text{keV}$:n fotonien arvoa $0{,}26\,\text{mm}$, joten suoja olisi liian ohut. Oppilaan luku $n = 6{,}64$ on muuten oikein.
+**Periaate:** Puoliintumispaksuus riippuu fotonien energiasta. Suojan on pysäytettävä $511\,\text{keV}$:n fotonit. Laskussa pitää siis käyttää niiden puoliintumispaksuutta $3{,}9\,\text{mm}$. Opiskelija käytti $140\,\text{keV}$:n fotonien arvoa $0{,}26\,\text{mm}$, joten suoja olisi liian ohut. Opiskelijan luku $n = 6{,}64$ on muuten oikein.
 
 **Kaava:** $\left(\tfrac{1}{2}\right)^{n} = \dfrac{I}{I_0}$, josta $n = \dfrac{\ln (I_0 : I)}{\ln 2}$ ja $d = n \, d_{1/2}$
 
@@ -340,9 +340,9 @@ b) $A_\text{hajoaminen} = 500\,\text{MBq} \cdot \left(\tfrac{1}{2}\right)^{12{,}
 
 **Sijoitus:** $n = \dfrac{\ln 100}{\ln 2} = \dfrac{4{,}6052}{0{,}69315} = 6{,}644$ ja $d = 6{,}644 \cdot 3{,}9\,\text{mm} = 25{,}91\,\text{mm}$
 
-**Vastaus:** oikea paksuus on $26\,\text{mm}$. Vastauksessa on kaksi merkitsevää numeroa, kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Oppilaan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu energian $140\,\text{keV}$ arvoon.
+**Vastaus:** oikea paksuus on $26\,\text{mm}$. Vastauksessa on kaksi merkitsevää numeroa, kuten puoliintumispaksuudessa $3{,}9\,\text{mm}$. Opiskelijan tulos $1{,}7\,\text{mm}$ on väärä, koska se perustuu energian $140\,\text{keV}$ arvoon.
 
-**Järkevyys:** Seitsemän puoliintumispaksuutta päästäisi läpi $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0{,}78\,\%$ ja kuusi $\tfrac{1}{64} \approx 1{,}6\,\%$. Paksuuden on siis oltava lukujen $6 \cdot 3{,}9\,\text{mm} = 23{,}4\,\text{mm}$ ja $7 \cdot 3{,}9\,\text{mm} = 27{,}3\,\text{mm}$ välissä. Oppilaan $1{,}7\,\text{mm}$ on $511\,\text{keV}$:n fotoneille vain $1{,}7 : 3{,}9 \approx 0{,}44$ puoliintumispaksuutta. Läpi pääsisi silloin noin $74\,\%$ eikä $1{,}0\,\%$.
+**Järkevyys:** Seitsemän puoliintumispaksuutta päästäisi läpi $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0{,}78\,\%$ ja kuusi $\tfrac{1}{64} \approx 1{,}6\,\%$. Paksuuden on siis oltava lukujen $6 \cdot 3{,}9\,\text{mm} = 23{,}4\,\text{mm}$ ja $7 \cdot 3{,}9\,\text{mm} = 27{,}3\,\text{mm}$ välissä. Opiskelijan $1{,}7\,\text{mm}$ on $511\,\text{keV}$:n fotoneille vain $1{,}7 : 3{,}9 \approx 0{,}44$ puoliintumispaksuutta. Läpi pääsisi silloin noin $74\,\%$ eikä $1{,}0\,\%$.
 
 ## fy8-14-L3-04
 **Annettu:** taulukosta massa $m = 75\,\text{kg}$, vaadittu aktiivisuus kuvauksen alussa $a = 2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$, odotusaika $t = 60\,\text{min}$, fluori-$18$:n puoliintumisaika $T_{1/2} = 110\,\text{min}$, annoskerroin $k = 0{,}019\,\tfrac{\text{mSv}}{\text{MBq}}$, TT-osan annos $H_\text{TT} = 6{,}0\,\text{mSv}$. Luonnon säteilyn vuosiannos on $5{,}1\,\text{mSv}$.

@@ -42,7 +42,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista, mitä kaava tekee näillä kahdella luvulla."}
+        {"value": 10, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista kaavasta, kumpi luku jaetaan kummalla."}
       ]
     },
     {
@@ -113,7 +113,7 @@
         },
         {
           "text": "Aallonpituus kaksinkertaistuu, koska tiheämpi heilutus venyttää aallon pidemmäksi",
-          "feedback": "Tiheämmällä heilutuksella samassa ajassa lähtee kaksi kertaa niin monta harjaa, mutta ne etenevät yhtä pitkän matkan. Harjat mahtuvat siis lähemmäs toisiaan ja aallonpituus lyhenee."
+          "feedback": "Tiheämmällä heilutuksella samassa ajassa lähtee kaksi kertaa niin monta harjaa, mutta ne etenevät yhtä pitkän matkan. Harjat ovat siis lähempänä toisiaan, ja aallonpituus lyhenee."
         }
       ]
     },
@@ -125,7 +125,7 @@
       "unit": "km",
       "tolerance": 0.02
     },
-    {"id": "fy5-10-L1-09", "level": 1, "kind": ["concept", "reasoning"], "text": "Pihalla on pitkä kireä köysi, jonka keskikohtaan on solmittu kevyt punainen nauha. Köyden päätä heilutetaan tasaisesti ylös ja alas, ja köydessä etenee jaksollinen aalto. Tilanteen arvot ovat esimerkkiarvoja.\n\nNauha tekee $12$ täyttä värähdystä $8{,}0\\,\\text{s}$:ssa.\n\nKöyden valokuvassa peräkkäisten harjojen väli on $1{,}2\\,\\text{m}$.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.", "answer": "1 tosi, 2 tosi, 3 epätosi, 4 epätosi, 5 epätosi", "unit": "", "tolerance": 0.02, "statements": [{"text": "Aallon taajuus on $1{,}5\\,\\text{Hz}$.", "true": true, "feedback": "Tosi: taajuus on värähdysten määrä sekunnissa, $f = 12 : 8{,}0\\,\\text{s}$, eli $f = 1{,}5\\,\\text{Hz}$. Jaksonaika on $T = \\tfrac{1}{f} \\approx 0{,}67\\,\\text{s}$."}, {"text": "Aalto etenee köydessä nopeudella $1{,}8\\,\\text{m/s}$.", "true": true, "feedback": "Tosi: perusyhtälön mukaan $v = f\\lambda = 1{,}5\\,\\text{Hz} \\cdot 1{,}2\\,\\text{m}$, eli $v = 1{,}8\\,\\text{m/s}$. Harjojen väli valokuvassa on aallonpituus."}, {"text": "Nauha ja köyden kohta sen alla siirtyvät aallon mukana kohti köyden toista päätä.", "true": false, "feedback": "Epätosi: aalto kuljettaa energiaa mutta ei ainetta. Nauha ja köyden kohta värähtelevät ylös ja alas tasapainoasemansa ympärillä, mutta eivät kulje eteenpäin."}, {"text": "Samalla jännityksellä kaksi kertaa tiheämpi heilutus kasvattaa nopeuden $3{,}6\\,\\text{m/s}$:iin.", "true": false, "feedback": "Epätosi: aallon nopeus riippuu köyden ominaisuuksista, sen jännityksestä ja massasta pituusyksikköä kohti, ei taajuudesta. Nopeus pysyy $1{,}8\\,\\text{m/s}$:na, ja aallonpituus lyhenee $0{,}60\\,\\text{m}$:iin."}, {"text": "Nauhan $(t, y)$-kuvaajassa peräkkäisten huippujen väli on $1{,}2\\,\\text{m}$.", "true": false, "feedback": "Epätosi: $(t, y)$-kuvaajan vaaka-akselilla on aika, joten huippujen väli on jaksonaika $T \\approx 0{,}67\\,\\text{s}$. Aallonpituus $1{,}2\\,\\text{m}$ luetaan valokuvasta eli $(x, y)$-kuvaajasta."}]},
+    {"id": "fy5-10-L1-09", "level": 1, "kind": ["concept", "reasoning"], "text": "Pihalla on pitkä kireä köysi, jonka keskikohtaan on solmittu kevyt punainen nauha. Köyden päätä heilutetaan tasaisesti ylös ja alas, ja köydessä etenee jaksollinen aalto. Tilanteen arvot ovat esimerkkiarvoja.\n\nNauha tekee $12$ täyttä värähdystä $8{,}0\\,\\text{s}$:ssa.\n\nKöyden valokuvassa peräkkäisten harjojen väli on $1{,}2\\,\\text{m}$.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.", "answer": "1 tosi, 2 tosi, 3 epätosi, 4 epätosi, 5 epätosi", "unit": "", "tolerance": 0.02, "statements": [{"text": "Aallon taajuus on $1{,}5\\,\\text{Hz}$.", "true": true, "feedback": "Tosi: taajuus on värähdysten määrä sekunnissa, $f = 12 : 8{,}0\\,\\text{s}$, eli $f = 1{,}5\\,\\text{Hz}$. Jaksonaika on $T = \\tfrac{1}{f} \\approx 0{,}67\\,\\text{s}$."}, {"text": "Aalto etenee köydessä nopeudella $1{,}8\\,\\text{m/s}$.", "true": true, "feedback": "Tosi: perusyhtälön mukaan $v = f\\lambda = 1{,}5\\,\\text{Hz} \\cdot 1{,}2\\,\\text{m}$, eli $v = 1{,}8\\,\\text{m/s}$. Harjojen väli valokuvassa on aallonpituus."}, {"text": "Nauha ja köyden kohta sen alla siirtyvät aallon mukana kohti köyden toista päätä.", "true": false, "feedback": "Epätosi: aalto kuljettaa energiaa mutta ei ainetta. Nauha ja köyden kohta värähtelevät ylös ja alas tasapainoasemansa ympärillä, mutta eivät kulje eteenpäin."}, {"text": "Samalla jännityksellä kaksinkertainen heilutustaajuus kasvattaa nopeuden $3{,}6\\,\\text{m/s}$:iin.", "true": false, "feedback": "Epätosi: aallon nopeus riippuu köyden ominaisuuksista, sen jännityksestä ja massasta pituusyksikköä kohti, ei taajuudesta. Nopeus pysyy $1{,}8\\,\\text{m/s}$:na, ja aallonpituus lyhenee $0{,}60\\,\\text{m}$:iin."}, {"text": "Nauhan $(t, y)$-kuvaajassa peräkkäisten huippujen väli on $1{,}2\\,\\text{m}$.", "true": false, "feedback": "Epätosi: $(t, y)$-kuvaajan vaaka-akselilla on aika, joten huippujen väli on jaksonaika $T \\approx 0{,}67\\,\\text{s}$. Aallonpituus $1{,}2\\,\\text{m}$ luetaan valokuvasta eli $(x, y)$-kuvaajasta."}]},
     {
       "id": "fy5-10-L1-10",
       "level": 1,
@@ -138,7 +138,7 @@
       "unit": "m",
       "tolerance": 0.04,
       "hints": [
-        "Äänen nopeus löytyy MAFY-taulukon taulukosta *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*."
+        "Äänen nopeus löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*."
       ]
     }
   ],
@@ -147,13 +147,13 @@
       "id": "fy5-10-L2-01",
       "level": 2,
       "core": true,
-      "text": "Kuvaajassa on kireän narun yhden kohdan poikkeama ajan funktiona, kun narun päätä heilutetaan tasaisesti. Narun valokuvasta on mitattu, että peräkkäisten harjojen väli on $1{,}0\\,\\text{m}$. Lue tarvittava arvo kuvaajasta. Kuinka suuri on aallon nopeus?",
+      "text": "Kuvaaja esittää kireän narun yhden kohdan poikkeamaa ajan funktiona, kun narun päätä heilutetaan tasaisesti. Narun valokuvasta on mitattu, että peräkkäisten harjojen väli on $1{,}0\\,\\text{m}$. Lue tarvittava arvo kuvaajasta. Kuinka suuri on aallon nopeus?",
       "figure": "fy5-10/yt-kuvaaja",
       "answer": 2.5,
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.4, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista, mitä kaava tekee näillä kahdella luvulla."},
+        {"value": 0.4, "feedback": "Aalto etenee yhden aallonpituuden yhdessä jaksonajassa. Tarkista kaavasta, kumpi luku jaetaan kummalla."},
         {"value": 5, "feedback": "Yksi jakso on koko värähdys. Tarkista kuvaajasta, onko käyrä ehtinyt palata samaan vaiheeseen."}
       ]
     },
@@ -177,7 +177,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.75, "feedback": "Kun aine vaihtuu, jokin suureista pysyy samana ja jokin muuttuu. Kumpi?"},
+        {"value": 0.75, "feedback": "Mikä aallon suureista pysyy samana, kun aine vaihtuu, ja mitkä muuttuvat?"},
         {"value": 0.1738, "feedback": "Nopeus kasvaa vedessä. Kasvaako vai pieneneekö aallonpituus, kun taajuus pysyy samana?"}
       ]
     },
@@ -192,7 +192,7 @@
     {
       "id": "fy5-10-L2-05",
       "level": 2,
-      "text": "Kierrejousessa kulkevaa pitkittäistä pulssia kuvattiin videolla, ja pulssin etureunan paikka luettiin kuvista. Esimerkkiaineisto on taulukossa. Paikka mitataan mittanauhan nollakohdasta, ja pulssi oli kuvauksen alussa jo hieman nollakohdan ohi.\n\nPiirrä $(t, x)$-kuvaaja ja sovita pisteisiin suora. Kuinka suuri on pulssin nopeus?\n\nAnna vastaus suoran kulmakertoimena.",
+      "text": "Kierrejousessa kulkevaa pitkittäistä pulssia kuvattiin videolla, ja pulssin etureunan paikka luettiin kuvista. Esimerkkiaineisto on taulukossa. Paikka mitataan mittanauhan nollakohdasta, ja pulssi oli kuvauksen alussa jo hieman nollakohdan ohi.\n\nPiirrä $(t, x)$-kuvaaja ja sovita pisteisiin suora. Kuinka suuri on pulssin nopeus?\n\nMääritä nopeus suoran kulmakertoimesta.",
       "kind": [
         "data",
         "graph"
@@ -252,7 +252,7 @@
     {
       "id": "fy5-10-L2-07",
       "level": 2,
-      "text": "Äänen nopeutta mitataan kahdella mikrofonilla, jotka ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen, ja mittari näyttää ajan, jonka napsahdus tarvitsee kulkeakseen mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli ja $t$ äänen kulkuaika niiden välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin $(t, d)$-koordinaatistossa. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
+      "text": "Äänen nopeutta mitataan kahdella mikrofonilla, jotka ovat samalla suoralla kaiuttimen kanssa. Kaiutin antaa lyhyen napsahduksen, ja mittari näyttää ajan, jossa napsahdus kulkee mikrofonien välin.\n\nEsimerkkiaineisto on taulukossa. Etäisyys $d$ on mikrofonien väli ja $t$ äänen kulkuaika niiden välillä.\n\nMääritä äänen nopeus laskemalla pisteiden $d = 0{,}50\\,\\text{m}$ ja $d = 2{,}00\\,\\text{m}$ kautta kulkevan suoran kulmakerroin $(t, d)$-koordinaatistossa. Perustele, miksi kulmakerroin on parempi kuin yhden rivin osamäärä.",
       "kind": [
         "data",
         "experiment"
@@ -292,7 +292,7 @@
       "kind": [
         "graph"
       ],
-      "text": "Kuvassa on kireän narun valokuva yhdellä hetkellä. Aalto etenee narussa nopeudella $3{,}0\\,\\text{m/s}$. Lue tarvittava arvo kuvasta. Kuinka suuri on narun jokaisen kohdan värähtelyn jaksonaika?",
+      "text": "Kuvassa on kireän narun valokuva yhdellä hetkellä. Aalto etenee narussa nopeudella $3{,}0\\,\\text{m/s}$. Lue tarvittava arvo kuvasta. Millä jaksonajalla jokainen narun kohta värähtelee?",
       "figure": "fy5-10/valokuva",
       "answer": 0.5,
       "unit": "s",
@@ -308,7 +308,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Ihminen kuulee ääntä, jonka taajuus on noin $20\\,\\text{Hz}$…$20\\,\\text{kHz}$. Äänen nopeus ilmassa $20\\,{}^\\circ\\text{C}$:ssa on $343{,}4\\,\\text{m/s}$.\n\nArvioi ensin päässä, minkä suuruusluokan aallonpituus on matalimmalla kuultavalla äänellä, jonka taajuus on $20\\,\\text{Hz}$.",
+      "text": "Ihminen kuulee ääntä, jonka taajuus on noin $20\\,\\text{Hz}$…$20\\,\\text{kHz}$. Äänen nopeus ilmassa $20\\,{}^\\circ\\text{C}$:ssa on $343{,}4\\,\\text{m/s}$.\n\nArvioi ensin päässä, mitä suuruusluokkaa aallonpituus on matalimmalla kuultavalla äänellä, jonka taajuus on $20\\,\\text{Hz}$.",
       "answer": "$10^{1}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,
@@ -328,14 +328,14 @@
         },
         {
           "text": "$10^{4}\\,\\text{m}$",
-          "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $\\lambda \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: kerrotulla tulolla ei ole aallonpituuden yksikköä."
+          "feedback": "Tulos syntyy, kun nopeus kerrotaan taajuudella: $\\lambda \\approx 6{,}9 \\cdot 10^{3}\\,\\text{m}$. Aallonpituus ei voi olla tuhansia metrejä huoneessa kuultavalla äänellä: nopeuden ja taajuuden tulon yksikkö ei ole metri."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Aallonpituus on nopeus jaettuna taajuudella, joten pieni taajuus antaa pitkän aallonpituuden.",
-          "feedback": "Oikein: $\\lambda = v/f$, joten kun taajuus on pieni, aallonpituus on suuri, ja matala ääni on pitkä aalto.",
+          "feedback": "Oikein: $\\lambda = v/f$, joten kun taajuus on pieni, aallonpituus on suuri. Siksi matalan äänen aallonpituus on suurempi kuin korkean.",
           "correct": true
         },
         {
@@ -391,7 +391,7 @@
     {
       "id": "fy5-10-L3-04",
       "level": 3,
-      "text": "$12{,}0\\,\\text{m}$ pitkää narua kiristetään eri voimilla $F$, ja narun päähän tehty pulssi kulkee koko narun pituuden ajassa $t$. Mittaustulokset ovat taulukossa.\n\nLaske pulssin nopeus jokaiselle jännitykselle. Tutki, riippuuko nopeus jännityksestä suoraan verrannollisesti vai jollakin muulla tavalla.\n\nNarua heilutetaan taajuudella $5{,}0\\,\\text{Hz}$, kun jännitys on $30\\,\\text{N}$. Mikä on syntyvän aallon aallonpituus? Perustele, miksi aallonpituus muuttuisi, jos naru vaihdettaisiin paksumpaan mutta taajuus pidettäisiin samana.\n\nAnna vastaus aallonpituutena.",
+      "text": "$12{,}0\\,\\text{m}$ pitkää narua kiristetään eri voimilla $F$, ja narun päähän tehty pulssi kulkee koko narun pituuden ajassa $t$. Mittaustulokset ovat taulukossa.\n\nLaske pulssin nopeus jokaisella jännityksellä. Tutki, onko nopeus suoraan verrannollinen jännitykseen vai riippuuko se siitä jollakin muulla tavalla.\n\nNarua heilutetaan taajuudella $5{,}0\\,\\text{Hz}$, kun jännitys on $30\\,\\text{N}$. Mikä on syntyvän aallon aallonpituus? Perustele, miksi aallonpituus muuttuisi, jos naru vaihdettaisiin paksumpaan mutta taajuus pidettäisiin samana.\n\nKirjoita vastauslaatikkoon aallonpituus metreinä.",
       "kind": [
         "data",
         "model"
@@ -428,7 +428,7 @@
     {
       "id": "fy5-10-L3-05",
       "level": 3,
-      "text": "Pitkä köysi koostuu kahdesta eri paksuisesta osasta, jotka on liitetty toisiinsa. Köyden päätä heilutetaan tasaisesti taajuudella $5{,}0\\,\\text{Hz}$, ja aallonpituus mitataan kummassakin osassa. Tulokset ovat taulukossa.\n\nHeilutuksen alussa köyteen tehdään yksi pulssi, joka kulkee ensin ohuen osan ja sitten paksun osan. Pulssin heijastumista liitoskohdassa ei huomioida, ja pulssi etenee kummassakin osassa tasaisella nopeudella.\n\nKuinka kauan pulssilta kuluu köyden koko matkaan? Perustele, miksi taajuus on sama kummassakin osassa mutta aallonpituus ei.",
+      "text": "Pitkä köysi koostuu kahdesta eripaksuisesta osasta, jotka on liitetty toisiinsa. Köyden päätä heilutetaan tasaisesti taajuudella $5{,}0\\,\\text{Hz}$, ja aallonpituus mitataan kummassakin osassa. Tulokset ovat taulukossa.\n\nHeilutuksen alussa köyteen tehdään yksi pulssi, joka kulkee ensin ohuen osan ja sitten paksun osan. Pulssin heijastumista liitoskohdassa ei huomioida, ja pulssi etenee kummassakin osassa tasaisella nopeudella.\n\nKuinka kauan pulssilta kuluu koko köyden kulkemiseen? Perustele, miksi taajuus on sama kummassakin osassa mutta aallonpituus ei.",
       "kind": [
         "data",
         "model"

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9bf6d598af762158
+CONTENT-HASH: e788727d04f3c279
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] theory-1280-2: the subheading "When the parachute opens" is left beside the rising/falling figure, with a clear gap before its paragraph below — keep the heading with its paragraph (shared figure-flow layout).
-- [Minor] lesson.md Summary: "chapter Buoyancy" — write "chapter *Buoyancy*".
+- [Minor] inquiry.json, "Mallin oletukset": with the added sentences the box is one long block; a paragraph break before the sentences on opening the parachute head first would help, if the box allows one.
 
 ## Checked
-- Round 2: sim-t25, -t50 and -t100 at 390 and 1280 px: the free-body diagram labels $F_\text{d}$, matching the readout; labels clear. Both arrow calls in sim.js take `F_vastus` (en $F_\text{d}$, fi and fi-easy $F_\text{v}$).
-- From round 1, the text and figures unchanged since: contact-1, -2, -5; example-390-1; theory-1280-2; figs 2–9, 11–14, 36–39 on the contact sheets; own render of the 20 solution voimakuvio diagrams (all $F_\text{d}$).
+- delta review, B 1200: the two added sentences read against lesson.md (noin viisinkertainen / yhdeksänkertainen) and the other two languages: same facts and same safety meaning, clear and natural.
+- Opened from the rebuilt page, box open, at 390 and 1280 px (scratchpad/kv/r4m390.png, r4-en-1280.png): renders fully, no overflow or raw LaTeX.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English) 5 · accessibility 4

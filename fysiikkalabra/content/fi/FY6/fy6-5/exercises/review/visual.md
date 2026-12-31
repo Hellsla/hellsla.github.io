@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c1461617d1e5b57
+CONTENT-HASH: 3b8b02d85992b362
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-01, L1-04, L2-07, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+Batch delta review of the FY6 language pass: the potential divider feedback and solutions. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

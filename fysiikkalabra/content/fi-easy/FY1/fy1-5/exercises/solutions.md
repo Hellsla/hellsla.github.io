@@ -27,7 +27,7 @@
 **Muunnokset:** Ei tarvita. Matka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{20\,\text{m} - 0\,\text{m}}{8\,\text{s} - 0\,\text{s}} = 2{,}5\,\dfrac{\text{m}}{\text{s}}$ ja $t = \dfrac{150\,\text{m}}{2{,}5\,\frac{\text{m}}{\text{s}}} = 60\,\text{s}$
 **Vastaus:** $60\,\text{s}$ eli yksi minuutti. Nopeus on luettu kahdella merkitsevällä numerolla. Siksi vastaus on annettu samalla tarkkuudella.
-**Järkevyys:** Nopeus $2{,}5\,\text{m/s}$ on noin $9\,\text{km/h}$. Se on hidas hölkkä. Kävelijälle se on hyvin reipas vauhti. Kuvaajassa $10\,\text{s}$ vie $25\,\text{m}$. Matka $150\,\text{m}$ on kuusi kertaa pidempi, joten se vie kuusi kertaa pidemmän ajan, $60\,\text{s}$.
+**Järkevyys:** Nopeus $2{,}5\,\text{m/s}$ on noin $9\,\text{km/h}$. Se on hidas hölkkä. Kävelijälle se on hyvin reipas vauhti. Kuvaajassa $10\,\text{s}$ vie $25\,\text{m}$. Matka $150\,\text{m}$ on kuusi kertaa niin pitkä, joten myös aika on kuusi kertaa niin pitkä, $60\,\text{s}$.
 
 ## fy1-5-L1-04
 **Annettu:** $s_1 = 18\,\text{m}$ ajassa $t_1 = 4{,}0\,\text{s}$; kysytty aika $t_2 = 10\,\text{s}$; liike alkaa lähtöpisteestä, joten $s_0 = 0$
@@ -220,7 +220,7 @@ Kuvaajassa A suora nousee. Silloin paikka kasvaisi ja kävelijä menisi poispäi
 **Muunnokset:** $1\,\text{km} = 1000\,\text{m}$. Matka $s$ muutetaan metreistä kilometreiksi jakamalla luvulla $1000$.
 **Sijoitus:** $s = 1482{,}3\,\tfrac{\text{m}}{\text{s}} \cdot 2{,}0\,\text{s} = 2964{,}6\,\text{m} = 2{,}9646\,\text{km}$
 **Vastaus:** $3{,}0\,\text{km}$ (tarkemmin $2{,}96\,\text{km}$). Aika $2{,}0\,\text{s}$ on annettu kahdella merkitsevällä numerolla, joten vastauskin on. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa. Ilmassa se kulkee noin $343\,\text{m/s}$, joten vedessä ääni on yli neljä kertaa nopeampi. Kahdessa sekunnissa matka on noin $3\,\text{km}$.
+**Järkevyys:** Ääni kulkee vedessä noin $1{,}5\,\text{km}$ sekunnissa. Ilmassa se kulkee noin $343\,\text{m/s}$, joten vedessä ääni on yli neljä kertaa niin nopea. Kahdessa sekunnissa matka on noin $3\,\text{km}$.
 
 ## fy1-5-L2-09
 **Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.

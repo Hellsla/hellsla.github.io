@@ -21,9 +21,9 @@
   },
   "syvyys": {
    "tilanne": {
-    "jarvi": "Sukeltaja on järvessä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
-    "meri": "Sukeltaja on meressä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
-    "sailio": "Säiliö on auki. Siinä on glyserolia. Sen tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$."
+    "jarvi": "Sukeltaja on järvessä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Sukeltajan painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
+    "meri": "Sukeltaja on meressä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Sukeltajan painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
+    "sailio": "Säiliö on auki. Siinä on glyserolia. Sen tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Glyseroliin upotettu painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$."
    },
    "kysymys": "Kuinka syvällä mittari on? Anna vastaus metreinä.",
    "ratkaisu": [

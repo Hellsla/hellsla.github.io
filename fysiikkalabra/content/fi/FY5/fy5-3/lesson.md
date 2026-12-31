@@ -1,6 +1,6 @@
 # Ympyrärata: jaksonaika ja ratanopeus
 
-> **Miksi** karusellin reunalla seisova lapsi kiitää paljon lujempaa kuin keskitangon vieressä seisova, vaikka molemmat tekevät kierroksen yhtä nopeasti?
+> **Miksi** karusellin reunalla seisova lapsi kiitää paljon lujempaa kuin keskitangon vieressä seisova, vaikka molemmat tekevät kierroksen samassa ajassa?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla, toinen lähellä keskitankoa." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -40,7 +40,7 @@ Naruun sidottu kiekko kiertää jäällä tappia. Naru vetää kiekkoa kohti tap
 </svg>
 
 ### Suunnan muutos on nopeuden muutos
-Nopeuden muutos $\Delta\overline{v}$ nähdään, kun kaksi peräkkäistä nopeusvektoria piirretään alkamaan samasta pisteestä. Muutos $\Delta\overline{v}$ on se vektori, joka on lisättävä vektoriin $\overline{v}_1$, jotta saadaan $\overline{v}_2$. Ympyräradalla vektorit ovat yhtä pitkiä, mutta niiden suunnat eroavat, joten $\Delta\overline{v}$ ei ole nolla, kun aikaväli on lyhyempi kuin yksi kierros. Kiihtyvyys tarkoittaa nopeuden muutosta, ei pelkästään vauhdin muutosta. Tasaisessa ympyräliikkeessä kappale on siis kiihtyvässä liikkeessä, ja Newtonin toisen lain mukaan siihen vaikuttaa kokonaisvoima, joka ei ole nolla. Tämä kokonaisvoima osoittaa ympyrän keskipisteen puolelle eli radan sisäpuolelle, ei ulospäin. Kiihtyvyyden suuruus lasketaan luvussa *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*.
+Nopeuden muutos $\Delta\overline{v}$ nähdään, kun kaksi peräkkäistä nopeusvektoria piirretään alkamaan samasta pisteestä. Muutos $\Delta\overline{v}$ on se vektori, joka on lisättävä vektoriin $\overline{v}_1$, jotta saadaan $\overline{v}_2$. Ympyräradalla vektorit ovat yhtä pitkiä, mutta niiden suunnat eroavat, joten $\Delta\overline{v}$ ei ole nolla, kun aikaväli on lyhyempi kuin kierrosaika. Kiihtyvyys kertoo, kuinka nopeasti nopeus muuttuu, eikä nopeuden muutos tarkoita pelkästään vauhdin muutosta. Tasaisessa ympyräliikkeessä kappale on siis kiihtyvässä liikkeessä, ja Newtonin toisen lain mukaan siihen vaikuttaa kokonaisvoima, joka ei ole nolla. Tämä kokonaisvoima osoittaa ympyrän keskipisteen puolelle eli radan sisäpuolelle, ei ulospäin. Kiihtyvyyden suuruus lasketaan luvussa *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*.
 
 <svg data-fig="dv" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva: vasemmalla ympyräradan kaari ja kappaleen kaksi peräkkäistä paikkaa, joissa nopeudet ovat yhtä pitkät mutta eri suuntiin. Oikealla samat vektorit on siirretty alkamaan samasta pisteestä, ja musta nuoli ensimmäisen kärjestä toisen kärkeen on nopeuden muutos. Toinen nopeus on ensimmäinen nopeus plus nopeuden muutos." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-dv.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -65,7 +65,7 @@ kierrostaajuus :: f = \frac{1}{T}
 ```
 missä $f$ on pyörimistaajuus ($\tfrac{1}{\text{s}}$) ja $T$ kierrosaika ($\text{s}$). Kun kierrosaika on $T = 0{,}50\,\text{s}$, kappale tekee $2{,}0$ kierrosta sekunnissa eli $f = 2{,}0\,\tfrac{1}{\text{s}}$. Pyörimistaajuus ilmoitetaan usein myös kierroksina minuutissa. Esimerkiksi $45\,\tfrac{1}{\text{min}}$ muunnetaan sijoittamalla $1\,\text{min} = 60\,\text{s}$, jolloin $45\,\tfrac{1}{\text{min}} = \tfrac{45}{60\,\text{s}} = 0{,}75\,\tfrac{1}{\text{s}}$.
 
-<figure class="unit-photo"><img src="pics/fy5/playground-carousel.webp" alt="Punainen käsin pyöritettävä karuselli leikkipuistossa. Pyöreän lattian reunalla on kaiteet ja keskellä akseli."><figcaption>Leikkipuiston karuselli. Kaikki karusellin kohdat tekevät kierroksen yhtä nopeasti, mutta reunalla kuljettu matka on pidempi kuin akselin lähellä.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy5/playground-carousel.webp" alt="Punainen käsin pyöritettävä karuselli leikkipuistossa. Pyöreän lattian reunalla on kaiteet ja keskellä akseli."><figcaption>Leikkipuiston karuselli. Kaikki karusellin kohdat tekevät kierroksen samassa ajassa, mutta reunalla kuljettu matka on pidempi kuin akselin lähellä.</figcaption></figure>
 
 Yhdellä kierroksella kappale kulkee ympyrän kehän pituisen matkan $2\pi r$, ja siihen kuluu kierrosaika $T$. Koska vauhti on tasainen, nopeuden suuruus ympyräradalla eli **ratanopeus** on kuljettu matka jaettuna ajalla:
 ```latex
@@ -73,7 +73,7 @@ v = \frac{2\pi r}{T} = 2\pi r f
 ```
 missä $v$ on ratanopeus ($\text{m/s}$), $r$ radan säde ($\text{m}$), $T$ kierrosaika ($\text{s}$) ja $f$ pyörimistaajuus ($\tfrac{1}{\text{s}}$). Jälkimmäinen muoto saadaan, kun $\tfrac{1}{T}$ korvataan pyörimistaajuudella $f$.
 
-Kaavasta näkyy alun kysymyksen vastaus. Karusellin kaikki kohdat tekevät kierroksen samassa ajassa $T$, mutta reunalla seisova lapsi kiertää suurempaa ympyrää. Ratanopeus on suoraan verrannollinen säteeseen, kun kierrosaika on sama: kaksi kertaa kauempana keskipisteestä seisova lapsi kulkee samassa ajassa kaksi kertaa pidemmän matkan, joten hänen ratanopeutensa on kaksinkertainen. Samalla säteellä taas kierrosajan puolittaminen kaksinkertaistaa ratanopeuden.
+Kaavasta näkyy alun kysymyksen vastaus. Karusellin kaikki kohdat tekevät kierroksen samassa ajassa $T$, mutta reunalla seisova lapsi kiertää suurempaa ympyrää. Ratanopeus on suoraan verrannollinen säteeseen, kun kierrosaika on sama: kaksi kertaa niin kaukana keskipisteestä seisova lapsi kulkee samassa ajassa kaksinkertaisen matkan, joten hänen ratanopeutensa on kaksinkertainen. Samalla säteellä taas kierrosajan puolittaminen kaksinkertaistaa ratanopeuden.
 
 <svg data-fig="two-radii" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat pyörivässä karusellissa samalla keskipisteestä lähtevällä suoralla, A etäisyydellä r ja B etäisyydellä 2r keskipisteestä. Samassa ajassa kumpikin kiertyy yhtä suuren osan kierroksesta, mutta B:n kulkema kaari on kaksi kertaa niin pitkä, ja B:n sininen nopeusvektori on kaksi kertaa niin pitkä kuin A:n. Mittasuhteet ovat oikeat." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-two-radii.webp" x="-1.2" y="0" width="600" height="388.8" preserveAspectRatio="none"/>

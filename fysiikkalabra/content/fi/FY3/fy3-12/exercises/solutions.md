@@ -47,7 +47,7 @@
 **Muunnokset:** Ei tarvita: kaikki tehot ovat yksikössä $\tfrac{\text{W}}{\text{m}^2}$.
 **Sijoitus:** $P_\text{säteily} = 341\,\tfrac{\text{W}}{\text{m}^2} - 102\,\tfrac{\text{W}}{\text{m}^2} = 239\,\tfrac{\text{W}}{\text{m}^2}$
 **Vastaus:** $239\,\tfrac{\text{W}}{\text{m}^2}$, kolme merkitsevää numeroa, koska luetut tehot $341$ ja $102$ on annettu täysinä watteina neliömetriä kohti ja erotus tunnetaan samalla tarkkuudella.
-**Järkevyys:** Tase kuntoon: $102 + 239 = 341\,\tfrac{\text{W}}{\text{m}^2}$, joten kaikki tuleva teho on mukana. Heijastunut osuus on $102 / 341 \approx 0{,}30$, eli noin $30\,\%$ tulevasta säteilystä. Tulos on pienempi kuin tuleva teho, kuten kuuluu.
+**Järkevyys:** Tarkistetaan tase: $102 + 239 = 341\,\tfrac{\text{W}}{\text{m}^2}$, joten kaikki tuleva teho on mukana. Heijastunut osuus on $102 / 341 \approx 0{,}30$, eli noin $30\,\%$ tulevasta säteilystä. Tulos on pienempi kuin tuleva teho, kuten kuuluu.
 
 ## fy3-12-L2-01
 **Annettu:** seinät $A_\text{s} = 70\,\text{m}^2$, $U_\text{s} = 0{,}50\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$; yläpohja $A_\text{y} = 50{,}0\,\text{m}^2$, $U_\text{y} = 0{,}30\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$; patterien teho $P = 2{,}0\,\text{kW}$; $T_\text{sisä} = 20\,{}^\circ\text{C}$
@@ -56,7 +56,7 @@
 **Kaava:** $$\begin{aligned} P &= P_\text{s} + P_\text{y} \\ &= (U_\text{s} A_\text{s} + U_\text{y} A_\text{y})(T_\text{sisä} - T_\text{ulko}) \\ T_\text{ulko} &= T_\text{sisä} - \dfrac{P}{U_\text{s} A_\text{s} + U_\text{y} A_\text{y}} \end{aligned}$$
 **Muunnokset:** Teho muutetaan watteiksi: $2{,}0\,\text{kW} = 2000\,\text{W}$. Lämpötilaero on sama kelvineinä ja celsiusasteina, joten ulkolämpötila voidaan laskea suoraan celsiusasteina.
 **Sijoitus:** $$\begin{aligned} &U_\text{s} A_\text{s} + U_\text{y} A_\text{y} \\ &= 0{,}50 \cdot 70\,\tfrac{\text{W}}{\text{K}} + 0{,}30 \cdot 50{,}0\,\tfrac{\text{W}}{\text{K}} \\ &= 50\,\tfrac{\text{W}}{\text{K}} \end{aligned}$$. $T_\text{ulko} = 20\,{}^\circ\text{C} - \dfrac{2000\,\text{W}}{50\,\tfrac{\text{W}}{\text{K}}} = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$
-**Vastaus:** $-20\,{}^\circ\text{C}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat teho $2{,}0\,\text{kW}$ ja johtumiskerroin $50\,\tfrac{\text{W}}{\text{K}}$ (summa $35 + 15{,}0$ säilyttää kaksi numeroa, koska seinän $0{,}50 \cdot 70$ on kahden numeron arvo), joten $\Delta T = 40\,\text{K}$ ja $T = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$ kokonaisasteina.
+**Vastaus:** $-20\,{}^\circ\text{C}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat teho $2{,}0\,\text{kW}$ ja U-arvojen ja pinta-alojen tulojen summa $50\,\tfrac{\text{W}}{\text{K}}$ (summassa $35 + 15{,}0$ on kaksi merkitsevää numeroa, koska seinien $0{,}50 \cdot 70$ on kahden numeron arvo), joten $\Delta T = 40\,\text{K}$ ja $T = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$ kokonaisasteina.
 **Järkevyys:** Takaisinlasku: $50\,\tfrac{\text{W}}{\text{K}} \cdot 40\,\text{K} = 2000\,\text{W}$, kuten patterien teho. Tulos on alle sisälämpötilan, kuten pitää. Kylmemmällä säällä häviö ylittää $2{,}0\,\text{kW}$, ja mökki jäähtyy, kunnes tasapaino asettuu alempaan sisälämpötilaan.
 
 ## fy3-12-L2-02
@@ -77,7 +77,7 @@
 **Muunnokset:** Lämpötilaero on sama kelvineinä: $\Delta T = 21\,{}^\circ\text{C} - (-24\,{}^\circ\text{C}) = 45\,\text{K}$. Aika on $t = 7 \cdot 24\,\text{h} = 168\,\text{h}$, ja teho muutetaan kilowateiksi.
 **Sijoitus:** $$\begin{aligned} \Delta P &= (2{,}8 - 0{,}80)\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \\ &\cdot 14\,\text{m}^2 \cdot 45\,\text{K} \\ &= 1260\,\text{W} \\ &= 1{,}26\,\text{kW} \end{aligned}$$. $E = 1{,}26\,\text{kW} \cdot 168\,\text{h} = 211{,}68\,\text{kWh}$
 **Vastaus:** $210\,\text{kWh}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat U-arvojen erotus $2{,}8 - 0{,}80 = 2{,}0$ (erotuksella on epätarkemman luvun $2{,}8$ desimaalit, joten kaksi numeroa), ala $14\,\text{m}^2$ ja lämpötilaero $45\,\text{K}$, kaikki kaksi numeroa; aika $7\,\text{vrk} = 168\,\text{h}$ on tarkka.
-**Järkevyys:** Tase kuntoon: vanhoista ikkunoista karkasi $2{,}8 \cdot 14 \cdot 45\,\text{W} = 1{,}76\,\text{kW}$ ja uusista $$\begin{aligned} &0{,}80 \cdot 14 \cdot 45\,\text{W} \\ &= 0{,}50\,\text{kW} \end{aligned}$$, erotus $1{,}26\,\text{kW}$. Viikossa vanhat veisivät $296\,\text{kWh}$ ja uudet $85\,\text{kWh}$. Säästö on suurin pakkasella, kun $\Delta T$ on suuri.
+**Järkevyys:** Tarkistetaan tase: vanhoista ikkunoista karkasi $2{,}8 \cdot 14 \cdot 45\,\text{W} = 1{,}76\,\text{kW}$ ja uusista $$\begin{aligned} &0{,}80 \cdot 14 \cdot 45\,\text{W} \\ &= 0{,}50\,\text{kW} \end{aligned}$$, erotus $1{,}26\,\text{kW}$. Viikossa vanhat veisivät $296\,\text{kWh}$ ja uudet $85\,\text{kWh}$. Säästö on suurin pakkasella, kun $\Delta T$ on suuri.
 
 ## fy3-12-L2-04
 **Annettu:** $P_\text{tulo} = 340\,\tfrac{\text{W}}{\text{m}^2}$, $r_1 = 30{,}0\,\% = 0{,}300$, $r_2 = 29{,}0\,\% = 0{,}290$
@@ -136,9 +136,9 @@ Otsonikato on eri asia: se lisää ultraviolettisäteilyä mutta ei juuri lämmi
 ## fy3-12-L1-08
 **Kysytty:** mikä väite lämmön siirtymisestä seinän läpi on oikein, kun sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$
 **Periaate:** Lämpötilaero siirtää energiaa nettomääräisesti lämpimämmästä kappaleesta kylmempään. Lämpösäteilyä lähtee kuitenkin molemmista, ja lämpimämmästä lähtee enemmän. Siirtyvä suure on energia, ei kylmyys.
-**Mallivastaus:** Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään. Kylmyys ei siirry mihinkään: sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti.
+**Mallivastaus:** Lämpöä siirtyy nettomääräisesti sisältä ulos, koska lämpötilaeron vuoksi energiaa siirtyy lämpimämmästä kylmempään. Kylmyyttä ei siirry: sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti.
 
-Siirtyminen ei ole yhtä suurta molempiin suuntiin, koska silloin sisälämpötila pysyisi ennallaan ilman lämmitystä, mikä ei pakkasella pidä paikkaansa. Lämpö johtuu myös umpinaisen seinän läpi, ja eristys vain pienentää tehoa, joka sen läpi kulkee.
+Lämpöä ei siirry yhtä paljon molempiin suuntiin, sillä silloin sisälämpötila pysyisi pakkasellakin ennallaan ilman lämmitystä, eikä niin käy. Lämpö johtuu myös umpinaisen seinän läpi, ja eristys vain pienentää tehoa, joka sen läpi kulkee.
 
 ## fy3-12-L2-05
 **Annettu:** $m = 0{,}25\,\text{kg}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, alkulämpötila $80{,}0\,{}^\circ\text{C}$; taulukosta ajan $t = 10\,\text{min}$ kohdalla $T_\text{A} = 69{,}0\,{}^\circ\text{C}$ (avoin) ja $T_\text{B} = 73{,}0\,{}^\circ\text{C}$ (kansi)
@@ -154,26 +154,26 @@ Siirtyminen ei ole yhtä suurta molempiin suuntiin, koska silloin sisälämpöti
 Se jäähtyy silti, koska lämpöä johtuu kupin seinän ja kannen läpi ympäröivään ilmaan ja kuppi säteilee lämpöä, eikä kansi estä niitä. Taulukon mukaan kupin B lämpötila laskee ajassa $20\,\text{min}$ arvosta $80{,}0\,{}^\circ\text{C}$ arvoon $67{,}4\,{}^\circ\text{C}$.
 
 ## fy3-12-L2-06
-**Annettu:** $A = 1{,}6\,\text{m}^2$, $U = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, $T_\text{sisä} = 21\,{}^\circ\text{C}$, $T_\text{ulko} = -15\,{}^\circ\text{C}$; oppilaan tulos $\Delta T = 6\,\text{K}$ ja $P = 9{,}6\,\text{W}$
-**Kysytty:** oppilaan virhe ja oikea lämpöteho $P$ watteina
+**Annettu:** $A = 1{,}6\,\text{m}^2$, $U = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, $T_\text{sisä} = 21\,{}^\circ\text{C}$, $T_\text{ulko} = -15\,{}^\circ\text{C}$; opiskelijan tulos $\Delta T = 6\,\text{K}$ ja $P = 9{,}6\,\text{W}$
+**Kysytty:** opiskelijan virhe ja oikea lämpöteho $P$ watteina
 **Periaate:** Ikkunan läpi johtuva teho on $P = UA\Delta T$, ja $\Delta T$ on sisä- ja ulkolämpötilan erotus. Kun ulkona on pakkasta, ulkolämpötila on negatiivinen, ja sen vähentäminen kasvattaa eroa, koska luvun $-15$ vähennys on sama kuin luvun $15$ lisäys.
 **Kaava:** $$\begin{aligned} \Delta T &= T_\text{sisä} - T_\text{ulko} \\ P &= UA\Delta T \\ &= UA\,(T_\text{sisä} - T_\text{ulko}) \end{aligned}$$
 **Muunnokset:** Lämpötilaero on sama celsiusasteina ja kelvineinä, joten muunnoksia ei tarvita: $\Delta T = 21\,{}^\circ\text{C} - (-15\,{}^\circ\text{C}) = 36\,\text{K}$. Muut yksiköt ovat valmiiksi $\text{m}^2$ ja $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
 **Sijoitus:** $P = 1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 1{,}6\,\text{m}^2 \cdot 36\,\text{K} = 57{,}6\,\text{W}$
 **Vastaus:** $58\,\text{W}$, kaksi merkitsevää numeroa. Rajoittavat tiedot ovat $U = 1{,}0$, $A = 1{,}6\,\text{m}^2$ ja kokonaisasteiden erotus $\Delta T = 36\,\text{K}$.
-**Järkevyys:** Oppilas laski $21 - 15 = 6$, eli hän käsitteli ulkolämpötilan pakkaslukemaa positiivisena lukuna. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla: lämpötilaero on huoneen ja pakkasen välillä noin $20 + 15 = 35\,\text{K}$, joten teho on noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Oppilaan luku on $36 / 6 = 6$ kertaa liian pieni. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
-**Mallivastaus a):** Oppilas laski lämpötilaeron väärin: hän vähensi $15$ luvusta $21$ eikä vähentänyt lukua $-15$. Pyöristetyillä luvuilla virheen huomaa, koska huoneen ja pakkasen ero on selvästi yli $30\,\text{K}$, joten tulos $9{,}6\,\text{W}$ on noin kuusi kertaa liian pieni.
+**Järkevyys:** Opiskelija laski $21 - 15 = 6$, eli hän käsitteli ulkolämpötilan pakkaslukemaa positiivisena lukuna. Oikea ero on $21 + 15 = 36\,\text{K}$. Virheen huomaa pyöristetyillä luvuilla: lämpötilaero on huoneen ja pakkasen välillä noin $20 + 15 = 35\,\text{K}$, joten teho on noin $1{,}0 \cdot 1{,}6 \cdot 35 \approx 56\,\text{W}$, ei $9{,}6\,\text{W}$. Oikea teho on $36 / 6 = 6$ kertaa niin suuri kuin opiskelijan luku. Takaisinlasku: $57{,}6 / (1{,}0 \cdot 1{,}6) = 36\,\text{K}$.
+**Mallivastaus a):** Opiskelija laski lämpötilaeron väärin: hän vähensi $15$ luvusta $21$ eikä vähentänyt lukua $-15$. Pyöristetyillä luvuilla virheen huomaa, koska sisä- ja ulkolämpötilan ero on selvästi yli $30\,\text{K}$, joten tulos $9{,}6\,\text{W}$ on vain noin kuudesosa oikeasta.
 
 ## fy3-12-L2-07
 **Annettu:** $A = 0{,}50\,\text{m}^2$; taulukon pisteet $(\Delta T, P)$; suora kulkee likimain pisteiden $(0\,\text{K};\ 0\,\text{W})$ ja $(50{,}0\,\text{K};\ 8{,}75\,\text{W})$ kautta
 **Kysytty:** paneelin U-arvo $U$ yksikössä $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$
 **Periaate:** Kun lämpötilat pysyvät vakioina, paneelin läpi johtuva teho on $P = UA\Delta T$, joten $P$ on verrannollinen lämpötilaeroon $\Delta T$. Kuvaajassa $(\Delta T, P)$ suora kulkee origon kautta, koska ilman lämpötilaeroa lämpöä ei siirry ($\Delta T = 0$, joten $P = 0$). Suoran kulmakerroin on $UA$.
-**Kuvaajan lukeminen:** Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi, joten yksittäiset pisteet poikkeavat suorasta mittausvaihtelun vuoksi. Suora piirretään pisteiden lomaan, ja kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä: $(0\,\text{K};\ 0\,\text{W})$ ja $(50{,}0\,\text{K};\ 8{,}75\,\text{W})$.
+**Kuvaajan lukeminen:** Todellisissa mittaussarjoissa mittauspisteet eivät mittausepävarmuuden vuoksi yleensä sijaitse täsmälleen samalla suoralla. Suora piirretään pisteiden lomaan, ja kulmakerroin luetaan kahdesta suoran pisteestä, ei kahdesta vierekkäisestä mittauspisteestä: $(0\,\text{K};\ 0\,\text{W})$ ja $(50{,}0\,\text{K};\ 8{,}75\,\text{W})$.
 **Kaava:** $$\begin{aligned} P &= UA\Delta T \\ k &= \dfrac{\Delta P}{\Delta(\Delta T)} \\ &= UA \\ U &= \dfrac{k}{A} \end{aligned}$$
 **Muunnokset:** Ei tarvita: teho on watteina, lämpötilaero kelvineinä ja ala neliömetreinä.
 **Sijoitus:** $k = \dfrac{8{,}75\,\text{W} - 0\,\text{W}}{50{,}0\,\text{K} - 0\,\text{K}} = 0{,}175\,\tfrac{\text{W}}{\text{K}}$. $U = \dfrac{0{,}175\,\tfrac{\text{W}}{\text{K}}}{0{,}50\,\text{m}^2} = 0{,}35\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$
 **Vastaus:** $0{,}35\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, kaksi merkitsevää numeroa kuten pinta-alassa $0{,}50\,\text{m}^2$.
-**Järkevyys:** Takaisinlasku: $0{,}35 \cdot 0{,}50 \cdot 40{,}0 = 7{,}0\,\text{W}$, ja taulukossa on kohdalla $\Delta T = 40{,}0\,\text{K}$ arvo $6{,}9\,\text{W}$, joten suora kulkee pisteiden lomassa. Arvo on suurempi kuin nykyaikaisen seinän $0{,}17\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, noin kaksinkertainen, mutta paljon pienempi kuin ikkunan $1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, eli sopiva vanhahko eristetty seinäpaneeli.
+**Järkevyys:** Takaisinlasku: $0{,}35 \cdot 0{,}50 \cdot 40{,}0 = 7{,}0\,\text{W}$, ja taulukossa on kohdalla $\Delta T = 40{,}0\,\text{K}$ arvo $6{,}9\,\text{W}$, joten suora kulkee pisteiden lomassa. Arvo on noin kaksinkertainen nykyaikaisen seinän arvoon $0{,}17\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$ verrattuna mutta paljon pienempi kuin ikkunan $1{,}0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$, mikä sopii vanhahkoon eristettyyn seinäpaneeliin.
 **Mallivastaus b):** Pisteet asettuvat suoralle, joten teho on verrannollinen lämpötilaeroon: kun ero kaksinkertaistuu, teho kaksinkertaistuu, kuten kaava $P = UA\Delta T$ sanoo. Lämpötilojen oli pysyttävä vakioina, koska kaava pätee vain silloin, kun rakenteen molemmat pinnat ovat tasalämpöisiä ja lämpötilat eivät muutu mittauksen aikana. Muuten paneeli varastoisi tai luovuttaisi energiaa, eikä mitattu teho vastaisi $UA\Delta T$:ta.
 
 ## fy3-12-L3-04
@@ -189,7 +189,7 @@ Se jäähtyy silti, koska lämpöä johtuu kupin seinän ja kannen läpi ympär�
 
 Todellisuudessa Auringon säteily vaihtelee voimakkaasti vuodenajan mukaan, jään albedo muuttuu sulamislammikoiden vuoksi ja pilvet muuttavat imeytyvää tehoa. Jään väheneminen ei voi jatkua loputtomiin, koska jäätä on vain rajallinen määrä.
 
-Suurin yksinkertaistus on, että syyskuun minimin menetys lasketaan niin kuin meri olisi avoinna koko vuoden vuosikeskiarvolla $90\,\tfrac{\text{W}}{\text{m}^2}$, joten arvio on yläraja.
+Suurin yksinkertaistus on, että alue, josta jää on syyskuussa sulanut, oletetaan jäättömäksi koko vuodeksi ja säteilylle käytetään vuosikeskiarvoa $90\,\tfrac{\text{W}}{\text{m}^2}$, joten arvio on yläraja.
 
 ## fy3-12-L3-05
 **Annettu:** $P_\text{im} = 239\,\tfrac{\text{W}}{\text{m}^2}$, ilmakehän imemä osuus $f = 0{,}80$, loput $1 - f = 0{,}20$ menee suoraan avaruuteen; ilmakehä säteilee puoliksi ylös ja puoliksi alas; taulukon pisteet $(T, P)$
@@ -200,7 +200,7 @@ Suurin yksinkertaistus on, että syyskuun minimin menetys lasketaan niin kuin me
 **Sijoitus:** $S = \dfrac{239\,\tfrac{\text{W}}{\text{m}^2}}{1 - 0{,}40} = 398{,}3\,\tfrac{\text{W}}{\text{m}^2}$. Tarkistus: $239 + 0{,}40 \cdot 398{,}3 = 398{,}3\,\tfrac{\text{W}}{\text{m}^2}$. Arvo $398{,}3$ on taulukon pisteiden $288\,\text{K}$ ($390$) ja $303\,\text{K}$ ($478$) välissä: $T = 288\,\text{K} + \dfrac{398{,}3 - 390}{478 - 390} \cdot 15\,\text{K} = 289{,}4\,\text{K}$. $T_\text{C} = 289{,}4\,\text{K} - 273{,}15\,\text{K} = 16{,}3\,{}^\circ\text{C}$
 **Vastaus:** $16\,{}^\circ\text{C}$ (laskettuna $16{,}3\,{}^\circ\text{C}$), kaksi merkitsevää numeroa, koska lineaarinen interpolointi kaarevalla taulukkokäyrällä rajoittaa tuloksen noin $\pm 0{,}5\,\text{K}$:n tarkkuuteen.
 **Järkevyys:** Lämpötila $16\,{}^\circ\text{C}$ on lähellä maapallon todellista keskilämpötilaa noin $+15\,{}^\circ\text{C}$. Teho $398{,}3\,\tfrac{\text{W}}{\text{m}^2}$ on suurempi kuin $239\,\tfrac{\text{W}}{\text{m}^2}$, kuten pitää, koska maanpinta saa ilmakehältä lisää energiaa. Rajatapaus $f = 0$ antaa $S = 239\,\tfrac{\text{W}}{\text{m}^2}$, ja sitä vastaa taulukosta noin $255\,\text{K}$.
-**Mallivastaus c):** Ilman ilmakehää maanpinta säteilisi vain imemänsä tehon $239\,\tfrac{\text{W}}{\text{m}^2}$, jota vastaa taulukosta $255\,\text{K}$ eli $255 - 273{,}15 \approx -18\,{}^\circ\text{C}$. Malli antaa ilmakehällä lämpötilan $16{,}3\,{}^\circ\text{C}$, eli noin $34\,\text{K}$ lämpimämmän, joten kasvihuoneilmiö nostaa maanpinnan lämpötilaa tämän verran.
+**Mallivastaus c):** Ilman ilmakehää maanpinta säteilisi vain imemänsä tehon $239\,\tfrac{\text{W}}{\text{m}^2}$, jota vastaa taulukosta $255\,\text{K}$ eli $255 - 273{,}15 \approx -18\,{}^\circ\text{C}$. Kun ilmakehä on mukana, malli antaa lämpötilaksi $16{,}3\,{}^\circ\text{C}$, joka on noin $34\,\text{K}$ korkeampi, joten kasvihuoneilmiö nostaa maanpinnan lämpötilaa tämän verran.
 
 Malli on silti karkea: oikea ilmakehä imee Auringon säteilyä, osuus $0{,}80$ vaihtelee aallonpituuden mukaan, ja pilvet, konvektio ja veden haihtuminen siirtävät energiaa maanpinnalta ylös muullakin tavalla kuin säteilemällä.
 
@@ -217,24 +217,24 @@ Ikkunat: $UA = 9{,}6\,\text{W/K}$, $P = 9{,}6\,\text{W/K} \cdot 30\,\text{K} = 2
 
 Seinä: $UA = 15{,}3\,\text{W/K}$, $P = 15{,}3\,\text{W/K} \cdot 30\,\text{K} = 459\,\text{W}$
 
-Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkkä U-arvo antaisi väärän järjestyksen, koska ikkunoilla ja ovella U-arvo on suuri mutta pinta-ala pieni, ja pelkkä pinta-ala antaisi sen myös väärin, koska seinän U-arvo on pieni mutta pinta-ala suuri.
+Pienimmästä suurimpaan: ovi, yläpohja, ikkunat, seinä. Pelkän U-arvon perusteella järjestys olisi väärä, koska ikkunoiden ja oven U-arvo on suuri mutta pinta-ala pieni. Myös pelkän pinta-alan perusteella järjestys olisi väärä, koska yläpohjan pinta-ala on suuri mutta U-arvo pieni.
 
 Tulokset annetaan kahdella merkitsevällä numerolla, koska U-arvot on annettu kahdella: noin $60\,\text{W}$, $220\,\text{W}$, $290\,\text{W}$ ja $460\,\text{W}$. Arvio: seinän $UA \approx 0{,}2 \cdot 90 = 18\,\text{W/K}$ on suurin ja oven $2\,\text{W/K}$ pienin, mikä sopii.
 
 ## fy3-12-L1-09
 **Annettu:** $A = 10\,\text{m}^2$, $d = 0{,}20\,\text{m}$, $T_\text{sisä} = 20\,{}^\circ\text{C}$, $T_\text{ulko} = -10\,{}^\circ\text{C}$, $U = \dfrac{\lambda}{d}$; taulukosta (MAFY-taulukko, lämmönjohtavuuksia: kiinteät aineet, puu (mänty)) $\lambda = 0{,}14\,\tfrac{\text{W}}{\text{m}\cdot\text{K}}$
 **Kysytty:** seinän läpi johtuva lämpöteho $P$ watteina
-**Periaate:** Lämpöä johtuu lämpimästä kylmään, ja teho on suoraan verrannollinen pinta-alaan ja lämpötilaeroon. U-arvo kertoo seinän lämmönjohtumisesta tehtävässä annetulla kaavalla $U = \lambda / d$.
+**Periaate:** Lämpöä johtuu lämpimästä kylmään, ja teho on suoraan verrannollinen pinta-alaan ja lämpötilaeroon. Seinän U-arvo lasketaan tehtävässä annetulla kaavalla $U = \lambda / d$.
 **Kaava:** $$\begin{aligned} U &= \dfrac{\lambda}{d} \\ P &= UA\,\Delta T \\ &= \dfrac{\lambda}{d}\,A\,\Delta T \end{aligned}$$
 **Muunnokset:** Lämpötilaero on sama celsiusasteina ja kelvineinä: $$\begin{aligned} \Delta T &= 20\,{}^\circ\text{C} - (-10\,{}^\circ\text{C}) \\ &= 30\,\text{K} \end{aligned}$$. Muita muunnoksia ei tarvita.
 **Sijoitus:** $U = \dfrac{0{,}14\,\tfrac{\text{W}}{\text{m}\cdot\text{K}}}{0{,}20\,\text{m}} = 0{,}70\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$ ja $P = 0{,}70\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 10\,\text{m}^2 \cdot 30\,\text{K} = 210\,\text{W}$
-**Vastaus:** $P \approx 210\,\text{W}$, kaksi merkitsevää numeroa kuten arvossa $\lambda = 0{,}14$. Lämmönjohtavuus on MAFY-taulukosta (lämmönjohtavuuksia: kiinteät aineet); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $P \approx 210\,\text{W}$, kaksi merkitsevää numeroa kuten arvossa $\lambda = 0{,}14$. Lämmönjohtavuus on MAFY-taulukosta (lämmönjohtavuuksia: kiinteät aineet); vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** U-arvo $0{,}70\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$ on noin nelinkertainen nykyaikaisen seinän U-arvoon $0{,}17\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$ verrattuna, mikä sopii hirsiseinän heikompaan eristykseen. Teho $10\,\text{m}^2$:n alalta on pieni, koska ala on pieni: $0{,}7 \cdot 10 \cdot 30 = 210\,\text{W}$.
 
 ## fy3-12-L2-09
 **Annettu:** kuvasta luettuna heijastuu $P_\text{heij} = 102\,\tfrac{\text{W}}{\text{m}^2}$; $A = 5{,}1 \cdot 10^{14}\,\text{m}^2$
 **Kysytty:** heijastuneen säteilyn kokonaisteho $P$ koko maapallolla petawatteina
-**Periaate:** Kuvan teho on annettu neliömetriä kohti, joten kokonaisteho saadaan kertomalla se pinta-alalla. Tehon jakautuminen on tasaista keskiarvoa.
+**Periaate:** Kuvan teho on annettu neliömetriä kohti, joten kokonaisteho saadaan kertomalla se pinta-alalla. Kuvan arvo on koko maapallon pinnan keskiarvo.
 **Kuvaajan lukeminen:** Auringon ja Maan välissä ylös vasemmalle osoittava nuoli kertoo heijastuvan tehon $102\,\tfrac{\text{W}}{\text{m}^2}$. Muita nuolia ei tarvita.
 **Kaava:** $P = P_\text{heij}\,A$
 **Muunnokset:** $1\,\text{PW} = 10^{15}\,\text{W}$, joten wattien arvo jaetaan luvulla $10^{15}$.

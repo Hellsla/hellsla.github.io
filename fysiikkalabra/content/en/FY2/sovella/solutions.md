@@ -224,7 +224,7 @@ Conclusion: the difference between the sources does not change the fact that win
 ### Yleisiä virheitä
 
 - The source is a search engine results page, an AI answer or the front page of a website on which the figure cannot be found. The reference lacks the publisher, the year or the date of reading.
-- The sources have the same publisher, for example two pages of the same company, or a news item that only repeats the figure of the other source.
+- The sources are not independent of each other: they have the same publisher, for example two pages of the same company, or one of them is a news item that only repeats the figure of the other source.
 - A source is rejected on the basis of its publisher alone, for example because it is a company page, even though its figure may be correct within its own boundary.
 - The time of publication and the period of the data are confused.
 - Figures are compared in different units, or in the conversion only the mass prefix or only the energy prefix is converted.

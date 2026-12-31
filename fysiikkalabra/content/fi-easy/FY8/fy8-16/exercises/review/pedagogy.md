@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f55cb73d03764d48
-
-Round: 1
-Mode: delta
+CONTENT-HASH: d52384521ed16489
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta: "niin kauan kuin" is correct; the reasoning is unchanged.
-- Hash identical at start and end.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

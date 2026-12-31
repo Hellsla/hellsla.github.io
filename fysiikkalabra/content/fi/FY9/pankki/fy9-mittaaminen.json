@@ -22,7 +22,7 @@
     },
     {
      "text": "Satunnaisvirhe: keskiarvo poistaa sen.",
-     "feedback": "Satunnaisvirhe vie tuloksia vuoroin toiseen ja vuoroin toiseen suuntaan. Tässä virhe on joka kerta samansuuntainen, eikä keskiarvo poista sitä."
+     "feedback": "Satunnaisvirhe vie tuloksia vuoroin yhteen ja vuoroin toiseen suuntaan. Tässä virhe on joka kerta samansuuntainen, eikä keskiarvo poista sitä."
     },
     {
      "text": "Karkea virhe: yksi tulos poikkeaa muista.",
@@ -113,7 +113,7 @@
     "fy1-3"
    ],
    "nimi": "Suhteellinen epävarmuus",
-   "kysymys": "Pituus on mitattu tulokseen $25{,}0\\,\\text{cm} \\pm 0{,}5\\,\\text{cm}$. Laske suhteellinen epävarmuus prosentteina.",
+   "kysymys": "Pituuden mittaustulos on $25{,}0\\,\\text{cm} \\pm 0{,}5\\,\\text{cm}$. Laske suhteellinen epävarmuus prosentteina.",
    "answer": 2.0,
    "unit": "%",
    "tolerance": 0.02,
@@ -234,7 +234,7 @@
     "**Annettu ja kysytty:** $36\\,\\text{km/h}$; kysytään nopeus yksikössä $\\text{m/s}$.",
     "**Periaate:** $1\\,\\text{km} = 1000\\,\\text{m}$ ja $1\\,\\text{h} = 3600\\,\\text{s}$, joten $1\\,\\text{km/h} = \\dfrac{1}{3{,}6}\\,\\text{m/s}$.",
     "**Sijoitus:** $v = \\dfrac{36}{3{,}6}\\,\\text{m/s} = 10\\,\\text{m/s}$.",
-    "**Järkevyys:** Kaupunkinopeus $36\\,\\text{km/h}$ on noin $10\\,\\text{m/s}$, ja tuttu arvo on järkevä."
+    "**Järkevyys:** Kaupunkinopeus $36\\,\\text{km/h}$ on noin $10\\,\\text{m/s}$, joten tulos on järkevä."
    ]
   },
   {
@@ -249,7 +249,7 @@
     "fy1-2"
    ],
    "nimi": "Millisekunti",
-   "kysymys": "Mikä on yksikön $\\text{ms}$ eli millisekunnin arvo sekunteina?",
+   "kysymys": "Kuinka monta sekuntia on yksi millisekunti ($\\text{ms}$)?",
    "choices": [
     {
      "text": "$10^{3}\\,\\text{s}$",
@@ -336,7 +336,7 @@
     }
    ],
    "ratkaisu": [
-    "**Annettu ja kysytty:** veden pinta ennen ja jälkeen upottamisen; kysytään kappaleen tilavuus.",
+    "**Annettu ja kysytty:** veden pinta ennen upottamista ja sen jälkeen; kysytään kappaleen tilavuus.",
     "**Periaate:** Upotettu kappale syrjäyttää oman tilavuutensa verran vettä, joten $V = V_2 - V_1$. Lisäksi $1\\,\\text{ml} = 1\\,\\text{cm}^3$.",
     "**Sijoitus:** $V = 50\\,\\text{ml} - 40\\,\\text{ml} = 10\\,\\text{ml} = 10\\,\\text{cm}^3$.",
     "**Järkevyys:** Kappaleen tilavuus ei voi olla suurempi kuin mittalasin veden nousu."
@@ -478,7 +478,7 @@
     },
     {
      "value": 0.5625,
-     "feedback": "Jaoit pelkän pisteen $s$ ajalla $t$. Kulmakerroin lasketaan pisteiden erotuksista, koska suora ei kulje origon kautta."
+     "feedback": "Jaoit yhden pisteen matkan $s$ sen ajalla $t$. Kulmakerroin lasketaan pisteiden erotuksista, koska suora ei kulje origon kautta."
     }
    ],
    "ratkaisu": [
@@ -612,7 +612,7 @@
    "choices": [
     {
      "text": "$4{,}3127 \\pm 0{,}0647\\,\\text{m/s}$",
-     "feedback": "Laskimen kaikki numerot jätettiin. Epävarmuus pyöristetään yhteen merkitsevään numeroon ja tulos samaan desimaaliin."
+     "feedback": "Tulokseen jätettiin laskimen kaikki numerot. Epävarmuus pyöristetään yhteen merkitsevään numeroon ja tulos samaan desimaaliin."
     },
     {
      "text": "$4{,}3 \\pm 0{,}06\\,\\text{m/s}$",
@@ -828,7 +828,7 @@
     "fy1-4"
    ],
    "nimi": "Veden lämpenemisnopeus",
-   "kysymys": "Veden lämpötila nousee sovitetun suoran mukaan niin, että suora kulkee pisteiden $(1{,}0\\,\\text{min};\\ 25\\,{}^\\circ\\text{C})$ ja $(5{,}0\\,\\text{min};\\ 49\\,{}^\\circ\\text{C})$ kautta. Laske lämpenemisnopeus yksikössä $^\\circ\\text{C/s}$.",
+   "kysymys": "Veden lämpötilan mittauspisteisiin sovitettu suora kulkee pisteiden $(1{,}0\\,\\text{min};\\ 25\\,{}^\\circ\\text{C})$ ja $(5{,}0\\,\\text{min};\\ 49\\,{}^\\circ\\text{C})$ kautta. Laske lämpenemisnopeus yksikössä $^\\circ\\text{C/s}$.",
    "answer": 0.1,
    "unit": "°C/s",
    "tolerance": 0.02,
@@ -918,7 +918,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on suoraan verrannollinen vaaka-akselin suureeseen: $y = kx$.",
     "**Päätelmä:** Valitaan $y = p$ ja $x = 1/V$. Silloin $p = a \\cdot \\dfrac{1}{V} = a\\,x$, ja kulmakerroin on $k = a$."
    ]
   },
@@ -940,7 +940,7 @@
     {
      "text": "Mitataan koko pinon korkeus ja jaetaan se arkkien lukumäärällä.",
      "correct": true,
-     "feedback": "Oikein. Mitattava suure on suuri, joten viivaimen epävarmuuden suhteellinen osuus on pieni. Jaettuna arkkien lukumäärällä saadaan yhden arkin paksuus."
+     "feedback": "Oikein. Mitattava suure on suuri, joten viivaimen epävarmuuden suhteellinen osuus on pieni. Kun pinon korkeus jaetaan arkkien lukumäärällä, saadaan yhden arkin paksuus."
     },
     {
      "text": "Mitataan yksi arkki viivaimella mahdollisimman huolellisesti.",
@@ -956,7 +956,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Mittausalue valitaan niin suureksi, että suhteellinen epävarmuus $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ jää pieneksi.",
+    "**Periaate:** Mitattava pituus valitaan niin suureksi, että suhteellinen epävarmuus $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ jää pieneksi.",
     "**Päätelmä:** Yhden arkin paksuus ($\\approx 0{,}1\\,\\text{mm}$) on pienempi kuin viivaimen epävarmuus ($\\approx 0{,}5\\,\\text{mm}$), joten mitataan esimerkiksi $500$ arkin pino ja jaetaan korkeus luvulla $500$.",
     "**Huomio:** Menetelmä toimii, jos arkit ovat samanpaksuisia."
    ]
@@ -977,7 +977,7 @@
    "choices": [
     {
      "text": "$192\\,\\text{cm}^3$",
-     "feedback": "Laskin antaa $192$, mutta tulosta ei saa ilmoittaa tarkemmin kuin epätarkin lähtötieto. Mitat $5{,}0$ ja $3{,}2$ ovat kahdella merkitsevällä numerolla."
+     "feedback": "Laskin antaa $192$, mutta tulosta ei saa ilmoittaa tarkemmin kuin epätarkin lähtötieto. Mitat $5{,}0$ ja $3{,}2$ on annettu kahdella merkitsevällä numerolla."
     },
     {
      "text": "$1{,}9 \\cdot 10^{2}\\,\\text{cm}^3$",
@@ -995,7 +995,7 @@
    ],
    "ratkaisu": [
     "**Annettu ja kysytty:** kolme mittaa, kahdella tai kolmella merkitsevällä numerolla; kysytään tilavuus.",
-    "**Periaate:** Tulon tulos ilmoitetaan yhtä monella merkitsevällä numerolla kuin epätarkin lähtötieto. Särmiön tilavuus on $V = abc$.",
+    "**Periaate:** Kertolaskun tulos ilmoitetaan yhtä monella merkitsevällä numerolla kuin epätarkin lähtötieto. Särmiön tilavuus on $V = abc$.",
     "**Sijoitus:** $V = 12{,}0\\,\\text{cm} \\cdot 5{,}0\\,\\text{cm} \\cdot 3{,}2\\,\\text{cm} = 192\\,\\text{cm}^3$. Epätarkimmissa mitoissa on kaksi merkitsevää numeroa, joten $V \\approx 1{,}9 \\cdot 10^{2}\\,\\text{cm}^3$.",
     "**Järkevyys:** Pyöristetty arvo on lähellä laskimen tulosta ja näyttää vain sen tarkkuuden, jonka mitat takaavat."
    ]

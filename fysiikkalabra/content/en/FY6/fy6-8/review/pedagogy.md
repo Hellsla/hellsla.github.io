@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: edd71b345c599ef8
+CONTENT-HASH: b03c546abefc87bb
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; "Also say whether the numbers are model values or measured results" is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: short-circuit energy sentences (lesson, exit ticket, slide) and the glow sentence; they agree. The rest stands on the previous PASS.

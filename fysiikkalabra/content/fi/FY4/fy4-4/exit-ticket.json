@@ -1,7 +1,7 @@
 [
   {
-    "q": "Kappaleeseen vaikuttava kokonaisvoima kaksinkertaistuu, ja samalla kappaleen massa puolittuu. Montako kertaa suuremmaksi kiihtyvyys muuttuu?",
-    "a": "Neljä kertaa suuremmaksi. Kiihtyvyys $a = \\dfrac{\\Sigma F}{m}$ kaksinkertaistuu voiman takia ja kaksinkertaistuu vielä kerran massan puolittuessa: $2\\cdot 2 = 4$."
+    "q": "Kappaleeseen vaikuttava kokonaisvoima kaksinkertaistuu, ja samalla kappaleen massa puolittuu. Kuinka moninkertaiseksi kiihtyvyys muuttuu?",
+    "a": "Nelinkertaiseksi. Kiihtyvyys $a = \\dfrac{\\Sigma F}{m}$ kaksinkertaistuu voiman takia ja kaksinkertaistuu vielä kerran massan puolittuessa: $2\\cdot 2 = 4$."
   },
   {
     "q": "Hissi liikkuu ylöspäin ja hidastaa pysähtyessään kerrokseen. Kumpi on hidastumisen aikana suurempi, kannatinköyden jännitysvoima vai hissin paino? Perustele.",

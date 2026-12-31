@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b34de39a9f4a9fef
+CONTENT-HASH: b283a65b444e7938
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- solutions.md, the solar-panel current task (Vastaus) — "kuten muissakin luvun laitteiden ... virroissa" justifies the figures by habit, not by the data — name the datum that limits them, "tehossa $800\,\text{W}$".
+- L3-05 feedback: "virtatien resistanssi" names two different paths in consecutive sentences — "Kuinka suuri osa siitä on ihmisen oma resistanssi?"
 
 ## Checked
-- Delta: the other reworded answers and checks and "virtatiensä" are clear.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (kenkien ehto ratkaisussa (rivi 92)); task, solution and criteria agree. The rest stands on the previous PASS.

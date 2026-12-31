@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: 796aa415bd7a96d0
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: "Mallissa käy" feedback stays gated and repairs; the added model-assumption request matches criterion and model answer; figures and simulation legible.
+Ennusteen 2 testauksen johdanto (inquiry.json): massat annetaan kokeiltaviksi esimerkkeinä omassa virkkeessään; muuttujien hallinta ja kysymys ennallaan.

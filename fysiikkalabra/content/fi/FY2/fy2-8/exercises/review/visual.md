@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8e0732f0b5b9a9db
+CONTENT-HASH: f7a90ac3612b6d15
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] exercises.json fy2-8-L1-01, L1-03, L3-06 hints — units "g/kWh", "kWh" in plain text (older, carried) — write them in LaTeX at the next text edit.
 
 ## Checked
-- Delta: own 390 px capture of fy2-8-L3-06 (8-27) with answer and solution open: "tuotanto-osuuksien" correct in the task and the solution, table and chains fit; no overflow or KaTeX errors.
-- Contact sheets not opened.
+compact delta review: item 16 precision reason in the Vastaus/Answer line, item 17 part e opening.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

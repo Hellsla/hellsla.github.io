@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: cf4ea53b56a67802
+CONTENT-HASH: 6208ddd751986f0f
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta review: only the packet's diff was judged, against the Finnish version passed in this round: same data, formulas, conditions and claims.
-- x = A cos(2πt/T) from the extreme position x = A: A at t = 0, 0 at T/4, −A at T/2; right, condition stated.
-- Same curve as the sine model shifted by a quarter period, consistent with the fit constant C.
-- C = 0 still belongs to the pass in the positive direction; the tasks start so unless stated otherwise.
-- Hash the same at the start and the end.
+- Batch delta review: the changed intro of the prediction-2 experiment. N and d match the measure list; only the period is varied, amplitude 6.0 cm constant; the same content as the English version.

@@ -1,0 +1,413 @@
+{
+ "title": "Tutkimuskeskuksessa Provencessa",
+ "slides": [
+  {
+   "type": "title",
+   "id": "title",
+   "eyebrow": "FY14 · Road to Fusion",
+   "fig": "kalvo/hero",
+   "keys": [
+    "**CEA**, CNRS ja Cadarache",
+    "**Pyydä** apua ja kysy tietä",
+    "Kerrokset ja maat ranskaksi"
+   ]
+  },
+  {
+   "type": "ilmio",
+   "id": "why",
+   "title": "Hiljainen laakso",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    },
+    {
+     "p": "**Miksi tutkijoita niin monesta maasta työskentelee samassa hiljaisessa laaksossa Provencessa?**",
+     "f": false
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "teoria",
+   "id": "labs",
+   "title": "Tiede Ranskassa",
+   "left": [
+    {
+     "p": "**CEA** perustettiin vuonna 1945 Charles de Gaullen aikana, aluksi atomienergiaa varten. Vuodesta 2010 nimeen ovat kuuluneet vaihtoehtoiset energiat. Yhdeksän keskusta Ranskassa (cea.fr, 2026), noin 21 000 työntekijää.",
+     "f": false
+    },
+    {
+     "p": "**CNRS** perustettiin vuonna 1939. Se on Euroopan suurin julkinen tutkimusorganisaatio (noin 33 000 työntekijää, luku vuodelta 2021) ja tekee perustutkimusta kaikilla aloilla.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/labs",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "cadarache",
+   "title": "Cadarache",
+   "left": [
+    {
+     "p": "**Cadarache** on yksi CEA:n keskuksista. Tutkimus alkoi siellä vuonna 1959, ja yli 5 000 ihmistä tekee energiaan liittyvää työtä.",
+     "f": false
+    },
+    {
+     "p": "Tutkimusaiheita ovat fissioreaktorit ja niiden polttoaine, ydinjäte, aurinkoenergia ja fuusio.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/site",
+     "credit": "Photo: Johannes Reimer, CC BY 4.0, via Wikimedia Commons",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "west",
+   "title": "WEST pitää plasmaa koossa",
+   "left": [
+    {
+     "p": "Tokamak Tore Supra (1988–2010) rakennettiin uudelleen **WEST**-laitteeksi. Sen plasmaennätykset 12.2.2025 ja 10.12.2026:",
+     "f": false
+    },
+    {
+     "fig": "kalvo/west",
+     "f": "g1"
+    },
+    {
+     "p": "Vuonna 2025 CEA kutsui sitä tokamakin plasman keston maailmanennätykseksi: 25 % pidempi kuin Kiinan EAST-laitteen tulos muutamaa viikkoa aiemmin.",
+     "f": "g1"
+    }
+   ],
+   "layout": "hero"
+  },
+  {
+   "type": "ennusta",
+   "id": "minutes",
+   "title": "Kuinka pitkä aika?",
+   "left": [
+    {
+     "p": "Helmikuussa 2025 WEST piti plasmaa koossa $1\\,337\\,\\text{s}$. **Montako minuuttia se on?**",
+     "f": false
+    },
+    {
+     "f": false,
+     "options": [
+      {
+       "text": "≈ 13 min"
+      },
+      {
+       "text": "≈ 22 min",
+       "right": true
+      },
+      {
+       "text": "≈ 39 min"
+      }
+     ]
+    },
+    {
+     "p": "$1\\,337\\,\\text{s} / 60 \\approx 22{,}3\\,\\text{min}$ eli yli 22 minuuttia.",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "iter",
+   "title": "ITER ei kuulu CEA:han",
+   "left": [
+    {
+     "p": "**ITER** on erillinen kansainvälinen organisaatio. Sen koelaitosta rakennetaan Cadarachen keskuksen viereen.",
+     "f": false
+    },
+    {
+     "p": "28. kesäkuuta 2005 Moskovassa osapuolet valitsivat Cadarachen Japanin Rokkashon sijaan. ITER-sopimus allekirjoitettiin Pariisissa 21. marraskuuta 2006.",
+     "f": true
+    },
+    {
+     "p": "Seitsemän jäsentä: Kiina, Euroopan unioni, Intia, Japani, Korea, Venäjä ja Yhdysvallat.",
+     "f": true
+    },
+    {
+     "p": "Marraskuussa 2026 tutkimuskäytön on suunniteltu alkavan vuonna 2034.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tulkitse",
+   "id": "where",
+   "title": "Missä se on?",
+   "left": [
+    {
+     "p": "**Etsi Durance, Aix-en-Provence ja tähti.**",
+     "f": false
+    },
+    {
+     "p": "Cadarache ja ITER ovat **Saint-Paul-lez-Durancen** kunnassa, Bouches-du-Rhônen departementissa Provence-Alpes-Côte d’Azurin alueella: kuivia kukkuloita ja tammimetsää, noin 35 km Aix-en-Provencesta pohjoiseen.",
+     "f": true
+    },
+    {
+     "p": "Läheiseen Manosqueen avattiin vuonna 2007 kansainvälinen koulu henkilökunnan lapsille.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/map",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "polite",
+   "title": "Kohtelias pyyntö",
+   "left": [
+    {
+     "p": "Tutkimuskeskuksessa puhut työssään oleville aikuisille, joten käytät **vous**-muotoa.",
+     "f": false
+    },
+    {
+     "p": "**Excusez-moi ! / Pardon !**",
+     "f": false
+    },
+    {
+     "p": "1. Herätä huomio, lisää madame tai monsieur.",
+     "f": false
+    },
+    {
+     "p": "**Je cherche …**",
+     "f": false
+    },
+    {
+     "p": "2. Kerro, mitä tarvitset: etsin …",
+     "f": false
+    },
+    {
+     "p": "**Où est … ?**",
+     "f": false
+    },
+    {
+     "p": "… tai: missä on …?",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**s’il vous plaît**",
+     "f": false
+    },
+    {
+     "p": "3. Ole kohtelias: kiitos, olkaa hyvä (pyynnössä).",
+     "f": false
+    },
+    {
+     "p": "**Merci beaucoup, c’est très gentil.**",
+     "f": false
+    },
+    {
+     "p": "4. Paljon kiitoksia, todella ystävällistä.",
+     "f": false
+    },
+    {
+     "p": "**Je vous en prie.**",
+     "f": false
+    },
+    {
+     "p": "Tavallinen vastaus: olkaa hyvä.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "way",
+   "title": "Suunnat",
+   "left": [
+    {
+     "symbols": [
+      [
+       "à gauche",
+       "vasemmalla"
+      ],
+      [
+       "à droite",
+       "oikealla"
+      ],
+      [
+       "tout droit",
+       "suoraan eteenpäin"
+      ],
+      [
+       "au bout du couloir",
+       "käytävän päässä"
+      ],
+      [
+       "à côté de …",
+       "jonkin vieressä"
+      ],
+      [
+       "en face de …",
+       "vastapäätä"
+      ],
+      [
+       "au rez-de-chaussée",
+       "pohjakerroksessa"
+      ],
+      [
+       "au premier étage",
+       "yhtä kerrosta ylempänä"
+      ]
+     ],
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "floor",
+   "title": "Mikä kerros?",
+   "left": [
+    {
+     "p": "Vastaanotossa sanotaan, että kokoushuone on **au premier étage**. **Jäätkö pohjakerrokseen vai menetkö kerrosta ylemmäs?**",
+     "f": false
+    },
+    {
+     "p": "Mene kerrosta ylemmäs. Suomessa premier étage on toinen kerros.",
+     "f": true
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "fig": "kalvo/floors",
+     "f": true
+    }
+   ]
+  },
+  {
+   "type": "sovella",
+   "id": "plan",
+   "title": "Löydä perille",
+   "left": [
+    {
+     "p": "Olet tähden kohdalla. **Missä kirjasto on? Sano se ranskaksi.**",
+     "f": false
+    },
+    {
+     "p": "**C’est à gauche, la deuxième porte.** Se on vasemmalla, toinen ovi.",
+     "f": true
+    },
+    {
+     "p": "**Entä missä laboratorio on?**",
+     "f": "g1"
+    },
+    {
+     "p": "**Le laboratoire est au premier étage.**",
+     "f": "g2"
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/plan",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "say",
+   "title": "Esittele ja kysy",
+   "left": [
+    {
+     "p": "**Je m’appelle … Je suis lycéen / lycéenne.**",
+     "f": false
+    },
+    {
+     "p": "Nimeni on … Olen lukiolainen.",
+     "f": false
+    },
+    {
+     "p": "**Je viens de Finlande, d’Espoo, près d’Helsinki.**",
+     "f": false
+    },
+    {
+     "p": "Olen Suomesta, Espoosta, Helsingin läheltä.",
+     "f": false
+    },
+    {
+     "p": "**Nous visitons ITER avec notre classe. J’ai rendez-vous avec …**",
+     "f": false
+    },
+    {
+     "p": "Vierailemme luokkamme kanssa ITERissä. Minulla on tapaaminen, tapaan: …",
+     "f": false
+    }
+   ],
+   "cols": "c55",
+   "right": [
+    {
+     "p": "**Qu’est-ce que vous faites ici ? Vous venez d’où ?**",
+     "f": false
+    },
+    {
+     "p": "Mitä teette täällä? Mistä olette kotoisin?",
+     "f": false
+    },
+    {
+     "p": "**Vous pouvez m’aider, s’il vous plaît ? Vous pouvez répéter plus lentement ?**",
+     "f": false
+    },
+    {
+     "p": "Voitteko auttaa minua? Voitteko toistaa hitaammin?",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "countries",
+   "title": "Mistä maasta?",
+   "left": [
+    {
+     "p": "**de** / **d’**: feminiiniset maat ja jokainen vokaalilla alkava yksikkömuotoinen maa.",
+     "f": false
+    },
+    {
+     "p": "**du**: maskuliiniset. **des**: monikolliset.",
+     "f": true
+    }
+   ],
+   "cols": "c46",
+   "right": [
+    {
+     "fig": "kalvo/countries",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

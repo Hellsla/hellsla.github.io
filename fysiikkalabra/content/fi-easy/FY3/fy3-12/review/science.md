@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8b742a9b0996ca48
+CONTENT-HASH: 87b072376cd2e6ae
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: one added sentence asks whether the numbers are model values or measurements; the model answer says they are example values of a simple model. All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+Kierros 6: energiatasapainon virkkeet. Säteilytasapaino (1361 W/m², heijastus 30 %) antaa −18,6 °C, joten "noin −18 °C" pätee mallin arvona; efektiivinen säteilylämpötila nimetään oikein, ja mitattu +15 °C erotetaan mallista. Sama kuin suomeksi ja tehtävissä.

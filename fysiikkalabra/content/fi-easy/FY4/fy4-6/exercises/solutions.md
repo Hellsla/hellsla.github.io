@@ -291,7 +291,7 @@ Väite, että tukivoima ja paino ovat aina vastakkaiset ja yhtä suuret, pätee 
 **Kaava:** Rajakulmalla $\Sigma\overline{F} = \overline{0}$. $x$: $mg\sin\alpha_0 = \mu_0 N$ ja $y$: $N = mg\cos\alpha_0$, joten $mg\sin\alpha_0 = \mu_0 mg\cos\alpha_0$. Massa supistuu ja $\mu_0 = \dfrac{\sin\alpha_0}{\cos\alpha_0} = \tan\alpha_0$, missä $\alpha_0$ on mittausten keskiarvo
 **Muunnokset:** Kulmat ovat asteina, joten muunnoksia ei tarvita. Laskimen on oltava asteiden tilassa.
 **Sijoitus:** Kulmien summa on $$\begin{aligned} &24^\circ + 26^\circ \\ &+ 25^\circ + 27^\circ + 25^\circ \\ &= 127^\circ \end{aligned}$$, joten keskiarvo on $\alpha_{0,\text{ka}} = 127^\circ : 5 = 25{,}4^\circ$ ja $\mu_0 = \tan 25{,}4^\circ = 0{,}4748$
-**Vastaus:** $0{,}47$. Vastauksessa on kaksi merkitsevää numeroa, koska kulmien keskiarvon tarkkuus on sen verran.
+**Vastaus:** $0{,}47$. Vastauksessa on kaksi merkitsevää numeroa, koska kulmat on luettu asteen tarkkuudella.
 **Järkevyys:** Yksittäisistä kulmista saadaan $\tan 24^\circ = 0{,}45$ ja $\tan 27^\circ = 0{,}51$. Keskiarvo $0{,}47$ on niiden välissä. Kokeessa ei tarvita palikan massaa, koska se supistuu. Tulos on puun ja puun väliselle lepokitkakertoimelle tavallista suuruusluokkaa.
 
 ## fy4-6-L3-04

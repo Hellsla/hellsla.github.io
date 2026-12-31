@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 47371ecc3a026e50
+CONTENT-HASH: 4e55b9239e171522
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: own 390 px element captures of the current preview page: Ennuste 2 prompt and options; natural wording, maths renders, no clipping, no KaTeX errors, page width 390 px.
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.

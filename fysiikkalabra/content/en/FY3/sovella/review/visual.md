@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7200cdcbc6ada389
+CONTENT-HASH: b0e4adf743fdf7db
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] solar collector, part d rubric (carried, not re-checked) — "the power received from the sun" — capitalise "Sun" as elsewhere on the page.
+- [Minor] content/en/FY3/sovella/tasks.json, solar collector, part d rubric — "the power received from the sun" — capitalise "Sun" as elsewhere on the page.
 
 ## Checked
-- Narrow delta, as instructed: only s2 d, the substitution row result 0.031 → 0.032 (the sole content diff since the previous report).
-- Own captures of that step at 390 and 1280 px from the built en page: 0.032 on its own aligned row, m_v/m fraction and units intact, nothing clipped; no horizontal overflow or maths errors.
-- The rest rests on the previous PASS (b21aed0cbc65a37d).
+- Delta (kierros6): aurinkokeräintehtävän johdanto (kohtisuorassa säteitä vastaan); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 9-sovella-en-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

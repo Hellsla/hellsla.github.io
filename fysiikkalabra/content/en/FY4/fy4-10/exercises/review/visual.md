@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cf0e7028a4fd0b99
+CONTENT-HASH: dc8e1799773cda3e
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: cf0e7028a4fd0b99
 (none)
 
 ## Checked
-- Delta only. Own 390 px element captures from preview/en/fy4-10.html, details opened: the bullet-and-block solution (0.2018 m = 20.18 cm), the skidding-cars solution with its "Model answer" label, the cart-friction solution (1.958 m/s²).
-- 390 and 1280 px: page scroll width equals the viewport, no .katex-error. The 1280 px crops and contact sheets were not opened.
+- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava) and the two "cannot be assumed to be conserved" sentences: language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

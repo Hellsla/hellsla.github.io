@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 381aff4bf714b0eb
+CONTENT-HASH: 6301fb7e1ab14540
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- Earlier blocking 1 fixed: the light meets the grating perpendicularly in both variants and all three languages. This is the condition for d·sin θ = kλ, and with the screen parallel to the grating for tan θ = x/L.
-- Earlier polish item (condition only in the picture of ensimmainen) fixed by the same change.
-- Template unchanged. All 8 tests, 600 rows and their error values recomputed with exact decimals: agree. Range 401–749 nm, visible light.
+batch delta review of the 121.8 language corrections: both principle rows give the path difference of light from adjacent slits, in agreement with d sin θ = kλ.

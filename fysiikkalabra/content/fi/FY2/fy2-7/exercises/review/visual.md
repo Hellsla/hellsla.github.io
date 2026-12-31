@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c74c4eba4ccdf53b
+CONTENT-HASH: 61e38bb7a26748b6
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (about line 182) — "häviöteho pienenee $256$. osaan" reads like a sentence break — write "kahdessadasviideskymmenesosaan" or "$256$ kertaa pienemmäksi".
-- [Minor] solutions.md:385 (fy2-7-L2-11) — "parikymmentä gigajoulea (noin $16\,\text{GJ}$)" is loose — write "toistakymmentä gigajoulea".
+- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (carried): "häviöteho pienenee $256$. osaan" → "häviöteho on lopuksi enää $\tfrac{1}{256}$ alkuperäisestä".
+- [Minor] solutions.md, fy2-7-L2-11 (carried): "kertyy parikymmentä gigajoulea (noin $16\,\text{GJ}$)" → "kertyy toistakymmentä gigajoulea (noin $16\,\text{GJ}$)".
 
 ## Checked
-- Delta: own 390 px captures with solutions open: fy2-7-L2-06 (7-15, re-broken chains aligned and fit), L2-11 (7-20); no overflow or KaTeX errors.
-- L2-10 "luottaminen" judged from the diff.
+- Delta: changed text from the diff, read in full.
+- contact-6 and contact-7 of the lesson's review/shots (L2 and L3, solutions open, reduced size): new sentences and chains fit; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

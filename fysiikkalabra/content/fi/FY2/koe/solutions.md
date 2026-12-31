@@ -1,13 +1,13 @@
 ## fy2-k1
 
 ### a)
-**Perustelu:** Pyöräilijä polkee lihaksillaan, joiden energia on peräisin ravinnon kemiallisesta energiasta. Polkeminen antaa pyörälle liike-energiaa, dynamo muuttaa osan pyörän liike-energiasta sähköenergiaksi, ja lamppu muuttaa sähköenergian säteilyenergiaksi eli valoksi (ja lämmöksi). Ensimmäinen vaihtoehto unohtaa, mistä sähkö tulee.
+**Perustelu:** Pyöräilijä polkee lihaksillaan, joiden energia on peräisin ravinnon kemiallisesta energiasta. Polkeminen antaa pyörälle liike-energiaa, dynamo muuttaa osan pyörän liike-energiasta sähköenergiaksi, ja lamppu muuttaa sähköenergian säteilyenergiaksi eli valoksi (ja lämmöksi). Ensimmäisessä vaihtoehdossa ei oteta huomioon, mistä sähkö on peräisin.
 
 ### b)
-**Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä, mutta se muuttuu muotoon, josta pallo ei saa sitä takaisin liikkeeseen. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle; se vaatii, että kaikkien energiamuotojen summa pysyy samana.
+**Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä, mutta se muuttuu muotoon, josta sitä ei saada takaisin pallon liike-energiaksi. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle; se vaatii, että kaikkien energiamuotojen summa pysyy samana.
 
 ### c)
-**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaus $12\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
+**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaukseksi saadaan $12\,\text{kJ}$, jos wattituntia luullaan kilojouleksi.
 
 ### d)
 **Perustelu:** Energia on teho kertaa aika: LED-lamppu kuluttaa $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ ja hehkulamppu $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. Hehkulamppu kuluttaa enemmän, vaikka se palaa vain kymmenesosan ajasta. Pelkkä teho tai pelkkä aika ei ratkaise.
@@ -22,7 +22,7 @@
 **Perustelu:** Vapautuva energia on $E = Hm$. Kun lämpöarvo puolittuu ja massa kaksinkertaistuu, $E = \tfrac{H}{2} \cdot 2m = Hm$, eli energia pysyy samana.
 
 ### h)
-**Perustelu:** Vesivoimalan tehoa voidaan säätää nopeasti, koska vettä voidaan varastoida patoaltaisiin ja juoksuttaa turbiinien läpi tarpeen mukaan. Aurinko- ja tuulivoiman tuotanto riippuu säästä, eikä niitä voi lisätä tarpeen mukaan. Ydinvoima tuottaa tasaista perusvoimaa, eikä sen tehoa yleensä säädetä nopeasti.
+**Perustelu:** Vesivoimalan tehoa voidaan säätää nopeasti, koska vettä voidaan varastoida patoaltaisiin ja juoksuttaa turbiinien läpi tarpeen mukaan. Aurinko- ja tuulivoiman tuotanto riippuu säästä, eikä sitä voi lisätä tarpeen mukaan. Ydinvoima tuottaa tasaista perusvoimaa, eikä sen tehoa yleensä säädetä nopeasti.
 
 ### i)
 **Perustelu:** Häviöteho on $0{,}025 \cdot 500\,\text{MW} = 12{,}5\,\text{MW}$. Vaihtoehto $487{,}5\,\text{MW}$ on perille tuleva teho, ei häviö.
@@ -111,7 +111,7 @@ $$
 **Muunnokset:** $1\,\text{kWh} = 3{,}6\,\text{MJ}$, joten $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$
 **Sijoitus:** $m = \dfrac{64\,800\,\text{MJ}}{0{,}85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} \approx 4480\,\text{kg}$
 **Vastaus:** Pellettejä tarvitaan noin $4500\,\text{kg} = 4{,}5\,\text{t}$ vuodessa, kaksi merkitsevää numeroa kuten lämpöarvossa.
-**Järkevyys:** Noin $12\,\text{kg}$ päivässä on muutaman pellettisäkin luokkaa viikossa, mikä on omakotitalolle uskottava.
+**Järkevyys:** Kulutus on noin $12\,\text{kg}$ päivässä eli muutama pellettisäkki viikossa, mikä on omakotitalolle uskottavaa.
 
 ### b)
 **Annettu:** $E_\text{hyöty} = 18\,000\,\text{kWh}$, $\eta = 0{,}90$, $H = 40{,}6\,\text{MJ/kg}$
@@ -142,13 +142,13 @@ m &= \dfrac{e\,E_\text{hyöty}}{\eta}
 $$
 **Muunnokset:** $E_\text{hyöty} = 18\,000 \cdot 3{,}6\,\text{MJ} = 64\,800\,\text{MJ}$; $1\,000\,\text{g} = 1\,\text{kg}$
 **Sijoitus:** Pelletit: $m = \dfrac{112\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}85} \approx 8{,}54 \cdot 10^{6}\,\text{g} \approx 8540\,\text{kg}$. Öljy: $m = \dfrac{74\,\tfrac{\text{g}}{\text{MJ}} \cdot 64\,800\,\text{MJ}}{0{,}90} \approx 5{,}33 \cdot 10^{6}\,\text{g} \approx 5330\,\text{kg}$
-**Vastaus:** Pelletit vapauttavat poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljy noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa; kaksi merkitsevää numeroa, koska päästökerroin $74\,\text{g/MJ}$ on annettu kahdella.
-**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama; loppu tulee pelletin pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykselle.
+**Vastaus:** Pelleteistä vapautuu poltettaessa noin $8500\,\text{kg} = 8{,}5\,\text{t}$ ja öljystä noin $5300\,\text{kg} = 5{,}3\,\text{t}$ hiilidioksidia vuodessa; kaksi merkitsevää numeroa, koska päästökerroin $74\,\text{g/MJ}$ on annettu kahdella numerolla.
+**Järkevyys:** Pellettien päästö on noin $1{,}6$-kertainen öljyyn verrattuna, ja päästökertoimien suhde $\tfrac{112}{74} \approx 1{,}5$ on lähes sama; loppu erosta johtuu pellettikattilan pienemmästä hyötysuhteesta. Tonnien suuruusluokka sopii omakotitalon lämmitykseen.
 
 ### d)
 **Kysytty:** millä edellytyksillä pellettilämmitys voi olla ilmaston kannalta öljylämmitystä parempi
 **Periaate:** Ilmastovaikutus riippuu siitä, lisääkö poltto ilmakehän hiilidioksidia pysyvästi vai sitoutuuko hiili takaisin, ja siitä, millä aikavälillä asiaa tarkastellaan.
-**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista viime vuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta ja metsän hiilivarasto ei pienene, esimerkiksi jos pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso ratkaisee: koska poltossa vapautuu energiaa kohti enemmän hiilidioksidia kuin öljystä ja sitoutuminen kestää vuosikymmeniä, lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä; lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
+**Mallivastaus:** Pellettien hiili on peräisin puusta, joka on sitonut sen ilmakehän hiilidioksidista viime vuosikymmeninä. Öljyn hiili taas on ollut miljoonia vuosia maan alla, ja sen poltto lisää ilmakehän hiilidioksidia pysyvästi. Pellettilämmitys voi olla ilmaston kannalta parempi vain, jos hakatun puun tilalle kasvaa uutta puuta ja metsän hiilivarasto ei pienene, esimerkiksi jos pelletit tehdään sahauksen sivutuotteista eikä metsää hakata niitä varten lisää. Tarkastelujakso ratkaisee: pelleteistä vapautuu poltossa energiaa kohti enemmän hiilidioksidia kuin öljystä, ja sen sitoutuminen takaisin kestää vuosikymmeniä. Siksi pellettien poltto lisää lyhyellä aikavälillä ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Puun uusiutuvuus ei siis takaa ilmastohyötyä automaattisesti, eikä pellettilämmitys ole päästötöntä; lisäksi pellettien valmistus ja kuljetus vaativat energiaa.
 
 ### Yleisiä virheitä
 - Hyötysuhteella kerrotaan, kun pitäisi jakaa, jolloin polttoainetta näyttää tarvittavan vähemmän kuin lämpöä.
@@ -269,13 +269,13 @@ $$
 \end{aligned}
 $$
 
-mikä on yli $10$ kertaa epävarmuus $40\,\text{kWh}$ ja välit ovat kaukana toisistaan. Siksi kesäkuussa tuotettiin varmasti enemmän kuin syyskuussa.
+mikä on yli $10$-kertainen epävarmuuteen $40\,\text{kWh}$ verrattuna, ja välit ovat kaukana toisistaan. Siksi kesäkuussa tuotettiin varmasti enemmän kuin syyskuussa.
 
 ### Yleisiä virheitä
 - Pienikin ero lukemissa tulkitaan todelliseksi, vaikka se on epävarmuutta pienempi.
 - Kuukausituotannot yhdistetään viivalla tai niihin sovitetaan suora.
 - Keskiteho lasketaan jakamalla vuosituotanto $12$ kuukaudella, jolloin yksikkö on kilowattitunti kuukaudessa eikä teho.
-- Huipputeho luullaan tehoksi, jolla paneelit tuottavat koko ajan.
+- Huipputehoa luullaan tehoksi, jolla paneelit tuottavat sähköä koko ajan.
 
 ## fy2-k5
 
@@ -286,8 +286,8 @@ mikä on yli $10$ kertaa epävarmuus $40\,\text{kWh}$ ja välit ovat kaukana toi
 **Kaava:** $E = Pt$
 **Muunnokset:** $t = 365 \cdot 24\,\text{h} = 8760\,\text{h}$ ja $1\,\text{GWh} = 1000\,\text{MWh}$
 **Sijoitus:** $E = 20\,\text{MW} \cdot 8760\,\text{h} = 175\,200\,\text{MWh} = 175{,}2\,\text{GWh}$
-**Vastaus:** Palvelimet käyttävät vuodessa noin $180\,\text{GWh} = 1{,}8 \cdot 10^{2}\,\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\,\text{MW}$ on annettu kahdella (vuoden pituus on tarkka). Jatkossa käytetään laskettua arvoa $175{,}2\,\text{GWh}$.
-**Järkevyys:** Sama määrä kuin noin $12\,000$ omakotitalon vuoden sähkönkulutus, mikä on suuren datakeskuksen luokkaa.
+**Vastaus:** Palvelimet käyttävät vuodessa noin $180\,\text{GWh} = 1{,}8 \cdot 10^{2}\,\text{GWh}$, kaksi merkitsevää numeroa, koska teho $20\,\text{MW}$ on annettu kahdella numerolla (vuoden pituus on tarkka). Jatkossa käytetään laskettua arvoa $175{,}2\,\text{GWh}$.
+**Järkevyys:** Tulos vastaa noin $12\,000$ omakotitalon vuotuista sähkönkulutusta, mikä on suurelle datakeskukselle uskottavaa.
 
 ### b)
 **Kysytty:** mihin palvelinten käyttämä sähköenergia päätyy ja miksi kaikkea ei saada talteen
@@ -307,7 +307,7 @@ N &= \dfrac{0{,}70 \cdot E}{E_\text{talo}}
 $$
 **Muunnokset:** $1\,\text{GWh} = 10^{6}\,\text{kWh}$, joten $0{,}70 \cdot 175{,}2\,\text{GWh} \approx 122{,}6\,\text{GWh} = 122{,}6 \cdot 10^{6}\,\text{kWh}$
 **Sijoitus:** $N = \dfrac{122{,}6 \cdot 10^{6}\,\text{kWh}}{15\,000\,\text{kWh}} \approx 8200$
-**Vastaus:** Talteen otetulla lämmöllä voitaisiin lämmittää noin $8200$ omakotitaloa ($8176 \approx 8{,}2 \cdot 10^{3}$, kaksi merkitsevää numeroa kuten tehossa). Pyöristetystä arvosta $180\,\text{GWh}$ lähtevä laskenta antaa $8400$, joka hyväksytään.
+**Vastaus:** Talteen otetulla lämmöllä voitaisiin lämmittää noin $8200$ omakotitaloa ($8176 \approx 8{,}2 \cdot 10^{3}$, kaksi merkitsevää numeroa kuten tehossa). Jos lasketaan pyöristetyllä arvolla $180\,\text{GWh}$, saadaan $8400$, joka myös hyväksytään.
 **Järkevyys:** Talteen saatu lämpöteho on keskimäärin $0{,}70 \cdot 20\,\text{MW} = 14\,\text{MW}$, mikä on pienen kaupungin kaukolämmön luokkaa.
 
 ### d)
@@ -350,7 +350,7 @@ $$, joten sähköä vietiin.
 ### c)
 **Kysytty:** miten järjestelmä sopeutui tuulen heikkenemiseen
 **Periaate:** Tuotannon ja kulutuksen on oltava joka hetki tasapainossa. Säädettävä tuotanto ja tuonti tasaavat vaihtelua.
-**Mallivastaus:** Tuulivoiman teho laski kello $3$:n $5600\,\text{MW}$:sta kello $18$:n $900\,\text{MW}$:iin, ja samaan aikaan kulutus kasvoi $10\,200\,\text{MW}$:sta $13\,500\,\text{MW}$:iin. Vesivoiman tuotanto yli kaksinkertaistui ($1300 \to 2900\,\text{MW}$): vesivoimaa voidaan säätää nopeasti, koska vettä voidaan pidättää altaissa tuulisina tunteina ja juoksuttaa tarpeen mukaan. Muu tuotanto, esimerkiksi lämpövoimalat, lisäsi tehoaan $1000\,\text{MW}$. Ydinvoiman teho pysyi samana, koska se tuottaa tasaista perusvoimaa. Loppu vaje katettiin tuonnilla: yön $3500\,\text{MW}$:n vienti kääntyi illalla $1900\,\text{MW}$:n tuonniksi.
+**Mallivastaus:** Tuulivoiman teho laski kello $3$:n $5600\,\text{MW}$:sta kello $18$:n $900\,\text{MW}$:iin, ja samaan aikaan kulutus kasvoi $10\,200\,\text{MW}$:sta $13\,500\,\text{MW}$:iin. Vesivoiman tuotanto yli kaksinkertaistui ($1300 \to 2900\,\text{MW}$): vesivoimaa voidaan säätää nopeasti, koska vettä voidaan pidättää altaissa tuulisina tunteina ja juoksuttaa tarpeen mukaan. Muu tuotanto, esimerkiksi lämpövoimalat, lisäsi tehoaan $1000\,\text{MW}$. Ydinvoiman teho pysyi samana, koska se tuottaa tasaista perusvoimaa. Loput vajeesta katettiin tuonnilla: yön $3500\,\text{MW}$:n vienti kääntyi illalla $1900\,\text{MW}$:n tuonniksi.
 
 ### d)
 **Annettu:** tuulivoimaa $9000\,\text{MW}$ ja osuus $30\,\%$, ydinvoimaa $4400\,\text{MW}$ ja osuus $90\,\%$
@@ -365,8 +365,8 @@ E &= \text{osuus} \cdot P \cdot t
 $$
 **Muunnokset:** $t = 8760\,\text{h}$ ja $1\,\text{TWh} = 10^{6}\,\text{MWh}$
 **Sijoitus:** Tuuli: $E = 0{,}30 \cdot 9000\,\text{MW} \cdot 8760\,\text{h} \approx 23{,}7 \cdot 10^{6}\,\text{MWh} \approx 24\,\text{TWh}$. Ydin: $E = 0{,}90 \cdot 4400\,\text{MW} \cdot 8760\,\text{h} \approx 34{,}7 \cdot 10^{6}\,\text{MWh} \approx 35\,\text{TWh}$.
-**Vastaus:** Vaikka tuulivoiman teho on suurempi, se tuottaa vuodessa noin $24\,\text{TWh}$ ja ydinvoima noin $35\,\text{TWh}$. Lisäksi tuulivoiman tuotanto vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy, joten tyynellä säällä tarvitaan säätövoimaa, varastointia tai tuontia. Väite ei siis pidä sellaisenaan: tuulivoima voisi korvata ydinvoiman vain, jos tuulivoimaa olisi selvästi enemmän ja lisäksi säätövoimaa ja varastoja.
-**Järkevyys:** Tulosten suuruusluokka, kymmeniä terawattitunteja, vastaa Suomen vuotuisen sähkönkulutuksen (noin $80\,\text{TWh}$) merkittäviä osia.
+**Vastaus:** Vaikka tuulivoiman teho on suurempi, se tuottaa vuodessa noin $24\,\text{TWh}$ ja ydinvoima noin $35\,\text{TWh}$. Lisäksi tuulivoiman tuotanto vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy, joten tyynellä säällä tarvitaan säätövoimaa, varastointia tai tuontia. Väite ei siis pidä sellaisenaan paikkaansa: tuulivoima voisi korvata ydinvoiman vain, jos tuulivoimaa olisi selvästi enemmän ja lisäksi olisi säätövoimaa ja varastoja.
+**Järkevyys:** Tulokset ovat kymmeniä terawattitunteja eli merkittävä osa Suomen vuotuisesta sähkönkulutuksesta (noin $80\,\text{TWh}$), mikä on uskottavaa.
 
 ### Yleisiä virheitä
 - Teho ja energia sekoitetaan: verrataan asennettuja tehoja kuin ne olisivat vuosituotantoja.
@@ -383,7 +383,7 @@ $$
 ### b)
 **Annettu:** $P = 150\,\text{W}$, $t = 1\,\text{h}$, $\eta = 0{,}25$, banaani $0{,}45\,\text{MJ}$
 **Kysytty:** ravintoenergia $E_\text{ravinto}$ ja banaanien määrä
-**Periaate:** Lihasten antama energia on teho kertaa aika. Lihakset muuttavat vain neljäsosan ravinnon energiasta polkemiseksi, joten ravintoenergiaa kuluu nelinkertaisesti.
+**Periaate:** Lihasten antama energia on teho kertaa aika. Lihakset muuttavat vain neljäsosan ravinnon energiasta polkemisen hyötyenergiaksi, joten ravintoenergiaa kuluu neljä kertaa niin paljon kuin hyötyenergiaa saadaan.
 **Kaava:** $$
 \begin{aligned}
 E &= Pt \\
@@ -410,7 +410,7 @@ $$
 **Muunnokset:** $0{,}67\,\text{h} = 0{,}67 \cdot 60\,\text{min} \approx 40\,\text{min}$
 **Sijoitus:** $t = \dfrac{0{,}80 \cdot 500\,\text{Wh}}{150\,\text{W}} \approx 2{,}67\,\text{h}$
 **Vastaus:** Akku riittää noin $2{,}7\,\text{h}$ eli noin $2\,\text{h}\ 40\,\text{min}$.
-**Järkevyys:** Täysi akku sisältää vähemmän energiaa ($1{,}8\,\text{MJ}$) kuin tunnin polkemisen ravintoenergia ($2{,}2\,\text{MJ}$), mutta moottori käyttää sen paljon paremmalla hyötysuhteella, joten se jaksaa pidempään. Tavallinen sähköavusteinen pyörä vain avustaa polkemista, joten siinä pyöräilijä polkee itsekin ja akku riittää vielä pidempään.
+**Järkevyys:** Täydessä akussa on vähemmän energiaa ($1{,}8\,\text{MJ}$) kuin tunnin polkemiseen kuluu ravintoenergiaa ($2{,}2\,\text{MJ}$), mutta moottori käyttää sen paljon paremmalla hyötysuhteella, joten akku riittää pidempään. Tavallinen sähköavusteinen pyörä vain avustaa polkemista, joten siinä pyöräilijä polkee itsekin ja akku riittää vielä pidempään.
 
 ### d)
 **Kysytty:** kumpi on energian kannalta tehokkaampi ja mitä pelkkä hyötysuhdevertailu ohittaa

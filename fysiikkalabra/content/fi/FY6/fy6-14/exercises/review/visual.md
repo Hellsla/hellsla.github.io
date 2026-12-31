@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 21aeeb7cf0237109
+CONTENT-HASH: 4a7d51c844348cdc
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L2-01, L3-05; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+Batch delta review of the FY6 language pass: feedback on the voltage across the two LEDs in series. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

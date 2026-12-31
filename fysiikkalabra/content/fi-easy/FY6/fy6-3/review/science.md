@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ed62a63495a9d5b6
+CONTENT-HASH: a9e5e3432ce33a65
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: the prompt's new last sentence ("Kerro myös, ovatko luvut mallin arvoja vai mittaustuloksia") agrees with the last criterion, and the model answer's last two sentences answer it with the assumptions. No number changed; simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: read all 1 changed rows of this item in their context. Only the title "3. Selitä ja sovella" changed; it fits the task, no physics changed.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

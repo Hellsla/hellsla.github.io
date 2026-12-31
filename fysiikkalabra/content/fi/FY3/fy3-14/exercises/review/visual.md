@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 318afc30780f2bef
+CONTENT-HASH: f2430ee1450bdc4d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: cards 9-10 (85 % remark) and 9-16 ("Opiskelija") at 390 px, solutions open; 9-16 also at 1280 px.
-- Text and maths render; nothing clipped.
-- Own captures from the current preview page (packet contact sheets not opened). Hash same at start and end.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+- Delta (kierros6): Järkevyys-rivin loppu (800 W:n kuumennin); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 7-reason-fi-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

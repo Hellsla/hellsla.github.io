@@ -500,7 +500,7 @@ Vauhti pienenee, koska nopeus ja kiihtyvyys ovat vastakkaissuuntaiset.
 
 ### Kulmakerroin ja pinta-ala
 
-Kaarevan $(t,x)$-kuvaajan hetkellinen nopeus on tangentin kulmakerroin $k$. Kahden käyrän pisteen kautta laskettu suhde on keskinopeus. Siirtymä on $(t,v)$-kuvaajan ja aika-akselin välinen pinta-ala, ja akselin alapuolinen osa lasketaan negatiivisena.
+Kun $(t,x)$-kuvaaja on kaareva, hetkellinen nopeus on tangentin kulmakerroin $k$. Käyrän kahdesta pisteestä laskettu suhde on keskinopeus. Siirtymä on $(t,v)$-kuvaajan ja aika-akselin välinen pinta-ala, ja akselin alapuolinen osa lasketaan negatiivisena.
 
 ```pysahdy
 Osa $(t,v)$-kuvaajasta on aika-akselin alapuolella. Miten tämä osa vaikuttaa siirtymään?
@@ -618,7 +618,7 @@ Mittauspisteisiin sovitetaan suora tai toisen asteen polynomi $x = A\,t^2 + B\,t
 - **Negatiivinen kiihtyvyys luetaan aina hidastumiseksi.** Vauhti pienenee vain, kun kiihtyvyys ja nopeus ovat vastakkaissuuntaiset.
 - **Lakipisteessä kiihtyvyys on nolla.** Nopeus on hetken nolla, mutta kiihtyvyys on yhä $g$ alaspäin.
 - **$(t,v)$-kuvaajien leikkauspiste luetaan kohtaamiseksi.** Siinä nopeudet ovat yhtä suuret; kohtaamisessa yhtä suuria ovat paikat.
-- **Yksiköt sekaisin.** Muunna ennen sijoitusta sijoittamalla: $$
+- **Yksiköt sekaisin.** Muunna yksiköt ennen kuin sijoitat luvut kaavaan: $$
 \begin{aligned}
 &72\,\text{km/h} \\
 &= \dfrac{72 \cdot 1000\,\text{m}}{3600\,\text{s}} \\

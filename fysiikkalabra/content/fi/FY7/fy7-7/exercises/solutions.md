@@ -50,8 +50,8 @@
 
 ## fy7-7-L1-06
 **Kysytty:** mikä väite pistorasian jännitteestä $230\,\text{V}$ on oikein.
-**Periaate:** Vaihtojännite ilmoitetaan tehollisarvona: tehollinen arvo on se tasajännite, joka tuottaisi vastukseen saman keskimääräisen tehon. Sinimuotoisen jännitteen huippuarvo on tehollista arvoa $\sqrt{2}$-kertainen, joten se on suurempi kuin tehollinen arvo. Jännitteen keskiarvo jakson yli on nolla, joten se ei kelpaa jännitteen suuruuden mitaksi.
-**Mallivastaus:** Luku $230\,\text{V}$ on tehollinen arvo: se tuottaa saman tehon kuin tasajännite, ja huippuarvo on suurempi, noin $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. Väite, jonka mukaan luku olisi huippuarvo, on väärin, koska mittarit näyttävät tehollisarvon. Väite keskiarvosta on väärin, koska keskiarvo on nolla. Väite, jonka mukaan huippuarvo olisi tehollista arvoa pienempi, on väärin, koska huippuarvo on tehollista arvoa suurempi.
+**Periaate:** Vaihtojännite ilmoitetaan tehollisarvona: tehollinen arvo on se tasajännite, joka tuottaisi vastukseen saman keskimääräisen tehon. Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna, joten se on suurempi kuin tehollinen arvo. Jännitteen keskiarvo jakson yli on nolla, joten se ei kelpaa jännitteen suuruuden mitaksi.
+**Mallivastaus:** Luku $230\,\text{V}$ on tehollinen arvo: jännite tuottaa vastukseen saman keskimääräisen tehon kuin $230\,\text{V}$:n tasajännite, ja huippuarvo on suurempi, noin $230\,\text{V} \cdot \sqrt{2} \approx 325\,\text{V}$. Väite, jonka mukaan luku olisi huippuarvo, on väärin, koska mittarit näyttävät tehollisarvon. Väite keskiarvosta on väärin, koska keskiarvo on nolla. Väite, jonka mukaan huippuarvo olisi tehollista arvoa pienempi, on väärin, koska huippuarvo on tehollista arvoa suurempi.
 
 ## fy7-7-L1-07
 **Annettu:** pyörimisnopeus $3000$ kierrosta minuutissa
@@ -60,7 +60,7 @@
 **Kaava:** $f = \dfrac{n}{t}$ ja $T = \dfrac{1}{f}$
 **Muunnokset:** $t = 1\,\text{min} = 60\,\text{s}$ ja lopuksi $1\,\text{s} = 1000\,\text{ms}$
 **Sijoitus:** $f = \dfrac{3000}{60\,\text{s}} = 50\,\text{Hz}$ ja $T = \dfrac{1}{50\,\tfrac{1}{\text{s}}} = 0{,}020\,\text{s} = 0{,}020 \cdot 1000\,\text{ms} = 20\,\text{ms}$
-**Vastaus:** $20\,\text{ms}$, lukema $3000$ kierrosta minuutissa on tarkka, joten tulos on täsmälleen $20\,\text{ms}$.
+**Vastaus:** $20\,\text{ms}$. Lukema $3000$ kierrosta minuutissa on tarkka, joten tulos on täsmälleen $20\,\text{ms}$.
 **Järkevyys:** Taajuus $50\,\text{Hz}$ on sähköverkon taajuus, ja sen jaksonaika on $20\,\text{ms}$. Tarkistus: $50 \cdot 20\,\text{ms} = 1000\,\text{ms} = 1\,\text{s}$.
 
 ## fy7-7-L1-08
@@ -117,7 +117,7 @@
 ## fy7-7-L2-05
 **Annettu:** taulukon $14$ mittapistettä, joissa jännite $e$ ajan $t$ funktiona; jännite on sinimuotoinen
 **Kysytty:** a) jaksonaika $T$ ja taajuus $f$, b) huippuarvo $e_0$, c) tehollinen arvo $U$ voltteina
-**Periaate:** Sinimuotoisen jännitteen jaksonaika on aika, jonka kuluttua jännite on samassa arvossa ja kulkee samaan suuntaan. Huippuarvo on jännitteen itseisarvon suurin arvo, ja tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
+**Periaate:** Sinimuotoisen jännitteen jaksonaika on aika, jonka kuluttua jännitteellä on taas sama arvo ja se muuttuu samaan suuntaan. Huippuarvo on jännitteen itseisarvon suurin arvo, ja tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
 **Taulukon lukeminen:** Taulukossa jännite on nolla ja nousemassa hetkellä $0\,\text{ms}$ (arvo $0{,}1\,\text{V}$) ja uudelleen hetkellä $24\,\text{ms}$ (arvo $0{,}0\,\text{V}$), joten $T = 24\,\text{ms}$. Jännite on nolla myös hetkellä $12\,\text{ms}$ (arvo $-0{,}1\,\text{V}$) eli puolen jakson kohdalla. Suurin jännite on $8{,}4\,\text{V}$ hetkellä $6\,\text{ms}$ ja pienin $-8{,}4\,\text{V}$ hetkellä $18\,\text{ms}$, joten $e_0 = 8{,}4\,\text{V}$.
 **Kaava:** $f = \dfrac{1}{T}$ ja $U = \dfrac{e_0}{\sqrt{2}}$
 **Muunnokset:** $T = 24\,\text{ms} = 24 \cdot 0{,}001\,\text{s} = 0{,}024\,\text{s}$
@@ -132,20 +132,20 @@
 **Kaava:** $$\begin{aligned} e_{0,1} &= NBA \cdot 2\pi f_1 \\ e_{0,2} &= NBA \cdot 2\pi f_2 \\ \dfrac{e_{0,2}}{e_{0,1}} &= \dfrac{f_2}{f_1} \\ e_{0,2} &= e_{0,1} \cdot \dfrac{f_2}{f_1} \end{aligned}$$ ja $$\begin{aligned} \text{poikkeama} &= \dfrac{|e_{0,\text{ennuste}} - e_{0,\text{mitattu}}|}{e_{0,\text{ennuste}}} \\ &\cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: suhde $f_2 : f_1$ on lukuarvo.
 **Sijoitus:** a) $e_{0,\text{ennuste}} = 4{,}1\,\text{V} \cdot \dfrac{10{,}0\,\text{Hz}}{5{,}0\,\text{Hz}} = 8{,}2\,\text{V}$. b) $$\begin{aligned} \text{poikkeama} &= \dfrac{|8{,}2\,\text{V} - 8{,}0\,\text{V}|}{8{,}2\,\text{V}} \cdot 100\,\% \\ &= 2{,}44\,\% \end{aligned}$$
-**Vastaus:** Poikkeama on $2{,}4\,\%$. c) Jännitteen taajuus on sama kuin pyörimistaajuus, joten sekin kaksinkertaistuu: jaksonaika puolittuu arvosta $200\,\text{ms}$ arvoon $100\,\text{ms}$. Kunkin huippuarvon lukemisen epävarmuus on $\pm 0{,}1\,\text{V}$. Ennuste $2 \cdot 4{,}1\,\text{V}$ kaksinkertaistaa lukeman epävarmuuden ($\pm 0{,}2\,\text{V}$), ja mitatun arvon epävarmuus $\pm 0{,}1\,\text{V}$ lisäksi, joten yhteensä epävarmuus on noin $\pm 0{,}3\,\text{V}$.
+**Vastaus:** Poikkeama on $2{,}4\,\%$. c) Jännitteen taajuus on sama kuin pyörimistaajuus, joten sekin kaksinkertaistuu: jaksonaika puolittuu arvosta $200\,\text{ms}$ arvoon $100\,\text{ms}$. Kunkin huippuarvon lukemisen epävarmuus on $\pm 0{,}1\,\text{V}$. Ennuste $2 \cdot 4{,}1\,\text{V}$ kaksinkertaistaa lukeman epävarmuuden ($\pm 0{,}2\,\text{V}$). Kun siihen lisätään mitatun arvon epävarmuus $\pm 0{,}1\,\text{V}$, epävarmuus on yhteensä noin $\pm 0{,}3\,\text{V}$.
 
 Erotus $0{,}2\,\text{V}$ on tätä pienempi, joten mittaus ei poikkea ennusteesta enempää kuin lukematarkkuus sallii: eroa verrannollisuudesta ei voida osoittaa, ja mittaus on sopusoinnussa ennusteen kanssa.
 **Järkevyys:** Kaksinkertaisella taajuudella huippuarvo on lähes kaksinkertainen: $8{,}0 : 4{,}1 = 1{,}95$. Jos huippuarvo olisi riippunut taajuudesta jotenkin muuten, esimerkiksi neliöllisesti, tulos olisi ollut noin $16\,\text{V}$.
 
 ## fy7-7-L2-07
-**Annettu:** lampun teho $P = 60\,\text{W}$, verkkojännite $230\,\text{V}$; oppilaan ratkaisussa $230\,\text{V}$ on tulkittu huippuarvoksi ja virraksi on saatu $0{,}37\,\text{A}$
-**Kysytty:** a) oppilaan virhe, b) lampun virran tehollinen arvo $I$ ampeereina
-**Periaate:** Verkkojännite $230\,\text{V}$ on jo tehollinen arvo, koska vaihtojännite ilmoitetaan tehollisarvona. Hehkulamppu on resistiivinen kuorma, joten keskimääräinen teho lasketaan tehollisarvoista kuten tasavirralla, $P = UI$, joten virran tehollinen arvo saadaan suoraan tehosta ja tehollisesta jännitteestä. Huippuarvolla ei tarvitse laskea mitään.
+**Annettu:** lampun teho $P = 60\,\text{W}$, verkkojännite $230\,\text{V}$; opiskelijan ratkaisussa $230\,\text{V}$ on tulkittu huippuarvoksi ja virraksi on saatu $0{,}37\,\text{A}$
+**Kysytty:** a) opiskelijan virhe, b) lampun virran tehollinen arvo $I$ ampeereina
+**Periaate:** Verkkojännite $230\,\text{V}$ on jo tehollinen arvo, koska vaihtojännite ilmoitetaan tehollisarvona. Hehkulamppu on resistiivinen kuorma, joten keskimääräinen teho lasketaan tehollisarvoista kuten tasavirralla, $P = UI$. Virran tehollinen arvo saadaan siis suoraan tehosta ja tehollisesta jännitteestä. Huippuarvolla ei tarvitse laskea mitään.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $I = \dfrac{60\,\text{W}}{230\,\text{V}} = 0{,}2609\,\text{A}$
-**Vastaus:** a) Oppilas piti verkkojännitettä huippuarvona ja jakoi sen luvulla $\sqrt{2}$, vaikka pistorasian jännite on jo tehollinen arvo. Tehollinen jännite on siis $230\,\text{V}$, ei $163\,\text{V}$, ja liian pienellä jännitteellä virta tuli liian suureksi. b) Virran tehollinen arvo on $0{,}26\,\text{A}$, kaksi merkitsevää numeroa kuten tehossa $60\,\text{W}$.
-**Järkevyys:** Tarkistus: $230\,\text{V} \cdot 0{,}26\,\text{A} \approx 60\,\text{W}$. Oppilaan tulos $0{,}37\,\text{A}$ olisi antanut tehoksi $230\,\text{V} \cdot 0{,}37\,\text{A} = 85\,\text{W}$, mikä ei ole $60\,\text{W}$.
+**Vastaus:** a) Opiskelija piti verkkojännitettä huippuarvona ja jakoi sen luvulla $\sqrt{2}$, vaikka pistorasian jännite on jo tehollinen arvo. Tehollinen jännite on siis $230\,\text{V}$, ei $163\,\text{V}$, ja liian pienellä jännitteellä virta tuli liian suureksi. b) Virran tehollinen arvo on $0{,}26\,\text{A}$, kaksi merkitsevää numeroa kuten tehossa $60\,\text{W}$.
+**Järkevyys:** Tarkistus: $230\,\text{V} \cdot 0{,}26\,\text{A} \approx 60\,\text{W}$. Opiskelijan tulos $0{,}37\,\text{A}$ olisi antanut tehoksi $230\,\text{V} \cdot 0{,}37\,\text{A} = 85\,\text{W}$, mikä ei ole $60\,\text{W}$.
 
 ## fy7-7-L3-01
 **Annettu:** jännitteen huippuarvo $e_0 = 20{,}0\,\text{V}$, hetkellä $t = 0$ käämin taso on kohtisuorassa kenttää vastaan, käämi kääntyy tästä asennosta $30^\circ$
@@ -179,7 +179,7 @@ Erotus $0{,}2\,\text{V}$ on tätä pienempi, joten mittaus ei poikkea ennusteest
 
 ## fy7-7-L3-04
 **Annettu:** pullodynamon käämissä kierroksia $N = 240$, pinta-ala $A = 6{,}0\,\text{cm}^2$, taulukon kuusi mittapistettä $(f, e_0)$
-**Kysytty:** a) suoran $e_0 = kf + c$ kulmakerroin $k$, b) magneettivuon tiheys $B$ ja perustelu suoran origokulusta, c) huippuarvo taajuudella $22\,\text{Hz}$ ja vakiotermin merkitys
+**Kysytty:** a) suoran $e_0 = kf + c$ kulmakerroin $k$, b) magneettivuon tiheys $B$ ja perustelu sille, miksi suoran pitäisi kulkea origon kautta, c) huippuarvo taajuudella $22\,\text{Hz}$ ja vakiotermin merkitys
 **Periaate:** Huippuarvo $e_0 = NBA \cdot 2\pi f$ on pyörimistaajuuden lineaarinen funktio, jonka kulmakerroin on $k = NBA \cdot 2\pi$. Mittapisteisiin sovitetaan suora laskimen lineaarisella sovituksella (tai silmämääräisesti), ja kulmakertoimesta ratkaistaan $B$. Kun dynamo ei pyöri, vuo ei muutu ja jännite on nolla, joten suoran pitäisi kulkea origon kautta. Pullodynamon rulla pyörii rengasta vasten, ja taajuus $f$ on rullan ja magneetin pyörimistaajuus.
 **Kaava:** $$\begin{aligned} k &= NBA \cdot 2\pi \\ B &= \dfrac{k}{NA \cdot 2\pi} \end{aligned}$$
 **Muunnokset:** $A = 6{,}0\,\text{cm}^2 = 6{,}0 \cdot 0{,}0001\,\text{m}^2 = 6{,}0 \cdot 10^{-4}\,\text{m}^2$
@@ -194,7 +194,7 @@ Erotus $0{,}2\,\text{V}$ on tätä pienempi, joten mittaus ei poikkea ennusteest
 **Kaava:** $e_0 = NBA \cdot 2\pi f$, $U = \dfrac{e_0}{\sqrt{2}}$, $P = \dfrac{U^2}{R}$ ja $p_{\max} = \dfrac{e_0^2}{R}$
 **Muunnokset:** Ei tarvita: suureet ovat SI-yksiköissä.
 **Sijoitus:** a) $NBA = 120 \cdot 0{,}20\,\text{T} \cdot 0{,}0050\,\text{m}^2 = 0{,}12\,\text{Wb}$. Taajuudella $f_1$: $e_{0,1} = 0{,}12\,\text{Wb} \cdot 2\pi \cdot 25\,\text{Hz} = 18{,}85\,\text{V}$ ja $U_1 = \dfrac{18{,}85\,\text{V}}{\sqrt{2}} = 13{,}33\,\text{V}$. Taajuudella $f_2$: $e_{0,2} = 0{,}12\,\text{Wb} \cdot 2\pi \cdot 40\,\text{Hz} = 30{,}16\,\text{V}$ ja $U_2 = \dfrac{30{,}16\,\text{V}}{\sqrt{2}} = 21{,}33\,\text{V}$. b) $P_1 = \dfrac{(13{,}33\,\text{V})^2}{8{,}0\,\Omega} = 22{,}2\,\text{W}$ ja $P_2 = \dfrac{(21{,}33\,\text{V})^2}{8{,}0\,\Omega} = 56{,}8\,\text{W}$. Suurin hetkellinen teho on $p_{\max} = \dfrac{(30{,}16\,\text{V})^2}{8{,}0\,\Omega} = 113{,}7\,\text{W}$.
-**Vastaus:** b) Keskimääräinen teho on $P_2 \approx 57\,\text{W}$ pyörimistaajuudella $40\,\text{Hz}$, kaksi merkitsevää numeroa kuten käämin ja vastuksen arvot. Pyörimistaajuudella $25\,\text{Hz}$ teho on $22\,\text{W}$, ja suurin hetkellinen teho on $1{,}1 \cdot 10^{2}\,\text{W}$. c) Huippujännite on verrannollinen taajuuteen, ja teho on verrannollinen jännitteen neliöön, joten teho on verrannollinen taajuuden neliöön: $1{,}6^2 = 2{,}56$. Siksi teho kasvaa $2{,}56$-kertaiseksi, eikä $1{,}6$-kertaiseksi.
+**Vastaus:** b) Keskimääräinen teho on $P_2 \approx 57\,\text{W}$ pyörimistaajuudella $40\,\text{Hz}$, kaksi merkitsevää numeroa kuten käämin ja vastuksen arvot. Pyörimistaajuudella $25\,\text{Hz}$ teho on $22\,\text{W}$, ja suurin hetkellinen teho on $1{,}1 \cdot 10^{2}\,\text{W}$. c) Huippujännite on verrannollinen taajuuteen, ja teho on verrannollinen jännitteen neliöön, joten teho on verrannollinen taajuuden neliöön: $1{,}6^2 = 2{,}56$. Siksi teho kasvaa $2{,}56$-kertaiseksi eikä $1{,}6$-kertaiseksi.
 **Järkevyys:** Tarkistus: $P_2 : P_1 = 56{,}8\,\text{W} : 22{,}2\,\text{W} = 2{,}56$, mikä vastaa lukua $1{,}6^2$. Keskimääräinen teho $56{,}8\,\text{W}$ on puolet huipputehosta $113{,}7\,\text{W}$, kuten sinimuotoisella jännitteellä pitääkin. Yksiköt: $\tfrac{\text{V}^2}{\Omega} = \text{W}$.
 
 ## fy7-7-L1-09
@@ -216,7 +216,7 @@ Kuvaajan B käyrä käy välillä $-7{,}1\,\text{V}$ ja $7{,}1\,\text{V}$, ja se
 
 Kuvaajan D huippuarvo on oikea, mutta sen jaksonaika on $40\,\text{ms}$: siinä taajuuden lukuarvo on luettu jaksonajaksi millisekunteina. Kuvaajassa A on molemmat virheet.
 
-**Kuvaajan lukeminen:** Huippuarvo luetaan käyrän ylimmän kohdan korkeudesta, ja jaksonaika kahden peräkkäisen samaan suuntaan tapahtuvan nollakohdan välistä. Järkevyys: taajuus $40\,\text{Hz}$ tarkoittaa $40$ jaksoa sekunnissa, eli $4$ jaksoa $100\,\text{ms}$:ssa.
+**Kuvaajan lukeminen:** Huippuarvo luetaan käyrän ylimmän kohdan korkeudesta, ja jaksonaika kahden sellaisen peräkkäisen nollakohdan välistä, joissa jännite muuttuu samaan suuntaan. Järkevyys: taajuus $40\,\text{Hz}$ tarkoittaa $40$ jaksoa sekunnissa, eli $4$ jaksoa $100\,\text{ms}$:ssa.
 
 ## fy7-7-L2-08
 **Annettu:** simulaatio ([PhET – Faraday's Law](https://phet.colorado.edu/en/simulations/faradays-law)), jossa on sauvamagneetti, käämi, lamppu ja jännitemittari ilman lukuarvoja; kohdan c) esimerkissä kierroksia $N = 4$, yhden kierroksen vuon muutos $\Delta\Phi = 0{,}25\,\text{mWb}$ sekä työnnön kestot $\Delta t_1 = 2{,}0\,\text{s}$ ja $\Delta t_2 = 0{,}50\,\text{s}$

@@ -1423,7 +1423,7 @@
           "points": 6,
           "text": "What distance does the car travel from $t = 0$ until it stops? Calculate the distance as the area of the $(t, v)$ graph.",
           "hints": [
-            "The distance is the sum of the products of speed and time, that is the area between the $(t, v)$ graph and the horizontal axis. At which moment does the calculation end?",
+            "The distance is the sum of the products of speed and short time intervals, that is the area between the $(t, v)$ graph and the horizontal axis. At which moment does the calculation end?",
             "Split the region: the constant speed over $0\\ldots 2\\,\\text{s}$ is a rectangle and the braking is a triangle. Which moment ends the triangle?",
             "Rectangle: $15.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s}$. Triangle: $\\tfrac{1}{2} \\cdot 5.0\\,\\text{s} \\cdot 15.0\\,\\text{m/s}$, when the car stops at $7\\,\\text{s}$."
           ],

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 95b233c0b6237328
+CONTENT-HASH: 3077ad8b71771614
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: L2-06 now justifies three figures from the scatter (at most 0.04 pm) and the fit uncertainty (about 0.02 pm); both agree with the five data points.
-- L3-05 shows one more figure of p_e (1.5748), so rounding to 1.57 is unambiguous; tasks, answers and levels are unchanged.
+batch delta review: L1-08 feedback and solutions L225, L370; clear, natural and consistent.

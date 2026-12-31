@@ -106,7 +106,7 @@ $$
 
 **Vastaus:** $8{,}99 \cdot 10^{13}\,\text{J}$, kolme merkitsevää numeroa kuten massassa $1{,}00\,\text{g}$.
 
-**Järkevyys:** Arviolla $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. Energia on valtava: koska $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3{,}6 \cdot 10^{12}\,\text{J}$, se on noin $25\,\text{GWh}$, eli ydinvoimalaitosyksikkö, jonka sähköteho on $1600\,\text{MW}$, tuottaa sen sähkönä noin $16\,\text{h}$:ssa.
+**Järkevyys:** Arviolla $10^{-3} \cdot (3 \cdot 10^{8})^2 = 9 \cdot 10^{13}$. Energia on valtava: koska $1\,\text{GWh} = 10^{9}\,\text{W} \cdot 3600\,\text{s} = 3{,}6 \cdot 10^{12}\,\text{J}$, se on noin $25\,\text{GWh}$, eli ydinvoimalaitosyksikkö, jonka sähköteho on $1600\,\text{MW}$, tuottaa saman energian sähkönä noin $16\,\text{h}$:ssa.
 
 ## fy8-10-L1-05
 **Annettu:** deuteriumytimen sidosenergia $E_\text{B} = 2{,}225\,\text{MeV}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
@@ -170,13 +170,13 @@ $$.
 $$. Elektronin massa on noin puoli tuhannesosaa atomimassayksiköstä, joten energia on alle yksi megaelektronivoltti, kun taas ytimien sidosenergiat ovat megaelektronivolteista lähes kahteen tuhanteen megaelektronivolttiin.
 
 ## fy8-10-L1-08
-**Kysytty:** mitä sidosenergian nukleonia kohti suurin arvo (nikkeli-62, rauta-56 lähes yhtä suuri) kertoo.
+**Kysytty:** mitä kertoo se, että sidosenergia nukleonia kohti on suurin nikkeli-62:lla ja lähes yhtä suuri rauta-56:lla.
 
 **Periaate:** Sidosenergia nukleonia kohti $\tfrac{E_\text{B}}{A}$ kertoo, kuinka tiiviisti nukleonit ovat keskimäärin sidottuja: mitä suurempi arvo, sitä enemmän energiaa tarvitaan nukleonin irrottamiseen. Koko ytimen sidosenergia $E_\text{B} = A \cdot \tfrac{E_\text{B}}{A}$ kasvaa lisäksi massaluvun mukana.
 
-**Mallivastaus:** Nikkeli-62:n ja lähes yhtä tiukasti rauta-56:n ytimissä nukleonit ovat keskimäärin tiiviimmin sidottuja kuin muissa ytimissä, noin $8{,}8\,\text{MeV}$ nukleonia kohti, ja siksi ytimet ovat erityisen pysyviä. Se ei tarkoita suurinta koko ytimen sidosenergiaa, sillä raskailla ytimillä nukleoneja on enemmän: uraani-238:n $E_\text{B}$ on noin $1800\,\text{MeV}$ ja rauta-56:n noin $490\,\text{MeV}$.
+**Mallivastaus:** Nikkeli-62:n ytimissä nukleonit ovat keskimäärin tiiviimmin sidottuja kuin muissa ytimissä, ja rauta-56:n ytimissä ne ovat sidottuja lähes yhtä tiiviisti. Sidosenergia on noin $8{,}8\,\text{MeV}$ nukleonia kohti, ja siksi nämä ytimet ovat erityisen pysyviä. Se ei tarkoita suurinta koko ytimen sidosenergiaa, sillä raskailla ytimillä nukleoneja on enemmän: uraani-238:n $E_\text{B}$ on noin $1800\,\text{MeV}$ ja rauta-56:n noin $490\,\text{MeV}$.
 
-Se ei tarkoita myöskään energiavarastoa, koska tiivis sidos tarkoittaa pysyvyyttä: ydintä hajotettaessa energiaa tarvitaan, ei vapaudu. Massavaje nukleonia kohti on samoilla ytimillä suurin, ei pienin.
+Se ei tarkoita myöskään energiavarastoa, koska tiivis sidos tarkoittaa pysyvyyttä: ydintä hajotettaessa energiaa tarvitaan eikä sitä vapaudu. Massavaje nukleonia kohti on samoilla ytimillä suurin, ei pienin.
 
 ## fy8-10-L2-01
 **Annettu:** rauta-56-atomin massa $m_\text{atomi} = 55{,}934936\,\text{u}$, $Z = 26$, $A = 56$, joten $N = 30$; $m_\text{H} = 1{,}007825\,\text{u}$, $m_\text{n} = 1{,}008665\,\text{u}$, $1\,\text{u} = 931{,}5\,\tfrac{\text{MeV}}{c^2}$
@@ -284,7 +284,7 @@ $$
 
 **Kysytty:** Auringon massan väheneminen $\Delta m$ vuorokaudessa yksikössä $10^{14}\,\text{kg}$
 
-**Periaate:** Säteily vie Auringosta energiaa $E = Pt$. Massan ja energian ekvivalenssin mukaan energian väheneminen pienentää massaa määrällä $\tfrac{E}{c^2}$. Oletetaan teho vakioksi ja jätetään aurinkotuulen vievä aine huomiotta.
+**Periaate:** Säteily vie Auringosta energiaa $E = Pt$. Massan ja energian ekvivalenssin mukaan energian väheneminen pienentää massaa määrällä $\tfrac{E}{c^2}$. Oletetaan teho vakioksi ja jätetään aurinkotuulen mukana poistuva aine huomiotta.
 
 **Kaava:** $E = Pt$ ja $E = \Delta m\,c^2$, joten $\Delta m = \dfrac{Pt}{c^2}$
 
@@ -372,7 +372,7 @@ $$, joten $E_\text{B} = 0{,}034347 \cdot 931{,}5\,\text{MeV} = 31{,}994\,\text{M
 
 \end{aligned}
 
-$$, ja se on kolmen protonin ja vetyatomin massaeron $$
+$$, ja se on kolme kertaa vetyatomin ja protonin massaero $$
 
 \begin{aligned}
 
@@ -761,7 +761,7 @@ $$, joten osuus on $\dfrac{4{,}9 \cdot 10^{29}\,\text{kg}}{1{,}4 \cdot 10^{31}\,
 
 **Vastaus:** $4{,}9 \cdot 10^{20}\,\text{kg}$, kaksi merkitsevää numeroa kuten tehossa $1{,}0 \cdot 10^{28}\,\text{W}$. Massa pienenee vuodessa $3{,}5 \cdot 10^{18}\,\text{kg}$, ja vain $0{,}71\,\%$ vetyatomien massasta muuttuu energiaksi.
 
-**Järkevyys:** Tähden teho on noin $26$ Aurinkoa ($3{,}83 \cdot 10^{26}\,\text{W}$), ja Aurinko muuttaa heliumiksi noin $6 \cdot 10^{11}\,\text{kg}$ vetyä sekunnissa eli noin $1{,}9 \cdot 10^{19}\,\text{kg}$ vuodessa; kertomalla tämä $26$:lla saadaan noin $5 \cdot 10^{20}\,\text{kg}$, mikä täsmää tulokseen. Oletetaan, että koko vety on käytettävissä (todellisuudessa vain ydin fuusioituu, joten osuus ytimen vedystä on suurempi).
+**Järkevyys:** Tähden teho on noin $26$-kertainen Auringon tehoon ($3{,}83 \cdot 10^{26}\,\text{W}$) verrattuna, ja Aurinko muuttaa heliumiksi noin $6 \cdot 10^{11}\,\text{kg}$ vetyä sekunnissa eli noin $1{,}9 \cdot 10^{19}\,\text{kg}$ vuodessa; kertomalla tämä $26$:lla saadaan noin $5 \cdot 10^{20}\,\text{kg}$, mikä täsmää tulokseen. Oletetaan, että kaikki vety on käytettävissä (todellisuudessa fuusiota tapahtuu vain tähden ytimessä, joten kuluva osuus ytimen vedystä on suurempi).
 
 Vetyä kuluu miljardissa vuodessa vain $3{,}5\,\%$ koko varastosta. Jos kaikki vety olisi käytettävissä, vakiotehon oletus olisi kohtuullinen. Jos fuusioon osallistuu vain ydin, esimerkiksi kymmenesosa tähden massasta, ytimen vedystä kuluu samassa ajassa noin $35\,\%$. Silloin teho ei todennäköisesti pysy samana, joten oletus on vain karkea arvio. Massan väheneminen säteilyn vuoksi, $3{,}5 \cdot 10^{18}\,\text{kg}$ vuodessa, on vain $1{,}8 \cdot 10^{-13}$ tähden massasta.
 
@@ -847,11 +847,11 @@ $$
 
 Vertailua varten ydin $A = 238$: $E_\text{B} = 238 \cdot 7{,}6\,\text{MeV} \approx 1{,}8 \cdot 10^{3}\,\text{MeV}$.
 
-**Vastaus:** b) $E_\text{B} \approx 1{,}0 \cdot 10^{3}\,\text{MeV}$ (laskettu $1020\,\text{MeV}$), kaksi merkitsevää numeroa kuten luetussa arvossa $8{,}5\,\text{MeV}$. Vastaus hyväksytään noin $\pm 5\,\%$ tarkkuudella, koska lukema on $\pm 0{,}1\,\text{MeV}$.
+**Vastaus:** b) $E_\text{B} \approx 1{,}0 \cdot 10^{3}\,\text{MeV}$ (laskettu $1020\,\text{MeV}$), kaksi merkitsevää numeroa kuten luetussa arvossa $8{,}5\,\text{MeV}$. Vastaus hyväksytään noin $\pm 5\,\%$:n tarkkuudella, koska lukeman tarkkuus on $\pm 0{,}1\,\text{MeV}$.
 
-**Mallivastaus c):** Massaluvun $238$ ytimellä kokonaissidosenergia ($\approx 1{,}8 \cdot 10^{3}\,\text{MeV}$) on suurempi, koska siinä on lähes kaksi kertaa niin monta nukleonia. Tiiviimmin sidottu on kuitenkin massaluvun $120$ ydin, koska sen sidosenergia nukleonia kohti on suurempi ($8{,}5\,\text{MeV}$ vastaan $7{,}6\,\text{MeV}$).
+**Mallivastaus c):** Massaluvun $238$ ytimellä kokonaissidosenergia ($\approx 1{,}8 \cdot 10^{3}\,\text{MeV}$) on suurempi, koska siinä on lähes kaksi kertaa niin monta nukleonia. Tiiviimmin sidottu on kuitenkin massaluvun $120$ ydin, koska sen sidosenergia nukleonia kohti on suurempi ($8{,}5\,\text{MeV}$, kun raskaammalla ytimellä se on $7{,}6\,\text{MeV}$).
 
-**Järkevyys:** Pikalasku $120 \cdot 8{,}5 \approx 100 \cdot 8 + 20 \cdot 8{,}5 \approx 1000\,\text{MeV}$ täsmää. Sidosenergia $1020\,\text{MeV}$ on noin $460$ kertaa suurempi kuin deuteronin $2{,}2\,\text{MeV}$: nukleoneja on $60$ kertaa niin paljon, ja sidosenergia nukleonia kohti on lisäksi noin $7{,}7$-kertainen. Jos lukisi sidosenergian nukleonia kohti sellaisenaan ($8{,}5\,\text{MeV}$), unohtuisi kertoa nukleonien määrällä.
+**Järkevyys:** Pikalasku $120 \cdot 8{,}5 \approx 100 \cdot 8 + 20 \cdot 8{,}5 \approx 1000\,\text{MeV}$ täsmää. Sidosenergia $1020\,\text{MeV}$ on noin $460$-kertainen deuteronin sidosenergiaan $2{,}2\,\text{MeV}$ verrattuna: nukleoneja on $60$ kertaa niin paljon, ja sidosenergia nukleonia kohti on lisäksi noin $7{,}7$-kertainen. Jos vastaukseksi antaa suoraan kuvaajasta luetun arvon $8{,}5\,\text{MeV}$, on unohtanut kertoa sen nukleonien määrällä.
 
 ## fy8-10-L3-06
 **Annettu:** uraani-235-ydin halkeaa ytimiksi, joiden massaluvut ovat $118$ ja $117$; vapaita neutroneja ei huomioida; kuvaaja, jossa 32 ytimen $\tfrac{E_\text{B}}{A}$ massaluvun $A$ funktiona
@@ -860,7 +860,7 @@ Vertailua varten ydin $A = 238$: $E_\text{B} = 238 \cdot 7{,}6\,\text{MeV} \appr
 
 **Periaate:** Ydinreaktiossa vapautuu energiaa, kun syntyvien ytimien kokonaissidosenergia on suurempi kuin alkuperäisen: sidosenergia kasvaa ja ero vapautuu. Massaluku säilyy ($117 + 118 = 235$), joten nukleonien määrä on sama ennen ja jälkeen halkeamisen, ja $Q = E_\text{B,loppu} - E_\text{B,alku}$.
 
-**Kuvaajan lukeminen:** Kohdassa $A = 235$ piste on ruudukkoviivan $8\,\text{MeV}$ alapuolella, viidenneksen matkaa $8\,\text{MeV}$:stä $6\,\text{MeV}$:iin: $\tfrac{E_\text{B}}{A} \approx 7{,}6\,\text{MeV}$. Kohdassa $A = 120$ piste on ruudukkoviivan $8\,\text{MeV}$ yläpuolella, neljänneksen matkaa $8\,\text{MeV}$:stä $10\,\text{MeV}$:iin: $\tfrac{E_\text{B}}{A} \approx 8{,}5\,\text{MeV}$. Lukematarkkuus on $\pm 0{,}1\,\text{MeV}$.
+**Kuvaajan lukeminen:** Kohdassa $A = 235$ piste on ruudukkoviivan $8\,\text{MeV}$ alapuolella, viidenneksen matkaa $8\,\text{MeV}$:stä $6\,\text{MeV}$:iin: $\tfrac{E_\text{B}}{A} \approx 7{,}6\,\text{MeV}$. Kohdassa $A = 120$ piste on ruudukkoviivan $8\,\text{MeV}$ yläpuolella, neljänneksen matkaa $8\,\text{MeV}$:stä $10\,\text{MeV}$:iin: $\tfrac{E_\text{B}}{A} \approx 8{,}5\,\text{MeV}$. Lukutarkkuus on $\pm 0{,}1\,\text{MeV}$.
 
 **Kaava:** $Q = E_\text{B,loppu} - E_\text{B,alku}$, missä $E_\text{B} = A \cdot \dfrac{E_\text{B}}{A}$
 
@@ -900,7 +900,7 @@ $$
 
 $$
 
-**Vastaus:** b) $Q \approx 2{,}1 \cdot 10^{2}\,\text{MeV}$ (laskettu $211{,}5\,\text{MeV}$), kaksi merkitsevää numeroa, koska erotus $8{,}5 - 7{,}6 = 0{,}9\,\text{MeV}$ nukleonia kohti on kuvaajalta luettu. Vastaus hyväksytään noin $\pm 25\,\%$ tarkkuudella, koska kummankin lukeman $\pm 0{,}1\,\text{MeV}$ virhe voi muuttaa erotuksen välille $0{,}7$–$1{,}1\,\text{MeV}$ eli $Q$:n välille $160$–$260\,\text{MeV}$.
+**Vastaus:** b) $Q \approx 2{,}1 \cdot 10^{2}\,\text{MeV}$ (laskettu $211{,}5\,\text{MeV}$), kaksi merkitsevää numeroa, koska erotus $8{,}5 - 7{,}6 = 0{,}9\,\text{MeV}$ nukleonia kohti on kuvaajalta luettu. Vastaus hyväksytään noin $\pm 25\,\%$:n tarkkuudella, koska kummankin lukeman virhe $\pm 0{,}1\,\text{MeV}$ voi muuttaa erotuksen välille $0{,}7$–$1{,}1\,\text{MeV}$ eli $Q$:n välille $160$–$260\,\text{MeV}$.
 
 **Mallivastaus c):** Raskaan uraaniytimen sidosenergia nukleonia kohti ($7{,}6\,\text{MeV}$) on pienempi kuin keskiraskaiden ytimien ($8{,}5\,\text{MeV}$), koska kuvaaja laskee huipun jälkeen. Halkeamisessa nukleonit siirtyvät tiiviimmin sidottuihin ytimiin, kokonaissidosenergia kasvaa noin $0{,}9\,\text{MeV}$ jokaista $235$ nukleonia kohti, ja ero vapautuu liike-energiaksi ja säteilyksi. Rauta-56:n ($A = 56$) $\tfrac{E_\text{B}}{A}$ on lähellä kuvaajan huippua, noin $8{,}8\,\text{MeV}$.
 
@@ -911,10 +911,10 @@ Kahdella ytimellä, joiden $A = 28$, se on vain noin $8{,}4\,\text{MeV}$, joten 
 
 ## fy8-10-L2-10
 **Kysytty:** vuodessa käytettyä energiaa vastaavan massan $m$ suuruusluokka kilogrammoina.
-**Periaate:** Teho on energiaa sekunnissa, joten energia on $E = Pt$. Massa-energia-ekvivalenssin mukaan energiaa $E$ vastaa massa $m = E/c^2$.
+**Periaate:** Teho on energiaa sekunnissa, joten energia on $E = Pt$. Massan ja energian ekvivalenssin mukaan energiaa $E$ vastaa massa $m = E/c^2$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** Teho $P = 60\,\text{W}$ (annettu; nimellisteho, järkevä väli $55\ldots65\,\text{W}$). Aika $t = 1\,\text{a} = 3{,}15\cdot10^{7}\,\text{s}$ (palaa koko ajan). Valonnopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$ (MAFY).
+**Oletukset.** Teho $P = 60\,\text{W}$ (annettu; nimellisteho, järkevä väli $55\ldots65\,\text{W}$). Aika $t = 1\,\text{a} = 3{,}15\cdot10^{7}\,\text{s}$ (palaa koko ajan). Valon nopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$ (MAFY).
 
 **Kaava symbolein.** $E = Pt$ ja $E = mc^2$, joten $m = \dfrac{Pt}{c^2}$.
 

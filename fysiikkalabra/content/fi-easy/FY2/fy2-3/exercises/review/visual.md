@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ea61980127c27abf
+CONTENT-HASH: a99ae64a58d29f2a
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: average-power principle and horsepower answer (tolerance sentence removed).
-- Text wraps cleanly; no page overflow, no KaTeX errors.
+compact delta review: 2 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

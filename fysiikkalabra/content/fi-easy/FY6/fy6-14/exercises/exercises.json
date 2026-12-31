@@ -356,7 +356,7 @@
     {
       "id": "fy6-14-L3-03",
       "level": 3,
-      "text": "LED-nauhassa on rinnan monta samanlaista ryhmää. Jokaisessa ryhmässä on kolme sarjaan kytkettyä valkoista LEDiä ja etuvastus. Nauha kytketään $12\\,\\text{V}$:n jännitteeseen. Jokaisen LEDin jännite on $3{,}0\\,\\text{V}$, ja jokaisen ryhmän virta on $20\\,\\text{mA}$. Kuinka monta prosenttia nauhan sähkötehosta muuttuu etuvastusten sisäenergiaksi?",
+      "text": "LED-nauhassa on rinnan monta samanlaista ryhmää. Jokaisessa ryhmässä on kolme sarjaan kytkettyä valkoista LEDiä ja etuvastus. Nauha kytketään $12\\,\\text{V}$:n jännitteeseen. Jokaisen LEDin jännite on $3{,}0\\,\\text{V}$, ja jokaisen ryhmän virta on $20\\,\\text{mA}$. Kuinka monta prosenttia nauhan käyttämästä sähköenergiasta muuttuu etuvastusten sisäenergiaksi?",
       "answer": 25.0,
       "unit": "%",
       "tolerance": 0.02,

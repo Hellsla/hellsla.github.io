@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 670327df0dfafa55
+CONTENT-HASH: 28d7417a768f6f3f
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Narrow delta, as instructed: only s2 d, the substitution row result 0,031 → 0,032 (the sole content diff since the previous report).
-- Own captures of that step at 390 and 1280 px from the built fi-easy page: 0,032 on its own aligned row, m_h/m fraction and units intact, nothing clipped; no horizontal overflow or maths errors.
-- The rest rests on the previous PASS (6867d82480287705).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Delta (kierros6): aurinkokeräintehtävän johdanto (kohtisuorassa säteitä vastaan); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 9-sovella-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

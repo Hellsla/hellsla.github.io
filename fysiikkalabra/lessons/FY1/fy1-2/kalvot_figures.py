@@ -149,7 +149,7 @@ def _ruler(f, x, y, w, n, h=46, labels=()):
 
 
 def voyager_rulers():
-    f = Fig("kal-voyr", 480, "Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.", size=34)
+    f = Fig("kal-voyr", 480, "Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakovälit ovat eripituiset.", size=34)
     f.circle(50, 70, 34, HEAT); f.path("M520,55 h34 v30 h-34 Z", SAND_LIGHT, INK, 3); f.path("M520,58 q-22,12 0,24 Z", WHITE, INK, 3)
     f.line(96, 70, 490, 70, INK, 4, "12 9")
     _t(f, 90, 140, "Aurinko", INK, 30, 160); _t(f, 505, 140, "Voyager 2", INK, 30, 190)

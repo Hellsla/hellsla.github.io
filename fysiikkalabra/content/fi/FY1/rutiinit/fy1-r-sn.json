@@ -11,7 +11,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{m}$. Kysytty: pituus pyöristettynä kolmeen merkitsevään numeroon.",
     "**Periaate.** Merkitsevät numerot lasketaan ensimmäisestä nollasta eroavasta numerosta alkaen. Pyöristyksessä viimeiseksi jäävän numeron jälkeinen numero ratkaisee.",
-    "**Kaava.** Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
+    "**Kaava.** Pyöristyssääntö: jos ensimmäinen pois jäävä numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
     "**Muunnokset.** Yksikkömuunnoksia ei tarvita: yksikkö pysyy $\\text{m}$.",
     "**Sijoitus.** $l={{l}}\\,\\text{m}$. Pidetään kolme ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
     "**Vastaus.** $l\\approx{{a}}\\,\\text{m}$. Vastauksessa on {{sn}} merkitsevää numeroa; loppunolla, jos sellainen tulee, kuuluu vastaukseen.",
@@ -28,7 +28,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$. Kysytty: massa pyöristettynä kahteen merkitsevään numeroon.",
     "**Periaate.** Merkitsevät numerot lasketaan ensimmäisestä nollasta eroavasta numerosta alkaen. Pyöristyksessä viimeiseksi jäävän numeron jälkeinen numero ratkaisee.",
-    "**Kaava.** Pyöristyssääntö: jos pois jäävä ensimmäinen numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
+    "**Kaava.** Pyöristyssääntö: jos ensimmäinen pois jäävä numero on $5$ tai suurempi, viimeinen säilytettävä numero kasvaa yhdellä. Muuten se pysyy ennallaan.",
     "**Muunnokset.** Yksikkömuunnoksia ei tarvita: yksikkö pysyy $\\text{kg}$.",
     "**Sijoitus.** $m={{m}}\\,\\text{kg}$. Pidetään kaksi ensimmäistä merkitsevää numeroa ja katsotaan seuraavaa numeroa.",
     "**Vastaus.** $m\\approx{{a}}\\,\\text{kg}$. Vastauksessa on {{sn}} merkitsevää numeroa; loppunolla, jos sellainen tulee, kuuluu vastaukseen.",

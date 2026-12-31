@@ -1,6 +1,6 @@
 # Puolijohteet, diodi, LED ja aurinkokenno
 
-> **Miksi** LED syttyy vain toisin päin kytkettynä, ja miksi LEDin virtaa pitää rajoittaa, vaikka hehkulampun voi kytkeä paristoon suoraan?
+> **Miksi** LED syttyy vain oikein päin kytkettynä, ja miksi LEDin virtaa pitää rajoittaa, vaikka hehkulampun voi kytkeä paristoon suoraan?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: koulun työpöydällä on koekytkentälevy. Vasemmalla on kotelo, jossa on kolme AA-paristoa. Siitä kulkee punainen ja musta johto levylle. Levyllä on vastus ja kaksi punaista LEDiä. Ensimmäinen LED loistaa kirkkaasti. Toinen samanlainen LED on kytketty toisin päin, eikä se pala. Taustalla ikkunan takana paistaa aurinko, ja ikkunalaudalla on pieni aurinkopaneeli." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -310,7 +310,7 @@ Kennon hyötysuhde kertoo, kuinka suuri osa kennolle tulevasta valon tehosta muu
 Tässä $\eta$ on hyötysuhde, $P$ on kennon sähköteho ($\text{W}$), $G$ on pinnalle tulevan säteilyn irradianssi eli säteilyteho pinta-alayksikköä kohti ($\text{W/m}^2$) ja $A$ on kennon pinta-ala ($\text{m}^2$). Kirkkaana kesäpäivänä aurinko paistaa kohtisuoraan kennoon, ja silloin $G$ on noin $1000\,\text{W/m}^2$. Kuvan paneelin pinta-ala on $60\,\text{cm}^2 = 0{,}0060\,\text{m}^2$. Siihen tulee siis valoa $1000\,\tfrac{\text{W}}{\text{m}^2} \cdot 0{,}0060\,\text{m}^2 = 6{,}0\,\text{W}$. Hyötysuhde on $0{,}92\,\text{W} : 6{,}0\,\text{W} \approx 15\,\%$. Tavallisten piikennojen hyötysuhde on noin $15$–$22\,\%$.
 
 ## Esimerkki
-Polkupyörän takavalon punaista LEDiä käytetään $6{,}0\,\text{V}$:n paristolla. LEDin jännite on $2{,}0\,\text{V}$, kun sen virta on $20\,\text{mA}$. Kuinka suuri etuvastus tarvitaan, ja kuinka suuri teho muuttuu vastuksessa sen sisäenergiaksi?
+Polkupyörän takavalon punaista LEDiä käytetään $6{,}0\,\text{V}$:n paristolla. LEDin jännite on $2{,}0\,\text{V}$, kun sen virta on $20\,\text{mA}$. Kuinka suuri etuvastus tarvitaan, ja kuinka suurella teholla sähköenergiaa muuttuu vastuksen sisäenergiaksi?
 
 <!-- vaihe -->
 
@@ -351,7 +351,7 @@ Kysytään etuvastuksen resistanssia $R$ ja vastuksen tehoa $P_R$.
 
 <!-- vaihe -->
 
-**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$. Vastuksessa sisäenergiaksi muuttuva teho on $0{,}080\,\text{W}$. Vastauksissa on kaksi merkitsevää numeroa, koska jännitteissä ja virrassa on kaksi.
+**Tulos.** Etuvastuksen resistanssi on $200\,\Omega$. Sähköenergiaa muuttuu vastuksessa sisäenergiaksi teholla $0{,}080\,\text{W}$. Vastauksissa on kaksi merkitsevää numeroa, koska jännitteissä ja virrassa on kaksi.
 
 <!-- vaihe -->
 

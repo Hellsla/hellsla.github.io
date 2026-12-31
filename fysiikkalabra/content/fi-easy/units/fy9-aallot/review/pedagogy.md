@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 185cf9813598353f
+CONTENT-HASH: ae454d075001db20
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-aallot; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,5 @@ None.
 None.
 
 ## Checked
-- s3 c tolerance 2,5 %: in the preview 9,6-10,0 are accepted, 9,5 and 10,1 get the rounding message.
-- fi-easy text read in the word diff; numbers' correctness is the science role's.
+- 14 changed fi-easy rows in the list read.
+- Short-sentence reading of the reworded source note, jousitus sanity (1.5 per second), interference feedback and criteria.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fe56295905fab97f
+CONTENT-HASH: 260cbabdbc1ca586
 
 ## Blocking
-- None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-Delta on kuva_alt (fi, en, fi-easy): crest positions and height given, consistent with λ 1,5, 2,0 and 2,5 m, so the task is solvable without seeing the graph. λ is not named or computed; the student must subtract adjacent crests. fi-easy wording is clear. Earlier Polish on kuva_alt is resolved.
+- Batch delta review: graph as the rope's shape at one instant; wavelength feedback.

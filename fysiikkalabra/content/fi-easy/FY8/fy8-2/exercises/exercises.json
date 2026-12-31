@@ -48,7 +48,7 @@
       "id": "fy8-2-L1-06",
       "level": 1,
       "core": true,
-      "text": "Oppilas katsoo spektroskoopilla valonlähdettä. Hän näkee jatkuvan värikaistan, jonka päällä on useita kapeita tummia viivoja. Mikä seuraavista selittää tämän spektrin?",
+      "text": "Opiskelija katsoo spektroskoopilla valonlähdettä. Hän näkee jatkuvan värikaistan, jonka päällä on useita kapeita tummia viivoja. Mikä seuraavista selittää tämän spektrin?",
       "kind": [
         "concept"
       ],
@@ -90,7 +90,7 @@
     {
       "id": "fy8-2-L1-08",
       "level": 1,
-      "text": "Oppilas ratkaisi tehtävän näin: ”Vetyatomi siirtyy tilasta $n = 2$, jonka energia on $E_2 = -3{,}40\\,\\text{eV}$, tilaan $n = 3$, jonka energia on $E_3 = -1{,}51\\,\\text{eV}$. Fotonin energia on tilojen erotus $$\n\\begin{aligned}\nE_3 - E_2 &= -1{,}51\\,\\text{eV} \\\\\n&- (-3{,}40\\,\\text{eV})\n\\end{aligned}\n$$, eli $E_3 - E_2 = 1{,}89\\,\\text{eV}$, joten atomi lähettää fotonin, jonka energia on $1{,}89\\,\\text{eV}$.”\n\nLukuarvo on oikein, mutta johtopäätös ei ole. Mikä virhe oppilaan päättelyssä on?",
+      "text": "Opiskelija ratkaisi tehtävän näin: ”Vetyatomi siirtyy tilasta $n = 2$, jonka energia on $E_2 = -3{,}40\\,\\text{eV}$, tilaan $n = 3$, jonka energia on $E_3 = -1{,}51\\,\\text{eV}$. Fotonin energia on tilojen erotus $$\n\\begin{aligned}\nE_3 - E_2 &= -1{,}51\\,\\text{eV} \\\\\n&- (-3{,}40\\,\\text{eV})\n\\end{aligned}\n$$, eli $E_3 - E_2 = 1{,}89\\,\\text{eV}$, joten atomi lähettää fotonin, jonka energia on $1{,}89\\,\\text{eV}$.”\n\nLukuarvo on oikein, mutta johtopäätös ei ole. Mikä virhe opiskelijan päättelyssä on?",
       "kind": [
         "error",
         "concept"
@@ -137,7 +137,7 @@
     {
       "id": "fy8-2-L2-02",
       "level": 2,
-      "text": "Malliatomilla on kolme energiatilaa: perustila $0$ sekä viritystilat $1{,}85\\,\\text{eV}$ ja $4{,}00\\,\\text{eV}$. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kolmea eri viivaa. Mikä on pisimmän viivan aallonpituus? Anna vastaus nanometreinä.",
+      "text": "Malliatomilla on kolme energiatilaa: perustila $0$ sekä viritystilat $1{,}85\\,\\text{eV}$ ja $4{,}00\\,\\text{eV}$. Kuuma kaasu, jossa on tällaisia atomeja, lähettää kolmea eri viivaa. Mikä on viivojen aallonpituuksista pisin? Anna vastaus nanometreinä.",
       "answer": 670,
       "unit": "nm",
       "tolerance": 0.02,
@@ -267,7 +267,7 @@
     {
       "id": "fy8-2-L2-07",
       "level": 2,
-      "text": "Oppilas tutkii spektroskoopilla kahta valonlähdettä: hehkulamppua ja elohopeakaasupurkausputkea. Spektroskoopin okulaarin asteikon lukema $x$ on millimetreinä.\n\na) Millaisen spektrin oppilas näkee kummastakin lähteestä? Miten lähteet erottaa toisistaan?\n\nb) Asteikko kalibroidaan elohopeaputken tunnetuilla viivoilla (taulukko, esimerkkiaineisto). Toisessa putkessa on tuntematon kaasu. Sen sinivihreän viivan kohdalla lukema on $x = 16{,}4\\,\\text{mm}$. Piirrä kalibrointikuvaaja $(x, \\lambda)$, sovita siihen suora ja määritä viivan aallonpituus nanometreinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Opiskelija tutkii spektroskoopilla kahta valonlähdettä: hehkulamppua ja elohopeakaasupurkausputkea. Spektroskoopin okulaarin asteikon lukema $x$ on millimetreinä.\n\na) Millaisen spektrin opiskelija näkee kummastakin lähteestä? Miten lähteet erottaa toisistaan?\n\nb) Asteikko kalibroidaan elohopeaputken tunnetuilla viivoilla (taulukko, esimerkkiaineisto). Toisessa putkessa on tuntematon kaasu. Sen sinivihreän viivan kohdalla lukema on $x = 16{,}4\\,\\text{mm}$. Piirrä kalibrointikuvaaja $(x, \\lambda)$, sovita siihen suora ja määritä viivan aallonpituus nanometreinä.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "experiment",
         "data",

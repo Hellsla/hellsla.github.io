@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f75dbb1550a7c001
+CONTENT-HASH: 507bd2d189ef8ab4
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: in L1-04 and L3-02 the "per coulomb" wording is clear, matches the definition of voltage and keeps each principle easy to follow.
-- Read the diff, the previous report and the changed solution passages in solutions.md; unchanged tasks not re-reviewed, no captures opened.
+Batch delta review of the FY6 language pass: only the Finnish keys of figures.json changed (virtamittari, jännitemittari, two descriptions); the translated values are unchanged, so the pages read as before. The rest stands on the previous PASS.

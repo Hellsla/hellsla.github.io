@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 30db7b98ed522c20
+CONTENT-HASH: 9d38b9ebd5031e3b
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] figure: the dashed box around one transformer has no explanation.
+None.
 
 ## Checked
-- caps/fi-, fi-easy-, en-fy7-r-siirtohavio.png (360 px, solution open, all variants); previous Blocking (broken formula) fixed in fi, fi-easy, en.
-- Hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

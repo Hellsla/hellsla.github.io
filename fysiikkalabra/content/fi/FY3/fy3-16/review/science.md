@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0845eec90da732c1
+CONTENT-HASH: 5691c6bb029dd964
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: only the prompt's request to say whether the numbers are model values changed; the model answer's last sentence and criterion 4 answer it; t ∝ 1/ΔT, 8,6 h → 2,9 h agrees.
+Kierros 6, kolme kohtaa. Kylmälaukun mallivastaus: raoista tuleva lämpö on todellinen lisä seinän läpi johtuvaan tehoon, ja kriteeri mallin arvoista sopii. Check-3:n kriteeri: 67,0 kJ / (67,0 + 452) kJ = 12,9 % ≈ 13 %, ja "nykyisestä" tarkoittaa lämmitystä ja höyrystymistä yhdessä; mallivastauksen 67 ja 452 kJ täsmäävät. Ydinajatus: jään sulaminen kylmälaukussa vastaa luvun energiakirjanpitoa.

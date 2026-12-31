@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 720f6a03ad4f3e79
+CONTENT-HASH: c0d1238851b46afa
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- Ei huomautettavaa.
+None.
 
 ## Checked
-- Rajakulmakuva katsottu: merkintä α₁ > α_r on nyt tiheämmässä aineessa toisen säteen tulokulman kaaren alla, eli se kuuluu oikeaan kulmaan. Ennen se oli aineen n₂ puolella. Säteet, kulmat ja kokonaisheijastuminen ennallaan ja oikein.
-- Muuntajan vihje: jännitteiden suhde on kierroslukujen suhde, U₂/U₁ = N₂/N₁; sanamuoto ja kaava sopivat yhteen.
+- Rows 651, 666, 688: flux zero at 0.25 s with constant slope, so 0.30 A is unchanged; B = 0.195 T with 4.6 cm (+9 %); mean of sin² = 0.5.
+- Row 642: P = UI is the transmitted power, right.
+- All changed Finnish sentences read old against new. Reworded comparison factors (1000 times too large, 100 times too small) recomputed; field, flux and force directions unchanged.
+- Round 2, s15 d: the peak value is √2 times the effective value: right.
+- Round 6, s5 c hint: the hint now speaks of safety rules, as en and fi-easy already did; it still leads to the criteria.

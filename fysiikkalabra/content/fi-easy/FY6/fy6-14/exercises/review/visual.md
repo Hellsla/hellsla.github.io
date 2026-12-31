@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 09582d5fb1105b73
+CONTENT-HASH: 73005cfa973aaf60
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-14 L2-01, L3-05.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the FY6 language pass: the percentage question. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

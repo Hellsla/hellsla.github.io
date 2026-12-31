@@ -125,7 +125,7 @@ The power of the resistor is $U_R I$ and the power of the whole group $UI$.
 **Conversions:** None needed: the current cancels, and the ratio of the voltages is a ratio. Finally we multiply by a hundred.
 **Substitution:** $\dfrac{12\,\text{V} - 3 \cdot 3.0\,\text{V}}{12\,\text{V}} = \dfrac{3.0\,\text{V}}{12\,\text{V}} = 0.25 = 25\,\%$
 **Answer:** $25\,\%$, two significant figures like the voltage of the LED $3.0\,\text{V}$.
-**Reasonableness:** The power of one group is $12\,\text{V} \cdot 0.020\,\text{A} = 0.24\,\text{W}$, and that of the resistor $3.0\,\text{V} \cdot 0.020\,\text{A} = 0.060\,\text{W}$, which is a quarter. This is why the strip has three LEDs in series: with one LED $9.0\,\text{V} : 12\,\text{V} = 75\,\%$ of the power would become internal energy in the resistor.
+**Reasonableness:** The power of one group is $12\,\text{V} \cdot 0.020\,\text{A} = 0.24\,\text{W}$, and that of the resistor $3.0\,\text{V} \cdot 0.020\,\text{A} = 0.060\,\text{W}$, which is a quarter. This is why the strip has three LEDs in series: with one LED $9.0\,\text{V} : 12\,\text{V} = 75\,\%$ of the power would go to the resistor.
 
 ## fy6-14-L1-06
 **Find:** what happens in the circuit when the voltage of the battery is $9.0\,\text{V}$ and the triangle of the diode symbol points towards the resistor, which is connected to the negative terminal

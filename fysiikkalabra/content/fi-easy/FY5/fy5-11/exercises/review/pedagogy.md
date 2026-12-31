@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0fdc5600ca2ba2a6
+CONTENT-HASH: ebe8576838ea7165
 
 ## Blocking
+- none
 
 ## Polish
-- content/fi-easy/FY5/fy5-11/exercises/exercises.json:57 — 'Köyden toinen pää on sidottu ... Köyden toisesta päästä lähetetään' voi tarkoittaa samaa päätä — 'Pidät köyden vastakkaista päätä kädessäsi ja lähetät siitä ylöspäin suuntautuvan pulssin.'
+- none
 
 ## Checked
-- Delta: havainto 'leviää laajalle, heikkenee sivuille' on sama taulukossa ja ratkaisussa (L2-06).
-- Merkitsevien numeroiden ja pyöristyksen lisäselitykset ovat selkeitä; ei kuvakaappauksia.
+- Batch delta review: easy Finnish L3-05 text ("does not bend behind the mountain"): uses the same verb as part c's diffraction question, instruction and answer field unchanged in meaning, no answer disclosed beyond what the task already asked.

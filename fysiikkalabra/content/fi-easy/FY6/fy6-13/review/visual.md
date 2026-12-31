@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 65c9e1defcc8962a
+CONTENT-HASH: bd486d63b2199468
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-13-sim-390, fig-1–5, 8–11-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Johtopäätös card and of the changed theory paragraph ($300\,\text{V}$:iin).
+Batch delta review of the B 1220 content corrections (fi-easy): the two "proportional to the product" sentences (rows 65, 66), formulas intact. Read in context. The rest stands on the previous PASS.

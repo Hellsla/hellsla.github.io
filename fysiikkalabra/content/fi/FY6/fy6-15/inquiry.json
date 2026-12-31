@@ -69,7 +69,7 @@
         },
         {
           "text": "Kumpikaan ei katkaise, koska $0{,}1\\,\\text{A}$ on niin pieni virta.",
-          "feedback": "Sulakkeelle virta on liian pieni, mutta vikavirtasuojalle ei: se laukeaa, kun noin $30\\,\\text{mA}$ katoaa maahan, ja $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ on yli kolminkertainen. Kehon läpi kulkevana $100\\,\\text{mA}$ on hengenvaarallinen virta."
+          "feedback": "Sulakkeelle virta on liian pieni, mutta vikavirtasuojalle ei: se laukeaa, kun noin $30\\,\\text{mA}$ katoaa maahan, ja $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ on siihen verrattuna yli kolminkertainen. Kehon läpi kulkevana $100\\,\\text{mA}$ on hengenvaarallinen virta."
         }
       ]
     },
@@ -166,7 +166,7 @@
             "feedback": "Et muuntanut kilo-ohmeja ohmeiksi. $1{,}0\\,\\text{k}\\Omega = 1000\\,\\Omega$, joten virta on $0{,}23\\,\\text{A} = 230\\,\\text{mA}$."
           }
         ],
-        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä, joten sen läpi kulkeva virta saadaan Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$; resistanssi pienenee märissä oloissa $200$-osaan, joten virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen; muuten virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
+        "solution": "**Annettu:** kosketusjännite $U = 230\\,\\text{V}$, virtatien resistanssi märissä oloissa $R = 1{,}0\\,\\text{k}\\Omega$\n\n**Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina\n\n**Periaate:** Keho on osa virtapiiriä laitteen rungon ja maan välillä, joten sen läpi kulkeva virta saadaan Ohmin laista koko virtatien resistanssin avulla.\n\n**Kaava:** $U = RI$, josta $I = \\dfrac{U}{R}$\n\n**Muunnokset:** $R = 1{,}0\\,\\text{k}\\Omega = 1{,}0 \\cdot 1000\\,\\Omega = 1000\\,\\Omega$; $1\\,\\text{A} = 1000\\,\\text{mA}$.\n\n**Sijoitus:** $I = \\dfrac{230\\,\\text{V}}{1000\\,\\Omega} = 0{,}23\\,\\text{A} = 230\\,\\text{mA}$\n\n**Vastaus:** $230\\,\\text{mA}$, kaksi merkitsevää numeroa kuten resistanssissa $1{,}0\\,\\text{k}\\Omega$.\n\n**Järkevyys:** Virta on yli nelinkertainen kammiovärinän vaaran rajaan $50\\,\\text{mA}$ verrattuna. Kumipohjaisin kengin virta olisi $230\\,\\text{V} : 200\\,\\text{k}\\Omega = 1{,}15\\,\\text{mA}$ ja paljain jaloin kuivalla lattialla $11{,}5\\,\\text{mA}$; kumikengillä resistanssi on $200$ kertaa niin suuri kuin märissä oloissa, joten märissä oloissa virta kasvaa $200$-kertaiseksi. Kengät pienentävät virtaa näin vain, jos ne ovat ehjät ja kuivat, lattia on kuiva eikä ihminen koske samalla hanaan tai maadoitettuun laitteeseen. Jos hän koskee, virta kulkee kenkien ohi, eikä kenkiä saa pitää suojana."
       }
     },
     {
@@ -174,13 +174,13 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: mikä suojaa johtoa, mikä ihmistä?",
-      "prompt": "Kirjoita taulukoiden laskujen perusteella: miksi laitteita ei pidä käyttää samaan aikaan, vaikka mikään niistä ei ole rikki, ja miksi sama sulake ei suojaa ihmistä? Miksi märkä iho tekee sähköiskusta vaarallisemman?",
+      "prompt": "Kirjoita taulukoiden laskujen perusteella: miksi vedenkeitintä ja mikroaaltouunia ei pidä käyttää samaan aikaan, vaikka kumpikaan ei ole rikki, ja miksi sama sulake ei suojaa ihmistä? Miksi märkä iho tekee sähköiskusta vaarallisemman?",
       "model": "Ryhmän laitteet ovat rinnan, joten niiden virrat summautuvat sulakkeessa. Vedenkeitin ottaa $8{,}7\\,\\text{A}$ ja mikroaaltouuni $5{,}2\\,\\text{A}$; kumpikin mahtuu yksin $10\\,\\text{A}$:n ryhmään, mutta yhdessä virta on $13{,}9\\,\\text{A}$ eli yli sulakkeen nimellisvirran, joten laitteita ei pidä käyttää samaan aikaan. Johdon mukaan mitoitettu sulake suojaa johtoa ylikuumenemiselta: se katkaisee ylivirran sitä nopeammin, mitä suurempi ylivirta on, ja pieni ylivirta voi kestää pitkään. Sulake reagoi ampeerien virtoihin, mutta ihmiselle vaarallinen virta on kymmeniä milliampeereja, vain murto-osa sulakkeen nimellisvirrasta. Siksi ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja. Kehon läpi kulkeva virta on $I = U : R$. Kun iho ja lattia ovat märkiä, resistanssi pienenee noin $200\\,\\text{k}\\Omega$:sta noin $1\\,\\text{k}\\Omega$:iin, ja virta kasvaa noin $1\\,\\text{mA}$:sta noin $230\\,\\text{mA}$:iin, mikä on hengenvaarallinen. Luvut on laskettu keksitystä esimerkkiaineistosta.",
       "criteria": [
-        "Vastaus kertoo, että rinnankytkettyjen laitteiden virrat summautuvat sulakkeessa, ja perustelee sen keittiötaulukon luvuilla.",
-        "Vastaus selittää, että sulake suojaa johtoa ylikuumenemiselta eikä huomaa ihmiselle vaarallista milliampeerien virtaa.",
-        "Vastaus nimeää suojan, joka reagoi milliampeerien virtoihin, esimerkiksi vikavirtasuojan.",
-        "Vastaus perustelee märän ihon vaaran Ohmin lailla: pienempi resistanssi, suurempi virta, ja vertaa virtaa vaikutusrajoihin."
+        "Kerroin, että rinnankytkettyjen laitteiden virrat summautuvat sulakkeessa, ja perustelin sen keittiötaulukon luvuilla.",
+        "Selitin, että sulake suojaa johtoa ylikuumenemiselta eikä huomaa ihmiselle vaarallista milliampeerien virtaa.",
+        "Nimesin suojan, joka reagoi milliampeerien virtoihin, esimerkiksi vikavirtasuojan.",
+        "Kerroin, että märän ihon pienempi resistanssi antaa Ohmin lain mukaan suuremman virran, ja vertasin virtaa vaikutusrajoihin."
       ]
     },
     {
@@ -222,11 +222,11 @@
         {
           "text": "Sulakkeen läpi kulkee virtojen summa, noin $12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$.",
           "correct": true,
-          "feedback": "Oikein. Laitteet ovat rinnan, ja sulake on ryhmäjohdon alussa, joten sen läpi kulkee molempien virta: $2900\\,\\text{W} : 230\\,\\text{V} \\approx 12{,}6\\,\\text{A}$. Virrat on laskettu oikein, mutta johtopäätös vertaa väärää virtaa sulakkeeseen."
+          "feedback": "Oikein. Laitteet ovat rinnan, ja sulake on ryhmäjohdon alussa, joten sen läpi kulkee molempien virta: $2900\\,\\text{W} : 230\\,\\text{V} \\approx 12{,}6\\,\\text{A}$. Virrat on laskettu oikein, mutta johtopäätöksessä väärää virtaa verrataan sulakkeen nimellisvirtaan."
         },
         {
           "text": "Virrat on laskettu väärin: virta on jännite jaettuna teholla.",
-          "feedback": "Virrat on laskettu oikein, sillä $P = UI$ antaa $I = P : U$. Virhe on johtopäätöksessä: sulake kantaa molempien laitteiden virran, $8{,}7\\,\\text{A} + 3{,}9\\,\\text{A} \\approx 12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$."
+          "feedback": "Virrat on laskettu oikein, sillä $P = UI$ antaa $I = P : U$. Virhe on johtopäätöksessä: sulakkeen läpi kulkee molempien laitteiden virta, $8{,}7\\,\\text{A} + 3{,}9\\,\\text{A} \\approx 12{,}6\\,\\text{A}$, joka ylittää $10\\,\\text{A}$."
         },
         {
           "text": "Virheitä ei ole, koska jokaisella laitteella on oma pistorasiansa.",
@@ -275,7 +275,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Askeljännite",
-      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan lyhyin askelin jalat yhdessä?",
+      "prompt": "Suurjännitejohdin on pudonnut maahan myrskyssä. Miksi sen luota poistutaan hyvin lyhyin askelin niin, että jalat pysyvät vierekkäin?",
       "choices": [
         {
           "text": "Maan potentiaali pienenee etäisyyden kasvaessa, joten pitkän askeleen jalkojen välille tulee suuri jännite.",
@@ -327,10 +327,10 @@
       "prompt": "Pesukoneen sisällä vaihejohtimen eriste on kulunut, ja johdin koskettaa koneen metallirunkoa. Selitä, miten suojamaadoitus ja sulake suojaavat konetta koskettavaa ihmistä. Miksi suojausluokan II laitteessa ei tarvita maadoitusta?",
       "model": "Pesukone on suojausluokan I laite, joten sen metallirunko on kytketty keltavihreään suojamaadoitusjohtimeen eli suojajohtimeen. Kun vaihejohdin koskettaa runkoa, vikavirta pääsee kulkemaan suojajohdinta pitkin takaisin sähkönsyöttöön, ja tämän reitin resistanssi on hyvin pieni. Silloin vikavirta on suuri, paljon suurempi kuin sulakkeen nimellisvirta, ja sulake katkaisee virran nopeasti. Ilman maadoitusta runko jäisi jännitteiseksi, ja virta kulkisi runkoon koskevan ihmisen kautta maahan. Suojausluokan II laitteessa ei ole kosketeltavia johtavia osia, joihin vika voisi tuoda jännitteen, koska kaksinkertainen tai vahvistettu eristys erottaa jännitteiset osat käyttäjästä.",
       "criteria": [
-        "Vastaus kertoo, että suojamaadoitusjohdin yhdistää rungon suojajohtimeen ja vikavirta kulkee sitä pitkin takaisin sähkönsyöttöön.",
-        "Vastaus selittää, että vikavirta on suuri, joten sulake katkaisee virran.",
-        "Vastaus kertoo, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta.",
-        "Vastaus perustelee luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä."
+        "Kerroin, että suojamaadoitus yhdistää rungon suojajohtimeen ja vikavirta kulkee suojajohdinta pitkin takaisin sähkönsyöttöön.",
+        "Selitin, että vikavirta on suuri, joten sulake katkaisee virran.",
+        "Kerroin, mitä tapahtuisi ilman maadoitusta: virta kulkisi ihmisen kautta.",
+        "Perustelin luokan II laitteen turvallisuuden kaksinkertaisella tai vahvistetulla eristyksellä."
       ]
     },
     {

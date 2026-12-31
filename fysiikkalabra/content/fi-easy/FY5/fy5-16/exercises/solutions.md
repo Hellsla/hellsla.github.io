@@ -78,7 +78,7 @@ Vertailuannosta pienempi annos ei silti takaa, että kuulo on turvassa. Ilman su
 ## fy5-16-L2-04
 **Annettu:** taso laskee $L_1 = 92\,\text{dB}$:stä $L_2 = 62\,\text{dB}$:iin ajassa $\Delta t = 0{,}45\,\text{s}$; lasku on tasainen
 **Kysytty:** jälkikaiunta-aika $T$ eli aika, jossa taso laskee $60\,\text{dB}$
-**Periaate:** Kun taso laskee tasaisesti, se laskee yhtä monta desibeliä jokaisessa sekunnissa. Jälkikaiunta-aika saadaan laskunopeudesta. Pudotus $60\,\text{dB}$ vaatii yhtä monta kertaa pidemmän ajan kuin mitattu lasku on pienempi. Mittaus tehdään usein näin, koska huoneen taustamelu peittää täyden $60\,\text{dB}$:n pudotuksen.
+**Periaate:** Kun taso laskee tasaisesti, se laskee yhtä monta desibeliä jokaisessa sekunnissa. Jälkikaiunta-aika saadaan laskunopeudesta. Mitattu aika kerrotaan luvulla. Luku ilmoittaa, kuinka moninkertainen $60\,\text{dB}$:n lasku on mitattuun laskuun verrattuna. Mittaus tehdään usein näin, koska huoneen taustamelu peittää täyden $60\,\text{dB}$:n pudotuksen.
 **Kaava:** $$\begin{aligned} \dfrac{L_1 - L_2}{\Delta t} &= \dfrac{60\,\text{dB}}{T} \\ T &= \dfrac{60\,\text{dB}}{L_1 - L_2}\cdot\Delta t \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $T = \dfrac{60\,\text{dB}}{92\,\text{dB} - 62\,\text{dB}} \cdot 0{,}45\,\text{s} = 2 \cdot 0{,}45\,\text{s} = 0{,}90\,\text{s}$
@@ -245,7 +245,7 @@ t_\text{v} &= \frac{8\,\text{h}}{2^{\,2{,}33}} \\
 &= 1{,}59\,\text{h}
 \end{aligned}$$
 Kohta c: annos on $\dfrac{3{,}0\,\text{h}}{1{,}59\,\text{h}} = 1{,}89$ eli $190\,\%$. Etäisyydellä $16\,\text{m}$ taso on $100\,\text{dB} - 6\,\text{dB} = 94\,\text{dB}$. Tulpat korvissa taso on $86\,\text{dB}$. Silloin $n = \dfrac{1}{3}$ ja $t_\text{v} = \dfrac{8\,\text{h}}{2^{1/3}} = 6{,}35\,\text{h}$. Annos on $\dfrac{3{,}0\,\text{h}}{6{,}35\,\text{h}} = 0{,}47$ eli $47\,\%$.
-**Vastaus:** a) $100\,\text{dB}$. b) $1{,}6\,\text{h}$, kaksi merkitsevää numeroa kuten vaimennuksessa ja kestossa. c) Paikallaan etäisyydellä $8{,}0\,\text{m}$ annos on $190\,\%$ vertailuannoksesta. Jos kuulija pitää tulpat korvissa myös etäisyydellä $16\,\text{m}$, annos putoaa noin $47\,\%$:iin. Se jää siis vertailuannosta pienemmäksi. Kuulo ei silti ole varmasti turvassa, mutta rasitus pienenee selvästi.
+**Vastaus:** a) $100\,\text{dB}$. b) $1{,}6\,\text{h}$, kaksi merkitsevää numeroa, koska tasot on annettu kokonaisina desibeleinä. c) Paikallaan etäisyydellä $8{,}0\,\text{m}$ annos on $190\,\%$ vertailuannoksesta. Jos kuulija pitää tulpat korvissa myös etäisyydellä $16\,\text{m}$, annos putoaa noin $47\,\%$:iin. Se jää siis vertailuannosta pienemmäksi. Kuulo ei silti ole varmasti turvassa, mutta rasitus pienenee selvästi.
 **Järkevyys:** Ilman tulppia vertailuaika olisi vain $8\,\text{h} : 2^5 = 0{,}25\,\text{h}$. Vaimennus $8\,\text{dB}$ pidentää aikaa siis noin kuusinkertaiseksi: $1{,}587\,\text{h} : 0{,}25\,\text{h} \approx 6{,}35 \approx 2^{8/3}$.
 
 ## fy5-16-L1-09

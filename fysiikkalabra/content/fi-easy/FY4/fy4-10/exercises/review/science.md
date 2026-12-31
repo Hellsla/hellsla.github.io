@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 231dcab3fc329c58
+CONTENT-HASH: b3c39d3b61a55dbe
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Read: this packet, the word diff since the last pass and the lines around each change; the rest of the set was not reviewed again.
-- Total momentum solution (first task): only split over lines; 0.40·0.50 + 0.25·(−0.60) = 0.050 kg·m/s, signs, brackets and units intact.
-- Error-analysis task (carts stick together): the student's formula is split before the last equals sign only; the shown wrong value 0.56/0.80 = 0.70 m/s is unchanged, correct value 0.40/0.80 = 0.50 m/s.
-- Hash 231dcab3fc329c58 at start and end.
+- delta review, B 1220: items 38-39 (L3-04): the decrease in kinetic energy equals the absolute value of the work of friction, and W = F s in the formula is that magnitude; recomputed 9.70 m/s and 79.4 km/h; kinetic energy is not assumed conserved in the inelastic collision. The easy Finnish says the same as the approved Finnish. The bullet task has the same correction; the older rounding changes there (0.2018 m, 1.958 m/s2) were checked too.

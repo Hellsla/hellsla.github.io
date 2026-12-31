@@ -1238,9 +1238,9 @@
           "id": "a",
           "kind": "word",
           "points": 6,
-          "text": "Päätä, mitä suureita laskemalla ja mille akseleille kuvaaja piirretään, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
+          "text": "Päätä, mitkä suureet lasket taulukosta ja mitkä suureet sijoitat kuvaajan akseleille, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
           "hints": [
-            "Taulukossa on kymmenen heilahduksen aika senttimetrien pituuksilla. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituus kuuluu olla?",
+            "Taulukossa on kymmenen heilahduksen aika, ja langan pituudet on annettu senttimetreinä. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituuden kuuluu olla?",
             "Neliöi malli: $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. Minkä kahden suureen välillä riippuvuus on suora, ja mikä on kulmakerroin?",
             "Laske $T = t_{10} / 10$, $L$ metreinä ja $T^2$ jokaiselle riville. Merkitse pisteet $(L,\\ T^2)$ kuvaajaan erillisinä ja sovita suora."
           ],
@@ -1423,7 +1423,7 @@
           "points": 6,
           "text": "Kuinka pitkän matkan auto kulkee hetkestä $t = 0$ pysähtymiseen? Laske matka $(t, v)$-kuvaajan pinta-alana.",
           "hints": [
-            "Matka on nopeuden ja ajan tulon summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
+            "Matka on nopeuden ja lyhyiden aikavälien tulojen summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
             "Jaa alue osiin: tasainen nopeus hetkillä $0\\ldots 2\\,\\text{s}$ on suorakulmio ja jarrutus on kolmio. Mikä hetki on kolmion loppu?",
             "Suorakulmio: $15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s}$. Kolmio: $\\tfrac{1}{2} \\cdot 5{,}0\\,\\text{s} \\cdot 15{,}0\\,\\text{m/s}$, kun auto pysähtyy hetkellä $7\\,\\text{s}$."
           ],

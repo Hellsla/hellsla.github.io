@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8322d19395d7dc1b
+CONTENT-HASH: 9cb918fa0ccda28d
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Scope: the diff only (two wording changes in solutions.md), judged with the task texts they belong to.
-- L2-08: "yli puolella" is right: recomputed from the indices, 4.26 % falls to 1.26 %, a reduction of 70.4 %. The former "yli puoleen" could be read as a fall to over half.
-- L2-08: the minimum near 500 nm agrees with the figure's 90 nm coating (4 · 1.38 · 90 nm = 497 nm).
-- L2-05: only the grammar changed ("Taitekertoimen pitää olla"); the reasoning for k = 0 (n = 1.31) against k = 1 (n = 3.9) is unchanged and right.
-- answers.py runs and agrees with every numeric key. Hash the same at the start and the end.
+batch delta review of the 121.8 language corrections: every changed row read: phase-shift feedback and model answer, all reworded task texts, dark-ring expressions, wedge and spectrum solutions. Recomputed: 112.8, 90.6 and 282.6 nm, 59.8 nm, 638.4 nm, 443 nm, oil film 529 nm and 360 nm, k = 2.003. One correct option in each changed choice.
+Round 2, wording notes only (the line above is round 1): 1.2 · 532 nm = 638.4 nm recomputed for the 200 nm reference film.

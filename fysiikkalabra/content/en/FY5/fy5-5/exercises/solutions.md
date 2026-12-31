@@ -193,7 +193,7 @@ $$\begin{aligned}
 
 In the law of gravitation the masses are in the symmetric product $m_1 m_2$, so the force is the same for both bodies.
 
-The difference in the masses shows up not in the force but in the acceleration: the acceleration of the Moon is about $81$ times that of the Earth, because the same force acts on a body about $81$ times lighter (the mass of the Earth is $81$ times the mass of the Moon).
+The difference in the masses shows up not in the force but in the acceleration: the acceleration of the Moon is about $81$ times that of the Earth, because the same force acts on a much lighter body (the mass of the Earth is $81$ times the mass of the Moon).
 
 Motion does not affect the force, and even a small body pulls a large one.
 

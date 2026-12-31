@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ec13be23da301546
+CONTENT-HASH: 68b3b178dd088ac9
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- The split Pohjatiedot item gives two self-contained items (joule; 1 kWh = 3,6 MJ), each with its chapter reference; no content lost.
-- The kWh hint later in inquiry.json still agrees with the new item (luku *Teho*).
+compact delta review: items 11 and 11k, new question and criterion match the model answer (about 2.5 times).

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: aab42fceb4aabe6c
+CONTENT-HASH: 6f104bbc8837e832
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:326 (`koe-maa`) — the model answer covers only the choice "vary I", although step 7 now names the distance too — add one sentence: if r is varied, tan θ is plotted against 1/r.
-- inquiry.json:326 (`koe-maa`) — "Pienellä etäisyydellä … $5\,\%$" for a 1 mm error is the value at r = 2.0 cm; with the new range it is 2 % at 5 cm — name the distance.
+- inquiry.json, koe-maa model answer — carried over: only "vary I" is worked out — add that if r is varied, tan θ is plotted against 1/r.
 
 ## Checked
-- batch delta review: step 7 and the three criteria judged. Range 2–5 cm recomputed with B_h = 14 µT and I = 2 A: θ = 55°, 44°, 36°, 30° at 2, 3, 4, 5 cm, inside the recommended 30°–60°; the long-wire formula is at most 3 % high for a 40 cm wire; a return wire at 50 cm changes the field by at most 4–10 %, as the model answer says (larger at larger r). Example data unchanged and right (13.7, 14.8, 14.5, 14.5 µT; k = 0.688 1/A). The criteria keep their content and match the task. Hash identical at the start and the end.
+batch delta review of the 121.8 language corrections (round 1): coil values recomputed, one correct option in every choice.
+Delta B 1220: the unchanged model answer and criteria answer the new question; recomputed 14.5 µT from the slope 0.688 1/A. The raised wire fits steps 3–6, and the 6 V and 2 A limits stay.
+- Delta B 1224: step 7 now says that r is changed by raising the compass; with the wire at a fixed height this shortens r and keeps the compass under the wire. The earlier note is resolved.

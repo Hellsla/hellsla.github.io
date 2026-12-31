@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b4bc8b219b394910
+CONTENT-HASH: 1cd7f185a2e837ca
 
-Delta-katselmointi 2026-12-24 (muutokset origin/main 291637f6db → efa7904ce5); muuta sisältöä ei arvioitu uudelleen.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
+None.
 
 ## Checked
-- Osan I ja Osien II–III ohjekappaleet renderöity 390 px: ”yksikköineen” oikein; ei KaTeX-virheitä eikä vaakaylivuotoa 390 ja 1280 px.
+- Read all 20 changed fi-easy rows outside the task bank in the old/new list (figure description 1, inquiry 3, Sovella 10, teacher guide 5, unit.md 1): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the fi-easy sample capture(s) of this unit at 390 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
+- Round 6: judged the extension-cord solution ("can" follow) and the criterion naming the cord, not the reel from the diff (truth, safety meaning, language); no captures opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

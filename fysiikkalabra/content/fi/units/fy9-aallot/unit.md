@@ -452,7 +452,7 @@ harmonisen värähtelijän jaksonaika :: T = 2\pi\sqrt{\frac{m}{k}}
 matemaattisen heilurin jaksonaika :: T = 2\pi\sqrt{\frac{l}{g}}
 ```
 
-missä $f$ on taajuus ($\text{Hz}$), $T$ jaksonaika ($\text{s}$), $\overline{F}$ jousen voima ($\text{N}$), $k$ jousivakio ($\text{N/m}$), $\overline{x}$ poikkeama tasapainoasemasta ($\text{m}$); miinusmerkki kertoo, että voima osoittaa kohti tasapainoasemaa, $m$ massa ($\text{kg}$) ja $l$ heilurin pituus ($\text{m}$). Jousen voima pätee, kun jousta ei venytetä liikaa. Heilurin jaksonaika pätee pienillä heilahduksilla, eikä se riipu massasta. Jousen potentiaalienergia on $E_\text{p} = \tfrac12 kx^2$, ja ilman kitkaa värähtelyn energia $\tfrac12 kA^2$ säilyy.
+missä $f$ on taajuus ($\text{Hz}$), $T$ jaksonaika ($\text{s}$), $\overline{F}$ jousen voima ($\text{N}$), $k$ jousivakio ($\text{N/m}$), $\overline{x}$ poikkeama tasapainoasemasta ($\text{m}$); miinusmerkki kertoo, että voima osoittaa kohti tasapainoasemaa, $m$ massa ($\text{kg}$) ja $l$ heilurin pituus ($\text{m}$). Jousen voiman kaava pätee, kun jousta ei venytetä liikaa. Heilurin jaksonajan kaava pätee pienillä heilahduksilla, eikä jaksonaika riipu massasta. Jousen potentiaalienergia on $E_\text{p} = \tfrac12 kx^2$, ja ilman kitkaa värähtelyn energia $\tfrac12 kA^2$ säilyy.
 
 ### Aallot
 

@@ -47,13 +47,13 @@ Kun johdin kierretään kierukaksi eli **käämiksi**, jokaisen kierroksen kentt
 </svg>
 
 ```pysahdy
-Pitkässä käämissä virta kiertää käämin päästä $P$ katsottuna myötäpäivään. Onko pää $P$ käämin pohjois- vai eteläpää?
+Pitkässä käämissä virta kiertää käämin päästä $P$ katsottuna myötäpäivään. Onko pää $P$ käämin pohjois- vai etelänapa?
 ---
-Kun oikean käden sormet kiertävät kierroksia pitkin virran suuntaan, peukalo osoittaa kentän suuntaan, ja se osoittaa tällöin pois päästä $P$. Kenttäviivat tulevat ulos käämin toisesta päästä, joten se on pohjoisnapa ja pää $P$ on eteläpää.
+Kun oikean käden sormet kiertävät kierroksia pitkin virran suuntaan, peukalo osoittaa kentän suuntaan, ja se osoittaa tällöin pois päästä $P$. Kenttäviivat tulevat ulos käämin toisesta päästä, joten se on pohjoisnapa ja pää $P$ on etelänapa.
 ```
 
 ### Sähkömagneetti
-Kun käämin sisään työnnetään rautasydän, kenttä voimistuu moninkertaiseksi. Käämin kenttä kääntää raudan alkeisalueet samansuuntaisiksi, ja magnetoitunut rauta lisää oman kenttänsä käämin kenttään. Tällainen käämi on **sähkömagneetti**. Kun virta katkaistaan, käämin kenttä häviää, ja pehmeän raudan alkeisalueet palaavat lähes epäjärjestykseen, joten sydän menettää magnetoitumansa lähes kokonaan. Siksi romuttamon nosturi pitää romua vain niin kauan kuin virta kulkee. Kestomagneetti taas on ainetta, jonka alkeisalueet pysyvät järjestyksessä, joten sitä ei voi kytkeä pois.
+Kun käämin sisään työnnetään rautasydän, kenttä voimistuu moninkertaiseksi. Käämin kenttä kääntää raudan alkeisalueet samansuuntaisiksi, ja magnetoitunut rauta lisää oman kenttänsä käämin kenttään. Tällainen käämi on **sähkömagneetti**. Kun virta katkaistaan, käämin kenttä häviää, ja pehmeän raudan alkeisalueet palaavat lähes epäjärjestykseen, joten sydän menettää magnetoitumansa lähes kokonaan. Siksi romuttamon nosturi kannattelee romua vain niin kauan kuin virta kulkee. Kestomagneetti taas on ainetta, jonka alkeisalueet pysyvät järjestyksessä, joten sitä ei voi kytkeä pois.
 
 <svg data-fig="electromagnet" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa: sähkömagneetti. Pystysuoran harmaan rautasydämen ympärille on kierretty kuparinen käämi, jonka johtimet menevät paristoon ja kytkimeen. Vasemmalla kytkin on kiinni ja virta kulkee: rautasydämen alapää vetää puoleensa rautanauloja, jotka roikkuvat siinä ketjuna. Oikealla sama sähkömagneetti kytkin auki: kytkimen terä on nostettu irti kärjestä, virtapiiri on katkennut ja naulat ovat pudonneet pöydälle." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-electromagnet.webp" x="1.2" y="1.2" width="597" height="366.9" preserveAspectRatio="none"/>
@@ -192,7 +192,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä ja sen suhdetta Maan k
 
 <!-- vaihe -->
 
-**Järkevyys.** Kierrostiheys on $600 : 0{,}150\,\text{m} = 4000$ kierrosta metrillä. Yksi ampeeri ja tuhat kierrosta metrillä antavat noin $1{,}3\,\text{mT}$, joten $2{,}5\,\text{A}$ ja nelinkertainen tiheys antavat noin $1{,}3\,\text{mT} \cdot 2{,}5 \cdot 4 = 13\,\text{mT}$. Tulos on noin $250$-kertainen Maan kenttään verrattuna, joten käämin kenttä on helppo mitata, ja se on selvästi pienempi kuin magneettikuvauslaitteen noin $1{,}5\,\text{T}$, joka tarvitsee suprajohtavan käämin ja satojen ampeerien virran.
+**Järkevyys.** Kierrostiheys on $600 : 0{,}150\,\text{m} = 4000$ kierrosta metrillä. Yksi ampeeri ja tuhat kierrosta metrillä antavat noin $1{,}3\,\text{mT}$, joten $2{,}5\,\text{A}$ ja nelinkertainen tiheys antavat noin $1{,}3\,\text{mT} \cdot 2{,}5 \cdot 4 = 13\,\text{mT}$. Tulos on noin $250$-kertainen Maan kenttään verrattuna, joten käämin kenttä on helppo mitata, ja se on selvästi pienempi kuin magneettikuvauslaitteen kenttä, noin $1{,}5\,\text{T}$, jonka tuottamiseen tarvitaan suprajohtava käämi ja satojen ampeerien virta.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että virtajohtimen magneettikenttä osoittaa johtimesta poispäin kuin sähkökenttä varatusta johtimesta. Kenttäviivat kuitenkin kiertävät johdinta suljettuina ympyröinä, eikä niillä ole alku- eikä loppupistettä. Kompassi johtimen vieressä kääntyy siksi poikittain johtimeen nähden, ei johdinta kohti.

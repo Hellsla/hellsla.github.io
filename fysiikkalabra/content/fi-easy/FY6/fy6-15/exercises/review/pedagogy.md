@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9a387afbfec9e82c
+CONTENT-HASH: a00437dfcca8e240
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/solutions.md:218 (ennestään) -- "Raja on suuntaa antava" seuraa kahta rajaa -- "Nämä rajat ovat vain suuntaa antavia. Joillakin ihmisillä ne ovat pienempiä."
+None.
 
 ## Checked
-- Delta: reworded significant-figure reasons and reasonableness checks are clear and consistent.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review: the changed line read in context (kenkävaroituksen sanamuoto); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

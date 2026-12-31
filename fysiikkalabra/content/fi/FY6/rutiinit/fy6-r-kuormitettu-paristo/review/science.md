@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ff06f3794cb5f44c
+CONTENT-HASH: cab2dad68950b703
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy: "{{sn}} merkitsevää numeroa, kuten lähtöarvoissa" gives two, but E and R have three; name the internal resistance, as the Finnish text does.
+None.
 
 ## Checked
-- Regenerated table, all 600 rows recomputed with my own formulas: every answer and its rounding agree. Hand tests recomputed: all agree.
-- Error values recomputed: every one is the mistake its feedback names, in every row.
-- Round 1 item fixed: the check now says the terminal voltage is smaller than the emf, true in every row, in all three languages.
-- Kirchhoff equation, U = RI and the short-circuit current E/Rs correct; the figure shows E and Rs in series inside the dashed box and R across the terminals.
-- AA 0.20–0.50 Ω and 9 V 1.0–2.0 Ω: plausible.
+- Batch delta review of the FY6 language pass, second round: read all 1 changed rows of this item in their context. The internal resistance limits the current too, so I is smaller than E : R; right.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

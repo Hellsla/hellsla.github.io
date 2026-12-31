@@ -93,7 +93,7 @@ def _bars(f, one, three_len, x0=70):
 
 
 def _opt(i, one, three_len, text1, text2):
-    f = Fig(f"kal-opt{i}", 300, f"Latausajat palkkeina, kolmivaiheinen {text1} {text2}.", width=300, size=28)
+    f = Fig(f"kal-opt{i}", 300, f"Latausajat palkkeina, kolmivaiheinen: {text1} {text2}.", width=300, size=28)
     _bars(f, one, three_len, 20)
     f.tex(150, 240, rf"\text{{{text1}}}", "middle", INK, 30, 290)
     f.tex(150, 278, rf"\text{{{text2}}}", "middle", INK, 30, 290)
@@ -101,8 +101,8 @@ def _opt(i, one, three_len, text1, text2):
 
 
 def opt_a(): return _opt("a", 240, 240, "yhtä", "nopeasti")
-def opt_b(): return _opt("b", 240, 141, "1,7 kertaa", "nopeammin")
-def opt_c(): return _opt("c", 240, 80, "3 kertaa", "nopeammin")
+def opt_b(): return _opt("b", 240, 141, "nopeus on", "1,7-kertainen")
+def opt_c(): return _opt("c", 240, 80, "nopeus on", "3-kertainen")
 def opt_d(): return _opt("d", 160, 260, "hitaammin", "")
 
 

@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dbe657c39d60c70b
+CONTENT-HASH: 61f7d3070e9c3927
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] inquiry.json, numeric solution — "(Teoria kutsuu tätä yhtälöä hilayhtälöksi)" is a slightly odd personification — "(tätä yhtälöä kutsutaan Teoria-vaiheessa hilayhtälöksi)".
+- none
 
 ## Checked
-- batch delta review: sim-390, figs 1-7, Tutki and Esimerkit stages 390; prompt and solution wording from the diff.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; slides 02, 13; ennusta-390-1; tutki-390-1 (composites, parts only).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

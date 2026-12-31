@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fb35ef888a7e1283
+CONTENT-HASH: e2befca0bbffc37e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 — the start-height select shows "400 km (kuten IS" cut off — shorten the option text or give the select the full row.
+- none
 
 ## Checked
-- Delta: sim-390, contact-1 (sim start, running, crash readouts; figures 6–11), open-ennusta-1280-1 and -2 (option figures and texts).
-- Feedback, model answer, assumptions and solution changes read in the diff. The escape readout and the five-decimal F/m are in no capture; the code only changes a digit count and omits one value.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+- Batch delta review: lesson.md L172, the split into two sentences ("Silloin etäisyys...") reads clearly as the end of the condition list.

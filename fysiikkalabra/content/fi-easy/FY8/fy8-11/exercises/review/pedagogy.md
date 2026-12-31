@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: a82ee93c21571dfa
-
-Round: 1
-Mode: delta
+CONTENT-HASH: 386da83b254b834b
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta: "vain yhtä radionuklidia" makes the single-nuclide assumption unambiguous and reads easily.
-- Hash identical at start and end.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

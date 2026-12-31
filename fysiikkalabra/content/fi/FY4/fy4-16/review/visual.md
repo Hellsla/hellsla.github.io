@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b9bb10d7ec1ada62
+CONTENT-HASH: cfe02b7d076a386d
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json transfer solution — "45 kJ/40 m" (twice) writes a division in text with a slash — use a colon, "$45\,\text{kJ} : 40\,\text{m}$".
+(none)
 
 ## Checked
-- batch delta review: contact-1,2,3, stage-sovella-390-3, fig-row-1280, own 390 px renders of the transfer solution with force diagram and of the Johtopäätös prompt (redone after the "taulukon" edit).
+- batch delta review, round 3: inquiry.json pred-2 correct-option feedback; opened the rebuilt page at 390 px (scratchpad/kv/r3m.png, crop fy4-16-inq): natural, no raw LaTeX or overflow.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

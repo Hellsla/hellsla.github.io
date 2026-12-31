@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7ec2f2dbad19f2cb
+CONTENT-HASH: 08a09c753c270b65
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 - Carried over, unchanged text: the "Nimesin ensimmäisen puutteen" tick does not require a relevant flaw; s3 "Toinen voisi toistaa kokeen kuvauksen avulla" reads as a fact.
 
 ## Checked
-- Round 1 delta: the diff, packet head, solutions s1 a-c and common mistakes, the s1 task and its data.
-- Fits recomputed: t >= 0.4 s gives 0.7998 m/s, so the figure in the common mistake is right.
-- Follow-up: only the diff of the rewritten "Kuvaajan lukeminen" sentence; the Important finding is resolved.
-- Delta: only the diff of the "Kuvaajan lukeminen" wording in s1 b; clear, and the earlier Polish point on it is resolved.
+- Delta of the FY1 language edit only: git diff origin/main HEAD of this folder, each changed sentence read in the diff and in context where its meaning depends on it.
+- Meaning, numbers, answers and points are unchanged; nothing new is disclosed before the student acts.
+- Not checked: unchanged text, figures, captures, phone layout, physics (science review).
+- One change (s1 c, "poiketa todellisesta kuvapisteen tai kaksi"): clearer than "heittää", suitable for Selkeä suomi.

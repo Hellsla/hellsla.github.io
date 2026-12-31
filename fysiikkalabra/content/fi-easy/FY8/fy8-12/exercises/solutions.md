@@ -525,7 +525,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 
 **Kysytty:** nettopulssitaajuus $R$ paksuuden $d$ takana pulsseina minuutissa
 
-**Periaate:** Gammasäteily vaimenee eksponentiaalisesti: jokainen puoliintumispaksuuden verran ainetta puolittaa nettopulssitaajuuden. Kuvaaja näyttää nettopulssitaajuuden, joten taustasäteily on jo poissa ja vaimenemislakia voi käyttää suoraan.
+**Periaate:** Gammasäteily vaimenee eksponentiaalisesti: jokainen puoliintumispaksuuden paksuinen ainekerros puolittaa nettopulssitaajuuden. Kuvaaja näyttää nettopulssitaajuuden, joten taustasäteily on jo poissa ja vaimenemislakia voi käyttää suoraan.
 
 **Kuvaajan lukeminen:** Kuvaaja alkaa arvosta $800\,\text{pulssia/min}$ kohdassa $d = 0$. Puolet siitä, $400\,\text{pulssia/min}$, on kohdassa $d = 12\,\text{mm}$. Siis $d_{1/2} = 12\,\text{mm}$. Tarkistus: kohdassa $24\,\text{mm}$ käyrä on arvossa $200\,\text{pulssia/min}$, eli neljännes alusta.
 

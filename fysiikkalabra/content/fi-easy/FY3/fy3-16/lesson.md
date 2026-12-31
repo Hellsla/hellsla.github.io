@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Arjessa on monia lämpöilmiöitä. Esimerkkejä ovat saunan lämmitys, kylmälaukun jäähtyminen ja moottorin jäähdytys. Ne ratkeavat samalla tavalla: pidetään kirjaa energiasta (energiakirjanpito). Energia säilyy. Siksi jokaiselle joulelle on löydyttävä lähde ja kohde.
+Arjessa on monia lämpöilmiöitä. Esimerkkejä ovat saunan lämmitys, jään sulaminen kylmälaukussa ja moottorin jäähdytys. Ne ratkeavat samalla tavalla: pidetään kirjaa energiasta (energiakirjanpito). Energia säilyy. Siksi jokaiselle joulelle on löydyttävä lähde ja kohde.
 
 Lähde on joko teho tai toinen kappale. Teho on energiaa sekunnissa. Toinen kappale luovuttaa lämpöä. Kohteita on kaksi. Ensimmäinen kohde on lämpötilan nousu, $Q = cm\Delta T$. Toinen kohde on olomuodon muutos, $Q = sm$ tai $Q = rm$. Olomuodon muutoksen aikana lämpötila ei muutu. Kun jää sulaa tai vesi kiehuu, kaikki energia kuluu muutokseen. Lämpötila nousee vasta, kun muutos on loppu.
 

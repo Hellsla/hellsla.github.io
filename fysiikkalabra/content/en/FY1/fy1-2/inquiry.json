@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "NASA's Voyager 2 probe was launched in 1977, and it has crossed the heliopause, the edge of the bubble blown by the solar wind. It is now travelling in interstellar space, although it is still within the Sun's gravitational influence. We still keep in contact with it by radio signals. The distance of the probe is sometimes given in kilometres, sometimes in astronomical units and sometimes as the time a signal takes to travel from there to here.",
-      "question": "Why is the same distance given in different ways, and what must be done between the numbers so that they mean the same thing?"
+      "question": "Why is the same distance given in different ways, and how do you get from the number in one form to the number in another?"
     },
     {
       "id": "kertaus",
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the power of ten of the distance",
-      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider so that the slider title reads exactly $n = 8.00$ (and so on), and then press *Record measurement*. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ written in three ways: in kilometres, in AU and as the light travel time in seconds.",
+      "intro": "Test prediction 2. Drag the slider for the distance $d = 10^{n}\\,\\text{km}$ and record the distance in AU and the light travel time in seconds for $n = 7$, $n = 8$ and $n = 9$. Move the slider until the exponent in its title is exactly the value you want, for example $n = 8.00$, and press *Record measurement*. Do the same for the other two values. Look at what happens to the numbers in the table when $n$ increases by one. Finally compare the value for $n = 9$ written in three ways: in kilometres, in AU and as the light travel time in seconds.",
       "initial": {
         "n": 7
       },

@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 56337aaf03026271
+CONTENT-HASH: d61f1853d9eebf86
+
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Round 1 polish items remain optional; none blocks.
+None.
 
 ## Checked
-- Round 2 delta: packet regenerated; earlier Blocking items verified fixed in fi, en and fi-easy (hydrostaattinen: tank bottom depth wording; tilanyhtalo: syringe context replaced and "ainemäärän" corrected; kaasulaki-vakio: balloon ratio 1.08-1.2, syringe contexts replaced by pumppu/astia, conversion step reworded). Changed ranges give realistic contexts; no new defects found in the changed text.
+- Read 2 changed rows (fi, fi-easy): variantit/paine-voima/ratkaisu/6; variantit/paine-voima/tilanne/imukuppi.
+- Judged placeholder sentences for case endings, word order and LaTeX from the list; no captures of routine pages.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

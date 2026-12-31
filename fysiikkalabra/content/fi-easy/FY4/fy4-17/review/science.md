@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 019aa76aff672f98
+CONTENT-HASH: 8c9bd955a5b893fd
 
 ## Blocking
 
 ## Polish
-- inquiry.json (`siirto`, prompt) — 282 kg holds when the load itself displaces no water — add "Kuorma on veden pinnan yläpuolella".
-- inquiry.json (`kertaus`, second option's feedback) — "alapinnan päällä on enemmän vettä … korkeampi vesipatsas": directly above the bottom face is the cube; the conclusion is right — keep only "Alapinta on syvemmällä, joten siellä paine on suurempi".
-- inquiry.json (`simulaatio`, howto) — "Lue ne siksi, kun kuutio on asettunut" does not say when to read — "Lue ne vasta, kun …".
-- lesson.md (Arkhimedeen laki, last sentence) — "Se riippuu siitä, kuinka suuren tilavuuden kappale syrjäyttää" leaves out the liquid's density, which the formula and experiment 4 show — add "ja nesteen tiheydestä".
-- exit-ticket.json (question 2) — the balloon's weight includes the gas inside — "pallon ja sen sisällä olevan kaasun paino".
+- inquiry.json:68, 217 — "Mänty haluaa nousta", "Kevyt kappale haluaa ylös": the page's own feedback gives the body a will. — "Mänty nousee vapautettuna, koska …"; the wrong options (67, 216) may keep their words.
+- inquiry.json:529 — the load is assumed to stay out of the water, so that only the boat displaces it. — Add "Kuorma ei ole vedessä."
 
 ## Checked
-- Hash the same at the start and the end.
-- Change in sim.js: only the horizontal place of the upward F_v arrow; length, direction and physics unchanged. It still ends at the bottom face, on the spot N uses; N and F_v never appear together (every frame of 28 runs).
-- Lead sentence "Näet astian ja kuution voimakuvion" is true in both layouts.
-- Browser at 1280 and 390 px, 180 held states each (5 materials × 3 liquids × 3 volumes × 4 depths): G, F_noste, F_p and share equal my own values.
-- 14 released runs at each width: F_noste + F_v − G = ma and F_v = cv in every moving frame; settled F_noste, N and share right; no two labels overlap.
-- Sinking force diagrams viewed (aluminium, steel; water, sea water, mercury): F_v up against v, clear of G and its label; F_v points down when the cube rises; break marks on shortened arrows.
-- Recomputed: worked example (0,640; 6,40 cm), siirto (282 kg), check-2 (320 cm³), check-3 (2,65; 0,981; 1,67 N), person in air (0,89; 687 N), iceberg (0,90), steel in mercury (57,6 %; 133 N): agree.
-- Text figures: arrow ratios (0,37; 1; 1,67) and submerged shares to scale; check-1 has one right diagram and one error in each other.
-- Experiments: one varied parameter each, measured keys exist in simState; feedback numbers agree; model limits stated and match the code.
-- Predictions and questions: exactly one correct option, distractors wrong, feedback physics right.
+- The previous Blocking item is fixed: the "Yläpintaan" feedback (inquiry.json:37) now gives depth as the reason, and the false "enemmän vettä" and "vesipatsas" sentences are gone.
+- All numbers of the text, inquiry, worked example and exit ticket recomputed with own formulas: they agree (64,0 %, 6,40 cm, 282 kg, 320 cm³, T = 1,67 N, person 0,89 N and 687 N, iceberg 0,90).
+- Archimedes' law, floating, submerged body and buoyancy in air: mechanism (pressure grows with depth) and conditions stated, inside the scope notes; the added mass of the liquid is mentioned.
+- Simulation run in the browser at the experiments' settings: 9,81 N for pine and steel; 45,0 %; 91,7 %; aluminium N = 16,7 N; 4,91 N at 5 cm; steel in mercury 57,6 %. An independent integration settles at the same values.
+- The changed simulation assertion (a cube that jumps out of mercury) keeps its expression, expected value and tolerance; only the way time is stepped changed. All 38 assertions pass.
+- Each experiment locks everything but its varied parameter, and its measured keys exist when settled.
+- Predictions, experiment questions and checks: exactly one correct option each; feedback physics and numbers right.
+- Force diagrams (ydin, kaava, esimerkki, check-a…d, malli-lanka, held pine in the simulation): forces, directions, places and lengths right; each wrong option has one error.
+- Figure scales: 37 %, 60 % and 64 % correct; pressure arrows grow linearly with depth, and their difference is the buoyancy arrow.
+- Transfer task, check-2 and check-3: symbolic first, equations follow from the diagrams, mistake values right.

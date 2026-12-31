@@ -56,12 +56,12 @@
       "choices": [
         {
           "text": "The energy doubles, because the voltage doubles.",
-          "feedback": "In the model, something different happens: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is their product."
+          "feedback": "In the model, something different happens: the energy grows from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$, that is, to four times as much. When the voltage doubles, the charge also doubles, and the energy $\\tfrac{1}{2} Q U$ is proportional to their product."
         },
         {
           "text": "The energy becomes four times as large, because both the charge and the voltage double.",
           "correct": true,
-          "feedback": "This is exactly what happens in the model: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is the product of the charge and the voltage, and both double."
+          "feedback": "This is exactly what happens in the model: the charge grows from $44\\,\\text{nC}$ to $89\\,\\text{nC}$ and the energy from $11\\,\\mu\\text{J}$ to $44\\,\\mu\\text{J}$. The energy $\\tfrac{1}{2} Q U$ is proportional to the product of the charge and the voltage, and both double."
         },
         {
           "text": "The energy stays the same, because the capacitor does not change.",

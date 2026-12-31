@@ -34,7 +34,7 @@
         },
         {
           "text": "$0{,}20\\,\\Omega$",
-          "feedback": "Jaoit jännitteen milliampeereilla. Virta muutetaan ampeereiksi: $15\\,\\text{mA} = 0{,}015\\,\\text{A}$, ja $$\\begin{aligned} R &= 3{,}0\\,\\text{V} : 0{,}015\\,\\text{A} \\\\ &= 200\\,\\Omega \\end{aligned}$$."
+          "feedback": "Jaoit jännitteen milliampeereilla. Virta muunnetaan ampeereiksi: $15\\,\\text{mA} = 0{,}015\\,\\text{A}$, ja $$\\begin{aligned} R &= 3{,}0\\,\\text{V} : 0{,}015\\,\\text{A} \\\\ &= 200\\,\\Omega \\end{aligned}$$."
         },
         {
           "text": "$45\\,\\Omega$",
@@ -184,7 +184,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: päästösuunta ja estosuunta",
-      "intro": "Lähteen jännite on $5{,}0\\,\\text{V}$, etuvastus $330\\,\\Omega$ ja komponenttina punainen LED. Vaihda vain kytkentäsuuntaa ja kirjaa virta, LEDin jännite ja vastuksen jännite kummassakin suunnassa. Missä lähteen jännite on estosuunnassa?",
+      "intro": "Lähteen jännite on $5{,}0\\,\\text{V}$, etuvastus $330\\,\\Omega$ ja komponenttina punainen LED. Vaihda vain kytkentäsuuntaa ja kirjaa virta, LEDin jännite ja vastuksen jännite kummassakin suunnassa. Minkä komponentin yli koko lähteen jännite on estosuunnassa?",
       "initial": {
         "piiri": "led",
         "U": 5,
@@ -312,7 +312,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 4: kynnysjännite eri komponenteilla",
-      "intro": "Lähteen jännite on $5{,}0\\,\\text{V}$ ja etuvastus $330\\,\\Omega$, ja kytkentä on päästösuunnassa. Vaihda vain komponenttia ja kirjaa diodin jännite ja virta. Miten komponentit eroavat?",
+      "intro": "Lähteen jännite on $5{,}0\\,\\text{V}$ ja etuvastus $330\\,\\Omega$, ja kytkentä on päästösuunnassa. Vaihda vain komponenttia ja kirjaa diodin jännite ja virta. Miten eri komponenttien jännitteet ja virrat eroavat toisistaan?",
       "initial": {
         "piiri": "led",
         "U": 5,
@@ -375,7 +375,7 @@
       "type": "experiment",
       "title": "Koe 5: irradianssi",
       "optional": true,
-      "intro": "Piirinä on aurinkokenno, ja kuormitusvastus on $50\\,\\Omega$. Muuta vain irradianssia ja kirjaa oikosulkuvirta ja tyhjäkäyntijännite, jotka näkyvät lukemissa, sekä paneelin teho. Kumpi riippuu valosta enemmän?",
+      "intro": "Piirinä on aurinkokenno, ja kuormitusvastus on $50\\,\\Omega$. Muuta vain irradianssia ja kirjaa oikosulkuvirta ja tyhjäkäyntijännite, jotka näkyvät lukemissa, sekä paneelin teho. Kumpi riippuu valosta enemmän, oikosulkuvirta vai tyhjäkäyntijännite?",
       "initial": {
         "piiri": "kenno",
         "Rk": 50,
@@ -445,11 +445,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten LEDin jännite ja virta muuttuivat, kun lähteen jännite kasvoi, ja mitä estosuunnassa tapahtui? Millä kuormitusvastuksella aurinkopaneelin teho oli suurin, ja miksi teho oli pieni sekä hyvin pienellä että hyvin suurella vastuksella? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 LEDin jännite pysyi lähes samana, noin $1{,}8$–$1{,}9\\,\\text{V}$, vaikka lähteen jännite kasvoi $2{,}0\\,\\text{V}$:sta $9{,}0\\,\\text{V}$:iin. Lähes koko jännitteen lisäys tuli vastuksen yli, ja virta kasvoi alle $1\\,\\text{mA}$:sta yli $21\\,\\text{mA}$:iin. LED ei siis noudata Ohmin lakia, ja vastus määrää virran. Kokeessa 2 estosuunnassa virta oli nolla, joten vastuksen jännite oli nolla ja koko lähteen jännite $5{,}0\\,\\text{V}$ oli LEDin yli. Kokeessa 3 paneelin teho oli nolla oikosulussa, koska jännite oli nolla, ja pieni suurella vastuksella, koska virta oli pieni. Suurin teho, noin $0{,}92\\,\\text{W}$, saatiin noin $27\\,\\Omega$:n vastuksella, kun jännite oli noin $5{,}0\\,\\text{V}$ ja virta noin $184\\,\\text{mA}$. Arvot ovat mallin laskemia.",
       "criteria": [
-        "Vastaus kertoo taulukon luvuilla, että LEDin jännite pysyi lähes vakiona mutta virta kasvoi moninkertaiseksi.",
-        "Vastaus kertoo, että jännitteen lisäys tuli vastuksen yli, joten vastus määrää virran.",
-        "Vastaus kertoo, että estosuunnassa virta oli nolla ja koko lähteen jännite oli LEDin yli.",
-        "Vastaus nimeää taulukosta vastuksen, jolla teho oli suurin, ja perustelee, miksi teho oli pieni oikosulussa ja suurella vastuksella.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin taulukon luvuilla, että LEDin jännite pysyi lähes vakiona mutta virta kasvoi moninkertaiseksi.",
+        "Kerroin, että jännitteen lisäys tuli vastuksen yli, joten vastus määrää virran.",
+        "Kerroin, että estosuunnassa virta oli nolla ja koko lähteen jännite oli LEDin yli.",
+        "Nimesin taulukosta vastuksen, jolla teho oli suurin, ja perustelin, miksi teho oli pieni oikosulussa ja suurella vastuksella.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -467,7 +467,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $R = \\tfrac{U - U_\\text{D}}{I}$. Palaa sitten alun kysymykseen: miksi LED syttyy vain toisin päin kytkettynä, miksi sen virtaa pitää rajoittaa, ja miten etuvastus sen tekee?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja kaavaan $R = \\tfrac{U - U_\\text{D}}{I}$. Palaa sitten alun kysymykseen: miksi LED syttyy vain oikein päin kytkettynä, miksi sen virtaa pitää rajoittaa, ja miten etuvastus sen tekee?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -524,14 +524,14 @@
         },
         {
           "value": 99.0,
-          "feedback": "Tämä on maksimitehopisteen teho. Laske myös teho akkuun kytkettynä, $12{,}8\\,\\text{V} \\cdot 5{,}80\\,\\text{A}$, ja vähennä."
+          "feedback": "Tämä on maksimitehopisteen teho. Laske myös teho akkuun kytkettynä, $12{,}8\\,\\text{V} \\cdot 5{,}80\\,\\text{A}$, ja vähennä se maksimitehopisteen tehosta."
         },
         {
           "value": 1.56,
-          "feedback": "Kerroit jännitteiden erotuksen $5{,}2\\,\\text{V}$ ja virtojen erotuksen $0{,}30\\,\\text{A}$ keskenään. Teho lasketaan kummassakin pisteessä erikseen, $P = UI$, ja vasta sitten tehot vähennetään."
+          "feedback": "Kerroit jännitteiden erotuksen $5{,}2\\,\\text{V}$ ja virtojen erotuksen $0{,}30\\,\\text{A}$ keskenään. Teho lasketaan kummassakin pisteessä erikseen, $P = UI$, ja vasta sitten tehot vähennetään toisistaan."
         }
       ],
-      "solution": "**Annettu:** maksimitehopisteessä $U_1 = 18{,}0\\,\\text{V}$ ja $I_1 = 5{,}50\\,\\text{A}$, akkuun kytkettynä $U_2 = 12{,}8\\,\\text{V}$ ja $I_2 = 5{,}80\\,\\text{A}$\n\n**Kysytty:** tehon pieneneminen $\\Delta P$ watteina\n\n**Periaate:** Aurinkopaneeli on tasajännitelähde, ja sen teho on jännite kertaa virta. Akku määrää paneelin jännitteen, joten paneeli toimii $(U, I)$-käyränsä toisessa pisteessä kuin maksimitehopisteessä. Virta on siellä hieman suurempi, mutta jännite paljon pienempi.\n\n**Kaava:** $P_1 = U_1 I_1$ ja $P_2 = U_2 I_2$, josta $\\Delta P = U_1 I_1 - U_2 I_2$\n\n**Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja virrat ampeereina, ja $\\text{V} \\cdot \\text{A} = \\text{W}$.\n\n**Sijoitus:** $$\\begin{aligned} \\Delta P &= 18{,}0\\,\\text{V} \\cdot 5{,}50\\,\\text{A} \\\\ &- 12{,}8\\,\\text{V} \\cdot 5{,}80\\,\\text{A} \\\\ &= 99{,}0\\,\\text{W} - 74{,}24\\,\\text{W} \\\\ &= 24{,}76\\,\\text{W} \\end{aligned}$$\n\n**Vastaus:** $24{,}8\\,\\text{W}$, kolme merkitsevää numeroa, koska annetut jännitteet ja virrat ovat kolmen merkitsevän numeron arvoja ja erotuksen tarkkuus on kymmenesosawattia.\n\n**Järkevyys:** Akkuun kytkettynä paneeli antaa noin $74\\,\\text{W} : 99\\,\\text{W} \\approx 75\\,\\%$ suurimmasta tehostaan, eli neljäsosa menetetään. Virta kasvoi vain noin $5\\,\\%$, mutta jännite pieneni noin $30\\,\\%$. Siksi aurinkolatureissa on maksimitehopistettä hakeva säädin."
+      "solution": "**Annettu:** maksimitehopisteessä $U_1 = 18{,}0\\,\\text{V}$ ja $I_1 = 5{,}50\\,\\text{A}$, akkuun kytkettynä $U_2 = 12{,}8\\,\\text{V}$ ja $I_2 = 5{,}80\\,\\text{A}$\n\n**Kysytty:** tehon pieneneminen $\\Delta P$ watteina\n\n**Periaate:** Aurinkopaneeli on tasajännitelähde, ja sen teho on jännite kertaa virta. Akku määrää paneelin jännitteen, joten paneeli toimii $(U, I)$-käyränsä toisessa pisteessä kuin maksimitehopisteessä. Virta on siellä hieman suurempi, mutta jännite paljon pienempi.\n\n**Kaava:** $P_1 = U_1 I_1$ ja $P_2 = U_2 I_2$, josta $\\Delta P = U_1 I_1 - U_2 I_2$\n\n**Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja virrat ampeereina, ja $\\text{V} \\cdot \\text{A} = \\text{W}$.\n\n**Sijoitus:** $$\\begin{aligned} \\Delta P &= 18{,}0\\,\\text{V} \\cdot 5{,}50\\,\\text{A} \\\\ &- 12{,}8\\,\\text{V} \\cdot 5{,}80\\,\\text{A} \\\\ &= 99{,}0\\,\\text{W} - 74{,}24\\,\\text{W} \\\\ &= 24{,}76\\,\\text{W} \\end{aligned}$$\n\n**Vastaus:** $24{,}8\\,\\text{W}$, kolme merkitsevää numeroa, koska jännitteet ja virrat on annettu kolmen merkitsevän numeron tarkkuudella ja erotuksen tarkkuus on watin kymmenesosa.\n\n**Järkevyys:** Akkuun kytkettynä paneeli antaa noin $74\\,\\text{W} : 99\\,\\text{W} \\approx 75\\,\\%$ suurimmasta tehostaan, eli neljäsosa menetetään. Virta kasvoi vain noin $5\\,\\%$, mutta jännite pieneni noin $30\\,\\%$. Siksi aurinkolatureissa on maksimitehopistettä hakeva säädin."
     },
     {
       "id": "harjoitukset",
@@ -588,7 +588,7 @@
         },
         {
           "text": "Kaikilla jännitteillä yhtä suuri, koska valo pysyy samana.",
-          "feedback": "Valo tuo saman tehon, mutta sähköksi muuttuva teho $UI$ riippuu toimintapisteestä. Kuvaajasta näkee, että suorakulmion $U \\cdot I$ pinta-ala vaihtelee nollasta suurimpaan arvoonsa noin $5\\,\\text{V}$:ssa."
+          "feedback": "Valo tuo saman tehon, mutta teho $UI$, jolla säteilyenergiaa muuttuu sähköenergiaksi, riippuu toimintapisteestä. Kuvaajasta näkee, että suorakulmion $U \\cdot I$ pinta-ala vaihtelee nollasta suurimpaan arvoonsa noin $5\\,\\text{V}$:ssa."
         }
       ]
     },
@@ -599,11 +599,11 @@
       "title": "3. Selitä etuvastus",
       "optional": true,
       "prompt": "Kaveri kytkee punaisen LEDin suoraan $4{,}5\\,\\text{V}$:n paristoon, koska ”hehkulampullekaan ei tarvita vastusta”. LED välähtää ja sammuu lopullisesti. Selitä, mitä tapahtui ja miksi hehkulamppu kestää saman kytkennän.",
-      "model": "LEDin jännite on päästösuunnassa noin $2\\,\\text{V}$, ja sen yläpuolella pieni jännitteen lisäys kasvattaa virtaa hyvin paljon. Ilman etuvastusta ylimääräinen jännite jäi pariston sisäisen resistanssin ja johtojen yli, ja vain ne rajoittivat virtaa. Jos niiden resistanssi on noin $1\\,\\Omega$, virta on suuruusluokkaa $$\\begin{aligned} &(4{,}5\\,\\text{V} - 2{,}0\\,\\text{V}) : 1\\,\\Omega \\\\ &\\approx 2{,}5\\,\\text{A} \\end{aligned}$$, yli sata kertaa LEDin suositeltu $20\\,\\text{mA}$. LED kuumeni ja rikkoutui. Hehkulampun lanka ei noudata Ohmin lakia: sen resistanssi kasvaa langan kuumetessa, joten virta kasvaa hitaammin kuin jännite ja lamppu rajoittaa itse virtaansa. LED ei rajoita virtaansa samalla tavalla, joten sen virtaa on rajoitettava kytkennällä. Paristoon kytkettävässä yksinkertaisessa piirissä se tehdään sarjaan kytketyllä etuvastuksella, joka ottaa ylimääräisen jännitteen ja määrää virran.",
+      "model": "LEDin jännite on päästösuunnassa noin $2\\,\\text{V}$, ja sen yläpuolella pieni jännitteen lisäys kasvattaa virtaa hyvin paljon. Ilman etuvastusta ylimääräinen jännite jäi pariston sisäisen resistanssin ja johtojen yli, ja vain ne rajoittivat virtaa. Jos niiden resistanssi on noin $1\\,\\Omega$, virta on suuruusluokkaa $$\\begin{aligned} &(4{,}5\\,\\text{V} - 2{,}0\\,\\text{V}) : 1\\,\\Omega \\\\ &\\approx 2{,}5\\,\\text{A} \\end{aligned}$$, yli satakertainen LEDin suositeltuun virtaan $20\\,\\text{mA}$ verrattuna. LED kuumeni ja rikkoutui. Hehkulampun lanka ei noudata Ohmin lakia: sen resistanssi kasvaa langan kuumetessa, joten virta kasvaa hitaammin kuin jännite ja lamppu rajoittaa itse virtaansa. LED ei rajoita virtaansa samalla tavalla, joten sen virtaa on rajoitettava kytkennällä. Paristoon kytkettävässä yksinkertaisessa piirissä se tehdään sarjaan kytketyllä etuvastuksella, joka ottaa ylimääräisen jännitteen ja määrää virran.",
       "criteria": [
-        "Vastaus kertoo, että LEDin jännite pysyy lähes vakiona ja pieni jännitteen lisäys kasvattaa virtaa paljon.",
-        "Vastaus kertoo, että ilman etuvastusta virtaa rajoittivat vain pariston sisäinen resistanssi ja johdot, joten virta kasvoi liian suureksi ja LED kuumeni.",
-        "Vastaus kertoo, että hehkulampun resistanssi rajoittaa virtaa, ja päättelee, että LEDin virtaa on rajoitettava, tässä piirissä sarjaan kytketyllä etuvastuksella."
+        "Kerroin, että LEDin jännite pysyy lähes vakiona ja pieni jännitteen lisäys kasvattaa virtaa paljon.",
+        "Kerroin, että ilman etuvastusta virtaa rajoittivat vain pariston sisäinen resistanssi ja johdot, joten virta kasvoi liian suureksi ja LED kuumeni.",
+        "Kerroin, että hehkulampun resistanssi rajoittaa virtaa, ja päättelin, että LEDin virtaa on rajoitettava, tässä piirissä sarjaan kytketyllä etuvastuksella."
       ]
     },
     {

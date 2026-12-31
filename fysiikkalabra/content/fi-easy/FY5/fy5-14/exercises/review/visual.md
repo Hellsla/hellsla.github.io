@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: efb08087c0e156a0
+CONTENT-HASH: e40472359283a92f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy5-14-L2-06 Aineiston käsittely at 390 px — stacked inline fractions make the lines crowded (unchanged text) — set the four ratios in display.
+- none
 
 ## Checked
-- Delta: element captures of task 14-17 (fy5-14-L2-06) with answer and solution open, at 390 and 1280 px, taken from the current preview page (capture stamp matches this hash).
-- New wording "kolmannen piikin voimakkuus on 0,80" (Vastaus) renders, is consistent with the task text and table caption; layout intact (the stage bar over the element capture is the sticky header).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: changed segments (näpätä and talla wording) judged from the diff; no new captures, none opened.

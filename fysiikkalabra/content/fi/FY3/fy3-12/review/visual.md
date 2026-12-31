@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4636a59a5302afef
+CONTENT-HASH: 6ffcc4b2353f77ae
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: fig-1–5 and 13–16-390, fig-row-1280, stage-tutki-390-3–4 (the changed prompt).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Delta (kierros6): Energiatasapaino-kappale (efektiivinen säteilylämpötila); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 6-balance-fi-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

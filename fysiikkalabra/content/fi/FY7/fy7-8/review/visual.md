@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b9dcc351edbe2fcc
+CONTENT-HASH: 2d4fa01345e3af6c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout "Nostomuuntaja $N_2 : N_1 = 20$" — the lesson and the new Laskennan selitys define muuntosuhde as $N_1 : N_2$, and Käyttöohje points to the readout for it — show $N_1 : N_2$ in the readout, or not call the readout's ratio muuntosuhde.
+
 
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, Tutki 390, new open task card, sim at 20 kV (impossible) and 110 kV at 390/1280.
+- batch delta review of the 121.8 language corrections: diff read; Testaa ja arvioi 1280, sim 390; slides montage.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

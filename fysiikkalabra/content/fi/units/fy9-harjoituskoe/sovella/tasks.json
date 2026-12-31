@@ -5,7 +5,7 @@
    "id": "fy9-harjoituskoe-s1",
    "title": "Osa II: Kiuas ja löyly",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
    "text": "Kesämökin saunassa on sähkökiuas, jonka teho on $6{,}0\\,\\text{kW}$. Kiukaassa on $25\\,\\text{kg}$ kiuaskiviä, joiden ominaislämpökapasiteetti on $0{,}80\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$. Kiuas on päällä $50\\,\\text{min}$ ennen saunomista, ja sinä aikana kivien lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $280\\,{}^\\circ\\text{C}$:een.\n\nSaunomisen aikana kiukaalle heitetään kymmenen kauhallista eli yhteensä $1{,}2\\,\\text{l}$ vettä, jonka lämpötila on $18\\,{}^\\circ\\text{C}$. Vesi höyrystyy kokonaan kuumilla kivillä. Oletetaan, että höyry on syntyessään $100\\,{}^\\circ\\text{C}$:sta ja että kaikki höyrystymiseen tarvittava energia tulee kivistä. Veden ominaislämpökapasiteetti on $4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$ ja ominaishöyrystymislämpö $2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
    "parts": [
     {
@@ -82,7 +82,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Väite ei pidä: $29\\,\\%$ on kiviin varastoitunut osuus, ei kiukaan hyötysuhde. Hukkaa on vain se, mikä vuotaa ulos seinien ja ilmanvaihdon kautta."
+       "detail": "Väite ei pidä paikkaansa: $29\\,\\%$ on kiviin varastoitunut osuus, ei kiukaan hyötysuhde. Hukkaa on vain se, mikä vuotaa ulos seinien ja ilmanvaihdon kautta."
       }
      ]
     },
@@ -113,7 +113,7 @@
      "id": "e",
      "kind": "word",
      "points": 3,
-     "text": "Löylyn jälkeen iho tuntuu polttavan, vaikka saunan ilman lämpötila ei juuri nouse. Selitä ilmiö.",
+     "text": "Löylynheiton jälkeen iholla tuntuu polttavalta, vaikka saunan ilman lämpötila ei juuri nouse. Selitä ilmiö.",
      "criteria": [
       {
        "text": "Höyry tiivistyy vedeksi viileämmälle iholle, jonka lämpötila on noin $35$–$40\\,{}^\\circ\\text{C}$.",
@@ -128,7 +128,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Iho saa paljon energiaa lyhyessä ajassa, vaikka ilman lämpötila ei juuri muutu, joten se tuntuu polttavan."
+       "detail": "Iho saa paljon energiaa lyhyessä ajassa, vaikka ilman lämpötila ei juuri muutu, joten iholla tuntuu polttavalta."
       }
      ]
     }
@@ -150,8 +150,8 @@
    "id": "fy9-harjoituskoe-s2",
    "title": "Osa II: Laatikko peräkärryssä",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
-   "text": "Henkilöauto vetää peräkärryä maantiellä nopeudella $80\\,\\text{km/h}$. Peräkärryn vaakasuoralla lavalla on puinen työkalulaatikko, jota ei ole sidottu kiinni. Laatikon ja lavan välinen lepokitkakerroin on $0{,}45$. Kuljettaja joutuu jarruttamaan tasaisesti pysähdyksiin. Ilmanvastusta ei huomioida laatikon liikkeessä.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
+   "text": "Henkilöauto vetää peräkärryä maantiellä nopeudella $80\\,\\text{km/h}$. Peräkärryn vaakasuoralla lavalla on puinen työkalulaatikko, jota ei ole sidottu kiinni. Laatikon ja lavan välinen lepokitkakerroin on $0{,}45$. Kuljettaja joutuu jarruttamaan tasaisesti pysähdyksiin. Laatikkoon kohdistuvaa ilmanvastusta ei oteta huomioon.",
    "parts": [
     {
      "id": "a",
@@ -177,7 +177,7 @@
       {
        "key": "fbd_representation",
        "points": 1,
-       "detail": "Paino ja tukivoima yhtä pitkät; kiihtyvyys taaksepäin merkitty erikseen."
+       "detail": "Painon ja tukivoiman nuolet yhtä pitkät; kiihtyvyys taaksepäin merkitty erikseen."
       }
      ]
     },
@@ -357,7 +357,7 @@
        "detail": "$|\\Delta L| \\approx 0{,}36\\,\\text{mm}$, suhteellisesti $0{,}028\\,\\%$."
       },
       {
-       "text": "Lyhenevä pilli nostaisi taajuutta vain noin $0{,}03\\,\\%$, kun ilman jäähtyminen laskee sitä noin $2\\,\\%$.",
+       "text": "Pillin lyheneminen nostaisi taajuutta vain noin $0{,}03\\,\\%$, kun ilman jäähtyminen laskee sitä noin $2\\,\\%$.",
        "tag": "communication",
        "points": 1
       },
@@ -413,8 +413,8 @@
    "id": "fy9-harjoituskoe-s4",
    "title": "Osa II: Jatkojohto kelalla",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
-   "text": "Kesäjuhlissa pihan grillikatokseen viedään sähköt $25{,}0\\,\\text{m}$:n jatkojohdolla, jonka johtimet ovat kuparia ja poikkipinta-alaltaan $1{,}5\\,\\text{mm}^2$. Virta kulkee laitteelle toista johdinta pitkin ja palaa toista pitkin. Johtoon kytketään sähkögrilli ($1{,}6\\,\\text{kW}$) ja vedenkeitin ($1{,}8\\,\\text{kW}$), joiden tehot on ilmoitettu jännitteellä $230\\,\\text{V}$. Pistorasian jännite on $230\\,\\text{V}$.\n\nKuparin resistiivisyys on $1{,}68 \\cdot 10^{-8}\\,\\Omega \\cdot \\text{m}$. Laske verkkojännitteen ja virran tehollisarvoilla kuten tasavirralla, ja oleta, että laitteiden resistanssit eivät muutu.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
+   "text": "Kesäjuhlissa pihan grillikatokseen viedään sähköt $25{,}0\\,\\text{m}$:n jatkojohdolla, jonka johtimet ovat kuparia ja poikkipinta-alaltaan $1{,}5\\,\\text{mm}^2$. Virta kulkee laitteelle toista johdinta pitkin ja palaa toista pitkin. Johtoon kytketään sähkögrilli ($1{,}6\\,\\text{kW}$) ja vedenkeitin ($1{,}8\\,\\text{kW}$), joiden tehot on ilmoitettu jännitteellä $230\\,\\text{V}$. Pistorasian jännite on $230\\,\\text{V}$.\n\nKuparin resistiivisyys on $1{,}68 \\cdot 10^{-8}\\,\\Omega \\cdot \\text{m}$. Käytä laskuissa verkkojännitteen ja virran tehollisarvoja samaan tapaan kuin tasavirran arvoja, ja oleta, että laitteiden resistanssit eivät muutu.",
    "parts": [
     {
      "id": "a",
@@ -475,7 +475,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "Kuinka suuri teho muuttuu jatkojohdossa sisäenergiaksi?",
+     "text": "Kuinka suurella teholla sähköenergiaa muuttuu jatkojohdossa sisäenergiaksi?",
      "answer": {
       "value": 114.0,
       "unit": "W",
@@ -544,7 +544,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Eristys voi sulaa ja aiheuttaa oikosulun tai tulipalon, joten kela kelataan auki ennen suurta kuormaa."
+       "detail": "Eristys voi sulaa ja aiheuttaa oikosulun tai tulipalon, joten johto kelataan auki ennen suurta kuormaa."
       }
      ]
     }
@@ -566,7 +566,7 @@
    "id": "fy9-harjoituskoe-s5",
    "title": "Osa II: Valo uima-altaan pohjassa",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
    "text": "Uimahallin hyppyaltaan pohjassa on valaisin, jonka pyöreän lasi-ikkunan halkaisija on $25{,}0\\,\\text{cm}$. Ikkunan keskikohta on $2{,}40\\,\\text{m}$:n syvyydellä. Valaisimen sisällä on ilmaa normaalissa ilmanpaineessa. Kun hallin valot sammutetaan illalla, vedenpinnalla näkyy valaisimen yläpuolella kirkas pyöreä alue, jonka ulkopuolella pinta on tumma. Veden taitekerroin on $1{,}33$ ja tiheys $1000\\,\\tfrac{\\text{kg}}{\\text{m}^3}$, ja veden pinta on tyyni.",
    "parts": [
     {
@@ -765,7 +765,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Arvioi, kuinka suuri iän epävarmuus aiheutuu aktiivisuuden mittausepävarmuudesta.",
+     "text": "Arvioi, kuinka suuren epävarmuuden aktiivisuuden mittausepävarmuus aiheuttaa ruuhen ikään.",
      "answer": {
       "value": 167.0,
       "unit": "a",
@@ -828,7 +828,7 @@
    "id": "fy9-harjoituskoe-s7",
    "title": "Osa II: Squashpallon lämpötila",
    "source": "example",
-   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole mittaus.",
+   "source_note": "Luvut on valittu todenmukaisiksi, mutta ne eivät ole peräisin todellisesta mittauksesta.",
    "text": "Squashin pelaajat lyövät palloa ennen ottelua, jotta se lämpenee, koska kylmä pallo pomppaa huonosti. Opiskelija haluaa selvittää kokeellisesti, miten pallon lämpötila vaikuttaa sen pomppukorkeuteen. Käytössä on squashpallo, vesihaude, jonka lämpötilan voi säätää, pakastin, infrapunalämpömittari, mittanauha, puhelimen kamera, jalusta ja paperipyyhkeitä.\n\nEsikokeessa huoneenlämpöinen pallo pudotettiin levosta $1{,}50\\,\\text{m}$:n korkeudelta betonilattialle, ja se pomppasi $0{,}36\\,\\text{m}$:n korkeudelle. Korkeudet mitattiin pallon alareunasta.",
    "parts": [
     {
@@ -933,7 +933,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Lakipisteessä pallo liikkuu hitaasti: kuvien välillä vain muutamia millimetrejä, joten huippu löytyy noin $1\\,\\text{cm}$:n tarkkuudella."
+       "detail": "Lakipisteen lähellä pallo liikkuu hitaasti: kuvien välillä vain muutamia millimetrejä, joten huippu löytyy noin $1\\,\\text{cm}$:n tarkkuudella."
       },
       {
        "key": "error_sources",
@@ -999,7 +999,7 @@
      "id": "b",
      "kind": "graph",
      "points": 4,
-     "text": "Piirrä samalle aika-akselille kaksi jaksoa kestävältä ajalta, noin $40\\,\\text{ms}$, magneettivuon tiheyden $B$ kuvaaja ja hakukäämin jännitteen kuvaaja. Merkitse molempiin huippuarvot. Selitä kuvaajien välinen ero.",
+     "text": "Piirrä magneettivuon tiheyden $B$ ja hakukäämin jännitteen kuvaajat samalle aika-akselille kahden jakson eli $40\\,\\text{ms}$:n ajalta. Merkitse molempiin huippuarvot. Selitä kuvaajien välinen ero.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -1027,7 +1027,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri teho muuttuu renkaassa keskimäärin sisäenergiaksi?",
+     "text": "Kuinka suurella teholla sähköenergiaa muuttuu renkaassa keskimäärin sisäenergiaksi?",
      "answer": {
       "value": 1.06,
       "unit": "mW",
@@ -1060,7 +1060,7 @@
      "id": "d",
      "kind": "word",
      "points": 4,
-     "text": "Hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa, rengasta katsotaan ylhäältä. Mihin suuntaan renkaan virta kiertää ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan, ja mistä renkaan sisäenergia on peräisin?",
+     "text": "Rengasta katsotaan ylhäältä hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa. Mihin suuntaan renkaan virta kiertää ja miksi? Miksi virta ei kokonaan estä vuon muuttumista, ja mistä renkaan sisäenergia on peräisin?",
      "criteria": [
       {
        "text": "Lenzin laki: induktiovirran oma kenttä vastustaa vuon muutosta. Vuo ylöspäin kasvaa, joten renkaan oma kenttä osoittaa renkaan sisällä alaspäin.",
@@ -1073,7 +1073,7 @@
        "points": 1
       },
       {
-       "text": "Virta syntyy vain, koska vuo muuttuu, ja renkaan oma kenttä vastustaa muutosta mutta ei kumoa sitä, joten kokonaisvuo ja virta jatkavat muuttumista.",
+       "text": "Virta syntyy vain, koska vuo muuttuu, ja renkaan oma kenttä vastustaa muutosta mutta ei kumoa sitä, joten kokonaisvuo ja virta muuttuvat edelleen.",
        "tag": "communication",
        "points": 1
       },
@@ -1103,7 +1103,7 @@
    "id": "fy9-harjoituskoe-s8",
    "title": "Osa III: Putoavat kahvinsuodattimet",
    "source": "example",
-   "source_note": "Aineistossa on mittauksen tapaista vaihtelua, mutta se ei ole mittaus.",
+   "source_note": "Aineistossa on samanlaista vaihtelua kuin oikeissa mittauksissa, mutta arvoja ei ole mitattu.",
    "text": "Ryhmä tutki, miten ilmanvastus riippuu nopeudesta. Sisäkkäin pinottuja kahvinsuodatinpusseja pudotettiin levosta $2{,}5\\,\\text{m}$:n korkeudelta, ja putoaminen kuvattiin videolle. Videoanalyysin mukaan pino saavutti vakionopeuden ennen viimeistä metriä, ja vakionopeus määritettiin viimeisen metrin aikana. Yhden suodatinpussin massa on $1{,}20\\,\\text{g}$. Pinon muoto ei muutu, kun pusseja lisätään.\n\n| Pusseja pinossa $N$ | Vakionopeus $v\\ (\\text{m/s})$ |\n|---|---|\n| $1$ | $1{,}06$ |\n| $2$ | $1{,}45$ |\n| $3$ | $1{,}84$ |\n| $4$ | $2{,}08$ |\n| $5$ | $2{,}39$ |\n| $6$ | $2{,}54$ |\n\nRyhmässä esitettiin kaksi mallia. Aino: ”Ilmanvastus on suoraan verrannollinen nopeuteen.” Eetu: ”Ilmanvastus on suoraan verrannollinen nopeuden neliöön.”",
    "parts": [
     {
@@ -1406,7 +1406,7 @@
      "text": "Tiedotteen mukaan kallioperän lämpö on peräisin radioaktiivisista hajoamisista. Selitä, miten hajoaminen lämmittää kalliota.",
      "criteria": [
       {
-       "text": "Hajoamisessa vapautuu energiaa, joka on hiukkasten ja säteilyn liike-energiaa.",
+       "text": "Hajoamisessa vapautuu energiaa, joka on hiukkasten liike-energiaa ja gammasäteilyn energiaa.",
        "tag": "concept",
        "points": 1
       },
@@ -1436,7 +1436,7 @@
    "id": "fy9-harjoituskoe-s10",
    "title": "Osa III: Jousi ja sen oma massa",
    "source": "example",
-   "source_note": "Aineistossa on mittauksen tapaista vaihtelua, mutta se ei ole mittaus.",
+   "source_note": "Aineistossa on samanlaista vaihtelua kuin oikeissa mittauksissa, mutta arvoja ei ole mitattu.",
    "text": "Opiskelijat ripustivat kierrejousen telineeseen ja kiinnittivät sen alapäähän punnuksia. Jokaisella punnuksella jousi pantiin värähtelemään pystysuunnassa pienellä amplitudilla, ja kymmenen värähdyksen kesto $t_{10}$ mitattiin. Jousen oma massa on $61\\,\\text{g}$.\n\n| Punnuksen massa $m\\ (\\text{kg})$ | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $0{,}100$ | $4{,}37$ |\n| $0{,}200$ | $5{,}86$ |\n| $0{,}300$ | $7{,}13$ |\n| $0{,}400$ | $8{,}19$ |\n| $0{,}500$ | $9{,}03$ |\n| $0{,}600$ | $9{,}90$ |\n\nLisäksi he mittasivat, että kun jouseen ripustetaan $0{,}300\\,\\text{kg}$:n punnus, jousi venyy levossa $11{,}8\\,\\text{cm}$ pidemmäksi kuin ilman punnusta.",
    "parts": [
     {
@@ -1466,7 +1466,7 @@
       {
        "key": "graph_fit",
        "points": 2,
-       "detail": "Suoraa ei pakoteta origon kautta, ja suora leikkaa pystyakselin hieman origon yläpuolella."
+       "detail": "Suoraa ei pakoteta kulkemaan origon kautta, ja suora leikkaa pystyakselin hieman origon yläpuolella."
       }
      ]
     },

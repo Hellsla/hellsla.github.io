@@ -308,7 +308,7 @@
     {
       "id": "fy1-4-L2-07",
       "level": 2,
-      "text": "Metalleista A ja B kummastakin tehtiin erikokoisia kappaleita. Kummankin metallin kappaleet ovat tasalaatuisia eli samaa ainetta joka kohdasta. Jokaisen kappaleen massa punnittiin.\n\nPiirrä kummankin aineen mittauspisteistä kuvaaja samaan koordinaatistoon. Sovita kumpaankin oma suora. Kuinka monta kertaa suurempi on B:n suoran kulmakerroin kuin A:n? Mitä kulmakerroin tässä kuvaajassa tarkoittaa? Kumpi aine on tiheämpi?",
+      "text": "Metalleista A ja B kummastakin tehtiin erikokoisia kappaleita. Kummankin metallin kappaleet ovat tasalaatuisia eli samaa ainetta joka kohdasta. Jokaisen kappaleen massa punnittiin.\n\nPiirrä kummankin aineen mittauspisteistä kuvaaja samaan koordinaatistoon. Sovita kumpaankin oma suora. Kuinka monta kertaa niin suuri B:n suoran kulmakerroin on kuin A:n? Mitä kulmakerroin tässä kuvaajassa tarkoittaa? Kumpi aine on tiheämpi?",
       "kind": [
         "data",
         "graph",
@@ -353,7 +353,7 @@
         ]
       },
       "mistakes": [
-        {"value": 0.345501, "feedback": "Jaoit A:n luvun B:n luvulla. Kysytään, montako kertaa suurempi B on."}
+        {"value": 0.345501, "feedback": "Jaoit A:n luvun B:n luvulla. Kysytään, montako kertaa niin suuri B:n luku on kuin A:n luku."}
       ]
     },
     {
@@ -469,7 +469,7 @@
     {
       "id": "fy1-4-L3-01",
       "level": 3,
-      "text": "Oppilas mittasi kärryn paikkaa $s$ ajan $t$ funktiona. Hän käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kuin kello käynnistettiin.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$. Tässä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
+      "text": "Opiskelija mittasi kärryn paikkaa $s$ ajan $t$ funktiona. Hän käynnisti sekuntikellon vasta sitten, kun kärry oli jo lähtenyt radan alusta. Oletetaan, että kärry liikkui samalla tasaisella nopeudella jo ennen kuin kello käynnistettiin.\n\nMittauspisteisiin sovitettu suora on $s = 0{,}85\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot t + 0{,}40\\,\\text{m}$. Tässä $s$ mitataan radan alusta.\n\nMikä aika sekuntikellon mukaan vastaa hetkeä, jolloin kärry oli radan alussa ($s = 0$)? Anna vastaus etumerkkeineen sekunteina ja perustele etumerkki.",
       "answer": -0.47,
       "unit": "s",
       "tolerance": 0.02,
@@ -480,7 +480,7 @@
     {
       "id": "fy1-4-L3-02",
       "level": 3,
-      "text": "Kahvin lämpötila $T$ mitattiin ajan $t$ funktiona: $0\\,\\text{min}$: $90\\,{}^\\circ\\text{C}$, $10\\,\\text{min}$: $72\\,{}^\\circ\\text{C}$, $20\\,\\text{min}$: $60\\,{}^\\circ\\text{C}$ ja $30\\,\\text{min}$: $51\\,{}^\\circ\\text{C}$. Kuinka monta kertaa suurempi on lämpötilan muutos minuutissa (kulmakertoimen itseisarvo) ensimmäisellä kymmenen minuutin välillä kuin viimeisellä? Perustele, miksi yksi suora ei kuvaa kaikkia mittauksia.",
+      "text": "Kahvin lämpötila $T$ mitattiin ajan $t$ funktiona: $0\\,\\text{min}$: $90\\,{}^\\circ\\text{C}$, $10\\,\\text{min}$: $72\\,{}^\\circ\\text{C}$, $20\\,\\text{min}$: $60\\,{}^\\circ\\text{C}$ ja $30\\,\\text{min}$: $51\\,{}^\\circ\\text{C}$. Kuinka monta kertaa niin suuri on lämpötilan muutos minuutissa (kulmakertoimen itseisarvo) ensimmäisellä kymmenen minuutin välillä kuin viimeisellä? Perustele, miksi yksi suora ei kuvaa kaikkia mittauksia.",
       "answer": 2.0,
       "unit": "kertaa",
       "tolerance": 0.02
@@ -488,7 +488,7 @@
     {
       "id": "fy1-4-L3-03",
       "level": 3,
-      "text": "Suoralta $y = 2{,}0\\,x$ luetaan kaksi pistettä. Kummankin $y$-arvon lukemavirhe on enintään $0{,}1$ yksikköä. Kulmakerroin lasketaan joko pisteistä $x = 4{,}0$ ja $x = 4{,}5$ tai pisteistä $x = 1{,}0$ ja $x = 9{,}0$.\n\nKuinka monta kertaa suurempi on kulmakertoimen suhteellinen epävarmuus, kun se lasketaan lähekkäisistä pisteistä? Käytä pahinta tapausta, jossa lukemavirheet summautuvat erotukseen $\\Delta y$. Perustele, miksi kaukana toisistaan olevat pisteet ovat parempi valinta.",
+      "text": "Suoralta $y = 2{,}0\\,x$ luetaan kaksi pistettä. Kummankin $y$-arvon lukemavirhe on enintään $0{,}1$ yksikköä. Kulmakerroin lasketaan joko pisteistä $x = 4{,}0$ ja $x = 4{,}5$ tai pisteistä $x = 1{,}0$ ja $x = 9{,}0$.\n\nLaske kulmakertoimen suhteellinen epävarmuus kummallakin tavalla. Kuinka monta kertaa niin suuri se on lähekkäisistä pisteistä laskettuna kuin kaukana toisistaan olevista pisteistä laskettuna? Käytä pahinta tapausta, jossa lukemavirheet summautuvat erotukseen $\\Delta y$. Perustele, miksi kaukana toisistaan olevat pisteet ovat parempi valinta.",
       "answer": 16,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -499,7 +499,7 @@
     {
       "id": "fy1-4-L3-04",
       "level": 3,
-      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuormien välillä lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
+      "text": "Jousesta mitattiin venymä $x$ kuorman massan $m$ funktiona suuremmilla kuormilla kuin tavallisesti. Piirrä mittauspisteistä kuvaaja. Millä kuorman massan arvoilla lineaarinen malli pätee? Sovita suora sille välille ja anna sen kulmakerroin yksikössä $\\text{mm/g}$. Perustele, miksi malli ei päde koko mitatulla alueella.",
       "kind": [
         "data",
         "graph",

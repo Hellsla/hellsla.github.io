@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4433b6d5d45b80e0
+CONTENT-HASH: f1452c459ae0d7c5
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the feedback openings ("mallissa käy …") and a request to name one model assumption changed; the model answer gives one (no heat to the surroundings). All numbers in lesson.md and inquiry.json match the Finnish version (token comparison by script).
-- Hash the same at the start and the end.
+Kierros 6: kokeen 2 ohje: esimerkkimassat antavat 40,0, 55,0 ja 63,1 °C, ja keskiarvo 55 °C saadaan massalla 0,50 kg. "Ainakin kahdella massalla" vastaa asetusta min = 2.

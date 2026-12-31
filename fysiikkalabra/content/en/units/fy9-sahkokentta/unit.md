@@ -642,7 +642,7 @@ Across the resistor there is therefore only the part of the source voltage that 
 - **Energy $QU$.** The capacitor stores $\tfrac12 QU$; the other half turns into internal energy of the conductors during charging.
 - **A dielectric in a disconnected capacitor.** The charge stays the same, so the voltage and the energy decrease, not increase.
 - **The series resistor without the voltage of the LED.** Across the resistor there is only $U - U_\text{D}$.
-- **A high voltage is always dangerous.** The danger comes from a current through the body, driven by the voltage between two points.
+- **A high voltage is always dangerous.** The danger comes from a current through the body, caused by the voltage between two points of the body.
 
 ## Review if needed {Kertaa}
 

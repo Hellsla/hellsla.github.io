@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d634eea1eb11fbac
+CONTENT-HASH: b5a8376c0f41fc4e
 
 ## Blocking
 None.
@@ -9,6 +9,4 @@ None.
 - [Minor] kuva_alt (all languages) — does not mention the direction of the field and force (downwards) — add it.
 
 ## Checked
-- Current 360 px captures fi, en, fi-easy (fi and fi-easy pallo, en ioni (alfa)), solution open.
-- Earlier, at this same hash: own renders of every variant, three languages, 360 and 1280 px (360 viewed).
-- Variants ioni (alfa, 3e) and pallo; picture: plate signs, field direction, force on a positive charge consistent; µJ and keV render.
+Batch delta review of the FY6 language pass: the one changed Finnish sentence of this template, read in context; nothing rendered. The rest stands on the previous PASS.

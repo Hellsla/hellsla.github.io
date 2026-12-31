@@ -4,7 +4,7 @@
       "id": "fy5-16-L1-01",
       "level": 1,
       "core": true,
-      "text": "Rakennustyömaalla iskuporakoneen melutaso käyttäjän korvalla on $91\\,\\text{dB}$. Kuinka monen tunnin käytössä ilman kuulonsuojaimia hänelle kertyy päivässä sama energia-annos kuin ylempää toiminta-arvoa vastaavassa altistuksessa, $8\\,\\text{h}$ tasolla $85\\,\\text{dB}$? Vastaa tunteina.",
+      "text": "Rakennustyömaalla iskuporakoneen melutaso käyttäjän korvalla on $91\\,\\text{dB}$. Hän ei käytä kuulonsuojaimia. Kuinka monen tunnin käytön aikana hänelle kertyy sama energia-annos kuin $8\\,\\text{h}$:n aikana tasolla $85\\,\\text{dB}$ (ylempi toiminta-arvo)? Vastaa tunteina.",
       "answer": 2.0,
       "unit": "h",
       "tolerance": 0.02,
@@ -88,7 +88,7 @@
     {
       "id": "fy5-16-L1-07",
       "level": 1,
-      "text": "Asuinrakennuksen ulkoseinän vieressä liikenteen melutaso on $68\\,\\text{dB}$. Sisällä, ikkunat kiinni, taso on $41\\,\\text{dB}$. Kuinka monta desibeliä seinä ja ikkunat yhdessä vaimentavat melua?",
+      "text": "Asuinrakennuksen ulkoseinän vieressä liikenteen melutaso on $68\\,\\text{dB}$. Sisällä taso on $41\\,\\text{dB}$, kun ikkunat ovat kiinni. Kuinka monta desibeliä seinä ja ikkunat yhdessä vaimentavat melua?",
       "answer": 27,
       "unit": "dB",
       "tolerance": 0.02
@@ -126,7 +126,7 @@
     {
       "id": "fy5-16-L1-09",
       "level": 1,
-      "text": "Kuvassa on tyypillisiä äänitasoja desibeliasteikolla. Lue kuvasta ruohonleikkurin melutaso. Kuinka monessa tunnissa ruohonleikkurin käyttäjälle kertyy ilman kuulonsuojaimia sama energia-annos kuin ylempää toiminta-arvoa vastaavassa altistuksessa, $8\\,\\text{h}$ tasolla $85\\,\\text{dB}$? Vastaa tunteina.",
+      "text": "Kuvassa on tyypillisiä äänitasoja desibeliasteikolla. Lue kuvasta ruohonleikkurin melutaso. Ruohonleikkurin käyttäjällä ei ole kuulonsuojaimia. Kuinka monessa tunnissa hänelle kertyy sama energia-annos kuin $8\\,\\text{h}$:ssa tasolla $85\\,\\text{dB}$ (ylempi toiminta-arvo)? Vastaa tunteina.",
       "figure": "fy5-16/scale-tehtava",
       "answer": 2.5,
       "unit": "h",
@@ -138,12 +138,12 @@
       "id": "fy5-16-L2-01",
       "level": 2,
       "core": true,
-      "text": "Tehdashallissa on kaksi samanlaista konetta. Kumpikin tuottaa yksin käydessään työntekijän kohdalle tason $85\\,\\text{dB}$. Kuinka monessa tunnissa hallissa ilman kuulonsuojaimia olevalle työntekijälle kertyy ylempää toiminta-arvoa vastaava päivän energia-annos ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$), kun molemmat koneet ovat käynnissä? Vastaa tunteina.",
+      "text": "Tehdashallissa on kaksi samanlaista konetta. Kumpikin tuottaa yksin käydessään työntekijän kohdalle tason $85\\,\\text{dB}$. Työntekijällä ei ole kuulonsuojaimia, ja molemmat koneet ovat käynnissä. Kuinka monessa tunnissa hänelle kertyy ylempää toiminta-arvoa vastaava päivän energia-annos ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$)? Vastaa tunteina.",
       "answer": 4.0,
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 8, "feedback": "Kaksi konetta on yhdessä yksittäistä voimakkaampi. Mikä on yhteistaso?"}
+        {"value": 8, "feedback": "Kaksi konetta tuottaa yhdessä voimakkaamman äänen kuin yksi. Mikä on yhteistaso?"}
       ]
     },
     {
@@ -165,7 +165,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 126.2, "feedback": "Intensiteetti pienenee etäisyyden neliössä. Tarkista, mikä kerroin tasoerossa on."},
+        {"value": 126.2, "feedback": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Tarkista, mikä kerroin tasoerossa on."},
         {"value": 2.6, "feedback": "Desibelit eivät ole verrannollisia etäisyyteen. Käytä logaritmia."}
       ]
     },
@@ -186,7 +186,7 @@
       "kind": [
         "data"
       ],
-      "text": "Luokan kattoon asennettiin akustiikkalevyt. Taputuksen jälkeinen äänitaso mitattiin puhelimella ennen levyjä ja levyjen jälkeen samoilla ajanhetkillä. Oleta, että taso laskee kummassakin mittauksessa tasaisesti.\n\nJälkikaiunta-aika on aika, jossa taso laskee $60\\,\\text{dB}$. Määritä kummankin mittauksen jälkikaiunta-aika taulukon ensimmäisestä ja viimeisestä rivistä.\n\nKuinka monta prosenttia levyt lyhensivät jälkikaiunta-aikaa?",
+      "text": "Luokan kattoon asennettiin akustiikkalevyt. Taputuksen jälkeinen äänitaso mitattiin puhelimella ennen levyjen asentamista ja sen jälkeen, kummallakin kerralla samoina hetkinä taputuksen jälkeen. Oleta, että taso laskee kummassakin mittauksessa tasaisesti.\n\nJälkikaiunta-aika on aika, jossa taso laskee $60\\,\\text{dB}$. Määritä kummankin mittauksen jälkikaiunta-aika taulukon ensimmäisestä ja viimeisestä rivistä.\n\nKuinka monta prosenttia levyt lyhensivät jälkikaiunta-aikaa?",
       "answer": 60.3,
       "unit": "%",
       "tolerance": 0.02,
@@ -291,7 +291,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Työmaan pientä kompressoria voi pitää pistemäisenä lähteenä. Sen melutaso mitattiin avoimella kentällä neljältä etäisyydeltä, ja lukemat ovat taulukossa (esimerkkiaineisto). Jokaisen lukeman epävarmuus on $\\Delta L = 1\\,\\text{dB}$.\n\nMinkä päätelmän aineisto tukee?",
+      "text": "Työmaan pientä kompressoria voi pitää pistemäisenä lähteenä. Sen melutaso mitattiin avoimella kentällä neljältä etäisyydeltä, ja lukemat ovat taulukossa (esimerkkiaineisto). Jokaisen lukeman epävarmuus on $\\Delta L = 1\\,\\text{dB}$.\n\nMitä päätelmää aineisto tukee?",
       "answer": "Taso laskee noin $6\\,\\text{dB}$ joka kerta, kun etäisyys kaksinkertaistuu, eli suunnilleen yhtä paljon joka välillä.",
       "unit": "",
       "tolerance": 0.02,
@@ -323,7 +323,7 @@
       "choices": [
         {
           "text": "Taso suunnilleen puolittuu aina, kun etäisyys kaksinkertaistuu, eli taso on kääntäen verrannollinen etäisyyteen.",
-          "feedback": "Desibeliasteikko on logaritminen, eikä taso puolitu: $91\\,\\text{dB}$:stä puolet olisi noin $46\\,\\text{dB}$, mutta mitattiin $85\\,\\text{dB}$. Taso pienenee joka kaksinkertaistuksella saman määrän desibelejä."
+          "feedback": "Desibeliasteikko on logaritminen, eikä taso puolitu: $91\\,\\text{dB}$:stä puolet olisi noin $46\\,\\text{dB}$, mutta mitattiin $85\\,\\text{dB}$. Taso pienenee yhtä monta desibeliä aina, kun etäisyys kaksinkertaistuu."
         },
         {
           "text": "Taso laskee noin $6\\,\\text{dB}$ joka kerta, kun etäisyys kaksinkertaistuu, eli suunnilleen yhtä paljon joka välillä.",
@@ -343,7 +343,7 @@
     {
       "id": "fy5-16-L2-09",
       "level": 2,
-      "text": "Kuvassa on tyypillisiä äänitasoja desibeliasteikolla. Lue kuvasta rock-konsertin melutaso. Kuulija käyttää korvatulppia, jotka vaimentavat korvaan tulevaa melutasoa $12\\,\\text{dB}$. Kuinka monessa minuutissa hänelle kertyy sama energia-annos kuin ylempää toiminta-arvoa vastaavassa altistuksessa, $8\\,\\text{h}$ tasolla $85\\,\\text{dB}$? Vastaa minuutteina.",
+      "text": "Kuvassa on tyypillisiä äänitasoja desibeliasteikolla. Lue kuvasta rock-konsertin melutaso. Kuulija käyttää korvatulppia, jotka vaimentavat korvaan tulevaa melutasoa $12\\,\\text{dB}$. Kuinka monessa minuutissa hänelle kertyy sama energia-annos kuin $8\\,\\text{h}$:ssa tasolla $85\\,\\text{dB}$ (ylempi toiminta-arvo)? Vastaa minuutteina.",
       "figure": "fy5-16/scale-tehtava",
       "answer": 75.6,
       "unit": "min",
@@ -356,7 +356,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Aineisto: <a href=\"https://www.ttl.fi/teemat/tyoturvallisuus/altistuminen-tyoympariston-haittatekijoille/fysikaaliset-altisteet-tyopaikalla/melu\" target=\"_blank\" rel=\"noopener\">Työterveyslaitos – Melu</a>\n\nKuinka vaarallista voimakas ääni on kuulolle? Tutustu melualtistusta käsittelevään aineistoon ja sen viitearvoihin (toiminta-arvot ja raja-arvo).\n\na) Selitä, miksi desibeliasteikkoa kutsutaan logaritmiseksi.\n\nb) Laske, kuinka moninkertaiseksi äänen intensiteetti muuttuu, kun äänitaso kasvaa $3\\,\\text{dB}$ tai $10\\,\\text{dB}$.\n\nc) Vertaa $85\\,\\text{dB}$:n ja $94\\,\\text{dB}$:n melualtistuksia. Aineiston taulukossa $85\\,\\text{dB}$ on ylempi toiminta-arvo. Mitä siitä aineiston mukaan seuraa työpaikalla? Miten $94\\,\\text{dB}$ sijoittuu taulukon raja-arvoon nähden, jos melu kestää koko kahdeksan tunnin työpäivän? Kuinka pitkä altistus $94\\,\\text{dB}$:n melulle antaa saman energia-annoksen kuin kahdeksan tunnin altistus $85\\,\\text{dB}$:n melulle?\n\nd) Arvioi väitettä: ”Muutaman desibelin muutos äänenvoimakkuudessa ei ole kuulon kannalta merkittävä.” Perustele laskuillasi ja aineiston viitearvoilla.\n\nKirjoita c-kohdan aika tunteina vastauslaatikkoon.",
+      "text": "Aineisto: <a href=\"https://www.ttl.fi/teemat/tyoturvallisuus/altistuminen-tyoympariston-haittatekijoille/fysikaaliset-altisteet-tyopaikalla/melu\" target=\"_blank\" rel=\"noopener\">Työterveyslaitos – Melu</a>\n\nKuinka vaarallista voimakas ääni on kuulolle? Tutustu melualtistusta käsittelevään aineistoon ja sen viitearvoihin (toiminta-arvot ja raja-arvo).\n\na) Selitä, miksi desibeliasteikkoa kutsutaan logaritmiseksi.\n\nb) Laske, kuinka moninkertaiseksi äänen intensiteetti muuttuu, kun äänitaso kasvaa $3\\,\\text{dB}$ tai $10\\,\\text{dB}$.\n\nc) Vertaa $85\\,\\text{dB}$:n ja $94\\,\\text{dB}$:n melualtistuksia. Aineiston taulukossa $85\\,\\text{dB}$ on ylempi toiminta-arvo. Mitä työpaikalla on aineiston mukaan tehtävä, kun altistus saavuttaa tai ylittää sen? Miten $94\\,\\text{dB}$ sijoittuu taulukon raja-arvoon nähden, jos melu kestää koko kahdeksan tunnin työpäivän? Kuinka pitkä altistus $94\\,\\text{dB}$:n melulle antaa saman energia-annoksen kuin kahdeksan tunnin altistus $85\\,\\text{dB}$:n melulle?\n\nd) Arvioi väitettä: ”Muutaman desibelin muutos äänenvoimakkuudessa ei ole kuulon kannalta merkittävä.” Perustele laskuillasi ja aineiston viitearvoilla.\n\nKirjoita c-kohdan aika tunteina vastauslaatikkoon.",
       "answer": 1.0,
       "unit": "h",
       "tolerance": 0.03
@@ -377,7 +377,7 @@
     {
       "id": "fy5-16-L3-02",
       "level": 3,
-      "text": "Kahden rivitalon pihoilla on kummallakin samanlainen ilmalämpöpumpun ulkoyksikkö, jonka taso on $3{,}0\\,\\text{m}$:n päässä $55\\,\\text{dB}$. Kolmannen talon makuuhuoneen ikkuna on $12\\,\\text{m}$:n päässä kummastakin yksiköstä. Mikä on taso ikkunan kohdalla, kun molemmat yksiköt käyvät? Pidä yksiköitä pistemäisinä lähteinä avoimessa tilassa.",
+      "text": "Kahden rivitalon kummallakin pihalla on samanlainen ilmalämpöpumpun ulkoyksikkö, jonka melutaso on $3{,}0\\,\\text{m}$:n päässä $55\\,\\text{dB}$. Kolmannen talon makuuhuoneen ikkuna on $12\\,\\text{m}$:n päässä kummastakin yksiköstä. Mikä on taso ikkunan kohdalla, kun molemmat yksiköt käyvät? Pidä yksiköitä pistemäisinä lähteinä avoimessa tilassa.",
       "answer": 46,
       "unit": "dB",
       "tolerance": 0.02
@@ -385,7 +385,7 @@
     {
       "id": "fy5-16-L3-03",
       "level": 3,
-      "text": "Vastamelukuulokkeet vaimentavat lentokoneen moottorin matalan huminan, jonka taajuus on noin $100\\,\\text{Hz}$, hyvin. Matkustajien puhe, jonka taajuudet ovat noin $1000$–$3000\\,\\text{Hz}$, kuuluu läpi selvästi paremmin. Selitä ero aallonpituuksien ja vaiheen avulla, kun äänen nopeus ilmassa on $343\\,\\text{m/s}$.",
+      "text": "Vastamelukuulokkeet vaimentavat hyvin lentokoneen moottorin matalaa huminaa, jonka taajuus on noin $100\\,\\text{Hz}$. Matkustajien puhe, jonka taajuudet ovat noin $1000$–$3000\\,\\text{Hz}$, kuuluu läpi selvästi paremmin. Selitä ero aallonpituuksien ja vaiheen avulla, kun äänen nopeus ilmassa on $343\\,\\text{m/s}$.",
       "answer": "Huminan aallonpituus on noin $3{,}4\\,\\text{m}$ ja jaksonaika $10\\,\\text{ms}$, joten vastamelu pysyy korvan kohdalla vastakkaisessa vaiheessa; puheen aallonpituus on vain noin $11$–$34\\,\\text{cm}$, ja pienikin ajoitus- tai paikkaero pilaa kumoutumisen.",
       "unit": "",
       "tolerance": 0.02
@@ -435,7 +435,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Ulkofestivaalilla yksi kaiutinpylväs tuottaa tason $112\\,\\text{dB}$ etäisyydellä $2{,}0\\,\\text{m}$. Pidä pylvästä pistemäisenä lähteenä avoimessa tilassa ilman heijastuksia: taso laskee $6\\,\\text{dB}$ aina, kun etäisyys kaksinkertaistuu. Kuulija seisoo paikallaan etäisyydellä $8{,}0\\,\\text{m}$.\n\nKuulijalla on vaahtomuovitulpat, jotka eivät istu tiiviisti: niiden vaimennus on käytännössä vain $8\\,\\text{dB}$ kaikilla tasoilla.\n\na) Mikä on melutaso kuulijan paikalla ilman tulppia?\n\nb) Kuinka monessa tunnissa kuulijalle kertyy paikallaan tulppien kanssa ylempää toiminta-arvoa vastaava energia-annos ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$)?\n\nc) Konsertti kestää $3{,}0\\,\\text{h}$. Kuinka monta prosenttia annos on vertailuannoksesta, ja jääkö annos vertailuannoksen alle, jos kuulija siirtyy etäisyydelle $16\\,\\text{m}$ ja pitää tulpat siellä edelleen korvissaan? Perustele laskemalla.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
+      "text": "Ulkofestivaalilla yksi kaiutinpylväs tuottaa tason $112\\,\\text{dB}$ etäisyydellä $2{,}0\\,\\text{m}$. Pidä pylvästä pistemäisenä lähteenä avoimessa tilassa ilman heijastuksia: taso laskee $6\\,\\text{dB}$ aina, kun etäisyys kaksinkertaistuu. Kuulija seisoo paikallaan etäisyydellä $8{,}0\\,\\text{m}$.\n\nKuulijalla on vaahtomuovitulpat, jotka eivät istu tiiviisti: niiden vaimennus on käytännössä vain $8\\,\\text{dB}$ kaikilla tasoilla.\n\na) Mikä on melutaso kuulijan paikalla ilman tulppia?\n\nb) Kuulija pysyy paikallaan ja käyttää tulppia. Kuinka monessa tunnissa hänelle kertyy ylempää toiminta-arvoa vastaava energia-annos ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$)?\n\nc) Konsertti kestää $3{,}0\\,\\text{h}$. Kuinka monta prosenttia annos on vertailuannoksesta, jos kuulija pysyy paikallaan ja käyttää tulppia? Jääkö annos vertailuannoksen alle, jos hän onkin koko konsertin ajan etäisyydellä $16\\,\\text{m}$ tulpat korvissaan? Perustele laskemalla.\n\nKirjoita b-kohdan tulos vastauslaatikkoon.",
       "answer": 1.6,
       "unit": "h",
       "tolerance": 0.03,

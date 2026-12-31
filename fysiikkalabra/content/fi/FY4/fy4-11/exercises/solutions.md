@@ -197,7 +197,7 @@ Järkevyys: esimerkiksi $75\,\text{kg}$:n nukelle kokeessa A $\Delta v = 25 : 3{
 **Muunnokset:** $50{,}0\,\text{km/h} = \dfrac{50{,}0 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 13{,}89\,\text{m/s}$
 **Sijoitus:** $F_\text{ka} = \dfrac{70{,}0\,\text{kg} \cdot (13{,}89\,\text{m/s})^2}{2 \cdot 0{,}600\,\text{m}} = \dfrac{70{,}0\,\text{kg} \cdot 192{,}9\,\text{m}^2/\text{s}^2}{1{,}200\,\text{m}} = 11\,253\,\text{N}$. Pysähtymisaika on $\Delta t = \dfrac{2 \cdot 0{,}600\,\text{m}}{13{,}89\,\text{m/s}} = 0{,}08640\,\text{s}$.
 **Vastaus:** $11\,300\,\text{N}$ eli $11{,}3\,\text{kN}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pysähtymisaika on noin $0{,}09\,\text{s}$, sama suuruusluokka kuin auton rypistymisaika, ja voima on noin $16$ kertaa matkustajan paino $687\,\text{N}$. Jos matkustaja pysähtyisi ilman vyötä muutaman senttimetrin matkalla, voima olisi kymmeniä kertoja suurempi.
+**Järkevyys:** Pysähtymisaika on noin $0{,}09\,\text{s}$, sama suuruusluokka kuin auton rypistymisaika, ja voima on noin $16$ kertaa matkustajan paino $687\,\text{N}$. Jos matkustaja pysähtyisi ilman vyötä muutaman senttimetrin matkalla, voima olisi kymmeniä kertoja niin suuri.
 
 ## fy4-11-L3-03
 **Annettu:** molempien nopeus $v_0 = 80\,\text{km/h}$, edellä ajavan hidastuvuus $a_1 = 9{,}0\,\text{m/s}^2$, takana ajavan hidastuvuus $a_2 = 6{,}0\,\text{m/s}^2$ ja reaktioaika $t_\text{r} = 1{,}0\,\text{s}$

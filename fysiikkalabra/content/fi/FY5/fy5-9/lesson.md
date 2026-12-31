@@ -63,7 +63,7 @@ Kun harmonisen värähtelijän paikka piirretään ajan funktiona, saadaan sinia
 <figure class="unit-photo"><img src="pics/fy5/foucault-pendulum.webp" alt="Kiiltävä metallipallo riippuu ohuen vaijerin varassa värikkään pyöreän alustan yllä. Alustan reunalla on numeroituja pieniä nappuloita."><figcaption>Foucault'n heiluri Saitaman nuorisotiedemuseossa Japanissa. Kun heilahdukset ovat pieniä, heilurin jaksonaika ei riipu amplitudista vaan vain heilurin pituudesta ja putoamiskiihtyvyydestä.</figcaption></figure>
 
 ### Miksi amplitudi ei muuta jaksonaikaa
-Harmonisella värähtelijällä on erikoinen ominaisuus. Jos amplitudi kaksinkertaistetaan, kappaleen matka yhden jakson aikana kaksinkertaistuu. Samalla myös voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan. Kaksinkertainen voima antaa kaksinkertaisen kiihtyvyyden, ja samassa ajassa kaksinkertainen kiihtyvyys kasvattaa nopeutta kaksinkertaisesti. Pidempi matka kuljetaan siis suuremmalla nopeudella, ja aikaa kuluu yhtä paljon. Harmonisen värähtelijän jaksonaika ei riipu amplitudista. Se riippuu vain siitä, kuinka suuri massa on liikkeessä ja kuinka jäykkä jousi sitä palauttaa.
+Harmonisella värähtelijällä on erikoinen ominaisuus. Jos amplitudi kaksinkertaistetaan, kappaleen matka yhden jakson aikana kaksinkertaistuu. Samalla myös voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan. Kaksinkertainen voima antaa kaksinkertaisen kiihtyvyyden, ja kaksinkertaisella kiihtyvyydellä nopeus kasvaa samassa ajassa kaksi kertaa niin paljon. Pidempi matka kuljetaan siis suuremmalla nopeudella, ja aikaa kuluu yhtä paljon. Harmonisen värähtelijän jaksonaika ei riipu amplitudista. Se riippuu vain siitä, kuinka suuri massa on liikkeessä ja kuinka jäykkä jousi sitä palauttaa.
 
 ## Kaava: Harmonisen värähtelijän jaksonaika
 ### Jousi ja kappale
@@ -115,7 +115,7 @@ matemaattisen heilurin jaksonaika :: T = 2\pi\sqrt{\frac{l}{g}}
 ```
 missä $T$ on jaksonaika ($\text{s}$), $l$ heilurin pituus eli langan kiinnityskohdan ja kappaleen painopisteen etäisyys ($\text{m}$) ja $g$ putoamiskiihtyvyys ($9{,}81\,\text{m/s}^2$). Jaksonaika ei riipu kappaleen massasta eikä pienillä heilahduksilla amplitudista.
 
-Kaava on likiarvo, joka pätee pienillä heilahduskulmilla. Kun lähtökulma kasvaa, $\sin\alpha$ jää pienemmäksi kuin kulma radiaaneina, palauttava voima jää harmonista pienemmäksi ja jaksonaika kasvaa hieman. Taulukossa on todellinen jaksonaika $T$ suhteessa kaavan antamaan arvoon $T_0$:
+Kaava on likiarvo, joka pätee pienillä heilahduskulmilla. Kun lähtökulma kasvaa, $\sin\alpha$ jää pienemmäksi kuin kulma radiaaneina, palauttava voima jää pienemmäksi kuin harmoninen voima ja jaksonaika kasvaa hieman. Taulukossa on todellinen jaksonaika $T$ suhteessa kaavan antamaan arvoon $T_0$:
 
 | Lähtökulma | $T : T_0$ |
 | --- | --- |
@@ -124,7 +124,7 @@ Kaava on likiarvo, joka pätee pienillä heilahduskulmilla. Kun lähtökulma kas
 | $40^\circ$ | $1{,}031$ |
 | $60^\circ$ | $1{,}073$ |
 
-Alle $10^\circ$ heilahduksilla ero on alle $0{,}2\,\%$, mikä on pienempi kuin käsin ajanoton epävarmuus.
+Alle $10^\circ$:n heilahduksilla ero on alle $0{,}2\,\%$, mikä on pienempi kuin käsin tehdyn ajanoton epävarmuus.
 
 ```pysahdy
 Heilurin jaksonaika on kaavan mukaan $2{,}00\,\text{s}$. Kuinka pitkä se on todellisuudessa, kun lähtökulma on $40^\circ$?
@@ -197,7 +197,7 @@ Kysytään jousivakiota $k$.
 
 <!-- vaihe -->
 
-**Kaava ratkaistuna.** Korotetaan jaksonajan kaava toiseen ja ratkaistaan $k$:
+**Kaava ratkaistuna.** Korotetaan jaksonajan kaavan molemmat puolet toiseen potenssiin ja ratkaistaan $k$:
 ```latex
 \begin{aligned}
 &T^2 = \frac{4\pi^2 m}{k} \\
@@ -231,10 +231,10 @@ Kysytään jousivakiota $k$.
 ## Yleinen virhekäsitys
 Moni ajattelee, että raskas heilurin kuula heilahtaa nopeammin, koska siihen vaikuttaa suurempi paino. Raskaampaan kuulaan vaikuttaa suurempi voima, mutta sitä on myös vaikeampi kiihdyttää: kiihtyvyys $a = \tfrac{F}{m}$ pysyy samana, kuten vapaassa pudotuksessa. Siksi heilurin jaksonaika ei riipu massasta. Jousen varassa massa sen sijaan vaikuttaa, koska jousen voima ei kasva massan mukana.
 
-Toinen virhe on luulla, että suurempi heilahdus kestää kauemmin. Harmonisella värähtelijällä pidempi matka kuljetaan suuremmalla nopeudella, joten jaksonaika pysyy samana; heilurilla tämä pätee pienillä heilahduksilla. Suurilla heilahduskulmilla heilurin jaksonaika kasvaa hieman, kuten taulukko edellä näyttää. Kolmas virhe on sekoittaa jakso puolikkaaseen: yksi jakso on edestakainen liike, joka päättyy samaan ääriasentoon, josta se alkoi.
+Toinen virhe on luulla, että suurempi heilahdus kestää kauemmin. Harmonisella värähtelijällä pidempi matka kuljetaan suuremmalla nopeudella, joten jaksonaika pysyy samana; heilurilla tämä pätee pienillä heilahduksilla. Suurilla heilahduskulmilla heilurin jaksonaika kasvaa hieman, kuten taulukko edellä näyttää. Kolmas virhe on pitää puolikasta jaksoa kokonaisena: yksi jakso on edestakainen liike, joka päättyy samaan ääriasentoon, josta se alkoi.
 
 ## Vaimeneminen
-Todellisissa värähtelijöissä ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta sisäenergiaksi. Silloin energia $E = \tfrac{1}{2}kA^2$ pienenee, ja amplitudi pienenee jakso jaksolta. Tätä sanotaan **vaimenemiseksi**. Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista, joten tarkassa heilurikellossa amplitudin on pysyttävä vakiona. Siksi kellon paino tai jousi syöttää energiaa vaimenemisen tilalle, ja heilahdukset pidetään pieninä. Silloin amplitudi pysyy lähes samana, eikä kello edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti, jotta auto ei jää keinumaan jokaisen kuopan jälkeen.
+Todellisissa värähtelijöissä ilmanvastus ja kitka muuttavat osan mekaanisesta energiasta sisäenergiaksi. Silloin energia $E = \tfrac{1}{2}kA^2$ pienenee, ja amplitudi pienenee jakso jaksolta. Tätä sanotaan **vaimenemiseksi**. Kun vaimeneminen on pientä, jaksonaika pysyy lähes samana kuin ilman vaimenemista. Heilurin jaksonaika riippuu kuitenkin hieman amplitudista, joten tarkassa heilurikellossa amplitudin on pysyttävä vakiona. Siksi kellon paino tai jousi korvaa energian, jonka vaimeneminen vie, ja heilahdukset pidetään pieninä. Silloin amplitudi pysyy lähes samana, eikä kello edistä eikä jätätä. Auton iskunvaimentimet taas on tehty vaimentamaan värähtely nopeasti, jotta auto ei jää keinumaan jokaisen kuopan jälkeen.
 
 <svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva: vaimenevan värähtelyn paikka x ajan t funktiona. Käyrä heilahtelee tasapainoaseman molemmin puolin, ja sen huiput pienenevät jakso jaksolta, aluksi nopeammin ja sitten hitaammin. Katkoviivat huippujen kautta näyttävät, miten amplitudi pienenee. Peräkkäisten huippujen väli eli jaksonaika pysyy lähes samana." style="max-width:100%;font-size:24px">
   <line x1="80" y1="290" x2="80" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 535b29683b64005d
+CONTENT-HASH: 2c5617b77ed41d3d
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md 1 i — "The weight acts downwards on the body": "weight" is both the object (question) and the force here, and the object becomes "body"; "Gravity acts downwards on the aluminium weight" would avoid this.
+(none)
 
 ## Checked
-- Delta review of part 1 i (question, options, solution) and the intro only; the rest is unchanged since the previous PASS.
-- Own 390 px element screenshots from the built preview page (there are no committed captures for this language; parts were rendered directly). Maths, units and layout are clean, with no horizontal overflow.
+- batch delta review: the only change is the fi source key of the headform graph's alt text in figures.json; the translated value is unchanged and its graph renders.
+- Opened: headform graph from preview/en/FY4-koe.html (scratchpad/kv/koe-en.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

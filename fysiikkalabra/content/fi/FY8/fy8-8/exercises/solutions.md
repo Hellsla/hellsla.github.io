@@ -66,7 +66,7 @@ Gammahajoamisessa ytimestä lähtee vain energiaa, joten kumpikaan luku ei muutu
 **Järkevyys:** Emoytimessä on $226 - 88 = 138$ neutronia, ja alfahiukkanen vie niistä kaksi: $138 - 2 = 136$. Yhtälö ${}^{226}_{88}\text{Ra} \to {}^{222}_{86}\text{Rn} + {}^{4}_{2}\text{He}$ täsmää: $226 = 222 + 4$ ja $88 = 86 + 2$.
 
 ## fy8-8-L1-08
-**Annettu:** emoydin ${}^{60}_{27}\text{Co}$, beeta miinus -hajoaminen viritystilaiseen nikkeli-60-ytimeen, joka lähettää gammafotonin
+**Annettu:** emoydin ${}^{60}_{27}\text{Co}$, beeta miinus -hajoaminen viritystilassa olevaksi nikkeli-60-ytimeksi, joka lähettää gammafotonin
 **Kysytty:** protonien määrä $Z$ ytimessä gammafotonin lähdön jälkeen ja perustelu sille, miksi gammafotoni ei muuta nukleonien määrää
 **Periaate:** Beeta miinus -hajoamisessa neutroni muuttuu protoniksi, joten $Z$ kasvaa yhdellä ja $A$ pysyy samana. Gammahajoamisessa ydin siirtyy ylemmältä energiatasolta alemmalle ja lähettää fotonin, joka vie vain energiaa.
 **Kaava:** beeta miinus: $Z' = Z + 1$ ja $A' = A$; gammahajoaminen: ${}^{A}_{Z}\text{X}^{\ast} \to {}^{A}_{Z}\text{X} + \gamma$, joten $Z'' = Z'$
@@ -106,7 +106,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$. $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}8796 \cdot 10^{-13}\,\text{J}} = 1{,}0568 \cdot 10^{-12}\,\text{m} = 1{,}0568\,\text{pm}$
 **Vastaus:** $1{,}06\,\text{pm}$, kolme merkitsevää numeroa; tarkemmin $1{,}057\,\text{pm}$, neljä numeroa kuten energiaerossa $1173{,}3\,\text{keV}$.
-**Järkevyys:** Mitattu gammafotoni on $1173{,}2\,\text{keV}$, yksi koboltti-60:n gammaspektrin kahdesta piikistä; ero $0{,}1\,\text{keV}$ tasojen erotukseen $1173{,}3\,\text{keV}$ johtuu lähes kokonaan tasojen pyöristyksestä (tarkka tasojen erotus on $1173{,}24\,\text{keV}$), ja ytimen rekyyli vie vain noin $0{,}01\,\text{keV}$. Ero ei muuta aallonpituutta kolmen numeron tarkkuudella.
+**Järkevyys:** Mitattu gammafotonin energia on $1173{,}2\,\text{keV}$, yksi koboltti-60:n gammaspektrin kahdesta piikistä; ero $0{,}1\,\text{keV}$ tasojen erotukseen $1173{,}3\,\text{keV}$ johtuu lähes kokonaan tasojen pyöristyksestä (tarkka tasojen erotus on $1173{,}24\,\text{keV}$), ja ytimen rekyyli vie vain noin $0{,}01\,\text{keV}$. Ero ei muuta aallonpituutta kolmen numeron tarkkuudella.
 
 Fotonin energia on vähän pienempi kuin toisen fotonin $1332{,}5\,\text{keV}$, joten aallonpituus on vähän pidempi kuin sen $0{,}931\,\text{pm}$, kuten pitää.
 
@@ -122,7 +122,7 @@ Fotonin energia on vähän pienempi kuin toisen fotonin $1332{,}5\,\text{keV}$, 
 
 ## fy8-8-L2-03
 **Annettu:** gammafotonin energia $E_\gamma = 661{,}7\,\text{keV}$, vihreän valon aallonpituus $\lambda = 550\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
-**Kysytty:** energioiden suhde, kuinka monta kertaa $E_\gamma$ on vihreän fotonin energia $E_\text{v}$
+**Kysytty:** energioiden suhde eli kuinka moninkertainen $E_\gamma$ on vihreän fotonin energiaan $E_\text{v}$ verrattuna
 **Periaate:** Kummankin fotonin energia riippuu vain sen aallonpituudesta tai taajuudesta. Vihreän fotonin energia lasketaan aallonpituudesta, ja vertailu tehdään yhdellä jakolaskulla samassa yksikössä.
 **Kaava:** Fotonin energia $E_\text{v} = hf$ ja aaltoyhtälö $c = f\lambda$, joten: $$
 \begin{aligned}
@@ -144,7 +144,7 @@ $$. $E_\text{v} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 
 &= 293\,497
 \end{aligned}
 $$
-**Vastaus:** noin $293\,000$ eli $2{,}93 \cdot 10^{5}$ kertaa suurempi, kolme merkitsevää numeroa kuten aallonpituudessa $550\,\text{nm}$.
+**Vastaus:** gammafotonin energia on noin $293\,000$-kertainen (eli $2{,}93 \cdot 10^{5}$-kertainen) vihreän valon fotonin energiaan verrattuna, kolme merkitsevää numeroa kuten aallonpituudessa $550\,\text{nm}$.
 **Järkevyys:** Arvio pyöreillä luvuilla: $$
 \begin{aligned}
 660\,000\,\text{eV} : 2\,\text{eV} &\approx 330\,000
@@ -175,7 +175,7 @@ $$. Lopussa ollaan taas toriumissa, mutta neutroneja on neljä vähemmän kuin a
 **Sijoitus:** Ra-226: $88 \to 86$ ja $138 \to 136$, alfahajoaminen. Pb-210: $82 \to 83$ ja $128 \to 127$, beeta miinus. Na-22: $11 \to 10$ ja $11 \to 12$, beeta plus. I-131: $53 \to 54$ ja $78 \to 77$, beeta miinus. Ba-137 (viritetty): $56 \to 56$ ja $81 \to 81$, gammahajoaminen. Sr-90: $38 \to 39$ ja $52 \to 51$, beeta miinus.
 **Vastaus:** $3$. Beeta miinus -hajoamisia ovat lyijy-210, jodi-131 ja strontium-90. Tulos on rivien tarkka lukumäärä.
 **Vapaaehtoinen c:** Pelkät luvut $Z$, $N$, $Z'$ ja $N'$ eivät riitä. Myös elektroninsieppaus antaa saman tytärytimen, koska molemmissa protoniluku pienenee yhdellä ja massaluku säilyy. Pitäisi havaita hajoamisessa emittoitunut positroni.
-**Järkevyys:** Jokaisella rivillä nukleonien määrä pysyy tai pienenee neljällä: $Z + N = 226 \to 222$ alfahajoamisessa, ja muissa riveissä summa ei muutu ($$
+**Järkevyys:** Jokaisella rivillä nukleonien määrä pysyy tai pienenee neljällä: $Z + N = 226 \to 222$ alfahajoamisessa, ja muilla riveillä summa ei muutu ($$
 \begin{aligned}
 82 + 128 &= 83 + 127 \\
 &= 210
@@ -183,12 +183,12 @@ $$. Lopussa ollaan taas toriumissa, mutta neutroneja on neljä vähemmän kuin a
 $$). Beetahajoamisissa massaluku säilyy, kuten pitää.
 
 ## fy8-8-L2-06
-**Annettu:** oppilaan yhtälö ${}^{241}_{95}\text{Am} \to {}^{237}_{94}\text{Np} + {}^{4}_{2}\text{He}$ ja perustelu ”järjestysluku pienenee yhdellä”
+**Annettu:** opiskelijan yhtälö ${}^{241}_{95}\text{Am} \to {}^{237}_{94}\text{Np} + {}^{4}_{2}\text{He}$ ja perustelu ”järjestysluku pienenee yhdellä”
 **Kysytty:** virhe, oikea hajoamisyhtälö ja tytärytimen neutroniluku $N'$
 **Periaate:** Hajoamisyhtälössä sekä massaluku että varausluku säilyvät, joten kummankin summa on sama nuolen molemmilla puolilla. Alfahiukkanen ${}^{4}_{2}\text{He}$ vie ytimestä kaksi protonia, vaikka se on yksi hiukkanen.
 **Kaava:** $A = A' + 4$ ja $Z = Z' + 2$, joten $Z' = Z - 2$ ja $N' = A' - Z'$
 **Muunnokset:** Ei tarvita, koska luvut ovat kappalemääriä.
-**Sijoitus:** Oppilaan yhtälössä massaluvut täsmäävät, $241 = 237 + 4$, mutta varausluvut eivät: $95 \neq 94 + 2 = 96$. Oikein $Z' = 95 - 2 = 93$ ja $N' = 237 - 93 = 144$.
+**Sijoitus:** Opiskelijan yhtälössä massaluvut täsmäävät, $241 = 237 + 4$, mutta varausluvut eivät: $95 \neq 94 + 2 = 96$. Oikein $Z' = 95 - 2 = 93$ ja $N' = 237 - 93 = 144$.
 **Vastaus:** $144$. Tulos on neutronien tarkka lukumäärä. Virhe on järjestysluvussa: se pienenee kahdella, koska alfahiukkasessa on kaksi protonia. Oikea yhtälö on ${}^{241}_{95}\text{Am} \to {}^{237}_{93}\text{Np} + {}^{4}_{2}\text{He}$, ja tytärydin on neptunium.
 **Järkevyys:** Oikea yhtälö täsmää: $241 = 237 + 4$ ja $95 = 93 + 2$. Neutroneja oli emoytimessä $241 - 95 = 146$, ja alfahiukkanen vei kaksi: $146 - 2 = 144$. Alfahiukkanen on yksi hiukkanen mutta sisältää neljä nukleonia, siksi sekä $A$ että $Z$ pienenevät enemmän kuin yhdellä.
 

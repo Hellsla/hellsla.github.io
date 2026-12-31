@@ -100,7 +100,7 @@
           "feedback": "The error does not grow with the repeats. The mean is the sum divided by the number, so the same $0.30\\,\\text{s}$ in every result stays the same in the mean too."
         },
         {
-          "text": "Nowhere, but the mean still varies as much as at the start.",
+          "text": "It does not settle: the mean still varies as much as at the start.",
           "feedback": "The mean stabilises: in experiment 2 it changes a lot at the beginning but then approaches a certain value. This value is just not the true time."
         }
       ]

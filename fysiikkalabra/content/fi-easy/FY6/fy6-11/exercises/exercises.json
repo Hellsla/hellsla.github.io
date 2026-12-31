@@ -114,7 +114,7 @@
     {
       "id": "fy6-11-L1-09",
       "level": 1,
-      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n päässä toisistaan. Niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti. Kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntikestävyydeksi. Etsi ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä, ennen kuin ilmaan syntyy kipinä. Anna vastaus kilovoltteina.",
+      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n päässä toisistaan. Niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti. Kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntilujuudeksi (MAFY-taulukossa läpilyöntikestävyys). Etsi ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä, ennen kuin ilmaan syntyy kipinä. Anna vastaus kilovoltteina.",
       "lookup": "MAFY",
       "answer": 7.5,
       "unit": "kV",
@@ -141,7 +141,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{V}$",
-          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$. Se on viisitoista kertaa heikompi kuin läpilyöntikestävyys $3{,}0\\,\\text{kV/mm}$."
+          "feedback": "Tämä vaatisi, että ilma pettäisi jo kentällä $1\\,\\text{kV} : 5\\,\\text{mm} = 0{,}2\\,\\text{kV/mm}$. Se on viisitoista kertaa heikompi kuin läpilyöntilujuus $3{,}0\\,\\text{kV/mm}$."
         },
         {
           "text": "$10^{4}\\,\\text{V}$",

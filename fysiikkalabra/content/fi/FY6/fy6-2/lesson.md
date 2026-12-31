@@ -31,7 +31,7 @@ Jännite on kahden pisteen välinen suure (luku *Virtapiiri, sähkövirta ja jä
 </svg>
 
 ```pysahdy
-Digitaalisen jännitemittarin punainen johto kosketetaan lampun siihen napaan, joka on kauempana pariston plusnavasta. Mitä lukema näyttää?
+Digitaalisen jännitemittarin punainen johto kosketetaan lampun siihen napaan, joka on kauempana pariston plusnavasta. Millaisen lukeman mittari näyttää?
 ---
 Lukema on negatiivinen, koska punainen johto ei ole plusnavan puoleisessa navassa.
 ```
@@ -56,12 +56,12 @@ Laboratoriossa virtaa ja jännitettä mitataan yleensä **yleismittarilla**: sam
 </svg>
 
 ### Mittausalueen valinta
-Pienemmällä alueella näyttö näyttää lisää desimaaleja. Alueella $20\,\text{V}$ lampun jännite näkyy muodossa $1{,}50\,\text{V}$, alueella $2\,\text{V}$ muodossa $1{,}500\,\text{V}$: viimeinen numero kertoo **resoluution** eli pienimmän askeleen, jonka näyttö voi ottaa. Siksi mitataan pienimmällä alueella, jolle lukema vielä mahtuu. Kun suuruusluokkaa ei tiedetä, aloitetaan suurimmalta alueelta ja siirrytään pienempään. Virtaa mitattaessa tämä on myös turvallisuuskysymys, koska liian suuri virta polttaa mittarin sulakkeen.
+Pienemmällä alueella näytössä on enemmän desimaaleja. Alueella $20\,\text{V}$ lampun jännite näkyy muodossa $1{,}50\,\text{V}$, alueella $2\,\text{V}$ muodossa $1{,}500\,\text{V}$: viimeinen numero kertoo **resoluution** eli pienimmän askeleen, jolla näytön lukema voi muuttua. Siksi mitataan pienimmällä alueella, jolle lukema vielä mahtuu. Kun suuruusluokkaa ei tiedetä, aloitetaan suurimmalta alueelta ja siirrytään pienempään. Virtaa mitattaessa tämä on myös turvallisuuskysymys, koska liian suuri virta polttaa mittarin sulakkeen.
 
 ### Mittari vaikuttaa piiriin
-Jokaisella komponentilla on **resistanssi**, joka kuvaa, kuinka voimakkaasti se vastustaa sähkövirtaa. Sen yksikkö on ohmi ($\Omega$), ja $1\,\text{M}\Omega = 1\,000\,000\,\Omega$. Suure tarkennetaan luvussa *Resistanssi ja Ohmin laki*. Sarjaan kytketyn virtamittarin resistanssi on hyvin pieni, jotta mittari ei juuri pienentäisi virtaa, jota se mittaa. Rinnalle kytketyn jännitemittarin resistanssi on hyvin suuri, esimerkiksi $10\,\text{M}\Omega$, jotta mittarin kautta ei juuri kulkisi virtaa komponentin ohi. Ihanteellinen mittari ei muuttaisi piiriä lainkaan; todellinen muuttaa sitä vähän, mikä on yksi mittausepävarmuuden lähde.
+Jokaisella komponentilla on **resistanssi**, joka kuvaa, kuinka voimakkaasti se vastustaa sähkövirtaa. Sen yksikkö on ohmi ($\Omega$), ja $1\,\text{M}\Omega = 1\,000\,000\,\Omega$. Suure tarkennetaan luvussa *Resistanssi ja Ohmin laki*. Sarjaan kytketyn virtamittarin resistanssi on hyvin pieni, jotta mittari ei juuri pienentäisi virtaa, jota se mittaa. Rinnalle kytketyn jännitemittarin resistanssi on hyvin suuri, esimerkiksi $10\,\text{M}\Omega$, jotta mittarin kautta ei juuri kulkisi virtaa komponentin ohi. Ideaalinen mittari ei muuttaisi piiriä lainkaan; todellinen muuttaa sitä vähän, mikä on yksi mittausepävarmuuden lähde.
 
-Väärin kytketty mittari muuttaa piiriä paljon. Jos virtamittari kytketään lampun rinnalle, virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi: lamppu sammuu, ja virta voi kasvaa niin suureksi, että mittarin sulake palaa. Jos piirissä on vain paristo ja lamppu, lampun jännite putoaa siksi, ettei todellinen paristo pysty pitämään jännitettään näin suurella virralla. Kun sulake on palanut, mittari on poissa piiristä ja lamppu syttyy uudelleen. Tällaista virtatietä, joka ohittaa komponentin, sanotaan oikosuluksi. Virtamittaria ei saa kytkeä jännitelähteen napojen rinnalle. Koululaboratoriossa mittaukset tehdään opettajan ohjeistamilla turvallisilla pienjännitelähteillä. Jos taas jännitemittari kytketään sarjaan, sen suuri resistanssi pienentää koko piirin virran lähes nollaan: lamppu sammuu, ja mittari näyttää suunnilleen pariston jännitteen.
+Väärin kytketty mittari muuttaa piiriä paljon. Jos virtamittari kytketään lampun rinnalle, virta kulkee lähes kokonaan pienen resistanssin mittarin kautta lampun ohi: lamppu sammuu, ja virta voi kasvaa niin suureksi, että mittarin sulake palaa. Jos piirissä on vain paristo ja lamppu, lampun jännite putoaa siksi, ettei todellinen paristo pysty pitämään jännitettään näin suurella virralla. Kun sulake on palanut, mittari on poissa piiristä ja lamppu syttyy uudelleen. Tällaista virtatietä, joka ohittaa komponentin, sanotaan oikosuluksi. Virtamittaria ei saa kytkeä jännitelähteen napojen väliin. Koululaboratoriossa mittaukset tehdään opettajan ohjeiden mukaan turvallisilla pienjännitelähteillä. Jos taas jännitemittari kytketään sarjaan, sen suuri resistanssi pienentää koko piirin virran lähes nollaan: lamppu sammuu, ja mittari näyttää suunnilleen pariston jännitteen.
 
 <svg data-fig="wrong" viewBox="0 0 600 352" role="img" aria-label="Kaksi väärää kytkentää. Vasemmalla virtamittari A on kytketty lampun rinnalle. Virta kulkee lähes kokonaan pienen resistanssin virtamittarin kautta, mitä kuvaa paksu violetti nuoli: lamppu ei pala, ja virta on suuri. Oikealla jännitemittari V on sarjassa lampun kanssa. Mittarin suuri resistanssi pienentää virran lähes nollaan, joten lamppu ei pala eikä virtanuolia ole." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-2-wrong.webp" x="0" y="0" width="600" height="361.2" preserveAspectRatio="none"/>
@@ -117,7 +117,7 @@ Prosenttiosa on $0{,}005 \cdot 0{,}100\,\text{V} = 0{,}0005\,\text{V}$. Numeroid
 ```
 
 ### Miksi pienin sopiva alue
-Jos alueilla on sama $p$ ja sama $n$, kuten tämän mittarin jännitealueilla, prosenttiosa $p \cdot x$ on kaikilla alueilla sama, mutta numeroiden osuus $n \cdot r$ pienenee kymmenesosaan, kun siirrytään kymmenen kertaa pienemmälle alueelle. Kun lukema on pieni verrattuna alueeseen, numeroiden osuus hallitsee: $0{,}02\,\text{A}$:n virta alueella $10\,\text{A}$ on lähes arvaus, koska jo kolme viimeisen numeron askelta on $0{,}03\,\text{A}$.
+Jos alueilla on sama $p$ ja sama $n$, kuten tämän mittarin jännitealueilla, prosenttiosa $p \cdot x$ on kaikilla alueilla sama, mutta numeroiden osuus $n \cdot r$ pienenee kymmenesosaan, kun alue vaihdetaan kymmenesosaan entisestä. Kun lukema on pieni verrattuna alueeseen, numeroiden osuus hallitsee: $0{,}02\,\text{A}$:n virran mittaaminen alueella $10\,\text{A}$ on lähes arvaamista, koska jo kolme viimeisen numeron askelta on $0{,}03\,\text{A}$.
 
 <svg data-fig="error-bands" viewBox="0 0 600 312" role="img" aria-label="Kuva mittakaavassa: jännitteen akseli välillä 1,46 V–1,54 V. Ylempi jana näyttää alueella 20 V saadun lukeman 1,50 V ja sen virherajan ±0,03 V eli välin 1,47 V–1,53 V. Alempi jana näyttää alueella 2 V saadun lukeman 1,500 V ja sen virherajan ±0,010 V eli välin 1,490 V–1,510 V. Alemman alueen jana on noin kolmasosa ylemmän pituudesta." style="max-width:100%;font-size:24px">
   <line x1="120" y1="40" x2="120" y2="252" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -201,7 +201,7 @@ Kysytään virherajoja $\Delta U_{20}$ ja $\Delta U_2$.
 
 <!-- vaihe -->
 
-**Tulos.** Alueella $20\,\text{V}$ jännite on $1{,}50\,\text{V} \pm 0{,}03\,\text{V}$ ja alueella $2\,\text{V}$ $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. Suhteelliset virherajat ovat pyöristämättömistä virherajoista laskettuina $1{,}8\,\%$ ja $0{,}63\,\%$. Virheraja pyöristetään kuten virhearvio yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1. Alue $2\,\text{V}$ kannattaa valita: sen virheraja on noin kolmasosa.
+**Tulos.** Alueella $20\,\text{V}$ jännite on $1{,}50\,\text{V} \pm 0{,}03\,\text{V}$ ja alueella $2\,\text{V}$ se on $1{,}500\,\text{V} \pm 0{,}010\,\text{V}$. Suhteelliset virherajat ovat pyöristämättömistä virherajoista laskettuina $1{,}8\,\%$ ja $0{,}63\,\%$. Virheraja pyöristetään kuten virhearvio yhteen merkitsevään numeroon, tai kahteen, jos ensimmäinen numero on 1. Alue $2\,\text{V}$ kannattaa valita: sen virheraja on noin kolmasosa.
 
 <!-- vaihe -->
 

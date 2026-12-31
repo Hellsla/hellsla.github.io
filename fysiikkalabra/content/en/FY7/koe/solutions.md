@@ -54,7 +54,7 @@ The film does not absorb light; the light passes through it and cancels only in 
 - The number of turns or the time interval of the change of flux is forgotten in calculating the induced voltage (d).
 - It is thought that a filter only attenuates light and does not change the direction of polarisation (f), or it is forgotten that the power loss depends on the square of the current (g).
 - In part h the angle, not its sine, is divided by the refractive index.
-- The direction of the critical angle is confused (i).
+- It is thought that total internal reflection happens at angles smaller than the critical angle (i).
 
 ## fy7-k2
 

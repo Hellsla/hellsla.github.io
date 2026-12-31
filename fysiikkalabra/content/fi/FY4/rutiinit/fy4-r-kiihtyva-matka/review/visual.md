@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c228aac7c37402a
+CONTENT-HASH: a72698e6fb9117cb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] `nimi` (all languages) — "Kiihtyvän liikkeen matka" / "Distance…" but variant `aika` asks for time — e.g. "Kiihtyvän liikkeen matka ja aika".
-- [Minor] assets/pics/fy4/rutiini-matka.webp — `v`, `v_0`, `t` labels are small (about 9 px) at 360 px — enlarge if redrawn.
-- [Minor] `alkunopeus` Sijoitus — the row wraps leaving a dangling `\cdot` after `\dfrac12` — break at the `+` instead.
+(none)
 
 ## Checked
-- Hash run at start and end. Preview built (review gate patched) and captured at 360 px in fi, en, fi-easy: alkunopeus, levosta and the new aika; longest instance, one own-error feedback triggered, solution opened.
-- No page overflow (width 360), KaTeX errors or raw markup; the 2 px inline-span differences are rounding.
-- Picture: (t, v) graph (alkunopeus only): rectangle and triangle match the solution; alt describes it.
+- batch delta review, round 3: km-puoli and kl-puoli (the only changes), language and typography judged from the JSON source, since the built routines page does not contain the card; round 1 opened its solutions-open card at 390 px (rut-kiihtyva-matka.png).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

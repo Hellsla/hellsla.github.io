@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 87235e6e22da4b6b
+CONTENT-HASH: 5d7e62e69675a84e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Round: 1.
-- Delta review: one added word, "vuodessa", in the last sentence of the L3-05 solution. It resolves the previous Polish item.
-- L3-05 d: L·t/c² with t = 365,25 d gives 3,511 · 10¹⁸ kg, so "3,5 · 10¹⁸ kg vuodessa" is right and agrees with part a and the answer line.
-- The share 3,511 · 10¹⁸ / 2,0 · 10³¹ = 1,76 · 10⁻¹³ is the yearly share of the star's mass; the sentence now says so.
-- Same paragraph recomputed: 3,52 % of all hydrogen in a billion years, 35 % for a core of a tenth of the star's mass.
-- L3-05 b–c recomputed from the task data: 0,712 %, 4,93 · 10²⁰ kg; the answer 4,9 holds.
-- Hash the same at start and end.
+- batch delta review: 4 changed rows of kieli-fy8 R2 read; meaning, conditions, comparisons and causes unchanged or corrected, consistent with the answers; 5.8e-12 kg, 6.3 and 25 GWh in 16 h recomputed.

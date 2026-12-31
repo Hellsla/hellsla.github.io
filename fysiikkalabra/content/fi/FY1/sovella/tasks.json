@@ -1,5 +1,5 @@
 {
-  "intro": "Kaksi tehtävää kokoaa moduulin mittaamisen, kuvaajien ja tutkimisen taidot. Kolmannella arvioit oman tutkimusraporttisi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+  "intro": "Kahdessa ensimmäisessä tehtävässä käytät moduulin taitoja: mittaamista, kuvaajia ja tutkimista. Kolmannessa arvioit oman tutkimusraporttisi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy1-s1",
@@ -123,7 +123,7 @@
           "id": "a",
           "kind": "word",
           "points": 8,
-          "text": "Arvioi ensimmäisen työselostuksen luotettavuutta. Nimeä neljä aiheellista puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.",
+          "text": "Arvioi ensimmäisen työselostuksen luotettavuutta. Nimeä neljä merkittävää puutetta ja kerro kunkin kohdalla, miksi se heikentää tutkimusta ja miten se korjataan.",
           "criteria": [
             {
               "text": "Nimesin ensimmäisen puutteen ja kirjoitin, miksi se heikentää tutkimusta.",

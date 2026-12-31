@@ -159,11 +159,11 @@ Painopiste on $1{,}20\,\text{m} - 0{,}20\,\text{m} = 1{,}00\,\text{m}$:n pääss
 **Järkevyys:** Tulos $110\,\text{g}$ on tavallisen metrimitan massan suuruusluokkaa. Tarkistus takaperin: $110{,}2\,\text{g}$:n mitalla ja $100{,}0\,\text{g}$:n punnuksella tukikohta on massojen ja paikkojen tulojen summa $$\begin{aligned} &110{,}2 \cdot 50{,}0 + 100{,}0 \cdot 5{,}0 \\ &= 6010 \end{aligned}$$ jaettuna massojen summalla $110{,}2 + 100{,}0 = 210{,}2$, eli $x = 28{,}6\,\text{cm}$. Mitattu arvo oli $28{,}7\,\text{cm}$.
 
 ## fy5-2-L2-08
-**Kysytty:** onko oppilaan laskussa virhe ja millä rivillä, kun lasketaan lankun tukivoimat $N_\text{A}$ ja $N_\text{B}$.
+**Kysytty:** onko opiskelijan laskussa virhe ja millä rivillä, kun lasketaan lankun tukivoimat $N_\text{A}$ ja $N_\text{B}$.
 **Periaate:** Lankku on levossa. Siksi momenttien summa minkä tahansa pisteen suhteen on nolla ja voimien summa on nolla. Kun momenttipisteeksi valitaan tuki A, jokaisen voiman varsi mitataan pisteestä A. Pystysuoran voiman varsi on etäisyys A:sta voiman vaikutuskohtaan vaakasuoran lankun suunnassa. Tukivoima $N_\text{B}$ kiertää lankkua vastapäivään. Lankun ja purkin painot kiertävät sitä myötäpäivään.
 **Mallivastaus:** Rivi 1 on oikein. Momenttiehto pätee jokaisen pisteen suhteen, ja tuen A valinta poistaa tuntemattoman $N_\text{A}$:n.
 
-Rivi 2 on väärin. Varret $r_\text{B} = 2{,}0\,\text{m}$ ja $r_G = 1{,}5\,\text{m}$ ovat oikein, koska lankun painopiste on keskellä. Purkki on kuitenkin lankun oikeassa päässä, joten sen varsi A:n suhteen on $r_\text{p} = 3{,}0\,\text{m}$. Oppilaan arvo $1{,}0\,\text{m}$ on purkin etäisyys tuesta B.
+Rivi 2 on väärin. Varret $r_\text{B} = 2{,}0\,\text{m}$ ja $r_G = 1{,}5\,\text{m}$ ovat oikein, koska lankun painopiste on keskellä. Purkki on kuitenkin lankun oikeassa päässä, joten sen varsi A:n suhteen on $r_\text{p} = 3{,}0\,\text{m}$. Opiskelijan arvo $1{,}0\,\text{m}$ on purkin etäisyys tuesta B.
 
 Rivit 3 ja 4 on laskettu oikein rivin 2 arvoilla, mutta väärä varsi muuttaa tulokset. Oikea lasku on tässä:
 

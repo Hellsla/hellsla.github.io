@@ -108,7 +108,7 @@
       "kind": [
         "error"
       ],
-      "text": "Oppilas laski, kuinka paljon $2{,}0\\,\\text{m}$ pitkä alumiinitanko ($\\alpha = 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) pitenee. Tangon lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $65\\,{}^\\circ\\text{C}$:seen. Oppilas kirjoitti $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 2{,}0\\,\\text{m} \\cdot 65 \\\\ &= 3{,}0\\,\\text{mm} \\end{aligned}$$ (yksiköt jätetty pois).\n\nLaskussa on virhe. Laske tangon pituuden muutos oikein. Anna vastaus millimetreinä.",
+      "text": "Opiskelija laski, kuinka paljon $2{,}0\\,\\text{m}$ pitkä alumiinitanko ($\\alpha = 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) pitenee. Tangon lämpötila nousee $15\\,{}^\\circ\\text{C}$:sta $65\\,{}^\\circ\\text{C}$:seen. Opiskelija kirjoitti $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 2{,}0\\,\\text{m} \\cdot 65 \\\\ &= 3{,}0\\,\\text{mm} \\end{aligned}$$ (yksiköt jätetty pois).\n\nLaskussa on virhe. Laske tangon pituuden muutos oikein. Anna vastaus millimetreinä.",
       "answer": 2.3,
       "unit": "mm",
       "tolerance": 0.02
@@ -351,7 +351,7 @@
           "feedback": "Virhe: $\\alpha$ luetaan potenssilla $10^{-5}$. Silloin $\\Delta l = 4{,}8\\,\\text{m}$. Taulukon potenssi on $10^{-6}$, joten tulos on kymmenesosa tästä."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen, $\\Delta l = \\alpha l_0 \\Delta T$. Pituus on SI-yksikössä $1000\\,\\text{m}$.",

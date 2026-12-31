@@ -65,7 +65,7 @@
           "feedback": "Mallissa käy toisin. Kun aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$, kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
         },
         {
-          "text": "Se liikkuu ylös ja alas, mutta pysyy samalla kohdalla narun suunnassa.",
+          "text": "Se liikkuu ylös ja alas mutta ei siirry narun suunnassa.",
           "figure": "fy5-10/opt-updown",
           "correct": true,
           "feedback": "Mallissa käy juuri näin: poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi, ja narun suunnassa se ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
@@ -87,7 +87,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 2: tiheämpi heilutus",
-      "prompt": "Narua heilutetaan ensin taajuudella $1{,}0\\,\\text{Hz}$. Sitten samaa narua heilutetaan kaksi kertaa tiheämmin, taajuudella $2{,}0\\,\\text{Hz}$, eikä narun jännitys muutu. Mitä aallolle tapahtuu?",
+      "prompt": "Narua heilutetaan ensin taajuudella $1{,}0\\,\\text{Hz}$. Sitten samaa narua heilutetaan kaksinkertaisella taajuudella, $2{,}0\\,\\text{Hz}$, eikä narun jännitys muutu. Mitä aallolle tapahtuu?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -95,13 +95,13 @@
       },
       "choices": [
         {
-          "text": "Aalto etenee kaksi kertaa nopeammin, ja aallonpituus pysyy samana.",
+          "text": "Aalto etenee kaksinkertaisella nopeudella, ja aallonpituus pysyy samana.",
           "feedback": "Mallissa käy toisin: nopeus on $2{,}0\\,\\text{m/s}$ kummallakin taajuudella. Taajuus kertoo, kuinka tiheään harjoja syntyy, ei sitä, kuinka nopeasti ne kulkevat. Aallonpituus lyheni $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin."
         },
         {
           "text": "Aalto etenee yhtä nopeasti, ja aallonpituus puolittuu.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Kun harjoja syntyy kaksi kertaa tiheämmin ja ne kulkevat yhtä nopeasti, ne ovat puolet lähempänä toisiaan."
+          "feedback": "Mallissa käy juuri näin: nopeus pysyy $2{,}0\\,\\text{m/s}$:ssa, ja aallonpituus lyhenee $2{,}0\\,\\text{m}$:stä $1{,}0\\,\\text{m}$:iin. Kun harjoja syntyy samassa ajassa kaksi kertaa niin monta ja ne kulkevat yhtä nopeasti, harjojen väli on puolet entisestä."
         },
         {
           "text": "Aallonpituus pysyy samana, ja aalto etenee puolet hitaammin.",
@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kulkeeko kohta $P$ aallon mukana?",
-      "intro": "Testaa ennuste 1. Taajuus ja jännitys pysyvät vakioina. Paina *Käynnistä* ja anna aallon edetä ainakin kolme sekuntia, niin että se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan. Kirjaa mittaus. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa taas.",
+      "intro": "Testaa ennuste 1. Taajuus ja jännitys pysyvät vakioina. Paina *Käynnistä* ja anna aallon edetä ainakin kolme sekuntia, kunnes se on ohittanut kohdan $P$ ja saavuttanut kuvan oikean reunan. Kirjaa aallon etenemä matka ja kohdan $P$ suurin poikkeama. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa samat lukemat.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",
@@ -182,7 +182,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vain taajuus muuttuu",
-      "intro": "Testaa ennuste 2. Naru ja sen jännitys pysyvät samoina; muuta vain lähteen taajuutta. Käynnistä aalto, odota, että narussa näkyy ainakin kaksi harjaa, ja kirjaa mittaus ainakin taajuuksilla $1{,}0\\,\\text{Hz}$ ja $2{,}0\\,\\text{Hz}$, halutessasi myös $0{,}5\\,\\text{Hz}$:llä (silloin $\\lambda = 4{,}0\\,\\text{m}$ ja kuvaan mahtuu vain hetkittäin kaksi harjaa, joten aallonpituuden lukema riittää). Tarkista aallonpituus myös viivaimesta.",
+      "intro": "Testaa ennuste 2. Naru ja sen jännitys pysyvät samoina; muuta vain lähteen taajuutta. Käynnistä aalto ja odota, että narussa näkyy ainakin kaksi harjaa. Kirjaa mittaus ainakin taajuuksilla $1{,}0\\,\\text{Hz}$ ja $2{,}0\\,\\text{Hz}$. Halutessasi voit kirjata mittauksen myös taajuudella $0{,}5\\,\\text{Hz}$. Silloin $\\lambda = 4{,}0\\,\\text{m}$ ja kuvassa näkyy vain hetkittäin kaksi harjaa, joten riittää, että luet aallonpituuden lukeman. Tarkista aallonpituus myös viivaimesta.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",
@@ -232,7 +232,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: vain narun jännitys muuttuu",
-      "intro": "Nyt taajuus pysyy $1{,}0\\,\\text{Hz}$:ssä, ja muutat narun jännitystä. Kirjaa mittaus suurella ja pienellä jännityksellä. Mikä muuttuu ja mikä pysyy?",
+      "intro": "Nyt taajuus pysyy $1{,}0\\,\\text{Hz}$:ssä, ja muutat narun jännitystä. Kirjaa mittaus suurella ja pienellä jännityksellä. Mikä muuttuu ja mikä pysyy samana?",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",
@@ -295,10 +295,10 @@
       "prompt": "Kirjoita taulukoidesi perusteella: Kuinka kauas aalto eteni kokeessa 1, ja kuinka paljon ja mihin suuntaan kohta $P$ liikkui poikittaisessa ja pitkittäisessä aallossa? Laske kokeen 2 jokaiselta riviltä tulo $f\\lambda$ ja vertaa sitä nopeuteen $v$. Mikä muutti aallon nopeutta kokeessa 3, ja mitä silloin tapahtui aallonpituudelle?",
       "model": "Kokeessa 1 aalto eteni kolmessa sekunnissa noin $6\\,\\text{m}$, mutta kohdan $P$ suurin poikkeama oli vain $5{,}0\\,\\text{cm}$ eli aallon amplitudi. Poikittaisessa aallossa $P$ liikkui narua vastaan kohtisuoraan ylös ja alas, pitkittäisessä aallossa jousen suuntaisesti edestakaisin, mutta kummassakaan se ei kulkenut aallon mukana. Aalto kuljettaa siis energiaa, ei ainetta, kuten ideaalisessa aaltomallissa. Kokeessa 2 aallonpituus oli $2{,}0\\,\\text{m}$ taajuudella $1{,}0\\,\\text{Hz}$ ja $1{,}0\\,\\text{m}$ taajuudella $2{,}0\\,\\text{Hz}$; tulo $f\\lambda$ oli joka rivillä $2{,}0\\,\\text{m/s}$, sama kuin nopeus $v$. Kokeessa 3 pienempi jännitys pienensi nopeuden $1{,}0\\,\\text{m/s}$:iin, ja aallonpituus lyheni $1{,}0\\,\\text{m}$:iin, kun taajuus pysyi samana. Nopeuden määräävät väliaineen ominaisuudet, narussa sen jännitys ja massa pituusyksikköä kohti. Taajuuden määrää lähde, ja $v = f\\lambda$. Luvut ovat mallin arvoja.",
       "criteria": [
-        "Vastaus vertaa aallon etenemää matkaa kohdan $P$ suurimpaan poikkeamaan ja päättelee, ettei narun aine kulje aallon mukana.",
-        "Vastaus kertoo, että $P$ liikkui poikittaisessa aallossa kohtisuoraan ja pitkittäisessä aallossa etenemissuunnan suuntaisesti.",
-        "Vastaus laskee tulon $f\\lambda$ ja toteaa sen yhtä suureksi kuin $v$ joka rivillä.",
-        "Vastaus kertoo, että samassa narussa nopeutta muutti narun jännitys eikä taajuus ja että aallonpituus muuttui nopeuden mukana, kun taajuus pysyi samana."
+        "Vertasin aallon etenemää matkaa kohdan $P$ suurimpaan poikkeamaan ja päättelin, ettei narun aine kulje aallon mukana.",
+        "Kerroin, että $P$ liikkui poikittaisessa aallossa kohtisuoraan etenemissuuntaa vastaan ja pitkittäisessä aallossa etenemissuunnan suuntaisesti.",
+        "Laskin tulon $f\\lambda$ joka riviltä ja totesin, että se on yhtä suuri kuin $v$.",
+        "Kerroin, että samassa narussa nopeutta muutti narun jännitys eikä taajuus ja että aallonpituus muuttui nopeuden mukana, kun taajuus pysyi samana."
       ]
     },
     {
@@ -315,7 +315,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: mikä narussa kulki kädestä tolpalle asti, ja miksi kello saattoi kilahtaa, vaikka mikään narun kohta ei siirtynyt sen luo?",
+      "prompt": "Vertaa ennusteitasi kokeissa kirjaamiisi arvoihin. Palaa sitten alun kysymykseen: mikä narussa kulki kädestä tolpalle asti, ja miksi kello saattoi kilahtaa, vaikka mikään narun kohta ei siirtynyt sen luo?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -362,7 +362,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Pöydälle on venytetty pitkä kierrejousi. Sen päätä työnnetään edestakaisin jousen suuntaisesti tasaisesti $2{,}5$ kertaa sekunnissa, ja jouseen syntyy tihentymiä, joiden keskikohtien väli on $0{,}60\\,\\text{m}$. Kuinka kauan kestää, että yksi tihentymä kulkee jousen toiseen päähän, $6{,}0\\,\\text{m}$:n päähän? Vastaa sekunteina.",
+      "prompt": "Pöydälle on venytetty pitkä kierrejousi. Sen päätä työnnetään edestakaisin jousen suuntaisesti tasaisesti $2{,}5$ kertaa sekunnissa, ja jouseen syntyy tihentymiä, joiden keskikohtien väli on $0{,}60\\,\\text{m}$. Jousen toiseen päähän on matkaa $6{,}0\\,\\text{m}$. Kuinka kauan yhdeltä tihentymältä kuluu tähän matkaan? Vastaa sekunteina.",
       "answer": 4.0,
       "unit": "s",
       "tolerance": 0.02,
@@ -427,7 +427,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "hints": [
-        "Valokuvan vaaka-akselilla on paikka. Mikä etäisyys kuvasta on aallonpituus?",
+        "Valokuvan vaaka-akselilla on paikka. Mikä etäisyys kuvassa on aallonpituus?",
         "Aallonpituus on kahden peräkkäisen harjan väli. Harjat ovat apuviivojen kohdalla.",
         "Harjat ovat kohdissa $0{,}5\\,\\text{m}$ ja $2{,}0\\,\\text{m}$, joten $\\lambda = 1{,}5\\,\\text{m}$ ja $v = f\\lambda = 1{,}8\\,\\text{Hz} \\cdot 1{,}5\\,\\text{m}$."
       ],

@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 699efa377610c9b7
+CONTENT-HASH: d39f29c5af3601a6
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta. Element captures of the changed task cards, every solution open, from the current preview page (hash matches), at 1280 px (read) and overflow/KaTeX-error check at 390 and 1280 px (clean). Contact sheets not opened.
-- 1280: 1-1, 1-14 (text, rounded-up answer), 1-18 (30°, chain, reasonableness); 390: 1-14.
-- Wrong-answer feedback stays hidden; not judged visually.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- Batch delta review: every changed segment judged from the diff (kahvasta, opiskelija, momentin lukuarvo sentences, takahammaspyörä and avain solutions); wording only, no capture opened.

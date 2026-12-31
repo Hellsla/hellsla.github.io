@@ -25,7 +25,7 @@
       "type": "choice",
       "title": "Kertaa: Ohmin laki",
       "optional": true,
-      "prompt": "Pieni lintu istuu paljaalla johdolla. Oletetaan, että linnun kehon yli olisi jännite $4{,}0\\,\\text{V}$ ja kehon resistanssi on $2{,}0\\,\\text{k}\\Omega$. Kuinka suuri virta linnun läpi kulkisi?",
+      "prompt": "Pieni lintu istuu paljaalla johdolla. Oletetaan, että linnun kehon yli on jännite $4{,}0\\,\\text{V}$ ja että kehon resistanssi on $2{,}0\\,\\text{k}\\Omega$. Kuinka suuri virta linnun läpi kulkisi?",
       "choices": [
         {
           "text": "$2{,}0\\,\\text{mA}$",
@@ -92,12 +92,12 @@
       "choices": [
         {
           "text": "Lukema pienenee tasaisesti, mitä pidemmälle johdinta pitkin kuljetaan plusnavasta.",
-          "feedback": "Mallissa käy toisin: saman johtimen kaikissa kohdissa lukema on sama, esimerkiksi kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$. Johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu; se laskee vain vastuksissa."
+          "feedback": "Mallissa käy toisin: saman johtimen kaikissa kohdissa lukema on sama, esimerkiksi $6{,}0\\,\\text{V}$ kohdissa $B$ ja $C$. Johtimen resistanssi on niin pieni, että potentiaali ei siinä muutu; se laskee vain vastuksissa."
         },
         {
           "text": "Lukema muuttuu vain vastusten kohdalla, ja saman johtimen kaikissa kohdissa se on sama.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: lukema on plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$. Potentiaali laskee vastuksessa $R_1$ $3{,}0\\,\\text{V}$ ja haaran vastuksessa $6{,}0\\,\\text{V}$, yhteensä lähteen jännitteen verran."
+          "feedback": "Mallissa käy juuri näin: lukema on plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$. Potentiaali laskee $3{,}0\\,\\text{V}$ vastuksessa $R_1$ ja $6{,}0\\,\\text{V}$ haaran vastuksessa, yhteensä lähteen jännitteen verran."
         },
         {
           "text": "Lukema on joka kohdassa $9{,}0\\,\\text{V}$, koska lähteen jännite vaikuttaa koko piirissä.",
@@ -115,9 +115,9 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Muuta lähteen jännitettä ja vastuksia ja siirrä mittarin punaista johtoa. Seuraa virtoja, potentiaaleja ja potentiaalikuvaajaa.",
-      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ ja vastukset $R_1$, $R_2$ ja $R_3$. *Mittauskohta* siirtää jännitemittarin punaisen johdon johtimen kohtaan $A$–$F$, ja *Nollakohta* valitsee, mihin mittarin musta johto ja maadoitusmerkki kiinnitetään. Kuvassa jokaisen kohdan potentiaali on sininen luku, ja johtimen sininen sävy on sitä tummempi, mitä korkeampi potentiaali on. Violetit nuolet ovat virtoja sovitussa suunnassa plusnavalta miinusnavalle. Alla on silmukan $F$ → lähde → $A$ → $R_1$ → $B$ → $R_2$ → $E$ → $F$ potentiaalikuvaaja, jossa punainen katkoviiva on mittauskohdan potentiaali.",
+      "howto": "Liukusäätimillä asetetaan lähteen jännite $U$ ja vastukset $R_1$, $R_2$ ja $R_3$. *Mittauskohta* siirtää jännitemittarin punaisen johdon johtimen kohtaan $A$–$F$, ja *Nollakohta* valitsee, mihin mittarin musta johto ja maadoitusmerkki kiinnitetään. Kuvassa sininen luku näyttää kunkin kohdan potentiaalin, ja johtimen sininen sävy on sitä tummempi, mitä korkeampi potentiaali on. Violetit nuolet näyttävät virrat sovitussa suunnassa plusnavalta miinusnavalle. Alla on silmukan $F$ → lähde → $A$ → $R_1$ → $B$ → $R_2$ → $E$ → $F$ potentiaalikuvaaja, jossa punainen katkoviiva on mittauskohdan potentiaali.",
       "model": "Jännitelähde on ideaalinen: sillä ei ole sisäistä resistanssia, joten sen napojen välinen jännite on aina $U$. Johtimilla ei ole resistanssia, ja vastusten resistanssit pysyvät vakioina. Jännitemittari ei ota virtaa. Luvut ovat mallin laskemia arvoja, eivät mittauksia: oikeassa piirissä johtimissa ja lähteessä on pieni resistanssi, joten lukemat poikkeavat hieman.",
-      "calc": "Rinnakkaisten vastusten kokonaisresistanssi on $R_{23}$, missä $\\tfrac{1}{R_{23}} = \\tfrac{1}{R_2} + \\tfrac{1}{R_3}$, ja koko piirin virta on\n\n$$I_1 = \\frac{U}{R_1 + R_{23}}$$\n\nVastuksen $R_1$ jännite on $U_1 = R_1 I_1$, ja jännitelain mukaan haarojen jännite on $U_2 = U_3 = U - U_1$. Haarojen virrat ovat $I_2 = U_2 : R_2$ ja $I_3 = U_3 : R_3$, ja niiden summa on $I_1$. Miinusnapaan nähden kohdan $A$ potentiaali on $U$, kohtien $B$ ja $C$ $U - U_1$ ja kohtien $D$, $E$ ja $F$ nolla. Kun nollakohdaksi valitaan $B$, kaikista potentiaaleista vähennetään $B$:n potentiaali."
+      "calc": "Rinnakkaisten vastusten kokonaisresistanssi on $R_{23}$, missä $\\tfrac{1}{R_{23}} = \\tfrac{1}{R_2} + \\tfrac{1}{R_3}$, ja koko piirin virta on\n\n$$I_1 = \\frac{U}{R_1 + R_{23}}$$\n\nVastuksen $R_1$ jännite on $U_1 = R_1 I_1$, ja jännitelain mukaan haarojen jännite on $U_2 = U_3 = U - U_1$. Haarojen virrat ovat $I_2 = U_2 : R_2$ ja $I_3 = U_3 : R_3$, ja niiden summa on $I_1$. Miinusnapaan nähden potentiaali on kohdassa $A$ yhtä suuri kuin $U$, kohdissa $B$ ja $C$ yhtä suuri kuin $U - U_1$ ja kohdissa $D$, $E$ ja $F$ nolla. Kun nollakohdaksi valitaan $B$, kaikista potentiaaleista vähennetään $B$:n potentiaali."
     },
     {
       "id": "koe-1",
@@ -187,7 +187,7 @@
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 2: kierros potentiaalimittarin kanssa",
+      "title": "Koe 2: potentiaalit piirin eri kohdissa",
       "intro": "Testaa ennuste 2. Nollakohta on lähteen miinusnapa, ja piirin arvot pysyvät vakioina; siirrä vain mittauskohtaa. Kirjaa potentiaali ainakin kolmessa kohdassa, mieluiten kaikissa kohdissa $A$–$F$. Missä kohdissa lukema on sama, ja missä se muuttuu?",
       "initial": {
         "U": 9,
@@ -324,11 +324,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: mikä yhteys virroilla $I_1$, $I_2$ ja $I_3$ on joka rivillä, ja kumpaan haaraan kulkee suurempi virta? Missä kohdissa piiriä potentiaali muuttuu, ja kuinka suuria muutokset ovat yhteensä? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Joka rivillä $I_2 + I_3 = I_1$; esimerkiksi kun $R_3 = 60\\,\\Omega$, virrat ovat $0{,}20\\,\\text{A} + 0{,}10\\,\\text{A} = 0{,}30\\,\\text{A}$. Haarautumispisteeseen tuleva virta jakautuu haaroihin, eikä virtaa katoa tai synny. Pienemmän resistanssin haaraan kulkee suurempi virta, koska haarojen yli on sama jännite. Potentiaali oli plusnavan jälkeen ($A$) $9{,}0\\,\\text{V}$, kohdissa $B$ ja $C$ $6{,}0\\,\\text{V}$ ja kohdissa $D$, $E$ ja $F$ $0\\,\\text{V}$: se pysyi saman johtimen kohdissa samana ja muuttui vain lähteessä ja vastuksissa. Lähteessä potentiaali nousi $9{,}0\\,\\text{V}$, ja vastuksissa se laski yhteensä saman verran, $3{,}0\\,\\text{V} + 6{,}0\\,\\text{V}$. Arvot ovat mallin laskemia: mallissa johtimilla ja lähteellä ei ole resistanssia.",
       "criteria": [
-        "Vastaus kertoo, että haarojen virtojen summa on joka rivillä pääjohtimen virta, ja perustelee sen taulukon luvuilla.",
-        "Vastaus kertoo, että pienemmän resistanssin haaraan kulkee suurempi virta.",
-        "Vastaus kertoo, että potentiaali on saman johtimen kohdissa sama ja muuttuu vain lähteessä ja vastuksissa.",
-        "Vastaus kertoo, että vastusten potentiaalin laskut ovat yhteensä yhtä suuret kuin lähteen nousu.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että haarojen virtojen summa on joka rivillä pääjohtimen virta, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että pienemmän resistanssin haaraan kulkee suurempi virta.",
+        "Kerroin, että potentiaali on saman johtimen kohdissa sama ja muuttuu vain lähteessä ja vastuksissa.",
+        "Kerroin, että potentiaalin laskut vastuksissa ovat yhteensä yhtä suuret kuin potentiaalin nousu lähteessä.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -393,13 +393,13 @@
       "tolerance": 0.02,
       "hints": [
         "Linnun jalkojen välinen jännite on sama kuin jalkojen välisen johtimen pätkän jännite. Kuinka pitkä tuo pätkä on, ja mikä on sen resistanssi?",
-        "Pätkän resistanssi on $0{,}12\\,\\Omega$ jaettuna kilometrillä ja kerrottuna pätkän pituudella. Muunna sekä $1\\,\\text{km} = 1000\\,\\text{m}$ että $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
+        "Johdon resistanssi on $0{,}12\\,\\Omega$ kilometriä kohti. Laske ensin yhden metrin resistanssi ja kerro se pätkän pituudella metreinä. Muista, että $1\\,\\text{km} = 1000\\,\\text{m}$ ja $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$.",
         "$R = \\dfrac{0{,}12\\,\\Omega}{1000\\,\\text{m}} \\cdot 0{,}040\\,\\text{m} = 4{,}8 \\cdot 10^{-6}\\,\\Omega$, ja jännite on $U = RI$."
       ],
       "mistakes": [
         {
           "value": 192,
-          "feedback": "Käytit pituutena $4{,}0\\,\\text{m}$. Jalkojen väli on $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$, joten jännite on sata kertaa pienempi."
+          "feedback": "Käytit pituutena $4{,}0\\,\\text{m}$. Jalkojen väli on $4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$, joten oikea jännite on sadasosa tästä."
         },
         {
           "value": 1920,
@@ -471,10 +471,10 @@
       "prompt": "Selitä, mitä potentiaalikuvaajan nousu, lasku ja vaakasuora osa kertovat virtapiiristä. Miksi kuvaaja päättyy samaan arvoon, josta se alkoi, kun silmukka on kierretty kerran?",
       "model": "Nousu on jännitelähteen kohdalla: lähteessä potentiaali nousee miinusnavalta plusnavalle lähteen jännitteen verran, ja varaukset saavat energiaa. Lasku on vastuksen kohdalla: virran suuntaan potentiaali laskee jännitteen $RI$ verran, ja sähköenergiaa muuttuu vastuksen sisäenergiaksi. Vaakasuora osa on johdin, jonka resistanssi jätetään huomiotta, joten sen kaikissa kohdissa on sama potentiaali. Kun silmukka on kierretty, ollaan samassa kohdassa kuin alussa, ja yhdellä kohdalla on vain yksi potentiaali. Siksi nousut ja laskut ovat yhteensä nolla: tämä on Kirchhoffin jännitelaki.",
       "criteria": [
-        "Vastaus kertoo, että nousu on lähteessä ja sen suuruus on lähteen jännite.",
-        "Vastaus kertoo, että lasku on vastuksessa ja sen suuruus on vastuksen jännite $RI$.",
-        "Vastaus kertoo, että vaakasuora osa on johdin, jonka kaikissa kohdissa potentiaali on sama.",
-        "Vastaus perustelee paluun samaan arvoon sillä, että samalla kohdalla on yksi potentiaali, ja nimeää jännitelain."
+        "Kerroin, että nousu on lähteessä ja sen suuruus on lähteen jännite.",
+        "Kerroin, että lasku on vastuksessa ja sen suuruus on vastuksen jännite $RI$.",
+        "Kerroin, että vaakasuora osa on johdin, jonka kaikissa kohdissa potentiaali on sama.",
+        "Perustelin paluun samaan arvoon sillä, että samalla kohdalla on yksi potentiaali, ja nimesin jännitelain."
       ]
     },
     {

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6dc5b911b9f6a087
+CONTENT-HASH: 0c2a11066632d70a
 
 ## Blocking
-
-## Polish
 - none
 
+## Polish
+- solutions.md:89: ”Määrä on pieni yhdelle ihmiselle, suunnilleen yhtä paljon energiaa kuin …” → ”Yhdelle ihmiselle määrä on pieni: …-vedenkeitin kuluttaa suunnilleen saman verran kahdessa ja puolessa tunnissa”.
+
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-16.html with the solutions open (changed steps only).
-- Cards: 16-17 (task text, figure and whole solution).
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; open L3-1280-7, -9 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

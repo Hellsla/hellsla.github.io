@@ -1,5 +1,5 @@
 {
- "intro": "Yhdeksän ylioppilaskokeen tyylistä tehtävää kokoaa tunnin energian, tehon ja hyötysuhteen. Ratkaise ne kuten kokeessa: perustele mallin valinta, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Seitsemäs tehtävä on soveltava aineistotehtävä, jonka lähde avautuu tehtävän linkistä. Kaksi viimeistä tehtävää lukevat tiedot kuvasta. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
+ "intro": "Yhdeksän ylioppilaskokeen tyylistä tehtävää kokoaa tunnin energian, tehon ja hyötysuhteen. Ratkaise ne kuten kokeessa: perustele mallin valinta, ratkaise kysytty suure ennen lukujen sijoittamista ja arvioi tuloksen järkevyys. Seitsemäs tehtävä on soveltava aineistotehtävä, jonka lähde avautuu tehtävän linkistä. Kahdessa viimeisessä tehtävässä tiedot luetaan kuvasta. Avaa mallivastaus ja pisteytys vasta, kun ratkaisusi on valmis.",
  "tasks": [
   {
    "id": "fy9-energia-s1",
@@ -323,11 +323,11 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Määritä suoran kulmakerroin kuvaajasta. Kuinka paljon lämmitysteho kasvaa jokaista ulkolämpötilan kelvinin laskua kohti? Vastaa watteina kelviniä kohti.",
+     "text": "Määritä suoran kulmakerroin kuvaajasta. Kuinka paljon lämmitysteho kasvaa, kun ulkolämpötila laskee yhden kelvinin? Vastaa watteina kelviniä kohti.",
      "hints": [
       "Mitä suoran kulmakerroin kertoo energian muutoksesta lämpötilan muuttuessa? Mistä kuvaajan pisteistä kulmakerroin kannattaa lukea?",
       "Kulmakerroin on $k = \\dfrac{\\Delta E}{\\Delta T}$. Lue se suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Keskiteho on energia jaettuna ajalla: $P = \\dfrac{E}{t}$.",
-      "Kulmakertoimen yksikkö on vuorokauden energia per aste, $\\text{kWh}/{}^\\circ\\text{C}$. Jaa se vuorokauden pituudella $24\\,\\text{h}$ ja muunna wateiksi. Lämpötilan muutos yhdellä asteella on yhtä suuri kuin yhdellä kelvinillä."
+      "Kulmakertoimen yksikkö on vuorokauden energia astetta kohti, $\\text{kWh}/{}^\\circ\\text{C}$. Jaa se vuorokauden pituudella $24\\,\\text{h}$ ja muunna wateiksi. Lämpötilan muutos yhdellä asteella on yhtä suuri kuin yhdellä kelvinillä."
      ],
      "answer": {
       "value": 204,
@@ -455,7 +455,7 @@
      "points": 5,
      "text": "Arvioi ensimmäinen väite. Perustele vastauksesi laskelmalla.",
      "hints": [
-      "Väitteessä on kaksi eri asiaa: tuuli tuottaa vuodessa riittävästi energiaa, ja se riittää purkamaan dieselin. Riittääkö vuoden energia kulutukseen? Entä joka hetki?",
+      "Väitteessä on kaksi eri asiaa: tuuli tuottaa vuodessa riittävästi energiaa, ja dieselvoimala voidaan siksi purkaa. Riittääkö vuoden energia kulutukseen? Entä joka hetki?",
       "Energia on keskiteho kertaa aika: $E = P_\\text{keski}\\,t$. Tuulivoimaloiden keskiteho on $30\\,\\%$ nimellistehosta, ja vuodessa on $8760\\,\\text{h}$. Akun kesto huipputeholla on $t = \\dfrac{E_\\text{akku}}{P_\\text{huippu}}$.",
       "Laske ensin kahden voimalan yhteinen keskiteho ja sitten vuoden energia gigawattitunteina; vertaa kulutukseen $3{,}0\\,\\text{GWh}$. Laske sen jälkeen, kuinka monta tuntia täysi akku kattaa huipun $1{,}2\\,\\text{MW}$."
      ],
@@ -478,7 +478,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Väite ei pidä: vuoden energia riittää, mutta tyynien jaksojen ajaksi tarvitaan säätövoimaa tai yhteys verkkoon."
+       "detail": "Väite ei pidä paikkaansa: vuoden energia riittää, mutta tyynien jaksojen ajaksi tarvitaan säätövoimaa tai yhteys verkkoon."
       },
       {
        "key": "units_precision",
@@ -504,7 +504,7 @@
        "points": 2
       },
       {
-       "text": "Perustelee jokaisen vertailun vaihtoehtojen ominaisuuksilla, esimerkiksi kaapeli tuo mantereen verkon säätövoiman ja sen häviö on pieni.",
+       "text": "Perustelee jokaisen vertailun vaihtoehtojen ominaisuuksilla, esimerkiksi sillä, että kaapeli tuo mantereen verkon säätövoiman ja että sen häviö on pieni.",
        "tag": "transfer",
        "points": 2
       },
@@ -519,7 +519,7 @@
      "id": "c",
      "kind": "word",
      "points": 5,
-     "text": "Arvioi toinen väite. Kuinka suuri on dieselvoimalan vuotuinen hiilidioksidipäästö, ja miten sitä verrataan tuulivoiman päästöihin?",
+     "text": "Arvioi toinen väite. Kuinka suuri on dieselvoimalan vuotuinen hiilidioksidipäästö, ja millainen se on tuulivoiman päästöihin verrattuna?",
      "hints": [
       "Päästö riippuu tuotetusta energiasta ja päästökertoimesta. Aiheuttaako tuulivoimala päästöjä vain käytössä, vai myös ennen sitä?",
       "Päästön massa on päästökerroin kertaa energia: $m = e\\,E$, missä $e = 700\\,\\text{g/kWh}$ ja $E$ on saaren vuosikulutus.",
@@ -567,7 +567,7 @@
     "fy1-3",
     "fy1-4"
    ],
-   "text": "Opiskelijaryhmä halusi tarkistaa valmistajan väitteen, että vedenkeitin ”siirtää yli $90\\,\\%$ sähköenergiasta veteen”. Ote ryhmän raportista:\n\n> Täytimme keittimen kannun asteikon mukaan $1{,}0$ litraan hanavedellä, jonka lämpötila oli $15\\,{}^\\circ\\text{C}$. Käynnistimme keittimen ja ajanoton yhtä aikaa. Keitin sammui itsestään, kun vesi kiehui, $3\\,\\text{min}\\ 5\\,\\text{s}$ käynnistyksestä. Kun keitin oli sammunut, avasimme kannen ja mittasimme lämpömittarilla veden lämpötilaksi $96\\,{}^\\circ\\text{C}$. Keittimen arvokilven teho on $2200\\,\\text{W}$. Laskimme hyötysuhteeksi $83\\,\\%$, joten valmistajan väite ei pidä.\n\nVeden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, ja litra vettä painaa noin $1{,}0\\,\\text{kg}$.",
+   "text": "Opiskelijaryhmä halusi tarkistaa valmistajan väitteen, että vedenkeitin ”siirtää yli $90\\,\\%$ sähköenergiasta veteen”. Ote ryhmän raportista:\n\n> Täytimme keittimen kannun asteikon mukaan $1{,}0$ litraan hanavedellä, jonka lämpötila oli $15\\,{}^\\circ\\text{C}$. Käynnistimme keittimen ja ajanoton yhtä aikaa. Keitin sammui itsestään, kun vesi kiehui, $3\\,\\text{min}\\ 5\\,\\text{s}$ käynnistyksestä. Kun keitin oli sammunut, avasimme kannen ja mittasimme lämpömittarilla veden lämpötilaksi $96\\,{}^\\circ\\text{C}$. Keittimen arvokilven teho on $2200\\,\\text{W}$. Laskimme hyötysuhteeksi $83\\,\\%$, joten valmistajan väite ei pidä paikkaansa.\n\nVeden ominaislämpökapasiteetti on $4190\\,\\text{J/(kg}\\cdot\\text{K)}$, ja litra vettä painaa noin $1{,}0\\,\\text{kg}$.",
    "parts": [
     {
      "id": "a",
@@ -826,7 +826,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Väite on harhaanjohtava; oikein: voimala antaa verkkoon $216\\,\\text{MWh}$ ottamaansa $289\\,\\text{MWh}$:a myöhemmin."
+       "detail": "Väite on harhaanjohtava; oikein: voimala ottaa verkosta $289\\,\\text{MWh}$ ja antaa myöhemmin takaisin $216\\,\\text{MWh}$."
       }
      ]
     }
@@ -851,7 +851,7 @@
     "fy6-8",
     "fy1-3"
    ],
-   "text": "Norjan autoliitto NAF ja Motor-lehti ajoivat 28.1.2026 talvitestin, jossa $24$ sähköautoa lähti täydellä akulla Oslosta pohjoiseen tunturialueelle. Jokaista autoa ajettiin, kunnes se ei enää jaksanut kulkea. Avaa [testin tulossivu](https://www.naf.no/elbil/elprix-nytt/elprix-vinter-2026) ja etsi kaavio *Så langt kjørte bilene*. Sivu on norjankielinen, ja tarvitset näitä sanoja: *rekkevidde* = toimintamatka, *oppgitt* = ilmoitettu, *målt* = mitattu, *avvik* = poikkeama. Ilmoitettu toimintamatka on valmistajan WLTP-arvo, joka mitataan laboratoriossa huoneenlämmössä.\n\nAineiston mukaan (tarkistettu 16.11.2026):\n\n- Lämpötila laski reitin varrella: Oslossa oli noin $-7\\,{}^\\circ\\text{C}$ ja kylmimmässä kohdassa Folldalissa $-32\\,{}^\\circ\\text{C}$.\n- Autojen mitattu toimintamatka oli keskimäärin $38\\,\\%$ ilmoitettua lyhyempi. Vuoden 2025 talvitestissä lämpötila oli $-6\\,{}^\\circ\\text{C}$:n ja $+8\\,{}^\\circ\\text{C}$:n välillä, ja keskimääräinen poikkeama oli $18\\,\\%$.\n- Hyundai Inster pysähtyi kohdassa, jossa lämpötila oli $-16\\,{}^\\circ\\text{C}$. Lucid Air ajoi autoista pisimmälle.\n- Mitattu kulutus oli Tesla Model Y:llä $21{,}2\\,\\text{kWh}$ ja Lucid Airilla $21{,}6\\,\\text{kWh}$ sataa kilometriä kohti.\n\n| Auto | Ilmoitettu (WLTP) | Mitattu |\n|---|---|---|\n| Hyundai Inster | $360\\,\\text{km}$ | $256\\,\\text{km}$ |\n| Tesla Model Y | $629\\,\\text{km}$ | $359\\,\\text{km}$ |\n| Lucid Air | $960\\,\\text{km}$ | $520\\,\\text{km}$ |\n\nAkun sisäinen resistanssi on kylmänä suurempi kuin lämpimänä.",
+   "text": "Norjan autoliitto NAF ja Motor-lehti ajoivat 28.1.2026 talvitestin, jossa $24$ sähköautoa lähti täydellä akulla Oslosta pohjoiseen tunturialueelle. Jokaista autoa ajettiin, kunnes sen akku tyhjeni ja se pysähtyi. Avaa [testin tulossivu](https://www.naf.no/elbil/elprix-nytt/elprix-vinter-2026) ja etsi kaavio *Så langt kjørte bilene*. Sivu on norjankielinen, ja tarvitset näitä sanoja: *rekkevidde* = toimintamatka, *oppgitt* = ilmoitettu, *målt* = mitattu, *avvik* = poikkeama. Ilmoitettu toimintamatka on valmistajan WLTP-arvo, joka mitataan laboratoriossa huoneenlämmössä.\n\nAineiston mukaan (tarkistettu 16.11.2026):\n\n- Lämpötila laski reitin varrella: Oslossa oli noin $-7\\,{}^\\circ\\text{C}$ ja kylmimmässä kohdassa Folldalissa $-32\\,{}^\\circ\\text{C}$.\n- Autojen mitattu toimintamatka oli keskimäärin $38\\,\\%$ ilmoitettua lyhyempi. Vuoden 2025 talvitestissä lämpötila oli $-6\\,{}^\\circ\\text{C}$:n ja $+8\\,{}^\\circ\\text{C}$:n välillä, ja keskimääräinen poikkeama oli $18\\,\\%$.\n- Hyundai Inster pysähtyi kohdassa, jossa lämpötila oli $-16\\,{}^\\circ\\text{C}$. Lucid Air ajoi autoista pisimmälle.\n- Mitattu kulutus oli Tesla Model Y:llä $21{,}2\\,\\text{kWh}$ ja Lucid Airilla $21{,}6\\,\\text{kWh}$ sataa kilometriä kohti.\n\n| Auto | Ilmoitettu (WLTP) | Mitattu |\n|---|---|---|\n| Hyundai Inster | $360\\,\\text{km}$ | $256\\,\\text{km}$ |\n| Tesla Model Y | $629\\,\\text{km}$ | $359\\,\\text{km}$ |\n| Lucid Air | $960\\,\\text{km}$ | $520\\,\\text{km}$ |\n\nAkun sisäinen resistanssi on kylmänä suurempi kuin lämpimänä.",
    "parts": [
     {
      "id": "a",
@@ -934,9 +934,9 @@
      "points": 4,
      "text": "Selitä lämpöopin, sähköopin ja mekaniikan avulla, miksi sähköauton energiankulutus kilometriä kohti kasvaa pakkasella.",
      "hints": [
-      "Ajattele kolmea paikkaa, joissa kylmä lisää energian kulutusta: auton ja ympäristön lämpötilaero, akku ja liike. Mikä ilmiö kussakin on?",
+      "Ajattele kolmea paikkaa, joissa kylmä lisää energiankulutusta: auton ja ympäristön lämpötilaero, akku ja liike. Mikä ilmiö kussakin on?",
       "Lämpöoppi: lämpövirta kasvaa lämpötilaeron kasvaessa. Sähköoppi: teho on $P = UI$ tai häviöteho $P = R_\\text{s}I^2$. Mekaniikka: vastusvoimien työ on $W = Fs$. Valitse kustakin osa-alueesta sopiva peruste.",
-      "Kokoa selitys energian säilymisellä: kaikki energia tulee samasta akusta. Kirjoita ketju, jossa jokaisessa osassa kasvaa jokin energiamuoto, ja päätä, miksi ajamiseen jää vähemmän."
+      "Kokoa selitys energian säilymisellä: kaikki energia tulee samasta akusta. Kirjoita, mihin kaikkeen energiaa kuluu pakkasella enemmän, ja päättele, miksi ajamiseen jää sitä vähemmän."
      ],
      "criteria": [
       {
@@ -1033,7 +1033,7 @@
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka paljon sisäenergiaa radan ja skeittilaudan pyörien osaan on syntynyt kitkan vuoksi matkalla A:sta B:hen ja matkalla A:sta C:hen?",
+     "text": "Kuinka paljon radan ja skeittilaudan pyörien sisäenergia on kasvanut kitkan vuoksi matkalla A:sta B:hen ja matkalla A:sta C:hen?",
      "hints": [
       "Mitä energiamuotoja pylväät esittävät? Mitä niiden summalle pitäisi käydä, jos kitkaa ei olisi?",
       "Mekaaninen energia on potentiaali- ja liike-energian summa: $E_\\text{mek} = E_\\text{p} + E_\\text{k}$. Kokonaisenergia säilyy, joten kitkan synnyttämä sisäenergia on $\\Delta E_\\text{sis} = E_\\text{mek,A} - E_\\text{mek}$.",
@@ -1198,7 +1198,7 @@
     "fy4-7"
    ],
    "figure": "fy2-3/graph-ab",
-   "text": "Kuvaajassa on kahden sähkölaitteen, A ja B, energiamittarilla mitattu sähköenergia $E$ ajan funktiona. Laite A on sähköpatteri, jonka sähköenergia muuttuu kokonaan huoneen sisäenergiaksi. Laite B on tavarahissin moottori, joka nostaa $150\\,\\text{kg}$:n kuorman $20\\,\\text{m}$ korkeuteen kuvaajan $80\\,\\text{s}$ aikana. Sähkön hinta on $0{,}16\\,\\text{€/kWh}$.",
+   "text": "Kuvaajassa on kahden sähkölaitteen, A ja B, energiamittarilla mitattu sähköenergia $E$ ajan funktiona. Laite A on sähköpatteri, jonka sähköenergia muuttuu kokonaan huoneen sisäenergiaksi. Laite B on tavarahissin moottori, joka nostaa $150\\,\\text{kg}$:n kuorman $20\\,\\text{m}$:n korkeuteen kuvaajan $80\\,\\text{s}$:n aikana. Sähkön hinta on $0{,}16\\,\\text{€/kWh}$.",
    "parts": [
     {
      "id": "a",
@@ -1251,7 +1251,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kumpaakin laitetta käytetään $3{,}0\\,\\text{h}$ vuorokaudessa $30$ vuorokauden ajan. Paljonko laitteiden sähkö maksaa tänä aikana?",
+     "text": "Kumpaakin laitetta käytetään $3{,}0\\,\\text{h}$ vuorokaudessa $30$ vuorokauden ajan. Paljonko kummankin laitteen sähkö maksaa tänä aikana?",
      "hints": [
       "Mikä on laitteen energia, kun kokonaiskäyttöaika tunnetaan? Miten energia muutetaan euroiksi, kun hinta on kilowattituntia kohti?",
       "$E = Pt$ ja hinta $C = E\\,p$, missä $p = 0{,}16\\,\\text{€/kWh}$. Energia pitää antaa kilowattitunteina.",

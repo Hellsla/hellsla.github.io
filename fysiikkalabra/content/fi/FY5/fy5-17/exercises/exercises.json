@@ -56,7 +56,7 @@
     {
       "id": "fy5-17-L1-06",
       "level": 1,
-      "text": "Maanjäristyksen jälkeen asemat järistystä vastapäätä maapallon toisella puolella havaitsevat P-aallon mutta eivät S-aaltoa. Mitä tästä päätellään Maan sisäosista?",
+      "text": "Maanjäristyksen jälkeen maapallon toisella puolella olevat asemat havaitsevat P-aallon mutta eivät S-aaltoa. Mitä tästä päätellään Maan sisäosista?",
       "kind": [
         "concept"
       ],
@@ -121,7 +121,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Suuri taajuus vaimenee kudoksessa nopeasti, joten syvältä tulevat kaiut olisivat liian heikkoja.",
+      "answer": "Suuritaajuinen ultraääni vaimenee kudoksessa nopeasti, joten syvältä tulevat kaiut olisivat liian heikkoja.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -138,7 +138,7 @@
           "feedback": "Heijastuvan osuuden määrää rajapinnan kahden aineen ero, ei pulssin taajuus. Geelillä pulssi pääsee ihon läpi myös suurella taajuudella."
         },
         {
-          "text": "Suuri taajuus vaimenee kudoksessa nopeasti, joten syvältä tulevat kaiut olisivat liian heikkoja.",
+          "text": "Suuritaajuinen ultraääni vaimenee kudoksessa nopeasti, joten syvältä tulevat kaiut olisivat liian heikkoja.",
           "feedback": "Oikein: kudos vaimentaa suuritaajuista ultraääntä nopeasti, joten pulssi ei yletä syvälle ja kaiut heikkenevät. Syvälle kuvataan pienemmällä taajuudella, vaikka kuva on silloin karkeampi.",
           "correct": true
         }
@@ -153,7 +153,7 @@
       "unit": "m",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*."
+        "Arvo löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa* (kohta *Aaltoliike*)."
       ],
       "mistakes": [
         {"value": 28.04, "feedback": "Tarkista, minkä matkan ääni kulkee mitatussa ajassa: vain menomatkan vai myös paluun?"}
@@ -185,7 +185,7 @@
     {
       "id": "fy5-17-L2-03",
       "level": 2,
-      "text": "Ultraäänilaite lähettää uuden pulssin vasta, kun edellisen pulssin kaiku syvimmästä kuvattavasta kohdasta on palannut. Vatsaa kuvataan $20\\,\\text{cm}$:n syvyyteen asti, ja ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Mikä on suurin pulssien lähetystaajuus? Anna vastaus kilohertseinä.",
+      "text": "Ultraäänilaite lähettää uuden pulssin vasta, kun edellisen pulssin kaiku syvimmästä kuvattavasta kohdasta on palannut. Vatsaa kuvataan $20\\,\\text{cm}$:n syvyyteen asti, ja ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Millä taajuudella laite voi enintään lähettää pulsseja? Anna vastaus kilohertseinä.",
       "answer": 3.85,
       "unit": "kHz",
       "tolerance": 0.02,
@@ -211,7 +211,7 @@
       "kind": [
         "data"
       ],
-      "text": "Ultraäänilaite piirtää A-kuvauksen, jossa kolme kaikupiikkiä vastaa kolmea kudosrajaa. Taulukossa on piikkien hetket pulssin lähettämisestä lukien (esimerkkiaineisto). Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$.\n\na) Laske kunkin rajapinnan syvyys.\n\nb) Kuinka paksu on kudoskerros, jota rajaavat piikkejä 2 ja 3 vastaavat rajapinnat? Anna vastaus senttimetreinä.\n\nVastauslaatikkoon kirjoitetaan b-kohdan kerroksen paksuus.",
+      "text": "Ultraäänilaite piirtää A-kuvauksen, jossa kolme kaikupiikkiä vastaa kolmea kudosrajaa. Taulukossa on piikkien hetket pulssin lähettämisestä lukien (esimerkkiaineisto). Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$.\n\na) Laske kunkin rajapinnan syvyys.\n\nb) Kuinka paksu on piikkejä 2 ja 3 vastaavien rajapintojen välissä oleva kudoskerros? Anna vastaus senttimetreinä.\n\nVastauslaatikkoon kirjoitetaan b-kohdan kerroksen paksuus.",
       "answer": 3.87,
       "unit": "cm",
       "tolerance": 0.02,
@@ -244,7 +244,7 @@
         "data",
         "experiment"
       ],
-      "text": "Opiskelijat mittaavat äänen nopeutta vedessä ultraäänellä. Vesiastian seinään kiinnitetty anturi lähettää pulssin kohti metallilevyä, joka on vedessä etäisyydellä $L$ anturista, ja mittaa kaiun paluuajan $t$. Levyn paikkaa muutetaan neljä kertaa (esimerkkiaineisto).\n\nLaske äänen nopeus jokaisesta mittauksesta ja anna nopeuksien keskiarvo $v_\\text{ka}$. Anna vastaus metreinä sekunnissa.",
+      "text": "Opiskelijat mittaavat äänen nopeutta vedessä ultraäänellä. Vesiastian seinään kiinnitetty anturi lähettää pulssin kohti metallilevyä, joka on vedessä etäisyydellä $L$ anturista, ja mittaa kaiun paluuajan $t$. Mittaus tehdään neljällä eri etäisyydellä (esimerkkiaineisto).\n\nLaske äänen nopeus jokaisesta mittauksesta ja anna nopeuksien keskiarvo $v_\\text{ka}$. Anna vastaus metreinä sekunnissa.",
       "answer": 1480,
       "unit": "m/s",
       "tolerance": 0.02,
@@ -371,7 +371,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Aineisto: <a href=\"https://www.helsinki.fi/fi/seismologian-instituutti/maanjaristykset/maanjaristykset-suomessa-ja-lahialueilla\" target=\"_blank\" rel=\"noopener\">Helsingin yliopisto – Seismologian instituutti: Maanjäristykset Suomessa ja lähialueilla</a>\n\nMiten maanjäristyksen sijainti voidaan määrittää? Seismologian instituutti seuraa Suomen maanjäristyksiä seismografiasemien verkolla. Tutustu aineiston avulla Suomessa ja sen lähialueilla havaittuihin maanjäristyksiin. Sivulla kerrotaan muutamasta järistyksestä. Sivun lopussa on linkki alasivulle <a href=\"https://www.helsinki.fi/fi/seismologian-instituutti/maanjaristykset/maanjaristykset-suomessa-ja-lahialueilla/maanjaristykset-suomessa-2000-luvulla\" target=\"_blank\" rel=\"noopener\">Maanjäristykset Suomessa 2000-luvulla</a>, jonka vuositaulukoissa on jokaisen järistyksen aika (UTC), leveys- ja pituusaste, syvyys, magnitudi ja paikka. Taulukoissa on vain luonnollisia maanjäristyksiä (ihmistoiminnan aiheuttamat eli indusoidut järistykset on jätetty pois, eikä räjäytyksiä ole mukana), joten mikä tahansa rivi kelpaa valinnaksi. Magnitudi on seismogrammeista laskettu luku, joka kertoo maanjäristyksen voimakkuudesta; sivun asteikolla Suomen maanjäristykset ovat välillä $0$–$4$.\n\na) Valitse yksi rekisteröity maanjäristys ja kuvaile sen sijaintia sekä voimakkuutta aineiston avulla. Kirjoita näkyviin järistyksen päivämäärä ja päivä, jona luit aineiston. Vertaa järistyksen magnitudia siihen magnitudien väliin, jonka sivu kertoo Suomen maanjäristyksille.\n\nb) Selitä, miten P- ja S-aallot eroavat toisistaan.\n\nc) Oletetaan P-aallon nopeudeksi $6{,}0\\,\\text{km/s}$ ja S-aallon nopeudeksi $3{,}5\\,\\text{km/s}$. Laske aaltojen saapumisaikojen ero, kun kumpikin kulkee $100$ kilometrin matkan. Kerro myös, kuinka monta kilometriä yksi sekunti saapumisaikojen eroa tällöin vastaa.\n\nd) Selitä, miten seismisten aaltojen saapumisaikojen avulla voidaan arvioida maanjäristyksen sijaintia ja miksi paikantamiseen tarvitaan useita mittausasemia.\n\nVastauslaatikkoon kirjoitetaan c-kohdan saapumisaikojen ero sekunteina.",
+      "text": "Aineisto: <a href=\"https://www.helsinki.fi/fi/seismologian-instituutti/maanjaristykset/maanjaristykset-suomessa-ja-lahialueilla\" target=\"_blank\" rel=\"noopener\">Helsingin yliopisto – Seismologian instituutti: Maanjäristykset Suomessa ja lähialueilla</a>\n\nMiten maanjäristyksen sijainti voidaan määrittää? Seismologian instituutti seuraa Suomen maanjäristyksiä seismografiasemien verkolla. Tutustu aineiston avulla Suomessa ja sen lähialueilla havaittuihin maanjäristyksiin. Sivulla kerrotaan muutamasta järistyksestä. Sivun lopussa on linkki alasivulle <a href=\"https://www.helsinki.fi/fi/seismologian-instituutti/maanjaristykset/maanjaristykset-suomessa-ja-lahialueilla/maanjaristykset-suomessa-2000-luvulla\" target=\"_blank\" rel=\"noopener\">Maanjäristykset Suomessa 2000-luvulla</a>, jonka vuositaulukoissa on jokaisen järistyksen aika (UTC), leveys- ja pituusaste, syvyys, magnitudi ja paikka. Taulukoissa on vain luonnollisia maanjäristyksiä (ihmistoiminnan aiheuttamat eli indusoidut järistykset on jätetty pois, eikä räjäytyksiä ole mukana), joten mikä tahansa rivi kelpaa valinnaksi. Magnitudi on seismogrammeista laskettu luku, joka kertoo maanjäristyksen voimakkuudesta; sivun asteikolla Suomen maanjäristykset ovat välillä $0$–$4$.\n\na) Valitse yksi rekisteröity maanjäristys ja kuvaile sen sijaintia sekä voimakkuutta aineiston avulla. Kirjoita näkyviin järistyksen päivämäärä ja päivä, jona luit aineiston. Vertaa järistyksen magnitudia siihen vaihteluväliin, jonka sivu ilmoittaa Suomen maanjäristyksille.\n\nb) Selitä, miten P- ja S-aallot eroavat toisistaan.\n\nc) Oletetaan P-aallon nopeudeksi $6{,}0\\,\\text{km/s}$ ja S-aallon nopeudeksi $3{,}5\\,\\text{km/s}$. Laske aaltojen saapumisaikojen ero, kun kumpikin kulkee $100$ kilometrin matkan. Kerro myös, kuinka monen kilometrin matkaa yhden sekunnin ero saapumisajoissa tällöin vastaa.\n\nd) Selitä, miten seismisten aaltojen saapumisaikojen avulla voidaan arvioida maanjäristyksen sijaintia ja miksi paikantamiseen tarvitaan useita mittausasemia.\n\nVastauslaatikkoon kirjoitetaan c-kohdan saapumisaikojen ero sekunteina.",
       "answer": 11.905,
       "unit": "s",
       "tolerance": 0.03
@@ -416,7 +416,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kolme seismografiasemaa rekisteröi saman maanjäristyksen. Asemien paikat on annettu koordinaatteina, joissa $x$-akseli osoittaa itään ja $y$-akseli pohjoiseen (yksikkö $\\text{km}$). Jokaisella asemalla on mitattu S- ja P-aallon saapumisaikojen erotus $\\Delta t$ (esimerkkiaineisto).\n\nOletetaan, että aallot etenevät suoraan tasaisilla nopeuksilla $v_\\text{P} = 6{,}0\\,\\text{km/s}$ ja $v_\\text{S} = 3{,}5\\,\\text{km/s}$ ja että järistys on samassa tasossa asemien kanssa.\n\na) Laske järistyksen etäisyys jokaiselta asemalta.\n\nb) Ratkaise järistyksen paikan koordinaatit asemien A ja B etäisyyksistä. Asema C ratkaisee, kumpi kahdesta mahdollisesta paikasta on oikea.\n\nc) Perustele, miksi kaksi asemaa ei riitä paikantamiseen.\n\nVastauslaatikkoon kirjoitetaan b-kohdan järistyksen $y$-koordinaatti kilometreinä.",
+      "text": "Kolme seismografiasemaa rekisteröi saman maanjäristyksen. Asemien paikat on annettu koordinaatteina, joissa $x$-akseli osoittaa itään ja $y$-akseli pohjoiseen (yksikkö $\\text{km}$). Jokaisella asemalla on mitattu S- ja P-aallon saapumisaikojen erotus $\\Delta t$ (esimerkkiaineisto).\n\nOletetaan, että aallot etenevät suoraan tasaisilla nopeuksilla $v_\\text{P} = 6{,}0\\,\\text{km/s}$ ja $v_\\text{S} = 3{,}5\\,\\text{km/s}$ ja että järistys on samassa tasossa asemien kanssa.\n\na) Laske järistyksen etäisyys jokaiselta asemalta.\n\nb) Ratkaise järistyksen paikan koordinaatit asemien A ja B etäisyyksistä. Päättele aseman C etäisyyden avulla, kumpi kahdesta mahdollisesta paikasta on oikea.\n\nc) Perustele, miksi kaksi asemaa ei riitä paikantamiseen.\n\nVastauslaatikkoon kirjoitetaan b-kohdan järistyksen $y$-koordinaatti kilometreinä.",
       "answer": 42,
       "unit": "km",
       "tolerance": 0.03,
@@ -454,7 +454,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Merenpohjan järistys synnyttää tsunamin, joka etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio, aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli kaikilla osuuksilla paljon suurempi kuin veden syvyys, ja että aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja ja selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
+      "text": "Merenpohjan järistys synnyttää tsunamin, joka etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio ja että aallon nopeus on $v = \\sqrt{g h}$. Aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$ eli kaikilla osuuksilla paljon suurempi kuin veden syvyys.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja ja selitä, miksi lyhimmän osuuden kulkuaika on silti yli puolet osuuden 1 kulkuajasta. Perustele myös, miksi kaava pätee viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
       "answer": 57,
       "unit": "min",
       "tolerance": 0.03,

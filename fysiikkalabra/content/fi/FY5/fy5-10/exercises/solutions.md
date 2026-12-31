@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: $1\,\text{Hz} = 1\,\text{s}^{-1}$, joten $\text{Hz} \cdot \text{m} = \text{m/s}$.
 **Sijoitus:** $v = 4{,}0\,\text{s}^{-1} \cdot 0{,}75\,\text{m} = 3{,}0\,\text{m/s}$
 **Vastaus:** $3{,}0\,\text{m/s}$, kaksi merkitsevää numeroa kuten taajuudessa $4{,}0\,\text{Hz}$ ja aallonpituudessa $0{,}75\,\text{m}$.
-**Järkevyys:** Jaksonaika on $T = \dfrac{1}{4{,}0\,\text{Hz}} = 0{,}25\,\text{s}$, ja $0{,}75\,\text{m} : 0{,}25\,\text{s} = 3{,}0\,\text{m/s}$ antaa saman. Muutama metri sekunnissa on tavallinen nopeus venytetyssä jousessa: aalto näkyy etenevän silmin seurattavalla vauhdilla.
+**Järkevyys:** Jaksonaika on $T = \dfrac{1}{4{,}0\,\text{Hz}} = 0{,}25\,\text{s}$, ja $0{,}75\,\text{m} : 0{,}25\,\text{s} = 3{,}0\,\text{m/s}$ antaa saman. Muutama metri sekunnissa on tavallinen nopeus venytetyssä jousessa: aallon etenemistä ehtii seurata silmin.
 
 ## fy5-10-L1-02
 **Annettu:** taajuus $f = 440\,\text{Hz}$, äänen nopeus ilmassa $v = 343\,\text{m/s}$
@@ -77,7 +77,7 @@
 **Muunnokset:** Ei tarvita: nopeudet ovat samassa yksikössä, joten niiden suhde on yksikötön, ja aallonpituus on metreinä.
 **Sijoitus:** $f = \dfrac{343\,\text{m/s}}{0{,}750\,\text{m}} = 457{,}3\,\text{Hz}$ ja $\lambda_\text{v} = \dfrac{1480\,\text{m/s}}{457{,}3\,\text{s}^{-1}} = 3{,}236\,\text{m}$
 **Vastaus:** $3{,}24\,\text{m}$, kolme merkitsevää numeroa kuten lähtötiedoissa $343\,\text{m/s}$, $0{,}750\,\text{m}$ ja $1480\,\text{m/s}$.
-**Järkevyys:** Ääni etenee vedessä noin $\tfrac{1480}{343} \approx 4{,}3$ kertaa nopeammin kuin ilmassa, joten samalla taajuudella aallonpituus on noin $4{,}3$-kertainen: $4{,}3 \cdot 0{,}750\,\text{m} \approx 3{,}2\,\text{m}$.
+**Järkevyys:** Äänen nopeus on vedessä noin $\tfrac{1480}{343} \approx 4{,}3$-kertainen ilmaan verrattuna, joten samalla taajuudella aallonpituus on noin $4{,}3$-kertainen: $4{,}3 \cdot 0{,}750\,\text{m} \approx 3{,}2\,\text{m}$.
 
 ## fy5-10-L2-04
 **Annettu:** taajuus $f = 0{,}50\,\text{Hz}$, aallonpituus $\lambda = 12\,\text{km}$
@@ -108,12 +108,12 @@
 **Sijoitus:** $d = \dfrac{0{,}50\,\text{s}}{\dfrac{1}{340\,\text{m/s}} - \dfrac{1}{5100\,\text{m/s}}} = \dfrac{0{,}50\,\text{s}}{0{,}002\,745\,\text{s/m}} = 182{,}1\,\text{m}$
 **Vastaus:** $1{,}8 \cdot 10^{2}\,\text{m}$ eli noin $180\,\text{m}$, kaksi merkitsevää numeroa, koska aikaero $0{,}50\,\text{s}$ tunnetaan kahden numeron tarkkuudella.
 **Perustelu:** Sama isku synnyttää äänen sekä kiskoon että ilmaan, ja ääni etenee teräksessä paljon nopeammin kuin ilmassa. Kumpikin ääni kulkee saman matkan, mutta teräksessä kulkenut ehtii perille ensin, joten kuulija kuulee kaksi pamausta.
-**Järkevyys:** Ilmassa matka kestää $\tfrac{182\,\text{m}}{340\,\text{m/s}} = 0{,}536\,\text{s}$ ja teräksessä $\tfrac{182\,\text{m}}{5100\,\text{m/s}} = 0{,}036\,\text{s}$; erotus on $0{,}50\,\text{s}$. Teräksen ääni on niin nopea, että pituus on vain hieman enemmän kuin ilman ääni kulkisi puolessa sekunnissa ($170\,\text{m}$).
+**Järkevyys:** Ilmassa matka kestää $\tfrac{182\,\text{m}}{340\,\text{m/s}} = 0{,}536\,\text{s}$ ja teräksessä $\tfrac{182\,\text{m}}{5100\,\text{m/s}} = 0{,}036\,\text{s}$; erotus on $0{,}50\,\text{s}$. Ääni etenee teräksessä niin nopeasti, että kisko on vain hieman pidempi kuin matka, jonka ääni kulkee ilmassa puolessa sekunnissa ($170\,\text{m}$).
 
 ## fy5-10-L3-03
 **Annettu:** viive vierustoveriin $\Delta t = 0{,}050\,\text{s}$, istuinten väli $\Delta x = 0{,}55\,\text{m}$, rivin pituus $s = 440\,\text{m}$
 **Kysytty:** aika $t$, jossa aalto kiertää katsomon kerran
-**Periaate:** Katsomon aalto on mallina aaltoliikkeestä: jokainen katsoja toistaa vierustoverinsa liikkeen pienellä viiveellä, joten nouseminen eli häiriö etenee rivissä, vaikka katsojat pysyvät paikoillaan ja vain nousevat ja istuvat. Häiriö etenee yhden istuinvälin ajassa $\Delta t$, joten sen nopeus on vakio ja kierrokseen kuluva aika on matka jaettuna nopeudella.
+**Periaate:** Katsomon aalto on mallina aaltoliikkeestä: jokainen katsoja toistaa vierustoverinsa liikkeen pienellä viiveellä, joten nouseminen eli häiriö etenee rivissä, vaikka katsojat pysyvät paikoillaan ja vain nousevat ja istuutuvat. Häiriö etenee yhden istuinvälin ajassa $\Delta t$, joten sen nopeus on vakio ja kierrokseen kuluva aika on matka jaettuna nopeudella.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta x}{\Delta t} \\ s &= vt \\ t &= \dfrac{s}{v} \\ t &= \dfrac{s\,\Delta t}{\Delta x} \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituudet ovat metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{0{,}55\,\text{m}}{0{,}050\,\text{s}} = 11\,\text{m/s}$ ja $t = \dfrac{440\,\text{m}}{11\,\text{m/s}} = 40\,\text{s}$
@@ -130,9 +130,9 @@ Väite, että kohdat kulkevat mukana vastaanottajalle, on väärä, koska kohdat
 ## fy5-10-L1-07
 **Kysytty:** mitä aallolle tapahtuu, kun narun heilutustaajuus kaksinkertaistetaan ja naru sekä sen jännitys pysyvät samoina.
 **Periaate:** Aallon nopeus määräytyy narun ominaisuuksista, sen jännityksestä ja massasta pituusyksikköä kohti, ei lähteen taajuudesta. Taajuus määräytyy lähteestä. Aaltoliikkeen perusyhtälöstä $v = f\lambda$ seuraa $\lambda = v/f$.
-**Mallivastaus:** Naru ja jännitys eivät muutu, joten aallon nopeus pysyy samana. Kun taajuus kaksinkertaistuu, aallonpituus $\lambda = v/f$ puolittuu. Käsi lähettää nyt kaksi kertaa niin monta harjaa samassa ajassa, mutta harjat etenevät silti yhtä pitkän matkan, joten ne mahtuvat lähemmäs toisiaan.
+**Mallivastaus:** Naru ja jännitys eivät muutu, joten aallon nopeus pysyy samana. Kun taajuus kaksinkertaistuu, aallonpituus $\lambda = v/f$ puolittuu. Käsi lähettää nyt kaksi kertaa niin monta harjaa samassa ajassa, mutta harjat etenevät silti yhtä pitkän matkan, joten ne ovat lähempänä toisiaan.
 
-Väite nopeuden kaksinkertaistumisesta on yleinen virhekäsitys, koska tiheämpi heilutus ei vie aaltoa nopeammin eteenpäin. Väite aallonpituuden pysymisestä samana unohtaa, että aallonpituus riippuu nopeuden lisäksi taajuudesta, ja väite aallonpituuden kasvusta on perusyhtälön vastainen.
+Väite nopeuden kaksinkertaistumisesta on yleinen virhekäsitys, koska tiheämpi heilutus ei vie aaltoa nopeammin eteenpäin. Aallonpituus ei myöskään pysy samana, koska se riippuu nopeuden lisäksi taajuudesta. Aallonpituuden kasvu olisi perusyhtälön vastaista.
 
 ## fy5-10-L1-08
 **Annettu:** salaman ja jyrinän aikaero $t = 4{,}0\,\text{s}$, äänen nopeus ilmassa $v = 343\,\text{m/s}$
@@ -270,12 +270,12 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 ## fy5-10-L1-10
 **Annettu:** taajuus $f = 1{,}00\,\text{kHz}$, tanko on $20\,{}^\circ\text{C}$:n lämpötilassa, taulukosta (MAFY, *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*, rauta) äänen nopeus $v = 5120\,\text{m/s}$
 **Kysytty:** aallonpituus $\lambda$ metreinä
-**Periaate:** Aaltoliikkeen perusyhtälö $v = f\lambda$ pätee kaikille jaksollisille aalloille. Nopeus määräytyy väliaineesta, tässä raudasta, ja se luetaan taulukosta. Taajuus määräytyy lähteestä, joten siitä tulee aallonpituus.
+**Periaate:** Aaltoliikkeen perusyhtälö $v = f\lambda$ pätee kaikille jaksollisille aalloille. Nopeus määräytyy väliaineesta, tässä raudasta, ja se luetaan taulukosta. Taajuus määräytyy lähteestä. Aallonpituus saadaan jakamalla nopeus taajuudella.
 **Kaava:** $$\begin{aligned} v &= f\lambda \\ \lambda &= \dfrac{v}{f} \end{aligned}$$
 **Muunnokset:** $1{,}00\,\text{kHz} = 1{,}00 \cdot 1000\,\text{Hz} = 1000\,\text{Hz}$, ja $1\,\text{Hz} = 1\,\text{s}^{-1}$.
 **Sijoitus:** $\lambda = \dfrac{5120\,\text{m/s}}{1000\,\text{Hz}} = \dfrac{5120\,\text{m/s}}{1000\,\text{s}^{-1}} = 5{,}12\,\text{m}$
 **Vastaus:** $5{,}12\,\text{m}$, kolme merkitsevää numeroa kuten taulukkoarvossa $5120\,\text{m/s}$ ja taajuudessa $1{,}00\,\text{kHz}$.
-**Järkevyys:** Ilmassa saman taajuuden aallonpituus olisi $\tfrac{343\,\text{m/s}}{1000\,\text{Hz}} = 0{,}34\,\text{m}$. Raudassa ääni etenee noin $15$ kertaa nopeammin, joten aallonpituuskin on noin $15$ kertaa pidempi: $\tfrac{5{,}12\,\text{m}}{0{,}34\,\text{m}} \approx 15$. Taajuus pysyy samana, kun aalto siirtyy väliaineesta toiseen.
+**Järkevyys:** Ilmassa saman taajuuden aallonpituus olisi $\tfrac{343\,\text{m/s}}{1000\,\text{Hz}} = 0{,}34\,\text{m}$. Raudassa äänen nopeus on noin $15$-kertainen, joten myös aallonpituus on noin $15$-kertainen: $\tfrac{5{,}12\,\text{m}}{0{,}34\,\text{m}} \approx 15$. Taajuus pysyy samana, kun aalto siirtyy väliaineesta toiseen.
 
 ## fy5-10-L2-08
 **Annettu:** narun valokuva eli $(x, y)$-kuvaaja (kuva), aallon nopeus $v = 3{,}0\,\text{m/s}$

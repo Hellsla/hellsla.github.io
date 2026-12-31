@@ -42,7 +42,7 @@
      "f": false
     },
     {
-     "p": "**C:** pysäyttäminen kestää $2$ kertaa kauemmin, ja auto liikkuu sen ajan $2$ kertaa nopeammin."
+     "p": "**C:** pysähtyminen kestää $2$ kertaa niin kauan, ja auton nopeus on sen ajan $2$ kertaa niin suuri."
     }
    ],
    "right": [
@@ -113,7 +113,7 @@
      "p": "$\\qv{v_0}$: alkunopeus ($\\text{m/s}$), $\\qa{a}$: hidastuvuus"
     },
     {
-     "p": "Oletukset: vaakasuora tie, vakio hidastuvuus, ilmanvastus jätetään huomiotta."
+     "p": "Oletukset: tie on vaakasuora, hidastuvuus on vakio ja ilmanvastus jätetään huomiotta."
     }
    ],
    "right": [
@@ -230,7 +230,7 @@
      "math": "s_\\text{r} = \\qv{v_0}\\,t_\\text{r} = {n:ex-v:4}\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx {n:ex-sr:2}\\,\\text{m}"
     },
     {
-     "h": "b) Vakio hidastuvuus, ilmanvastus jätetään huomiotta"
+     "h": "b) Hidastuvuus on vakio, ja ilmanvastus jätetään huomiotta"
     },
     {
      "math": "s_\\text{p} = s_\\text{r} + s_\\text{j} = \\qv{v_0}\\,t_\\text{r} + \\frac{\\qv{v_0}^2}{2\\qa{a}}",
@@ -275,7 +275,7 @@
      "f": false
     }
    ],
-   "notes": "Oppilaat vastaavat ensin parille. Kysy lopuksi: mikä lyhentäisi reaktiomatkaa?"
+   "notes": "Opiskelijat vastaavat ensin parille. Kysy lopuksi: mikä lyhentäisi reaktiomatkaa?"
   },
   {
    "type": "pohdi",

@@ -92,7 +92,7 @@
       "id": "fy6-16-L1-08",
       "level": 1,
       "core": true,
-      "text": "The combined resistance of the conductors of a charging cable is $0.25\\,\\Omega$ and the charging current is $16\\,\\text{A}$. How much power is converted into internal energy in the cable, that is, heats the cable? Answer in watts.",
+      "text": "The combined resistance of the conductors of a charging cable is $0.25\\,\\Omega$ and the charging current is $16\\,\\text{A}$. At what power is electrical energy converted into internal energy of the cable? Answer in watts.",
       "answer": 64.0,
       "unit": "W",
       "tolerance": 0.02,

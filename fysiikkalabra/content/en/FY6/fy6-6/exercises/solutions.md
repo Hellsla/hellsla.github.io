@@ -10,8 +10,8 @@
 
 ## fy6-6-L1-02
 **Given:** resistance $R = 47\,\Omega$, current $I = 0.20\,\text{A}$
-**Find:** the power $P$ transformed into internal energy in the resistor, in watts
-**Principle:** Joule's law: the power transformed into internal energy in a resistor is the resistance times the square of the current. The current is known, so this form fits directly.
+**Find:** the power $P$, in watts, at which electrical energy is transformed into internal energy in the resistor
+**Principle:** Joule's law: the power at which electrical energy is transformed into internal energy in a resistor is the resistance times the square of the current. The current is known, so this form fits directly.
 **Formula:** $P = RI^2$
 **Conversions:** Not needed: $\Omega \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$.
 **Substitution:** $P = 47\,\Omega \cdot (0.20\,\text{A})^2 = 47\,\Omega \cdot 0.040\,\text{A}^2 = 1.88\,\text{W}$
@@ -211,7 +211,7 @@ In parallel the full mains voltage $U'$ is across each resistor, so the power of
 
 ## fy6-6-L3-05
 **Given:** rated values of the heater $P_\text{n} = 2.0\,\text{kW}$ and $U_\text{n} = 230\,\text{V}$; voltage of the socket $U = 230\,\text{V}$; resistance of the extension cord: thin $R_\text{thin} = 2.4\,\Omega$, thick $R_\text{thick} = 0.71\,\Omega$; heater and cord in series
-**Find:** the power $P_\text{thin}$ transformed into internal energy in the thin cord and the power $P_\text{thick}$ transformed in the thick cord, in watts
+**Find:** the powers, in watts, at which electrical energy is transformed into internal energy: $P_\text{thin}$ in the thin cord and $P_\text{thick}$ in the thick cord
 **Principle:** The resistance of the heater is obtained from the rated values using $P = U^2 : R$. The resistance of the extension cord is in series with the heater, so the total resistance is the sum of the resistances of the heater and the cord, and the current is the same in both.
 
 According to Joule's law the power of the cord is $P = RI^2$.

@@ -10,7 +10,7 @@
 - **At home: Tasks.** Ten exam tasks. Everyone does at least one experiment plan (Grip of indoor sports shoes or Heating rapeseed oil), Report on a drop experiment and the graph task Length and period of a pendulum, and assesses them with the marking scheme. Density of a beach stone and Braking distance of a bicycle are extra practice. Measuring sliding friction and The magnetic field of a coil and sources of error add further graph tasks. The long 15-point tasks Internal resistance of an old battery (a circuit diagram and the direction of an error) and Refractive index of an acrylic block (a ray diagram and choosing the measuring range) combine modules, and one of them is enough. The pendulum task is best drawn on graph paper or with a spreadsheet, as in the exam.
 
 ## Using the starting-point test
-- More than two wrong answers in questions 1, 2 and 4 (kinds of error, resolution): send the student to the theory of the chapter *Measuring and the reliability of a measurement* before the Tasks.
+- At least two wrong answers in questions 1, 2 and 4 (kinds of error, resolution): send the student to the theory of the chapter *Measuring and the reliability of a measurement* before the Tasks.
 - A wrong answer in question 5 (slope): the chapter *Graphing and fitting a straight line* and the Apply task “Spring constant from a graph”.
 - A wrong answer in questions 3 and 6 (variables, conclusion): the chapter *Your own experimental investigation: planning, carrying out and reporting*.
 

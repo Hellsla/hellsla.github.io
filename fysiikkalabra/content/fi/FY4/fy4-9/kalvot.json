@@ -46,7 +46,7 @@
      "f": false
     },
     {
-     "p": "**C** yhtä suuren",
+     "p": "**C** kumpikin yhtä suuren",
      "f": false
     },
     {
@@ -334,7 +334,7 @@
      "f": false
     }
    ],
-   "notes": "Anna oppilaiden valita positiivinen suunta ennen ratkaisua."
+   "notes": "Anna opiskelijoiden valita positiivinen suunta ennen ratkaisua."
   },
   {
    "type": "ratkaisu", "pen": true,
@@ -370,7 +370,7 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: pallon paino on noin $0{,}57\\,\\text{N}$, noin $1500$ kertaa pienempi. Etumerkkivirhe $35 - 25$ antaisi vain $145\\,\\text{N}$."
+   "notes": "Järkevyys: pallon paino on noin $0{,}57\\,\\text{N}$, ja mailan voima on noin $1500$ kertaa niin suuri. Etumerkkivirhe $35 - 25$ antaisi vain $145\\,\\text{N}$."
   },
   {
    "type": "pohdi",

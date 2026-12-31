@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 533b6772be00f9b6
+CONTENT-HASH: c70e52aff9a5149e
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- content/en/FY5/fy5-16/inquiry.json:90 (carried over): "even though they have no thick cups" sits uneasily with the theory's damping by the cups; write "even without thick cups".
-- content/en/FY5/fy5-16/lesson.md:66 (carried over): the paragraph on noise law is over 200 words; split before "The exposure limit value".
+- none
 
 ## Checked
-- Delta: the lower action value duties are clearly split (reached: information and training; exceeded: also protectors made available), parallel to the upper value.
-- "If the upper value is exceeded" names the value unambiguously.
-- The English reads well at the student's level.
-- Grep of the lesson: line 140's mention of the lower action value is consistent with the change.
+- Batch delta review: English lesson summary bullet: the limit value sentence now states clearly that protector attenuation is taken into account; action values versus limit value remain distinct.

@@ -313,7 +313,7 @@ In the perpendicular direction the block does not accelerate, so $N = mg\cos\alp
 **Formula:** At the limit angle $\Sigma\overline{F} = \overline{0}$. $x$: $mg\sin\alpha_0 = \mu_0 N$ and $y$: $N = mg\cos\alpha_0$, so $mg\sin\alpha_0 = \mu_0 mg\cos\alpha_0$. The mass cancels and $\mu_0 = \dfrac{\sin\alpha_0}{\cos\alpha_0} = \tan\alpha_0$, where $\alpha_0$ is the mean of the measurements
 **Conversions:** The angles are in degrees, so no conversions are needed. The calculator must be in degree mode.
 **Substitution:** The sum of the angles is $$\begin{aligned} &24^\circ + 26^\circ \\ &+ 25^\circ + 27^\circ + 25^\circ \\ &= 127^\circ \end{aligned}$$, so the mean is $\alpha_{0,\text{mean}} = 127^\circ : 5 = 25.4^\circ$ and $\mu_0 = \tan 25.4^\circ = 0.4748$
-**Answer:** $0.47$, two significant figures, as the precision of the mean of the angles gives.
+**Answer:** $0.47$, two significant figures, because the angles were read to the nearest degree.
 **Reasonableness:** The individual angles give $\tan 24^\circ = 0.45$ and $\tan 27^\circ = 0.51$, so the mean $0.47$ lies between them. The mass of the block is not needed in the experiment, because it cancels. The result is of the usual order of magnitude for the coefficient of static friction between wood and wood.
 
 ## fy4-6-L3-04

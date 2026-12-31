@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 61a69ec926e816f9
+CONTENT-HASH: bf761cf6b5298ad6
 
-Delta review 2026-12-26 (117.8: F_d / F_b in English); the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,9 @@ None.
 None.
 
 ## Checked
-- fy9-harjoituskoe-360.png and -1280.png: s8 falling-stack diagrams (F_d arrows, F_d < G, F_d = G) and the s8 graph (axis F_d (mN), line F_d = kv^2). Labels legible, nothing clipped or overlapping.
-- preview/en/fy9-harjoituskoe.html searched: no F_v left for air resistance (the remaining subscript v is in c_v).
+- Read all 6 changed en rows outside the task bank in the old/new list (figure description 1, inquiry 1, Sovella 4): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the en sample capture(s) of this unit at 390 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
+- Round 6: judged the extension-cord solution ("can" follow) and the criterion naming the cord, not the reel from the diff (truth, safety meaning, language); no captures opened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

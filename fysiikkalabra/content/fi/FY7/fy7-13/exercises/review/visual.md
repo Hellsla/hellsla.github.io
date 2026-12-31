@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1c9644a77593961d
+CONTENT-HASH: 4c4921bd147a66cf
 
 ## Blocking
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-13.html with the solutions open (changed steps only).
-- Cards: 13-13, 13-20 (figure), 13-25.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+Batch delta review of the 121.8 language corrections: new sentences read in the packet; open L3-1280-2 (composites, parts only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

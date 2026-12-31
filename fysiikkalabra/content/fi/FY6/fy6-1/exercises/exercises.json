@@ -55,7 +55,7 @@
    "choices": [
     {
      "text": "Sovittu virran suunta on plusnavasta miinusnapaan, ja elektronit liikkuvat piirissä vastakkaiseen suuntaan.",
-     "feedback": "Oikein: virran suunta on sovittu ennen elektronin löytymistä niin, että virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat vastakkaiseen suuntaan, miinusnavasta plusnapaan.",
+     "feedback": "Oikein: virran suunta sovittiin ennen elektronin löytämistä niin, että virta kulkee ulkoisessa piirissä plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat vastakkaiseen suuntaan, miinusnavasta plusnapaan.",
      "correct": true
     },
     {
@@ -64,7 +64,7 @@
     },
     {
      "text": "Virta kulkee lampulle asti ja kuluu siinä loppuun, joten lampun jälkeen johdossa ei kulje virtaa.",
-     "feedback": "Virta ei kulu lampussa. Varaus kiertää suljetussa piirissä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lampussa muuttuu energia valoksi ja sisäenergiaksi, ei varaus."
+     "feedback": "Virta ei kulu lampussa. Varaus kiertää suljetussa piirissä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lampussa energia muuttuu valoksi ja sisäenergiaksi, mutta varaus ei muutu."
     },
     {
      "text": "Elektronit kulkevat miinusnavasta valon nopeudella lamppuun, joten lamppu syttyy vasta niiden saavuttua.",
@@ -118,7 +118,7 @@
     "concept",
     "reasoning"
    ],
-   "text": "Taskulampussa on $3{,}0\\,\\text{V}$:n paristo, kytkin ja lamppu samassa silmukassa. Kytkin on suljettu, ja lamppu palaa. Tilanteen arvot ovat esimerkkiarvoja, ja johtojen ja pariston oma vastus jätetään huomiotta.\n\nPariston plusnavan ja lampun väliin kytketty ampeerimittari näyttää $0{,}30\\,\\text{A}$.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+   "text": "Taskulampussa on $3{,}0\\,\\text{V}$:n paristo, kytkin ja lamppu samassa silmukassa. Kytkin on suljettu, ja lamppu palaa. Tilanteen arvot ovat esimerkkiarvoja, ja johtojen ja pariston oma vastus jätetään huomiotta.\n\nPariston plusnavan ja lampun väliin kytketty virtamittari näyttää $0{,}30\\,\\text{A}$.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
    "answer": "1 epätosi, 2 tosi, 3 tosi, 4 epätosi, 5 epätosi",
    "unit": "",
    "tolerance": 0.02,
@@ -153,7 +153,7 @@
   {
    "id": "fy6-1-L1-10",
    "level": 1,
-   "text": "Pienen LED-lampun johdossa kulkee virta, jonka suuruus on noin $10\\,\\text{mA}$. Arvioi ensin päässä, minkä suuruusluokan lukumäärä elektroneja kulkee johdon poikkileikkauksen läpi $1{,}0\\,\\text{s}$:ssa.",
+   "text": "Pienen LED-lampun johdossa kulkee virta, jonka suuruus on noin $10\\,\\text{mA}$. Arvioi päässä, kuinka monta elektronia kulkee johdon poikkileikkauksen läpi $1{,}0\\,\\text{s}$:ssa. Mikä on lukumäärän suuruusluokka?",
    "kind": [
     "model",
     "reasoning"
@@ -177,7 +177,7 @@
     },
     {
      "text": "$10^{19}$",
-     "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{A}$: silloin $Q = 1{,}0\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{18}$, joten yksi coulombi on noin $6{,}2\\cdot10^{18}$ elektronia. LED:n virta on vain sadasosa ampeerista, $0{,}010\\,\\text{A}$, joten elektroneja on sata kertaa vähemmän."
+     "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{A}$: silloin $Q = 1{,}0\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{18}$, joten yksi coulombi on noin $6{,}2\\cdot10^{18}$ elektronia. LED:n virta on vain sadasosa ampeerista, $0{,}010\\,\\text{A}$, joten elektroneja on vain sadasosa tästä."
     }
    ]
   }
@@ -227,7 +227,7 @@
   {
    "id": "fy6-1-L2-05",
    "level": 2,
-   "text": "Taulukossa on esimerkkiaineisto: kulahtaneen pariston lampun läpi kulkevan virran mittaus, kun virta hiipuu ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi lampun läpi kulkenut varaus $60\\,\\text{s}$:n aikana olettamalla, että virta muuttuu kullakin $10\\,\\text{s}$:n välillä tasaisesti. Välin keskivirta on silloin välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen ampeerimittari. Mitä se näyttää hetkellä $30\\,\\text{s}$, ja miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+   "text": "Taulukossa on esimerkkiaineisto. Lamppu on kytketty lähes tyhjään paristoon, ja lampun läpi kulkeva virta pienenee ajan kuluessa. Virta on mitattu $10\\,\\text{s}$:n välein.\n\na) Arvioi, kuinka suuri varaus kulkee lampun läpi $60\\,\\text{s}$:n aikana. Oleta, että virta muuttuu kullakin $10\\,\\text{s}$:n välillä tasaisesti. Välin keskivirta on silloin välin päiden virtojen keskiarvo.\n\nb) Laske virran keskiarvo koko $60\\,\\text{s}$:n ajalta.\n\nc) Lampun jälkeiseen johtoon kytketään toinen virtamittari. Mitä se näyttää hetkellä $30\\,\\text{s}$, ja miksi?\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
    "kind": [
     "data",
     "reasoning"
@@ -276,12 +276,12 @@
   {
    "id": "fy6-1-L2-06",
    "level": 2,
-   "text": "Oppilas kokoaa kaksi piiriä, joissa kummassakin on $1{,}5\\,\\text{V}$:n paristo ja lamppu.\n\nPiirissä A pariston plusnapa on yhdistetty johdolla lampun toiseen kantaan. Lampun toinen kanta ja pariston miinusnapa eivät ole yhteydessä mihinkään. Oppilas sanoo: ”Virta kulkee plusnavasta lamppuun ja kuluu siinä loppuun, joten toista johtoa ei tarvita.”\n\nPiirissä B paristo, kytkin ja lamppu ovat yhdessä suljetussa silmukassa, ja kytkin on suljettu. Lisäksi lampun molempiin kantoihin on liitetty paksu johto, joka ohittaa lampun.\n\na) Palaako lamppu piirissä A? Selitä oppilaan päättelyn virhe.\n\nb) Palaako lamppu piirissä B? Perustele, minne virta kulkee.\n\nc) Kuinka piiri A korjataan niin, että lamppu palaa?",
+   "text": "Opiskelija kokoaa kaksi piiriä, joissa kummassakin on $1{,}5\\,\\text{V}$:n paristo ja lamppu.\n\nPiirissä A pariston plusnapa on yhdistetty johdolla lampun toiseen napaan. Lampun toinen napa ja pariston miinusnapa eivät ole yhteydessä mihinkään. Opiskelija sanoo: ”Virta kulkee plusnavasta lamppuun ja kuluu siinä loppuun, joten toista johtoa ei tarvita.”\n\nPiirissä B paristo, kytkin ja lamppu ovat yhdessä suljetussa silmukassa, ja kytkin on suljettu. Lisäksi lampun navat on yhdistetty toisiinsa paksulla johdolla, joka ohittaa lampun.\n\na) Palaako lamppu piirissä A? Selitä opiskelijan päättelyn virhe.\n\nb) Palaako lamppu piirissä B? Perustele, minne virta kulkee.\n\nc) Kuinka piiri A korjataan niin, että lamppu palaa?",
    "kind": [
     "error",
     "concept"
    ],
-   "answer": "A: lamppu ei pala, koska silmukka ei ole suljettu eikä varaus pääse kiertämään; virta ei kulu lampussa, vaan se vaatii suljetun silmukan. B: lamppu ei pala, koska virta kulkee lampun ohittavan johdon kautta. A korjataan yhdistämällä lampun toinen kanta pariston miinusnapaan.",
+   "answer": "A: lamppu ei pala, koska silmukka ei ole suljettu eikä varaus pääse kiertämään; virta ei kulu lampussa, vaan se vaatii suljetun silmukan. B: lamppu ei pala, koska virta kulkee lampun ohittavan johdon kautta. A korjataan yhdistämällä lampun toinen napa pariston miinusnapaan.",
    "unit": "",
    "tolerance": 0.02
   },
@@ -289,12 +289,12 @@
    "id": "fy6-1-L2-07",
    "level": 2,
    "core": true,
-   "text": "Oppilas haluaa osoittaa kokeellisesti, että virta ei kulu lampussa. Hän mittaa virran saman piirin kohdista ennen lamppua ja lampun jälkeen. Taulukossa on esimerkkiaineisto viidestä mittauksesta. Ampeerimittarin resoluutio eli pienin näyttöaskel on $0{,}01\\,\\text{A}$.\n\na) Kerro, miten ampeerimittari kytketään piiriin ja miten mittaus tehdään, jotta virta saadaan mitattua molemmista kohdista.\n\nb) Laske virran keskiarvo ennen lamppua ja lampun jälkeen. Kirjoita ensin summat.\n\nc) Tukevatko mittaukset sitä, että virta kuluu lampussa? Perustele.",
+   "text": "Opiskelija haluaa osoittaa kokeellisesti, että virta ei kulu lampussa. Hän mittaa virran saman piirin kohdista ennen lamppua ja lampun jälkeen. Taulukossa on esimerkkiaineisto viidestä mittauksesta. Virtamittarin resoluutio eli pienin näyttöaskel on $0{,}01\\,\\text{A}$.\n\na) Kerro, miten virtamittari kytketään piiriin ja miten mittaus tehdään, jotta virta saadaan mitattua molemmista kohdista.\n\nb) Laske virran keskiarvo ennen lamppua ja lampun jälkeen. Kirjoita ensin summat.\n\nc) Tukevatko mittaukset sitä, että virta kuluu lampussa? Perustele.",
    "kind": [
     "data",
     "experiment"
    ],
-   "answer": "Ampeerimittari kytketään virtapiiriin sarjaan, ensin ennen lamppua ja sitten lampun jälkeen. Keskiarvot ovat $0{,}310\\,\\text{A}$ ennen lamppua ja $0{,}306\\,\\text{A}$ lampun jälkeen, ja ero on pienempi kuin mittarin resoluutio eli pienin näyttöaskel $0{,}01\\,\\text{A}$. Mittaukset eivät osoita virran kuluvan lampussa: virta on molemmin puolin lampun yhtä suuri.",
+   "answer": "Virtamittari kytketään virtapiiriin sarjaan, ensin ennen lamppua ja sitten lampun jälkeen. Keskiarvot ovat $0{,}310\\,\\text{A}$ ennen lamppua ja $0{,}306\\,\\text{A}$ lampun jälkeen, ja ero on pienempi kuin mittarin resoluutio eli pienin näyttöaskel $0{,}01\\,\\text{A}$. Mittaukset eivät osoita virran kuluvan lampussa: virta on lampun molemmin puolin yhtä suuri.",
    "unit": "",
    "tolerance": 0.02,
    "data": {
@@ -360,7 +360,7 @@
   {
    "id": "fy6-1-L3-02",
    "level": 3,
-   "text": "Pieni $9{,}0\\,\\text{V}$:n paristo voi luovuttaa varauksen $0{,}50\\,\\text{Ah}$, ja AA-paristo, jonka jännite on $1{,}5\\,\\text{V}$, varauksen $2{,}5\\,\\text{Ah}$. AA-paristo luovuttaa siis viisinkertaisen varauksen. Kuinka monta kertaa enemmän energiaa $9{,}0\\,\\text{V}$:n paristo silti voi siirtää kuin AA-paristo?",
+   "text": "Pieni $9{,}0\\,\\text{V}$:n paristo voi luovuttaa varauksen $0{,}50\\,\\text{Ah}$, ja AA-paristo, jonka jännite on $1{,}5\\,\\text{V}$, varauksen $2{,}5\\,\\text{Ah}$. AA-paristo luovuttaa siis viisinkertaisen varauksen. Kuinka moninkertaisen energian $9{,}0\\,\\text{V}$:n paristo voi silti siirtää AA-paristoon verrattuna?",
    "answer": 1.2,
    "unit": "",
    "tolerance": 0.02,
@@ -372,8 +372,8 @@
   {
    "id": "fy6-1-L3-03",
    "level": 3,
-   "text": "Pyörän valossa on kaksi $1{,}5\\,\\text{V}$:n paristoa peräkkäin, kytkin ja lamppu. Lisäksi halutaan mitata lampun läpi kulkevaa virtaa ampeerimittarilla, joka kytketään samaan silmukkaan. Piirrä paperille piirin kytkentäkaavio ja merkitse siihen sovittu virran suunta. Kerro, miten piirsit kaavion.",
-   "answer": "Yksi suljettu silmukka: kaksi paristokennoa peräkkäin (ensimmäisen plusnapa toisen miinusnapaan), kytkin, lamppu ja ampeerimittari samassa silmukassa; virran nuoli plusnavasta piirin kautta miinusnapaan.",
+   "text": "Pyörän valossa on kaksi $1{,}5\\,\\text{V}$:n paristoa peräkkäin, kytkin ja lamppu. Lisäksi halutaan mitata lampun läpi kulkevaa virtaa virtamittarilla, joka kytketään samaan silmukkaan. Piirrä paperille piirin kytkentäkaavio ja merkitse siihen sovittu virran suunta. Kerro, miten piirsit kaavion.",
+   "answer": "Yksi suljettu silmukka: kaksi paristokennoa peräkkäin (ensimmäisen plusnapa toisen miinusnapaan), kytkin, lamppu ja virtamittari samassa silmukassa; virran nuoli plusnavasta piirin kautta miinusnapaan.",
    "unit": "",
    "tolerance": 0.02,
    "model_figure": "fy6-1/kaavio-malli"
@@ -381,7 +381,7 @@
   {
    "id": "fy6-1-L3-04",
    "level": 3,
-   "text": "Taulukossa on esimerkkiaineisto: puhelimen akun jännite $U$ ja akusta otettu virta $I$ viiden peräkkäisen tunnin aikana, kun täysi akku purkautuu tyhjäksi. Arvot ovat kunkin tunnin keskiarvoja, ja ne oletetaan vakioiksi tunnin ajan. Energia, joka siirtyy akusta laitteelle, on $E = UQ = UIt$.\n\na) Laske jokaisen tunnin aikana siirtynyt energia wattitunteina ja summaa ne koko purkautumisen energiaksi. Wattitunti on energia, joka siirtyy, kun jännite on $1\\,\\text{V}$ ja virta $1\\,\\text{A}$ kestää tunnin.\n\nb) Laske akusta kulkenut kokonaisvaraus ampeeritunteina ja akun keskijännite koko purkautumisen ajalta. Ilmoita lisäksi energia kilojouleina.\n\nc) Ystävä arvioi energian kertomalla kokonaisvarauksen alkujännitteellä $4{,}0\\,\\text{V}$. Laske, kuinka monta prosenttia liian suuri arvio on, ja selitä miksi.\n\nKirjoita vastauslaatikkoon kohdan a) kokonaisenergia wattitunteina.",
+   "text": "Taulukossa on esimerkkiaineisto: puhelimen akun jännite $U$ ja akusta otettu virta $I$ viiden peräkkäisen tunnin aikana, kun täysi akku purkautuu tyhjäksi. Arvot ovat kunkin tunnin keskiarvoja, ja ne oletetaan vakioiksi tunnin ajan. Energia, joka siirtyy akusta laitteelle, on $E = UQ = UIt$.\n\na) Laske jokaisen tunnin aikana siirtynyt energia wattitunteina ja laske energiat yhteen, niin saat koko purkautumisen energian. Wattitunti on energia, joka siirtyy, kun jännite on $1\\,\\text{V}$ ja virta $1\\,\\text{A}$ kestää tunnin.\n\nb) Laske akusta kulkenut kokonaisvaraus ampeeritunteina ja akun keskijännite koko purkautumisen ajalta. Ilmoita lisäksi energia kilojouleina.\n\nc) Ystävä arvioi energian kertomalla kokonaisvarauksen alkujännitteellä $4{,}0\\,\\text{V}$. Laske, kuinka monta prosenttia liian suuri arvio on, ja selitä miksi.\n\nKirjoita vastauslaatikkoon kohdan a) kokonaisenergia wattitunteina.",
    "kind": [
     "data",
     "model",
@@ -429,7 +429,7 @@
   {
    "id": "fy6-1-L3-05",
    "level": 3,
-   "text": "Kuparijohdossa on paljon vapaita elektroneja. Tietyssä kuparijohdossa on $1{,}3 \\cdot 10^{23}$ vapaata elektronia jokaista johdon metriä kohti. Johtimen läpi kulkee tasainen $0{,}40\\,\\text{A}$:n virta lamppuun. Oletetaan, että kaikki johdon vapaat elektronit liikkuvat samalla nopeudella $v$.\n\na) Laske elektronien nopeus $v$ millimetreinä sekunnissa. Sekunnissa poikkileikkauksen läpi kulkevat ne elektronit, jotka ovat sekunnin alussa matkalla $v \\cdot 1\\,\\text{s}$ ennen poikkileikkausta.\n\nb) Kuinka monta tuntia kestää, että elektroni kulkee johdossa matkan $1{,}0\\,\\text{m}$?\n\nc) Elektronit etenevät hitaasti, mutta lamppu syttyy heti kytkintä painettaessa. Selitä, miksi lamppu syttyy heti ja miksi se ei kuitenkaan odota, että pariston elektronit saapuvat lamppuun.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+   "text": "Kuparijohdossa on paljon vapaita elektroneja. Tietyssä kuparijohdossa on $1{,}3 \\cdot 10^{23}$ vapaata elektronia jokaista johdon metriä kohti. Johtimen läpi kulkee tasainen $0{,}40\\,\\text{A}$:n virta lamppuun. Oletetaan, että kaikki johdon vapaat elektronit liikkuvat samalla nopeudella $v$.\n\na) Laske elektronien nopeus $v$ millimetreinä sekunnissa. Sekunnissa poikkileikkauksen läpi kulkevat ne elektronit, jotka ovat sekunnin alussa matkalla $v \\cdot 1\\,\\text{s}$ ennen poikkileikkausta.\n\nb) Kuinka monta tuntia kestää, että elektroni kulkee johdossa matkan $1{,}0\\,\\text{m}$?\n\nc) Elektronit etenevät hitaasti, mutta lamppu syttyy heti kytkintä painettaessa. Selitä, miksi lamppu syttyy heti eikä sen tarvitse odottaa, että pariston elektronit saapuvat siihen.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
    "kind": [
     "model",
     "reasoning"

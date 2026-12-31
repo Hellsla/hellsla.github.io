@@ -11,13 +11,13 @@
 ## fy1-1-L1-02
 **Annettu:** kuva, jossa vetyatomi ja muurahainen on merkitty koon $d$ kymmenpotenssiakselille
 **Kysytty:** suuruusluokkien ero eli kymmenpotenssin askelten määrä
-**Periaate:** Akselilla jokainen viiva on kymmenpotenssi, ja yksi askel oikealle on kymmenkertainen koko. Kohteen suuruusluokan eksponentti luetaan sen kohdalla olevasta viivasta, ja askelten määrä on eksponenttien erotus.
+**Periaate:** Akselilla jokainen viiva on kymmenpotenssi, ja yksi askel oikealle kymmenkertaistaa koon. Kohteen suuruusluokan eksponentti luetaan sen kohdalla olevasta viivasta, ja askelten määrä on eksponenttien erotus.
 **Kuvaajan lukeminen:** Vetyatomin merkki on viivalla $10^{-10}\,\text{m}$, joten $n_\text{atomi} = -10$. Muurahaisen merkki on viivalla $10^{-2}\,\text{m}$, joten $n_\text{muurahainen} = -2$.
 **Kaava:** $$\begin{aligned} \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \\ &= n_\text{muurahainen} - n_\text{atomi} \end{aligned}$$
 **Muunnokset:** Ei tarvita: eksponentit ovat lukuja, joilla ei ole yksikköä.
 **Sijoitus:** $\text{askelia} = -2 - (-10) = -2 + 10 = 8$
 **Vastaus:** $8$ suuruusluokkaa; luku on kokonaisluku, koska merkit ovat tasan viivoilla.
-**Järkevyys:** Merkkien välissä on kuvassa kahdeksan väliä, joten kahdeksan askelta täsmää. Kahdeksan askelta tarkoittaa noin $10^{8}$ eli sata miljoonaa kertaa suurempaa kokoa. Muurahainen on selvästi atomia isompi, joten positiivinen ero on järkevä.
+**Järkevyys:** Merkkien välissä on kuvassa kahdeksan väliä, joten kahdeksan askelta täsmää. Kahdeksan askelta tarkoittaa noin $10^{8}$-kertaista eli satamiljoonakertaista kokoa. Muurahainen on selvästi atomia isompi, joten positiivinen ero on järkevä.
 
 ## fy1-1-L1-03
 **Annettu:** $d = 1{,}27\cdot10^{7}\,\text{m}$ ja $1\,\text{km} = 1000\,\text{m} = 10^{3}\,\text{m}$
@@ -31,8 +31,8 @@
 
 ## fy1-1-L1-04
 **Annettu:** lyijyatomin halkaisija $d_\text{atomi} = 3{,}5\cdot10^{-10}\,\text{m}$ ja sen ytimen halkaisija $d_\text{ydin} = 1{,}4\cdot10^{-14}\,\text{m}$
-**Kysytty:** kokojen suhde $k$ (kuinka monta kertaa atomi on ydintään suurempi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Kysytty:** kokojen suhde $k$ (kuinka moninkertainen atomin halkaisija on ytimen halkaisijaan verrattuna)
+**Periaate:** Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{atomi}}{d_\text{ydin}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: molemmat halkaisijat ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{3{,}5\cdot10^{-10}\,\text{m}}{1{,}4\cdot10^{-14}\,\text{m}} = 2{,}5\cdot10^{4}$
@@ -41,8 +41,8 @@
 
 ## fy1-1-L1-05
 **Annettu:** hiuksen paksuus $d_\text{hius} = 7{,}0\cdot10^{-5}\,\text{m}$ ja punasolun halkaisija $d_\text{punasolu} = 7{,}5\cdot10^{-6}\,\text{m}$
-**Kysytty:** kokojen suhde $k$ (kuinka monta kertaa hius on paksumpi)
-**Periaate:** Kysymys ”kuinka monta kertaa suurempi” on jakolasku: suurempi koko jaetaan pienemmällä.
+**Kysytty:** kokojen suhde $k$ (kuinka moninkertainen hiuksen paksuus on punasolun halkaisijaan verrattuna)
+**Periaate:** Kysymykseen ”kuinka moninkertainen” vastataan jakolaskulla: suurempi koko jaetaan pienemmällä.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{suurempi}}{d_\text{pienempi}} \\ &= \dfrac{d_\text{hius}}{d_\text{punasolu}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: molemmat pituudet ovat metreinä, joten yksiköt supistuvat ja $k$ on pelkkä luku.
 **Sijoitus:** $k = \dfrac{7{,}0\cdot10^{-5}\,\text{m}}{7{,}5\cdot10^{-6}\,\text{m}} = 9{,}33$
@@ -51,17 +51,17 @@
 
 ## fy1-1-L2-01
 **Annettu:** Linnunradan halkaisija $1{,}0\cdot10^{5}$ valovuotta, $1$ valovuosi $= 9{,}46\cdot10^{15}\,\text{m}$ ja havaittavan maailmankaikkeuden halkaisija $D = 8{,}8\cdot10^{26}\,\text{m}$
-**Kysytty:** kuinka monta Linnunradan halkaisijaa $N$ mahtuu havaittavan maailmankaikkeuden halkaisijalle, tuhansina
+**Kysytty:** kuinka monta tuhatta Linnunrataa mahtuu peräkkäin havaittavan maailmankaikkeuden halkaisijan matkalle (lukumäärä $N$)
 **Periaate:** Rivissä olevien halkaisijoiden lukumäärä on pituuksien suhde: suurempi pituus jaetaan pienemmällä. Pituuksien pitää olla samassa yksikössä, joten Linnunradan halkaisija muunnetaan ensin metreiksi.
 **Kaava:** $$\begin{aligned} N &= \dfrac{D}{d} \end{aligned}$$ Tässä $d$ on Linnunradan halkaisija metreinä.
-**Muunnokset:** $d = 1{,}0\cdot10^{5}\cdot9{,}46\cdot10^{15}\,\text{m} = 9{,}46\cdot10^{20}\,\text{m}$. Lopuksi tuhansiksi jakamalla luvulla $1000$.
+**Muunnokset:** $d = 1{,}0\cdot10^{5}\cdot9{,}46\cdot10^{15}\,\text{m} = 9{,}46\cdot10^{20}\,\text{m}$. Lopuksi tulos ilmoitetaan tuhansina jakamalla se luvulla $1000$.
 **Sijoitus:** $N = \dfrac{8{,}8\cdot10^{26}\,\text{m}}{9{,}46\cdot10^{20}\,\text{m}} = 0{,}930\cdot10^{6} = 9{,}30\cdot10^{5} = 930\ \text{tuhatta}$
 **Vastaus:** noin $930$ tuhatta eli $9{,}3\cdot10^{5}$; kaksi merkitsevää numeroa kuten Linnunradan halkaisijassa ja maailmankaikkeuden halkaisijassa.
-**Järkevyys:** Suuruusluokat ovat $10^{21}\,\text{m}$ ja $10^{27}\,\text{m}$, joten suhteen pitää olla noin $10^{6}$, ja $9{,}3\cdot10^{5}$ on sitä lähellä. Havaittavaan maailmankaikkeuteen mahtuu siis noin miljoona Linnunradan läpimittaa rivissä.
+**Järkevyys:** Suuruusluokat ovat $10^{21}\,\text{m}$ ja $10^{27}\,\text{m}$, joten suhteen pitää olla noin $10^{6}$, ja $9{,}3\cdot10^{5}$ on sitä lähellä. Havaittavaan maailmankaikkeuteen mahtuu siis noin miljoona Linnunrataa peräkkäin.
 
 ## fy1-1-L2-02
 **Annettu:** matka $s = 4{,}0\cdot10^{16}\,\text{m}$, $c = 2{,}998\cdot10^{8}\,\text{m/s}$, yksi vuosi $3{,}156\cdot10^{7}\,\text{s}$
-**Kysytty:** valon matka-aika $t$ vuosina
+**Kysytty:** valon kulkuaika $t$ vuosina
 **Periaate:** Valo kulkee tasaisella nopeudella, joten aika on matka jaettuna nopeudella. Aika saadaan ensin sekunteina ja muutetaan sitten vuosiksi.
 **Kaava:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
 **Muunnokset:** Yksi vuosi on $3{,}156\cdot10^{7}\,\text{s}$, joten vuosien määrä saadaan, kun sekunnit jaetaan yhden vuoden sekunneilla: montako kertaa vuosi mahtuu aikaan.
@@ -72,9 +72,9 @@
 ## fy1-1-L2-03
 **Annettu:** ympärysmitta $s = 4{,}0\cdot10^{7}\,\text{m}$ ja yhden ihmisen pituus $h = 1{,}7\,\text{m}$
 **Kysytty:** ihmisten lukumäärä $N$ miljoonina
-**Periaate:** Jono ulottuu ympäri, kun ihmisten pituudet yhteensä ovat ympärysmitan pituiset. Lukumäärä on siis ympärysmitta jaettuna yhden ihmisen pituudella.
+**Periaate:** Jono ulottuu ympäri, kun ihmisten pituuksien summa on yhtä suuri kuin ympärysmitta. Lukumäärä on siis ympärysmitta jaettuna yhden ihmisen pituudella.
 **Kaava:** $$\begin{aligned} s &= N\,h \\ N &= \dfrac{s}{h} \end{aligned}$$
-**Muunnokset:** Pituudet ovat samassa yksikössä, joten tulos on pelkkä luku. Miljoonina ilmaistuna $10^{6}$ jää pois: $1\text{ miljoona} = 10^{6}$.
+**Muunnokset:** Pituudet ovat samassa yksikössä, joten tulos on pelkkä luku. Kun tulos ilmoitetaan miljoonina, se jaetaan luvulla $10^{6}$, koska $1\text{ miljoona} = 10^{6}$.
 **Sijoitus:** $N = \dfrac{4{,}0\cdot10^{7}\,\text{m}}{1{,}7\,\text{m}} = \dfrac{4{,}0}{1{,}7}\cdot10^{7} = 2{,}35\cdot10^{7} = 23{,}5\cdot10^{6}$
 **Vastaus:** $24$ miljoonaa ihmistä eli $2{,}4\cdot10^{7}$, kaksi merkitsevää numeroa kuten annetuissa tiedoissa (kenttään sopii $23{,}5$).
 **Järkevyys:** Jos ihminen olisi $2\,\text{m}$ pitkä, jonoon mahtuisi $4{,}0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2{,}0\cdot10^{7}$ ihmistä. Todellinen pituus on vähän pienempi, joten ihmisiä mahtuu vähän enemmän. Tulos $2{,}4\cdot10^{7}$ sopii tähän.
@@ -102,7 +102,7 @@
 ## fy1-1-L3-02
 **Annettu:** suuruusluokat: Planckin pituus $1{,}6\cdot10^{-35}\,\text{m}$, protoni $1{,}7\cdot10^{-15}\,\text{m}$, ihminen $1{,}7\,\text{m}$
 **Kysytty:** kummassa välissä on enemmän suuruusluokkia, ja kuinka monta
-**Periaate:** Ensin kunkin koon suuruusluokka: kerroin on alle noin 3 jokaisessa luvussa, joten suuruusluokan eksponentti on lukuun kirjoitettu eksponentti. Sitten kahden koon ero on eksponenttien erotus.
+**Periaate:** Ensin määritetään kunkin koon suuruusluokka: kerroin on jokaisessa luvussa alle noin 3, joten suuruusluokan eksponentti on sama kuin luvun eksponentti. Sitten lasketaan kahden koon suuruusluokkien ero, joka on eksponenttien erotus.
 **Kaava:** $$\begin{aligned} n_\text{Planck} &= -35 \\ n_\text{protoni} &= -15 \\ n_\text{ihminen} &= 0 \\ \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \end{aligned}$$
 **Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Planckin pituudesta protoniin $-15 - (-35) = 20$ askelta ja protonista ihmiseen $0 - (-15) = 15$ askelta
@@ -112,7 +112,7 @@
 ## fy1-1-L3-03
 **Annettu:** viruksen koko $d_\text{v} = 1{,}0\cdot10^{-7}\,\text{m}$ kuvassa $5{,}0\,\text{cm}$; punasolun koko $d_\text{p} = 7{,}5\cdot10^{-6}\,\text{m}$
 **Kysytty:** punasolun leveys kuvassa $w_\text{p}$ senttimetreinä
-**Periaate:** Sama kuva suurentaa kaikkia pituuksia samalla kertoimella $M$. Suurennus saadaan viruksesta ja sillä kerrotaan punasolun todellinen koko.
+**Periaate:** Samassa kuvassa kaikki pituudet on suurennettu samalla kertoimella $M$. Suurennus saadaan viruksesta ja sillä kerrotaan punasolun todellinen koko.
 **Kaava:** $$\begin{aligned} M &= \dfrac{w_\text{v}}{d_\text{v}} \\ w_\text{p} &= M\,d_\text{p} \end{aligned}$$
 **Muunnokset:** $w_\text{v} = 5{,}0\,\text{cm} = 0{,}050\,\text{m}$, jotta pituudet ovat samassa yksikössä.
 **Sijoitus:** $M = \dfrac{0{,}050\,\text{m}}{1{,}0\cdot10^{-7}\,\text{m}} = 5{,}0\cdot10^{5}$ ja $w_\text{p} = 5{,}0\cdot10^{5}\cdot7{,}5\cdot10^{-6}\,\text{m} = 3{,}75\,\text{m} = 375\,\text{cm}$
@@ -126,7 +126,7 @@
 
 Kiven ja höyhenen putoaminen on havainto. Malli, jossa ilmanvastus jätetään pois, ennustaa kappaleiden putoamisen, ja se pätee vain, kun ilmanvastus on pieni.
 
-Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: jos huolellinen mittaus poikkeaa ennusteesta, mallia korjataan tai sen voimassaolo rajataan.
+Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: jos huolellinen mittaus poikkeaa ennusteesta, mallia korjataan tai sen pätevyysalue rajataan.
 
 ## fy1-1-L1-07
 **Annettu:** etäisyys $s = 3{,}84\cdot10^{8}\,\text{m}$ ja valon nopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$
@@ -140,13 +140,13 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 
 ## fy1-1-L1-08
 **Annettu:** hiekanjyvän suuruusluokka $10^{-3}\,\text{m}$ ja viruksen suuruusluokka $10^{-7}\,\text{m}$
-**Kysytty:** kokojen suhde $k$ eli kuinka monta kertaa suurempi hiekanjyvä on
-**Periaate:** Suuruusluokat ovat kymmenpotensseja, ja jokainen askel kymmenpotenssista seuraavaan on kymmenkertainen koko. Kun askelia on $n_1 - n_2$, suhde on $10^{n_1 - n_2}$, ei $n_1 - n_2$.
+**Kysytty:** kokojen suhde $k$ eli kuinka moninkertainen hiekanjyvän halkaisija on viruksen halkaisijaan verrattuna
+**Periaate:** Suuruusluokat ovat kymmenpotensseja, ja jokainen askel kymmenpotenssista seuraavaan kymmenkertaistaa koon. Kun askelia on $n_1 - n_2$, suhde on $10^{n_1 - n_2}$, ei $n_1 - n_2$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{10^{n_\text{hiekka}}}{10^{n_\text{virus}}} \\ &= 10^{\,n_\text{hiekka} - n_\text{virus}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: koot ovat samassa yksikössä, joten suhde on pelkkä luku.
 **Sijoitus:** $k = \dfrac{10^{-3}\,\text{m}}{10^{-7}\,\text{m}} = 10^{-3-(-7)} = 10^{4} = 10\,000$
-**Vastaus:** $10\,000$ eli $10^{4}$; hiekanjyvän halkaisija on suuruusluokkien perusteella noin kymmenentuhatta kertaa viruksen halkaisija. Annettujen suuruusluokkien suhde on täsmälleen $10^{4}$, mutta todellisten halkaisijoiden suhdetta se ei määrää tarkasti. Suuruusluokkien ero on neljä askelta, mutta koko ero on kymmenentuhatkertainen eikä nelinkertainen.
-**Järkevyys:** Jos virus suurennettaisiin millimetrin kokoiseksi, hiekanjyvä olisi $10^{4}\cdot1\,\text{mm} = 10\,000\,\text{mm} = 10\,\text{m}$ eli talon kokoinen. Hiekanjyvä on selvästi paljon viruksen kokoa suurempi.
+**Vastaus:** $10\,000$ eli $10^{4}$; hiekanjyvän halkaisija on suuruusluokkien perusteella noin kymmenentuhatta kertaa viruksen halkaisija. Annettujen suuruusluokkien suhde on täsmälleen $10^{4}$, mutta todellisten halkaisijoiden suhdetta se ei määrää tarkasti. Suuruusluokkien ero on neljä askelta, mutta koot eroavat kymmenentuhatkertaisesti eivätkä nelinkertaisesti.
+**Järkevyys:** Jos virus suurennettaisiin millimetrin kokoiseksi, hiekanjyvä olisi $10^{4}\cdot1\,\text{mm} = 10\,000\,\text{mm} = 10\,\text{m}$ eli talon kokoinen. Hiekanjyvä on siis paljon virusta suurempi.
 
 ## fy1-1-L2-05
 **Annettu:** taulukosta etäisyydet $r_\text{Jupiter} = 5{,}20\,\text{AU}$ ja $r_\text{Neptunus} = 30{,}1\,\text{AU}$; pienoismallissa Neptunus on $r_\text{malli,N} = 2{,}0\,\text{m}$ päässä Auringosta
@@ -169,7 +169,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 **Järkevyys:** Linnunrata on noin $10^{21}\,\text{m}$ ja ihminen noin $1\,\text{m}$, joten suhde on $$\begin{aligned} &9{,}46\cdot10^{20}\,\text{m} : 1{,}7\,\text{m} \\ &\approx 5{,}6\cdot10^{20} \end{aligned}$$ eli noin $10^{21}$. Se sopii 21 askeleeseen.
 
 ## fy1-1-L2-07
-**Annettu:** taulukon pisteet $(N;\ h)$: $(50;\ 5{,}0\,\text{mm})$, $(100;\ 10{,}5\,\text{mm})$, $(150;\ 15{,}0\,\text{mm})$, $(200;\ 20{,}5\,\text{mm})$, $(250;\ 25{,}5\,\text{mm})$ ja $(300;\ 30{,}5\,\text{mm})$; viivaimen luku on puolen millimetrin tarkkuudella
+**Annettu:** taulukon pisteet $(N;\ h)$: $(50;\ 5{,}0\,\text{mm})$, $(100;\ 10{,}5\,\text{mm})$, $(150;\ 15{,}0\,\text{mm})$, $(200;\ 20{,}5\,\text{mm})$, $(250;\ 25{,}5\,\text{mm})$ ja $(300;\ 30{,}5\,\text{mm})$; viivaimen lukemat on kirjattu puolen millimetrin tarkkuudella
 **Kysytty:** yhden arkin paksuus $d$ millimetreinä
 **Periaate:** Pinon korkeus on arkkien määrä kertaa yhden arkin paksuus, $h = dN$, joten pisteet asettuvat suoralle, ja suoran kulmakerroin on arkin paksuus. Suora kulkee origon kautta, koska nollan arkin pino on nollan korkuinen.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee origon kautta. Pinon korkeus luetaan sovitetulta suoralta kohdasta $N = 300$, ei suoraan taulukosta: suoralta saadaan $h \approx 30{,}6\,\text{mm}$, ja taulukon mittauspiste $30{,}5\,\text{mm}$ on hieman suoran alapuolella.
@@ -182,28 +182,28 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 Kun mittalaitteen asteikolta luetaan arvo, lukeman epävarmuutta voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puoleksi lukematarkkuudesta $0{,}5\,\text{mm}$, eli noin $0{,}25\,\text{mm}$. Pinon korkeus $30{,}6\,\text{mm}$ on siihen nähden suuri, ja lukemisen osuus jakautuu $300$ arkille: $0{,}25\,\text{mm} : 300 \approx 0{,}001\,\text{mm}$ yhtä arkkia kohti. Tämä on vain lukeman osuus.
 
 Mittauksen kokonaisepävarmuuteen vaikuttavat myös muut virhelähteet, kuten käsin painettu pino ja pisteiden hajonta noin $\pm0{,}3\,\text{mm}$, joten kokonaisepävarmuus on suurempi ja vastaus annetaan kahdella merkitsevällä numerolla.
-**Järkevyys:** Kopiopaperin arkki on tuttuun tapaan noin $0{,}1\,\text{mm}$ paksu, ja $500$ arkin nippu on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.
+**Järkevyys:** Kopiopaperin arkki on tavallisesti noin $0{,}1\,\text{mm}$ paksu, ja $500$ arkin nippu on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.
 
 ## fy1-1-L3-04
 **Annettu:** vesikerroksen kasvu $5{,}0\,\text{mm/h}$, kuuron kesto $\Delta t = 10\,\text{min}$, kentän ala $A = 6{,}0\cdot10^{3}\,\text{m}^2$, pisaran halkaisija $2{,}0\,\text{mm}$ ja pallon tilavuus $V = 4\pi r^{3}/3$
 **Kysytty:** pisaroiden lukumäärä $N$ miljardeina; oletus, jonka $20\,\%$:n virhe vaikuttaa tulokseen eniten
-**Periaate:** Kentälle satanut veden tilavuus jaetaan yhden pisaran tilavuudella. Arvio on malli, jonka oletukset ovat näkyvissä: pisarat ovat saman kokoisia palloja, ja sade on tasaista.
+**Periaate:** Kentälle satanut veden tilavuus jaetaan yhden pisaran tilavuudella. Arvio on malli, jonka oletukset ovat näkyvissä: pisarat ovat samankokoisia palloja, ja sade on tasaista.
 **Kaava:** $$\begin{aligned} V_\text{sade} &= h\,A \\ V_\text{pisara} &= \dfrac{4}{3}\pi r^{3} \\ N &= \dfrac{V_\text{sade}}{V_\text{pisara}} \end{aligned}$$
 **Muunnokset:** $h = 5{,}0\,\text{mm/h}\cdot(10 : 60)\,\text{h} = 0{,}833\,\text{mm} = 8{,}33\cdot10^{-4}\,\text{m}$ ja $r = 2{,}0\,\text{mm} : 2 = 1{,}0\cdot10^{-3}\,\text{m}$.
 **Sijoitus:** $V_\text{sade} = 8{,}33\cdot10^{-4}\,\text{m}\cdot6{,}0\cdot10^{3}\,\text{m}^2 = 5{,}0\,\text{m}^3$ ja $V_\text{pisara} = \dfrac{4}{3}\pi\left(1{,}0\cdot10^{-3}\,\text{m}\right)^{3} = 4{,}19\cdot10^{-9}\,\text{m}^3$, joten $N = \dfrac{5{,}0\,\text{m}^3}{4{,}19\cdot10^{-9}\,\text{m}^3} = 1{,}19\cdot10^{9}$
 **Vastaus:** noin $1{,}2$ miljardia pisaraa, kaksi merkitsevää numeroa kuten mitatuissa lähtötiedoissa (kenttään sopii $1{,}19$). Kesto $10\,\text{min}$ on tarkka, valittu tarkasteluaika, joten se ei rajoita tarkkuutta.
 
-Jos sade-intensiteetti, kesto tai ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\%$. Jos pisaran halkaisija on $20\,\%$ liian suuri, pisaran tilavuus kasvaa tekijällä $1{,}2^{3} = 1{,}73$ ja $N$ pienenee noin $42\,\%$. Pisaran koko vaikuttaa eniten, koska tilavuus on halkaisijan kolmannessa potenssissa.
+Jos sateen voimakkuus, kesto tai kentän ala on $20\,\%$ liian suuri, $N$ kasvaa $20\,\%$. Jos pisaran halkaisija on $20\,\%$ liian suuri, pisaran tilavuus kasvaa tekijällä $1{,}2^{3} = 1{,}73$ ja $N$ pienenee noin $42\,\%$. Pisaran koko vaikuttaa eniten, koska tilavuus on halkaisijan kolmannessa potenssissa.
 **Järkevyys:** Jokaiselle neliömetrille tulee $$\begin{aligned} &1{,}19\cdot10^{9} : 6{,}0\cdot10^{3} \\ &\approx 2\cdot10^{5} \end{aligned}$$ pisaraa eli noin $20$ pisaraa neliösenttimetrille kymmenessä minuutissa, mikä on kohtuullinen määrä. Suuruusluokka $10^{9}$ ei muutu, vaikka yksittäinen oletus heittäisi parikymmentä prosenttia.
 
 ## fy1-1-L3-05
 **Annettu:** $d_0 = 119{,}0\,\text{AU}$, $v = 15{,}341\,\text{km/s}$, $t = 7{,}25\,\text{a}$, $1\,\text{AU} = 1{,}496\cdot10^{8}\,\text{km}$, $1\,\text{a} = 3{,}156\cdot10^{7}\,\text{s}$ ja havainto $143{,}05\,\text{AU}$ Maasta (JPL, helmikuu 2026)
-**Kysytty:** oppilaan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
+**Kysytty:** opiskelijan virhe, mallin ennuste $d$ yksikössä AU ja se, mitä mittaus kertoo mallista
 **Periaate:** Voyagerin etäisyys mallinnetaan tasaisella liikkeellä, $d = d_0 + vt$, koska nopeus muuttuu tällä välillä hyvin vähän. Yhteenlaskussa ja tulossa suureiden yksiköiden on sovittava yhteen.
 **Kaava:** $$\begin{aligned} s &= vt \\ d &= d_0 + s \end{aligned}$$ Ennen lukuarvojen yhteenlaskua molemmat matkat ilmaistaan yksikössä AU.
 **Muunnokset:** $t = 7{,}25\,\text{a} = 7{,}25\cdot3{,}156\cdot10^{7}\,\text{s} = 2{,}288\cdot10^{8}\,\text{s}$.
 **Sijoitus:** $s = 15{,}341\,\text{km/s}\cdot2{,}288\cdot10^{8}\,\text{s} = 3{,}510\cdot10^{9}\,\text{km} = \dfrac{3{,}510\cdot10^{9}\,\text{km}}{1{,}496\cdot10^{8}\,\text{km/AU}} = 23{,}46\,\text{AU}$ ja $d = 119{,}0\,\text{AU} + 23{,}46\,\text{AU} = 142{,}46\,\text{AU}$
-**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Oppilas kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka, ja lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
+**Vastaus:** $142{,}5\,\text{AU}$, yksi desimaali kuten alkuetäisyydessä $119{,}0\,\text{AU}$, joka on summan epätarkin luku. Opiskelija kertoi nopeuden $\text{km/s}$ vuosilla eikä sekunneilla, joten tulos ei ollut matka, ja lisäksi hän laski yhteen kilometrejä ja astronomisia yksiköitä. Malli ei ollut väärä.
 **Mallivastaus mittauksesta:** Ennuste $142{,}5\,\text{AU}$ on etäisyys Auringosta, havainto $143{,}05\,\text{AU}$ Maasta. Ero, noin $0{,}6\,\text{AU}$, jää alle noin $1\,\text{AU}$:n, jonka verran nämä etäisyydet voivat Maan rataliikkeen takia erota.
 
 Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja havainto tukee mallia. Se ei kuitenkaan todista mallia kaikkiin tilanteisiin: nopeus voi muuttua hitaasti, ja malli pätee vain lähellä tarkasteltua väliä.
@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 ## fy1-1-L1-09
 **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$; pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
 **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$, valittuna neljästä suuruusluokaltaan eri vaihtoehdosta.
-**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
+**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun sekä sen etäisyys että sen halkaisija ovat yhtä monta kertaa niin suuret kuin Kuun. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
 **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$, joten $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys, ja arvo $1{,}5\cdot10^{13}\,\text{m}$ noin $39\,000$ kertaa; kumpikaan ei vastaa kerrointa $400$.
 **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$, mikä on Auringon valon tunnettu kulkuaika.
 
@@ -221,18 +221,18 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Kysytty:** Auringon ja Maan halkaisijoiden suhde $k$
 **Periaate:** Pallon halkaisija on kaksi kertaa säde, $d = 2r$. Kokojen suhde saadaan jakamalla suurempi koko pienemmällä, ja kun molemmat ovat samassa yksikössä, yksiköt supistuvat pois.
 **Kaava:** $$\begin{aligned} k &= \dfrac{d_\text{A}}{d_\text{M}} \\ &= \dfrac{2r_\text{A}}{2r_\text{M}} \\ &= \dfrac{r_\text{A}}{r_\text{M}} \end{aligned}$$
-**Muunnokset:** Molemmat säteet ovat valmiiksi kilometreinä, joten muunnoksia ei tarvita; kaksoiskerroin $2$ supistuu pois.
+**Muunnokset:** Molemmat säteet ovat valmiiksi kilometreinä, joten muunnoksia ei tarvita; kerroin $2$ supistuu pois.
 **Sijoitus:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109{,}08$
 **Vastaus:** $k \approx 109$, kolme merkitsevää numeroa riittää tähän vertailuun. Arvot ovat MAFY-taulukosta (Aurinkokunta); vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ täsmää tähän, ja Aurinko on tunnetusti Maata satakunta kertaa leveämpi.
+**Järkevyys:** Suuruusluokat ovat $10^{6}\,\text{km}$ ja $10^{4}\,\text{km}$, joten suhde on noin $10^{2}$. Tulos $109$ täsmää tähän, ja Auringon halkaisija on tunnetusti satakunta kertaa Maan halkaisija.
 
 ## fy1-1-L1-11
 **Kysytty:** hiuksen paksuuden matkalle vierekkäin mahtuvien vetyatomien lukumäärän $N$ suuruusluokka.
 **Periaate:** Kun atomit ovat jonossa vierekkäin, jonon pituus on atomien lukumäärä kertaa yhden halkaisija. Lukumäärä saadaan siis jakamalla pituus halkaisijalla, kuten kokojen suhde.
 **Mallivastaus:** Atomien lukumäärä saadaan jakamalla pituus halkaisijalla.
-**Oletukset.** Vetyatomin halkaisija $d_\text{atomi} = 1\cdot10^{-10}\,\text{m}$ ja hiuksen paksuus $d_\text{hius} = 7\cdot10^{-5}\,\text{m}$ (annettu). Atomit ovat kosketuksissa toisiinsa; todellinen hius vaihtelee välillä $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (ohuesta paksuun hiukseen) ja atomin halkaisija välillä $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
+**Oletukset.** Vetyatomin halkaisija $d_\text{atomi} = 1\cdot10^{-10}\,\text{m}$ ja hiuksen paksuus $d_\text{hius} = 7\cdot10^{-5}\,\text{m}$ (annettu). Atomit ovat kosketuksissa toisiinsa; todellisen hiuksen paksuus vaihtelee välillä $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$ (ohuesta paksuun hiukseen) ja atomin halkaisija välillä $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$.
 **Kaava symbolein.** $d_\text{hius} = N\,d_\text{atomi}$, joten $N = \dfrac{d_\text{hius}}{d_\text{atomi}}$.
 **Arvio päässä.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$ eli noin miljoona.
 **Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
 **Vastaus:** $10^{6}$.
-**Järkevyys:** Eri oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$ eli aina sama suuruusluokka. Tulos sopii siihen, että hius on lähes silmin nähtävän ohut ja atomi on noin $7\cdot10^{5}$ kertaa pienempi kuin hius, eli pyöristettynä kuusi kymmenpotenssin askelta ($10^{-4}$:stä $10^{-10}$:een).
+**Järkevyys:** Eri oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$ eli aina sama suuruusluokka. Tulos on järkevä: hius on niin ohut, että sen juuri ja juuri erottaa silmin, ja sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija, eli pyöristettynä eroa on kuusi kymmenpotenssin askelta ($10^{-4}$:stä $10^{-10}$:een).

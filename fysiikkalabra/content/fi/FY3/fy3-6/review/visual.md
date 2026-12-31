@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 103019b7498e0ce4
+CONTENT-HASH: 796aa415bd7a96d0
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash). Re-shot after the mid-review commit added a sentence to the Johtopäätös prompt; new stage-tutki-390 and sim-390 opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Delta (kierros6): Koe 2:n ohje (kaksi virkettä massoista); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 5-exp2-fi-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

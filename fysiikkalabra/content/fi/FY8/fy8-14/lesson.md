@@ -10,7 +10,7 @@
 
 ### Röntgensäteily syntyy, kun nopeat elektronit osuvat anodiin
 
-**Röntgensäteily** on suurienergistä fotonisäteilyä, joka syntyy, kun nopeat elektronit jarruttavat aineessa (jarrutussäteily) tai kun ne irrottavat elektronin atomin sisimmältä kuorelta ja ulomman kuoren elektroni siirtyy sen paikalle (karakteristinen röntgensäteily). Röntgenputkessa hehkuvasta katodista irtoavia elektroneja kiihdytetään jännitteellä $U$ kohti volframista tehtyä anodia. Jokainen elektroni saa liike-energian $eU$, joten esimerkiksi jännitteellä $80\,\text{kV}$ syntyvän fotonin energia on enintään $80\,\text{keV}$. Valtaosa elektronien energiasta, noin $99\,\%$, muuttuu anodin sisäenergiaksi, ja vain pieni osa säteilee röntgenfotoneina. Jarrutussäteilyn spektri on jatkuva, ja sen päällä ovat anodin atomien karakteristiset terävät piikit; volframilla ne ovat noin $59\,\text{keV}$:n kohdalla. Röntgen- ja gammafotoni ovat samaa sähkömagneettista säteilyä: nimi kertoo, syntyikö fotoni elektronien jarrutuksessa tai atomin sisäkuoren siirtymässä vai ytimen siirtymässä tai hiukkasen ja antihiukkasen annihilaatiossa. Molemmat ionisoivat ja vaimenevat aineessa samalla tavalla (luku *Ionisoiva säteily ja elimistö*).
+**Röntgensäteily** on suurienergistä fotonisäteilyä, joka syntyy, kun nopeat elektronit hidastuvat jyrkästi aineessa (jarrutussäteily) tai kun ne irrottavat elektronin atomin sisimmältä kuorelta ja ulomman kuoren elektroni siirtyy sen paikalle (karakteristinen röntgensäteily). Röntgenputkessa hehkuvasta katodista irtoavia elektroneja kiihdytetään jännitteellä $U$ kohti volframista tehtyä anodia. Jokainen elektroni saa liike-energian $eU$, joten esimerkiksi jännitteellä $80\,\text{kV}$ syntyvän fotonin energia on enintään $80\,\text{keV}$. Valtaosa elektronien energiasta, noin $99\,\%$, muuttuu anodin sisäenergiaksi, ja vain pieni osa muuttuu röntgensäteilyksi. Jarrutussäteilyn spektri on jatkuva, ja sen päällä ovat anodin atomien karakteristiset terävät piikit; volframilla ne ovat noin $59\,\text{keV}$:n kohdalla. Röntgen- ja gammafotoni ovat samaa sähkömagneettista säteilyä: nimi kertoo, syntyikö fotoni elektronien jarrutuksessa tai atomin sisäkuoren siirtymässä vai ytimen siirtymässä tai hiukkasen ja antihiukkasen annihilaatiossa. Molemmat ionisoivat ja vaimenevat aineessa samalla tavalla (luku *Ionisoiva säteily ja elimistö*).
 
 <svg data-fig="rontgen" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: röntgenkuvaus. Ylhäällä lasinen röntgenputki: vasemmalla hehkuva katodi, josta elektronit kiihdytetään oikealle anodille. Anodista lähtee alaspäin viuhkana röntgenfotoneja aaltoviivoina. Niiden tiellä on kyynärvarren poikkileikkaus: pehmytkudos ja sen sisällä kaksi luuta. Luihin osuvat fotonit pysähtyvät, muut jatkavat kudoksen läpi alla olevaan ilmaisimeen. Ilmaisimeen piirtyy luiden kohdalle vaaleampi varjo, koska sinne osuu vähemmän säteilyä." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-14-rontgen.webp" x="20.7" y="0" width="585.4" height="376.8" preserveAspectRatio="none"/>
@@ -26,12 +26,12 @@
 
 Röntgenkuva on varjokuva. Säteily kulkee potilaan läpi ilmaisimeen, ja jokainen kudoskerros vaimentaa siitä osan. Luu vaimentaa röntgensäteilyä paljon enemmän kuin pehmytkudos, koska se on tiheämpää ja sisältää kalsiumia, jonka järjestysluku $20$ on paljon suurempi kuin pehmytkudoksen vedyn, hiilen ja hapen. Röntgenkuvauksen energioilla valosähköisen absorption todennäköisyys kasvaa voimakkaasti järjestysluvun mukana (luku *Ionisoiva säteily ja elimistö*), joten ero riippuu myös säteilyn energiasta: noin $60\,\text{keV}$:n säteilylle pehmytkudoksen puoliintumispaksuus on noin $3{,}4\,\text{cm}$, luun vain noin $1{,}1\,\text{cm}$. Luun taakse osuu siksi vähemmän säteilyä, ja luu näkyy kuvassa vaaleana. Keuhkojen ilma päästää säteilyn läpi lähes vaimentamatta, joten keuhkot näkyvät tummina. Kuvan **kontrasti** eli kirkkausero syntyy siis siitä, että eri kudokset vaimentavat säteilyä eri tavalla.
 
-Tietokonetomografiassa (TT) röntgenputki ja ilmaisimet kiertävät potilaan ympäri. Laite mittaa vaimenemisen tuhansista suunnista, ja tietokone laskee niistä, kuinka paljon kukin pieni tilavuusalkio vaimentaa. Tuloksena on poikkileikkauskuva, jossa näkyvät myös toistensa takana olevat elimet. TT-tutkimuksen annos on kuitenkin kymmeniä kertoja suurempi kuin keuhkojen röntgenkuvan annos.
+Tietokonetomografiassa (TT) röntgenputki ja ilmaisimet kiertävät potilaan ympäri. Laite mittaa vaimenemisen tuhansista suunnista, ja tietokone laskee niistä, kuinka paljon kukin pieni tilavuusalkio vaimentaa. Tuloksena on poikkileikkauskuva, jossa näkyvät myös toistensa takana olevat elimet. TT-tutkimuksen annos on kuitenkin kymmeniä kertoja niin suuri kuin keuhkojen röntgenkuvan annos.
 
 ```pysahdy
 Tietokonetomografiassa otetaan $800$ projektiota, joista kukin antaa annoksen $0{,}010\,\text{mSv}$. Keuhkojen röntgenkuvan annos on $0{,}1\,\text{mSv}$. Kuinka moninkertainen TT:n kokonaisannos on röntgenkuvaan verrattuna?
 ---
-Annokset summautuvat: $800 \cdot 0{,}010\,\text{mSv} = 8\,\text{mSv}$. Suhde on $\tfrac{8\,\text{mSv}}{0{,}1\,\text{mSv}} = 80$, eli TT:n annos on noin $80$-kertainen. Yhden suunnan annos on vain kymmenesosa röntgenkuvan annoksesta, mutta suuntia on paljon, ja siksi ero on kymmeniä kertoja eikä tuhatkertainen.
+Annokset summautuvat: $800 \cdot 0{,}010\,\text{mSv} = 8\,\text{mSv}$. Suhde on $\tfrac{8\,\text{mSv}}{0{,}1\,\text{mSv}} = 80$, eli TT:n annos on noin $80$-kertainen. Yhden suunnan annos on vain kymmenesosa röntgenkuvan annoksesta, mutta suuntia on paljon, ja siksi kokonaisannos on kymmeniä kertoja niin suuri kuin röntgenkuvan annos.
 ```
 
 | Tutkimus | Efektiivinen annos |
@@ -50,7 +50,7 @@ Lähde: tyypilliset suuruusluokat STUKin terveydenhuollon säteilyaltistusta kos
 
 ### Isotooppikuvaus: merkkiaine näyttää elimen toiminnan
 
-**Merkkiaine** on radioaktiivinen nuklidi, joka on liitetty yhdisteeseen, jota elimistö käsittelee kuten omaa ainettaan, joten se kertyy tutkittavaan elimeen. Kehon ulkopuolinen ilmaisin havaitsee merkkiaineen säteilyn. Kuva ei siksi näytä vain rakennetta, kuten röntgenkuva, vaan sen, missä elimistö toimii: esimerkiksi luuston isotooppikuvauksessa merkkiaine kertyy kohtiin, joissa luu uusiutuu vilkkaasti, kuten murtumiin ja etäpesäkkeisiin.
+**Merkkiaine** on radioaktiivinen nuklidi, joka on liitetty sopivaan yhdisteeseen. Elimistö käsittelee yhdistettä kuten omaa ainettaan, joten merkkiaine kertyy tutkittavaan elimeen. Kehon ulkopuolinen ilmaisin havaitsee merkkiaineen säteilyn. Kuva ei siksi näytä vain rakennetta, kuten röntgenkuva, vaan sen, missä elimistö toimii: esimerkiksi luuston isotooppikuvauksessa merkkiaine kertyy kohtiin, joissa luu uusiutuu vilkkaasti, kuten murtumiin ja etäpesäkkeisiin.
 
 Yleisin merkkiaineen nuklidi on teknetium-$99\text{m}$. Se lähettää lähes pelkästään $140\,\text{keV}$:n gammasäteilyä, joka pääsee kehosta ulos ja ionisoi matkallaan harvakseltaan. Sen puoliintumisaika on $6{,}01\,\text{h}$ (luku *Hajoamislaki ja puoliintumisaika*), joten vuorokauden kuluttua aktiivisuudesta on jäljellä vain noin $6\,\%$, ja osa aineesta poistuu lisäksi virtsan mukana. Gammakamera kuvaa potilaan säteilyä, ja SPECT-laitteessa se kiertää potilaan ympäri, jolloin saadaan kolmiulotteinen kuva.
 
@@ -80,7 +80,7 @@ Myöhemmin havaittu fotoni kulkee ylimääräisen matkan $2x$: $2x = c\,\Delta t
 
 ### Sädehoito: suuri annos kasvaimeen, pieni terveelle kudokselle
 
-**Sädehoito** on syövän hoitoa ionisoivalla säteilyllä: suuri annos vaurioittaa syöpäsolujen DNA:ta niin paljon, että solut kuolevat. Tavallisimmin säteily tulee kehon ulkopuolelta lineaarikiihdyttimestä, joka kiihdyttää elektronit miljooniin elektronivoltteihin ja jarruttaa ne röntgensäteilyksi. Säteily kulkee aina myös terveen kudoksen läpi. Siksi kasvainta säteilytetään useasta suunnasta: keilat leikkaavat kasvaimen kohdalla, joten kasvain saa kaikkien keilojen annoksen, kun terve kudos keilojen varrella saa vain osan kokonaisannoksesta. Hoito suunnitellaan TT-kuvan avulla.
+**Sädehoito** on syövän hoitoa ionisoivalla säteilyllä: suuri annos vaurioittaa syöpäsolujen DNA:ta niin paljon, että solut kuolevat. Tavallisimmin säteily tulee kehon ulkopuolelta lineaarikiihdyttimestä. Siinä elektronit kiihdytetään miljoonien elektronivolttien energiaan, ja kun ne jarrutetaan, syntyy röntgensäteilyä. Säteily kulkee aina myös terveen kudoksen läpi. Siksi kasvainta säteilytetään useasta suunnasta: keilat leikkaavat kasvaimen kohdalla, joten kasvain saa kaikkien keilojen annoksen, mutta terve kudos keilojen varrella saa vain osan kokonaisannoksesta. Hoito suunnitellaan TT-kuvan avulla.
 
 <svg data-fig="sadehoito" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa: sädehoito viidestä suunnasta. Potilaan poikkileikkauksen keskellä on kasvain. Viisi säteilykeilaa tulee kehon ulkopuolelta eri suunnista, ja jokainen kulkee kasvaimen kautta kehon läpi. Keilat leikkaavat vain kasvaimen kohdalla, joten kasvain saa viiden keilan annoksen, 5 kertaa 0,40 graytä eli 2,0 graytä. Terve kudos keilan varrella saa vain yhden keilan annoksen, noin 0,40 graytä." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-14-sadehoito.webp" x="1.2" y="0" width="597" height="369.4" preserveAspectRatio="none"/>
@@ -122,7 +122,7 @@ Henkilökunta suojautuu ajalla, etäisyydellä ja suojalla (luku *Säteilyannos 
 
 ### Säteily usean kerroksen läpi
 
-Jokainen kudoskerros vaimentaa säteilyä puoliintumispaksuutensa mukaan (luku *Ionisoiva säteily ja elimistö*). Kun säde kulkee ensin pehmytkudoksen ja sitten luun läpi, luun läpi pääsee sama osuus siitä säteilystä, joka pääsi pehmytkudoksen läpi. Osuudet siis kerrotaan:
+Jokainen kudoskerros vaimentaa säteilyä puoliintumispaksuutensa mukaan (luku *Ionisoiva säteily ja elimistö*). Kun säde kulkee ensin pehmytkudoksen ja sitten luun läpi, luu päästää läpi puoliintumispaksuutensa mukaisen osuuden siitä säteilystä, joka pääsi pehmytkudoksen läpi. Osuudet siis kerrotaan:
 
 ```latex
 I = I_0 \cdot \left(\tfrac{1}{2}\right)^{n_\text{kudos}} \cdot \left(\tfrac{1}{2}\right)^{n_\text{luu}}
@@ -225,7 +225,7 @@ $$. Energia on noin $150\,000$–$300\,000$-kertainen näkyvän valon fotoniin v
 
 ## Esimerkki
 
-Kyynärvarren röntgenkuvassa säde A kulkee $8{,}0\,\text{cm}$ pehmytkudosta. Säde B kulkee $5{,}0\,\text{cm}$ pehmytkudosta ja $3{,}0\,\text{cm}$ luuta. Säteilyn keskimääräisellä energialla noin $60\,\text{keV}$ pehmytkudoksen puoliintumispaksuus on $3{,}4\,\text{cm}$ ja luun $1{,}1\,\text{cm}$. Kuinka monta kertaa suurempi intensiteetti osuu ilmaisimeen säteen A kohdalla kuin säteen B kohdalla?
+Kyynärvarren röntgenkuvassa säde A kulkee $8{,}0\,\text{cm}$ pehmytkudosta. Säde B kulkee $5{,}0\,\text{cm}$ pehmytkudosta ja $3{,}0\,\text{cm}$ luuta. Säteilyn keskimääräisellä energialla noin $60\,\text{keV}$ pehmytkudoksen puoliintumispaksuus on $3{,}4\,\text{cm}$ ja luun $1{,}1\,\text{cm}$. Kuinka monta kertaa niin suuri intensiteetti osuu ilmaisimeen säteen A kohdalla kuin säteen B kohdalla?
 
 <!-- vaihe -->
 
@@ -298,7 +298,7 @@ Toinen virhe on ajatella, että säteilysuojelu tarkoittaa mahdollisimman pient�
 
 ## Tiivistelmä
 
-- Röntgensäteily syntyy, kun nopeat elektronit jarruttavat anodissa tai irrottavat elektroneja sen atomien sisäkuorilta; jännite $U$ antaa fotonille enintään energian $eU$.
+- Röntgensäteily syntyy, kun nopeat elektronit hidastuvat jyrkästi anodissa tai irrottavat elektroneja sen atomien sisäkuorilta; jännite $U$ antaa fotonille enintään energian $eU$.
 - Röntgenkuvan ja TT-kuvan kontrasti syntyy siitä, että luu vaimentaa säteilyä enemmän kuin pehmytkudos; kerrosten läpi pääsevät osuudet kerrotaan: $I = I_0 \cdot \left(\tfrac{1}{2}\right)^{n_\text{kudos}} \cdot \left(\tfrac{1}{2}\right)^{n_\text{luu}}$, missä $n = d : d_{1/2}$.
 - Merkkiaine kertyy tutkittavaan elimeen; teknetium-$99\text{m}$ lähettää $140\,\text{keV}$:n gammasäteilyä, ja sen puoliintumisaika on $6{,}01\,\text{h}$.
 - PET: positroni ja elektroni annihiloituvat kahdeksi lähes vastakkaiseksi fotoniksi, joiden energia on $E_\gamma = m_e c^2 = 511\,\text{keV}$; koinsidenssi antaa havaintolinjan, ja tietokone rekonstruoi monista linjoista kuvan merkkiaineen jakautumisesta.

@@ -383,7 +383,7 @@
           "feedback": "Tämä olisi teho eikä intensiteetti: $I = P/A$ vastaisi tulosta vain, jos kaikki teho kulkisi $1\\,\\text{m}^2$:n läpi. Teho leviää noin $1260\\,\\text{m}^2$:n pallopinnalle. Intensiteetti on siksi tuhannesosa tehosta."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Koko teho kulkee kuuntelijan kohdalta, joten intensiteetti on sama kuin ääniteho.",
@@ -422,7 +422,7 @@
       "unit": "m",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 500, "feedback": "Intensiteetti pienenee etäisyyden neliössä. Tarkista, miten etäisyys lasketaan tasoerosta."}
+        {"value": 500, "feedback": "Intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Tarkista, miten etäisyys lasketaan tasoerosta."}
       ]
     },
     {

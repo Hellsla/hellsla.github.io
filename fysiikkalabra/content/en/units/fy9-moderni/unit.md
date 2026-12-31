@@ -687,7 +687,7 @@ When the distance doubles, the dose rate falls to a quarter.
 
 - **Brighter light, more energetic photons.** The intensity tells the number of photons; the frequency sets the energy of one photon.
 - **The photon carries the energy of a level.** The photon energy is the difference of levels $E_\text{u} - E_\text{l}$, not $|E_n|$.
-- **Electronvolts into a formula with $h$ in joules.** Convert first: $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.
+- **Electronvolts into a formula with $h$ in $\text{J}\,\text{s}$.** Convert first: $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.
 - **Two half-lives make everything decay.** After two half-lives a quarter is left, and each half-life halves what is left.
 - **Mixing up mass number and mass.** The mass number is conserved, but the mass decreases when energy is released.
 - **The background is not subtracted.** The background radiation is subtracted from the counts before ratios are calculated.

@@ -31,7 +31,7 @@
     {
       "id": "fy4-13-L1-04",
       "level": 1,
-      "text": "Kaksi samanlaista kappaletta, kummankin massa on $3{,}0\\,\\text{kg}$, roikkuu kevyen langan päissä kevyen ja kitkattoman väkipyörän yli. Kappaleet ovat levossa. Piirrä toisen kappaleen voimakuvio. Kuinka suuri on langan jännitysvoima?",
+      "text": "Kaksi samanlaista kappaletta, kummankin massa on $3{,}0\\,\\text{kg}$, roikkuu kevyen langan päissä. Lanka kulkee kevyen ja kitkattoman väkipyörän yli. Kappaleet ovat levossa. Piirrä toisen kappaleen voimakuvio. Kuinka suuri on langan jännitysvoima?",
       "answer": 29,
       "unit": "N",
       "tolerance": 0.02,
@@ -50,7 +50,7 @@
       "id": "fy4-13-L1-06",
       "level": 1,
       "core": true,
-      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen. Punnus laskee ja kärry kiihtyy. Lanka ja väkipyörä ovat kevyet, ja ilmanvastus jätetään huomiotta. Miten langan jännitysvoima $T$ ja punnuksen paino $G_2$ suhtautuvat toisiinsa?",
+      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen. Punnus laskee ja kärry kiihtyy. Lanka ja väkipyörä ovat kevyet, ja ilmanvastus jätetään huomiotta. Onko langan jännitysvoima $T$ pienempi, yhtä suuri vai suurempi kuin punnuksen paino $G_2$?",
       "kind": [
         "concept"
       ],
@@ -89,7 +89,7 @@
     {
       "id": "fy4-13-L1-08",
       "level": 1,
-      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen, joka laskee. Piirrettäessä kärryn voimakuviota kysytään, mitkä voimat vaikuttavat kärryyn pöydän suunnassa. Mikä väite on oikein?",
+      "text": "Kärry on kitkattomalla pöydällä ja sidottu langalla väkipyörän yli punnukseen, joka laskee. Kärrystä piirretään voimakuvio. Mitkä voimat vaikuttavat kärryyn pöydän suunnassa?",
       "kind": [
         "concept"
       ],
@@ -132,7 +132,7 @@
       "id": "fy4-13-L2-02",
       "level": 2,
       "core": true,
-      "text": "Kevyen ja venymättömän langan päissä roikkuu väkipyörän yli kappaleet, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$. Väkipyörä on kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Kappaleet päästetään liikkeelle. Piirrä kummankin kappaleen voimakuvio. Kuinka suuri on langan jännitysvoima?",
+      "text": "Väkipyörän yli kulkevan kevyen ja venymättömän langan päissä roikkuu kaksi kappaletta, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $1{,}0\\,\\text{kg}$. Väkipyörä on kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Kappaleet päästetään liikkeelle. Piirrä kummankin kappaleen voimakuvio. Kuinka suuri on langan jännitysvoima?",
       "answer": 6.5,
       "unit": "N",
       "tolerance": 0.02,
@@ -245,7 +245,7 @@
     {
       "id": "fy4-13-L2-07",
       "level": 2,
-      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOppilaan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe oppilaan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
+      "text": "Kitkattomalla pöydällä on kärry, jonka massa on $2{,}0\\,\\text{kg}$. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa on $0{,}50\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja ilmanvastus jätetään huomiotta.\n\nOpiskelijan ratkaisu: ”Kärryyn vaikuttaa vaakasuunnassa vain lanka, joten $T = m_1 a$. Punnukselle $m_2 g - T = m_2 a$. Sijoitin ensimmäisen jälkimmäiseen: $m_2 g - m_1 a = m_2 a$. Siitä ratkaisin $a = \\dfrac{m_2 g}{m_1} = 2{,}5\\,\\text{m/s}^2$.”\n\nEtsi virhe opiskelijan ratkaisusta ja laske oikea kiihtyvyys. Piirrä myös kummankin kappaleen voimakuvio.\n\nVastauslaatikkoon tulee oikea kiihtyvyys.",
       "kind": [
         "error"
       ],
@@ -354,7 +354,7 @@
     {
       "id": "fy4-13-L3-04",
       "level": 3,
-      "text": "Syventävä tehtävä. Veturi vetää kolmea peräkkäistä vaunua suoralla vaakasuoralla radalla. Vaunujen massat ovat $m_1 = 24\\,\\text{t}$, $m_2 = 18\\,\\text{t}$ ja $m_3 = 12\\,\\text{t}$, ja ne on kytketty toisiinsa kytkimillä. Veturin massaa ei lasketa mukaan, ja veturi vetää ensimmäistä vaunua molemmissa järjestyksissä samalla voimalla. Vastusvoimat jätetään huomiotta, ja kytkimet ovat kevyet ja venymättömät. Junan nopeus mitataan lähdön jälkeen. Taulukossa on esimerkkiaineisto.\n\na) Määritä taulukosta junan kiihtyvyys. Perustele, miksi sitä voi pitää vakiona.\n\nb) Piirrä jokaisen vaunun voimakuvio ja laske vaunujen 1 ja 2 välisen kytkimen voima.\n\nc) Vaunut järjestetään uudelleen niin, että raskain vaunu on viimeisenä ja kevyin ensimmäisenä, ja kiihtyvyys on sama. Kuinka suuri on nyt ensimmäisen ja toisen vaunun välisen kytkimen voima? Kestääkö kytkin, jonka suurin sallittu voima on $20\\,\\text{kN}$? Perustele, miksi kytkimen voima muuttui.\n\nVastauslaatikkoon tulee kohdan b) kytkimen voima kilonewtoneina.",
+      "text": "Syventävä tehtävä. Veturi vetää kolmea peräkkäistä vaunua suoralla vaakasuoralla radalla. Vaunujen massat ovat $m_1 = 24\\,\\text{t}$, $m_2 = 18\\,\\text{t}$ ja $m_3 = 12\\,\\text{t}$, ja ne on kytketty toisiinsa kytkimillä. Veturin massaa ei lasketa mukaan. Veturi vetää ensimmäistä vaunua koko ajan samalla voimalla, myös kun vaunujen järjestystä muutetaan kohdassa c. Vastusvoimat jätetään huomiotta, ja kytkimet ovat kevyet ja venymättömät. Junan nopeus mitataan lähdön jälkeen. Taulukossa on esimerkkiaineisto.\n\na) Määritä taulukosta junan kiihtyvyys. Perustele, miksi sitä voi pitää vakiona.\n\nb) Piirrä jokaisen vaunun voimakuvio ja laske vaunujen 1 ja 2 välisen kytkimen voima.\n\nc) Vaunut järjestetään uudelleen niin, että raskain vaunu on viimeisenä ja kevyin ensimmäisenä, ja kiihtyvyys on sama. Kuinka suuri on nyt ensimmäisen ja toisen vaunun välisen kytkimen voima? Kestääkö kytkin, jonka suurin sallittu voima on $20\\,\\text{kN}$? Perustele, miksi kytkimen voima muuttui.\n\nVastauslaatikkoon tulee kohdan b) kytkimen voima kilonewtoneina.",
       "kind": [
         "data",
         "model",
@@ -396,7 +396,7 @@
     {
       "id": "fy4-13-L3-05",
       "level": 3,
-      "text": "Kitkattomalla radalla on kärry, jonka massa $m_1$ on tuntematon. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa $m_2$ vaihtelee. Kärry päästetään liikkeelle levosta, ja mitataan aika $t$, jonka punnus laskeutuu matkan $0{,}80\\,\\text{m}$ lattiaan asti. Taulukossa on esimerkkiaineisto mittauksista.\n\na) Laske jokaisesta mittauksesta punnuksen kiihtyvyys. Johda kummankin kappaleen liikeyhtälöistä kaava, jolla kärryn massa lasketaan massasta $m_2$ ja kiihtyvyydestä $a$.\n\nb) Määritä kärryn massa jokaisesta mittauksesta ja laske niiden keskiarvo.\n\nc) Punnus, jonka massa on $0{,}200\\,\\text{kg}$, osuu lattiaan; rata on riittävän pitkä, joten kärry ei osu väkipyörään. Mitä kärrylle tapahtuu sen jälkeen? Perustele ja laske kärryn nopeus tällä hetkellä.\n\nVastauslaatikkoon tulee kohdan b) kärryn massan keskiarvo.",
+      "text": "Kitkattomalla radalla on kärry, jonka massa $m_1$ on tuntematon. Siihen sidottu kevyt ja venymätön lanka kulkee kevyen ja kitkattoman väkipyörän yli, ja langan päässä roikkuu punnus, jonka massa $m_2$ vaihtelee. Kärry päästetään liikkeelle levosta, ja mitataan aika $t$, jonka punnus laskeutuu matkan $0{,}80\\,\\text{m}$ lattiaan asti. Taulukossa on esimerkkiaineisto mittauksista.\n\na) Laske jokaisesta mittauksesta punnuksen kiihtyvyys. Johda kummankin kappaleen liikeyhtälöistä kaava, jolla kärryn massa lasketaan massasta $m_2$ ja kiihtyvyydestä $a$.\n\nb) Määritä kärryn massa jokaisesta mittauksesta ja laske niiden keskiarvo.\n\nc) Punnus, jonka massa on $0{,}200\\,\\text{kg}$, osuu lattiaan; rata on riittävän pitkä, joten kärry ei osu väkipyörään. Mitä kärrylle tapahtuu sen jälkeen? Perustele ja laske kärryn nopeus hetkellä, jolloin punnus osuu lattiaan.\n\nVastauslaatikkoon tulee kohdan b) kärryn massan keskiarvo.",
       "kind": [
         "data",
         "model",

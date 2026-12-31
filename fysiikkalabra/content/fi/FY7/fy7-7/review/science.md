@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 89e5efbf3920b407
+CONTENT-HASH: eb1610edee9e2f48
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:655 (`siirto`) — the task says only "yksinkertaistetussa mallissa"; that the magnet has one pole pair and that the flux varies as in a coil turning in a uniform field is first said in the solution — add "magneetissa on yksi napapari, ja vuo vaihtelee kuten tasaisessa kentässä pyörivässä käämissä" to the prompt.
-- lesson.md, *Pyörivä käämi magneettikentässä* — $f$ in $\varphi = 2\pi f t$ is used before it is defined in the formula section — add "missä $f$ on pyörimistaajuus".
-- inquiry.json:492 (`calc`) — the voltage axis of the simulation switches from ±8 V to ±20 V when $e_0$ exceeds 8 V, so curve heights are not comparable across the switch, and no text says so — add one sentence. Koe 1 and koe 2 stay on ±8 V over their whole ranges.
-- assets/sims/fy7/fy7-7/sim-spec.md — still says "sivujen induktiovirta" though the model has no load and no current (the student texts are right) — "induktiojännitteen suunta".
+None.
 
 ## Checked
-- Delta review of 117.4: only the changed lines were judged, in context. The rest stands on the PASS of version 81176b0f7b201021.
-- New exit question recomputed from its text: 100 · 0.25 T · 0.020 m² · 2π · 12 Hz = 37.7 V, about 38 V; T = 83.3 ms; without 2π 6.0 V, as the answer says. All agree.
-- The conditions are stated: rotation axis perpendicular to the field, steady 12 revolutions per second. The formula is the lesson's own.
-- Numbers of the changed files compared across fi, en and fi-easy by script: no difference.
+batch delta review of the 121.8 language corrections: every changed row read against the old one; one fixed coil and rotating magnet matches the task text; flux changes non-uniformly; effective values of voltage and current; criteria against the model answer. No physics meaning changed for the worse.
+Delta B 1220 (the lines above are earlier rounds): the law of induction gives a doubled peak voltage for doubled N at the same flux change.

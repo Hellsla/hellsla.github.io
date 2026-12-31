@@ -24,7 +24,7 @@
    "cols": "wide", "title": "Miksi bensiinikilosta ja puukilosta saa eri määrän energiaa?",
    "left": [
     {
-     "p": "Huoltoasemalla tankataan bensiiniä, takassa poltetaan puuta, suklaalevyssä lukee energiaa.",
+     "p": "Huoltoasemalla tankataan bensiiniä, takassa poltetaan puuta, ja suklaalevyn kääreessä ilmoitetaan energiamäärä.",
      "f": false
     },
     {
@@ -81,11 +81,11 @@
      "f": false
     },
     {
-     "p": "**C:** bensiinistä noin kolme kertaa enemmän",
+     "p": "**C:** bensiinistä noin kolme kertaa niin paljon",
      "f": false
     },
     {
-     "p": "**D:** bensiinistä noin sata kertaa enemmän",
+     "p": "**D:** bensiinistä noin sata kertaa niin paljon",
      "f": false
     },
     {
@@ -347,7 +347,7 @@
      "f": false
     }
    ],
-   "notes": "Elimistö ei saa kaikkea palamisessa vapautuvaa energiaa; vertailu on vain suuruusluokkaa.",
+   "notes": "Elimistö ei saa kaikkea palamisessa vapautuvaa energiaa, joten vertailu kertoo vain suuruusluokan.",
    "pen": false
   },
   {

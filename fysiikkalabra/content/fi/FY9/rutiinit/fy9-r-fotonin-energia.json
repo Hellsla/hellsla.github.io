@@ -4,7 +4,7 @@
  "variantit": {
   "taajuus": {
    "tilanne": {
-    "infrapuna": "Infrapunalediä käyttävän kaukosäätimen lähettämän säteilyn taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
+    "infrapuna": "Kaukosäätimen infrapuna-LEDin säteilyn taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
     "nakyva": "Näkyvän valon taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$.",
     "uv": "Ultraviolettisäteilyn taajuus on $f={{f}}\\,\\text{THz}$. Käytä arvoa $h={{h}}\\,\\text{J}\\cdot\\text{s}$."
    },

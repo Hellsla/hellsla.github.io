@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d6c1572642956270
+CONTENT-HASH: d554876b8cc67ddd
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta review of the changed lines only; no captures opened (plain prose changes).
-- Correct-option feedback now compares the upper and lower laser levels, matching the option text and the lesson condition N2 > N1; it repairs the earlier "ground state" wording, which is wrong for a four-level laser.
-- No answer disclosed early and the task demand is unchanged.
+batch delta review: solutions L216 comparison named; clear, natural and consistent.

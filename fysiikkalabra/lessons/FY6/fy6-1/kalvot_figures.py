@@ -100,22 +100,22 @@ def two_batteries():
 def symbols():
     """The page's table of symbols with the right column's five rows evenly apart: on the slide the junction's stub
     would run into the voltmeter."""
-    f = Fig("kal-symbols", 410, "Kytkentäkaavion piirrosmerkit: paristo, lamppu, vastus, ampeerimittari, avoin kytkin, "
-            "suljettu kytkin, johdin, liitoskohta ja volttimittari.")
+    f = Fig("kal-symbols", 410, "Kytkentäkaavion piirrosmerkit: paristo, lamppu, vastus, virtamittari, avoin kytkin, "
+            "suljettu kytkin, johdin, liitoskohta ja jännitemittari.")
     f.line(306, 22, 306, 394, RULE, 1.5, "6 6")
     c1, c2 = 64, 362
     def lead(c, y): page.wire(f, [(c - 44, y), (c + 44, y)])
     for y, name, draw in ((62, r"\text{paristo}", lambda y: page.cell(f, c1, y, vertical=False, plus_first=True)),
                           (152, r"\text{lamppu}", lambda y: page.lamp(f, c1, y)),
                           (242, r"\text{vastus}", lambda y: page.resistor(f, c1, y)),
-                          (332, r"\text{ampeerimittari}", lambda y: page.meter(f, c1, y, r"\text{A}"))):
+                          (332, r"\text{virtamittari}", lambda y: page.meter(f, c1, y, r"\text{A}"))):
         lead(c1, y); draw(y); f.tex(120, y, name, "start")
     f.tex(c1 - 22, 30, "+", "middle", w=22); f.tex(c1 + 18, 30, "-", "middle", w=22)
     for y, name, draw in ((46, r"\text{avoin kytkin}", lambda y: page.switch(f, c2 - 26, c2 + 26, y)),
                           (122, r"\text{suljettu kytkin}", lambda y: page.switch(f, c2 - 26, c2 + 26, y, closed=True)),
                           (198, r"\text{johdin}", lambda y: None),
                           (274, r"\text{liitoskohta}", lambda y: (page.wire(f, [(c2, y), (c2, y + 34)]), page.node(f, c2, y))),
-                          (368, r"\text{volttimittari}", lambda y: page.meter(f, c2, y, r"\text{V}"))):
+                          (368, r"\text{jännitemittari}", lambda y: page.meter(f, c2, y, r"\text{V}"))):
         lead(c2, y); draw(y); f.tex(416, y, name, "start")
     return f.svg()
 

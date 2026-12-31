@@ -56,7 +56,7 @@
 **Muunnokset:** $1\,\text{cm}^2 = (0{,}01\,\text{m})^2 = 10^{-4}\,\text{m}^2$, joten $A = 1{,}5 \cdot 10^{-4}\,\text{m}^2$. Lopuksi muutetaan megapascaleiksi: $1\,\text{MPa} = 10^6\,\text{Pa}$.
 **Sijoitus:** $p = \dfrac{600\,\text{N}}{1{,}5 \cdot 10^{-4}\,\text{m}^2} = 4\,000\,000\,\text{Pa} = 4{,}0\,\text{MPa}$
 **Vastaus:** $4{,}0\,\text{MPa}$. Vastauksessa on kaksi merkitsevää numeroa, koska ala $1{,}5\,\text{cm}^2$ on annettu kahdella numerolla.
-**Järkevyys:** Paine on noin $4{,}0\,\text{MPa} / 0{,}101\,\text{MPa} \approx 40$ ilmanpainetta. Verrataan paljaaseen jalkapohjaan, jonka ala on noin $200\,\text{cm}^2$. Se antaisi vain noin $600\,\text{N} / 0{,}02\,\text{m}^2 = 30\,\text{kPa}$. Koron paine on siis yli sata kertaa suurempi. Siksi korko jättää lommon parkettiin.
+**Järkevyys:** Paine on noin $4{,}0\,\text{MPa} / 0{,}101\,\text{MPa} \approx 40$ ilmanpainetta. Verrataan paljaaseen jalkapohjaan, jonka ala on noin $200\,\text{cm}^2$. Se antaisi vain noin $600\,\text{N} / 0{,}02\,\text{m}^2 = 30\,\text{kPa}$. Koron paine on siis yli satakertainen jalkapohjan paineeseen verrattuna. Siksi korko jättää lommon parkettiin.
 
 ## fy3-4-L2-02
 **Annettu:** ylipaine $\Delta p = 350\,\text{kPa}$, $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$

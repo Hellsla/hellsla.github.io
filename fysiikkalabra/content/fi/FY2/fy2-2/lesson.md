@@ -8,7 +8,7 @@
 
 ## Ydinajatus
 ### Energia muuttuu muodosta toiseen
-Energia on suure, jonka avulla kuvataan, mitä systeemissä voi tapahtua. Se esiintyy eri muodoissa, kuten mekaanisena, kemiallisena, sähköisenä, lämpöenergiana, säteilynä ja ydinenergiana (luku *Energialajit ja energian säilyminen*). Arjessa energia kulkee harvoin yhdessä muodossa: se muuttuu muodosta toiseen vaiheiden ketjussa.
+Energia on suure, jonka avulla kuvataan, mitä systeemissä voi tapahtua. Se esiintyy eri muodoissa, kuten mekaanisena energiana, kemiallisena energiana, sähköenergiana, lämpöenergiana, säteilyenergiana ja ydinenergiana (luku *Energialajit ja energian säilyminen*). Arjessa energia kulkee harvoin yhdessä muodossa: se muuttuu muodosta toiseen vaiheiden ketjussa.
 
 Pyöräilijän ketju alkaa Auringosta. Säteilyenergia sitoutuu kasvissa kemialliseksi energiaksi, ja se päätyy kauraan ja aamupuuroon. Lihakset muuttavat puuron kemiallisesta energiasta osan pyörän liikkeeksi, ja pysähtyessä liike-energia muuttuu lopulta renkaiden, jarrujen ja ilman lämpöenergiaksi.
 
@@ -169,7 +169,7 @@ E_\text{lämpö} &= E_\text{alussa} - E_\text{liike} \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Lämpöenergiaksi muuttuu enemmän energiaa kuin liikkeeksi, kuten ihmisen lihasten toiminnassa yleensä: keho lämpenee pyöräillessä. Summa tarkistuu: $110\,\text{kJ} + 340\,\text{kJ} = 450\,\text{kJ}$, eli sama kuin alussa.
+**Järkevyys.** Lämpöenergiaksi muuttuu enemmän energiaa kuin liikkeeksi, kuten ihmisen lihasten toiminnassa yleensä: keho lämpenee pyöräillessä. Tarkistus: $110\,\text{kJ} + 340\,\text{kJ} = 450\,\text{kJ}$ eli yhtä paljon kuin alussa.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että energia kuluu loppuun, kun vauhti hidastuu tai akku tyhjenee. Energia ei kulu eikä katoa. Se muuttaa muotoa, ja suuri osa päätyy lämpönä ympäristöön, josta sitä ei enää helposti saa takaisin hyötykäyttöön.
@@ -177,8 +177,8 @@ Moni ajattelee, että energia kuluu loppuun, kun vauhti hidastuu tai akku tyhjen
 Toinen virhe on laskea yhteen energioita eri yksiköissä, esimerkiksi $1{,}5\,\text{MJ} + 300\,\text{kJ} = 301{,}5$. Etuliite on kerroin, joten energiat muunnetaan ensin samaan yksikköön.
 
 ## Tiivistelmä
-- Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteily, kemiallinen energia, liike-energia ja lämpöenergia.
+- Energia muuttuu ketjussa muodosta toiseen, esimerkiksi säteilyenergiasta kemialliseksi energiaksi, sitten liike-energiaksi ja lopulta lämpöenergiaksi.
 - Energia säilyy (luku *Energialajit ja energian säilyminen*). Monissa todellisissa energianmuunnoksissa osa energiasta muuttuu lämpöenergiaksi, joka siirtyy lämpönä ympäristöön.
 - Energian yksikkö on joule (J). Etuliitteet: $1\,\text{kJ} = 1000\,\text{J}$, $1\,\text{MJ} = 1000\,\text{kJ}$, $1\,\text{GJ} = 1000\,\text{MJ}$ ja $1\,\text{TJ} = 1000\,\text{GJ}$.
 - Etuliite korvataan arvollaan: $2{,}5\,\text{kJ} = 2{,}5 \cdot 1000\,\text{J}$. Energioita lasketaan yhteen samassa yksikössä.
-- Arjen energiat ulottuvat jouleista terajouleihin, ja vertailu tehdään kymmenpotensseina.
+- Arjen energiat ulottuvat jouleista terajouleihin, ja niitä verrataan kymmenpotenssien avulla.

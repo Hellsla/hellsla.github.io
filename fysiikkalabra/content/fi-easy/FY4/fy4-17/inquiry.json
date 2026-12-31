@@ -34,7 +34,7 @@
         },
         {
           "text": "Yläpintaan, koska yläpinnan päällä on vettä.",
-          "feedback": "Yläpinnan päällä on vettä, mutta alapinnan päällä on enemmän vettä. Alapinta on kuution korkeuden verran syvemmällä, joten sen päällä on korkeampi vesipatsas. Paine riippuu syvyydestä. Alapinta on syvemmällä, joten siellä paine on suurempi."
+          "feedback": "Yläpinnan päällä on vettä, mutta paine riippuu syvyydestä eikä siitä, mitä suoraan pinnan päällä on. Alapinta on kuution korkeuden verran syvemmällä, joten siellä paine on suurempi."
         },
         {
           "text": "Molempiin yhtä suurella paineella, koska kuutio on koko ajan samassa vedessä.",
@@ -110,7 +110,7 @@
         "after": "exp-3",
         "min": 2
       },
-      "prompt": "Alumiinikuutiota pidetään tangolla veden alla. Kuutiota työnnetään yhä syvemmälle, kunnes se on kokonaan veden alla. Miten noste muuttuu, kun kuutiota työnnetään vielä syvemmälle?",
+      "prompt": "Alumiinikuutio lasketaan tangon varassa vähitellen veteen, kunnes se on kokonaan veden alla. Miten noste muuttuu, kun kuutiota työnnetään vielä syvemmälle?",
       "choices": [
         {
           "text": "Noste ei muutu, kun kuutio on kokonaan veden alla.",
@@ -526,7 +526,7 @@
       "title": "Sovella uuteen tilanteeseen",
       "fbd": "equations",
       "optional": true,
-      "prompt": "Täytettävän kumiveneen massa on $18{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä. Vene voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
+      "prompt": "Täytettävän kumiveneen massa on $18{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä. Kuorma on suurimmillaan, kun vene kelluu vielä mutta on juuri ja juuri kokonaan veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
       "answer": 282.0,
       "unit": "kg",
       "tolerance": 0.02,

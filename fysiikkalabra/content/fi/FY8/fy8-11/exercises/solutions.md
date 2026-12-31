@@ -69,7 +69,7 @@ $$. Tulos on pienempi kuin deuteriumin ja tritiumin fuusiossa ($17{,}6\,\text{Me
 
 **Vastaus:** $349$ neutronia, ja määrä on keskiarvo, koska yksittäisten neutronien kohtalo on satunnainen.
 
-**Järkevyys:** Joka sukupolvessa katoaa $10\,\%$ neutroneista. Jos vähennys olisi aina $100$ neutronia, määrä olisi nolla, mutta $10\,\%$ lasketaan yhä pienemmästä määrästä, joten jäljellä on vielä noin kolmannes.
+**Järkevyys:** Joka sukupolvessa katoaa $10\,\%$ neutroneista. Jos vähennys olisi aina $100$ neutronia, määrä olisi kymmenennen sukupolven jälkeen nolla, mutta $10\,\%$ lasketaan yhä pienemmästä määrästä, joten jäljellä on vielä noin kolmannes.
 
 ## fy8-11-L1-04
 **Annettu:** atomimassat $m_\text{D} = 2{,}0141018\,\text{u}$, $m_\text{He} = 3{,}0160293\,\text{u}$ ja $m_\text{n} = 1{,}0086649\,\text{u}$
@@ -108,14 +108,14 @@ $$
 
 \end{aligned}
 
-$$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta, mikä on yksi syy siihen, että voimaloihin suunnitellaan juuri tritiumia.
+$$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta, mikä on yksi syy siihen, että fuusiovoimaloissa aiotaan käyttää juuri tritiumia.
 
 ## fy8-11-L1-05
 **Annettu:** neutronin massa $m_\text{n} = 1{,}0086649\,\text{u}$
 
 **Kysytty:** massaa vastaava energia $E$ megaelektronivoltteina
 
-**Periaate:** Massan ja energian ekvivalenssin mukaan jokaista massaa vastaa energia $E = mc^2$, myös levossa olevaa hiukkasta.
+**Periaate:** Massan ja energian ekvivalenssin mukaan jokaista massaa vastaa energia $E = mc^2$, myös levossa olevan hiukkasen massaa.
 
 **Kaava:** $E = m_\text{n} c^2$
 
@@ -125,7 +125,7 @@ $$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta, mikä o
 
 **Vastaus:** $939{,}6\,\text{MeV}$, neljä merkitsevää numeroa kuten muuntokertoimessa $931{,}5\,\tfrac{\text{MeV}}{c^2}$.
 
-**Järkevyys:** Neutronin massa on hieman yli $1\,\text{u}$, joten energian on oltava hieman yli $931{,}5\,\text{MeV}$. Se on noin viisi kertaa yhden fission energia. Fission noin $200\,\text{MeV}$ vastaa siis vain noin $0{,}2\,\text{u}$:n massan pienenemistä, alle $0{,}1\,\%$ uraaniatomin massasta.
+**Järkevyys:** Neutronin massa on hieman yli $1\,\text{u}$, joten energian on oltava hieman yli $931{,}5\,\text{MeV}$. Se on noin viisinkertainen yhden fission energiaan verrattuna. Fission noin $200\,\text{MeV}$ vastaa siis vain noin $0{,}2\,\text{u}$:n massan pienenemistä, alle $0{,}1\,\%$ uraaniatomin massasta.
 
 ## fy8-11-L2-01
 **Annettu:** lämpöteho $P = 4300\,\text{MW}$, aika $t = 365\,\text{d}$, valon nopeus $c = 2{,}998 \cdot 10^{8}\,\tfrac{\text{m}}{\text{s}}$
@@ -142,7 +142,7 @@ $$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta, mikä o
 
 **Vastaus:** $1{,}51\,\text{kg}$, kolme merkitsevää numeroa kuten ajassa $365\,\text{d}$.
 
-**Järkevyys:** Arviolla $4 \cdot 10^{9}\,\text{W} \cdot 3 \cdot 10^{7}\,\text{s} : 9 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2} \approx 1{,}3\,\text{kg}$. Reaktorissa on yli sata tonnia uraania, joten massan muutos on pieni, mutta energiaa vastaa valtava määrä. Yksikkö: $\tfrac{\text{J}}{\text{m}^2/\text{s}^2} = \text{kg}$.
+**Järkevyys:** Arviolla $4 \cdot 10^{9}\,\text{W} \cdot 3 \cdot 10^{7}\,\text{s} : 9 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2} \approx 1{,}3\,\text{kg}$. Reaktorissa on yli sata tonnia uraania, joten massan muutos on pieni, mutta sitä vastaava energia on valtava. Yksikkö: $\tfrac{\text{J}}{\text{m}^2/\text{s}^2} = \text{kg}$.
 
 ## fy8-11-L2-02
 **Annettu:** atomimassat $m_\text{D} = 2{,}0141018\,\text{u}$, $m_\text{T} = 3{,}0160493\,\text{u}$, $m_\text{He} = 4{,}0026033\,\text{u}$ ja $m_\text{n} = 1{,}0086649\,\text{u}$; $1\,\text{u} = 1{,}66054 \cdot 10^{-27}\,\text{kg}$
@@ -197,7 +197,7 @@ $$
 
 **Vastaus:** $3{,}37 \cdot 10^{14}\,\tfrac{\text{J}}{\text{kg}}$, kolme merkitsevää numeroa; atomimassat ovat hyvin tarkkoja, ja muuntokerroin $1{,}602 \cdot 10^{-19}\,\text{J}$ rajoittaa tarkkuuden neljään numeroon.
 
-**Järkevyys:** Kivihiilen lämpöarvo on noin $2{,}9 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}$, joten fuusiopolttoaine vapauttaa noin $10^{7}$-kertaisesti energiaa kilogrammaa kohti. Luvun mukaan fuusio tuottaa noin nelinkertaisesti fissioon verrattuna, ja uraani-235:n fission $8{,}2 \cdot 10^{13}\,\tfrac{\text{J}}{\text{kg}}$ kertaa neljä on noin $3 \cdot 10^{14}\,\tfrac{\text{J}}{\text{kg}}$.
+**Järkevyys:** Kivihiilen lämpöarvo on noin $2{,}9 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}$, joten fuusiopolttoaine vapauttaa kilogrammaa kohti noin $10^{7}$-kertaisen määrän energiaa. Luvun mukaan fuusio tuottaa noin nelinkertaisen määrän energiaa fissioon verrattuna, ja uraani-235:n fission $8{,}2 \cdot 10^{13}\,\tfrac{\text{J}}{\text{kg}}$ kertaa neljä on noin $3 \cdot 10^{14}\,\tfrac{\text{J}}{\text{kg}}$.
 
 ## fy8-11-L2-03
 **Annettu:** reaktio $$
@@ -258,7 +258,7 @@ $$
 
 **Vastaus:** $185\,\text{MeV}$, kolme merkitsevää numeroa kuten luvun esimerkissä; reaktiossa vapautuu kaksi neutronia.
 
-**Järkevyys:** Tulos on samaa suuruusluokkaa kuin esimerkin reaktiossa ($173\,\text{MeV}$): eri jakautumistavoissa vapautuu hieman eri energiat, keskimäärin noin $200\,\text{MeV}$ fissiota kohti, kun myös fissiotuotteiden hajoamiset lasketaan.
+**Järkevyys:** Tulos on samaa suuruusluokkaa kuin esimerkin reaktiossa ($173\,\text{MeV}$): eri jakautumistavoissa vapautuu hieman eri määrä energiaa, keskimäärin noin $200\,\text{MeV}$ fissiota kohti, kun myös fissiotuotteiden hajoamiset lasketaan.
 
 ## fy8-11-L2-04
 **Annettu:** neutronien määrä alussa $N_0 = 1000$, sukupolvessa $40$ määrä $N_{40} = 5000$
@@ -404,9 +404,9 @@ $$
 ## fy8-11-L1-07
 **Kysytty:** miksi fuusio vaatii korkean lämpötilan.
 
-**Periaate:** Atomiytimillä on positiivinen varaus, joten ne hylkivät toisiaan sähköisesti. Ydinvoimat vaikuttavat vain hyvin lyhyellä matkalla, joten ytimien täytyy päästä sen verran lähelle toisiaan. Korkeassa lämpötilassa hiukkasten liike-energia on suuri, ja osa ytimistä pääsee hylkimisestä huolimatta riittävän lähelle.
+**Periaate:** Atomiytimillä on positiivinen varaus, joten ne hylkivät toisiaan sähköisesti. Ydinvoimat vaikuttavat vain hyvin lyhyellä matkalla, joten ytimien täytyy päästä hyvin lähelle toisiaan. Korkeassa lämpötilassa hiukkasten liike-energia on suuri, ja osa ytimistä pääsee hylkimisestä huolimatta riittävän lähelle.
 
-**Mallivastaus:** Ytimet hylkivät toisiaan sähköisesti, joten ne tarvitsevat suuren liike-energian päästäkseen toisiaan lähelle. Kun ytimet ovat tarpeeksi lähellä, lyhyen kantaman ydinvoimat voittavat sähköisen hylkimisen ja ytimet yhtyvät. Lämpötila ei tee ytimistä radioaktiivisia eikä pienennä niiden massaa, eikä aine ole näin kuumana nestettä vaan plasmaa. Massan pieneneminen tapahtuu vasta fuusioreaktiossa, ja siinä vapautuu energiaa.
+**Mallivastaus:** Ytimet hylkivät toisiaan sähköisesti, joten ne tarvitsevat suuren liike-energian päästäkseen lähelle toisiaan. Kun ytimet ovat tarpeeksi lähellä, lyhyen kantaman ydinvoimat voittavat sähköisen hylkimisen ja ytimet yhtyvät. Lämpötila ei tee ytimistä radioaktiivisia eikä pienennä niiden massaa, eikä aine ole näin kuumana nestettä vaan plasmaa. Massan pieneneminen tapahtuu vasta fuusioreaktiossa, ja siinä vapautuu energiaa.
 
 ## fy8-11-L1-08
 **Annettu:** yhden fission energia $Q = 200\,\text{MeV}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
@@ -421,16 +421,16 @@ $$
 
 **Sijoitus:** $Q = 200 \cdot 10^{6} \cdot 1\,\text{eV} = 200 \cdot 10^{6} \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}204 \cdot 10^{-11}\,\text{J}$
 
-**Vastaus:** $3{,}20 \cdot 10^{-11}\,\text{J}$ eli siis $3{,}20$ yksikössä $10^{-11}\,\text{J}$, kolme merkitsevää numeroa kuten energiassa $200\,\text{MeV}$.
+**Vastaus:** $3{,}20 \cdot 10^{-11}\,\text{J}$ eli $3{,}20$ yksikössä $10^{-11}\,\text{J}$, kolme merkitsevää numeroa kuten energiassa $200\,\text{MeV}$.
 
-**Järkevyys:** Gramma uraani-235:tä sisältää $2{,}56 \cdot 10^{21}$ ydintä, joten täysin fissioituessaan se vapauttaa $2{,}56 \cdot 10^{21} \cdot 3{,}2 \cdot 10^{-11}\,\text{J} \approx 8{,}2 \cdot 10^{10}\,\text{J}$. Tämä on luvun $82\,\text{GJ}$, joten yhden fission energia on oikeaa suuruusluokkaa.
+**Järkevyys:** Gramma uraani-235:tä sisältää $2{,}56 \cdot 10^{21}$ ydintä, joten täysin fissioituessaan se vapauttaa $2{,}56 \cdot 10^{21} \cdot 3{,}2 \cdot 10^{-11}\,\text{J} \approx 8{,}2 \cdot 10^{10}\,\text{J}$. Tulos on sama kuin luvussa mainittu $82\,\text{GJ}$, joten yhden fission energia on oikeaa suuruusluokkaa.
 
 ## fy8-11-L2-05
 **Annettu:** neutronimäärät $N_0 = 1000$ ja $N_5 = 1064$ sukupolvissa $0$ ja $5$, kasvukerroin $k$ vakio, kysytty sukupolvi $g = 50$
 
 **Kysytty:** a) kasvukerroin $k$ ja reaktorin kriittisyys, b) neutronien määrä $N_{50}$
 
-**Periaate:** Kun kasvukerroin pysyy samana, neutronien määrä kerrotaan jokaisessa sukupolvessa luvulla $k$. Jos $k < 1$, reaktori on alikriittinen ja ketju sammuu, jos $k = 1$, kriittinen ja määrä pysyy samana, ja jos $k > 1$, ylikriittinen ja määrä kasvaa.
+**Periaate:** Kun kasvukerroin pysyy samana, neutronien määrä kerrotaan jokaisessa sukupolvessa luvulla $k$. Jos $k < 1$, reaktori on alikriittinen ja ketju sammuu. Jos $k = 1$, reaktori on kriittinen ja määrä pysyy samana. Jos $k > 1$, reaktori on ylikriittinen ja määrä kasvaa.
 
 Taulukon peräkkäisten arvojen suhteet vaihtelevat hieman ($1{,}009$–$1{,}016$), koska neutronien kohtalo on satunnainen, joten $k$ määritetään koko jaksolta ensimmäisen ja viimeisen arvon avulla.
 
@@ -442,7 +442,7 @@ Taulukon peräkkäisten arvojen suhteet vaihtelevat hieman ($1{,}009$–$1{,}016
 
 **Vastaus:** Neutroneja on $N_{50} \approx 1860$ kohdan b) mukaan; kasvukerroin on $k = 1{,}012$ ja reaktori ylikriittinen. Kolme merkitsevää numeroa riittää, koska taulukon arvot vaihtelevat satunnaisesti.
 
-**Järkevyys:** Neutronimäärä kasvaa noin $1{,}2\,\%$ sukupolvessa, mikä sopii taulukon kasvuun ($6{,}4\,\%$ viidessä sukupolvessa). Kaksinkertaistumiseen tarvittaisiin yli $55$ sukupolvea, koska $1{,}0125^{55} \approx 1{,}98$, joten $50$ sukupolvessa määrä on hieman alle kaksinkertainen: $1860 < 2000$. Käytössä olevassa reaktorissa säätösauvat pitävät kasvukertoimen luvussa $k = 1$.
+**Järkevyys:** Neutronimäärä kasvaa noin $1{,}2\,\%$ sukupolvessa, mikä sopii taulukon kasvuun ($6{,}4\,\%$ viidessä sukupolvessa). Kaksinkertaistumiseen tarvittaisiin yli $55$ sukupolvea, koska $1{,}0125^{55} \approx 1{,}98$, joten $50$ sukupolvessa määrä on hieman alle kaksinkertainen: $1860 < 2000$. Käytössä olevassa reaktorissa säätösauvat pitävät kasvukertoimen arvossa $k = 1$.
 
 ## fy8-11-L2-06
 **Annettu:** reaktoreiden nettosähkötehot taulukosta ($890\,\text{MW}$, $890\,\text{MW}$, $1600\,\text{MW}$, $507\,\text{MW}$ ja $507\,\text{MW}$), kapasiteettikerroin $0{,}90$, aika $365\,\text{d}$
@@ -488,11 +488,11 @@ $$, ja $90\,\%$ siitä on noin $34{,}6\,\text{TWh}$. Pyöreillä luvuilla $$
 $$.
 
 ## fy8-11-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virhe, kun hän päättelee, ettei fissiossa vapaudu energiaa.
+**Kysytty:** mikä virhe opiskelijan päättelyssä on, kun hän päättelee, ettei fissiossa vapaudu energiaa.
 
-**Periaate:** Nukleonien lukumäärä säilyy ($236 = 236$), joten oppilaan lähtökohta on oikea. Massa ei kuitenkaan ole pelkästään nukleonien lukumäärä kertaa vakio, vaan siihen vaikuttaa sidosenergia. Tuotteissa sidosenergia nukleonia kohti on suurempi kuin uraanissa, joten tuotteiden kokonaismassa on pienempi. Massan ja energian ekvivalenssin mukaan massaero vapautuu energiana, $Q = \Delta m\,c^2$.
+**Periaate:** Nukleonien lukumäärä säilyy ($236 = 236$), joten opiskelijan lähtökohta on oikea. Massa ei kuitenkaan ole pelkästään nukleonien lukumäärä kertaa vakio, vaan siihen vaikuttaa sidosenergia. Tuotteissa sidosenergia nukleonia kohti on suurempi kuin uraanissa, joten tuotteiden kokonaismassa on pienempi. Massan ja energian ekvivalenssin mukaan massaero vapautuu energiana, $Q = \Delta m\,c^2$.
 
-**Mallivastaus:** Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiukemmin sidottuja kuin uraani-235:n nukleonit, joten tuotteiden kokonaismassa on pienempi kuin lähtöaineiden. Massaero vapautuu energiana, joten fissiossa vapautuu energiaa. Nukleonit eivät muutu energiaksi eivätkä katoa, ja massa ja energia ovat ekvivalentteja eivätkä toisistaan erillisiä. Jos tuotteiden nukleonit olisivat löyhemmin sidottuja, massa kasvaisi eikä energiaa vapautuisi.
+**Mallivastaus:** Nukleonien määrä säilyy, mutta tuotteiden nukleonit ovat tiiviimmin sidottuja kuin uraani-235:n nukleonit, joten tuotteiden kokonaismassa on pienempi kuin lähtöaineiden. Massaero vapautuu energiana, joten fissiossa vapautuu energiaa. Nukleonit eivät muutu energiaksi eivätkä katoa, ja massa ja energia ovat ekvivalentteja eivätkä toisistaan erillisiä. Jos tuotteiden nukleonit olisivat löyhemmin sidottuja, massa kasvaisi eikä energiaa vapautuisi.
 
 ## fy8-11-L2-08
 **Kysytty:** vapautuuko energiaa, kun hiili-12-ydin jakautuu kolmeksi helium-4-ytimeksi, ja mikä perustelu sen selittää.
@@ -520,7 +520,7 @@ Tuotteissa nukleonit ovat löyhemmin sidottuja, joten sidosenergia pienenee noin
 Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sidosenergia tarvitaan ytimen hajottamiseen erillisiksi nukleoneiksi. Perustelu, että jakautuminen vaatii aina energiaa, on virheellinen, koska uraani-235:n fissio vapauttaa energiaa. Nukleonien määrä on molemmin puolin $12$, mutta se ei selitä energiaa, koska energia tulee sidosenergian muutoksesta.
 
 ## fy8-11-L3-04
-**Annettu:** aktiivisuus tonnia kohti ajan funktiona (taulukko, esimerkkiaineisto; $t$ lasketaan noin $10$ vuotta poiston jälkeen), tavoitearvo $A_\text{raja} = 100\,\tfrac{\text{TBq}}{\text{t}}$, plutonium-239:n puoliintumisaika $24\,100\,\text{a}$
+**Annettu:** aktiivisuus tonnia kohti ajan funktiona (taulukko, esimerkkiaineisto; $t$ lasketaan hetkestä, joka on noin $10$ vuotta poiston jälkeen), tavoitearvo $A_\text{raja} = 100\,\tfrac{\text{TBq}}{\text{t}}$, plutonium-239:n puoliintumisaika $24\,100\,\text{a}$
 
 **Kysytty:** a) puoliintumisaika $T_{1/2}$, b) aika $t$, jolloin aktiivisuus on $100\,\tfrac{\text{TBq}}{\text{t}}$, c) perustelu
 
@@ -536,7 +536,7 @@ Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sido
 
 **Vastaus:** $250\,\text{a}$ kohdan b) tuloksena (ekstrapolointi ulottuu $50$ vuodesta $250$ vuoteen); puoliintumisaika on $30\,\text{a}$ ja kaksi merkitsevää numeroa riittää, koska suoran sovitus on epätarkka. Kohdassa c) perustelu: noin $250$ vuoden jälkeen aktiivisuuden määräävät pitkäikäiset nuklidit, kuten plutonium-239, jonka aktiivisuus pienenee vain hitaasti. Plutonium-239:n oma aktiivisuus pienenee tuhannesosaan vasta noin $240\,000$ vuodessa, ja siksi polttoaine eristetään Onkaloon pitkäksi aikaa.
 
-**Järkevyys:** Taulukossa aktiivisuus on $30$ vuodessa $15\,050$ eli noin puolet alkuarvosta $30\,000$, joten puoliintumisaika on noin $30\,\text{a}$. Kahdeksan puoliintumisaikaa pienentää aktiivisuuden tekijällä $2^{8} = 256$, ja $30\,000 : 256 \approx 117$, joten $100\,\tfrac{\text{TBq}}{\text{t}}$ saavutetaan noin $250\,\text{a}$ kuluttua. Malli kuvaa vain fissiotuotteita.
+**Järkevyys:** Taulukossa aktiivisuus on $30$ vuoden kohdalla $15\,050$ eli noin puolet alkuarvosta $30\,000$, joten puoliintumisaika on noin $30\,\text{a}$. Kahdeksassa puoliintumisajassa aktiivisuus puolittuu kahdeksan kertaa, joten se jaetaan luvulla $2^{8} = 256$, ja $30\,000 : 256 \approx 117$, joten $100\,\tfrac{\text{TBq}}{\text{t}}$ saavutetaan noin $250\,\text{a}$ kuluttua. Malli kuvaa vain fissiotuotteita.
 
 ## fy8-11-L3-05
 **Annettu:** (toinen reaktori) nettosähköteho $P_\text{s} = 507\,\text{MW}$, hyötysuhde $\eta = 0{,}33$, käyttöaika $92\,\%$ vuodesta ($365\,\text{d}$), fission energia $Q = 200\,\text{MeV}$, $m_\text{U} = 235{,}0439282\,\text{u}$, $1\,\text{u} = 1{,}66054 \cdot 10^{-27}\,\text{kg}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, kivihiilen lämpöarvo $29\,\tfrac{\text{MJ}}{\text{kg}}$
@@ -577,7 +577,7 @@ $$, joten $N = \dfrac{4{,}457 \cdot 10^{16}\,\text{J}}{3{,}204 \cdot 10^{-11}\,\
 
 **Vastaus:** $540\,\text{kg}$ kohdan b) tuloksena; kaksi merkitsevää numeroa, koska hyötysuhde $0{,}33$ ja käyttöaika $92\,\%$ on annettu kahdella numerolla. Kohdassa a) lämpöteho on $1500\,\text{MW}$ ja jäähdytysveteen siirtyy $1000\,\text{MW}$ (samat kaksi merkitsevää numeroa).
 
-Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktioissa energia on miljoonia elektronivoltteja atomia kohti ja palamisessa elektronivoltin luokkaa, joten hiiltä tarvitaan noin $2{,}8$ miljoonaa kertaa enemmän massaa kuin uraani-235:tä.
+Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktioissa energia on miljoonia elektronivoltteja atomia kohti ja palamisessa elektronivoltin luokkaa, joten tarvittavan hiilen massa on noin $2{,}8$ miljoonaa kertaa niin suuri kuin uraani-235:n.
 
 **Järkevyys:** Luvun mukaan gramma uraani-235:tä vapauttaa noin $82\,\text{GJ}$. Energia $4{,}457 \cdot 10^{16}\,\text{J}$ jaettuna luvulla $8{,}2 \cdot 10^{10}\,\tfrac{\text{J}}{\text{g}}$ on noin $5{,}4 \cdot 10^{5}\,\text{g} = 540\,\text{kg}$, mikä täsmää. Jäähdytysveteen siirtyvä teho on suurempi kuin sähköteho, mikä sopii hyötysuhteeseen $0{,}33$, koska $1029 > 507$.
 
@@ -590,7 +590,7 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Kuvaajan lukeminen:** Kun $A = 200$, käyrä kulkee ruudukon viivan $7{,}9\,\text{MeV}$ kohdalla, ja kun $A = 100$, viivan $8{,}7\,\text{MeV}$ kohdalla. Lukutarkkuus on ruudukon väli $0{,}1\,\text{MeV}$. Sidosenergia nukleonia kohti on siis $\varepsilon_{200} = 7{,}9\,\text{MeV}$ ja $\varepsilon_{100} = 8{,}7\,\text{MeV}$.
 
-**Kaava:** Sidosenergia on $E_\text{B} = A\,\varepsilon$, ja energia vapautuu sidosenergioiden erotuksena $Q = E_\text{B,loppu} - E_\text{B,alku}$. Kummallakin puolella on $200$ nukleonia, joten $Q = 200\,\varepsilon_{100} - 200\,\varepsilon_{200}$ eli $Q = A\,(\varepsilon_{100} - \varepsilon_{200})$.
+**Kaava:** Sidosenergia on $E_\text{B} = A\,\varepsilon$, ja vapautuva energia on sidosenergioiden erotus $Q = E_\text{B,loppu} - E_\text{B,alku}$. Kummallakin puolella on $200$ nukleonia, joten $Q = 200\,\varepsilon_{100} - 200\,\varepsilon_{200}$ eli $Q = A\,(\varepsilon_{100} - \varepsilon_{200})$.
 
 **Muunnokset:** Ei tarvita: sidosenergia nukleonia kohti on jo megaelektronivoltteina.
 
@@ -598,14 +598,14 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Vastaus:** $160\,\text{MeV}$. Lukemat ovat ruudukon tarkkuudella, joten tulos on arvio, jonka epävarmuus on noin $\pm 20\,\text{MeV}$, ja kaksi merkitsevää numeroa riittää.
 
-**Järkevyys:** Jos uraani-235:n jakautuessa ei vapautuisi neutroneja, sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$, joten $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmän ytimen jakautumisessa kasvu on pienempi ja energia vähän vähemmän. Energia on positiivinen ja satojen miljoonien elektronivolttien luokkaa, kuten raskaiden ytimien fissiossa.
+**Järkevyys:** Jos uraani-235:n jakautuessa ei vapautuisi neutroneja, sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$, joten $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmän ytimen jakautumisessa kasvu on pienempi ja energiaa vapautuu hieman vähemmän. Energia on positiivinen ja satojen miljoonien elektronivolttien luokkaa, kuten raskaiden ytimien fissiossa.
 
 ## fy8-11-L3-06
 **Annettu:** kuvaaja aktiivisuudesta ajan funktiona, alkuaktiivisuus $A_0 = 720\,\text{kBq}$, tavoite $A = 0{,}1\,\%\,A_0$
 
 **Kysytty:** a) puoliintumisaika $T_{1/2}$, b) aika $t$ tunteina, jolloin $A = 0{,}1\,\%\,A_0$
 
-**Periaate:** Aktiivisuus noudattaa hajoamislakia ja puolittuu jokaisessa puoliintumisajassa (luku *Hajoamislaki ja puoliintumisaika*). Kuvan aikaväli on vain $20\,\text{h}$, joten tavoitteeseen pääseminen vaatii ekstrapolointia: se on perusteltua, koska tehtävässä oletetaan hajoamislain pätevän myös kuvan ulkopuolella.
+**Periaate:** Aktiivisuus noudattaa hajoamislakia ja puolittuu jokaisen puoliintumisajan aikana (luku *Hajoamislaki ja puoliintumisaika*). Kuvan aikaväli on vain $20\,\text{h}$, joten tavoitteeseen pääseminen vaatii ekstrapolointia: se on perusteltua, koska tehtävässä oletetaan hajoamislain pätevän myös kuvan ulkopuolella.
 
 **Kuvaajan lukeminen:** Alkuarvo on $720\,\text{kBq}$, joten puolet siitä on $360\,\text{kBq}$. Käyrä on tässä korkeudessa kohdassa $t = 5{,}0\,\text{h}$, joten $T_{1/2} = 5{,}0\,\text{h}$. Tarkistus: kohdassa $10\,\text{h}$ käyrä on noin $180\,\text{kBq}$ eli neljäsosa alkuarvosta.
 

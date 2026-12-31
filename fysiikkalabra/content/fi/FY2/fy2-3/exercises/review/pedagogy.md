@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0c80927c227cb204
+CONTENT-HASH: 328c47bb70e95856
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Keskitehon periaate on nyt oikein ja selittää, ettei tasaisuutta tarvita.
-- Hevosvoimatehtävän vastaus on selkeä ilman toleranssimainintaa.
+compact delta review: palautteen uusi virke selkeä.

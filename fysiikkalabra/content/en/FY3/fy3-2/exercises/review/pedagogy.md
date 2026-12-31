@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8125eb0a834d821b
+CONTENT-HASH: e19eaf42abbaea97
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: "25.48 cm before rounding" now matches the substitution line; answer 25 cm unchanged.
-- Approximate-equality signs mark the rounded power and energy values correctly; the chain stays followable.
-- Judged from the packet diff; captures not opened.
+Ainoa muutos, ratkaisun L2-07 järkevyyslause ("about a tenth"); englanti on luontevaa.

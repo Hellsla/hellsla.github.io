@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8e0732f0b5b9a9db
+CONTENT-HASH: f7a90ac3612b6d15
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta is the hyphen fix "tuotanto-osuuksien" in L3-06 task and solution; correct, meaning unchanged.
+compact delta review: items 16 and 17, rounding reason and part e answer match the question.

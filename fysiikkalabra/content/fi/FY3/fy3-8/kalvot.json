@@ -172,7 +172,7 @@
      "f": false
     }
    ],
-   "notes": "Kaksi kertaa pidemmässä sauvassa on kaksi kertaa enemmän hiukkasvälejä. Jäähtyessä $\\Delta T < 0$, joten myös $\\Delta l < 0$."
+   "notes": "Kaksi kertaa niin pitkässä sauvassa on kaksi kertaa niin paljon hiukkasvälejä. Jäähtyessä $\\Delta T < 0$, joten myös $\\Delta l < 0$."
   },
   {
    "type": "pohdi",
@@ -420,7 +420,7 @@
   {
    "type": "tilanne",
    "id": "kooste",
-   "title": "Kolme asiaa mukaan",
+   "title": "Muista nämä kolme asiaa",
    "box": "Kooste",
    "cols": "c46",
    "left": [

@@ -42,7 +42,7 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$, joten tulos sopii.
 **Muunnokset:** Teho watteina saadaan, kun energia on jouleina ja aika sekunteina: $60\,\text{kJ} = 60 \cdot 1000\,\text{J} = 60\,000\,\text{J}$.
 **Sijoitus:** $P = \dfrac{60\,000\,\text{J}}{40\,\text{s}} = 1500\,\tfrac{\text{J}}{\text{s}} = 1500\,\text{W}$
 **Vastaus:** $1500\,\text{W}$ eli $1{,}5\,\text{kW}$, kaksi merkitsevää numeroa, koska arvot luetaan ruudukon viivoilta kahden numeron tarkkuudella.
-**Järkevyys:** Suora A nousee $20\,\text{s}$:ssa $30\,\text{kJ}$, eli sekunnissa $1{,}5\,\text{kJ} = 1500\,\text{J}$, mikä on sama tulos. Suora B nousee $80\,\text{s}$:ssa vain $40\,\text{kJ}$, joten sen teho on $500\,\text{W}$, kolmasosa A:n tehosta, ja sen suora on loivempi. Tällainen teho on esimerkiksi pienellä lämmittimellä.
+**Järkevyys:** Suora A nousee $20\,\text{s}$:ssa $30\,\text{kJ}$, eli sekunnissa $1{,}5\,\text{kJ} = 1500\,\text{J}$, mikä on sama tulos. Suora B nousee $80\,\text{s}$:ssa vain $40\,\text{kJ}$, joten laitteen B teho on $500\,\text{W}$, kolmasosa laitteen A tehosta, ja sen suora on loivempi. Tällainen teho on esimerkiksi pienellä lämmittimellä.
 
 ## fy2-3-L1-05
 **Annettu:** teho $P = 1{,}5\,\text{kW}$, aika $t = 2{,}0\,\text{h}$
@@ -77,7 +77,7 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$, joten tulos sopii.
 ## fy2-3-L2-03
 **Annettu:** energia $E = 0{,}40\,\text{kWh}$, aika $t = 20\,\text{min}$
 **Kysytty:** keskiteho $P$ watteina
-**Periaate:** Teho on energia jaettuna ajalla. Yksiköiden pitää olla jouleja ja sekunteja, jotta tulos on wateissa.
+**Periaate:** Teho on energia jaettuna ajalla. Yksiköiden pitää olla jouleja ja sekunteja, jotta tulos on watteina.
 **Kaava:** $P = \dfrac{E}{t}$
 **Muunnokset:** $0{,}40\,\text{kWh} = 0{,}40 \cdot 1000\,\text{W} \cdot 3600\,\text{s} = 1\,440\,000\,\text{J}$ ja $20\,\text{min} = 20 \cdot 60\,\text{s} = 1200\,\text{s}$.
 **Sijoitus:** $P = \dfrac{1\,440\,000\,\text{J}}{1200\,\text{s}} = 1200\,\text{J/s} = 1200\,\text{W}$
@@ -92,11 +92,11 @@ $$. Vedenkeittimen tyypillinen teho on noin $2\,\text{kW}$, joten tulos sopii.
 **Muunnokset:** $6 \cdot 1{,}5\,\text{W} = 9{,}0\,\text{W}$, ja sijoittamalla $1\,\text{W} = 10^{-3}\,\text{kW}$ saadaan $9{,}0\,\text{W} = 9{,}0 \cdot 10^{-3}\,\text{kW} = 0{,}0090\,\text{kW}$.
 **Sijoitus:** $E = 0{,}0090\,\text{kW} \cdot 8760\,\text{h} = 78{,}84\,\text{kWh}$
 **Vastaus:** $79\,\text{kWh}$, kaksi merkitsevää numeroa kuten tehossa $1{,}5\,\text{W}$.
-**Järkevyys:** Yhdeksän wattia kuluttaa vuorokaudessa $9\,\text{W} \cdot 24\,\text{h} = 216\,\text{Wh} \approx 0{,}22\,\text{kWh}$, ja $365\,\text{vrk}$ aikana noin $80\,\text{kWh}$. Hinta olisi noin $16\,\text{€}$ vuodessa, joten pieni teho maksaa, kun se kestää koko vuoden.
+**Järkevyys:** Yhdeksän wattia kuluttaa vuorokaudessa $9\,\text{W} \cdot 24\,\text{h} = 216\,\text{Wh} \approx 0{,}22\,\text{kWh}$, ja $365\,\text{vrk}$:n aikana noin $80\,\text{kWh}$. Hinta olisi noin $16\,\text{€}$ vuodessa, joten pienikin teho maksaa, kun laitteet ovat päällä koko vuoden.
 
 ## fy2-3-L3-01
 **Annettu:** hehkulampun teho $60\,\text{W}$, LEDin $8{,}0\,\text{W}$, käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $365\,\text{vrk}$, hinta $0{,}20\,\text{€/kWh}$
-**Kysytty:** vuodessa säästyvä hinta euroina
+**Kysytty:** vuodessa säästyvä rahamäärä euroina
 **Periaate:** Säästö on kahden lampun energiankulutuksen erotus kertaa hinta. Teho on molemmilla tasainen, joten energia on teho kertaa aika.
 **Kaava:** $E = P\,t$, joten $\Delta E = E_1 - E_2 = P_1\,t - P_2\,t = (P_1 - P_2)\,t$, ja $\text{säästö} = \Delta E \cdot \text{yksikköhinta}$
 **Muunnokset:** $P_1 - P_2 = 60\,\text{W} - 8{,}0\,\text{W} = 52\,\text{W} = 52 \cdot 10^{-3}\,\text{kW} = 0{,}052\,\text{kW}$ ja $t = 4{,}0\,\text{h} \cdot 365 = 1460\,\text{h}$.
@@ -119,12 +119,12 @@ $$, ja $75 \cdot 0{,}20\,\text{€} = 15\,\text{€}$. LED-lamppu maksaa kaupass
 **Vastaus:** $340\,\text{W}$ (eli $3{,}4 \cdot 10^{2}\,\text{W}$), kaksi merkitsevää numeroa kuten energiassa.
 **Järkevyys:** Jos vedenkeitin ($2000\,\text{W}$) olisi päällä koko ajan, keskiteho olisi $2000\,\text{W}$; kotitalouden $340\,\text{W}$ vastaa noin neljän television ($4 \cdot 80\,\text{W} = 320\,\text{W}$) jatkuvaa käyttöä.
 
-Kulutus kertyy lyhyistä suuritehoisista ja pitkistä pienitehoisista hetkistä, joten keskiteho on pieni verrattuna laitteiden nimellistehojen summaan.
+Kulutus kertyy lyhyistä jaksoista, joina teho on suuri, ja pitkistä jaksoista, joina teho on pieni, joten keskiteho on pieni verrattuna laitteiden nimellistehojen summaan.
 
 ## fy2-3-L3-03
 **Annettu:** kulutus $18\,\text{kWh}$ sadalla kilometrillä, lataus teholla $2{,}3\,\text{kW}$ ajan $8{,}0\,\text{h}$, häviöt jätetään huomiotta
 **Kysytty:** matka $s$ kilometreinä
-**Periaate:** Ensin lasketaan latausenergia tasaisella teholla, $E = P\,t$. Sitten kysytään, kuinka monta sadan kilometrin matkaa energia riittää, kun jokainen kuluttaa $18\,\text{kWh}$.
+**Periaate:** Ensin lasketaan latausenergia tasaisella teholla, $E = P\,t$. Sitten lasketaan, kuinka moneen sadan kilometrin matkaan energia riittää, kun jokaiseen kuluu $18\,\text{kWh}$.
 **Kaava:** $E = P\,t$. Kulutus sadalla kilometrillä on $k = \dfrac{E}{s} \cdot 100\,\text{km}$, josta $s = \dfrac{E}{k} \cdot 100\,\text{km}$ ja edelleen $s = \dfrac{P\,t}{k} \cdot 100\,\text{km}$, missä $k = 18\,\text{kWh}$
 **Muunnokset:** Ei tarvita: teho on kilowatteina ja aika tunteina, joten energia on kilowattitunteina.
 **Sijoitus:** $E = 2{,}3\,\text{kW} \cdot 8{,}0\,\text{h} = 18{,}4\,\text{kWh}$ ja $s = \dfrac{18{,}4\,\text{kWh}}{18\,\text{kWh}} \cdot 100\,\text{km} = 102{,}2\,\text{km}$
@@ -132,7 +132,7 @@ Kulutus kertyy lyhyistä suuritehoisista ja pitkistä pienitehoisista hetkistä,
 **Järkevyys:** Latausenergia $18{,}4\,\text{kWh}$ on hieman suurempi kuin yhden sadan kilometrin kulutus $18\,\text{kWh}$, joten matka on hieman yli $100\,\text{km}$. Yöllinen pistorasialataus antaa siis noin päivän ajomatkan.
 
 ## fy2-3-L1-06
-**Kysytty:** mikä väite kahden eri tehoisen laitteen vertailusta on oikein.
+**Kysytty:** mikä väite kahden eritehoisen laitteen vertailusta on oikein.
 **Periaate:** Teho on muuntuneen energian ja ajan osamäärä, $P = \Delta E : \Delta t$, joten $1\,\text{W} = 1\,\text{J/s}$. Teho kertoo, paljonko energiaa muuntuu aikayksikössä. Kulutettu energia riippuu myös ajasta: $E = P\,t$.
 **Mallivastaus:** Laite B muuntaa energiaa joka sekunti kaksi kertaa niin paljon kuin laite A, koska $2{,}0\,\text{kW} = 2 \cdot 1{,}0\,\text{kW}$.
 
@@ -142,7 +142,7 @@ Kilowatti on tehon yksikkö; energian yksikkö on esimerkiksi kilowattitunti, jo
 
 ## fy2-3-L1-07
 **Kysytty:** mitä origosta lähtevän energia–aika-suoran jyrkkyys kertoo.
-**Periaate:** Suoran jyrkkyys eli kulmakerroin on $\Delta E : \Delta t$, ja tämä osamäärä on teho. Laite muuntaa energiaa tasaisesti, joten energia on ajan suoraan verrannollinen funktio ja suoran jyrkkyys on sama joka kohdassa.
+**Periaate:** Suoran jyrkkyys eli kulmakerroin on $\Delta E : \Delta t$, ja tämä osamäärä on teho. Laite muuntaa energiaa tasaisesti, joten energia on suoraan verrannollinen aikaan ja suoran jyrkkyys on sama joka kohdassa.
 **Mallivastaus:** Jyrkkyys kertoo laitteen tehon. Mitä jyrkemmin suora nousee, sitä enemmän energiaa muuntuu sekunnissa.
 
 Jyrkkyys ei ole kokonaisenergia, koska kokonaisenergia luetaan suoran korkeudesta tietyllä hetkellä. Se ei myöskään ole aika, koska aika on vaaka-akselilla, eikä kuvaajasta voi päätellä laitteen painoa.
@@ -160,7 +160,7 @@ Jyrkkyys ei ole kokonaisenergia, koska kokonaisenergia luetaan suoran korkeudest
 ## fy2-3-L2-05
 **Annettu:** taulukon laitteet: jääkaappi $100\,\text{W}$ ja $8{,}0\,\text{h}$, televisio $80\,\text{W}$ ja $3{,}5\,\text{h}$, kannettava tietokone $50\,\text{W}$ ja $6{,}0\,\text{h}$, vedenkeitin $2000\,\text{W}$ ja $0{,}20\,\text{h}$, hiustenkuivain $1800\,\text{W}$ ja $0{,}10\,\text{h}$
 **Kysytty:** vuorokauden kokonaisenergia $E$ kilowattitunteina sekä eniten energiaa kuluttava laite
-**Periaate:** Jokainen laite käy tasaisella teholla, joten sen energia on teho kertaa aika, $E = P\,t$. Kokonaisenergia on laitteiden energioiden summa. Eniten kuluttaa se laite, jonka tulo $P\,t$ on suurin, ei välttämättä suurimman tehon laite.
+**Periaate:** Jokainen laite käy tasaisella teholla, joten sen energia on teho kertaa aika, $E = P\,t$. Kokonaisenergia on laitteiden energioiden summa. Eniten kuluttaa se laite, jonka tulo $P\,t$ on suurin, eikä se välttämättä ole laite, jonka teho on suurin.
 **Kaava:** $E = P\,t$ ja $E_\text{yht} = E_1 + E_2 + \dots$, joten $E_\text{yht} = P_1\,t_1 + P_2\,t_2 + \dots$
 **Muunnokset:** Lasketaan wattitunteina ja muunnetaan lopuksi: $1\,\text{Wh} = 10^{-3}\,\text{kWh}$.
 **Sijoitus:**
@@ -177,22 +177,22 @@ Summa on $$
 \end{aligned}
 $$, joten $E_\text{yht} = 1960 \cdot 10^{-3}\,\text{kWh} = 1{,}96\,\text{kWh}$.
 **Vastaus:** $1{,}96\,\text{kWh}$ eli noin $2{,}0\,\text{kWh}$. Eniten energiaa kuluttaa jääkaappi, $0{,}80\,\text{kWh}$, vaikka sen teho $100\,\text{W}$ on pienempi kuin keittimen ja kuivaimen. Syy on pitkä käyntiaika.
-**Järkevyys:** Keitin ja kuivain ovat tehokkaimmat, mutta ne käyvät vain lyhyen aikaa: yhteensä $0{,}58\,\text{kWh}$. Vuorokauden kulutus on muutaman kilowattitunnin luokkaa, mikä sopii kotitaloudelle, jonka vuosikulutus on tuhansia kilowattitunteja.
+**Järkevyys:** Keittimen ja kuivaimen tehot ovat suurimmat, mutta laitteet käyvät vain lyhyen aikaa ja kuluttavat yhteensä $0{,}58\,\text{kWh}$. Vuorokauden kulutus on muutaman kilowattitunnin luokkaa, mikä sopii kotitaloudelle, jonka vuosikulutus on tuhansia kilowattitunteja.
 
 ## fy2-3-L2-06
-**Annettu:** oppilaan ratkaisu $E = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}$, teho $P = 2{,}0\,\text{kW}$, aika $t = 90\,\text{min}$
+**Annettu:** opiskelijan ratkaisu $E = 2{,}0\,\text{kW} \cdot 90 = 180\,\text{kWh}$, teho $P = 2{,}0\,\text{kW}$, aika $t = 90\,\text{min}$
 **Kysytty:** virhe ratkaisussa ja oikea energia $E$ kilowattitunteina
-**Periaate:** Kaava $E = P\,t$ antaa tuloksen kilowattitunteina vain, jos aika on tunteina. Oppilas kertoi kilowatit minuuteilla mutta nimesi tuloksen kilowattitunneiksi, joten yksikkö ei täsmää. Tulos $180\,\text{kWh}$ on myös epäuskottava: se vastaisi uunia, joka käy $90\,\text{h}$.
+**Periaate:** Kaava $E = P\,t$ antaa tuloksen kilowattitunteina vain, jos aika on tunteina. Opiskelija kertoi kilowatit minuuteilla mutta nimesi tuloksen kilowattitunneiksi, joten yksikkö ei täsmää. Tulos $180\,\text{kWh}$ on myös epäuskottava: se vastaisi uunia, joka käy $90\,\text{h}$.
 **Kaava:** $E = P\,t$
 **Muunnokset:** $1\,\text{min} = 1\,\text{h} : 60$, joten $90\,\text{min} = 90 \cdot (1\,\text{h} : 60) = 1{,}5\,\text{h}$.
 **Sijoitus:** $E = 2{,}0\,\text{kW} \cdot 1{,}5\,\text{h} = 3{,}0\,\text{kWh}$
 **Vastaus:** $3{,}0\,\text{kWh}$, kaksi merkitsevää numeroa kuten tehossa. Virhe oli se, että aikaa ei muunnettu tunneiksi.
-**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$, joten puolentoista tunnin aikana kuluu hieman enemmän, $3{,}0\,\text{kWh}$. Oppilaan tulos olisi $60$-kertainen, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
+**Järkevyys:** Tunnissa uuni kuluttaa $2{,}0\,\text{kWh}$, joten puolessatoista tunnissa kuluu puolitoista kertaa niin paljon, $3{,}0\,\text{kWh}$. Opiskelijan tulos olisi $60$-kertainen, koska minuutteja on $60$ kertaa niin monta kuin tunteja.
 
 ## fy2-3-L2-07
 **Annettu:** taulukon mittauspisteet $(t;\ E)$: $(0\,\text{min};\ 0{,}00\,\text{kWh})$, $(10\,\text{min};\ 0{,}31\,\text{kWh})$, $(20\,\text{min};\ 0{,}59\,\text{kWh})$, $(30\,\text{min};\ 0{,}91\,\text{kWh})$, $(40\,\text{min};\ 1{,}19\,\text{kWh})$ ja $(50\,\text{min};\ 1{,}51\,\text{kWh})$
 **Kysytty:** lämmittimen teho $P$ watteina sovitetun suoran kulmakertoimesta
-**Periaate:** Lämmitin muuntaa energiaa tasaisesti, joten pisteiden pitäisi olla suoralla $E = P\,t$ ja suoran kulmakerroin on teho. Mittauksessa on pientä hajontaa, joten suora piirretään pisteiden joukon keskeltä eikä yhdistetä pisteitä toisiinsa.
+**Periaate:** Lämmitin muuntaa energiaa tasaisesti, joten pisteiden pitäisi olla suoralla $E = P\,t$ ja suoran kulmakerroin on teho. Mittauksessa on pientä hajontaa, joten suora piirretään pistejoukon läpi mahdollisimman läheltä kaikkia pisteitä. Pisteitä ei yhdistetä toisiinsa.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0\,\text{min};\ 0{,}00\,\text{kWh})$ ja $(50\,\text{min};\ 1{,}50\,\text{kWh})$ kautta. Ne luetaan suoralta ja valitaan kaukana toisistaan.
 **Kaava:** $P = \dfrac{\Delta E}{\Delta t}$
 **Muunnokset:** $50\,\text{min} = 50 \cdot (1\,\text{h} : 60) = \tfrac{5}{6}\,\text{h}$, joten $\Delta t = 0{,}833\,\text{h}$. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
@@ -224,11 +224,11 @@ $$, joten $E = 2800\,\text{MW} \cdot 1\,\text{h} = 2800\,\text{MWh} = 2800 \cdot
 Vaje kasvaa nopeasti aamulla ja pienenee puolenpäivän aikaan, joten tehtävään sopii nopeasti säädettävä voimalaitos, kuten vesivoimala.
 
 Tuulivoima ei sovi, koska se riippuu säästä, eikä ydinvoimala, koska se on tasaista perusvoimaa.
-**Järkevyys:** Yksittäisen vesivoimalan teho on kymmeniä megawatteja (enintään noin $200\,\text{MW}$), joten $800\,\text{MW}$ on useiden laitosten yhteisteho, mikä on uskottava Suomen kokoiselle järjestelmälle. Energia $2{,}8\,\text{GWh}$ on huipputunnin vajeen $0{,}8\,\text{GWh}$ kolme–neljä kertaa, mikä sopii viiden tunnin vajeeseen, joka on suurimmillaan kahtena tuntina.
+**Järkevyys:** Yksittäisen vesivoimalan teho on kymmeniä megawatteja (enintään noin $200\,\text{MW}$), joten $800\,\text{MW}$ on useiden laitosten yhteisteho, mikä on uskottava Suomen kokoiselle järjestelmälle. Energia $2{,}8\,\text{GWh}$ on kolme ja puoli kertaa niin suuri kuin huipputunnin vaje $0{,}8\,\text{GWh}$. Se on uskottavaa, koska vaje kestää viisi tuntia mutta on suurimmillaan vain kahtena niistä.
 
 ## fy2-3-L3-05
 **Annettu:** taulukon jaksot, joissa kompressori käy $11{,}5$, $12{,}0$, $11{,}5$ ja $12{,}0\,\text{min}$ ja on seis $18{,}0$, $18{,}5$, $17{,}5$ ja $18{,}0\,\text{min}$; käyntiteho $P = 100\,\text{W}$; uuden jääkaapin vuosikulutus $130\,\text{kWh}$; hinta $0{,}20\,\text{€/kWh}$; vuosi $8760\,\text{h}$
-**Kysytty:** vanhan jääkaapin keskiteho ja vuosikulutus sekä uuteen vaihtamalla säästyvä hinta euroina; kannattavuuden arvio
+**Kysytty:** vanhan jääkaapin keskiteho ja vuosikulutus sekä vuodessa säästyvä rahamäärä euroina, kun jääkaappi vaihdetaan uuteen; kannattavuuden arvio
 **Periaate:** Kompressori käy teholla $100\,\text{W}$ vain osan ajasta, joten keskiteho on käyntiteho kerrottuna käyntiajan osuudella kokonaisajasta.
 
 Vuosikulutus on keskiteho kertaa vuoden aika, ja säästö on kulutusten erotus kertaa hinta. Malli olettaa, että mitatut jaksot kuvaavat koko vuotta.
@@ -259,10 +259,10 @@ $$, joten osuus on $\dfrac{47{,}0}{119{,}0} = 0{,}395$. Keskiteho on $P_\text{ka
 $$.
 **Vastaus:** Keskiteho on noin $40\,\text{W}$, vuosikulutus noin $350\,\text{kWh}$ ja säästö noin $43\,\text{€}$ vuodessa, kaksi merkitsevää numeroa.
 
-Uusi $600\,\text{€}$ jääkaappi maksaisi itsensä takaisin vasta ajassa $600\,\text{€} : 43\,\text{€/a} \approx 14\,\text{a}$, joten pelkän sähkön säästön vuoksi hankinta ei kannata, jos vanha jääkaappi toimii.
+Uusi $600\,\text{€}$ maksava jääkaappi maksaisi itsensä takaisin vasta ajassa $600\,\text{€} : 43\,\text{€/a} \approx 14\,\text{a}$, joten pelkän sähkön säästön vuoksi hankinta ei kannata, jos vanha jääkaappi toimii.
 
-Tulokseen vaikuttavat oletukset: mitattu neljä jaksoa on edustava, eikä huoneen lämpötila, oven avaaminen tai jään kertyminen muuta käyntiaikaa vuoden mittaan, ja muut kulutukset kuten valo ja sulatus jätetään huomiotta.
-**Järkevyys:** Keskiteho $40\,\text{W}$ on alle puolet käyntitehosta, koska kompressori käy noin kaksi viidesosaa ajasta. Jääkaapin vuosikulutus muutamia satoja kilowattitunteja on tyypillinen vanhalle laitteelle, ja sähkön hinta $0{,}20\,\text{€/kWh}$ antaa muutaman kymmenen euron vuosikustannuksen.
+Tulokseen vaikuttavat oletukset: mitatut neljä jaksoa edustavat koko vuotta, eikä huoneen lämpötila, oven avaaminen tai jään kertyminen muuta käyntiaikaa vuoden mittaan. Lisäksi muu kulutus, kuten valo ja sulatus, jätetään huomiotta.
+**Järkevyys:** Keskiteho $40\,\text{W}$ on alle puolet käyntitehosta, koska kompressori käy noin kaksi viidesosaa ajasta. Muutaman sadan kilowattitunnin vuosikulutus on tyypillinen vanhalle jääkaapille, ja sähkön hinta $0{,}20\,\text{€/kWh}$ antaa muutaman kymmenen euron vuosikustannuksen.
 
 ## fy2-3-L2-08
 **Kysytty:** miten kiukaan teho $P$ muuttuu, kun sama energia $E$ muunnetaan puolessa ajasta.
@@ -298,12 +298,12 @@ Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho 
 **Muunnokset:** $P = 5{,}0 \cdot 735{,}5\,\text{W} = 3677{,}5\,\text{W}$ ja $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Lopuksi $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Sijoitus:** $\Delta E = 3677{,}5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6{,}6\,\text{MJ}$
 **Vastaus:** Moottori tuottaa mekaanista energiaa noin $6{,}6\,\text{MJ}$. Hevosvoiman arvo $735{,}5\,\text{W}$ on MAFY-taulukosta (yksikkömuunnoksia); eri taulukoiden arvot poikkeavat hieman toisistaan.
-**Järkevyys:** Karkea arvio: $3{,}7\,\text{kW} \cdot 1800\,\text{s} \approx 6{,}7\,\text{MJ}$. Teho on noin $3{,}7\,\text{kW}$, lähes kaksi kertaa vedenkeittimen tehon suuruinen, ja puolessa tunnissa energiaa muuntuu noin $1{,}8\,\text{kWh}$, mikä on järkevä määrä.
+**Järkevyys:** Karkea arvio: $3{,}7\,\text{kW} \cdot 1800\,\text{s} \approx 6{,}7\,\text{MJ}$. Teho on noin $3{,}7\,\text{kW}$, lähes kaksi kertaa niin suuri kuin vedenkeittimen teho, ja puolessa tunnissa energiaa muuntuu noin $1{,}8\,\text{kWh}$, mikä on järkevä määrä.
 
 ## fy2-3-L1-10
 **Annettu:** kuvaajasta luetut pisteet: suora A kulkee pisteiden $(40\,\text{s};\ 60\,\text{kJ})$ ja $(80\,\text{s};\ 120\,\text{kJ})$ kautta, suora B pisteiden $(0\,\text{s};\ 0\,\text{kJ})$ ja $(80\,\text{s};\ 40\,\text{kJ})$ kautta
 **Kysytty:** tehojen suhde $P_\text{A}/P_\text{B}$
-**Periaate:** Kun laite muuntaa energiaa tasaisesti, energia-aikakuvaajan suoran kulmakerroin on laitteen teho: teho on muuntunut energia jaettuna ajalla. Suhde saadaan jakamalla tehot keskenään.
+**Periaate:** Kun laite muuntaa energiaa tasaisesti, energia–aika-kuvaajan suoran kulmakerroin on laitteen teho: teho on muuntunut energia jaettuna ajalla. Suhde saadaan jakamalla tehot keskenään.
 **Kuvaajan lukeminen:** Jyrkempi suora on A ja loivempi B. Pisteet ovat ruudukon leikkauskohdissa, joten arvot voi lukea tarkasti.
 **Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, joten $\dfrac{P_\text{A}}{P_\text{B}} = \dfrac{\Delta E_\text{A} : \Delta t_\text{A}}{\Delta E_\text{B} : \Delta t_\text{B}}$
 **Muunnokset:** $\Delta E_\text{A} = 120\,\text{kJ} - 60\,\text{kJ} = 60\,\text{kJ} = 60\,000\,\text{J}$ ja $\Delta t_\text{A} = 80\,\text{s} - 40\,\text{s} = 40\,\text{s}$ sekä $\Delta E_\text{B} = 40\,\text{kJ} = 40\,000\,\text{J}$.
@@ -333,7 +333,7 @@ Vaasan sähkön tapauksessa energiaosa on nolla, ja välityspalkkio on:
 $$\begin{aligned} C_\text{väl} &= 0{,}41\,\text{snt/kWh} \cdot 8{,}0\,\text{kWh} \\ &= 3{,}28\,\text{snt} \end{aligned}$$
 **Vastaus:** b) $E = 8{,}0\,\text{kWh}$ ja $C = -40\,\text{snt} = -0{,}40\,€$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{kW}$ ja hinnassa $-5{,}0\,\text{snt/kWh}$; neljä tuntia on tarkka. Miinus tarkoittaa, että laskulle tulee hyvitys.
 
-Lisäksi: a) Artikkelin mukaan pörssisähkön hinta voi painua miinukselle, kun sähköä tuotetaan enemmän kuin sitä kulutetaan, esimerkiksi kun sähköä on paljon tarjolla ja kulutus on pientä. Silloin sähköä tuottava joutuu maksamaan siitä, että sähkö otetaan verkosta.
+Lisäksi: a) Artikkelin mukaan pörssisähkön hinta voi painua miinukselle, kun sähköä tuotetaan enemmän kuin sitä kulutetaan, esimerkiksi kun sähköä on paljon tarjolla ja kulutus on pientä. Silloin sähkön tuottaja joutuu maksamaan siitä, että sähkö otetaan verkosta.
 
 c) Kustannus $-40\,\text{snt}$ on hyvitys, kun taas hinnalla $+15\,\text{snt/kWh}$ maksettaisiin $120\,\text{snt} = 1{,}20\,€$; ero on $160\,\text{snt}$.
 
@@ -343,9 +343,9 @@ Kuluttaja ostaa sähköä myyjältä, ja myyjä perii välityspalkkion: artikkel
 
 Osa myyjistä hyvittää negatiivisen tunnin, mutta Vaasan sähkö laskee sen nollaksi, jolloin kuluttaja maksaa $8{,}0\,\text{kWh}$:sta noin $3{,}3\,\text{snt}$ eikä saa hyvitystä.
 
-Lisäksi markkinahinta on vain osa laskusta: Fingridin sivun aluehinta on ilman veroja ja sähkön siirtokustannuksia, ja kuluttaja maksaa niistäkin.
+Lisäksi markkinahinta on vain osa laskusta: Fingridin sivun aluehinta ei sisällä veroja eikä sähkön siirtokustannuksia, ja kuluttaja maksaa nekin.
 
-Artikkeli on vuodelta 2023, joten nykyiset sopimukset voivat poiketa; tässä käytetään sitä hinnanmuodostuksen periaatteena.
+Artikkeli on vuodelta 2023, joten nykyiset sopimukset voivat poiketa; tässä sitä käytetään esimerkkinä hinnanmuodostuksen periaatteesta.
 
 d) Varastointi siirtää energiaa ajassa: varasto ladataan, kun sähköä on yli tarpeen ja hinta on matala tai negatiivinen, ja puretaan, kun sähköä tarvitaan.
 
@@ -363,7 +363,7 @@ Malli olettaa tasaisen tehon koko neljän tunnin ajan ja saman markkinahinnan jo
 ## fy2-3-L2-09
 **Kysytty:** keskimääräisen tehon $P$ suuruusluokka, kun keho muuntaa ravinnon energian tasaisesti vuorokauden aikana.
 
-**Periaate:** Teho on muunnettu energia jaettuna ajalla, $P = \tfrac{\Delta E}{\Delta t}$. Energia muuntuu tasaisesti koko vuorokauden, joten keskiteho saadaan koko energiasta ja koko ajasta. Suuruusluokan arvioimiseen riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt oikein.
+**Periaate:** Teho on muunnettu energia jaettuna ajalla, $P = \tfrac{\Delta E}{\Delta t}$. Energia muuntuu tasaisesti koko vuorokauden, joten keskiteho saadaan koko energiasta ja koko ajasta. Suuruusluokan arvioimiseen riittää, että lukujen suuruusluokka ja yksiköt ovat oikein.
 
 **Mallivastaus:** Teho arvioidaan vuorokauden energiasta ja vuorokauden pituudesta sekunteina.
 
@@ -379,4 +379,4 @@ Malli olettaa tasaisen tehon koko neljän tunnin ajan ja saman markkinahinnan jo
 
 **Vastaus:** $10^{2}\,\text{W}$.
 
-**Järkevyys:** Eri oletuksilla ($\Delta E = 8\ldots12\,\text{MJ}$) teho on $93\ldots139\,\text{W}$ eli aina sama suuruusluokka. Tulos on järkevä: ihminen on lämpöteholtaan suunnilleen yhden kirkkaan hehkulampun veroinen, mikä tuntuu todelta täydessä huoneessa.
+**Järkevyys:** Eri oletuksilla ($\Delta E = 8\ldots12\,\text{MJ}$) teho on $93\ldots139\,\text{W}$ eli aina sama suuruusluokka. Tulos on järkevä: ihmisen lämpöteho on suunnilleen sama kuin yhden kirkkaan hehkulampun, ja siksi täysi luokkahuone lämpenee.

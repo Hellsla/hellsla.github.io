@@ -122,7 +122,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: ilmasta veteen eri tulokulmilla",
-      "intro": "Testaa ennusteet 1 ja 2. Yläpuolella on ilma ja alapuolella vesi; muuta vain tulokulmaa. Kirjaa ainakin tulokulmat $0^\\circ$, $30^\\circ$ ja $60^\\circ$, halutessasi myös $20^\\circ$, $40^\\circ$ ja $80^\\circ$. Vertaa heijastuskulmaa tulokulmaan ja taitekulmaa tulokulmaan.",
+      "intro": "Testaa ennusteet 1 ja 2. Yläpuolella on ilma ja alapuolella vesi; muuta vain tulokulmaa. Kirjaa mittaukset ainakin tulokulmilla $0^\\circ$, $30^\\circ$ ja $60^\\circ$, halutessasi myös tulokulmilla $20^\\circ$, $40^\\circ$ ja $80^\\circ$. Vertaa heijastuskulmaa tulokulmaan ja taitekulmaa tulokulmaan.",
       "initial": {
         "m1": "ilma",
         "m2": "vesi",
@@ -252,7 +252,7 @@
         "Totesin, että heijastuskulma on aina yhtä suuri kuin tulokulma.",
         "Totesin, että ilmasta veteen säde taittuu kohti normaalia ja kohtisuoraan tuleva säde ei taitu.",
         "Laskin, että sinien suhde pysyy noin $1{,}33$:na mutta kulmien suhde muuttuu.",
-        "Totesin kokeesta 2, että suurempi taitekerroin taittaa sädettä enemmän, ja kytkin havainnot taittumislakiin."
+        "Totesin kokeesta 2, että säde taittuu sitä enemmän, mitä suurempi alapuolen aineen taitekerroin on, ja yhdistin havainnot taittumislakiin."
       ]
     },
     {
@@ -284,7 +284,7 @@
             "feedback": "Laskit kulmien suhteen $70^\\circ : 39^\\circ$. Taittumislaki koskee kulmien sinejä, ja taitekerroin saadaan sinien kuvaajan kulmakertoimesta, joka ottaa kaikki mittauspisteet huomioon."
           }
         ],
-        "solution": "**Annettu:** sovitetun suoran kulmakerroin $A = 1{,}489$, $\\Delta A = 0{,}016$, vakiotermi $B = -0{,}004$, ilman taitekerroin $n_1 = 1{,}00$\n\n**Kysytty:** akryylin taitekerroin $n_2$ (yksikötön)\n\n**Periaate:** Taittumislaista $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ saadaan $\\sin\\alpha_1 = \\tfrac{n_2}{n_1} \\sin\\alpha_2$. Kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona, pisteet ovat origon kautta kulkevalla suoralla, jonka kulmakerroin on $n_2 : n_1$. Kulmakerroin luetaan sovitetusta suorasta eikä yksittäisistä pisteistä, koska suora ottaa huomioon kaikki mittaukset. Vakiotermi $B = -0{,}004$ on lähes nolla, kuten mallin mukaan pitää.\n\n**Kuvaajan lukeminen:** Sovitettu suora kulkee likimain origon ja pisteen $(0{,}60;\\ 0{,}89)$ kautta, joten kulmakerroin on noin $0{,}89 : 0{,}60 \\approx 1{,}48$; ohjelman tarkka arvo on $A = 1{,}489$.\n\n**Kaava:** $A = \\dfrac{n_2}{n_1}$, josta $n_2 = A n_1$\n\n**Muunnokset:** Ei tarvita: sinit ja taitekertoimet ovat yksikköttömiä.\n\n**Sijoitus:** $n_2 = 1{,}489 \\cdot 1{,}00 = 1{,}489$\n\n**Vastaus:** $n_2 \\approx 1{,}49$, kolme merkitsevää numeroa, koska kulmakertoimen epävarmuus $0{,}016$ on toisen desimaalin suuruinen: $n_2 = 1{,}49 \\pm 0{,}02$.\n\n**Järkevyys:** Tulos on sama kuin akryylin taulukkoarvo $1{,}49$. Yksittäisistä riveistä laskettu sinien suhde vaihtelee, esimerkiksi $\\sin 10^\\circ : \\sin 7^\\circ = 1{,}42$ ja $\\sin 50^\\circ : \\sin 31^\\circ = 1{,}49$, koska asteen lukemavirhe on pienissä kulmissa suhteellisesti suuri. Siksi kulmakerroin, joka ottaa kaikki pisteet huomioon, on luotettavampi."
+        "solution": "**Annettu:** sovitetun suoran kulmakerroin $A = 1{,}489$, $\\Delta A = 0{,}016$, vakiotermi $B = -0{,}004$, ilman taitekerroin $n_1 = 1{,}00$\n\n**Kysytty:** akryylin taitekerroin $n_2$ (yksikötön)\n\n**Periaate:** Taittumislaista $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ saadaan $\\sin\\alpha_1 = \\tfrac{n_2}{n_1} \\sin\\alpha_2$. Kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona, pisteet ovat origon kautta kulkevalla suoralla, jonka kulmakerroin on $n_2 : n_1$. Kulmakerroin luetaan sovitetusta suorasta eikä yksittäisistä pisteistä, koska suora ottaa huomioon kaikki mittaukset. Vakiotermi $B = -0{,}004$ on lähes nolla, kuten mallin mukaan pitää.\n\n**Kuvaajan lukeminen:** Sovitettu suora kulkee likimain origon ja pisteen $(0{,}60;\\ 0{,}89)$ kautta, joten kulmakerroin on noin $0{,}89 : 0{,}60 \\approx 1{,}48$; ohjelman tarkka arvo on $A = 1{,}489$.\n\n**Kaava:** $A = \\dfrac{n_2}{n_1}$, josta $n_2 = A n_1$\n\n**Muunnokset:** Ei tarvita: sinit ja taitekertoimet ovat yksiköttömiä.\n\n**Sijoitus:** $n_2 = 1{,}489 \\cdot 1{,}00 = 1{,}489$\n\n**Vastaus:** $n_2 \\approx 1{,}49$, kolme merkitsevää numeroa, koska kulmakertoimen epävarmuus $0{,}016$ on toisen desimaalin suuruinen: $n_2 = 1{,}49 \\pm 0{,}02$.\n\n**Järkevyys:** Tulos on sama kuin akryylin taulukkoarvo $1{,}49$. Yksittäisistä riveistä laskettu sinien suhde vaihtelee, esimerkiksi $\\sin 10^\\circ : \\sin 7^\\circ = 1{,}42$ ja $\\sin 50^\\circ : \\sin 31^\\circ = 1{,}49$, koska asteen lukemavirhe on pienissä kulmissa suhteellisesti suuri. Siksi kulmakerroin, joka ottaa kaikki pisteet huomioon, on luotettavampi."
       }
     },
     {
@@ -307,7 +307,7 @@
           "feedback": "Kerroit nopeuden $c$ taitekertoimella. Aineessa valo etenee hitaammin kuin tyhjiössä, joten nopeus on $v = c : n$, pienempi kuin $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$."
         }
       ],
-      "solution": "**Annettu:** akryylin taitekerroin $n = 1{,}49$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$\n\n**Kysytty:** valon nopeus akryylissä $v$ muodossa $\\ldots \\cdot 10^{8}\\,\\text{m/s}$\n\n**Periaate:** Taitekerroin kertoo, kuinka monta kertaa hitaammin valo etenee aineessa kuin tyhjiössä, joten nopeus aineessa saadaan taitekertoimen määritelmästä.\n\n**Kaava:** $n = \\dfrac{c}{v}$, josta $v = \\dfrac{c}{n}$\n\n**Muunnokset:** Ei tarvita: taitekerroin on yksikötön, joten $v$ saadaan samassa yksikössä kuin $c$.\n\n**Sijoitus:** $v = \\dfrac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{1{,}49} = 2{,}013 \\cdot 10^{8}\\,\\text{m/s}$\n\n**Vastaus:** $v \\approx 2{,}01 \\cdot 10^{8}\\,\\text{m/s}$, vastaukseksi $2{,}01$; kolme merkitsevää numeroa kuten taitekertoimessa.\n\n**Järkevyys:** Nopeus on noin kaksi kolmasosaa tyhjiön nopeudesta, koska $1 : 1{,}5 \\approx 0{,}67$, ja $0{,}67 \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s} \\approx 2{,}0 \\cdot 10^{8}\\,\\text{m/s}$.",
+      "solution": "**Annettu:** akryylin taitekerroin $n = 1{,}49$, valon nopeus tyhjiössä $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$\n\n**Kysytty:** valon nopeus akryylissä $v$ muodossa $\\ldots \\cdot 10^{8}\\,\\text{m/s}$\n\n**Periaate:** Taitekerroin kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa, joten nopeus aineessa saadaan taitekertoimen määritelmästä.\n\n**Kaava:** $n = \\dfrac{c}{v}$, josta $v = \\dfrac{c}{n}$\n\n**Muunnokset:** Ei tarvita: taitekerroin on yksikötön, joten $v$ saadaan samassa yksikössä kuin $c$.\n\n**Sijoitus:** $v = \\dfrac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{1{,}49} = 2{,}013 \\cdot 10^{8}\\,\\text{m/s}$\n\n**Vastaus:** $v \\approx 2{,}01 \\cdot 10^{8}\\,\\text{m/s}$, vastaukseksi $2{,}01$; kolme merkitsevää numeroa kuten taitekertoimessa.\n\n**Järkevyys:** Nopeus on noin kaksi kolmasosaa valon nopeudesta tyhjiössä, koska $1 : 1{,}5 \\approx 0{,}67$, ja $0{,}67 \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s} \\approx 2{,}0 \\cdot 10^{8}\\,\\text{m/s}$.",
       "optional": true
     },
     {
@@ -324,7 +324,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi teoriaan ja kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi vesilasissa oleva pilli näyttää katkeavan vedenpinnan kohdalla?",
+      "prompt": "Vertaa ennusteitasi teoriaan ja kokeissa saamiisi mallin arvoihin. Palaa sitten alun kysymykseen: miksi vesilasissa oleva pilli näyttää katkeavan vedenpinnan kohdalla?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"
@@ -357,7 +357,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä, koska tulokulma voidaan mitata pinnasta tai normaalista.",
-          "feedback": "Kulman mittaussuunnalla on väliä. Taittumislaki $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ pätee vain normaalista mitatuille kulmille. Tulokulma on $60^\\circ$, ja taitekulma $40{,}6^\\circ$."
+          "feedback": "On väliä, mitataanko kulma pinnasta vai normaalista. Taittumislaki $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ pätee vain normaalista mitatuille kulmille. Tulokulma on $60^\\circ$, ja taitekulma $40{,}6^\\circ$."
         }
       ],
       "optional": true
@@ -390,7 +390,7 @@
           "feedback": "Kerroit kulman taitekertoimella. Taittumislaki koskee kulmien sinejä: $\\sin\\alpha_3 = 1{,}33 \\cdot \\sin 30{,}0^\\circ$."
         }
       ],
-      "solution": "**Annettu:** tulokulma vedessä $\\alpha_1 = 30{,}0^\\circ$, veden taitekerroin $n_1 = 1{,}33$, lasin $n_2 = 1{,}52$, ilman $n_3 = 1{,}00$, lasi tasapaksu\n\n**Kysytty:** säteen ja normaalin välinen kulma ilmassa $\\alpha_3$ asteina\n\n**Periaate:** Säde taittuu kahdesti taittumislain mukaan, vedestä lasiin ja lasista ilmaan. Lasin pinnat ovat yhdensuuntaiset, joten niillä on sama normaali, ja lasissa kulkeva säde muodostaa saman kulman $\\alpha_2$ kummankin pinnan normaalin kanssa. Siksi $n \\sin\\alpha$ on sama kaikissa kolmessa aineessa, ja lasin taitekerroin supistuu pois.\n\n**Kaava:** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ ja $n_2 \\sin\\alpha_2 = n_3 \\sin\\alpha_3$, joten $n_1 \\sin\\alpha_1 = n_3 \\sin\\alpha_3$ ja $\\sin\\alpha_3 = \\dfrac{n_1 \\sin\\alpha_1}{n_3}$\n\n**Muunnokset:** Ei tarvita: taitekertoimet ovat yksikköttömiä, ja kulmat ovat asteina.\n\n**Sijoitus:** $\\sin\\alpha_3 = \\dfrac{1{,}33 \\cdot \\sin 30{,}0^\\circ}{1{,}00} = 1{,}33 \\cdot 0{,}500 = 0{,}665$, joten $\\alpha_3 = 41{,}68^\\circ$\n\n**Vastaus:** $\\alpha_3 \\approx 41{,}7^\\circ$, kolme merkitsevää numeroa kuten tulokulmassa $30{,}0^\\circ$ ja taitekertoimissa.\n\n**Järkevyys:** Välivaiheena lasissa $\\sin\\alpha_2 = 0{,}665 : 1{,}52 = 0{,}4375$ ja $\\alpha_2 = 25{,}9^\\circ$, ja lasista ilmaan $1{,}52 \\cdot 0{,}4375 = 0{,}665$, sama tulos. Kulma ilmassa on suurempi kuin vedessä, koska ilma on optisesti harvempaa kuin vesi."
+      "solution": "**Annettu:** tulokulma vedessä $\\alpha_1 = 30{,}0^\\circ$, veden taitekerroin $n_1 = 1{,}33$, lasin $n_2 = 1{,}52$, ilman $n_3 = 1{,}00$, lasi tasapaksu\n\n**Kysytty:** säteen ja normaalin välinen kulma ilmassa $\\alpha_3$ asteina\n\n**Periaate:** Säde taittuu kahdesti taittumislain mukaan, vedestä lasiin ja lasista ilmaan. Lasin pinnat ovat yhdensuuntaiset, joten niillä on sama normaali, ja lasissa kulkeva säde muodostaa saman kulman $\\alpha_2$ kummankin pinnan normaalin kanssa. Siksi $n \\sin\\alpha$ on sama kaikissa kolmessa aineessa, ja lasin taitekerroin supistuu pois.\n\n**Kaava:** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$ ja $n_2 \\sin\\alpha_2 = n_3 \\sin\\alpha_3$, joten $n_1 \\sin\\alpha_1 = n_3 \\sin\\alpha_3$ ja $\\sin\\alpha_3 = \\dfrac{n_1 \\sin\\alpha_1}{n_3}$\n\n**Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.\n\n**Sijoitus:** $\\sin\\alpha_3 = \\dfrac{1{,}33 \\cdot \\sin 30{,}0^\\circ}{1{,}00} = 1{,}33 \\cdot 0{,}500 = 0{,}665$, joten $\\alpha_3 = 41{,}68^\\circ$\n\n**Vastaus:** $\\alpha_3 \\approx 41{,}7^\\circ$, kolme merkitsevää numeroa kuten tulokulmassa $30{,}0^\\circ$ ja taitekertoimissa.\n\n**Järkevyys:** Välivaiheena lasissa $\\sin\\alpha_2 = 0{,}665 : 1{,}52 = 0{,}4375$ ja $\\alpha_2 = 25{,}9^\\circ$, ja lasista ilmaan $1{,}52 \\cdot 0{,}4375 = 0{,}665$, sama tulos. Kulma ilmassa on suurempi kuin vedessä, koska ilma on optisesti harvempaa kuin vesi."
     },
     {
       "id": "harjoitukset",
@@ -444,7 +444,7 @@
           "feedback": "Laskit kulmien suhteen $50{,}0^\\circ : 31{,}4^\\circ$. Taittumislaki koskee kulmien sinejä: $n_2 = \\sin 50{,}0^\\circ : \\sin 31{,}4^\\circ$."
         }
       ],
-      "solution": "**Annettu:** tulokulma $\\alpha_1 = 50{,}0^\\circ$, taitekulma $\\alpha_2 = 31{,}4^\\circ$, ilman taitekerroin $n_1 = 1{,}00$\n\n**Kysytty:** öljyn taitekerroin $n_2$ (yksikötön)\n\n**Periaate:** Säde siirtyy ilmasta öljyyn ja taittuu taittumislain mukaan. Kun tulokulma, taitekulma ja ilman taitekerroin tunnetaan, öljyn taitekerroin saadaan ratkaistua laista.\n\n**Kaava:** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$, josta $n_2 = \\dfrac{n_1 \\sin\\alpha_1}{\\sin\\alpha_2}$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksikköttömiä.\n\n**Sijoitus:** $n_2 = \\dfrac{1{,}00 \\cdot \\sin 50{,}0^\\circ}{\\sin 31{,}4^\\circ} = \\dfrac{0{,}7660}{0{,}5210} = 1{,}470$\n\n**Vastaus:** $n_2 \\approx 1{,}47$, kolme merkitsevää numeroa kuten kulmissa.\n\n**Järkevyys:** Taitekerroin on suurempi kuin $1$, koska säde taittui kohti normaalia. Arvo on veden $1{,}33$ ja lasin $1{,}52$ välissä, ja ruokaöljyjen taitekertoimet ovat noin $1{,}47$."
+      "solution": "**Annettu:** tulokulma $\\alpha_1 = 50{,}0^\\circ$, taitekulma $\\alpha_2 = 31{,}4^\\circ$, ilman taitekerroin $n_1 = 1{,}00$\n\n**Kysytty:** öljyn taitekerroin $n_2$ (yksikötön)\n\n**Periaate:** Säde siirtyy ilmasta öljyyn ja taittuu taittumislain mukaan. Kun tulokulma, taitekulma ja ilman taitekerroin tunnetaan, öljyn taitekerroin saadaan ratkaistua laista.\n\n**Kaava:** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$, josta $n_2 = \\dfrac{n_1 \\sin\\alpha_1}{\\sin\\alpha_2}$\n\n**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksiköttömiä.\n\n**Sijoitus:** $n_2 = \\dfrac{1{,}00 \\cdot \\sin 50{,}0^\\circ}{\\sin 31{,}4^\\circ} = \\dfrac{0{,}7660}{0{,}5210} = 1{,}470$\n\n**Vastaus:** $n_2 \\approx 1{,}47$, kolme merkitsevää numeroa kuten kulmissa.\n\n**Järkevyys:** Taitekerroin on suurempi kuin $1$, koska säde taittui kohti normaalia. Arvo on veden $1{,}33$ ja lasin $1{,}52$ välissä, ja ruokaöljyjen taitekertoimet ovat noin $1{,}47$."
     },
     {
       "id": "tarkistus-3",
@@ -452,12 +452,12 @@
       "type": "explain",
       "title": "3. Selitä: katkeava pilli",
       "prompt": "Selitä taittumisen avulla, miksi vesilasissa oleva pilli näyttää katkeavan vedenpinnan kohdalla, kun lasia katsotaan vinosti ylhäältä veden pinnan läpi.",
-      "model": "Pillin vedessä olevasta osasta lähtevät säteet kulkevat vedestä ilmaan. Ilma on optisesti harvempaa, joten säteet taittuvat vedenpinnassa normaalista poispäin. Silmä ja aivot olettavat, että valo on kulkenut suoraan, joten ne jatkavat silmään tulevia säteitä taaksepäin suoria viivoja pitkin. Jatkeet kohtaavat kohdassa, joka on ylempänä kuin pillin todellinen kohta. Siksi pillin vedessä oleva osa näyttää nousseen ylemmäs ja siirtyneen, kun taas vedenpinnan yläpuolella oleva osa näkyy oikealla paikallaan. Pilli näyttää katkeavan juuri vedenpinnan kohdalla, koska siinä valo vaihtaa ainetta.",
+      "model": "Pillin vedessä olevasta osasta lähtevät säteet kulkevat vedestä ilmaan. Ilma on optisesti harvempaa, joten säteet taittuvat vedenpinnassa normaalista poispäin. Silmä ja aivot olettavat, että valo on kulkenut suoraan, joten ne jatkavat silmään tulevia säteitä taaksepäin suoria viivoja pitkin. Jatkeet kohtaavat kohdassa, joka on ylempänä kuin pillin todellinen kohta. Siksi pillin vedessä oleva osa näyttää nousseen ylemmäs ja siirtyneen, kun taas vedenpinnan yläpuolella oleva osa näkyy oikealla paikallaan. Pilli näyttää katkeavan juuri vedenpinnan kohdalla, koska siinä valo siirtyy aineesta toiseen.",
       "criteria": [
-        "Kerron, että pillin vedessä olevasta osasta tuleva valo siirtyy vedestä ilmaan ja taittuu vedenpinnassa.",
-        "Kerron taittumissuunnan oikein: vedestä ilmaan säde taittuu normaalista poispäin.",
-        "Selitän, että silmä tulkitsee valon kulkeneen suoraan, joten pillin vedessä oleva osa näyttää ylempänä kuin se on.",
-        "Selitän, miksi katkos on juuri vedenpinnan kohdalla: vain vedessä olevasta osasta tuleva valo taittuu."
+        "Kerroin, että pillin vedessä olevasta osasta tuleva valo siirtyy vedestä ilmaan ja taittuu vedenpinnassa.",
+        "Kerroin taittumissuunnan oikein: vedestä ilmaan säde taittuu normaalista poispäin.",
+        "Selitin, että silmä tulkitsee valon kulkeneen suoraan, joten pillin vedessä oleva osa näyttää ylempänä kuin se on.",
+        "Selitin, miksi katkos on juuri vedenpinnan kohdalla: vain vedessä olevasta osasta tuleva valo taittuu."
       ],
       "optional": true
     },

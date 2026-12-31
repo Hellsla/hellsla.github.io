@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 80258ed44cb56ac6
+CONTENT-HASH: ee2b13e9ccfb38d8
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 4-7 (L1-07) Mallivastaus — the last sentence "Pöydän paino on Maan voima pöytään." stands unconnected — "Pöydän paino taas on Maan voima pöytään."
-- [Minor] 4-10 (L2-01) Järkevyys — "voima alemman kirjan kautta voimaparien ketjuna" is hard to parse — "… voima, joka välittyy alemman kirjan kautta voimaparien ketjuna."
+(none)
 
 ## Checked
-- Delta: own 390 px captures from preview/ of 4-10 (L2-01), 4-20 (L3-02), 4-7 (L1-07), solutions open.
-- Changed Sijoitus $13{,}0\,\text{N}$, both Järkevyys, the option and Mallivastaus render; force diagrams unchanged and legible; no .katex-error or overflow (390 and 1280 px measured).
-- Choice feedback text read in the diff only.
+- batch delta review: rows 88-110 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-3-fi-ex row 107 (mont0.png), fy4-3-fi-ex row 108 (mont0.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

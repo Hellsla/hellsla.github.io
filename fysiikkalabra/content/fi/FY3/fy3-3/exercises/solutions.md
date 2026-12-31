@@ -2,7 +2,7 @@
 **Annettu:** $\theta = 21\,{}^\circ\text{C}$
 **Kysytty:** lämpötila kelvineinä, $T$
 **Periaate:** Kelvinin ja celsiusasteen suuruus on sama, ja asteikot eroavat vain nollakohdaltaan: $0\,{}^\circ\text{C}$ on $273{,}15\,\text{K}$. Siksi kelvinlukema saadaan lisäämällä celsiuslukemaan $273{,}15$.
-**Kaava:** $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$, ja tämä on jo ratkaistu kysytylle suureelle $T$
+**Kaava:** $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$, josta kysytty lämpötila $T$ saadaan suoraan
 **Muunnokset:** Celsiuslämpötila muutetaan kelvineiksi tässä kaavassa; muita yksikkömuunnoksia ei tarvita.
 **Sijoitus:** $T = (21 + 273{,}15)\,\text{K} = 294{,}15\,\text{K}$
 **Vastaus:** $294\,\text{K}$, täysinä kelvineinä, koska lämpötila $21\,{}^\circ\text{C}$ on annettu täysinä asteina.
@@ -58,7 +58,7 @@
 **Annettu:** $\theta = -18\,{}^\circ\text{C}$
 **Kysytty:** lämpötila kelvineinä, $T$
 **Periaate:** Kelvinin ja celsiusasteen suuruus on sama, ja asteikot eroavat vain nollakohdaltaan: $0\,{}^\circ\text{C}$ on $273{,}15\,\text{K}$. Kelvinlukema saadaan lisäämällä celsiuslukemaan $273{,}15$, myös kun celsiuslukema on negatiivinen.
-**Kaava:** $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$, ja tämä on jo ratkaistu kysytylle suureelle $T$
+**Kaava:** $\tfrac{T}{\text{K}} = \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15$, josta kysytty lämpötila $T$ saadaan suoraan
 **Muunnokset:** Celsiuslämpötila muutetaan kelvineiksi tässä kaavassa; muita yksikkömuunnoksia ei tarvita.
 **Sijoitus:** $T = (-18 + 273{,}15)\,\text{K} = 255{,}15\,\text{K}$
 **Vastaus:** $255\,\text{K}$. Vastaus pyöristetään täysiin kelvineihin, koska lämpötila $-18\,{}^\circ\text{C}$ on annettu täysinä asteina.
@@ -85,7 +85,7 @@
 ## fy3-3-L2-02
 **Annettu:** $(\theta_1,\, p_1) = (0\,{}^\circ\text{C},\ 90{,}0\,\text{kPa})$ ja $(\theta_2,\, p_2) = (100\,{}^\circ\text{C},\ 123\,\text{kPa})$; paine riippuu lämpötilasta lineaarisesti
 **Kysytty:** paine $p$ lämpötilassa $\theta = 35\,{}^\circ\text{C}$ kilopascaleina
-**Periaate:** Astia on suljettu ja jäykkä, joten kaasun määrä ja tilavuus pysyvät samoina ja paine muuttuu vain lämpötilan mukana. Tehtävä sallii lineaarisen mallin, jolloin pisteet määräävät suoran, ja suoralta luetaan paine kohdassa $35\,{}^\circ\text{C}$.
+**Periaate:** Astia on suljettu ja jäykkä, joten kaasun määrä ja tilavuus pysyvät samoina ja paine muuttuu vain lämpötilan mukana. Tehtävässä paineen oletetaan riippuvan lämpötilasta lineaarisesti. Kaksi pistettä määrää siis suoran, ja suoralta saadaan paine lämpötilassa $35\,{}^\circ\text{C}$.
 **Kaava:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\
 p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 &= p_1 + \dfrac{p_2 - p_1}{\theta_2 - \theta_1}\,\theta
@@ -116,7 +116,7 @@ p &= p_1 + k\theta \quad (\theta_1 = 0\,{}^\circ\text{C}) \\
 \end{aligned}$$
 **Muunnokset:** Molemmat lämpötilat muutetaan kelvineiksi lisäämällä $273{,}15$: $T_\text{yö} = (-173 + 273{,}15)\,\text{K} = 100{,}15\,\text{K}$ ja $T_\text{päivä} = (127 + 273{,}15)\,\text{K} = 400{,}15\,\text{K}$.
 **Sijoitus:** $\dfrac{T_\text{päivä}}{T_\text{yö}} = \dfrac{400{,}15\,\text{K}}{100{,}15\,\text{K}} = 3{,}9955$
-**Vastaus:** $4{,}00$ kertaa. Täydet asteet antavat kelvinlämpötilat $100\,\text{K}$ ja $400\,\text{K}$ kelvinin tarkkuudella, kolme merkitsevää numeroa kummassakin, joten osamäärässäkin on kolme.
+**Vastaus:** $4{,}00$. Täydet asteet antavat kelvinlämpötilat $100\,\text{K}$ ja $400\,\text{K}$ kelvinin tarkkuudella, kolme merkitsevää numeroa kummassakin, joten osamäärässäkin on kolme.
 **Järkevyys:** Kelvineinä lämpötilat ovat noin $100\,\text{K}$ ja $400\,\text{K}$, joten suhde on noin $4$. Päiväpuoli on lämpimämpi, joten suhde on yli $1$. Celsiusasteiden suhde olisi $\tfrac{127}{-173} \approx -0{,}73$, mikä on mieletön vertailu.
 
 ## fy3-3-L2-05
@@ -141,8 +141,8 @@ $$\begin{aligned}
 \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
 \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
 \end{aligned}$$
-**Vastaus:** $1{,}7$ kertaa, kaksi merkitsevää numeroa kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Vesi hakeutuu kohti huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
-**Järkevyys:** Jäähtyvän veden lasku hidastuu, joten suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$, eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
+**Vastaus:** $1{,}7$, kaksi merkitsevää numeroa kuten laskussa $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Veden lämpötila lähestyy huoneen lämpötilaa, mutta vesi ei jäähdy sitä kylmemmäksi.
+**Järkevyys:** Jäähtyvän veden lasku hidastuu, joten suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: lämpötila laskee eri tunteina $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$, eli lasku pienenee koko ajan. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
 **Annettu:** vakiintunut lukema $60{,}2\,{}^\circ\text{C}$, raja-ero $0{,}5\,\text{K}$ ja taulukon lukemat $10\,\text{s}$ välein (esimerkkiaineisto)
@@ -158,7 +158,7 @@ $$\begin{aligned}
 \Delta\theta(40\,\text{s}) &= 60{,}2 - 59{,}9 = 0{,}3\,\text{K}
 \end{aligned}$$
 **Vastaus:** $40\,\text{s}$, taulukon $10\,\text{s}$ aikavälin tarkkuudella. Lukemaa $30\,\text{s}$:n kohdalla ei voi käyttää, koska ero on silloin $0{,}9\,\text{K}$. Aikaisemmin luettu lukema on liian pieni, koska mittari ei ole vielä lämmennyt veden lämpötilaan ja mittaa omaa lämpötilaansa.
-**Järkevyys:** Ero pienenee koko ajan: $12{,}0$, $3{,}6$, $0{,}9$ ja $0{,}3\,\text{K}$, ja se pienenee jokaisella $10\,\text{s}$ jaksolla noin neljäsosaan tai kolmasosaan edellisestä. Lukemat $50\,\text{s}$ ja $60\,\text{s}$ ovat yhtä suuret, joten vakiintunut lukema $60{,}2\,{}^\circ\text{C}$ on perusteltu.
+**Järkevyys:** Ero pienenee koko ajan: $12{,}0$, $3{,}6$, $0{,}9$ ja $0{,}3\,\text{K}$, ja se pienenee jokaisella $10\,\text{s}$:n jaksolla noin neljäsosaan tai kolmasosaan edellisestä. Lukemat ajanhetkillä $50\,\text{s}$ ja $60\,\text{s}$ ovat yhtä suuret, joten vakiintunut lukema $60{,}2\,{}^\circ\text{C}$ on perusteltu.
 
 ## fy3-3-L3-01
 **Annettu:** $p_1 = 300\,\text{kPa}$ (kokonaispaine), $\theta_1 = 15\,{}^\circ\text{C}$, $\theta_2 = 35\,{}^\circ\text{C}$
@@ -226,7 +226,7 @@ s_\text{otsa} &= (36{,}7 - 36{,}0) : 2 = 0{,}35\,\text{K} \\
 s_\text{suu} &= (37{,}1 - 36{,}9) : 2 = 0{,}1\,\text{K} 
 \end{aligned}$$
 $$\theta_\text{otsa} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
-**Vastaus:** $0{,}6\,\text{K}$, yksi merkitsevä numero, koska lukemat on annettu $0{,}1\,\text{K}$:n tarkkuudella. Ero on systemaattinen, koska jokainen otsalukema ($36{,}0\ldots 36{,}7\,{}^\circ\text{C}$) on pienempi kuin jokainen suulukema ($36{,}9\ldots 37{,}1\,{}^\circ\text{C}$), ja ero $0{,}6\,\text{K}$ on suurempi kuin otsamittarin hajonta $0{,}35\,\text{K}$. Kun suu näyttää $37{,}6\,{}^\circ\text{C}$, otsamittari näyttäisi keskimäärin $37{,}0\,{}^\circ\text{C}$ eli alle kuumerajan, joten kuume jäisi havaitsematta, vaikka henkilöllä on kuume.
+**Vastaus:** $0{,}6\,\text{K}$, yksi merkitsevä numero, koska lukemat on annettu $0{,}1\,\text{K}$:n tarkkuudella. Ero on systemaattinen, koska jokainen otsalukema ($36{,}0\ldots 36{,}7\,{}^\circ\text{C}$) on pienempi kuin jokainen suulukema ($36{,}9\ldots 37{,}1\,{}^\circ\text{C}$), ja ero $0{,}6\,\text{K}$ on suurempi kuin otsamittarin hajonta $0{,}35\,\text{K}$. Kun suumittari näyttää $37{,}6\,{}^\circ\text{C}$, otsamittari näyttäisi keskimäärin $37{,}0\,{}^\circ\text{C}$ eli alle kuumeen rajan. Kuume jäisi siis havaitsematta.
 **Järkevyys:** Korvamittarin keskiarvo on sama kuin viitteen, ja sen hajonta $0{,}2\,\text{K}$ on pieni, joten korvamittari on tässä aineistossa luotettavin. Otsamittarin keskiarvo $36{,}4\,{}^\circ\text{C}$ on viitettä pienempi, ja kaikki viisi otsalukemaa ovat viitteen pienintä lukemaa $36{,}9\,{}^\circ\text{C}$ pienempiä. Toistaminen pienentää keskiarvon satunnaista virhettä mutta ei poista systemaattista virhettä, joten viidenkin mittauksen keskiarvo on kuumetta arvioitaessa liian pieni.
 
 ## fy3-3-L3-05
@@ -256,7 +256,7 @@ Liike-energia kasvaa siis $13{,}6\,\%$.
 Muut tulokset: kokonaispaine $797\,\text{kPa}$ ja ylipaine $696\,\text{kPa}$ lämpötilassa $60{,}0\,{}^\circ\text{C}$ (venttiili ei avaudu), ja liike-energia kasvaa $13{,}6\,\%$.
 
 Kokonaispaine kasvaa $796{,}7 : 701 = 1{,}136$-kertaiseksi eli $13{,}6\,\%$, saman verran kuin liike-energia, mutta ylipaine kasvaa $695{,}7 : 600 = 1{,}16$-kertaiseksi eli $16\,\%$. Kokonaispaine on verrannollinen kelvinlämpötilaan, koska se syntyy hiukkasten törmäyksistä; ylipaine on kokonaispaineen ja ilmanpaineen erotus.
-**Järkevyys:** Venttiilin avautumisessa kokonaispaine kasvaa suhteessa $1001 : 701 = 1{,}43$, joten kelvinlämpötilan on kasvettava samoin: $293 \cdot 1{,}43 \approx 419\,\text{K}$, mikä vastaa tuloksen $418{,}61\,\text{K} - 273{,}15 = 145{,}46\,{}^\circ\text{C} \approx 145\,{}^\circ\text{C}$ suuruusluokkaa. Auton sisällä oleva $60\,{}^\circ\text{C}$ on selvästi alle $145\,{}^\circ\text{C}$, joten venttiili ei avaudu. Jos ylipainetta pidettäisiin verrannollisena, saataisiin väärin $$\begin{aligned} &293{,}15 \cdot 1{,}5 - 273{,}15 \\ &\approx 167\,{}^\circ\text{C} \end{aligned}$$.
+**Järkevyys:** Venttiilin avautuessa kokonaispaine on kasvanut $1001 : 701 = 1{,}43$-kertaiseksi, joten kelvinlämpötilan on kasvettava samassa suhteessa: $293 \cdot 1{,}43 \approx 419\,\text{K}$. Tämä vastaa laskun tulosta $418{,}61\,\text{K} - 273{,}15 = 145{,}46\,{}^\circ\text{C} \approx 145\,{}^\circ\text{C}$. Auton sisällä oleva $60\,{}^\circ\text{C}$ on selvästi alle $145\,{}^\circ\text{C}$, joten venttiili ei avaudu. Jos ylipainetta pidettäisiin verrannollisena, saataisiin väärin $$\begin{aligned} &293{,}15 \cdot 1{,}5 - 273{,}15 \\ &\approx 167\,{}^\circ\text{C} \end{aligned}$$.
 
 ## fy3-3-L1-09
 **Kysytty:** vakion $c$ yksikkö, kun $p = c\,T$, paine on yksikössä $\text{kPa}$ ja lämpötila yksikössä $\text{K}$
@@ -269,7 +269,7 @@ Sijoitetaan yksiköt:
 
 $[c] = \dfrac{\text{kPa}}{\text{K}}$
 
-Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\,T$ on paine. Vastaus on siis $\tfrac{\text{kPa}}{\text{K}}$. Vaihtoehto $\text{kPa} \cdot \text{K}$ kertoo yksiköt, vaikka $c$ saadaan jakamalla. Vaihtoehto $\tfrac{\text{K}}{\text{kPa}}$ on jakolasku väärinpäin, ja vaihtoehto $\text{kPa}$ unohtaa lämpötilan yksikön. Esimerkkiarvoilla $p = 120\,\text{kPa}$ ja $T = 300\,\text{K}$ saadaan $$\begin{aligned} c &= 120\,\text{kPa} : 300\,\text{K} \\ &= 0{,}40\,\tfrac{\text{kPa}}{\text{K}} \end{aligned}$$.
+Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\,T$ on paine. Vastaus on siis $\tfrac{\text{kPa}}{\text{K}}$. Vaihtoehdossa $\text{kPa} \cdot \text{K}$ yksiköt on kerrottu, vaikka $c$ saadaan jakamalla. Vaihtoehdossa $\tfrac{\text{K}}{\text{kPa}}$ jakolasku on väärin päin, ja vaihtoehdosta $\text{kPa}$ puuttuu lämpötilan yksikkö. Esimerkkiarvoilla $p = 120\,\text{kPa}$ ja $T = 300\,\text{K}$ saadaan $$\begin{aligned} c &= 120\,\text{kPa} : 300\,\text{K} \\ &= 0{,}40\,\tfrac{\text{kPa}}{\text{K}} \end{aligned}$$.
 
 ## fy3-3-L1-10
 **Annettu:** taulukosta (MAFY-taulukko *Aineiden olomuodon muutokset: Kaasut*, typpi, kiehumispiste) $\theta = -196\,{}^\circ\text{C}$
@@ -278,7 +278,7 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 **Kaava:** $T = \theta + 273{,}15$, missä $\theta$ on lämpötila celsiusasteina ja $T$ kelvineinä (lukuarvot ilman yksikköä)
 **Muunnokset:** Celsius-lukema sijoitetaan lukuarvona: $\theta = -196$, ja tulos on kelvineinä.
 **Sijoitus:** $T = (-196 + 273{,}15)\,\text{K} = 77{,}15\,\text{K}$
-**Vastaus:** $T \approx 77\,\text{K}$, kaksi merkitsevää numeroa, koska taulukon arvo $-196\,{}^\circ\text{C}$ on ilmoitettu kokonaisina asteina. Arvo $-196\,{}^\circ\text{C}$ on MAFY-taulukosta *Aineiden olomuodon muutokset: Kaasut*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $T \approx 77\,\text{K}$, kaksi merkitsevää numeroa, koska taulukon arvo $-196\,{}^\circ\text{C}$ on ilmoitettu kokonaisina asteina. Arvo $-196\,{}^\circ\text{C}$ on MAFY-taulukosta *Aineiden olomuodon muutokset: Kaasut*; eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kelvinlukema on positiivinen, kuten pitää: kelvinasteikolla ei ole negatiivisia lukemia. Lämpötila on lähellä absoluuttista nollapistettä, vain noin $77\,\text{K}$ sen yläpuolella, joten typpi on todella kylmää. Tarkistus: $$\begin{aligned} &77{,}15 - 273{,}15 \\ &= -196 \end{aligned}$$, eli lämpötila on $-196\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-08
@@ -291,5 +291,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Luentavirheen takia $7\,\%$ sisällä oleva arvo $85$–$97\,{}^\circ\text{C}$ hyväksytään.
+**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Lukemavirheen takia hyväksytään arvot $85$–$97\,{}^\circ\text{C}$ (poikkeama enintään noin $7\,\%$).
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

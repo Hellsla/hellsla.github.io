@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ebb5c81da68b3d47
+CONTENT-HASH: fb09228454236b2f
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-batch delta review: sim-390, sim-1280, fig 1-6, fig-row-1280, stage-selita-390 (punnus wording, negative work, teho); diff inquiry texts.
+- Delta (kierros6): joule-kuvan alt-teksti (hämmentää / stirs); piirros ennallaan; verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 10-joule-fi-easy-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

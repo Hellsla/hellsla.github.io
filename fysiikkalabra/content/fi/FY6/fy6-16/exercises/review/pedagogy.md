@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 141cd0bff0b4f5c6
+CONTENT-HASH: d5969d1e90538cf3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the case fix in L3-05, the time-interval conversion, "Taulukon lukeminen" and the figure-count justifications are clear and followable.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: changed lines read in context (vastausohjeet, palautteet ja ratkaisut); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.

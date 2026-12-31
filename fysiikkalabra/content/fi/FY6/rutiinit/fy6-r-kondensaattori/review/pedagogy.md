@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 51c365e8d71616cb
+CONTENT-HASH: a26b7a1d394f169c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Muunnoksitta kertova (Q·U) saa nyt vain yleisen palautteen; hyväksyttävää.
+None.
 
 ## Checked
-Delta-katselmointi: kapasitanssi-kerto Q·U·1000 on tulos, kun opiskelija kertoo mutta muuntaa yksiköt kuten oikeassa ratkaisussa (mC, V, µF); palaute sopii.
+Batch delta review of the FY6 language pass: the term "sähkökentän voimakkuus"; new wording is correct and readable. The rest stands on the previous PASS.

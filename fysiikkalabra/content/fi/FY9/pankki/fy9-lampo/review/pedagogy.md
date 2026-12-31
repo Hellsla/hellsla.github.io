@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4966e83fedd72e34
+CONTENT-HASH: c869703cefbca911
 
-Delta review, round 3: changes of claude/fy9-vastausrajat against #2039 (8255b78357), bank fy9-lampo (all three languages): unit K added to 273,15 in four places, and the tolerance of p-21 (0.02 to 0.045). Other content was not re-assessed.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- p-2: the principle line reads θ = T − 273,15 K and the next line gives the result as (77 − 273,15) °C; the change from K to °C is not explained (all three languages).
+None.
 
 ## Checked
-- T = θ + 273,15 K reads the same in the principle lines and the feedback in all three languages.
-- p-21: 100 and 104 kJ are accepted (data has two figures); the mistake values 83 and 21 kJ stay far outside, so their feedback still applies.
-
-Round 4: judged only the new substitution lines of p-1 and p-2, (25 + 273,15) K and (77 − 273,15) °C, with the rest of the two solutions, in all three languages. Each follows from its principle line and ends in the unit the question asks for. The rest not re-judged.
+- 20 changed bank rows (all languages) read; choices, keys and values unchanged per brief.
+- p-6 ratio (about 11) recomputed; p-8, p-22 questions ask the same; feedbacks name their error.

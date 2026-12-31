@@ -11,17 +11,17 @@
         "fy5-1",
         "fy4-5"
       ],
-      "text": "A family takes a $4.6\\,\\text{m}$ aluminium boat to their summer cottage on a single-axle trailer. The drawbar of the trailer is attached to the tow hitch of the car, and the coupling exerts a vertical force on the drawbar. The size of this force expressed as a mass is called the nose weight. According to the trailer's instructions the nose weight should be $50\\text{–}75\\,\\text{kg}$. The trailer stands in a level yard, and the drawbar is horizontal.\n\nThe horizontal distances are measured forwards from the axle of the trailer, towards the tow hitch:\n\n- mass of the trailer $165\\,\\text{kg}$, centre of gravity $0.58\\,\\text{m}$ in front of the axle\n- mass of the boat and the outboard motor together $430\\,\\text{kg}$, common centre of gravity $0.12\\,\\text{m}$ in front of the axle\n- coupling $3.25\\,\\text{m}$ in front of the axle",
+      "text": "A family takes a $4.6\\,\\text{m}$ aluminium boat to their summer cottage on a single-axle trailer. The drawbar of the trailer is attached to the tow hitch of the car, and the tow hitch exerts a vertical force on the drawbar. The size of this force expressed as a mass is called the nose weight. According to the trailer's instructions the nose weight should be $50\\text{–}75\\,\\text{kg}$. The trailer stands in a level yard, and the drawbar is horizontal.\n\nThe horizontal distances are measured forwards from the axle of the trailer, towards the tow hitch:\n\n- mass of the trailer $165\\,\\text{kg}$, centre of gravity $0.58\\,\\text{m}$ in front of the axle\n- mass of the boat and the outboard motor together $430\\,\\text{kg}$, common centre of gravity $0.12\\,\\text{m}$ in front of the axle\n- tow hitch $3.25\\,\\text{m}$ in front of the axle",
       "parts": [
         {
           "id": "a",
           "kind": "calc",
           "points": 5,
-          "text": "Draw the free-body diagram of the trailer and the boat. How large is the vertical force of the coupling on the drawbar? What is the nose weight?",
+          "text": "Draw the free-body diagram of the trailer and the boat. How large is the vertical force of the tow hitch on the drawbar? What is the nose weight?",
           "hints": [
             "About which point could the trailer and boat tip? Which force has zero moment about that point?",
             "At rest the moments sum to zero: the moments turning one way equal those turning the other way. A moment is force times lever arm, $M = Fd$.",
-            "Take the axle of the trailer as the pivot. The lever arm of the coupling force is $3.25\\,\\text{m}$, and the lever arms of the weights are the distances of the centres of gravity from the axle. Write the equation in symbols before any numbers. The nose weight is the force divided by $g$."
+            "Take the axle of the trailer as the pivot. The lever arm of the tow hitch force is $3.25\\,\\text{m}$, and the lever arms of the weights are the distances of the centres of gravity from the axle. Write the equation in symbols before any numbers. The nose weight is the force divided by $g$."
           ],
           "answer": [
             {
@@ -41,7 +41,7 @@
             {
               "key": "fbd_forces",
               "points": 1,
-              "detail": "The trailer and the boat as the body: the weights $\\overline{G}_\\text{t}$ and $\\overline{G}_\\text{b}$ down from the centres of gravity, the normal force $\\overline{N}$ at the axle and the force $\\overline{F}$ of the coupling up."
+              "detail": "The trailer and the boat as the body: the weights $\\overline{G}_\\text{t}$ and $\\overline{G}_\\text{b}$ down from the centres of gravity, the normal force $\\overline{N}$ at the axle and the force $\\overline{F}$ of the tow hitch up."
             },
             {
               "text": "Justifies the pivot point: about the axle the lever arm of the normal force $N$ is zero.",
@@ -73,7 +73,7 @@
           "hints": [
             "Which vertical forces act on the trailer and boat together? What is their sum when they are at rest?",
             "In the vertical direction $\\Sigma F = 0$: the forces up equal the forces down.",
-            "The weights together are $(m_\\text{t} + m_\\text{b})g$. Subtract the force of the coupling from part a. What is left is the combined force $N$ on both wheels."
+            "The weights together are $(m_\\text{t} + m_\\text{b})g$. Subtract the force of the tow hitch from part a. What is left is the combined force $N$ on both wheels."
           ],
           "answer": {
             "value": 5.392,
@@ -105,7 +105,7 @@
           "text": "The boat can be moved forwards on the trailer. How far must the boat be moved for the nose weight to be $60\\,\\text{kg}$?",
           "hints": [
             "What changes when the boat is moved forwards, and what stays the same? Whose lever arm changes?",
-            "Write the moment condition about the axle as in part a. The lever arm of the boat's weight is now $0.12\\,\\text{m} + \\Delta x$, and the force of the coupling is the target nose weight times $g$.",
+            "Write the moment condition about the axle as in part a. The lever arm of the boat's weight is now $0.12\\,\\text{m} + \\Delta x$, and the force of the tow hitch is the target nose weight times $g$.",
             "The acceleration $g$ cancels. Solve for $\\Delta x$ in symbols and substitute only then. Convert the answer to centimetres at the end."
           ],
           "answer": {
@@ -143,8 +143,8 @@
           "text": "For the trip to the cottage, $30\\,\\text{kg}$ of fuel and gear are loaded at the stern of the boat, $1.40\\,\\text{m}$ behind the axle. How does the nose weight change from the situation of part a? Why is too small or a negative nose weight dangerous?",
           "hints": [
             "Which side of the axle is the extra load on? Which way does it tend to turn the trailer about the axle compared with the weights of the boat and the trailer?",
-            "A weight behind the axle turns the trailer the opposite way to the weights in front of it. In the moment condition its moment reduces the force the coupling has to exert.",
-            "Work out the moment of the load about the axle: mass times $g$ times lever arm. Divide it by the lever arm of the coupling to get the change in nose weight. Finally ask: what would the coupling have to do if the nose weight went below zero?"
+            "A weight behind the axle turns the trailer the opposite way to the weights in front of it. In the moment condition its moment reduces the force the tow hitch has to exert.",
+            "Work out the moment of the load about the axle: mass times $g$ times lever arm. Divide it by the lever arm of the tow hitch to get the change in nose weight. Finally ask: what would the tow hitch have to do if the nose weight went below zero?"
           ],
           "criteria": [
             {
@@ -155,7 +155,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Too small a nose weight lightens the tow hitch; if the common centre of gravity moves behind the axle, the nose weight is negative and the coupling has to hold the drawbar down, so the trailer lifts the rear of the car and the grip of the rear wheels weakens."
+              "detail": "Too small a nose weight lightens the tow hitch; if the common centre of gravity moves behind the axle, the nose weight is negative and the tow hitch has to hold the drawbar down, so the trailer lifts the rear of the car and the grip of the rear wheels weakens."
             }
           ]
         }
@@ -1224,7 +1224,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "The greatest friction $\\mu_0 g$ gives $a_\\text{n} \\approx 4.9\\,\\text{m/s}^2$ at about $19\\,\\text{m/s}$ in the graph, and $15\\,\\text{m/s}$ is less than that."
+              "detail": "The greatest friction corresponds to the acceleration $\\mu_0 g \\approx 4.9\\,\\text{m/s}^2$, which according to the graph is reached at a speed of about $19\\,\\text{m/s}$, and $15\\,\\text{m/s}$ is less than that."
             }
           ]
         },

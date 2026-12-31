@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0845eec90da732c1
+CONTENT-HASH: 5691c6bb029dd964
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: fig-1–5 and 8–11-390, fig-row-1280, stage-tutki-390-2–3 (the changed prompt).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Delta (kierros6): mallivastaus (kannen raot), itsearviointikriteeri (13 %), Ydinajatus (jään sulaminen); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 8a-model-fi-390/-1280, 8b-crit-fi-390/-1280, 8c-idea-fi-390/-1280.
+- Muuta lukua ei katselmoitu uudelleen.

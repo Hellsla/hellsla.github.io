@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 47d68225ef076c85
+CONTENT-HASH: 50ccfed0317c99b5
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] sim (sim-390, sim-1280): at 10 kg the short red G arrow sits on the "10 kg" label and touches the letters. Move the label left or the arrow to the weight's right edge.
+None.
 
 ## Checked
-batch delta review: sim-390, sim-1280, weight zoom, fig 1-4, fig-row-1280, exp-1/exp-2 390; diff text and G decimals.
+- Delta (kierros6): palaute 9,0 N (kaksi virkettä); verrattu af8b9a1dfa-diffiin.
+- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 1-fb-fi-easy-390/-1280.
+- Sanamuutos "kertoo" -> "ilmaisee": palaute kaapattu uudelleen 390 px leveydellä ja avattu; rivitys kunnossa.
+- Muuta lukua ei katselmoitu uudelleen.

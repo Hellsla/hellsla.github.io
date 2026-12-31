@@ -184,7 +184,7 @@ def voyager_q():
 
 
 def three_six():
-    f = Fig("kal-36", 330, "Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnin matka on kysymys.", size=34)
+    f = Fig("kal-36", 330, "Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnissa kuljettua matkaa kysytään.", size=34)
     X = lambda m: 40 + m * 28
     f.line(20, 190, 580, 190, INK, 4)
     for m in (0, 6, 18):
@@ -206,7 +206,7 @@ def up_down():
 
 
 def speed():
-    f = Fig("kal-speed", 300, "Muunnos: kilometriä tunnissa metreiksi sekunnissa jakamalla 3,6:lla.", size=34)
+    f = Fig("kal-speed", 300, "Muunnos: kilometrit tunnissa muunnetaan metreiksi sekunnissa jakamalla luvulla 3,6.", size=34)
     f.rect(30, 80, 200, 90, COLD_LIGHT, COLD, 3, 12); f.rect(370, 80, 200, 90, HEAT_LIGHT, HEAT, 3, 12)
     _m(f, 130, 126, r"\text{km/h}", INK, 46, 190); _m(f, 470, 126, r"\text{m/s}", INK, 46, 190)
     f.arrow(240, 100, 360, 100, INK, 5, 20); f.arrow(360, 160, 240, 160, INK, 5, 20)

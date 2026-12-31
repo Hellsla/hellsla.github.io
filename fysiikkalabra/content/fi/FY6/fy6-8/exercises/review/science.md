@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e68cf5401ab4d2df
+CONTENT-HASH: 5163498fb6f49dfe
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: only the changed number of L3-04 b) was judged, in the context of the whole task and solution.
-- 1,10/3,10 = 0,35484, so 0,3548 is right and rounds to the key 35 %.
-- Recomputed: aged cell E = 1,52 V, Rs = 1,10 ohm (least squares 1,519 V, 1,09 ohm: 35,3 %, inside the tolerance); new cell 1,58 V, 0,25 ohm, 11 %.
-- c): 0,47; 0,53; 0,47; 0,34 W; the maximum is at R = Rs, where half heats the cell.
-- Hash e68cf5401ab4d2df at the start and the end.
+- Batch delta review of the FY6 language pass, second round: read all 7 changed rows of this item in their context. No current gives zero voltage over the internal resistance, the same in answer, option and solution; end readings off by 0,01 V in opposite directions give 0,38 Ω and 0,43 Ω; 0,264 W + 0,481 W = 0,745 W; the internal-resistance hint fits its three tasks.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

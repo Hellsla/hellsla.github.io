@@ -1,6 +1,6 @@
 [
   {
-    "q": "Mikä on johde ja mikä eriste? Anna kummastakin yksi esimerkki sähköjohdosta.",
+    "q": "Mikä on johde ja mikä eriste? Mikä sähköjohdon osa on johdetta ja mikä eristettä?",
     "a": "Johteessa varaukset pääsevät liikkumaan, esimerkiksi johdon kuparissa vapaat elektronit. Eristeessä varaukset eivät pääse liikkumaan vapaasti; johdon muovikuori on eristettä."
   },
   {

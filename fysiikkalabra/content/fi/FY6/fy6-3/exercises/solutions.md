@@ -36,7 +36,7 @@
 **Muunnokset:** $A = 2{,}5\,\text{mm}^2 = 2{,}5 \cdot (10^{-3}\,\text{m})^2 = 2{,}5 \cdot 10^{-6}\,\text{m}^2$
 **Sijoitus:** $R = \dfrac{1{,}7 \cdot 10^{-8}\,\Omega\cdot\text{m} \cdot 25\,\text{m}}{2{,}5 \cdot 10^{-6}\,\text{m}^2} = 0{,}17\,\Omega$
 **Vastaus:** $0{,}17\,\Omega$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Yksiköt: $\Omega\cdot\text{m} \cdot \text{m} : \text{m}^2 = \Omega$. Sähköjohdon resistanssin kuuluukin olla pieni, alle ohmin, jotta johto ei lämpene. Metri tätä johdinta on $0{,}0068\,\Omega$, ja $25 \cdot 0{,}0068\,\Omega = 0{,}17\,\Omega$.
+**Järkevyys:** Yksiköt: $\Omega\cdot\text{m} \cdot \text{m} : \text{m}^2 = \Omega$. Sähköjohdon resistanssin kuuluukin olla pieni, alle ohmin, jotta johto ei lämpene. Metrin pituisen johtimen resistanssi on $0{,}0068\,\Omega$, ja $25 \cdot 0{,}0068\,\Omega = 0{,}17\,\Omega$.
 
 ## fy6-3-L1-05
 **Annettu:** elektrodien välinen jännite $U = 5{,}0\,\text{V}$ ja virta $I = 2{,}0\,\text{mA}$
@@ -126,8 +126,8 @@
 **Mallivastaus:** Komponentti noudattaa Ohmin lakia, koska jännite on suoraan verrannollinen virtaan ja resistanssi $R = U : I$ on vakio. Resistanssi ei kasva jännitteen mukana, sillä silloin käyrä olisi kaareva. Resistanssi ei myöskään ole nolla: origon kautta kulkeminen kertoo vain, että nollajännitteellä virtakin on nolla. Pelkkä virran ja jännitteen yhtäaikainen kasvu ei todista verrannollisuutta; sen osoittaa vasta se, että suhde $U : I$ on vakio.
 
 ## fy6-3-L1-07
-**Kysytty:** miten kahden saman metallin ja saman paksuisen langan resistiivisyys ja resistanssi eroavat, kun toinen on kaksi kertaa pidempi.
-**Periaate:** Resistiivisyys $\rho$ on aineen ominaisuus ja riippuu aineesta ja lämpötilasta, ei langan mitoista. Resistanssi $R = \rho l : A$ riippuu myös pituudesta $l$ ja poikkipinta-alasta $A$. Kaksi kertaa pidempi lanka on kuin kaksi lankaa peräkkäin.
+**Kysytty:** miten kahden samasta metallista tehdyn, samanpaksuisen langan resistiivisyys ja resistanssi eroavat, kun toinen on kaksi kertaa niin pitkä kuin toinen.
+**Periaate:** Resistiivisyys $\rho$ on aineen ominaisuus ja riippuu aineesta ja lämpötilasta, ei langan mitoista. Resistanssi $R = \rho l : A$ riippuu myös pituudesta $l$ ja poikkipinta-alasta $A$. Kaksi kertaa niin pitkä lanka on kuin kaksi lankaa peräkkäin.
 **Mallivastaus:** Resistiivisyys on sama, mutta pidemmän langan resistanssi on suurempi pituuden takia: se on kaksinkertainen, koska poikkipinta-ala ja aine ovat samat ja pituus on kaksinkertainen.
 
 Pidemmän langan resistiivisyys ei ole suurempi, koska se ei riipu mitoista.
@@ -137,9 +137,9 @@ Resistanssi ei myöskään ole sama, koska se riippuu pituudesta.
 Pidempi lanka ei myöskään tarjoa virralle enemmän tilaa: virran kulkutilaa kuvaa poikkipinta-ala, ja se on molemmilla langoilla sama.
 
 ## fy6-3-L1-08
-**Annettu:** alussa $U = 4{,}5\,\text{V}$ ja $I_1 = 0{,}60\,\text{A}$; uusi lanka on samaa kuparia, yhtä paksu ja kaksi kertaa pidempi; jännite ja lämpötila pysyvät samoina
+**Annettu:** alussa $U = 4{,}5\,\text{V}$ ja $I_1 = 0{,}60\,\text{A}$; uusi lanka on samaa kuparia, yhtä paksu ja kaksi kertaa niin pitkä; jännite ja lämpötila pysyvät samoina
 **Kysytty:** virta $I_2$ pidemmän langan läpi
-**Periaate:** Lanka on samaa ainetta ja yhtä paksua, joten $R = \rho l : A$ on suoraan verrannollinen pituuteen. Kaksi kertaa pidemmän langan resistanssi on kaksinkertainen. Jännite pysyy samana, joten virta on resistanssin määritelmän mukaan kääntäen verrannollinen resistanssiin.
+**Periaate:** Lanka on samaa ainetta ja yhtä paksua, joten $R = \rho l : A$ on suoraan verrannollinen pituuteen. Kaksi kertaa niin pitkän langan resistanssi on kaksinkertainen. Jännite pysyy samana, joten virta on resistanssin määritelmän mukaan kääntäen verrannollinen resistanssiin.
 **Kaava:** $$\begin{aligned} R &= \dfrac{U}{I} \\ R_1 &= \dfrac{U}{I_1} \\ R_2 &= 2 R_1 \\ I_2 &= \dfrac{U}{R_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännite on voltteina, virta ampeereina ja resistanssi ohmeina.
 **Sijoitus:** $R_1 = \dfrac{4{,}5\,\text{V}}{0{,}60\,\text{A}} = 7{,}5\,\Omega$, $R_2 = 2 \cdot 7{,}5\,\Omega = 15\,\Omega$ ja $I_2 = \dfrac{4{,}5\,\text{V}}{15\,\Omega} = 0{,}30\,\text{A}$
@@ -150,12 +150,12 @@ Pidempi lanka ei myöskään tarjoa virralle enemmän tilaa: virran kulkutilaa k
 **Annettu:** mittauspisteet $(U, I)$ taulukossa, $U = 1{,}0\,\text{V}$–$8{,}0\,\text{V}$ ja $I = 6{,}6\,\text{mA}$–$53{,}6\,\text{mA}$; yleismittarin virheraja noin $\pm 0{,}5\,\text{mA}$
 **Kysytty:** vastuksen resistanssi $R$ sovitussuoran kulmakertoimesta ja sen epävarmuus $\Delta R$
 **Periaate:** Vastuksen ominaiskäyrä on origon kautta kulkeva suora ja sen kulmakerroin on resistanssi. Mittauspisteet hajoavat suoran ympärille mittausepävarmuuden vuoksi, joten suora piirretään pisteiden joukon keskeltä niin, että pisteitä jää sen molemmille puolille. Suoran ei tarvitse kulkea yhdenkään pisteen kautta.
-**Kuvaajan lukeminen:** Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Sovitussuora kulkee origosta pisteiden keskeltä. Suora piirretään paperille tai kuvaajaohjelmalla; oma piirros tarkistetaan vertaamalla sen lukemaa tähän. Suoralta luetaan kaukana origosta oleva piste: kun $I = 50{,}0\,\text{mA}$, suora on kohdassa $U = 7{,}5\,\text{V}$. Mitä kauempana lukemispiste on origosta, sitä pienempi osuus lukuvirheestä on kulmakertoimessa.
+**Kuvaajan lukeminen:** Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Sovitussuora kulkee origosta pisteiden keskeltä. Suora piirretään paperille tai kuvaajaohjelmalla; oma piirros tarkistetaan vertaamalla sen lukemaa tähän. Suoralta luetaan kaukana origosta oleva piste: kun $I = 50{,}0\,\text{mA}$, suora on kohdassa $U = 7{,}5\,\text{V}$. Mitä kauempana lukemispiste on origosta, sitä vähemmän lukuvirhe vaikuttaa kulmakertoimeen.
 **Kaava:** $R = \dfrac{\Delta U}{\Delta I}$ eli suoran kulmakerroin; epävarmuus $\Delta R \approx \dfrac{R_{\text{max}} - R_{\text{min}}}{2}$, missä $R_{\text{max}}$ ja $R_{\text{min}}$ ovat yksittäisten pisteiden suurin ja pienin $U : I$
 **Muunnokset:** $50{,}0\,\text{mA} = 50{,}0 \cdot 10^{-3}\,\text{A} = 0{,}0500\,\text{A}$
 **Sijoitus:** $R = \dfrac{7{,}5\,\text{V} - 0\,\text{V}}{0{,}0500\,\text{A} - 0\,\text{A}} = 150\,\Omega$. Pisteiden $U : I$ ovat $152$, $148$, $152$, $149$, $151$, $149$, $151$ ja $149\,\Omega$ (pienin $148{,}1\,\Omega$ ja suurin $151{,}5\,\Omega$), joten pisteiden hajonnasta saatu arvio on $\Delta R \approx \dfrac{151{,}5\,\Omega - 148{,}1\,\Omega}{2} = 1{,}7\,\Omega$
 **Vastaus:** $R = 150\,\Omega$, kolme merkitsevää numeroa, koska epävarmuus on vain noin $2\,\Omega$; epävarmuus on noin $\Delta R \approx 2\,\Omega$, eli $R = (150 \pm 2)\,\Omega$.
-**Järkevyys:** Kaikki pisteiden resistanssit ovat välillä $148\,\Omega$–$152\,\Omega$, eli korkeintaan noin $1{,}5\,\%$ sovitetusta arvosta, joten suora kuvaa mittauksia hyvin. Hajonta vastaa yleismittarin virherajaa: pisteiden poikkeamat suorasta ovat korkeintaan noin $0{,}4\,\text{mA}$, mikä on virherajan $0{,}5\,\text{mA}$ sisällä. Vastuksen jännite on $8{,}0\,\text{V}$, kun virta on $53{,}3\,\text{mA}$: $150\,\Omega \cdot 0{,}0533\,\text{A} = 8{,}0\,\text{V}$.
+**Järkevyys:** Kaikki pisteiden resistanssit ovat välillä $148\,\Omega$–$152\,\Omega$ eli poikkeavat sovitetusta arvosta korkeintaan noin $1{,}5\,\%$, joten suora kuvaa mittauksia hyvin. Hajonta vastaa yleismittarin virherajaa: pisteiden poikkeamat suorasta ovat korkeintaan noin $0{,}4\,\text{mA}$, mikä on virherajan $0{,}5\,\text{mA}$ sisällä. Vastuksen jännite on $8{,}0\,\text{V}$, kun virta on $53{,}3\,\text{mA}$: $150\,\Omega \cdot 0{,}0533\,\text{A} = 8{,}0\,\text{V}$.
 
 ## fy6-3-L2-06
 **Annettu:** hehkulampun mittauspisteet $(U, I)$ taulukossa, $U = 1{,}0\,\text{V}$–$5{,}0\,\text{V}$
@@ -164,13 +164,13 @@ Pidempi lanka ei myöskään tarjoa virralle enemmän tilaa: virran kulkutilaa k
 **Kaava:** $R = \dfrac{U}{I}$ ja suhde $\dfrac{R_{5{,}0}}{R_{1{,}0}}$
 **Muunnokset:** Ei tarvita: jännite on voltteina ja virta ampeereina.
 **Sijoitus:** $R = 1{,}0\,\text{V} : 0{,}098\,\text{A} = 10{,}2\,\Omega$, $2{,}0\,\text{V} : 0{,}146\,\text{A} = 13{,}7\,\Omega$, $3{,}0\,\text{V} : 0{,}187\,\text{A} = 16{,}0\,\Omega$, $4{,}0\,\text{V} : 0{,}221\,\text{A} = 18{,}1\,\Omega$ ja $5{,}0\,\text{V} : 0{,}248\,\text{A} = 20{,}2\,\Omega$. Suhde on $\dfrac{20{,}2\,\Omega}{10{,}2\,\Omega} = 1{,}98$
-**Vastaus:** $2{,}0$. Jännitteellä $5{,}0\,\text{V}$ lampun resistanssi on $2{,}0$-kertainen jännitteeseen $1{,}0\,\text{V}$ verrattuna; kaksi merkitsevää numeroa kuten jännitteissä. Lamppu ei noudata Ohmin lakia, koska resistanssi kasvaa $10\,\Omega$:sta noin $20\,\Omega$:iin.
+**Vastaus:** $2{,}0$. Lampun resistanssi on $2{,}0$ kertaa niin suuri jännitteellä $5{,}0\,\text{V}$ kuin jännitteellä $1{,}0\,\text{V}$; kaksi merkitsevää numeroa kuten jännitteissä. Lamppu ei noudata Ohmin lakia, koska resistanssi kasvaa $10\,\Omega$:sta noin $20\,\Omega$:iin.
 **Järkevyys:** Jännite kasvaa viisinkertaiseksi ($5{,}0\,\text{V} : 1{,}0\,\text{V} = 5{,}0$), mutta virta vain noin $2{,}5$-kertaiseksi ($0{,}248\,\text{A} : 0{,}098\,\text{A} = 2{,}5$). Ohmin lain mukaan virtakin kasvaisi viisinkertaiseksi, joten resistanssin on kasvettava noin $5{,}0 : 2{,}5 = 2{,}0$-kertaiseksi, kuten laskettiin. Selitys: suurempi virta kuumentaa volframilankaa, ja kuuman metallilangan resistanssi on suurempi. Lampun lämpötila muuttuu mittauksen aikana, joten Ohmin lain ehto vakiolämpötilasta ei toteudu.
 
 ## fy6-3-L2-07
 **Annettu:** mittauspisteet $(U, I)$: $(0{,}0\,\text{V}; 0{,}00\,\text{A})$, $(1{,}0\,\text{V}; 0{,}20\,\text{A})$, $(2{,}0\,\text{V}; 0{,}41\,\text{A})$, $(3{,}0\,\text{V}; 0{,}61\,\text{A})$ ja $(4{,}0\,\text{V}; 0{,}81\,\text{A})$
 **Kysytty:** mikä opiskelijan päättelyssä on virheellistä, ja nollasta poikkeavien jännitteiden resistanssien keskiarvo $R_{\text{ka}}$
-**Periaate:** Resistanssi $R = U : I$ on määritelty vain, kun virta ei ole nolla. Pisteessä $U = 0{,}0\,\text{V}$ ja $I = 0{,}00\,\text{A}$ suhde on $0 : 0$, joka ei ole luku. Se, että vastus ei päästä jännitteettömänä virtaa, ei tarkoita resistanssin olevan nolla. Resistanssi arvioidaan pisteistä, joissa virta on mitattavissa. Jos suhde $U : I$ on niissä sama, vastus noudattaa Ohmin lakia eikä resistanssi kasva jännitteen mukana.
+**Periaate:** Resistanssi $R = U : I$ on määritelty vain, kun virta ei ole nolla. Pisteessä $U = 0{,}0\,\text{V}$ ja $I = 0{,}00\,\text{A}$ suhde on $0 : 0$, joka ei ole luku. Vaikka vastuksen läpi ei kulje virtaa ilman jännitettä, sen resistanssi ei ole nolla. Resistanssi arvioidaan pisteistä, joissa virta on mitattavissa. Jos suhde $U : I$ on niissä sama, vastus noudattaa Ohmin lakia eikä resistanssi kasva jännitteen mukana.
 **Kaava:** $R = \dfrac{U}{I}$ kullekin pisteelle ja $R_{\text{ka}} = \dfrac{R_1 + \ldots + R_4}{4}$
 **Muunnokset:** Ei tarvita: jännite on voltteina ja virta ampeereina.
 **Sijoitus:** $R_1 = 1{,}0\,\text{V} : 0{,}20\,\text{A} = 5{,}00\,\Omega$, $R_2 = 2{,}0\,\text{V} : 0{,}41\,\text{A} = 4{,}88\,\Omega$, $R_3 = 3{,}0\,\text{V} : 0{,}61\,\text{A} = 4{,}92\,\Omega$ ja $R_4 = 4{,}0\,\text{V} : 0{,}81\,\text{A} = 4{,}94\,\Omega$. Summa on $19{,}74\,\Omega$, joten $R_{\text{ka}} = 19{,}74\,\Omega : 4 = 4{,}93\,\Omega$
@@ -179,19 +179,19 @@ Pidempi lanka ei myöskään tarjoa virralle enemmän tilaa: virran kulkutilaa k
 
 ## fy6-3-L3-04
 **Annettu:** komponenttien A, B ja C virrat jännitteillä $0{,}5\,\text{V}$–$3{,}0\,\text{V}$ taulukossa (milliampeereina); komponentit ovat vastus, hehkulamppu ja diodi
-**Kysytty:** komponenttien tunnistus resistanssin muutoksen perusteella ja diodin resistanssi $R$ työpisteessä $U = 1{,}5\,\text{V}$ ohmeina
+**Kysytty:** komponenttien tunnistus resistanssin muutoksen perusteella ja diodin resistanssi $R$ toimintapisteessä $U = 1{,}5\,\text{V}$ ohmeina
 **Periaate:** Resistanssi on joka pisteessä $R = U : I$.
 
-Vastuksella se pysyy lämpötilan ollessa vakio samana, eli ominaiskäyrä on suora.
+Vastuksella se pysyy samana, kun lämpötila on vakio, eli ominaiskäyrä on suora.
 
 Hehkulampun resistanssi kasvaa jännitteen mukana, koska suurempi virta kuumentaa lankaa ja kuuman metallin resistanssi on suurempi.
 
 Diodi ei noudata Ohmin lakia: pienellä jännitteellä sen läpi ei kulje juuri virtaa, ja resistanssi on suuri, mutta kun virta lähtee kasvamaan, diodin resistanssi pienenee jännitteen kasvaessa.
 
-Tunnistus tehdään vertaamalla resistansseja jännitteen funktiona, ja työpisteessä resistanssi on pisteen $U : I$, ei käyrän jyrkkyys.
+Tunnistus tehdään vertaamalla resistansseja jännitteen funktiona, ja toimintapisteessä resistanssi on pisteen $U : I$, ei käyrän jyrkkyys.
 **Kaava:** $R = \dfrac{U}{I}$
 **Muunnokset:** Virrat milliampeereista ampeereiksi: $1\,\text{mA} = 10^{-3}\,\text{A}$, esimerkiksi $20{,}0\,\text{mA} = 0{,}0200\,\text{A}$.
-**Sijoitus:** Komponentti A: $R = 0{,}5\,\text{V} : 6{,}6\,\text{mA} = 76\,\Omega$, $1{,}0\,\text{V} : 13{,}5\,\text{mA} = 74\,\Omega$, $1{,}5\,\text{V} : 20{,}0\,\text{mA} = 75\,\Omega$, $2{,}0\,\text{V} : 26{,}6\,\text{mA} = 75\,\Omega$ ja $3{,}0\,\text{V} : 40{,}2\,\text{mA} = 75\,\Omega$. Komponentti B: $16\,\Omega$, $22\,\Omega$, $26\,\Omega$, $30\,\Omega$ ja $37\,\Omega$. Komponentti C: $1{,}0\,\text{V} : 0{,}1\,\text{mA} = 10\,\text{k}\Omega$, $1{,}5\,\text{V} : 2{,}5\,\text{mA} = 600\,\Omega$, $2{,}0\,\text{V} : 21\,\text{mA} = 95\,\Omega$ ja $3{,}0\,\text{V} : 98\,\text{mA} = 31\,\Omega$ (jännitteellä $0{,}5\,\text{V}$ virta on nolla, joten resistanssia ei lasketa). Diodin resistanssi työpisteessä on $R = \dfrac{1{,}5\,\text{V}}{2{,}5 \cdot 10^{-3}\,\text{A}} = 600\,\Omega$, ja hehkulampun resistanssi samassa pisteessä on $\dfrac{1{,}5\,\text{V}}{57 \cdot 10^{-3}\,\text{A}} = 26\,\Omega$
+**Sijoitus:** Komponentti A: $R = 0{,}5\,\text{V} : 6{,}6\,\text{mA} = 76\,\Omega$, $1{,}0\,\text{V} : 13{,}5\,\text{mA} = 74\,\Omega$, $1{,}5\,\text{V} : 20{,}0\,\text{mA} = 75\,\Omega$, $2{,}0\,\text{V} : 26{,}6\,\text{mA} = 75\,\Omega$ ja $3{,}0\,\text{V} : 40{,}2\,\text{mA} = 75\,\Omega$. Komponentti B: $16\,\Omega$, $22\,\Omega$, $26\,\Omega$, $30\,\Omega$ ja $37\,\Omega$. Komponentti C: $1{,}0\,\text{V} : 0{,}1\,\text{mA} = 10\,\text{k}\Omega$, $1{,}5\,\text{V} : 2{,}5\,\text{mA} = 600\,\Omega$, $2{,}0\,\text{V} : 21\,\text{mA} = 95\,\Omega$ ja $3{,}0\,\text{V} : 98\,\text{mA} = 31\,\Omega$ (jännitteellä $0{,}5\,\text{V}$ virta on nolla, joten resistanssia ei lasketa). Diodin resistanssi toimintapisteessä on $R = \dfrac{1{,}5\,\text{V}}{2{,}5 \cdot 10^{-3}\,\text{A}} = 600\,\Omega$, ja hehkulampun resistanssi samassa pisteessä on $\dfrac{1{,}5\,\text{V}}{57 \cdot 10^{-3}\,\text{A}} = 26\,\Omega$
 **Vastaus:** $6{,}0 \cdot 10^{2}\,\Omega$, kaksi merkitsevää numeroa kuten virrassa $2{,}5\,\text{mA}$. Komponentti A on vastus (resistanssi vakio noin $75\,\Omega$), B hehkulamppu (resistanssi kasvaa $16\,\Omega$:sta $37\,\Omega$:iin) ja C diodi (resistanssi pienenee $10\,\text{k}\Omega$:sta $31\,\Omega$:iin). Pisteessä $U = 1{,}5\,\text{V}$ diodin resistanssi on noin $23$-kertainen hehkulampun resistanssiin verrattuna.
 **Järkevyys:** Tarkistus: $$600\,\Omega \cdot 2{,}5 \cdot 10^{-3}\,\text{A} = 1{,}5\,\text{V}$$. Suhde $600\,\Omega : 26\,\Omega = 23$. Vastuksen virta on suoraan verrannollinen jännitteeseen: jännite kolminkertaistuu $1{,}0\,\text{V}$:sta $3{,}0\,\text{V}$:iin, ja virta kasvaa $13{,}5\,\text{mA}$:sta $40{,}2\,\text{mA}$:iin eli $2{,}98$-kertaiseksi. Hehkulampulla jännite kasvaa saman verran mutta virta vain $81 : 46 = 1{,}8$-kertaiseksi, joten resistanssi kasvaa.
 
@@ -231,14 +231,14 @@ Kuvaajassa D jännite on vakio $2{,}0\,\text{V}$, joten suhde $U : I$ muuttuu ko
 **Kuvaajan lukeminen:** Jokaisesta kuvaajasta luetaan jännite kahdella virralla, esimerkiksi $2{,}0\,\text{mA}$ ja $4{,}0\,\text{mA}$, ja lasketaan suhde $U : I$. Vain kuvaajassa C suhde on molemmissa pisteissä $2{,}0\,\text{k}\Omega$.
 
 ## fy6-3-L1-10
-**Annettu:** kuparilanka, $l = 40\,\text{m}$, $A = 1{,}5\,\text{mm}^2$; kuparin resistiivisyys MAFY-taulukon taulukosta *Resistiivisyyksiä*: $\rho = 1{,}678 \cdot 10^{-8}\,\Omega\cdot\text{m}$
+**Annettu:** kuparilanka, $l = 40\,\text{m}$, $A = 1{,}5\,\text{mm}^2$; kuparin resistiivisyys MAFY-taulukosta *Resistiivisyyksiä*: $\rho = 1{,}678 \cdot 10^{-8}\,\Omega\cdot\text{m}$
 **Kysytty:** langan resistanssi $R$ ohmeina
 **Periaate:** Lanka on tasapaksua kuparia, joten sen resistanssi on suoraan verrannollinen pituuteen ja kääntäen verrannollinen poikkipinta-alaan. Verrannollisuuskerroin on kuparin resistiivisyys, jonka arvo luetaan taulukosta.
 **Kaava:** $R = \rho \dfrac{l}{A}$
 **Muunnokset:** $A = 1{,}5\,\text{mm}^2 = 1{,}5 \cdot (10^{-3}\,\text{m})^2 = 1{,}5 \cdot 10^{-6}\,\text{m}^2$
 **Sijoitus:** $R = \dfrac{1{,}678 \cdot 10^{-8}\,\Omega\cdot\text{m} \cdot 40\,\text{m}}{1{,}5 \cdot 10^{-6}\,\text{m}^2} = 0{,}447\,\Omega$
 **Vastaus:** $0{,}45\,\Omega$, kaksi merkitsevää numeroa kuten langan mitoissa. Taulukkoarvo on kuparin resistiivisyys $\rho = 1{,}678 \cdot 10^{-8}\,\Omega\cdot\text{m}$.
-**Järkevyys:** Yksiköt: $\Omega\cdot\text{m} \cdot \text{m} : \text{m}^2 = \Omega$. Yksi metri tätä lankaa on $0{,}0112\,\Omega$, ja $40 \cdot 0{,}0112\,\Omega = 0{,}45\,\Omega$. Paksumpi johto, jonka poikkipinta-ala on $2{,}5\,\text{mm}^2$, antaisi pienemmän resistanssin, mikä on järkevää.
+**Järkevyys:** Yksiköt: $\Omega\cdot\text{m} \cdot \text{m} : \text{m}^2 = \Omega$. Metrin pituisen langan resistanssi on $0{,}0112\,\Omega$, ja $40 \cdot 0{,}0112\,\Omega = 0{,}45\,\Omega$. Paksumpi johto, jonka poikkipinta-ala on $2{,}5\,\text{mm}^2$, antaisi pienemmän resistanssin, mikä on järkevää.
 
 ## fy6-3-L2-08
 **Annettu:** aineistosta (PhET-simulaatio *Circuit Construction Kit: DC*): itse rakennettu virtapiiri, jossa on paristo ja vastus, virtamittari sarjassa vastuksen kanssa ja jännitemittari vastuksen napojen välillä.
@@ -276,7 +276,7 @@ Ideaalisen vastuksen mallissa resistanssi on vakio, joten malli ei kuvaa lamppua
 
 Jokaisessa pisteessä lampun resistanssi on silti suhde $U : I$.
 **Vastaus:** $40{,}0\,\Omega$. Arvo on taulukon vastuksen resistanssi; kolme merkitsevää numeroa kuten luetuissa arvoissa $15{,}0\,\text{V}$ ja $0{,}375\,\text{A}$. Vastus noudattaa Ohmin lakia. Tehot ovat $0{,}90\,\text{W}$ jännitteellä $6{,}0\,\text{V}$ ja $3{,}60\,\text{W}$ jännitteellä $12{,}0\,\text{V}$.
-**Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Kun jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$, myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksiköt menevät oikein: $\text{V} : \text{A} = \Omega$.
+**Järkevyys:** Suhde $U : I$ on sama myös muissa pisteissä: $3{,}0\,\text{V} : 0{,}075\,\text{A} = 40\,\Omega$ ja $9{,}0\,\text{V} : 0{,}225\,\text{A} = 40\,\Omega$. Kun jännite kaksinkertaistuu arvosta $6{,}0\,\text{V}$ arvoon $12{,}0\,\text{V}$, myös virta kaksinkertaistuu, joten teho nelinkertaistuu: $3{,}60\,\text{W} : 0{,}90\,\text{W} = 4{,}0$. Yksikkö on oikein: $\text{V} : \text{A} = \Omega$.
 
 ## fy6-3-L2-09
 **Kysytty:** kuparisen jatkojohdon johtimen resistanssin $R$ suuruusluokka.

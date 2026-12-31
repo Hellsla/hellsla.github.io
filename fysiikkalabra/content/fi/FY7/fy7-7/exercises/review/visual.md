@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8638894a62624fc2
+CONTENT-HASH: df1715b51fdbd6aa
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] solutions.md fy7-7-L2-04 (card 7-13) — after the boxed 27 % the explanation starts with a stray semicolon ("; tulos on arvio, …") — write "$27\,\%$. Tulos on arvio, joten …".
+None.
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-7.html with the solutions open (changed steps only).
-- Cards: 7-4, 7-10, 7-13, 7-14, 7-17; feedback rendered in 7-1.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: the text diff; fy7-7-L1-06 options rendered at 390 px (own screenshot of preview/fy7-7.html); open-exercises-1280-4, -5.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

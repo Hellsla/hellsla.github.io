@@ -7,7 +7,7 @@
     "ilmoittamaan saman etäisyyden kilometreinä, astronomisina yksikköinä ja valon kulkuaikana."
   ],
   "prior": [
-    "Koot vaihtelevat Planckin pituudesta havaittavaan maailmankaikkeuteen yli kuudellakymmenellä kymmenpotenssilla (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)",
+    "Planckin pituuden ja havaittavan maailmankaikkeuden koon välillä on yli kuusikymmentä kymmenpotenssia (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)",
     "Jokainen kymmenpotenssin askel kymmenkertaistaa pituuden tai pienentää sen kymmenesosaan (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*)"
   ],
   "activities": [
@@ -16,7 +16,7 @@
       "stage": "herata",
       "type": "hook",
       "text": "NASAn Voyager 2 -luotain lähti matkaan vuonna 1977, ja se on ylittänyt heliopaussin eli aurinkotuulen puhaltaman kuplan rajan. Nyt se liikkuu tähtienvälisessä avaruudessa, vaikka on yhä Auringon painovoiman piirissä. Silti sen kanssa pidetään yhteyttä radiosignaaleilla. Luotaimen etäisyydestä kerrotaan välillä kilometreinä, välillä astronomisina yksikköinä ja välillä sillä ajalla, jonka signaali kulkee sen luota tänne.",
-      "question": "Miksi sama etäisyys ilmoitetaan eri tavoilla, ja mitä lukujen välillä pitää tehdä, jotta ne tarkoittavat samaa?"
+      "question": "Miksi sama etäisyys ilmoitetaan eri tavoilla, ja miten yhden esitystavan lukuarvosta saadaan toisen esitystavan lukuarvo?"
     },
     {
       "id": "kertaus",
@@ -36,7 +36,7 @@
         },
         {
           "text": "$10^{13}\\,\\text{km}$",
-          "feedback": "Yksikön vaihto muuttaa lukuarvoa: kilometri on tuhat kertaa metriä suurempi, joten saman matkan lukuarvo on tuhat kertaa pienempi eikä sama."
+          "feedback": "Yksikön vaihto muuttaa lukuarvoa: kilometri on tuhat metriä, joten saman matkan lukuarvo kilometreinä on tuhannesosa metrien lukuarvosta eikä sama."
         },
         {
           "text": "$10^{4}\\,\\text{km}$, koska $13 : 3 \\approx 4$",
@@ -50,7 +50,7 @@
       "stage": "ennusta",
       "type": "choice",
       "title": "Ennuste 1: signaali Voyager 2:lle",
-      "prompt": "Auringon valo kulkee Maahan noin 8 minuutissa. Voyager 2 on Auringosta yli sata kertaa kauempana kuin Maa. Kuinka kauan radiosignaalilla, joka kulkee valon nopeudella, kestää kulkea Auringon luota Voyager 2:n luo?",
+      "prompt": "Auringon valo kulkee Maahan noin 8 minuutissa. Voyager 2 on yli sata kertaa niin kaukana Auringosta kuin Maa. Kuinka kauan valon nopeudella kulkevalta radiosignaalilta kuluu matkaan Auringon luota Voyager 2:n luo?",
       "justify": true,
       "reveal": {
         "after": "koe-2",
@@ -63,7 +63,7 @@
         },
         {
           "text": "Noin tunti.",
-          "feedback": "Mallissa käy toisin: kulkuaika on $19{,}7\\,\\text{h}$. Tunnissa valo kulkee vain noin $7\\,\\text{AU}$, vähän vähemmän kuin matkan Auringosta Saturnukseen ($9{,}5\\,\\text{AU}$), kun Voyager 2 on yli $140\\,\\text{AU}$:n päässä."
+          "feedback": "Mallissa käy toisin: kulkuaika on $19{,}7\\,\\text{h}$. Tunnissa valo kulkee vain noin $7\\,\\text{AU}$ eli vähemmän kuin Auringon ja Saturnuksen välimatkan ($9{,}5\\,\\text{AU}$), mutta Voyager 2 on yli $140\\,\\text{AU}$:n päässä."
         },
         {
           "text": "Noin vuorokausi eli kymmeniä tunteja.",
@@ -112,7 +112,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Vieritä Aurinkokuntaa, jossa Kuun halkaisija on yksi kuvapiste. Hyppää kohteeseen, matkusta valon nopeudella ja lue etäisyys kilometreinä, AU:na ja valon kulkuaikana.",
-      "howto": "Vieritä kuvaa vetämällä, hiiren pyörällä tai nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään painiketta pidät, sitä nopeammin kuva vierii. Liukusäädin siirtää näkymän etäisyydelle $d = 10^{n}\\,\\text{km}$ Auringosta, ja hyppypainikkeet vievät suoraan Aurinkoon, planeettaan tai Voyager 2:een. *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, millä moninkertaisella tahdilla aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa. *Alusta* palauttaa näkymän Aurinkoon. Kenttä *Voyager 2 -päivä* valitsee päivän, jolle luotaimen paikka lasketaan; oletuksena se on tämä päivä. Näkymän keskikohdan etäisyys luetaan kolmella tavalla: kilometreinä, AU:na ja valon kulkuaikana.",
+      "howto": "Vieritä kuvaa vetämällä, hiiren pyörällä, nuolinäppäimillä (Shift suurentaa askelta) tai nuolipainikkeilla: mitä pidempään pidät painiketta painettuna, sitä nopeammin kuva vierii. Liukusäädin siirtää näkymän etäisyydelle $d = 10^{n}\\,\\text{km}$ Auringosta, ja hyppypainikkeet vievät suoraan Aurinkoon, planeettaan tai Voyager 2:een. *Matkusta valon nopeudella* lähettää valopulssin näkymän keskikohdasta; *Nopeus* kertoo, kuinka moninkertaisella nopeudella aika kuluu (1-, 100- tai 10 000-kertainen), ja kulunut aika sekä kuljettu matka näkyvät luvuissa. *Alusta* palauttaa näkymän Aurinkoon. Kenttä *Voyager 2 -päivä* valitsee päivän, jolle luotaimen paikka lasketaan; oletuksena se on tämä päivä. Näkymän keskikohdan etäisyys luetaan kolmella tavalla: kilometreinä, AU:na ja valon kulkuaikana.",
       "model": "Kuva on todellisessa mittakaavassa etäisyyden suunnassa: yksi kuvapiste on Kuun halkaisija, $3474\\,\\text{km}$. Planeetat on piirretty yhdelle suoralle Auringosta lähtien niiden keskimääräisille etäisyyksille eli radan isoille puoliakseleille (JPL, *Approximate Positions of the Planets*), ja niiden koot ovat päiväntasaajan halkaisijoita (NASA). Todellisuudessa planeetat ovat Auringon eri puolilla. Voyager 2 on merkitty suurennetulla symbolilla, koska itse luotain on kuvassa paljon yhtä kuvapistettä pienempi.\n\nVoyager 2:n etäisyys, nopeus ja signaalin kulkuaika ovat **mallin laskemia arvoja**, eivät mittauksia (lähtötiedot: Burlaga ym. 2019, *Nature Astronomy*, ja NASA/JPL). Malli olettaa, että luotain etenee vakionopeudella $15{,}341\\,\\text{km/s}$ heliopaussin eli aurinkotuulen kuplan rajan ylityksestä 2018-11-05 alkaen, jolloin etäisyys Auringosta oli $119{,}0\\,\\text{AU}$. Nopeus on ylityksen aikainen arvo; Auringon vetovoima pienentää sitä vuosina 2018–2026 vain noin $0{,}1\\,\\text{km/s}$. Signaalin kulkuaika lasketaan Auringon etäisyydestä. Maa on enintään noin $1\\,\\text{AU}$ Aurinkoa lähempänä tai kauempana, joten signaalin kulkuaika Maahan poikkeaa näytetystä enintään noin kahdeksan minuuttia. Valon nopeus on $c = 299\\,792\\,458\\,\\text{m/s}$, ja *Nopeus* muuttaa vain animaation tahtia, ei kulunutta aikaa tai matkaa.",
       "calc": "Kuvapisteiden määrä saadaan jakamalla pituus Kuun halkaisijalla:\n\n$$N = \\frac{d}{3474\\,\\text{km}}\\cdot1\\,\\text{px}$$\n\nEsimerkiksi Auringon leveys on $\\tfrac{1{,}392\\cdot10^{6}\\,\\text{km}}{3474\\,\\text{km}}\\cdot1\\,\\text{px} = 401\\,\\text{px}$. Etäisyys AU:na on $\\tfrac{d}{1{,}496\\cdot10^{8}\\,\\text{km}}$, ja valon kulkuaika on\n\n$$t = \\frac{d}{c}\\qquad c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$$\n\nMatkustettaessa kuljettu matka on $s = ct$ ja kulunut aika $t = s : c$; nopeusvalinta kertoo vain, kuinka monta sekuntia valon matka-aikaa kuluu yhdessä katselusekunnissa. Voyager 2:n etäisyys päivänä $t$ on mallissa\n\n$$d = d_0 + v\\,(t - t_0)$$\n\nmissä $d_0 = 119{,}0\\,\\text{AU}$, $v = 15{,}341\\,\\text{km/s}$ ja $t_0$ on 2018-11-05. Kaavaa käytetään tässä valmiina mallina, eikä sitä tarvitse itse ratkaista."
     },
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: etäisyyden kymmenpotenssi",
-      "intro": "Testaa ennuste 2. Liu'uta etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä niin, että liukusäätimen otsikossa lukee täsmälleen $n = 8{,}00$ (ja niin edelleen), ja paina sitten *Kirjaa mittaus*. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi lukua $n = 9$ kolmella esitystavalla: kilometreinä, AU:na ja valon kulkuaikana sekunteina.",
+      "intro": "Testaa ennuste 2. Muuta liukusäätimellä etäisyyttä $d = 10^{n}\\,\\text{km}$ ja kirjaa arvoille $n = 7$, $n = 8$ ja $n = 9$ etäisyys AU:na ja valon kulkuaika sekunteina. Siirrä liukusäädintä, kunnes sen otsikossa oleva eksponentti on täsmälleen haluttu, esimerkiksi $n = 8{,}00$, ja paina *Kirjaa mittaus*. Tee samoin muilla kahdella arvolla. Katso, mitä taulukon luvuille tapahtuu, kun $n$ kasvaa yhdellä. Vertaa lopuksi, millaisilla lukuarvoilla rivin $n = 9$ etäisyys ilmoitetaan kilometreinä, AU:na ja valon kulkuaikana sekunteina.",
       "initial": {
         "n": 7
       },
@@ -163,7 +163,7 @@
           },
           {
             "text": "Se pysyy samana, koska valon nopeus on vakio.",
-            "feedback": "Vakio nopeus ei tarkoita vakiota aikaa. Kun nopeus on vakio, aika on suoraan verrannollinen matkaan: kymmenkertainen matka vie kymmenkertaisen ajan."
+            "feedback": "Se, että nopeus on vakio, ei tarkoita, että aika pysyisi samana. Kun nopeus on vakio, aika on suoraan verrannollinen matkaan: kymmenkertainen matka vie kymmenkertaisen ajan."
           }
         ]
       }
@@ -202,7 +202,7 @@
       "title": "Voyager 2 -mallin lähtötiedot ja arvot",
       "source": "model",
       "source_note": "Heliopaussin ylitys 2018-11-05 etäisyydellä $119{,}0\\,\\text{AU}$ Auringosta (Burlaga ym. 2019, *Nature Astronomy* 3, 1007–1012); nopeus Auringon suhteen ylityksen aikaan $15{,}341\\,\\text{km/s}$ (NASA/JPL), mallissa vakio; vertailuarvo $143{,}05\\,\\text{AU}$ on JPL:n ilmoittama etäisyys Maasta helmikuussa 2026; $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$, $c = 299\\,792\\,458\\,\\text{m/s}$.",
-      "text": "Simulaatio laskee Voyager 2:n paikan olettamalla, että luotain etenee heliopaussin ylityksen jälkeen vakionopeudella. Heliopaussi on raja, jonka ulkopuolella Auringon hiukkastuuli ei enää hallitse avaruutta. Näin lasketut etäisyydet ja signaalin kulkuajat Auringosta (laskettu neljälle päivälle, ei mittauksia):\n\n| Vuosi | $d$ (AU) | $d$ (km) | $t$ (h) |\n|---|---|---|---|\n| 2018 | $119{,}0$ | $1{,}78\\cdot10^{10}$ | $16{,}5$ |\n| 2022 | $131{,}9$ | $1{,}97\\cdot10^{10}$ | $18{,}3$ |\n| 2026 | $144{,}9$ | $2{,}17\\cdot10^{10}$ | $20{,}1$ |\n| 2030 | $157{,}8$ | $2{,}36\\cdot10^{10}$ | $21{,}9$ |\n\nArvot ovat kunkin vuoden 5. marraskuuta. Sama etäisyys on kirjoitettu kolmella tavalla: AU:na, kilometreinä ja valon kulkuaikana tunteina.",
+      "text": "Simulaatio laskee Voyager 2:n paikan olettamalla, että luotain etenee heliopaussin ylityksen jälkeen vakionopeudella. Heliopaussi on raja, jonka ulkopuolella aurinkotuuli ei enää hallitse avaruutta. Näin lasketut etäisyydet ja signaalin kulkuajat Auringosta (laskettu neljälle päivälle, ei mittauksia):\n\n| Vuosi | $d$ (AU) | $d$ (km) | $t$ (h) |\n|---|---|---|---|\n| 2018 | $119{,}0$ | $1{,}78\\cdot10^{10}$ | $16{,}5$ |\n| 2022 | $131{,}9$ | $1{,}97\\cdot10^{10}$ | $18{,}3$ |\n| 2026 | $144{,}9$ | $2{,}17\\cdot10^{10}$ | $20{,}1$ |\n| 2030 | $157{,}8$ | $2{,}36\\cdot10^{10}$ | $21{,}9$ |\n\nArvot ovat kunkin vuoden 5. marraskuuta. Sama etäisyys on kirjoitettu kolmella tavalla: AU:na, kilometreinä ja valon kulkuaikana tunteina.",
       "question": {
         "type": "choice",
         "prompt": "Taulukon arvot ovat mallin laskemia arvoja. Mitä se tarkoittaa?",
@@ -217,7 +217,7 @@
             "feedback": "Oikein. Signaalin kulkuaika on laskettu Auringosta, ei Maasta. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maan etäisyys luotaimesta poikkeaa Auringon etäisyydestä vuoden mittaan enintään noin $1\\,\\text{AU}$, joten malli ja havainto sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella. Tarkempaa tarkistusta tämä vertailu ei salli. Mallin lukuja ei silti pidä ilmoittaa useammalla merkitsevällä numerolla kuin lähtötiedoissa on. Todellinen etäisyys voi poiketa niistä hieman, koska laskettujen arvojen tarkkuutta rajoittavat sekä lähtötiedot että vakionopeusoletus."
           },
           {
-            "text": "Arvot on keksitty havainnollistamaan, eikä niillä ole yhteyttä todellisiin tietoihin.",
+            "text": "Arvot on keksitty havainnollistukseksi, eikä niillä ole yhteyttä todellisiin tietoihin.",
             "feedback": "Arvot eivät ole keksittyjä: lähtötiedot ovat julkaistuja mittaustuloksia (Burlaga ym. 2019 ja NASA/JPL), ja taulukko noudattaa niitä. Ne ovat laskettuja, eivät mitattuja."
           }
         ]
@@ -232,7 +232,7 @@
         "koe-1",
         "koe-2"
       ],
-      "prompt": "Kirjoita taulukoidesi perusteella: miten valon kulkuaika riippuu matkasta? Kuinka monta kertaa pidempi Voyager 2:n signaalin kulkuaika on kuin yhden AU:n kulkuaika, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "prompt": "Kirjoita taulukoidesi perusteella: miten valon kulkuaika riippuu matkasta? Kuinka moninkertainen Voyager 2:n signaalin kulkuaika on yhden AU:n kulkuaikaan verrattuna, ja miksi etäisyys voidaan ilmoittaa kolmella eri tavalla? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kokeessa 1 jokainen $n$:n kasvu yhdellä kymmenkertaisti sekä etäisyyden AU:na että valon kulkuajan: $n = 7$ antoi $33{,}4\\,\\text{s}$, $n = 8$ antoi $334\\,\\text{s}$ ja $n = 9$ antoi $3340\\,\\text{s}$. Valon nopeus on vakio, joten aika on suoraan verrannollinen matkaan, $t = s : c$. Kokeessa 2 mallin arvo päivälle 1.1.2026 oli $142{,}2\\,\\text{AU}$ ja kulkuaika $19{,}7\\,\\text{h}$, mikä on noin 142 kertaa yhden AU:n kulkuaika $8{,}32\\,\\text{min}$. Myöhemmin kulkuaika on pidempi, koska luotain etääntyy. Sama matka voidaan kirjoittaa kilometreinä, AU:na tai valon kulkuaikana: luvut ovat eri, mutta ne kuvaavat samaa matkaa. Kilometri ja AU ovat pituuden yksiköitä, joten yksikön paikalle voi kirjoittaa sen arvon toisessa yksikössä; valon kulkuaika saadaan jakamalla matka valon nopeudella. Arvot ovat mallin laskemia julkaistuista lähtötiedoista, ja signaalin kulkuaika Maahan voi poiketa niistä enintään noin kahdeksan minuuttia.",
       "criteria": [
         "Kirjoitin, että kulkuaika on suoraan verrannollinen matkaan, koska valon nopeus on vakio.",
@@ -281,7 +281,7 @@
         {
           "text": "Hän kertoi vain yhdellä tuhannella, vaikka $1\\,\\text{km}^2 = (1000\\,\\text{m})^2$.",
           "correct": true,
-          "feedback": "Oikein. Oikea tulos on $2{,}5\\cdot10^{6}\\,\\text{m}^2$. Yksikkö on neliö, joten sijoitetaan koko neliö: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona metrin neliötä."
+          "feedback": "Oikein. Oikea tulos on $2{,}5\\cdot10^{6}\\,\\text{m}^2$. Yksikkö on neliökilometri, joten myös kerroin tuhat korotetaan toiseen potenssiin: $$\\begin{aligned} 1\\,\\text{km}^2 &= (1000\\,\\text{m})^2 \\\\ &= 10^{6}\\,\\text{m}^2 \\end{aligned}$$. Tuloksen olisi voinut huomata vääräksi arvioimalla: neliökilometri on kilometrin pituisen ja kilometrin levyisen neliön ala, ja siihen mahtuu miljoona neliömetrin kokoista ruutua."
         },
         {
           "text": "Hänen olisi pitänyt jakaa tuhannella, koska metri on pienempi kuin kilometri.",
@@ -289,7 +289,7 @@
         },
         {
           "text": "Tulos pitää aina kirjoittaa kymmenpotenssimuodossa $2{,}5\\cdot10^{3}\\,\\text{m}^2$.",
-          "feedback": "Kymmenpotenssimuoto vain kirjoittaa luvun toisin: $2{,}5\\cdot10^{3}$ ja $2500$ ovat sama luku, joten väärä tulos pysyy vääränä. Oikea lukuarvo on $2{,}5\\cdot10^{6}$."
+          "feedback": "Kymmenpotenssimuodossa luku vain kirjoitetaan toisin: $2{,}5\\cdot10^{3}$ ja $2500$ ovat sama luku, joten väärä tulos pysyy vääränä. Oikea lukuarvo on $2{,}5\\cdot10^{6}$."
         },
         {
           "text": "Laskussa ei ole virhettä, koska yksi kilometri on tuhat metriä.",
@@ -346,7 +346,7 @@
         },
         {
           "value": 3236,
-          "feedback": "Käytit AU:n pituutena $1{,}496\\cdot10^{5}\\,\\text{km}$. AU on $1{,}496\\cdot10^{8}\\,\\text{km}$, tuhat kertaa pidempi, joten lukuarvo on tuhannesosa siitä."
+          "feedback": "Käytit AU:n pituutena $1{,}496\\cdot10^{5}\\,\\text{km}$. AU on $1{,}496\\cdot10^{8}\\,\\text{km}$ eli tuhat kertaa käyttämäsi arvo, joten oikea lukuarvo on tuhannesosa saamastasi."
         }
       ],
       "solution": "**Annettu:** nopeus $v = 15{,}341\\,\\text{km/s}$, aika $t = 1\\,\\text{a} = 3{,}156\\cdot10^{7}\\,\\text{s}$, $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$\n\n**Kysytty:** vuodessa kuljettu matka $s$ astronomisina yksikköinä eli etääntymisnopeus yksikössä $\\text{AU/a}$\n\n**Periaate:** Luotain etenee oletuksen mukaan vakionopeudella, joten annettu kaava $s = vt$ antaa vuodessa kuljetun matkan kilometreinä. Se muunnetaan lopuksi astronomisiksi yksiköiksi.\n\n**Kaava:** $s = vt$\n\n**Muunnokset:** Aika on jo sekunteina, joten $\\text{s}$ supistuu pois. Lopuksi lasketaan, montako AU:ta matkaan mahtuu: $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$.\n\n**Sijoitus:** $s = 15{,}341\\,\\dfrac{\\text{km}}{\\text{s}}\\cdot3{,}156\\cdot10^{7}\\,\\text{s} = 4{,}8416\\cdot10^{8}\\,\\text{km}$. AU:ita on $$\\begin{aligned} &4{,}8416\\cdot10^{8}\\,\\text{km} \\\\ &: 1{,}496\\cdot10^{8}\\,\\text{km} \\\\ &= 3{,}236 \\end{aligned}$$, joten $s = 3{,}236\\,\\text{AU}$ vuodessa\n\n**Vastaus:** Luotain etääntyy $3{,}236\\,\\text{AU}$ vuodessa eli $3{,}236\\,\\text{AU/a}$, neljä merkitsevää numeroa, koska vuoden pituus $3{,}156\\cdot10^{7}\\,\\text{s}$ ja AU $1{,}496\\cdot10^{8}\\,\\text{km}$ on annettu neljällä.\n\n**Järkevyys:** Vuodessa on noin $3\\cdot10^{7}$ sekuntia ja nopeus on noin $15\\,\\text{km/s}$, joten matka on noin $4{,}5\\cdot10^{8}\\,\\text{km}$. Se on noin kolme AU:ta, ja mallin taulukossa etäisyys kasvoi neljässä vuodessa noin $13\\,\\text{AU}$, eli noin $3{,}2\\,\\text{AU}$ vuodessa."
@@ -362,11 +362,11 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Pituus on mitattu tulokseksi $0{,}0250\\,\\text{m}$. Kuinka monta merkitsevää numeroa luvussa on?",
+      "prompt": "Pituuden mittaustulos on $0{,}0250\\,\\text{m}$. Kuinka monta merkitsevää numeroa luvussa on?",
       "choices": [
         {
           "text": "Kaksi, koska nolla lopussa ei merkitse mitään.",
-          "feedback": "Loppunolla on merkitsevä, koska se kertoo, että lukema on ilmoitettu kymmenestuhannesosametrin eli $0{,}1\\,\\text{mm}$:n tarkkuudella. Muista, että $3{,}0\\,\\text{m}$ ja $3\\,\\text{m}$ eivät ole sama tulos: ensimmäisessä on kaksi merkitsevää numeroa, jälkimmäisessä yksi."
+          "feedback": "Loppunolla on merkitsevä, koska se kertoo, että lukema on ilmoitettu metrin kymmenestuhannesosan eli $0{,}1\\,\\text{mm}$:n tarkkuudella. Muista, että $3{,}0\\,\\text{m}$ ja $3\\,\\text{m}$ eivät ole sama tulos: ensimmäisessä on kaksi merkitsevää numeroa, jälkimmäisessä yksi."
         },
         {
           "text": "Kolme.",
@@ -401,7 +401,7 @@
         },
         {
           "text": "Noin $0{,}87\\,\\text{min}$",
-          "feedback": "Jaoit ajan matkalla. Pidempi matka vie pidempään eikä lyhyempään: aika kasvaa samassa suhteessa kuin matka, joten se kerrotaan luvulla 9,5, ei jaeta."
+          "feedback": "Jaoit ajan matkalla. Pidempään matkaan kuluu enemmän aikaa eikä vähemmän: aika kasvaa samassa suhteessa kuin matka, joten se kerrotaan luvulla 9,5, ei jaeta."
         },
         {
           "text": "Noin $9{,}5\\,\\text{min}$",
@@ -439,15 +439,15 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "prompt": "Selitä omin sanoin, miksi tähtitieteessä etäisyyksiä ilmoitetaan astronomisina yksikköinä tai valon kulkuaikana kilometrien sijaan. Mitä tarvitaan, jotta voi siirtyä esitystavasta toiseen?",
       "model": "Kilometreinä tähtitieteelliset etäisyydet olisivat valtavia lukuja: Neptunus on Auringosta noin $4{,}5\\cdot10^{9}\\,\\text{km}$:n ja Voyager 2 yli $2\\cdot10^{10}\\,\\text{km}$:n päässä. Astronominen yksikkö $1\\,\\text{AU} = 1{,}496\\cdot10^{8}\\,\\text{km}$ vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä, joten Neptunuksen etäisyyttä $30{,}1\\,\\text{AU}$ on helppo verrata Maan etäisyyteen: Neptunus on noin 30 kertaa niin kaukana Auringosta kuin Maa. Valon kulkuaika kertoo, kuinka kauan viesti on matkalla: Voyager 2:lle noin 20 tuntia. Yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, esimerkiksi $$\\begin{aligned} &30{,}1\\,\\text{AU} \\\\ &= 30{,}1\\cdot1{,}496\\cdot10^{8}\\,\\text{km} \\end{aligned}$$; valon kulkuaikaan siirrytään jakamalla matka valon nopeudella, $t = s : c$. Matka pysyy samana, vain esitystapa muuttuu.",
       "criteria": [
-        "Sanon, että kilometreinä luvut olisivat hyvin suuria ja hankalia.",
-        "Mainitsen, että AU vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä ja antaa vertailukohdan.",
-        "Sanon, että valon kulkuaika kertoo, kuinka kauan signaali on matkalla.",
-        "Kerron, että yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, ja valon kulkuaikaan jakamalla matka valon nopeudella.",
-        "Muistan, että matka pysyy samana ja vain esitystapa muuttuu."
+        "Sanoin, että kilometreinä luvut olisivat hyvin suuria ja hankalia.",
+        "Mainitsin, että AU vastaa likimain Maan ja Auringon keskimääräistä etäisyyttä ja antaa vertailukohdan.",
+        "Sanoin, että valon kulkuaika kertoo, kuinka kauan signaali on matkalla.",
+        "Kerroin, että yksiköstä toiseen siirrytään kirjoittamalla yksikön paikalle sen arvo, ja valon kulkuaikaan jakamalla matka valon nopeudella.",
+        "Muistin, että matka pysyy samana ja vain esitystapa muuttuu."
       ],
       "optional": true
     },

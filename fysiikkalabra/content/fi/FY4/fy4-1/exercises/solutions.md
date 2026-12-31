@@ -5,7 +5,7 @@
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$. Kaava on jo ratkaistu nopeuden suhteen: $v = \dfrac{\Delta x}{\Delta t}$
 **Muunnokset:** Matka on metreinä ja aika sekunteina, joten tulos tulee suoraan yksikössä $\text{m/s}$. Muunnosta ei tarvita.
 **Sijoitus:** $v = \dfrac{120\,\text{m}}{15\,\text{s}} = 8{,}0\,\text{m/s}$
-**Vastaus:** $8{,}0\,\text{m/s}$, kaksi merkitsevää numeroa kuten ajassa $15\,\text{s}$ (matka $120\,\text{m}$ ei rajoita tarkemmin).
+**Vastaus:** $8{,}0\,\text{m/s}$, kaksi merkitsevää numeroa kuten ajassa $15\,\text{s}$ (matka $120\,\text{m}$ ei rajoita tarkkuutta).
 **Järkevyys:** Arvio: $\dfrac{120\,\text{m}}{15\,\text{s}}$ on $8\,\text{m}$ sekunnissa, ja $15\,\text{s}$:ssa $8\,\text{m/s} \cdot 15\,\text{s} = 120\,\text{m}$, joten laskun voi tarkistaa takaperin. Nopeus $8{,}0\,\text{m/s} \approx 29\,\text{km/h}$ on pikajuoksijan vauhtia, joten $120\,\text{m}$:n matkalla se on mahdollinen. Etumerkki on positiivinen, koska liike on positiiviseen suuntaan.
 
 ## fy4-1-L1-02
@@ -36,7 +36,7 @@
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, missä $\Delta x = x_2 - x_1$ ja $\Delta t = t_2 - t_1$. Siis $v = \dfrac{x_2 - x_1}{t_2 - t_1}$
 **Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita. Lähtöpaikka $4{,}0\,\text{m}$ ei ole nolla, mutta se supistuu erotuksessa pois.
 **Sijoitus:** $v = \dfrac{24\,\text{m} - 4{,}0\,\text{m}}{10\,\text{s} - 0\,\text{s}} = \dfrac{20\,\text{m}}{10\,\text{s}} = 2{,}0\,\text{m/s}$
-**Vastaus:** $2{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska paikka $24\,\text{m}$ on annettu metrin tarkkuudella ($4{,}0\,\text{m}$ desimetrin), joten erotus $20\,\text{m}$ on kahden numeron luku; aika $10\,\text{s}$ on myös kahdella numerolla.
+**Vastaus:** $2{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska paikka $24\,\text{m}$ on annettu metrin tarkkuudella ($4{,}0\,\text{m}$ desimetrin), joten erotus $20\,\text{m}$ on kahden numeron luku; aika $10\,\text{s}$ on myös annettu kahdella merkitsevällä numerolla.
 **Järkevyys:** Kuvaaja nousee, joten nopeus on positiivinen. Tarkistus: $$\begin{aligned} &4{,}0\,\text{m} + 2{,}0\,\text{m/s} \cdot 10\,\text{s} \\ &= 24\,\text{m} \end{aligned}$$, mikä on suoran toinen piste. Jos nopeudeksi laskettaisiin $\dfrac{24\,\text{m}}{10\,\text{s}} = 2{,}4\,\text{m/s}$, unohtuisi lähtöpaikka.
 
 ## fy4-1-L1-05
@@ -46,7 +46,7 @@
 **Kaava:** $x = x_0 + v\,t$. Kaava on jo ratkaistu paikan suhteen: $x = x_0 + v\,t$
 **Muunnokset:** Paikka on metreinä, nopeus yksikössä $\text{m/s}$ ja aika sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $x = 15\,\text{m} + 1{,}5\,\text{m/s} \cdot 20\,\text{s} = 15\,\text{m} + 30\,\text{m} = 45\,\text{m}$
-**Vastaus:** $45\,\text{m}$, kaksi merkitsevää numeroa, koska nopeus $1{,}5\,\text{m/s}$ ja aika $20\,\text{s}$ ovat kahdella numerolla ja summa $15\,\text{m} + 30\,\text{m}$ on metrin tarkkuudella.
+**Vastaus:** $45\,\text{m}$, kaksi merkitsevää numeroa, koska nopeus $1{,}5\,\text{m/s}$ ja aika $20\,\text{s}$ on annettu kahdella merkitsevällä numerolla ja summa $15\,\text{m} + 30\,\text{m}$ on metrin tarkkuudella.
 **Järkevyys:** Kävelijä siirtyy $30\,\text{m}$ eteenpäin, joten paikan pitää olla suurempi kuin $15\,\text{m}$, ja $45\,\text{m}$ on. Nopeus $1{,}5\,\text{m/s} \approx 5{,}4\,\text{km/h}$ on tavallista kävelyvauhtia. Pelkkä tulo $v\,t = 30\,\text{m}$ olisi siirtymä, ei paikka. Rajatapaus $t = 0$ antaa $x = x_0 = 15\,\text{m}$, kuten pitääkin.
 
 ## fy4-1-L2-01
@@ -56,18 +56,18 @@
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta x = v\,\Delta t$
 **Muunnokset:** Yksi $\text{km/h}$ on $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\text{m/s}$, joten $90\,\text{km/h} = \dfrac{90}{3{,}6}\,\text{m/s} = 25\,\text{m/s}$.
 **Sijoitus:** $\Delta x = 25\,\text{m/s} \cdot 12\,\text{s} = 300\,\text{m}$
-**Vastaus:** $300\,\text{m}$ eli $3{,}0 \cdot 10^2\,\text{m}$, kaksi merkitsevää numeroa, koska nopeus $90\,\text{km/h}$ ja aika $12\,\text{s}$ ovat kahdella numerolla; muunnoskerroin $3{,}6$ on tarkka eikä rajoita.
+**Vastaus:** $300\,\text{m}$ eli $3{,}0 \cdot 10^2\,\text{m}$, kaksi merkitsevää numeroa, koska nopeus $90\,\text{km/h}$ ja aika $12\,\text{s}$ on annettu kahdella merkitsevällä numerolla; muunnoskerroin $3{,}6$ on tarkka eikä rajoita.
 **Järkevyys:** Auto kulkee $25\,\text{m}$ joka sekunti, ja se on noin kuuden auton pituus. Kymmenessä sekunnissa matka olisi $250\,\text{m}$ ja kahdessatoista hieman enemmän, joten $300\,\text{m}$ sopii. Jos laskisi suoraan $90 \cdot 12 = 1080$, sekoittaisi yksiköt: se olisi $\text{km/h} \cdot \text{s}$, ei metrejä.
 
 ## fy4-1-L2-02
 **Annettu:** $v = 4{,}0\,\text{m/s}$, $\Delta x = 1{,}2\,\text{km}$; liike on tasaista ja suoraa
 **Kysytty:** aika $\Delta t$ minuutteina
-**Periaate:** Nopeus on vakio, joten matka kuluu aina samalla vauhdilla. Ajan saa ratkaisemalla nopeuden määritelmästä, kun matka ja nopeus tunnetaan.
+**Periaate:** Nopeus on vakio, joten juoksija etenee koko ajan samalla vauhdilla. Ajan saa ratkaisemalla nopeuden määritelmästä, kun matka ja nopeus tunnetaan.
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta t = \dfrac{\Delta x}{v}$
 **Muunnokset:** $1{,}2\,\text{km} = 1{,}2 \cdot 1000\,\text{m} = 1200\,\text{m}$, jotta yksiköt ovat $\text{m}$ ja $\text{m/s}$. Aika tulee sekunteina, ja $1\,\text{min} = 60\,\text{s}$, joten $\Delta t_\text{min} = \dfrac{\Delta t}{60}$.
 **Sijoitus:** $\Delta t = \dfrac{1200\,\text{m}}{4{,}0\,\text{m/s}} = 300\,\text{s} = \dfrac{300}{60}\,\text{min} = 5{,}0\,\text{min}$
 **Vastaus:** $5{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten nopeudessa $4{,}0\,\text{m/s}$ ja matkassa $1{,}2\,\text{km}$.
-**Järkevyys:** Nopeus $4{,}0\,\text{m/s}$ on $14{,}4\,\text{km/h}$, jolloin kilometri kuluu noin $4{,}2\,\text{min}$:ssa, joten $1{,}2\,\text{km}$ vie noin $1{,}2 \cdot 4{,}2\,\text{min} \approx 5\,\text{min}$, ja $5{,}0\,\text{min}$ sopii. Aika on positiivinen, kuten pitääkin.
+**Järkevyys:** Nopeus $4{,}0\,\text{m/s}$ on $14{,}4\,\text{km/h}$, jolloin kilometriin kuluu noin $4{,}2\,\text{min}$, joten $1{,}2\,\text{km}$ vie noin $1{,}2 \cdot 4{,}2\,\text{min} \approx 5\,\text{min}$, ja $5{,}0\,\text{min}$ sopii. Aika on positiivinen, kuten pitääkin.
 
 ## fy4-1-L2-03
 **Annettu:** $(t_1;\, x_1) = (2{,}0\,\text{s};\, 18\,\text{m})$ ja $(t_2;\, x_2) = (7{,}0\,\text{s};\, 3{,}0\,\text{m})$; liike on tasaista
@@ -92,11 +92,11 @@
 ## fy4-1-L3-01
 **Annettu:** itään $s_1 = 6{,}0\,\text{km}$ ajassa $\Delta t_1 = 20\,\text{min}$ ja länteen $s_2 = 6{,}0\,\text{km}$ ajassa $\Delta t_2 = 30\,\text{min}$
 **Kysytty:** keskivauhti $v_\text{vauhti}$ yksikössä $\text{m/s}$
-**Periaate:** Keskivauhti on koko kuljettu matka jaettuna kuluneella ajalla. Matkaan lasketaan molemmat osuudet, koska matka ei riipu suunnasta. Keskinopeus olisi eri asia, koska se käyttäisi siirtymää, jossa suunta vaikuttaa.
+**Periaate:** Keskivauhti on koko kuljettu matka jaettuna kuluneella ajalla. Matkaan lasketaan molemmat osuudet, koska matka ei riipu suunnasta. Keskinopeus on eri asia, koska se lasketaan siirtymästä, johon suunta vaikuttaa.
 **Kaava:** $v_\text{vauhti} = \dfrac{s}{\Delta t}$, missä $s = s_1 + s_2$ ja $\Delta t = \Delta t_1 + \Delta t_2$. Siis $v_\text{vauhti} = \dfrac{s_1 + s_2}{\Delta t_1 + \Delta t_2}$
 **Muunnokset:** $6{,}0\,\text{km} = 6000\,\text{m}$ ja $20\,\text{min} = 1200\,\text{s}$, $30\,\text{min} = 1800\,\text{s}$.
 **Sijoitus:** $v_\text{vauhti} = \dfrac{6000\,\text{m} + 6000\,\text{m}}{1200\,\text{s} + 1800\,\text{s}} = \dfrac{12\,000\,\text{m}}{3000\,\text{s}} = 4{,}0\,\text{m/s}$
-**Vastaus:** $4{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska ajat $20\,\text{min}$ ja $30\,\text{min}$ (summa $50\,\text{min}$) ovat kahdella numerolla; matkat $6{,}0\,\text{km}$ ovat myös kahdella, ja niiden summa $12{,}0\,\text{km}$ rajoittaa vähemmän.
+**Vastaus:** $4{,}0\,\text{m/s}$, kaksi merkitsevää numeroa, koska ajat $20\,\text{min}$ ja $30\,\text{min}$ (summa $50\,\text{min}$) on annettu kahdella merkitsevällä numerolla; matkat $6{,}0\,\text{km}$ on myös annettu kahdella merkitsevällä numerolla, ja niiden summa $12{,}0\,\text{km}$ rajoittaa vähemmän.
 **Järkevyys:** Menon vauhti on $\dfrac{6000\,\text{m}}{1200\,\text{s}} = 5{,}0\,\text{m/s}$ ja paluun vauhti $\dfrac{6000\,\text{m}}{1800\,\text{s}} \approx 3{,}3\,\text{m/s}$, ja arvo on niiden välissä, kuten keskivauhdin kuuluu. Pyöräilijä palasi lähtöpaikkaansa, joten siirtymä on $0$ ja keskinopeus $0\,\text{m/s}$, vaikka keskivauhti ei ole nolla. Noin $14\,\text{km/h}$ on rauhallista pyöräilyä.
 
 ## fy4-1-L3-02
@@ -114,7 +114,7 @@ Paikka on $x = x_{0\text{A}} + v_\text{A}\,t$
 $$\begin{aligned} t &= \dfrac{90\,\text{m} - 0}{1{,}5\,\text{m/s} - (-1{,}2\,\text{m/s})} \\ &= \dfrac{90\,\text{m}}{2{,}7\,\text{m/s}} \\ &= 33{,}33\ldots\,\text{s} \end{aligned}$$
 
 $$\begin{aligned} x &= 0 + 1{,}5\,\text{m/s} \cdot 33{,}33\ldots\,\text{s} \\ &= 50\,\text{m} \end{aligned}$$
-**Vastaus:** $50\,\text{m}$ eli $5{,}0 \cdot 10^1\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet $1{,}5\,\text{m/s}$ ja $-1{,}2\,\text{m/s}$ ovat kahdella numerolla ja niiden erotus $2{,}7\,\text{m/s}$ myös.
+**Vastaus:** $50\,\text{m}$ eli $5{,}0 \cdot 10^1\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet $1{,}5\,\text{m/s}$ ja $-1{,}2\,\text{m/s}$ on annettu kahdella merkitsevällä numerolla ja niiden erotus $2{,}7\,\text{m/s}$ myös.
 **Järkevyys:** Eeva kulkee $1{,}2\,\text{m/s} \cdot 33{,}33\,\text{s} = 40\,\text{m}$, joten hänen paikkansa on $90\,\text{m} - 40\,\text{m} = 50\,\text{m}$, sama kuin Ainolla. Paikka on alku- ja loppupisteen välissä, ja koska Aino on nopeampi, kohtaamispaikka $50\,\text{m}$ on puoliväliä ($45\,\text{m}$) lähempänä Eevan lähtöpaikkaa.
 
 ## fy4-1-L3-03
@@ -126,7 +126,7 @@ $$\begin{aligned} x &= 0 + 1{,}5\,\text{m/s} \cdot 33{,}33\ldots\,\text{s} \\ &=
 **Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $v_\text{k} = \dfrac{10\,\text{m} - 0\,\text{m}}{40\,\text{s} - 0\,\text{s}} = 0{,}25\,\text{m/s}$
 **Vastaus:** $0{,}25\,\text{m/s}$, kaksi merkitsevää numeroa, koska loppupaikka $10\,\text{m}$ ja aika $40\,\text{s}$ on annettu kahdella numerolla.
-**Järkevyys:** Robotti kulki $30\,\text{m}$ eteenpäin ja $20\,\text{m}$ takaisin, joten siirtymä on $30\,\text{m} - 20\,\text{m} = 10\,\text{m}$ vaikka matka oli $50\,\text{m}$. Etumerkki on positiivinen, koska robotti on lopussa suuremmassa $x$:ssä kuin alussa. Osanopeuksien $3{,}0\,\text{m/s}$, $0$ ja $-1{,}0\,\text{m/s}$ keskiarvo $\dfrac{3{,}0 + 0 - 1{,}0}{3} = 0{,}67\,\text{m/s}$ olisi väärä, koska osavälit eivät ole yhtä pitkiä.
+**Järkevyys:** Robotti kulki $30\,\text{m}$ eteenpäin ja $20\,\text{m}$ takaisin, joten siirtymä on $30\,\text{m} - 20\,\text{m} = 10\,\text{m}$ vaikka matka oli $50\,\text{m}$. Etumerkki on positiivinen, koska robotin paikkakoordinaatti $x$ on lopussa suurempi kuin alussa. Osanopeuksien $3{,}0\,\text{m/s}$, $0$ ja $-1{,}0\,\text{m/s}$ keskiarvo $\dfrac{3{,}0 + 0 - 1{,}0}{3} = 0{,}67\,\text{m/s}$ olisi väärä, koska osavälit eivät ole yhtä pitkiä.
 
 ## fy4-1-L1-06
 **Kysytty:** mitä laskeva suora $(t, x)$-kuvaajassa kertoo liikkeestä.
@@ -142,9 +142,9 @@ Aika kasvaa aina oikealle mentäessä, joten ajassa taaksepäin kulkevaa kappale
 **Mallivastaus:** Kävelijä palaa lähtöpaikkaansa, joten loppupaikka on sama kuin alkupaikka ja siirtymä on $0\,\text{m}$. Samaan tulokseen pääsee summaamalla osasiirtymät: $+40\,\text{m} + (-40\,\text{m}) = 0\,\text{m}$. Kuljettu matka on $40\,\text{m} + 40\,\text{m} = 80\,\text{m}$, mutta matka ei ole siirtymä. Väite, jonka mukaan siirtymä on $-40\,\text{m}$, pitäisi paikkansa vain viimeiselle osuudelle, ei koko kävelylle. Väite, jonka mukaan vain menomatka lasketaan, unohtaa paluun, joka kumoaa menomatkan.
 
 ## fy4-1-L1-08
-**Kysytty:** mikä virhe oppilaan nopeuden laskussa on.
+**Kysytty:** mikä virhe opiskelijan nopeuden laskussa on.
 **Periaate:** Suoran kulmakerroin on paikan muutos jaettuna ajan muutoksella, $v = \dfrac{x_2 - x_1}{t_2 - t_1}$. Muutos on aina erotus loppu miinus alku, joten pelkkä toisen pisteen paikka ei kelpaa osoittajaksi eikä pelkkä toisen pisteen aika nimittäjäksi.
-**Mallivastaus:** Oppilas jakoi toisen pisteen paikan $13\,\text{m}$ sen ajalla $6{,}0\,\text{s}$ eikä laskenut erotuksia. Oikein: $$\begin{aligned} &v = \dfrac{13\,\text{m} - 5{,}0\,\text{m}}{6{,}0\,\text{s} - 2{,}0\,\text{s}} \\ &= \dfrac{8{,}0\,\text{m}}{4{,}0\,\text{s}} \\ &= 2{,}0\,\text{m/s} \end{aligned}$$. Oppilaan tapa toimisi vain, jos suora lähtisi origosta hetkellä nolla, mutta tässä alkupiste on $(2{,}0\,\text{s};\, 5{,}0\,\text{m})$. Etumerkki ei ole väärin, koska paikka kasvaa ja nopeus on positiivinen. Nopeus ei ole paikkojen summa jaettuna aikojen summalla, koska summa ei kuvaa muutosta.
+**Mallivastaus:** Opiskelija jakoi toisen pisteen paikan $13\,\text{m}$ sen ajalla $6{,}0\,\text{s}$ eikä laskenut erotuksia. Oikein: $$\begin{aligned} &v = \dfrac{13\,\text{m} - 5{,}0\,\text{m}}{6{,}0\,\text{s} - 2{,}0\,\text{s}} \\ &= \dfrac{8{,}0\,\text{m}}{4{,}0\,\text{s}} \\ &= 2{,}0\,\text{m/s} \end{aligned}$$. Opiskelijan tapa toimisi vain, jos suora lähtisi origosta hetkellä nolla, mutta tässä alkupiste on $(2{,}0\,\text{s};\, 5{,}0\,\text{m})$. Etumerkki ei ole väärin, koska paikka kasvaa ja nopeus on positiivinen. Nopeus ei ole paikkojen summa jaettuna aikojen summalla, koska summa ei kuvaa muutosta.
 **Kuvaajan lukeminen:** Suoralta luetaan kaksi pistettä: $(t_1;\, x_1) = (2{,}0\,\text{s};\, 5{,}0\,\text{m})$ ja $(t_2;\, x_2) = (6{,}0\,\text{s};\, 13\,\text{m})$. Nousu on $x_2 - x_1$ ja eteneminen $t_2 - t_1$.
 
 ## fy4-1-L2-05
@@ -166,14 +166,14 @@ Alkupaikka luetaan suoran leikkauskohdasta: $x_0 \approx 0{,}49\,\text{m}$. Paik
 **Annettu:** taulukon paikat kärryille A ja B hetkillä $0{,}0\,\text{s} \ldots 8{,}0\,\text{s}$; liikkeet ovat tasaisia
 **Kysytty:** kumpi kärry on nopeampi ja hetki $t$, jolloin kärryt ovat samassa paikassa, yksikössä $\text{s}$
 **Periaate:** Kummankin kärryn pisteet ovat suoralla. Suoran kulmakerroin on nopeus ja leikkauskohta alkupaikka. Kärryt ovat samassa paikassa, kun suorat leikkaavat, eli kun paikat ovat yhtä suuret samalla hetkellä.
-**Kuvaajan lukeminen:** Sovitetaan A:lle suora pisteiden $(0{,}0\,\text{s};\, 1{,}0\,\text{m})$ ja $(8{,}0\,\text{s};\, 13{,}0\,\text{m})$ läheltä ja B:lle pisteiden $(0{,}0\,\text{s};\, 20{,}0\,\text{m})$ ja $(8{,}0\,\text{s};\, 5{,}7\,\text{m})$ läheltä. Näistä saadaan $v_\text{A} = \dfrac{13{,}0\,\text{m} - 1{,}0\,\text{m}}{8{,}0\,\text{s}} = 1{,}5\,\text{m/s}$ ja $v_\text{B} = \dfrac{5{,}7\,\text{m} - 20{,}0\,\text{m}}{8{,}0\,\text{s}} \approx -1{,}8\,\text{m/s}$, ja alkupaikat ovat $x_{0\text{A}} = 1{,}0\,\text{m}$ ja $x_{0\text{B}} = 20{,}0\,\text{m}$. Kärryn B nopeus on suurempi vauhdiltaan ($1{,}8\,\text{m/s} > 1{,}5\,\text{m/s}$), mutta se kulkee A:ta kohti negatiiviseen suuntaan.
+**Kuvaajan lukeminen:** Sovitetaan A:lle suora pisteiden $(0{,}0\,\text{s};\, 1{,}0\,\text{m})$ ja $(8{,}0\,\text{s};\, 13{,}0\,\text{m})$ läheltä ja B:lle pisteiden $(0{,}0\,\text{s};\, 20{,}0\,\text{m})$ ja $(8{,}0\,\text{s};\, 5{,}7\,\text{m})$ läheltä. Näistä saadaan $v_\text{A} = \dfrac{13{,}0\,\text{m} - 1{,}0\,\text{m}}{8{,}0\,\text{s}} = 1{,}5\,\text{m/s}$ ja $v_\text{B} = \dfrac{5{,}7\,\text{m} - 20{,}0\,\text{m}}{8{,}0\,\text{s}} \approx -1{,}8\,\text{m/s}$, ja alkupaikat ovat $x_{0\text{A}} = 1{,}0\,\text{m}$ ja $x_{0\text{B}} = 20{,}0\,\text{m}$. Kärryn B vauhti on suurempi ($1{,}8\,\text{m/s} > 1{,}5\,\text{m/s}$), mutta se kulkee A:ta kohti negatiiviseen suuntaan.
 **Kaava:** $x_\text{A} = x_{0\text{A}} + v_\text{A}\,t$ ja $x_\text{B} = x_{0\text{B}} + v_\text{B}\,t$. Ehdosta $x_\text{A} = x_\text{B}$ seuraa $x_{0\text{A}} + v_\text{A}\,t = x_{0\text{B}} + v_\text{B}\,t$, joten $(v_\text{A} - v_\text{B})\,t = x_{0\text{B}} - x_{0\text{A}}$ ja
 $$t = \dfrac{x_{0\text{B}} - x_{0\text{A}}}{v_\text{A} - v_\text{B}}$$
 **Muunnokset:** Kaikki suureet ovat yksiköissä $\text{m}$ ja $\text{m/s}$, joten muunnoksia ei tarvita. B:n nopeus sijoitetaan negatiivisena.
 **Sijoitus:**
 
 $$\begin{aligned} t &= \dfrac{20{,}0\,\text{m} - 1{,}0\,\text{m}}{1{,}5\,\text{m/s} - (-1{,}8\,\text{m/s})} \\ &= \dfrac{19{,}0\,\text{m}}{3{,}3\,\text{m/s}} \\ &= 5{,}8\,\text{s} \end{aligned}$$
-**Vastaus:** $5{,}8\,\text{s}$, kaksi merkitsevää numeroa, koska nopeudet $1{,}5\,\text{m/s}$ ja $1{,}8\,\text{m/s}$ ovat kahdella numerolla.
+**Vastaus:** $5{,}8\,\text{s}$, kaksi merkitsevää numeroa, koska nopeudet $1{,}5\,\text{m/s}$ ja $1{,}8\,\text{m/s}$ on annettu kahdella merkitsevällä numerolla.
 **Järkevyys:** Hetkellä $5{,}8\,\text{s}$ kärry A on paikassa $$\begin{aligned} &1{,}0\,\text{m} + 1{,}5\,\text{m/s} \cdot 5{,}8\,\text{s} \\ &= 9{,}7\,\text{m} \end{aligned}$$ ja kärry B paikassa $$\begin{aligned} &20{,}0\,\text{m} - 1{,}8\,\text{m/s} \cdot 5{,}8\,\text{s} \\ &= 9{,}6\,\text{m} \end{aligned}$$, eli paikat ovat yhtä suuret pyöristyksen tarkkuudella. Ajanhetki on mittausvälin $0{,}0\ldots 8{,}0\,\text{s}$ sisällä, ja taulukossa kärryjen järjestys vaihtuu hetkien $4{,}0\,\text{s}$ ja $6{,}0\,\text{s}$ välillä, kuten pitääkin.
 
 ## fy4-1-L2-07
@@ -205,7 +205,7 @@ $$\begin{aligned} v &= 1{,}25 \cdot 0{,}64\,\text{m/s} \\ &= 0{,}80\,\text{m/s} 
 Todellinen alkupaikka on $1{,}25 \cdot 0{,}31\,\text{m} = 0{,}39\,\text{m}$, joten ehdosta $x = 6{,}0\,\text{m}$ saadaan
 
 $$\begin{aligned} t &= \dfrac{6{,}0\,\text{m} - 0{,}39\,\text{m}}{0{,}80\,\text{m/s}} \\ &= 7{,}0\,\text{s} \end{aligned}$$
-**Vastaus:** todellinen nopeus on $0{,}80\,\text{m/s}$, kaksi merkitsevää numeroa kuten mittanauhan arvoissa. Ohjelman antama $0{,}64\,\text{m/s}$ on $20\,\%$ liian pieni. Kärry on todellisessa paikassa $6{,}0\,\text{m}$ noin $7{,}0\,\text{s}$ kuluttua.
+**Vastaus:** todellinen nopeus on $0{,}80\,\text{m/s}$, kaksi merkitsevää numeroa kuten mittanauhan arvoissa. Ohjelman antama $0{,}64\,\text{m/s}$ on $20\,\%$ liian pieni. Kärry on todellisessa paikassa $6{,}0\,\text{m}$ noin $7{,}0\,\text{s}$:n kuluttua.
 **Järkevyys:** Mittanauha näytti lyhyemmältä kuin se on, joten kaikki ohjelman pituudet ovat liian pieniä ja korjauskertoimen pitää olla suurempi kuin yksi, kuten $1{,}25$ on. Takaisinlasku: $0{,}80\,\text{m/s} \cdot 5{,}0\,\text{s} = 4{,}0\,\text{m}$ on kärryn todellinen siirtymä, ja ohjelman siirtymä $3{,}2\,\text{m}$ on $0{,}8$-kertainen siihen nähden.
 
 Ennuste $7{,}0\,\text{s}$ on kaukana mittausvälin päästä: mittaus päättyy hetkeen $5{,}0\,\text{s}$, joten ennuste ulottuu noin $40\,\%$ mittausaikaa pidemmälle. Se on luotettava vain, jos rata on tasainen ja kärry jatkaa vakionopeudella eikä rata pääty ennen $6{,}0\,\text{m}$:ä.
@@ -215,7 +215,7 @@ Mittakaavavirhe on systemaattinen: se vääristää jokaista mittausta samaan su
 ## fy4-1-L3-05
 **Annettu:** rekan pisteet $(t;\, x)$ hetkillä $0\ldots40\,\text{s}$, esim. $(0\,\text{s};\, 205\,\text{m})$ ja $(40\,\text{s};\, 598\,\text{m})$; poliisiauto: $x = 0$ hetkellä $t_0 = 8{,}0\,\text{s}$, nopeus $v_\text{P} = 16\,\text{m/s}$
 **Kysytty:** paikka $x$, jossa poliisiauto saavuttaa rekan, yksikössä $\text{m}$, sekä ennusteen luotettavuus
-**Periaate:** Rekan liike on tasaista, joten sen $(t, x)$-pisteet sovitetaan suoralla, jonka kulmakerroin on nopeus ja leikkauskohta alkupaikka. Poliisiauton paikka on tasaisen liikkeen yhtälö, jossa aika lasketaan sen ohitushetkestä. Auto saavuttaa rekan, kun paikat ovat yhtä suuret samalla hetkellä.
+**Periaate:** Rekan liike on tasaista, joten sen $(t, x)$-pisteisiin sovitetaan suora, jonka kulmakerroin on nopeus ja leikkauskohta alkupaikka. Poliisiauton paikka saadaan tasaisen liikkeen yhtälöstä, jossa aika lasketaan ohitushetkestä. Auto saavuttaa rekan, kun paikat ovat yhtä suuret samalla hetkellä.
 **Kuvaajan lukeminen:** Pisteet merkitään kuvaajaan, ja suora sovitetaan niiden läpi. Suora kulkee lähellä pisteitä $(0\,\text{s};\, 203\,\text{m})$ ja $(40\,\text{s};\, 598\,\text{m})$. Niistä rekan nopeus on $v_\text{R} = \dfrac{598\,\text{m} - 203\,\text{m}}{40\,\text{s}} \approx 9{,}9\,\text{m/s}$ ja alkupaikka $x_{0\text{R}} \approx 203\,\text{m}$.
 **Kaava:** rekka $x_\text{R} = x_{0\text{R}} + v_\text{R}\,t$ ja poliisiauto $x_\text{P} = v_\text{P}\,(t - t_0)$. Ehdosta $x_\text{R} = x_\text{P}$ seuraa $x_{0\text{R}} + v_\text{R}\,t = v_\text{P}\,t - v_\text{P}\,t_0$, joten $x_{0\text{R}} + v_\text{P}\,t_0 = (v_\text{P} - v_\text{R})\,t$ ja
 $$t = \dfrac{x_{0\text{R}} + v_\text{P}\,t_0}{v_\text{P} - v_\text{R}}$$
@@ -244,14 +244,14 @@ $x = 2{,}0\,\text{m}$
 
 Kuvaaja C kulkee pisteiden $(0\,\text{s};\ 6{,}0\,\text{m})$ ja $(4{,}0\,\text{s};\ 2{,}0\,\text{m})$ kautta, ja sen kulmakerroin on $\dfrac{2{,}0\,\text{m} - 6{,}0\,\text{m}}{4{,}0\,\text{s}}$, eli $-1{,}0\,\text{m/s}$. Kuvaaja A nousee paikasta $6\,\text{m}$ paikkaan $10\,\text{m}$: siinä nopeuden miinusmerkki on jätetty huomiotta, vaikka etumerkki kertoo liikkeen suunnan. Kuvaajan B kulmakerroin on oikea, mutta se alkaa origosta, joten alkupaikka on unohtunut.
 
-Kuvaaja D on vaakasuora suora kohdassa $-1\,\text{m}$: nopeuden arvo on piirretty paikaksi, ikään kuin kuvaaja olisi $(t, v)$-kuvaaja. Tarkistus: auto liikkuu $4{,}0\,\text{s}$ ajan $1{,}0\,\text{m}$ sekunnissa negatiiviseen suuntaan, joten se siirtyy $4{,}0\,\text{m}$ alkupaikasta kohti origoa.
+Kuvaaja D on vaakasuora suora kohdassa $-1\,\text{m}$: nopeuden arvo on piirretty paikaksi, ikään kuin kuvaaja olisi $(t, v)$-kuvaaja. Tarkistus: auto liikkuu $4{,}0\,\text{s}$:n ajan $1{,}0\,\text{m}$ sekunnissa negatiiviseen suuntaan, joten se siirtyy $4{,}0\,\text{m}$ alkupaikasta kohti origoa.
 
 **Kuvaajan lukeminen:** Jokaisesta kuvaajasta luetaan paikka hetkillä $0$ ja $4{,}0\,\text{s}$. Kuvaajat B ja C laskevat yhtä jyrkästi, joten ne erottaa vasta alkupaikka: kuvaaja B alkaa kohdasta $0\,\text{m}$ ja kuvaaja C kohdasta $6{,}0\,\text{m}$.
 
 ## fy4-1-L2-08
 **Annettu:** kärryn $(t, x)$-kuvaaja, jonka kulmapisteet ovat $(0\,\text{s};\, 4\,\text{m})$, $(4\,\text{s};\, 16\,\text{m})$, $(6\,\text{s};\, 16\,\text{m})$ ja $(10\,\text{s};\, 8\,\text{m})$; kokonaisaika $\Delta t = 10\,\text{s}$
 **Kysytty:** keskivauhti $v_\text{kv}$ yksikössä $\text{m/s}$
-**Periaate:** Keskivauhti on kuljettu matka $s$ jaettuna kuluneella ajalla. Matka lasketaan kaikkien osien paikanmuutosten itseisarvoista, koska kärry palaa osan matkaa takaisin ja matka kasvaa myös silloin. Siirtymä ei käy: se laskisi paluun miinusmerkillä vähennyksenä.
+**Periaate:** Keskivauhti on kuljettu matka $s$ jaettuna kuluneella ajalla. Matka lasketaan kaikkien osien paikanmuutosten itseisarvoista, koska kärry palaa osan matkaa takaisin ja matka kasvaa myös silloin. Siirtymä ei käy, koska siinä paluumatka pienentäisi tulosta.
 **Kuvaajan lukeminen:** Kuvaajassa on kolme suoraa osaa. Välillä $0\ldots4\,\text{s}$ kuvaaja nousee paikasta $4\,\text{m}$ paikkaan $16\,\text{m}$, joten $\Delta x_1 = 16\,\text{m} - 4\,\text{m} = 12\,\text{m}$. Välillä $4\ldots6\,\text{s}$ kuvaaja on vaakasuora ($16\,\text{m}$), joten $\Delta x_2 = 0$. Välillä $6\ldots10\,\text{s}$ kuvaaja laskee paikasta $16\,\text{m}$ paikkaan $8\,\text{m}$, joten $\Delta x_3 = 8\,\text{m} - 16\,\text{m} = -8\,\text{m}$.
 **Kaava:** $s = |\Delta x_1| + |\Delta x_2| + |\Delta x_3|$ ja $v_\text{kv} = \dfrac{s}{\Delta t}$
 **Muunnokset:** Paikat ovat metreinä ja ajat sekunteina, joten muunnoksia ei tarvita.
@@ -278,4 +278,4 @@ $$\begin{aligned} x_\text{B} &= 20\,\text{m} + (-2{,}0\,\text{m/s}) \cdot 6{,}0\
 
 $$\begin{aligned} d &= |16\,\text{m} - 8\,\text{m}| \\ &= 8{,}0\,\text{m} \end{aligned}$$
 **Vastaus:** $8{,}0\,\text{m}$, kaksi merkitsevää numeroa, koska nopeudet $2{,}0\,\text{m/s}$ ja aika $6{,}0\,\text{s}$ on luettu kuvaajasta ja annettu kahdella numerolla.
-**Järkevyys:** Välimatka kasvaa ristiin menon jälkeen nopeuksien erotuksella $$\begin{aligned} &2{,}0\,\text{m/s} - (-2{,}0\,\text{m/s}) \\ &= 4{,}0\,\text{m/s} \end{aligned}$$. Hetkestä $4{,}0\,\text{s}$ on kulunut $2{,}0\,\text{s}$, joten välimatka on $4{,}0\,\text{m/s} \cdot 2{,}0\,\text{s} = 8\,\text{m}$, sama kuin yllä. Kuvaajassa viivojen pystysuuntainen väli hetkellä $6\,\text{s}$ on $8\,\text{m}$.
+**Järkevyys:** Välimatka kasvaa kohtaamisen jälkeen nopeudella, joka on nopeuksien erotus eli $$\begin{aligned} &2{,}0\,\text{m/s} - (-2{,}0\,\text{m/s}) \\ &= 4{,}0\,\text{m/s} \end{aligned}$$. Hetkestä $4{,}0\,\text{s}$ on kulunut $2{,}0\,\text{s}$, joten välimatka on $4{,}0\,\text{m/s} \cdot 2{,}0\,\text{s} = 8\,\text{m}$, sama kuin yllä. Kuvaajassa viivojen pystysuuntainen väli hetkellä $6\,\text{s}$ on $8\,\text{m}$.

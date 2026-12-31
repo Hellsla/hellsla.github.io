@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 09582d5fb1105b73
+CONTENT-HASH: 73005cfa973aaf60
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: reverse-direction check and the load-line explanation state the physics clearly.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the LED strip question. The rest stands on the previous PASS.

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ede6e0987f25d882
+CONTENT-HASH: 71150e24e8f38be0
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the two wording additions are clear and match the task and feedback; simulation and figures legible at 390 and 1280 px.
+Ennusteen 9,0 N -valinnan palaute (inquiry.json): uusi sanamuoto nimeää virheen (kerrottiin, kun pitää jakaa); vastaa kysymystä ja muiden valintojen palautteita. Sanamuoto ”joka ilmaisee venymän” (ei enää ”kertoo”) poistaa kertomisen kaksimerkityksisyyden.

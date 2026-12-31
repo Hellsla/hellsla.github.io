@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dd5754066f9271de
+CONTENT-HASH: 47a30d63e61a540d
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- Voltage as energy converted for each coulomb that passes: right.
-- L3-05: 230 V : 28,85 Ω = 7,972 A, 152,5 W, 1681 W, 1834 W: agree with the four-figure current.
-- 172 % ≈ 170 %: the voltages (3,0 and 6,0 V) are the limiting data, as now said.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Batch delta review of the FY6 language pass, content corrections B 1220: row 56: the time in the mistake 0.2983 K is in minutes; with power in watts it must be in seconds, and no current is given in the task.
+- The rest stands on the previous PASS and was not read again.

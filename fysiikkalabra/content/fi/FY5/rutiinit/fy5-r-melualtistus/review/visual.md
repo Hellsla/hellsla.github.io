@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b1b098430558fd80
+CONTENT-HASH: 33ab51480a310fbd
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fi-easy tilanne — the object-first sentence "Ylempää toiminta-arvoa … vastaa" is hard for an S2 reader — "Ylempi toiminta-arvo $85\,\text{dB(A)}$ vastaa kahdeksan tunnin altistusta."
-- [Minor] fi-easy tilanne — "toiminta-arvo" and "annos" are not explained — add "(raja, jonka jälkeen työnantajan pitää toimia)" and "(melun kokonaismäärä)".
-- [Minor] all Järkevyys — the full stop is still missing after "$85\,\text{dB(A)}$".
+- none
 
 ## Checked
-- Round 2 delta (diff from 203731f0ca). fi and fi-easy captures seen: new stem, question and dB(A) wrap cleanly.
-
-## Scores
-illustrations – (none) · typography 4 · Finnish 4 · accessibility 5
+- Batch delta review: question L9 with the reference time defined, read against the solution steps: they answer it; maths untouched (Finnish). Text only; no new captures, as the packet says.

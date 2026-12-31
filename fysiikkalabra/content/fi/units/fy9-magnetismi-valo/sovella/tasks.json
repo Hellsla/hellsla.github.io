@@ -271,7 +271,7 @@
        "detail": "$v = \\dfrac{c}{n_1}$ ja $t = \\dfrac{n_1 s}{c}$"
       },
       {
-       "text": "Perustelee, että jyrkimmin etenevä säde kulkee kuidun pituutta kohti matkan $\\dfrac{s}{\\sin\\alpha_\\text{r}}$, koska säteen ja akselin välinen kulma on $90^\\circ - \\alpha_\\text{r}$.",
+       "text": "Perustelee, että jyrkimmin etenevä säde kulkee kuidun päästä päähän matkan $\\dfrac{s}{\\sin\\alpha_\\text{r}}$, koska säteen ja akselin välinen kulma on $90^\\circ - \\alpha_\\text{r}$.",
        "tag": "concept",
        "points": 1
       },
@@ -344,7 +344,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Kuidun pysyminen valojohteena edellyttää, että tulokulma on kaikkialla vähintään $81{,}8^\\circ$; siksi kaapelin taivutussäteellä on alaraja."
+       "detail": "Valo pysyy kuidussa vain, jos tulokulma on kaikkialla vähintään $81{,}8^\\circ$; siksi kaapelin taivutussäteellä on alaraja."
       }
      ]
     }
@@ -533,7 +533,7 @@
      "hints": [
        "Mitä valolle tapahtuu, kun se tulee vesipisaraan, heijastuu sen takapinnasta ja lähtee pois? Mitä tapahtuu eri väreille, jos taitekerroin riippuu aallonpituudesta?",
        "Ilmiötä, jossa taitekerroin riippuu aallonpituudesta, kutsutaan dispersioksi. Taittumislaki on $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$.",
-       "Vertaa punaisen ja violetin taitekertoimia: kummalla on suurempi? Kumpi väri taittuu enemmän? Päättele siitä, kummassa kulmassa vastapisteeseen nähden kumpikin väri tulee pisarasta ja kummalla reunalla punainen on."
+       "Vertaa punaisen ja violetin taitekertoimia: kummalla on suurempi? Kumpi väri taittuu enemmän? Päättele siitä, missä kulmassa vastapisteeseen nähden kumpikin väri tulee pisarasta ja kummalla reunalla punainen on."
      ],
      "criteria": [
       {
@@ -721,7 +721,7 @@
      "hints": [
        "Mikä mittauksessa on epätarkinta? Miten sen voisi mitata kahden pisteen avulla?",
        "Miten suhteellinen epävarmuus $\\dfrac{\\Delta x}{x}$ muuttuu, kun $x$ kasvaa? Miten epävarmuudet $\\Delta x$ ja $\\Delta L$ vaikuttavat tulokseen $\\lambda = \\dfrac{d\\sin\\theta}{k}$?",
-       "Miten ilmoittaisit tuloksen, jotta sitä voi verrata valmistajan arvoon? Mitä muuta voit tehdä mittauksen luotettavuuden parantamiseksi, ja mitä turvallisuutta laserin kanssa pitää noudattaa?"
+       "Miten ilmoittaisit tuloksen, jotta sitä voi verrata valmistajan arvoon? Mitä muuta voit tehdä mittauksen luotettavuuden parantamiseksi, ja mitä turvallisuusohjeita laserin käytössä pitää noudattaa?"
      ],
      "criteria": [
       {
@@ -730,7 +730,7 @@
        "points": 2
       },
       {
-       "text": "Käytetään kauempaa kertalukua tai suurempaa etäisyyttä $L$, jotta $x$ on suuri ja sen suhteellinen epävarmuus pieni.",
+       "text": "Käytetään suurempaa kertalukua tai suurempaa etäisyyttä $L$, jotta $x$ on suuri ja sen suhteellinen epävarmuus pieni.",
        "tag": "experiment",
        "points": 1
       },
@@ -1185,7 +1185,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri on valon nopeus akryylissä? Kuinka kauan valolta kuluu levyn läpi, kun se kulkee levyn pintaa vastaan kohtisuoraan?",
+     "text": "Kuinka suuri on valon nopeus akryylissä? Kuinka kauan valo kulkee levyn läpi, kun se tulee kohtisuoraan levyn pintaa vastaan?",
      "hints": [
        "Miten valon nopeus aineessa riippuu taitekertoimesta? Kuinka pitkän matkan valo kulkee levyn läpi kohtisuorassa?",
        "Valon nopeus aineessa on $v = \\dfrac{c}{n}$ ja kulkuaika $t = \\dfrac{d}{v}$.",
@@ -1279,7 +1279,7 @@
        "points": 1
       },
       {
-       "text": "Selittää, että yksittäisen pisteen kulmien lukemisessa on satunnaista virhettä, ja pisteet ovat suoran molemmin puolin hajallaan. Kulmakerroin koko aineistoon sovitetusta suorasta keskiarvoistaa virheet, joten se on luotettavampi kuin yhden pisteen osamäärä $\\sin\\alpha_1 : \\sin\\alpha_2$.",
+       "text": "Selittää, että yksittäisen pisteen kulmien lukemisessa on satunnaista virhettä, ja pisteet ovat suoran molemmin puolin hajallaan. Koko aineistoon sovitetussa suorassa satunnaiset virheet tasoittuvat, joten sen kulmakerroin on luotettavampi kuin yhden pisteen osamäärä $\\sin\\alpha_1 : \\sin\\alpha_2$.",
        "tag": "experiment",
        "points": 1
       },
@@ -1401,7 +1401,7 @@
      "id": "c",
      "kind": "word",
      "points": 5,
-     "text": "Selitä, millainen on induktiovirran suunta eri aikaväleillä. Kuinka vuon arvo nolla hetkellä, jolloin vuo vaihtaa etumerkkiä, vaikuttaa virtaan?",
+     "text": "Selitä, millainen on induktiovirran suunta eri aikaväleillä. Mitä virralle tapahtuu hetkellä, jolloin vuo on nolla ja vaihtaa etumerkkiä?",
      "hints": [
        "Mitä Lenzin laki sanoo induktiovirran vaikutuksesta vuon muutokseen? Millä aikavälillä virtaa ei ole lainkaan?",
        "Lenzin lain mukaan induktiovirran oma magneettikenttä vastustaa vuon muutosta. Selvitä jokaisella aikavälillä, kasvaako vai pieneneekö vuo ja mihin suuntaan se osoittaa.",
@@ -1486,9 +1486,9 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri voima tankoa täytyy vetää, jotta nopeus pysyy vakiona?",
+     "text": "Kuinka suurella voimalla tankoa täytyy vetää, jotta nopeus pysyy vakiona?",
      "hints": [
-      "Mitä virtaa tangossa kulkee? Minkä voiman magneettikenttä kohdistaa virtaa kuljettavaan tankoon?",
+      "Kuinka suuri virta tangossa kulkee? Kuinka suuren voiman magneettikenttä kohdistaa virtaa kuljettavaan tankoon?",
       "Virran suuruus on $I = \\dfrac{e}{R}$ ja magneettinen voima johtimeen $F = I\\,l\\,B$. Vakionopeudella vetävä voima on yhtä suuri kuin magneettinen voima."
      ],
      "answer": [
@@ -1677,9 +1677,9 @@
      "id": "b",
      "kind": "calc",
      "points": 5,
-     "text": "Induktiolain mukaan jännite on verrannollinen magneetin nopeuteen: $U_\\text{max} = k\\,v$. Laske kaikkien kuuden mittauksen nopeudet ja määritä vakio $k$ origon kautta kulkevalla suoralla. Perustele, miksi suoran tulee kulkea origon kautta.",
+     "text": "Induktiolain mukaan jännite on verrannollinen magneetin nopeuteen: $U_\\text{max} = k\\,v$. Laske kaikkien kuuden mittauksen nopeudet ja sovita pisteisiin origon kautta kulkeva suora, jonka kulmakertoimesta saat vakion $k$. Perustele, miksi suoran tulee kulkea origon kautta.",
      "hints": [
-      "Mikä jännite on, kun magneetti ei liiku? Mitä se kertoo siitä, miten suora kulkee?",
+      "Kuinka suuri jännite on, kun magneetti ei liiku? Mitä se kertoo siitä, miten suora kulkee?",
       "Origon kautta kulkevan suoran sovituksessa $k = \\dfrac{\\sum v_i U_i}{\\sum v_i^2}$. Voit myös laskea suhteet $\\dfrac{U_i}{v_i}$ ja tarkastella niiden keskiarvoa."
      ],
      "answer": {
@@ -1769,7 +1769,7 @@
        "points": 1
       },
       {
-       "text": "Nimeää uskottavan virhelähteen, esimerkiksi liian harva näytteenotto (huippu jää mittaamatta), ilmanvastus tai käämin kehyksen pyörrevirrat, ja selittää sen vaikutuksen mitattuun jännitteeseen.",
+       "text": "Nimeää uskottavan virhelähteen, esimerkiksi liian harvan näytteenoton (huippu jää mittaamatta), ilmanvastuksen tai käämin kehyksen pyörrevirrat, ja selittää sen vaikutuksen mitattuun jännitteeseen.",
        "tag": "experiment",
        "points": 1
       },
@@ -1814,7 +1814,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Arvio on ekstrapolaatio aineiston ulkopuolelle, ja suuri nopeus pienensi mitattua suhdetta; todellinen jännite on todennäköisesti arviota pienempi."
+       "detail": "Arvio on ekstrapolaatio aineiston ulkopuolelle, ja mitattu suhde pieneni suurilla nopeuksilla; todellinen jännite on todennäköisesti arviota pienempi."
       }
      ]
     }
@@ -1874,7 +1874,7 @@
        "detail": "$E = \\dfrac{900\\,\\text{V}}{0{,}020\\,\\text{m}} = 45\\,\\text{kV/m}$ ja $$\n\\begin{aligned}\nv &= \\dfrac{45 \\cdot 10^{3}\\,\\text{V/m}}{0{,}30\\,\\text{T}} \\\\\n&= 1{,}5 \\cdot 10^{5}\\,\\text{m/s}\n\\end{aligned}\n$$."
       },
       {
-       "text": "Muuntaa $2{,}0\\,\\text{cm}$ metreiksi ennen sijoitusta ja huomaa, että valitsimen läpäisevä nopeus ei riipu ionin massasta eikä varauksesta.",
+       "text": "Muuntaa $2{,}0\\,\\text{cm}$ metreiksi ennen sijoitusta ja huomaa, että nopeus, jolla ioni pääsee valitsimen läpi, ei riipu ionin massasta eikä varauksesta.",
        "tag": "math",
        "points": 1
       },
@@ -1957,7 +1957,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Toteaa, että raskaampi ioni kulkee suuremman säteen radan, ja että $^{22}\\text{Ne}^+$:n massa on $10\\,\\%$ suurempi, joten läpimitta $2r_{20} = 124\\,\\text{mm}$ kasvaa noin $12\\,\\text{mm}$."
+       "detail": "Toteaa, että raskaampi ioni kulkee rataa, jonka säde on suurempi, ja että $^{22}\\text{Ne}^+$:n massa on $10\\,\\%$ suurempi, joten läpimitta $2r_{20} = 124\\,\\text{mm}$ kasvaa noin $12\\,\\text{mm}$."
       }
      ]
     },
@@ -1967,8 +1967,8 @@
      "points": 3,
      "text": "Miksi ionit johdetaan ensin nopeudenvalitsimen läpi? Mitä tapahtuisi ilmaisimen osumakohdille ilman valitsinta?",
      "hints": [
-      "Mitä radan säde riippuu massan lisäksi?",
-      "Jos kaikilla ioneilla on eri nopeus, mikä määrää osumakohdan?"
+      "Mistä radan säde riippuu massan lisäksi?",
+      "Jos ionien nopeudet ovat erilaiset, mikä määrää osumakohdan?"
      ],
      "criteria": [
       {
@@ -1982,7 +1982,7 @@
        "points": 1
       },
       {
-       "text": "Perustelee, että valitsimessa sähköinen ja magneettinen voima ovat vastakkaissuuntaiset ja suoraan kulkevan ionin voimien summa on nolla; nopeampi tai hitaampi ioni poikkeaa radaltaan eikä pääse aukosta.",
+       "text": "Perustelee, että valitsimessa sähköinen ja magneettinen voima ovat vastakkaissuuntaiset ja suoraan kulkevan ionin voimien summa on nolla; nopeampi tai hitaampi ioni poikkeaa suoralta radalta eikä pääse aukon läpi.",
        "tag": "communication",
        "points": 1
       }
@@ -2011,7 +2011,7 @@
      "id": "a",
      "kind": "calc",
      "points": 5,
-     "text": "Määritä sovituksella suhde $\\dfrac{\\Delta m}{I}$ eli suoran $\\Delta m = k\\,I$ kulmakerroin $k$ origon kautta kulkevalla suoralla. Perustele, miksi suoran tulee kulkea origon kautta.",
+     "text": "Sovita mittauspisteisiin origon kautta kulkeva suora $\\Delta m = k\\,I$ ja määritä sen kulmakerroin $k$ eli suhde $\\dfrac{\\Delta m}{I}$. Perustele, miksi suoran tulee kulkea origon kautta.",
      "hints": [
       "Mikä on lukeman muutos, kun virtaa ei ole? Mitä se kertoo suoran paikasta?",
       "Origon kautta kulkevan suoran kulmakerroin on $k = \\dfrac{\\sum I_i\\,\\Delta m_i}{\\sum I_i^2}$. Voit myös tarkastella suhteita $\\dfrac{\\Delta m_i}{I_i}$."
@@ -2056,7 +2056,7 @@
      "points": 4,
      "text": "Määritä napojen välisen magneettikentän magneettivuon tiheys.",
      "hints": [
-      "Mikä voima johtimeen kohdistuu ja mikä vaa'an lukeman muutos on sen vastavoima?",
+      "Mikä voima johtimeen kohdistuu, ja miten sen vastavoima näkyy vaa'an lukemassa?",
       "Newtonin III lain mukaan magneettiin kohdistuva vastavoima on yhtä suuri kuin johtimeen kohdistuva voima: $F = I\\,l\\,B = \\Delta m\\,g$, joten $B = \\dfrac{k\\,g}{l}$."
      ],
      "answer": {
@@ -2119,10 +2119,10 @@
      "kind": "calc",
      "check": false,
      "points": 3,
-     "text": "Magneettikenttä on tasainen vain $4{,}6\\,\\text{cm}$:n matkalla johtimessa. Laske magneettivuon tiheys tämän mukaan ja arvioi, kuinka paljon tulos muuttuu b-kohtaan verrattuna.",
+     "text": "Tarkemmin mitattuna johtimesta on magneettikentässä vain $4{,}6\\,\\text{cm}$:n pituinen osa. Laske magneettivuon tiheys tämän mukaan ja arvioi, kuinka paljon tulos muuttuu b-kohtaan verrattuna.",
      "hints": [
       "Mikä johtimen pituus kuuluu voiman laskentaan?",
-      "Vain kentässä oleva osa johtimesta kokee magneettisen voiman, joten $l = 0{,}046\\,\\text{m}$."
+      "Magneettinen voima kohdistuu vain johtimen kentässä olevaan osaan, joten $l = 0{,}046\\,\\text{m}$."
      ],
      "answer": {
       "value": 0.195,
@@ -2174,7 +2174,7 @@
      "points": 4,
      "text": "Määritä jännitteen taajuus, huippuarvo ja tehollinen arvo.",
      "hints": [
-      "Kuinka monta jaksoa sekunnissa tapahtuu? Mikä osa huipusta huippuun -arvosta on huippuarvo?",
+      "Kuinka monta jaksoa on yhdessä sekunnissa? Mikä osa huipusta huippuun -arvosta on huippuarvo?",
       "Taajuus on $f = \\dfrac{1}{T}$ ja tehollinen arvo $U = \\dfrac{u_0}{\\sqrt{2}}$ sinimuotoisella jännitteellä."
      ],
      "answer": [
@@ -2226,7 +2226,7 @@
      "points": 4,
      "text": "Laske vastuksen keskimääräinen teho ja suurin hetkellinen teho.",
      "hints": [
-      "Mikä jännitteen arvo kuvaa vaihtojännitteen samaa lämmitystä kuin tasajännite? Milloin jännite on suurimmillaan?",
+      "Mikä vaihtojännitteen arvo vastaa tasajännitettä, joka lämmittää vastusta yhtä paljon? Milloin jännite on suurimmillaan?",
       "Keskiteho on $P = \\dfrac{U^2}{R}$ tehollisella arvolla, suurin teho $P_\\text{max} = \\dfrac{u_0^2}{R}$."
      ],
      "answer": [
@@ -2273,7 +2273,7 @@
      "text": "Miksi vaihtojännitteen tehollista arvoa ei lasketa jännitteen keskiarvona jakson yli? Mitä tehollinen arvo tarkoittaa?",
      "hints": [
       "Mikä on siniaallon keskiarvo yhden jakson yli?",
-      "Mitä tasajännitteelle $U$ tapahtuu vastuksessa verrattuna vaihtojännitteeseen?"
+      "Kuinka suuri tasajännite $U$ antaisi vastuksessa saman keskitehon kuin vaihtojännite?"
      ],
      "criteria": [
       {
@@ -2364,7 +2364,7 @@
      "points": 3,
      "text": "Kuinka monta kierrosta toisiokäämissä on, kun muuntaja oletetaan ideaaliseksi jännitteiden suhteen?",
      "hints": [
-      "Mikä suure on muuntajassa kierrosten suhteen mukainen?",
+      "Minkä suureen ensiö- ja toisiopuolen arvojen suhde on sama kuin kierroslukujen suhde?",
       "Muuntajan jännitteiden suhde on sama kuin käämien kierroslukujen suhde: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."
      ],
      "answer": {
@@ -2510,7 +2510,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Huippuarvot $325\\,\\text{V}$ ja $0{,}074\\,\\text{A}$ (kaksi merkitsevää numeroa virralle) sekä $12\\,\\text{W}$ ja sama kuin b-kohdassa."
+       "detail": "Huippuarvot $325\\,\\text{V}$ ja $0{,}074\\,\\text{A}$ (kaksi merkitsevää numeroa virralle) sekä keskiteho $12\\,\\text{W}$, sama kuin ottoteho b-kohdassa."
       }
      ]
     }
@@ -2562,7 +2562,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Muoviputkessa aika on sama kuin vapaassa pudotuksessa, joten muovi ei vaikuta magneettiin; kuparin hidastava vaikutus johtuu kuparista johtavana aineena."
+       "detail": "Muoviputkessa aika on sama kuin vapaassa pudotuksessa, joten muovi ei vaikuta magneettiin; kuparin hidastava vaikutus johtuu siitä, että kupari johtaa sähköä."
       }
      ]
     },
@@ -2638,7 +2638,7 @@
        "points": 1
       },
       {
-       "text": "Potentiaalienergia muuttuu kuparissa pyörrevirtojen resistanssin vuoksi sisäenergiaksi, joka siirtyy lämpönä ympäristöön; energia säilyy.",
+       "text": "Potentiaalienergia muuttuu pyörrevirtojen ja kuparin resistanssin vuoksi kuparin sisäenergiaksi, joka siirtyy lämpönä ympäristöön; energia säilyy.",
        "tag": "communication",
        "points": 1
       }

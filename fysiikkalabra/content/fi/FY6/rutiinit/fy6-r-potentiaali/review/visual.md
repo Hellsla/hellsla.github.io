@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 33d15f1bec315533
+CONTENT-HASH: c0528023af44fda5
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fi-easy nimi "Potentiaali sarjapiirissä" — the jännite variant asks for a voltage — "Potentiaali ja jännite sarjapiirissä", as in fi.
+- [Minor] fi-easy nimi 'Potentiaali sarjapiirissä' — 'Potentiaali ja jännite sarjapiirissä', as in fi.
 
 ## Checked
-- Opened at 360 px with the solution open: fi-fy6-r-potentiaali.png, en-fy6-r-potentiaali.png, fi-easy-fy6-r-potentiaali.png.
-- Opened the picture assets/pics/fy6/rutiini-potentiaali.png.
-- Variants shown in the captures: jannite (fi), potentiaali (en, fi-easy); other variants judged from the text files only.
-- Not captured: widths above 360 px.
+Batch delta review of the FY6 language pass: sum-of-voltages Principle and the jännite feedback. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

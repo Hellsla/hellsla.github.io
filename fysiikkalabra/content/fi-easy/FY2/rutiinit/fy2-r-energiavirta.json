@@ -17,7 +17,7 @@
     "**Muunnokset.** Kuvasta lasketaan ruudut: tuleva nuoli $E_\\text{o}$ on $8$ ruutua, hyötynuoli $E_\\text{a}$ $2$ ruutua ja häviönuoli $E_\\text{h}$ $6$ ruutua. Yksikkö on koko ajan joule, joten mitään ei muunneta.",
     "**Laskeminen.** $E_\\text{a}=\\dfrac{2}{8}\\cdot{{e}}\\,\\text{J}$",
     "**Vastaus.** $E_\\text{a}={{a}}\\,\\text{J}$. Annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}. Ruutujen määrä on tarkka.",
-    "**Onko järkevä?** Hyötynuoli on kapea. Siksi hyötyenergian pitää olla paljon pienempi kuin ${{e}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ on."
+    "**Onko järkevä?** Hyötynuoli on kapea. Siksi hyötyenergian pitää olla paljon pienempi kuin ${{e}}\\,\\text{J}$. Tulos ${{a}}\\,\\text{J}$ täyttää tämän ehdon."
    ]
   },
   "havio": {
@@ -53,14 +53,14 @@
     "**Muunnokset.** Kuvasta lasketaan ruudut: tuleva nuoli $E_\\text{o}$ on $8$ ruutua, hyötynuoli $E_\\text{a}$ $2$ ruutua ja häviönuoli $E_\\text{h}$ $6$ ruutua. Yksikkö on koko ajan joule, joten mitään ei muunneta.",
     "**Laskeminen.** $E_\\text{o}=\\dfrac{8}{2}\\cdot{{u}}\\,\\text{J}$",
     "**Vastaus.** $E_\\text{o}={{a}}\\,\\text{J}$. Annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}. Ruutujen määrä on tarkka.",
-    "**Onko järkevä?** Tuleva nuoli on neljä kertaa niin paksu kuin hyötynuoli. Siksi vastauksen pitää olla paljon suurempi kuin ${{u}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ on."
+    "**Onko järkevä?** Tuleva nuoli on neljä kertaa niin paksu kuin hyötynuoli. Siksi vastauksen pitää olla paljon suurempi kuin ${{u}}\\,\\text{J}$. Tulos ${{a}}\\,\\text{J}$ täyttää tämän ehdon."
    ]
   }
  },
  "virheet": {
-  "hyoty-haviot": "Laskit häviöiden osuuden. Hyötyä on vain vihreä nuoli.",
+  "hyoty-haviot": "Laskit häviöiden osuuden. Hyötyenergiaa kuvaa vain vihreä nuoli.",
   "hyoty-havioiden-suhde": "Vertasit hyötynuolta häviönuoleen. Vertaa sitä tulevaan nuoleen.",
-  "havio-hyoty": "Laskit hyötyenergian. Häviöt ovat oranssi nuoli.",
+  "havio-hyoty": "Laskit hyötyenergian. Häviöitä kuvaa oranssi nuoli.",
   "havio-jaettu": "Jaoit häviöiden osuudella. Häviöt ovat osuus otetusta energiasta, joten otettu energia kerrotaan osuudella.",
   "otto-kerrottu": "Kerroit hyötyenergian hyödyn osuudella. Otettu energia on suurempi kuin hyötyenergia, joten ruutujen suhde on toisin päin.",
   "otto-vain-haviot": "Laskit häviöt. Kysytään koko tulevaa energiaa, joka on hyöty ja häviöt yhteensä."

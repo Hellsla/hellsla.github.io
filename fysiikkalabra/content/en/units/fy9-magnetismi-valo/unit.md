@@ -677,7 +677,7 @@ A transmission line carries the power $P$ ($\text{W}$) at the transmission volta
 ```johda
 A transmission line carries the power $P$ at the voltage $U$, and the resistance of the line is $R$. Derive the power loss $P_\text{h}$ of the line first in terms of the current $I$ and then in terms of the power $P$ and the voltage $U$.
 ---
-The current in the line follows from the transmitted power. The power consumed in a conductor is $P = UI$, so
+The current in the line follows from the transmitted power $P = UI$, so
 
 $$I = \frac{P}{U}$$
 

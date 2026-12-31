@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4636a59a5302afef
+CONTENT-HASH: 6ffcc4b2353f77ae
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: the added model/measurement request matches its criterion and model answer; figures legible.
+Kasvihuoneilmiön teoriakappale (lesson.md): yksinkertaisen mallin lämpötila ja mitattu keskilämpötila ovat selvästi vastakkain; sama luku ja termi kuin kysymyksessä ja yhteenvedossa.

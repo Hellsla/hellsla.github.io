@@ -268,7 +268,7 @@
       "type": "experiment",
       "title": "Experiment 3: mass of the cart",
       "optional": true,
-      "intro": "Next, investigate the effect of mass. The starting state chooses an initial velocity of $2.0\\,\\text{m/s}$, a medium-hard bumper and a cart that stops. Change only the mass of the cart. How does the impulse depend on the mass when the velocity stays the same?",
+      "intro": "Next, investigate the effect of mass. The starting state chooses an initial velocity of $2.0\\,\\text{m/s}$, a medium-hard bumper and a cart that stops. Change only the mass of the cart. Press *Start* each time and record the measurement when the cart has stopped. How does the impulse depend on the mass when the velocity stays the same?",
       "initial": {
         "v1": 2,
         "puskuri": "keski",

@@ -251,11 +251,11 @@ $$.
 ## fy2-7-L2-06
 **Annettu:** siirretty teho $100\,\text{MW}$; häviöteho jännitteillä $20$, $40$, $80$ ja $160\,\text{kV}$ on $16$, $4{,}0$, $1{,}0$ ja $0{,}25\,\text{MW}$
 **Kysytty:** häviöteho $P_\text{häviö}$ jännitteellä $320\,\text{kV}$ megawatteina ja perustelu
-**Periaate:** Taulukosta etsitään säännönmukaisuus: verrataan häviötehoja peräkkäisillä jännitteillä, jotka ovat aina kaksinkertaisia edelliseen nähden. Oletetaan, että sama voimalinja ja sama siirretty teho $100\,\text{MW}$ pysyvät samoina, jolloin sama kuvio jatkuu ja seuraava arvo voidaan arvioida.
+**Periaate:** Taulukosta etsitään säännönmukaisuus: verrataan häviötehoja peräkkäisillä jännitteillä, jotka ovat aina kaksinkertaisia edelliseen nähden. Oletetaan, että voimalinja ja siirretty teho $100\,\text{MW}$ pysyvät samoina, jolloin sama kuvio jatkuu ja seuraava arvo voidaan arvioida.
 **Kaava:** Kun jännite kaksinkertaistuu, häviöteho jaetaan luvulla $k$: $k = \dfrac{P_\text{häviö,edellinen}}{P_\text{häviö,seuraava}}$, ja arvio on $P_\text{häviö,320} = \dfrac{P_\text{häviö,160}}{k}$
 **Muunnokset:** Ei tarvita: jännitteet ovat kilovoltteina ja tehot megawatteina. Jännite $320\,\text{kV}$ on kaksinkertainen jännitteeseen $160\,\text{kV}$ verrattuna.
 **Sijoitus:** $k = \dfrac{16\,\text{MW}}{4{,}0\,\text{MW}} = \dfrac{4{,}0\,\text{MW}}{1{,}0\,\text{MW}} = \dfrac{1{,}0\,\text{MW}}{0{,}25\,\text{MW}} = 4{,}0$, joten $P_\text{häviö,320} = \dfrac{0{,}25\,\text{MW}}{4{,}0} = 0{,}0625\,\text{MW}$
-**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho on neljäsosa. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet virrasta antaa neljäsosan häviöstä.
+**Vastaus:** noin $0{,}063\,\text{MW}$, kaksi merkitsevää numeroa kuten taulukon arvossa $0{,}25\,\text{MW}$. Kun jännite kaksinkertaistetaan, häviöteho pienenee neljäsosaan. Taulukon arvot ovat idealisoituja mallin arvoja, joissa häviöteho on kääntäen verrannollinen jännitteen neliöön. Perustelu: suuremmalla jännitteellä sama teho siirtyy pienemmällä virralla, ja pienempi virta lämmittää johtimia vähemmän. Kun jännite kaksinkertaistuu, virta puolittuu, ja häviö pienenee virtaa nopeammin: puolet virrasta antaa neljäsosan häviöstä.
 **Järkevyys:** Jännite kasvaa välillä $20\,\text{kV}$–$320\,\text{kV}$ kuusitoistakertaiseksi, ja häviöteho pienenee $256$. osaan, sillä $$
 \begin{aligned}
 &16\,\text{MW} : 0{,}0625\,\text{MW} \\
@@ -270,8 +270,8 @@ $$. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, kuten pitää
 
 ## fy2-7-L3-04
 **Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $20\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
-**Kysytty:** parhaan parannuksen lämpölaitoksella säästämä energia megawattitunteina; valinnan perustelu
-**Periaate:** Parannus pienentää häviötehoa tietyn osuuden, ja energia saadaan tehosta ja ajasta. Talon säästö on perille tulevaa lämpöä. Verkon häviö lasketaan lähtevästä energiasta, joten lämpölaitoksen säästö on talon säästö jaettuna hyötysuhteella.
+**Kysytty:** kuinka paljon energiaa paras parannus säästää lämpölaitoksella, megawattitunteina; valinnan perustelu
+**Periaate:** Parannus pienentää häviötehoa tietyllä osuudella, ja energia saadaan tehosta ja ajasta. Talon säästö on perille tulevaa lämpöä. Verkon häviö lasketaan lähtevästä energiasta, joten lämpölaitoksen säästö on talon säästö jaettuna hyötysuhteella.
 **Kaava:** $\Delta P = r\, P_\text{häviö}$, $\Delta E_\text{talo} = \Delta P\, t$ ja $\eta = \dfrac{E_\text{perille}}{E_\text{lähtö}}$, joten $\Delta E_\text{laitos} = \dfrac{\Delta E_\text{talo}}{\eta} = \dfrac{r\, P_\text{häviö}\, t}{\eta}$
 **Muunnokset:** $\eta = 100\,\% - 20\,\% = 80\,\% = 0{,}80$ ja $r$ on vähennys desimaalilukuna, esimerkiksi $50\,\% = 0{,}50$. Kilowatti kertaa tunti on suoraan kilowattitunti, ja $1000\,\text{kWh} = 1\,\text{MWh}$.
 **Sijoitus:** A: $\Delta P = 0{,}50 \cdot 2{,}4\,\text{kW} = 1{,}2\,\text{kW}$ ja $\Delta E_\text{talo} = 1{,}2\,\text{kW} \cdot 5000\,\text{h} = 6000\,\text{kWh}$. B: $$
@@ -334,7 +334,7 @@ $$ vastaa summaa $42{,}09\,\text{MWh}$.
 **Kaava:** $p = \dfrac{E_\text{häviö}}{E_\text{lähtö}}$, josta $E_\text{häviö} = p\, E_\text{lähtö}$
 **Muunnokset:** $4{,}0\,\% = 0{,}040$ ja $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J} = 3{,}6\,\text{MJ}$.
 **Sijoitus:** $E_\text{häviö} = 0{,}040 \cdot 500\,\text{kWh} = 20\,\text{kWh}$ ja $20\,\text{kWh} \cdot 3{,}6\,\tfrac{\text{MJ}}{\text{kWh}} = 72\,\text{MJ}$
-**Vastaus:** $72\,\text{MJ}$, kaksi merkitsevää numeroa kuten häviöprosentissa $4{,}0\,\%$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia); muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $72\,\text{MJ}$, kaksi merkitsevää numeroa kuten häviöprosentissa $4{,}0\,\%$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia); muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilowattitunti on $3{,}6\,\text{MJ}$, joten $20\,\text{kWh}$ on noin $20 \cdot 4 = 80\,\text{MJ}$ hieman pienennettynä. Tulos $72\,\text{MJ}$ sopii tähän.
 
 ## fy2-7-L2-09
@@ -366,7 +366,7 @@ Lisäksi: a) Kulutus on $262\,\text{MW}$ eli noin $2{,}3\,\%$ tuotantoa suurempi
 ## fy2-7-L2-11
 **Kysytty:** kotitalouden vuotuisen sähköenergian $E$ suuruusluokka jouleina.
 
-**Periaate:** Energia on teho kertaa aika, $E = Pt$, kun teho on vakio tai kun käytetään keskitehoa. Keskiteho kuvaa kulutusta koko vuoden ajalta. Kilowattitunti muunnetaan jouleiksi, koska suuruusluokka kysytään jouleina. Suuruusluokan arviointiin riittää, että luvut ovat oikeaa kymmenpotenssia ja yksiköt oikein.
+**Periaate:** Energia on teho kertaa aika, $E = Pt$, kun teho on vakio tai kun käytetään keskitehoa. Keskiteho kuvaa kulutusta koko vuoden ajalta. Kilowattitunti muunnetaan jouleiksi, koska suuruusluokka kysytään jouleina. Suuruusluokan arviointiin riittää, että lukujen suuruusluokka ja yksiköt ovat oikein.
 
 **Mallivastaus:** Energia arvioidaan keskitehosta ja vuoden pituudesta.
 

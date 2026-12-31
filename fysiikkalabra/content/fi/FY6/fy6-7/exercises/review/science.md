@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 674b704c892d27ed
+CONTENT-HASH: ad971678f03b09cc
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json L1-09 — the task still asks for a "suuruusluokka" although the options and the solution give a value — ask "Kuinka paljon sähköenergiaa uuni suunnilleen käyttää".
+None.
 
 ## Checked
-- Delta: only the changed sentence of L1-09 was judged, in the context of the whole task and solution.
-- 1,2 kW · 0,050 h = 0,060 kWh = 60 Wh, so "kuusi sadasosaa kilowattitunnista" is right.
-- The wrong options recomputed: 0,0010; 3,6; 60 and 3600 kWh are the results of the errors named; one option is right.
-- Hash 674b704c892d27ed at the start and the end.
+- Batch delta review of the FY6 language pass, second round: read all 7 changed rows of this item in their context. 2200 W : 15 W = 147, so the lamp burns about 150 times as long; 5,8 is above about 3, so 10⁸ J; the reading is proportional to time because the meter started at zero and the consumption is steady; cost is energy times the price of a kilowatt-hour.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

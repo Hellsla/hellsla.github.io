@@ -6,7 +6,7 @@
    "tilanne": {
     "*": "Melutaso työntekijän korvan kohdalla on $L={{L}}\\,\\text{dB(A)}$. Ylempi toiminta-arvo $85\\,\\text{dB(A)}$ vastaa kahdeksan tunnin altistusta, ja jokainen $3\\,\\text{dB}$:n nousu puolittaa ajan."
    },
-   "kysymys": "Kuinka pitkä on vertailuaika tällä melutasolla?",
+   "kysymys": "Kuinka pitkä on vertailuaika eli aika, jossa altistus saavuttaa ylemmän toiminta-arvon tällä melutasolla?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{dB(A)}$, $L_0=85\\,\\text{dB(A)}$, $t_0=8\\,\\text{h}$. Kysytty: vertailuaika $t_\\text{v}$",
     "**Periaate.** Jokainen $3\\,\\text{dB}$:n lisäys kaksinkertaistaa äänen energian, joten sama annos täyttyy puolessa ajassa.",

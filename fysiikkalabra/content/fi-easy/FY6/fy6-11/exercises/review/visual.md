@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 67a42dd947e186b4
+CONTENT-HASH: 373c11433541bcc7
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-11 L1-10.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the B 1220 content corrections (fi-easy): rows 62-64: elementary charge, "within the precision" and the breakdown-strength term, units intact. Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

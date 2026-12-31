@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 47371ecc3a026e50
-
-Round: 1
-Mode: delta
+CONTENT-HASH: 4e55b9239e171522
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- batch delta review: the chain-reaction prompt word order ("on suunnilleen") is now natural; numbers, choices and feedback unaffected.
+batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.

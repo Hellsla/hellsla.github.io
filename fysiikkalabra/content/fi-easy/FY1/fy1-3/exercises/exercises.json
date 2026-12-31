@@ -4,7 +4,7 @@
       "id": "fy1-3-L1-01",
       "level": 1,
       "core": true,
-      "text": "Oppilas mittaa pienen kuulan putoamisajan neljä kertaa. Tulokset ovat $0{,}52\\,\\text{s}$, $0{,}48\\,\\text{s}$, $0{,}55\\,\\text{s}$ ja $0{,}49\\,\\text{s}$. Mikä on mittaussarjan keskiarvo?",
+      "text": "Opiskelija mittaa pienen kuulan putoamisajan neljä kertaa. Tulokset ovat $0{,}52\\,\\text{s}$, $0{,}48\\,\\text{s}$, $0{,}55\\,\\text{s}$ ja $0{,}49\\,\\text{s}$. Mikä on mittaussarjan keskiarvo?",
       "answer": 0.51,
       "unit": "s",
       "tolerance": 0.02
@@ -70,11 +70,11 @@
           "feedback": "Tämä on satunnaisvirhe. Reaktioaika vaihtelee, ja virhe voi olla kumpaan suuntaan tahansa. Se näkyy hajontana ja pienenee, kun mittausta toistetaan ja otetaan keskiarvo. Systemaattinen virhe olisi joka kerralla sama."
         },
         {
-          "text": "Oppilas katsoo asteikkoa milloin vasemmalta, milloin oikealta, ja lukemat vaihtelevat sen mukaan.",
+          "text": "Opiskelija katsoo asteikkoa milloin vasemmalta, milloin oikealta, ja lukemat vaihtelevat sen mukaan.",
           "feedback": "Katselusuunnan vaihtelu antaa lukemiin sattumanvaraista hajontaa kumpaankin suuntaan, joten kyse on satunnaisvirheestä. Jos asteikkoa katsottaisiin joka kerralla samasta vinosta suunnasta, virhe olisi systemaattinen."
         },
         {
-          "text": "Oppilas kirjaa tuloksen $3{,}42\\,\\text{s}$ muistiin muodossa $34{,}2\\,\\text{s}$.",
+          "text": "Opiskelija kirjaa tuloksen $3{,}42\\,\\text{s}$ muistiin muodossa $34{,}2\\,\\text{s}$.",
           "feedback": "Tämä on karkea virhe eli yksittäinen erehdys kirjauksessa. Se ei toistu joka mittauksessa samanlaisena. Se näkyy yhtenä tuloksena, joka poikkeaa selvästi muista, ja se tarkistetaan."
         }
       ]
@@ -93,7 +93,7 @@
     {
       "id": "fy1-3-L1-08",
       "level": 1,
-      "text": "Levyn paksuus mitataan kahdella välineellä. Toinen on viivain, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$. Toinen on digitaalinen työntömitta, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka monta kertaa pienempi on työntömitan lukeman epävarmuus kuin viivaimen?",
+      "text": "Levyn paksuus mitataan kahdella välineellä. Toinen on viivain, jonka pienin asteikkoväli on $1{,}0\\,\\text{mm}$. Toinen on digitaalinen työntömitta, jonka näyttö muuttuu $0{,}01\\,\\text{mm}$:n portain. Lukeman epävarmuudeksi arvioidaan kummallakin puoli pienintä lukemaväliä. Kuinka monta kertaa niin suuri on viivaimen lukeman epävarmuus kuin työntömitan?",
       "kind": [
         "model"
       ],
@@ -242,7 +242,7 @@
       "id": "fy1-3-L2-06",
       "level": 2,
       "core": true,
-      "text": "Kaksi ryhmää mittasi saman vesimäärän, jonka tilavuus tunnetaan tarkasti: $50{,}0\\,\\text{ml}$. Tulokset ovat taulukossa. Laske ryhmän A tulosten keskiarvon poikkeama tunnetusta arvosta etumerkkeineen. Kumpi mittaussarja on toistettavampi ja kumpi lähempänä oikeaa arvoa? Perustele vaihteluvälin puolikkailla ja keskiarvoilla.",
+      "text": "Kaksi ryhmää mittasi saman vesimäärän, jonka tilavuus tunnetaan tarkasti: $50{,}0\\,\\text{ml}$. Tulokset ovat taulukossa. Laske ryhmän A tulosten keskiarvon poikkeama tunnetusta arvosta etumerkkeineen. Kummassa mittaussarjassa toistettavuus on parempi, ja kumman keskiarvo on lähempänä oikeaa arvoa? Perustele vaihteluvälin puolikkailla ja keskiarvoilla.",
       "kind": [
         "data",
         "reasoning"
@@ -307,7 +307,7 @@
     {
       "id": "fy1-3-L2-08",
       "level": 2,
-      "text": "Oppilas ripustaa saman heilurin langan päähän ensin kevyen kuulan ja sitten raskaan kuulan. Hän mittaa kymmenen heilahduksen ajan käsikellolla viisi kertaa kummallakin kuulalla. Käsin otetun ajan epävarmuus eli mittauksen mahdollinen virhe on $\\Delta t = 0{,}2\\,\\text{s}$ jokaiselle tulokselle. Laskimen antamat keskiarvot ovat kevyellä kuulalla $\\bar{t}_\\text{kevyt} = 14{,}30\\,\\text{s}$ ja raskaalla kuulalla $\\bar{t}_\\text{raskas} = 14{,}36\\,\\text{s}$. Ne ovat kymmenen heilahduksen aikoja. Vertaa keskiarvojen eroa myös siihen, kuinka paljon kummankin sarjan tulokset vaihtelevat. Minkä päätelmän aineisto tukee?",
+      "text": "Opiskelija ripustaa saman heilurin langan päähän ensin kevyen kuulan ja sitten raskaan kuulan. Hän mittaa kymmenen heilahduksen ajan käsikellolla viisi kertaa kummallakin kuulalla. Käsin otetun ajan epävarmuus eli mittauksen mahdollinen virhe on $\\Delta t = 0{,}2\\,\\text{s}$ jokaiselle tulokselle. Laskimen antamat keskiarvot ovat kevyellä kuulalla $\\bar{t}_\\text{kevyt} = 14{,}30\\,\\text{s}$ ja raskaalla kuulalla $\\bar{t}_\\text{raskas} = 14{,}36\\,\\text{s}$. Ne ovat kymmenen heilahduksen aikoja. Vertaa keskiarvojen eroa myös siihen, kuinka paljon kummankin sarjan tulokset vaihtelevat. Minkä päätelmän aineisto tukee?",
       "kind": [
         "data",
         "reasoning"
@@ -366,7 +366,7 @@
         },
         {
           "text": "Kevyen kuulan kymmenen heilahduksen aika on $14{,}300\\,\\text{s}$, koska keskiarvo lasketaan viidestä tuloksesta.",
-          "feedback": "Tämä väite on liian tarkka. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamat keskiarvot $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ pidetään vertailussa täsmällisinä, mutta tulos ilmoitetaan pyöristettynä. Tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä, mutta ne eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
+          "feedback": "Tämä väite on liian tarkka. Keskiarvolla ei saa olla enempää merkitseviä numeroita kuin epävarmuus sallii. Laskimen antamia keskiarvoja $14{,}30\\,\\text{s}$ ja $14{,}36\\,\\text{s}$ ei pyöristetä ennen vertailua, mutta tulos ilmoitetaan pyöristettynä. Tulosten epävarmuus on $0{,}2\\,\\text{s}$, joten tulos voidaan ilmoittaa vain kymmenesosasekunnin tarkkuudella. Toistot pienentävät satunnaisvirhettä, mutta ne eivät tee tuloksesta tuhannesosasekunnin tarkkaa."
         }
       ]
     }
@@ -406,7 +406,7 @@
     {
       "id": "fy1-3-L3-04",
       "level": 3,
-      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta. Vertaa vaihteluvälin puolikasta tuloksen kanssa ja ilman sitä.",
+      "text": "Kärryn kulkuaika radan päästä päähän mitattiin käsikellolla kahdeksan kertaa. Tulokset ovat taulukossa. Laboratoriopäiväkirjassa on kuudennen mittauksen kohdalla merkintä: ”Katsoin hetkeksi muualle ja pysäytin kellon myöhään.”\n\nSaako tuloksen $2{,}97\\,\\text{s}$ jättää pois? Perustele päiväkirjan merkinnällä ja laske keskiarvo $\\bar{t}$, jota perustellusti käytät.\n\nEntä jos merkintää ei olisi eikä poikkeamalle löytyisi syytä? Laske silloin keskiarvo kaikista kahdeksasta tuloksesta. Laske vaihteluvälin puolikas kahdesti: kun poikkeava tulos on mukana ja kun se on jätetty pois. Vertaa puolikkaita.",
       "kind": [
         "data",
         "reasoning"
@@ -459,7 +459,7 @@
     {
       "id": "fy1-3-L3-05",
       "level": 3,
-      "text": "Kaksi ryhmää mittasi saman alumiinikappaleen tiheyden. Ryhmä A sai tulokseksi $\\rho_\\text{A} = 2{,}74\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ ja ryhmä B tulokseksi $\\rho_\\text{B} = 2{,}60\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$. Epävarmuudet ovat ryhmien arvioita.\n\nOppilas päättelee näin: ”Tulokset eroavat vain $0{,}14\\,\\text{g/cm}^3$ eli noin $5\\,\\%$, joten ne ovat sopusoinnussa.”\n\nEtsi päättelyn virhe. Arvioi epävarmuusväleillä, ovatko tulokset sopusoinnussa. Kuinka suuri on välien väliin jäävä rako?",
+      "text": "Kaksi ryhmää mittasi saman alumiinikappaleen tiheyden. Ryhmä A sai tulokseksi $\\rho_\\text{A} = 2{,}74\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$ ja ryhmä B tulokseksi $\\rho_\\text{B} = 2{,}60\\,\\text{g/cm}^3 \\pm 0{,}05\\,\\text{g/cm}^3$. Epävarmuudet ovat ryhmien arvioita.\n\nOpiskelija päättelee näin: ”Tulokset eroavat vain $0{,}14\\,\\text{g/cm}^3$ eli noin $5\\,\\%$, joten ne ovat sopusoinnussa.”\n\nEtsi päättelyn virhe. Arvioi epävarmuusväleillä, ovatko tulokset sopusoinnussa. Kuinka suuri on välien väliin jäävä rako?",
       "kind": [
         "error",
         "reasoning"

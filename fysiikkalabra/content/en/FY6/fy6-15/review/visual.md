@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f740dec34e9c48d5
+CONTENT-HASH: 95342427fbdb4a24
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- batch delta review: fig-1..8-390, fig-11..13-390, fig-row-1280, own 390 px capture of the changed reasonableness check.
+Batch delta review of the B 1220 content corrections (en): rows 91-93: breaker reset condition, step-voltage comma, shoe sentence in the inquiry. Read in context. The rest stands on the previous PASS.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kurssin päätösluku. Siinä käsitellään kasvihuoneilmiötä laadullisesti ja polttoaineiden yhteyttä ilmastonmuutokseen. Tuotantotapoja verrataan elinkaaren päästökertoimilla ($m = e \\cdot E$). Näin oppilas osaa punnita kestävyyskeskustelun perusteita.",
+  "contribution": "Kurssin päätösluku. Siinä käsitellään kasvihuoneilmiötä laadullisesti ja polttoaineiden yhteyttä ilmastonmuutokseen. Tuotantotapoja verrataan elinkaaren päästökertoimilla ($m = e \\cdot E$). Näin opiskelija osaa punnita kestävyyskeskustelun perusteita.",
   "learn": [
     "selittämään kasvihuoneilmiön ja sen, miksi fossiilisten polttoaineiden polttaminen voimistaa sitä.",
     "laskemaan päästön päästökertoimen ja energian avulla ja vertailemaan tuotantotapoja.",
@@ -86,7 +86,7 @@
       "choices": [
         {
           "text": "Noin $2$-kertaiset, koska molemmissa tuotetaan sama energia ja kaikissa voimaloissa syntyy jonkin verran päästöjä.",
-          "feedback": "Sama energia ei tarkoita samoja päästöjä. Kivihiilessä energia vapautuu polttamalla, ja jokaista kilowattituntia kohti vapautuu hiilidioksidia. Tuulivoimalassa ei polteta mitään. Taulukon luvut $820\\,\\text{g/kWh}$ ja $11\\text{–}12\\,\\text{g/kWh}$ ovat paljon kauempana toisistaan kuin kaksinkertaiset."
+          "feedback": "Sama energia ei tarkoita samoja päästöjä. Kivihiilessä energia vapautuu polttamalla, ja jokaista kilowattituntia kohti vapautuu hiilidioksidia. Tuulivoimalassa ei polteta mitään. Taulukon lukujen $820\\,\\text{g/kWh}$ ja $11\\text{–}12\\,\\text{g/kWh}$ suhde on paljon suurempi kuin kaksi."
         },
         {
           "text": "Noin $10$-kertaiset, koska tuulivoimankin rakentamisessa syntyy melko paljon päästöjä.",
@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe: kasvihuonekaasujen määrä",
-      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa jokainen taso: ei kasvihuonekaasuja, esiteollinen, 2020-luvun alun ja kaksinkertainen hiilidioksidi. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittari on asettunut.",
+      "intro": "Vertaa ennustettasi 1 lähdearvoihin. Simulaatio ei laske lämpötiloja. Ne on annettu sille valmiina (lähteet: *Mallin oletukset*). Kuva näyttää, mitä lämpösäteilylle tapahtuu. Muuta kasvihuonekaasujen määrää ja kirjaa asettunut lämpötila neljällä tasolla: ei kasvihuonekaasuja, esiteollinen määrä, 2020-luvun alun määrä ja kaksinkertainen hiilidioksidin määrä esiteolliseen verrattuna. Tason $0\\,\\text{ppm}$ ilmakehästä on poistettu myös vesihöyry ja metaani. Odota jokaisella tasolla, kunnes lämpömittarin lukema on asettunut, ja kirjaa se vasta sitten.",
       "initial": {
         "co2": "420"
       },
@@ -299,7 +299,7 @@
         {
           "text": "Päästö on päästökerroin kertaa energia, ei energia jaettuna kertoimella: $m = e \\cdot E \\approx 43\\,\\text{kg}$.",
           "correct": true,
-          "feedback": "Oikein: $$\n\\begin{aligned}\nm &= e \\cdot E \\\\\n&= 12\\,\\text{g/kWh} \\cdot 3600\\,\\text{kWh} \\\\\n&= 43\\,200\\,\\text{g} \\\\\n&= 43\\,200 \\cdot 0{,}001\\,\\text{kg} \\\\\n&\\approx 43\\,\\text{kg}\n\\end{aligned}\n$$. Yksikkö paljastaa virheen. Jakolasku $\\text{kWh} : \\text{g/kWh}$ ei anna massaa vaan $\\text{kWh}^2/\\text{g}$. Kertolaskussa $\\text{g/kWh} \\cdot \\text{kWh}$ kilowattitunnit supistuvat ja jäljelle jäävät grammat. Tulos $43\\,\\text{kg}$ on myös järkevä: sama sähkö kaasulla antaisi noin $41$ kertaa enemmän."
+          "feedback": "Oikein: $$\n\\begin{aligned}\nm &= e \\cdot E \\\\\n&= 12\\,\\text{g/kWh} \\cdot 3600\\,\\text{kWh} \\\\\n&= 43\\,200\\,\\text{g} \\\\\n&= 43\\,200 \\cdot 0{,}001\\,\\text{kg} \\\\\n&\\approx 43\\,\\text{kg}\n\\end{aligned}\n$$. Yksikkö paljastaa virheen. Jakolasku $\\text{kWh} : \\text{g/kWh}$ ei anna massaa vaan $\\text{kWh}^2/\\text{g}$. Kertolaskussa $\\text{g/kWh} \\cdot \\text{kWh}$ kilowattitunnit supistuvat ja jäljelle jäävät grammat. Tulos $43\\,\\text{kg}$ on myös järkevä: saman sähkön tuottaminen kaasulla aiheuttaisi noin $41$-kertaisen päästön."
         },
         {
           "text": "Tuulivoiman päästökerroin on nolla, joten päästö on $0\\,\\text{kg}$.",
@@ -378,7 +378,7 @@
       "type": "explain",
       "core": true,
       "title": "Perustele: miten kaupunki tuottaa sähkönsä?",
-      "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa ja tuottaa jatkossa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi ja kirjoita perustelu seuraavassa järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske vuosittaiset päästöt valitsemallesi tavalle ja vertaa ne yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään yksi muu vertailuperuste (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Perustelu:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi, ja mikä on vahvin peruste valintaasi vastaan?",
+      "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa ja tuottaa jatkossa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi ja kirjoita perustelu seuraavassa järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske valitsemasi tavan vuosittaiset päästöt ja vertaa niitä yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään yksi muu vertailuperuste (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Perustelu:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi, ja mikä on vahvin peruste valintaasi vastaan?",
       "pair": "Vaihtakaa perustelut parin kanssa. Löytyykö parin tekstistä jokainen kolmesta osasta? Mikä oli vahvin peruste, ja muuttaisiko se omaa valintaasi?",
       "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$. Maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$. Se on noin $41$-kertainen määrä. Tuulivoiman päästökerroin on pieni, koska voimalassa ei polteta polttoainetta. Päästöt syntyvät valmistuksesta, kuljetuksista, rakentamisesta ja purkamisesta. Kaasua poltettaessa hiili yhtyy happeen, ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon tilaa ja vaikuttaa maisemaan. Se ei kuitenkaan tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla. Vastaan, että tuulivoimaa voi täydentää vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
       "criteria": [

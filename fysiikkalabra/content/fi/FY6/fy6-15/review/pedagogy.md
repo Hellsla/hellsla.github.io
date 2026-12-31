@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7f2e8430b4a50998
+CONTENT-HASH: a38af30cadd1b89d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json, ennuste-1 and ennuste-2 `pending`: "Teoriatiivistelmä" is no longer the section's name; "Teoria".
+None.
 
 ## Checked
-- batch delta review: "Ihmistä sulake suojaa vain ..." removes an ambiguous pronoun; the check value 22,5 A is now exact and the comparison still reads; both consistent with the theory and the check feedback; approved figures not re-judged.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (sulake-, kenkä- ja askeljännitevirkkeet ja kalvo (rivit 91-93)); task, solution and criteria agree. The rest stands on the previous PASS.

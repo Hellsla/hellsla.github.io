@@ -10,7 +10,7 @@
    "kysymys": "Laske tilavuus yksikössä $\\text{cm}^{3}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: tilavuus $V$ yksikössä $\\text{cm}^{3}$.",
-    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ V=\\dfrac{m}{\\rho}$ (kerrotaan puolittain $V$:llä ja jaetaan $\\rho$:lla).",
     "**Muunnokset.** Ei tarvita: $\\text{g}$, $\\text{g/cm}^{3}$ ja $\\text{cm}^{3}$ sopivat yhteen.",
     "**Sijoitus.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
@@ -26,7 +26,7 @@
    "kysymys": "Laske massa yksikössä $\\text{g}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{cm}^{3}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
-    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$ (kerrotaan puolittain $V$:llä).",
     "**Muunnokset.** Ei tarvita: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
     "**Sijoitus.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
@@ -43,7 +43,7 @@
    "kysymys": "Laske kulkemiseen kuluva aika yksikössä $\\text{s}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{s}$.",
-    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ t=\\dfrac{s}{v}$ (kerrotaan puolittain $t$:llä ja jaetaan $v$:llä).",
     "**Muunnokset.** Ei tarvita: $\\text{m}/(\\text{m/s})=\\text{s}$.",
     "**Sijoitus.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
@@ -60,7 +60,7 @@
    "kysymys": "Laske kuljettu matka yksikössä $\\text{m}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $t={{t}}\\,\\text{s}$. Kysytty: matka $s$ yksikössä $\\text{m}$.",
-    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen saa ratkaistua: ensin symbolein, vasta sitten luvut.",
+    "**Periaate.** Kaava sitoo suureet toisiinsa. Kun kaksi suuretta tunnetaan, kolmas voidaan ratkaista. Ratkaise ensin symboleilla ja sijoita luvut vasta sitten.",
     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ s=v\\,t$ (kerrotaan puolittain $t$:llä).",
     "**Muunnokset.** Ei tarvita: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
     "**Sijoitus.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",

@@ -13,7 +13,7 @@ Järjestys on siis $M_1 > M_2 > M_3$.
 
 Vaihtoehto $M_3 > M_1 > M_2$ syntyy, jos kulma unohdetaan: $120\,\text{N} \cdot 0{,}30\,\text{m} = 36\,\text{Nm}$.
 
-Järjestys $M_2 > M_3 > M_1$ vertaa pelkkiä voimia ja $M_1 = M_3 > M_2$ pelkkiä etäisyyksiä.
+Järjestys $M_2 > M_3 > M_1$ saadaan, jos verrataan pelkkiä voimia, ja $M_1 = M_3 > M_2$, jos verrataan pelkkiä etäisyyksiä.
 
 ### b)
 **Perustelu:** Lankku on levossa, joten tukivoimien summa on lankun ja maalarin painojen summa, ja momenttien summa minkä tahansa pisteen suhteen on nolla.
@@ -55,13 +55,13 @@ $10^{3}\,\text{N}$ on opiskelijan paino $60\,\text{kg} \cdot 9{,}81\,\tfrac{\tex
 
 Alussa kappale on ääriasennossa, jossa kuvaajan tangentti on vaakasuora, joten nopeus on nolla.
 
-Sen jälkeen $x$ pienenee, joten nopeus on negatiivinen, ja tasapainoasemassa, jossa $x = 0$, kuvaaja laskee jyrkimmin: nopeus on suurin negatiivinen.
+Sen jälkeen $x$ pienenee, joten nopeus on negatiivinen, ja tasapainoasemassa, jossa $x = 0$, kuvaaja laskee jyrkimmin: nopeus on negatiivinen ja sen suuruus on suurimmillaan.
 
 Tämä on kuvaaja C.
 
 Kuvaaja A on paikan kuvaaja itse: siinä nopeus olisi suurin ääriasennossa, jossa kappale on hetken levossa.
 
-Kuvaajassa B nopeuden etumerkki on väärin, ja kuvaaja D on kiihtyvyyden kuvaaja: kiihtyvyys on suurin negatiivinen silloin, kun poikkeama on suurin positiivinen.
+Kuvaajassa B nopeuden etumerkki on väärin, ja kuvaaja D on kiihtyvyyden kuvaaja: kiihtyvyys on negatiivinen ja suuruudeltaan suurimmillaan silloin, kun poikkeama on suurimmillaan positiiviseen suuntaan.
 
 ### f)
 **Perustelu:** Jaksonaika $T = 2\pi\sqrt{\tfrac{m}{k}}$ ei riipu amplitudista, joten se pysyy samana.
@@ -70,9 +70,9 @@ Värähtelyn energia $\tfrac{1}{2}kA^2$ nelinkertaistuu, ja tasapainoasemassa se
 
 Siksi $v_\text{max}^2$ nelinkertaistuu ja $v_\text{max}$ kaksinkertaistuu: kappale kulkee jaksossa kaksinkertaisen matkan kaksinkertaisella nopeudella samassa ajassa.
 
-Vaihtoehto, jossa jaksonaika kaksinkertaistuu, olettaa pidemmän matkan vievän enemmän aikaa, mutta suuremmasta poikkeamasta jousi myös kiihdyttää kappaletta voimakkaammin.
+Vaihtoehto, jossa jaksonaika kaksinkertaistuu, perustuu oletukseen, että pidempi matka vie enemmän aikaa, mutta suuremmasta poikkeamasta jousi myös kiihdyttää kappaletta voimakkaammin.
 
-Nelinkertaistuva on energia, ei nopeus.
+Energia nelinkertaistuu, nopeus ei.
 
 ### g)
 **Perustelu:** Taajuus määräytyy lähteestä: ilman jokainen painevaihtelu saa vedenpinnan ja veden värähtelemään samassa tahdissa, joten taajuus pysyy $1000\,\text{Hz}$:nä.
@@ -110,7 +110,7 @@ Kuvaaja C esittää yleistä harhakäsitystä, että taajuus nousee ambulanssin 
 Kuvaajassa A Dopplerin ilmiötä ei ole, ja kuvaajassa D taajuus muuttuu väärään suuntaan.
 
 ### j)
-**Perustelu:** Kaksi samanlaista leikkuria tuo kuulijalle kaksinkertaisen intensiteetin, joten taso kasvaa $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$ ja on $93\,\text{dB}$. Desibelejä ei lasketa yhteen ($180\,\text{dB}$), koska asteikko on logaritminen. Taso $100\,\text{dB}$ vastaisi kymmenkertaista intensiteettiä eli kymmentä leikkuria. Taso ei myöskään pysy $90\,\text{dB}$:ssä, koska korvaan tulee sekunnissa kaksi kertaa enemmän energiaa.
+**Perustelu:** Kaksi samanlaista leikkuria tuo kuulijalle kaksinkertaisen intensiteetin, joten taso kasvaa $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$ ja on $93\,\text{dB}$. Desibelejä ei lasketa yhteen ($180\,\text{dB}$), koska asteikko on logaritminen. Taso $100\,\text{dB}$ vastaisi kymmenkertaista intensiteettiä eli kymmentä leikkuria. Taso ei myöskään pysy $90\,\text{dB}$:ssä, koska korvaan tulee sekunnissa kaksi kertaa niin paljon energiaa.
 
 ### Yleisiä virheitä
 - Kohdassa a vinon voiman varreksi otetaan koko avaimen pituus.
@@ -278,7 +278,7 @@ Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu yhä nopeammin; 
 ### a)
 **Annettu:** $t_{10} = 11{,}40\,\text{s}$, ajanoton epävarmuus $\Delta t_{10} = 0{,}2\,\text{s}$
 **Kysytty:** lyhimmän heilurin jaksonaika $T$, sen epävarmuus $\Delta T$ ja syy kymmenen jakson mittaamiseen
-**Periaate:** Kymmenen jakson aika jaetaan kymmenellä. Käsin ajanotossa epävarmuus syntyy kellon käynnistyksestä ja pysäytyksestä, ja se on yhtä suuri, mitattiinpa yksi tai kymmenen jaksoa. Siksi se jakautuu kymmenelle jaksolle.
+**Periaate:** Kymmenen jakson aika jaetaan kymmenellä. Käsin tehdyssä ajanotossa epävarmuus syntyy kellon käynnistyksestä ja pysäytyksestä, ja se on yhtä suuri, mitattiinpa yksi tai kymmenen jaksoa. Siksi se jakautuu kymmenelle jaksolle.
 **Kaava:** $T = \dfrac{t_{10}}{10}$ ja $\Delta T = \dfrac{\Delta t_{10}}{10}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $T = \dfrac{11{,}40\,\text{s}}{10} = 1{,}140\,\text{s}$ ja $\Delta T = \dfrac{0{,}2\,\text{s}}{10} = 0{,}02\,\text{s}$
@@ -363,7 +363,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
   <foreignObject x="285.5" y="324" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4{,}02\,\text{s}^2/\text{m}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat lähes suoralle, joten jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$, ja mitattu $l$ eroaa siitä lisäyksellä. Suora piirretään pisteiden joukon keskeltä, ja pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa sen hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
+**Mallivastaus:** Pisteet asettuvat lähes suoralle, joten jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$, ja mitattu $l$ on sitä pallon säteen verran lyhyempi. Suora piirretään pisteiden joukon keskeltä, ja pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa sen hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
 
 ### c)
 **Annettu:** b-kohdan suora
@@ -389,7 +389,7 @@ Saman tuloksen saa, kun suoraa jatketaan $l$-akselille: se leikkaa akselin noin 
 
 Vakiosuuruinen virhe pituudessa siirtää suoraa mutta ei muuta sen kulmakerrointa, joten c-kohdan tulos $g$:lle ei muutu.
 
-Kulmakertoimesta määrittäminen poistaa siis tämän systemaattisen virheen, kun taas yhdestä mittauksesta pituudella $l$ laskettu $g$ olisi liian pieni.
+Kun putoamiskiihtyvyys määritetään kulmakertoimesta, tämä systemaattinen virhe siis poistuu, kun taas yhdestä mittauksesta pituudella $l$ laskettu $g$ olisi liian pieni.
 
 ### Yleisiä virheitä
 - Jaksonajaksi otetaan $t_{10}$ jakamatta sitä kymmenellä, tai epävarmuutta ei jaeta kymmenellä.
@@ -551,7 +551,7 @@ Koska aallon nopeus kielessä on vakio, vain näitä aallonpituuksia vastaavat t
   <foreignObject x="284" y="277" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$v \approx 336\,\text{m/s}$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet asettuvat origon kautta kulkevalle suoralle. Suora kulkee origon kautta, koska nollamatkan kulkemiseen kuluu nolla aikaa, ja se piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska jokaisessa mittauksessa on pieni virhe. Suoruus osoittaa, että ääni etenee tasaisella nopeudella koko mitatulla matkalla.
+**Mallivastaus:** Pisteet asettuvat origon kautta kulkevalle suoralle. Suora kulkee origon kautta, koska kuljettu matka on nolla, kun aika on nolla, ja se piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska jokaisessa mittauksessa on pieni virhe. Suoruus osoittaa, että ääni etenee tasaisella nopeudella koko mitatulla matkalla.
 
 ### c)
 **Annettu:** b-kohdan suora, ilman lämpötila $8{,}0\,{}^\circ\text{C}$, äänen nopeus $331\,\text{m/s}$ lämpötilassa $0\,{}^\circ\text{C}$ ja kasvu $0{,}6\,\text{m/s}$ celsiusastetta kohti
@@ -573,17 +573,17 @@ Koska aallon nopeus kielessä on vakio, vain näitä aallonpituuksia vastaavat t
 **Sijoitus:** Lyhin: $\dfrac{0{,}1\,\text{m}}{15{,}0\,\text{m}} + \dfrac{0{,}002\,\text{s}}{0{,}090\,\text{s}} \approx 0{,}0067 + 0{,}022 \approx 0{,}029$. Pisin: $\dfrac{0{,}1\,\text{m}}{65{,}0\,\text{m}} + \dfrac{0{,}002\,\text{s}}{0{,}386\,\text{s}} \approx 0{,}0015 + 0{,}0052 \approx 0{,}0067$. Tasojen ero: $\Delta L = 10\,\text{dB} \cdot \lg\left(\dfrac{130\,\text{m}}{30\,\text{m}}\right)^2 \approx 12{,}7\,\text{dB}$.
 **Vastaus:** Nopeuden suhteellinen epävarmuus on lyhimmällä etäisyydellä noin $3\,\%$ ja pisimmällä noin $0{,}7\,\%$; kummallakin suurin osuus on ajan epävarmuudella.
 
-Pitkä etäisyys on siis tarkempi, koska samat epävarmuudet ovat pienempi osa mitatusta ajasta ja matkasta.
+Mittaus on siis tarkempi pitkällä etäisyydellä, koska samat epävarmuudet ovat pienempi osa mitatusta ajasta ja matkasta.
 
 Kaiun taso on kuitenkin pisimmällä etäisyydellä noin $13\,\text{dB}$ pienempi, ja heikko kaiku erottuu huonosti taustamelusta ja muista heijastuksista.
 
-Sopiva etäisyys on siis niin pitkä kuin kaiku vielä erottuu selvästi taustamelusta: tässä mittauksessa pisimmät etäisyydet antoivat tarkimmat tulokset.
+Sopiva etäisyys on siis pisin etäisyys, jolla kaiku vielä erottuu selvästi taustamelusta: tässä mittauksessa pisimmät etäisyydet antoivat tarkimmat tulokset.
 **Järkevyys:** Lyhimmän mittauksen nopeus $333\,\text{m/s}$ poikkeaa suoran arvosta $336\,\text{m/s}$ noin $1\,\%$, mikä on sen epävarmuuden $3\,\%$ rajoissa.
 
 ### e)
-**Kysytty:** miksi kapea pylväs ei antanut kaikua, sekä ryhmän tuloksen luotettavuus ja parannusehdotus
+**Kysytty:** miksi kapeasta pylväästä ei kuulunut kaikua, sekä ryhmän tuloksen luotettavuus ja parannusehdotus
 **Periaate:** Aallonpituus on $\lambda = \tfrac{v}{f}$. Kun aalto kohtaa esteen, joka ei ole aallonpituuteen verrattuna suuri, aalto taipuu esteen ympäri eli diffraktoituu. Suuri tasainen pinta heijastaa aallon heijastuslain mukaisesti, kapea kaareva pinta hajottaa heijastuneen aallon moneen suuntaan.
-**Mallivastaus:** Kapuloiden äänen aallonpituudet ovat $\tfrac{336\,\text{m/s}}{3000\,\text{Hz}} \approx 0{,}11\,\text{m}$ ja $\tfrac{336\,\text{m/s}}{300\,\text{Hz}} \approx 1{,}1\,\text{m}$ välillä.
+**Mallivastaus:** Kapuloiden äänen aallonpituudet ovat arvojen $\tfrac{336\,\text{m/s}}{3000\,\text{Hz}} \approx 0{,}11\,\text{m}$ ja $\tfrac{336\,\text{m/s}}{300\,\text{Hz}} \approx 1{,}1\,\text{m}$ välillä.
 
 Pylväs on $0{,}30\,\text{m}$ leveä.
 
@@ -627,17 +627,17 @@ Tulosta parantaisivat esimerkiksi toistot jokaisella etäisyydellä, pidemmät e
 ### b)
 **Annettu:** $L = 103\,\text{dB}$, vertailuannos eli ylempi toiminta-arvo $85\,\text{dB}$ ajan $8\,\text{h}$, tulppien oletettu todellinen vaimennus $22\,\text{dB} - 10\,\text{dB} = 12\,\text{dB}$, vuoro $4{,}0\,\text{h}$
 **Kysytty:** vertailuaika ilman suojaimia ja jääkö vuoron annos tulppien kanssa vertailuannoksen alle
-**Periaate:** Tasot ovat A-painotettuja äänenpainetasoja. Tehtävän oletuksin (vapaa äänikenttä, A-painotus ei juuri muuta lukemaa) niitä käsitellään intensiteettitasoina. Vertailuaika on aika, jossa kertyy ylempää toiminta-arvoa vastaava energia-annos. Se puolittuu jokaista $3\,\text{dB}$:n nousua kohti, ja puolittuminen pätee jatkuvasti, joten askelten määrä $n$ voi olla myös murtoluku. Lasketaan, montako askelta taso on toiminta-arvon yläpuolella. Tulpat pienentävät korvalle tulevaa tasoa todellisen vaimennuksensa verran.
+**Periaate:** Tasot ovat A-painotettuja äänenpainetasoja. Tehtävän oletuksin (vapaa äänikenttä, A-painotus ei juuri muuta lukemaa) niitä käsitellään intensiteettitasoina. Vertailuaika on aika, jossa kertyy ylempää toiminta-arvoa vastaava energia-annos. Se puolittuu jokaista $3\,\text{dB}$:n nousua kohti, ja sääntöä voi käyttää myös silloin, kun nousu ei ole kolmen desibelin monikerta, joten askelten määrä $n$ voi olla myös murtoluku. Lasketaan, montako askelta taso on toiminta-arvon yläpuolella. Tulpat pienentävät korvalle tulevaa tasoa todellisen vaimennuksensa verran.
 **Kaava:** $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$, missä $n = \dfrac{L - 85\,\text{dB}}{3\,\text{dB}}$
 **Muunnokset:** $1\,\text{h} = 60\,\text{min}$
 **Sijoitus:** Ilman suojaimia $n = \dfrac{103\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = 6$ ja $t_\text{v} = \dfrac{8\,\text{h}}{2^6} = 0{,}125\,\text{h} = 7{,}5\,\text{min}$. Tulppien kanssa korvalle tulee $103\,\text{dB} - 12\,\text{dB} = 91\,\text{dB}$, joten $n = 2$ ja $t_\text{v} = \dfrac{8\,\text{h}}{2^2} = 2{,}0\,\text{h}$.
 **Vastaus:** Ilman kuulonsuojaimia vertailuannos kertyisi lavan edessä jo noin $7{,}5\,\text{min}$:ssa. Tulppien todellisella vaimennuksella vertailuaika on $2{,}0\,\text{h}$, joten tulpat eivät riitä neljän tunnin vuoroon: annos olisi kaksinkertainen vertailuannokseen verrattuna.
-**Järkevyys:** Valmistajan vaimennuksella $22\,\text{dB}$ korvalle tulisi $81\,\text{dB}$, alle vertailutason $85\,\text{dB}$, ja annos olisi jäänyt vertailuannoksen alle. Ero osoittaa, kuinka paljon suojaimen asettaminen vaikuttaa.
+**Järkevyys:** Valmistajan vaimennuksella $22\,\text{dB}$ korvalle tulisi $81\,\text{dB}$, alle vertailutason $85\,\text{dB}$, ja annos jäisi vertailuannoksen alle. Ero osoittaa, kuinka paljon suojaimen asettaminen vaikuttaa.
 
 ### c)
 **Annettu:** $L_1 = 103\,\text{dB}$, kun $r_1 = 10\,\text{m}$; $r_2 = 25\,\text{m}$; tulppien todellinen vaimennus $12\,\text{dB}$
 **Kysytty:** melutaso $L_2$ uudella paikalla ja jääkö annos tulppien kanssa vertailuannoksen alle
-**Periaate:** Kaiutintorni on pistemäinen lähde, joten intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Tulppien kanssa korvalle tuleva taso verrataan neljän tunnin vertailutasoon.
+**Periaate:** Kaiutintorni on pistemäinen lähde, joten intensiteetti on kääntäen verrannollinen etäisyyden neliöön. Tulppien kanssa korvalle tulevaa tasoa verrataan neljän tunnin vertailutasoon.
 **Kaava:** $L_2 = L_1 + 10\,\text{dB} \cdot \lg\left(\dfrac{r_1}{r_2}\right)^2$ ja $t_\text{v} = \dfrac{8\,\text{h}}{2^{\,n}}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $L_2 = 103\,\text{dB} + 10\,\text{dB} \cdot \lg\left(\dfrac{10\,\text{m}}{25\,\text{m}}\right)^2 \approx 103\,\text{dB} - 8\,\text{dB} = 95\,\text{dB}$. Tulppien kanssa korvalle tulee $95\,\text{dB} - 12\,\text{dB} = 83\,\text{dB}$, joten $n = \dfrac{83\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} \approx -0{,}67$ ja $t_\text{v} = \dfrac{8\,\text{h}}{2^{-0{,}67}} \approx 12{,}7\,\text{h}$.
@@ -680,14 +680,14 @@ Kaiutintorni ei ole pistemäinen lähde, joten taso pienenee etäisyyden kasvaes
 Melutaso vaihtelee kappaleiden mukaan, eikä keskiarvo kerro voimakkaista huipuista.
 
 Lisäksi suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat, joten vertailuannoksen alittaminen ei takaa kuulon turvallisuutta ja altistus kannattaa pitää selvästi sen alapuolella.
-**Järkevyys:** Kupusuojaimet vaimentavat $13\,\text{dB}$ enemmän kuin tulpat todellisuudessa, eli vähän yli neljä $3\,\text{dB}$:n askelta: annos pienenee noin $2^{4{,}33} \approx 20$-osaan b-kohdan $200\,\%$:sta, noin $10\,\%$:iin.
+**Järkevyys:** Kupusuojaimet vaimentavat $13\,\text{dB}$ enemmän kuin tulpat todellisuudessa, eli vähän yli neljä $3\,\text{dB}$:n askelta: annos pienenee b-kohdan $200\,\%$:sta noin kahdeskymmenesosaan ($2^{4{,}33} \approx 20$) eli noin $10\,\%$:iin.
 
 ### Yleisiä virheitä
 - Kohdassa a intensiteetti lasketaan kaavasta $I = I_0 \cdot 10^{L}$ jakamatta tasoa kymmenellä.
 - Kohdassa b valmistajan vaimennus otetaan sellaisenaan, vaikka tehtävän mukaan todellinen vaimennus on pienempi.
 - Kohdassa c tason oletetaan pienenevän suoraan verrannollisesti etäisyyteen.
 - Kohdassa d tauot jätetään huomiotta, koska ne ovat lyhyitä, tai annokset lasketaan keskiarvona eikä summana.
-- Desibeleistä vähennetään vaimennus kahteen kertaan tai vertailuaikaa kaksinkertaistetaan väärään suuntaan.
+- Desibeleistä vähennetään vaimennus kahteen kertaan tai vertailuaika kaksinkertaistetaan, vaikka se pitäisi puolittaa.
 
 ### Hyväksytään myös
 - Vertailuaika laskettuna kaavalla $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. Täyttää rastit *Määritin vertailuajan puolittamalla sen kuusi…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).

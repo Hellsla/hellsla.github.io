@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8322d19395d7dc1b
+CONTENT-HASH: 9cb918fa0ccda28d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: 'Taitekertoimen' ja 'yli puolella' kieliopillisesti oikein.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: the 200 nm film reference in solutions now reads clearly.

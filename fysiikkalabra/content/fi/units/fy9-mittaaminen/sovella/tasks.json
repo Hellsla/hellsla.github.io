@@ -94,7 +94,7 @@
      "points": 4,
      "text": "Mira juoksi samassa lähdössä. Voidaanko näillä mittauksilla osoittaa, että Liisa oli nopeampi? Perustele.",
      "hints": [
-      "Jos kummankin juoksijan aika ilmoitetaan keskiarvona ja epävarmuutena, mitä tapahtuu, kun vertaat heidän aikojensa välejä?",
+      "Jos kummankin juoksijan aika ilmoitetaan keskiarvona ja epävarmuutena, mitä huomaat, kun vertaat aikojen epävarmuusvälejä?",
       "Kunkin ajan väli on keskiarvo ± epävarmuus, ja epävarmuutena voi käyttää lukemien vaihteluvälin puolikasta: $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$. Eron voi osoittaa vain, jos välit eivät mene päällekkäin.",
       "Laske kummallekin juoksijalle väli $\\bar t \\pm \\Delta t$ ja piirrä välit samalle lukusuoralle. Mieti sen jälkeen, mitä tulos kertoo ja mitä se ei kerro."
      ],
@@ -336,7 +336,7 @@
      "text": "Esitä mittaustulokset kuvaajana, josta voi määrittää myös suoran vakiotermin.",
      "hints": [
       "Kumpi suure on riippumaton ja kumpi riippuva muuttuja? Kumpi kuuluu vaaka- ja kumpi pystyakselille?",
-      "Mieti, mitä haluat lukea kuvaajasta suoran jatkeelta. Mitä se vaatii vaaka-akselilta, ja mitä pystyakselin alku tekee pisteiden näkyvyydelle?",
+      "Mieti, mitä haluat lukea kuvaajasta suoran jatkeelta. Mitä se vaatii vaaka-akselilta, ja miten pystyakselin alkuarvo vaikuttaa siihen, kuinka hyvin pisteet erottuvat?",
       "Merkitse kaikki yhdeksän pistettä erillisinä. Mieti, miten teet näkyväksi, että yksi niistä on kirjattu eri tavalla kuin muut."
      ],
      "criteria": [
@@ -451,7 +451,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Ruokaöljyn tiheys on välillä, veden ja etanolin ei; tulos sopii ruokaöljyyn, mutta muillakin nesteillä voi olla sama tiheys."
+       "detail": "Ruokaöljyn tiheys on tällä välillä, veden ja etanolin tiheydet eivät ole; tulos sopii ruokaöljyyn, mutta muillakin nesteillä voi olla sama tiheys."
       }
      ]
     },
@@ -503,7 +503,7 @@
    "title": "Keittiövaa'an tarkistus",
    "source": "example",
    "source_note": "Keksitty esimerkkiaineisto: luvut on laskettu mallista, ja niihin on lisätty pientä satunnaista vaihtelua mittauksen tapaan.",
-   "text": "Opiskelija epäilee kotinsa keittiövaakaa ja tarkistaa sen koulun kalibroiduilla punnuksilla, joiden massat tunnetaan tarkasti. Tyhjänä vaaka näyttää $0\\,\\text{g}$, ja sen näyttö näyttää kokonaiset grammat. Jokainen punnus punnitaan kolme kertaa.\n\n| Punnus $(\\text{g})$ | Lukemat $(\\text{g})$ |\n|---|---|\n| $100{,}0$ | $102$, $101$, $102$ |\n| $200{,}0$ | $204$, $204$, $205$ |\n| $500{,}0$ | $510$, $511$, $510$ |\n| $1000{,}0$ | $1020$, $1021$, $1020$ |",
+   "text": "Opiskelija epäilee kotinsa keittiövaakaa ja tarkistaa sen koulun kalibroiduilla punnuksilla, joiden massat tunnetaan tarkasti. Tyhjänä vaaka näyttää $0\\,\\text{g}$, ja lukema näkyy täysinä grammoina. Jokainen punnus punnitaan kolme kertaa.\n\n| Punnus $(\\text{g})$ | Lukemat $(\\text{g})$ |\n|---|---|\n| $100{,}0$ | $102$, $101$, $102$ |\n| $200{,}0$ | $204$, $204$, $205$ |\n| $500{,}0$ | $510$, $511$, $510$ |\n| $1000{,}0$ | $1020$, $1021$, $1020$ |",
    "parts": [
     {
      "id": "a",
@@ -550,7 +550,7 @@
      "text": "Ystävä sanoo: ”Vaaka näyttää grammat, joten kun se näyttää jauhoille $765\\,\\text{g}$, jauhoja on $(765 \\pm 0{,}5)\\,\\text{g}$.” Arvioi väite ja anna parempi arvio jauhojen massasta.",
      "hints": [
       "Mitä näytön resoluutio kertoo ja mitä se jättää kertomatta? Mitä vaa'an tarkistus kertoi vaa'an lukemista?",
-      "Jos vaaka näyttää aina saman suhteen liikaa, todellinen massa on lukema jaettuna suhteella $k$: $m = \\dfrac{m_\\text{lukema}}{k}$, missä punnuksilla $k = \\dfrac{m_\\text{lukema}}{m_\\text{punnus}}$.",
+      "Jos vaaka näyttää aina suhteessa yhtä paljon liikaa, todellinen massa on lukema jaettuna suhteella $k$: $m = \\dfrac{m_\\text{lukema}}{k}$, missä punnuksilla $k = \\dfrac{m_\\text{lukema}}{m_\\text{punnus}}$.",
       "Määritä $k$ a-kohdan aineistosta ja korjaa lukema $765\\,\\text{g}$. Epävarmuuden suuruuteen vaikuttavat toistojen vaihtelu ja se, kuinka tarkasti $k$ tunnetaan."
      ],
      "criteria": [
@@ -910,7 +910,7 @@
       {
        "key": "error_sources",
        "points": 1,
-       "detail": "Ilman $V_0$:aa tulo $pV$ näyttää kasvavan tilavuuden mukana, ja ainemäärä ja paineen ja tilavuuden riippuvuus tulkittaisiin väärin."
+       "detail": "Ilman $V_0$:aa tulo $pV$ näyttäisi kasvavan tilavuuden mukana. Silloin sekä ainemäärä että paineen ja tilavuuden välinen riippuvuus tulkittaisiin väärin."
       },
       {
        "key": "conclusion",
@@ -946,7 +946,7 @@
     "fy5-8"
    ],
    "figure": "fy5-8/mittaus",
-   "text": "Opiskelija kalibroi jousen ripustamalla siihen vuorotellen eri massoja. Hän mittaa jousen venymän $x$ viivaimella ja merkitsee kuvaajaan jousta venyttävän voiman $F_\\text{v}$ venymän funktiona. Venymän lukemisen epävarmuudeksi arvioidaan $0{,}2\\,\\text{cm}$; voimat tunnetaan tarkasti.",
+   "text": "Opiskelija kalibroi jousen ripustamalla siihen vuorotellen erimassaisia punnuksia. Hän mittaa jousen venymän $x$ viivaimella ja merkitsee kuvaajaan jousta venyttävän voiman $F_\\text{v}$ venymän funktiona. Venymän lukemisen epävarmuudeksi arvioidaan $0{,}2\\,\\text{cm}$; voimat tunnetaan tarkasti.",
    "parts": [
     {
      "id": "a",
@@ -1238,9 +1238,9 @@
      "id": "a",
      "kind": "word",
      "points": 6,
-     "text": "Päätä, mitä suureita laskemalla ja mille akseleille kuvaaja piirretään, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
+     "text": "Päätä, mitkä suureet lasket taulukosta ja mitkä suureet sijoitat kuvaajan akseleille, jotta putoamiskiihtyvyys $g$ saadaan suoran kulmakertoimesta. Laske tarvittavat sarakkeet ja perustele valinta.",
      "hints": [
-      "Taulukossa on kymmenen heilahduksen aika senttimetrien pituuksilla. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituus kuuluu olla?",
+      "Taulukossa on kymmenen heilahduksen aika, ja langan pituudet on annettu senttimetreinä. Mikä suure mallissa on jaksonaika, ja missä yksikössä pituuden kuuluu olla?",
       "Neliöi malli: $T^2 = \\dfrac{4\\pi^2}{g}\\,L$. Minkä kahden suureen välillä riippuvuus on suora, ja mikä on kulmakerroin?",
       "Laske $T = t_{10} / 10$, $L$ metreinä ja $T^2$ jokaiselle riville. Merkitse pisteet $(L,\\ T^2)$ kuvaajaan erillisinä ja sovita suora."
      ],
@@ -1423,7 +1423,7 @@
      "points": 6,
      "text": "Kuinka pitkän matkan auto kulkee hetkestä $t = 0$ pysähtymiseen? Laske matka $(t, v)$-kuvaajan pinta-alana.",
      "hints": [
-      "Matka on nopeuden ja ajan tulon summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
+      "Matka on nopeuden ja lyhyiden aikavälien tulojen summa, eli $(t, v)$-kuvaajan ja vaaka-akselin välinen pinta-ala. Mihin hetkeen laskenta päättyy?",
       "Jaa alue osiin: tasainen nopeus hetkillä $0\\ldots 2\\,\\text{s}$ on suorakulmio ja jarrutus on kolmio. Mikä hetki on kolmion loppu?",
       "Suorakulmio: $15{,}0\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s}$. Kolmio: $\\tfrac{1}{2} \\cdot 5{,}0\\,\\text{s} \\cdot 15{,}0\\,\\text{m/s}$, kun auto pysähtyy hetkellä $7\\,\\text{s}$."
      ],
@@ -1461,7 +1461,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Laskenta olettaa nopeuden muuttuvan tasaisesti rivien välillä: hidastuvuus on vakio ja kuvaaja on suora, joten pinta-ala on suorakulmio ja kolmio."
+       "detail": "Laskenta olettaa nopeuden muuttuvan tasaisesti rivien välillä: hidastuvuus on vakio ja kuvaaja on suora, joten alue koostuu suorakulmiosta ja kolmiosta."
       }
      ]
     },

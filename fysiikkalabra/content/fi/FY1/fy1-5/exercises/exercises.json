@@ -82,7 +82,7 @@
     {
       "id": "fy1-5-L1-07",
       "level": 1,
-      "text": "Tasaisesti liikkuvan kärryn $(t, v)$-kuvaaja on vaakasuora viiva kohdassa $v = 0{,}80\\,\\text{m/s}$ aikavälillä $0\\text{–}12\\,\\text{s}$. Viivan ja $t$-akselin väliin jäävän suorakulmion pinta-ala on vastaava kuljettu matka. Kuinka pitkän matkan kärry kulkee tänä aikana?",
+      "text": "Tasaisesti liikkuvan kärryn $(t, v)$-kuvaaja on vaakasuora viiva kohdassa $v = 0{,}80\\,\\text{m/s}$ aikavälillä $0\\text{–}12\\,\\text{s}$. Viivan ja $t$-akselin väliin jäävän suorakulmion pinta-ala vastaa kuljettua matkaa. Kuinka pitkän matkan kärry kulkee tänä aikana?",
       "kind": [
         "model"
       ],
@@ -110,7 +110,7 @@
     {
       "id": "fy1-5-L1-09",
       "level": 1,
-      "text": "Kaiuttimen ääni kulkee vedessä tasaisella nopeudella ajan $2{,}0\\,\\text{s}$. Hae äänen nopeus vedessä ($20\\,{}^\\circ\\text{C}$) MAFY-taulukosta (mafytaulukot.fi). Kuinka pitkän matkan ääni kulkee? Anna vastaus yksikössä $\\text{km}$.",
+      "text": "Kaiuttimen ääni kulkee vedessä tasaisella nopeudella $2{,}0\\,\\text{s}$:n ajan. Hae äänen nopeus vedessä ($20\\,{}^\\circ\\text{C}$) MAFY-taulukosta (mafytaulukot.fi). Kuinka pitkän matkan ääni kulkee? Anna vastaus yksikössä $\\text{km}$.",
       "lookup": "MAFY",
       "answer": 2.9646,
       "unit": "km",
@@ -129,7 +129,7 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 756, "feedback": "Kerroit keskenään $\\text{km/h}$ ja sekunnit. Muunna nopeus ensin yksikköön $\\text{m/s}$."}
+        {"value": 756, "feedback": "Kerroit nopeuden ($\\text{km/h}$) sekunneilla. Muunna nopeus ensin yksikköön $\\text{m/s}$."}
       ]
     },
     {
@@ -155,7 +155,7 @@
     {
       "id": "fy1-5-L2-04",
       "level": 2,
-      "text": "Salaman jälkeen ukkosen jyrähdys kuuluu $5{,}0\\,\\text{s}$ kuluttua. Ääni etenee ilmassa tasaisesti nopeudella $343\\,\\text{m/s}$, ja valon kulkuaika on niin pieni, että se jätetään huomiotta. Kuinka kaukana salama iski? Vastaa kilometreinä.",
+      "text": "Ukkosen jyrähdys kuuluu $5{,}0\\,\\text{s}$ salaman välähdyksen jälkeen. Ääni etenee ilmassa tasaisesti nopeudella $343\\,\\text{m/s}$, ja valon kulkuaika on niin pieni, että se jätetään huomiotta. Kuinka kaukana salama iski? Vastaa kilometreinä.",
       "figure": "fy1-5/lightning",
       "answer": 1.7,
       "unit": "km",
@@ -168,7 +168,7 @@
       "id": "fy1-5-L2-05",
       "level": 2,
       "core": true,
-      "text": "Kävelijän liikettä kuvattiin videolle, ja hänen paikkansa $s$ lähtömerkistä mitattiin videoanalyysillä ajan $t$ funktiona. Kävelijä liikkuu tasaisesti, ja pisteet poikkeavat suorasta mittausepävarmuuden vuoksi.\n\nPiirrä pisteistä kuvaaja ja sovita pisteisiin suora. Määritä suoran kulmakertoimesta kävelijän nopeus ja ennusta sen avulla kävelijän paikka hetkellä $12\\,\\text{s}$. Kuinka monta metriä lähtömerkistä hän silloin on? Perustele, miksi ennuste on mallin arvo eikä mittaus.",
+      "text": "Kävelijän liikettä kuvattiin videolle, ja hänen paikkansa $s$ lähtömerkistä mitattiin videoanalyysillä ajan $t$ funktiona. Kävelijä liikkuu tasaisesti, ja pisteet poikkeavat suorasta mittausepävarmuuden vuoksi.\n\nPiirrä pisteistä kuvaaja ja sovita pisteisiin suora. Määritä suoran kulmakertoimesta kävelijän nopeus ja ennusta sen avulla kävelijän paikka hetkellä $12\\,\\text{s}$. Kuinka monen metrin päässä lähtömerkistä hän silloin on? Perustele, miksi ennuste on mallin arvo eikä mittaus.",
       "kind": [
         "data",
         "graph",
@@ -246,7 +246,7 @@
     {
       "id": "fy1-5-L2-08",
       "level": 2,
-      "text": "Kävelijä seisoo ensin paikallaan $4{,}0\\,\\text{s}$ kohdassa, joka on $6{,}0\\,\\text{m}$:n päässä lähtöpisteestä. Sitten hän kävelee tasaisesti vauhdilla $1{,}0\\,\\text{m/s}$ suoraan takaisin kohti lähtöpistettä, kunnes on siinä. Paikka $s$ mitataan lähtöpisteestä.\n\nMikä kuvaajista esittää kävelijän paikkaa $s$ ajan $t$ funktiona?",
+      "text": "Kävelijä seisoo ensin paikallaan $4{,}0\\,\\text{s}$ kohdassa, joka on $6{,}0\\,\\text{m}$:n päässä lähtöpisteestä. Sitten hän kävelee tasaisesti vauhdilla $1{,}0\\,\\text{m/s}$ suoraan takaisin kohti lähtöpistettä, kunnes on perillä. Paikka $s$ mitataan lähtöpisteestä.\n\nMikä kuvaajista esittää kävelijän paikkaa $s$ ajan $t$ funktiona?",
       "kind": [
         "graph",
         "concept"
@@ -308,7 +308,7 @@
           "feedback": "Virhe: tunnit on muunnettu sekunneiksi kertoimella $3600$ ja sitten vielä kertoimella $60$, ikään kuin minuutit ja sekunnit olisi sekoitettu: $36 \\cdot 3600 \\cdot 60 \\approx 7{,}8 \\cdot 10^{6}\\,\\text{s}$. Tämä vaatisi vauhdin vain noin $0{,}08\\,\\text{km/h}$, paljon hitaampaa kuin kävely."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Aika on matka jaettuna vauhdilla, $t = s/v$, ja tulos muunnetaan tunneista sekunneiksi.",
@@ -345,7 +345,7 @@
     {
       "id": "fy1-5-L3-02",
       "level": 3,
-      "text": "Oletetaan, että Voyager 2 on $150\\,\\text{AU}$:n etäisyydellä Maasta. Radiosignaali etenee tyhjiössä tasaisesti nopeudella $299\\,792\\,458\\,\\text{m/s}$.\n\nKuinka monta tuntia kuluu siitä, kun komento lähtee Maasta, siihen, kun luotaimen vastaus saapuu Maahan? Luotaimen liike ja sen käsittelyaika vastausta varten jätetään huomiotta. Käytä arvoa $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$. Perustele, miksi liikkeen voi jättää huomiotta.",
+      "text": "Oletetaan, että Voyager 2 on $150\\,\\text{AU}$:n etäisyydellä Maasta. Radiosignaali etenee tyhjiössä tasaisesti nopeudella $299\\,792\\,458\\,\\text{m/s}$.\n\nKuinka monta tuntia kuluu siitä, kun komento lähtee Maasta, siihen, kun luotaimen vastaus saapuu Maahan? Luotaimen liike ja aika, joka luotaimelta kuluu komennon käsittelyyn, jätetään huomiotta. Käytä arvoa $1\\,\\text{AU} = 149\\,597\\,870{,}7\\,\\text{km}$. Perustele, miksi liikkeen voi jättää huomiotta.",
       "answer": 41.6,
       "unit": "h",
       "tolerance": 0.02,

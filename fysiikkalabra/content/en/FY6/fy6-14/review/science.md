@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bb19f5eb1d20ae47
+CONTENT-HASH: e7c328d1c450f97e
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: the English prompt's new last sentence agrees with the last criterion and the model answer's end. The greatest power is consistent: 5.0 V · 184 mA = 0.92 W, 5.0 V : 184 mA = 27 Ω. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: the changed feedback on the solar cell: UI is the rate at which radiant energy becomes electrical energy, same meaning as the Finnish source.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

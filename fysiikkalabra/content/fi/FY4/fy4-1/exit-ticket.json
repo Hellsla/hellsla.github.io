@@ -5,7 +5,7 @@
   },
   {
     "q": "Kolmen kärryn $(t, x)$-kuvaajat ovat suoria. Yksi nousee jyrkemmin kuin toinen, ja kolmas laskee. Mitä kuvaajista voi päätellä nopeuksista?",
-    "a": "Kulmakerroin on nopeus. Jyrkemmin nouseva suora kuuluu suuremmalle nopeudelle positiiviseen suuntaan. Laskevan suoran kulmakerroin on negatiivinen, joten kolmas kärry liikkuu negatiiviseen suuntaan."
+    "a": "Kulmakerroin on nopeus. Jyrkemmin nouseva suora tarkoittaa suurempaa nopeutta positiiviseen suuntaan. Laskevan suoran kulmakerroin on negatiivinen, joten kolmas kärry liikkuu negatiiviseen suuntaan."
   },
   {
     "q": "Kävelet suoraa katua $100\\,\\text{m}$ itään ja palaat saman matkan takaisin lähtöpaikkaan. Mikä on kuljettu matka, siirtymä ja keskinopeus?",

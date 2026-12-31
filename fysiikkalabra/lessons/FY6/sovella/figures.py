@@ -63,7 +63,7 @@ def new(fid, h, label):
 # --- fy6-s1 task figure: the measuring circuit -------------------------------------------------------------------
 def circuit1():
     f = new("fy6-s1-circuit", 310, "Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plusnapa ylhäällä. "
-            "Plusnavalta johdin kulkee ylhäällä ampeerimittarin A kautta oikealle ja alas säädettävän vastuksen R kautta takaisin "
+            "Plusnavalta johdin kulkee ylhäällä virtamittarin A kautta oikealle ja alas säädettävän vastuksen R kautta takaisin "
             "miinusnavalle. Jännitemittari V on kytketty suoraan pariston napojen väliin. Violetit nuolet näyttävät virran I "
             "suunnan plusnavalta kuorman kautta miinusnavalle.")
     xb, xv, xr, top, bot = 90, 200, 500, 70, 270

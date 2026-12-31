@@ -28,7 +28,7 @@
       "prompt": "Tuulivoimalan roottori kääntyy kerran $5{,}0\\,\\text{s}$:ssa. Mikä on roottorin pyörimistaajuus?",
       "choices": [
         {
-          "text": "$0{,}20\\,\\text{Hz}$, koska taajuus on jaksonaikaa vastaava käänteisluku: $f = 1 : T$.",
+          "text": "$0{,}20\\,\\text{Hz}$, koska taajuus on jaksonajan käänteisluku: $f = 1 : T$.",
           "correct": true,
           "feedback": "Oikein. Pyörimistaajuus kertoo kierrosten määrän sekunnissa: $$\n\\begin{aligned}\n&f \\\\\n&= 1 : T \\\\\n&= 1 : 5{,}0\\,\\text{s} \\\\\n&= 0{,}20\\,\\text{Hz}\n\\end{aligned}\n$$. Tänään tutkitaan, miten pyöriminen saa aikaan vaihtojännitteen."
         },
@@ -48,7 +48,7 @@
       "type": "choice",
       "justify": true,
       "title": "Ennuste 1: missä asennossa jännite on suurin?",
-      "prompt": "Käämi pyörii tasaisesti homogeenisessa magneettikentässä. Missä käämin asennossa siihen syntyvä jännite on suurin?",
+      "prompt": "Käämi pyörii tasaisesti homogeenisessa magneettikentässä. Missä asennossa käämiin syntyvä jännite on suurin?",
       "reveal": {
         "after": "koe-1",
         "min": 2
@@ -74,7 +74,7 @@
       "stage": "ennusta",
       "type": "choice",
       "justify": true,
-      "title": "Ennuste 2: kaksi kertaa nopeampi pyöriminen",
+      "title": "Ennuste 2: kaksinkertainen pyörimistaajuus",
       "prompt": "Käämiä pyöritetään ensin pyörimistaajuudella $1{,}0\\,\\text{Hz}$ ja sitten $2{,}0\\,\\text{Hz}$:llä. Käämi ja magneetti ovat samat. Mitä jännitteen huippuarvolle $e_0$ tapahtuu?",
       "reveal": {
         "after": "koe-1",
@@ -156,7 +156,7 @@
       "type": "experiment",
       "optional": true,
       "title": "Koe 2: vain magneettikenttä muuttuu",
-      "intro": "Käämissä on $500$ kierrosta ja pyörimistaajuus on $2{,}0\\,\\text{Hz}$; muuta vain magneettivuon tiheyttä. Kirjaa huippujännite ainakin kentillä $0{,}10\\,\\text{T}$, $0{,}20\\,\\text{T}$ ja $0{,}30\\,\\text{T}$. Päättele lopuksi kaavasta, mitä huippujännitteelle tapahtuisi, jos kierrosten lukumäärä kaksinkertaistettaisiin.",
+      "intro": "Käämissä on $500$ kierrosta ja pyörimistaajuus on $2{,}0\\,\\text{Hz}$; muuta vain magneettivuon tiheyttä. Kirjaa huippujännite ainakin magneettivuon tiheyksillä $0{,}10\\,\\text{T}$, $0{,}20\\,\\text{T}$ ja $0{,}30\\,\\text{T}$. Päättele lopuksi induktiolaista $e = -N\\,\\tfrac{\\Delta\\Phi}{\\Delta t}$, mitä huippujännitteelle tapahtuisi, jos kierrosten lukumäärä kaksinkertaistettaisiin.",
       "initial": {
         "N": "500",
         "B": 0.1,
@@ -293,7 +293,7 @@
           "feedback": "Kaavasta puuttuu $2\\pi$. Pyörimistaajuus $f$ on kierroksia sekunnissa, ja käämi kääntyy kulman $2\\pi$ jokaisella kierroksella, joten $e_0 = NBA \\cdot 2\\pi f$."
         }
       ],
-      "solution": "**Annettu:** kierroksia $N = 120$, käämin pinta-ala $A = 0{,}015\\,\\text{m}^2$, magneettivuon tiheys $B = 0{,}40\\,\\text{T}$, pyörimisnopeus $300$ kierrosta minuutissa\n\n**Kysytty:** jännitteen tehollinen arvo $U$ voltteina\n\n**Periaate:** Käämit pysyvät paikallaan ja magneetti pyörii, mutta käämin läpi kulkeva vuo muuttuu samalla tavalla kuin pyörivässä käämissä tasaisessa kentässä. Siksi syntyy sinimuotoinen vaihtojännite, jonka huippuarvo on $e_0 = NBA \\cdot 2\\pi f$, ja sen tehollinen arvo on $U = e_0 : \\sqrt{2}$.\n\n**Kaava:** $e_0 = NBA \\cdot 2\\pi f$ ja $U = \\dfrac{e_0}{\\sqrt{2}} = \\dfrac{NBA \\cdot 2\\pi f}{\\sqrt{2}}$\n\n**Muunnokset:** pyörimistaajuus $f = \\dfrac{300}{1\\,\\text{min}} = \\dfrac{300}{60\\,\\text{s}} = 5{,}0\\,\\text{Hz}$\n\n**Sijoitus:** $$\\begin{aligned} e_0 &= 120 \\cdot 0{,}40\\,\\text{T} \\cdot 0{,}015\\,\\text{m}^2 \\\\ &\\cdot 2\\pi \\cdot 5{,}0\\,\\tfrac{1}{\\text{s}} \\\\ &= 22{,}62\\,\\text{V} \\end{aligned}$$ ja $U = 22{,}62\\,\\text{V} : \\sqrt{2} = 15{,}99\\,\\text{V}$\n\n**Vastaus:** $16\\,\\text{V}$, kaksi merkitsevää numeroa kuten magneettivuon tiheydessä $0{,}40\\,\\text{T}$ ja pinta-alassa $0{,}015\\,\\text{m}^2$.\n\n**Järkevyys:** Pyöreillä luvuilla $$\\begin{aligned} &e_0 \\\\ &\\approx 120 \\cdot 0{,}4\\,\\text{T} \\cdot 0{,}015\\,\\text{m}^2 \\cdot 6 \\cdot 5\\,\\tfrac{1}{\\text{s}} \\\\ &\\approx 22\\,\\text{V} \\end{aligned}$$, ja tehollinen arvo on noin $0{,}7$ kertaa tämä. Muutaman kymmenen voltin jännite sopii pienelle tuulivoimalalle, joka lataa akkuja."
+      "solution": "**Annettu:** kierroksia $N = 120$, käämin pinta-ala $A = 0{,}015\\,\\text{m}^2$, magneettivuon tiheys $B = 0{,}40\\,\\text{T}$, pyörimisnopeus $300$ kierrosta minuutissa\n\n**Kysytty:** jännitteen tehollinen arvo $U$ voltteina\n\n**Periaate:** Käämi pysyy paikallaan ja magneetti pyörii, mutta käämin läpi kulkeva vuo muuttuu samalla tavalla kuin pyörivässä käämissä tasaisessa kentässä. Siksi syntyy sinimuotoinen vaihtojännite, jonka huippuarvo on $e_0 = NBA \\cdot 2\\pi f$, ja sen tehollinen arvo on $U = e_0 : \\sqrt{2}$.\n\n**Kaava:** $e_0 = NBA \\cdot 2\\pi f$ ja $U = \\dfrac{e_0}{\\sqrt{2}} = \\dfrac{NBA \\cdot 2\\pi f}{\\sqrt{2}}$\n\n**Muunnokset:** pyörimistaajuus $f = \\dfrac{300}{1\\,\\text{min}} = \\dfrac{300}{60\\,\\text{s}} = 5{,}0\\,\\text{Hz}$\n\n**Sijoitus:** $$\\begin{aligned} e_0 &= 120 \\cdot 0{,}40\\,\\text{T} \\cdot 0{,}015\\,\\text{m}^2 \\\\ &\\cdot 2\\pi \\cdot 5{,}0\\,\\tfrac{1}{\\text{s}} \\\\ &= 22{,}62\\,\\text{V} \\end{aligned}$$ ja $U = 22{,}62\\,\\text{V} : \\sqrt{2} = 15{,}99\\,\\text{V}$\n\n**Vastaus:** $16\\,\\text{V}$, kaksi merkitsevää numeroa kuten magneettivuon tiheydessä $0{,}40\\,\\text{T}$ ja pinta-alassa $0{,}015\\,\\text{m}^2$.\n\n**Järkevyys:** Pyöreillä luvuilla $$\\begin{aligned} &e_0 \\\\ &\\approx 120 \\cdot 0{,}4\\,\\text{T} \\cdot 0{,}015\\,\\text{m}^2 \\cdot 6 \\cdot 5\\,\\tfrac{1}{\\text{s}} \\\\ &\\approx 22\\,\\text{V} \\end{aligned}$$, ja tehollinen arvo on noin $0{,}7$ kertaa tämä. Muutaman kymmenen voltin jännite sopii pienelle tuulivoimalalle, joka lataa akkuja."
     },
     {
       "id": "harjoitukset",
@@ -358,10 +358,10 @@
       "prompt": "Selitä, miksi tasaisesti pyörivään käämiin syntyy sinimuotoinen vaihtojännite. Kerro, missä käämin asennossa jännite on nolla ja missä suurin, ja miksi jännitteen merkki vaihtuu.",
       "model": "Kun käämi pyörii, sen läpi kulkeva vuo vaihtelee kosinin tavoin: $\\Phi = BA\\cos(2\\pi f t)$. Induktiolain mukaan jännite on verrannollinen vuon muutosnopeuteen eli $\\Phi(t)$-kuvaajan jyrkkyyteen. Kun käämin taso on kohtisuorassa kenttää vastaan, vuo on suurimmillaan mutta ei hetkeen muutu, koska sivut liikkuvat kenttäviivojen suuntaisesti: jännite on nolla. Kun käämin taso on kentän suuntainen, vuo on nolla, mutta sivut liikkuvat kohtisuoraan kenttäviivojen poikki ja vuo muuttuu nopeimmin: jännite on suurin. Kosinikäyrän jyrkkyys vaihtelee sinin tavoin, joten jännite on $e = e_0 \\sin(2\\pi f t)$. Puolen kierroksen välein vuon muutoksen suunta kääntyy (vuo alkaa kasvaa pienenemisen sijaan), joten jännitteen merkki ja virran suunta vaihtuvat.",
       "criteria": [
-        "Kerron, että käämin läpi kulkeva vuo vaihtelee pyöriessä jaksollisesti arvojen $BA$ ja $-BA$ välillä.",
-        "Kytken jännitteen vuon muutosnopeuteen enkä vuon suuruuteen.",
-        "Nimeän oikein asennot: jännite on nolla, kun käämin taso on kohtisuorassa kenttää vastaan, ja suurin, kun taso on kentän suuntainen.",
-        "Selitän merkin vaihtumisen sillä, että vuon muutoksen suunta kääntyy puolen kierroksen välein."
+        "Kerroin, että käämin pyöriessä sen läpi kulkeva vuo vaihtelee jaksollisesti arvojen $BA$ ja $-BA$ välillä.",
+        "Yhdistin jännitteen vuon muutosnopeuteen enkä vuon suuruuteen.",
+        "Nimesin oikein asennot: jännite on nolla, kun käämin taso on kohtisuorassa kenttää vastaan, ja suurin, kun taso on kentän suuntainen.",
+        "Selitin merkin vaihtumisen sillä, että vuon muutoksen suunta kääntyy puolen kierroksen välein."
       ]
     },
     {

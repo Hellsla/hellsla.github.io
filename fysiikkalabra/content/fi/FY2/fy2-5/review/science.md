@@ -1,12 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ec13be23da301546
+CONTENT-HASH: 68b3b178dd088ac9
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
-- Hash the same at the start and the end.
+compact delta review: item 11: equal masses, 170 MJ and 430 MJ; the question matches the model answer; item 11k: 430 : 170 = 2.53, about 2.5 times, because of the greater heat of combustion.

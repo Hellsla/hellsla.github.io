@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c74c4eba4ccdf53b
+CONTENT-HASH: 61e38bb7a26748b6
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi/FY2/fy2-7/exercises/exercises.json:341 ja :350 ("klo 10:48") and solutions.md:351 — suomessa kellonaika merkitään pisteellä — "klo 10.48".
 
 ## Checked
-- L2-06: the reworded factor k, current-squared reasoning and "256. osaan" are clear and correct.
-- L2-10: "luottaminen" correction is right.
-- Heating-energy check: 4380 kWh is about 16 GJ, consistent with the order 10^10 J.
+- Reworded feedback, hints and L2-06/L2-10/L3-04/L3-05 texts are clear and keep their physics.
+- reason_prompt "Miten päättelit vastauksesi?" is natural.
+- Solutions match the reworded tasks; no answer disclosed.

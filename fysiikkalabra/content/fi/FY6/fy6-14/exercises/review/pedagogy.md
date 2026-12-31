@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 21aeeb7cf0237109
+CONTENT-HASH: 4a7d51c844348cdc
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: toimintapiste matches the lesson's term, kuormasuora is now explained before use, and the reverse-bias check states the physics clearly.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: changed lines read in context (kahden LEDin vihje (+35), tehtävään L2-02 verrattuna); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.
