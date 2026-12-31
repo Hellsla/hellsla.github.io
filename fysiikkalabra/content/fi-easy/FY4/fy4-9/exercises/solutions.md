@@ -297,7 +297,7 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa. Molemmat 
 ## fy4-9-L1-10
 **Kysytty:** miksi venyvä köysi vetää kiipeilijää keskimäärin pienemmällä voimalla kuin lähes venymätön köysi.
 **Periaate:** Impulssiperiaate: $\overline{F}_\text{kok}\,\Delta t = \Delta \overline{p}$. Siinä $\overline{F}_\text{kok}$ on kiipeilijään vaikuttava keskimääräinen kokonaisvoima (kaikki voimat yhteensä).
-**Mallivastaus:** Kummassakin tapauksessa kiipeilijän nopeus muuttuu samasta nopeudesta nollaan, joten liikemäärän muutos on sama. Venyvä köysi pidentää pysäyttämisaikaa, joten keskimääräinen kokonaisvoima ylöspäin on pienempi. Kokonaisvoima on köyden voiman ja painon erotus. Paino on molemmissa sama. Siksi myös venyvän köyden voima on pienempi.
+**Mallivastaus:** Kummassakin tapauksessa kiipeilijän nopeus pienenee samasta arvosta nollaan, joten liikemäärän muutos on sama. Venyvä köysi pidentää pysäyttämisaikaa, joten keskimääräinen kokonaisvoima ylöspäin on pienempi. Kokonaisvoima on köyden voiman ja painon erotus. Paino on molemmissa sama. Siksi myös venyvän köyden voima on pienempi.
 
 ## fy4-9-L2-11
 **Annettu:** $m = 60\,\text{g}$, $v = 4{,}0\,\text{m/s}$, $\Delta t_1 = 2{,}0\,\text{ms}$ (kova lattia) ja $\Delta t_2 = 80\,\text{ms}$ (vaahtomuovimatto)

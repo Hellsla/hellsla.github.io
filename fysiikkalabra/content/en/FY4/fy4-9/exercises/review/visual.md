@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7c99a77c0b0a8b2d
+CONTENT-HASH: 6df0b7921573b4f3
 
 ## Blocking
-
-None. The previous Major finding (football-kick solution, Finnish subscript "ka") is fixed: the Principle, Formula and Conversions steps all read $v_\text{avg}$, consistent with $\Delta t_\text{avg}$ and $F_\text{avg}$, and render cleanly.
+None.
 
 ## Polish
-- [Minor] exercises/solutions.md, floor-landing "Closer calculation" — "The limit is about 3 (…; see the FY1 chapter Physics as a science and the scales of the universe)": the limit is unnamed and the chapter title runs into the sentence — "The rounding limit is about $3$ …; see the chapter *Physics as a science and the scales of the universe*".
+- [Minor] L1-10 question: "Assume that with both the stretching rope and a rope that barely stretches, the climber has the same speed …" — "Assume that the climber has the same speed when the rope starts to tighten, whether the rope stretches a lot or barely at all, and ends at rest in both cases."
 
 ## Checked
-- Delta only, 1280 px, every solution open: open-exercises-L2-1280-5 (football kick) and -12 (floor landing) at full size.
-- Reduced montages of all level 1, 2 and 3 exercise captures, for layout and the seat-belt answer.
-- No 390 px captures of these opened solutions exist in the set, and the contact sheets were not opened.
+- Own element captures of preview/en/fy4-9.html at 360 and 1280 px, details and solutions open: L1-10, L2-11, L3-05 (changed numbers, table and solution). No .katex-error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+(Finnish score refers to the English editorial quality.)

@@ -352,5 +352,5 @@ Tämän hyppääjän rajanopeus $48\,\text{m/s}$ on pienempi, koska hän putoaa 
 
 ## fy4-14-L1-10
 **Kysytty:** nousevaan palloon vaikuttavat voimat.
-**Periaate:** Ilmanvastus vastustaa liikettä ilman suhteen. Voiman tekee aina jokin toinen kappale.
+**Periaate:** Ilmanvastus vastustaa kappaleen liikettä ilmaan nähden. Voiman tekee aina jokin toinen kappale.
 **Mallivastaus:** Palloon vaikuttavat paino ja ilmanvastus. Molemmat osoittavat alaspäin. Käsi ei enää koske palloon, joten ylöspäin ei vaikuta mitään voimaa.

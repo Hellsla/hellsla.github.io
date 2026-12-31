@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1f0ebf44234a60c4
+CONTENT-HASH: 37563f91cd78f325
+SCOPE: delta added-exercise from 1f0ebf44234a60c4 base 9521a3754458
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:247 — ”ks.” on selkokielessä vaikea, ja luvun nimi ei erotu — ”(Katso FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*.)”.
+- exercises.json:413 — ”merkitse etumerkki (plus tai miinus)” kahden verbin ohje on kömpelö — ”Laske pyöräilijän kiihtyvyys. Kirjoita vastaukseen myös etumerkki (plus tai miinus).”
+- exercises.json:203 — L1-12 on lähellä tehtävää L2-04 (g pudotuksesta); uutta on vain aikojen keskiarvo — ei pakollista muutosta.
 
 ## Checked
-- L2-05-järkevyys: suoran arvo 2,73 m/s on sama kuin kulmakertoimen laskussa käytetty piste.
-- Suuruusluokan rajan perustelu (√10 ≈ 3,2) auttaa opiskelijaa; vastaus ei muutu.
-- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.
+- L1-11: vaiheet, vaihtoehdot, palautteet ja ratkaisu; kuva antaa nopeudet paljastamatta kiihtyvyyttä.
+- L1-12: ratkaisu askel askeleelta (t = 0,494 s, g = 9,83 m/s²); kuvassa h = 1,20 m.
+- L2-09: etumerkit, virhepalautteet ja kuva (nuolet 3:1).
+- 1280 px -kaappaukset uusista tehtävistä: ei leikkautumista.

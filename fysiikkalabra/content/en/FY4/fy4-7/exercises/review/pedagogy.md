@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 179665f3bd5537e8
+CONTENT-HASH: d703861cc9c43264
+SCOPE: delta added-exercise from 179665f3bd5537e8 base 9521a3754458
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY4/fy4-7/exercises/solutions.md:167 — a student adding the shown $0.241 + 0.760$ gets $1.001$, not $1.002$ (also in the table row) — show the addends to four decimals or say that the sum uses unrounded values.
+- content/en/FY4/fy4-7/exercises/solutions.md (fy4-7-L2-12, Reasonableness) — "More energy is turned on the longer route" is incomplete English — "More energy turns into internal energy on the longer route".
 
 ## Checked
-- Delta: sum $7.062\,\text{J}$ and mean $1.009\,\text{J}$ agree with the table.
-- Reworded Fintraffic source sentence is clear.
-- Delta only; unchanged content rests on the previous PASS. No captures opened.
+- L1-10, L2-11, L2-12: levels fit; three angles on conservative force (choose, judge, calculate).
+- Solutions and feedback can be followed.
+- reitit capture: both route lengths legible, no result shown.

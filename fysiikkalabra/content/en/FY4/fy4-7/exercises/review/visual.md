@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 179665f3bd5537e8
+VERDICT: FAIL
+CONTENT-HASH: d703861cc9c43264
 
 ## Blocking
-None.
+- [Major] exercises L2-12 solution, Reasonableness — "More energy is turned on the longer route, as it should: the route is $2.0\,\text{m}$ longer, …" — "turned" has no complement, so the sentence is broken — write "More mechanical energy turns into internal energy on the longer route, as it should: …".
 
 ## Polish
-- [Minor] for science: 11-14 substitution (open-exercises-L2) — the rows show $0.241\,\text{J} + 0.760\,\text{J} = 1.002\,\text{J}$; from the shown values the sum is $1.001$ (presumably unrounded values) — say so or show one more decimal in the terms.
+- [Minor] L2-12 Principle: "Friction does work against the motion, of magnitude $F_\mu s$." — "Friction opposes the motion, and the magnitude of its work is $F_\mu s$."
+- [Minor] L2-12 figure: "5.0 m" sits away from the winding path; move it next to the curve.
 
 ## Checked
-- Delta. open-exercises 1280 px: 11-14 (substitution rows, value table with 1.002, sum 7.062 and mean) and the Fintraffic task's Given block with the reworded raw-data sentence and links, with the surrounding cards.
-- Rows aligned, table intact, nothing clipped. No 390 px capture of the changed solutions.
+- Own element captures of preview/en/fy4-7.html at 360 and 1280 px, details and solutions open: L1-10, L2-11, L2-12 and the L2-12 figure. No .katex-error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+(Finnish score refers to the English editorial quality.)

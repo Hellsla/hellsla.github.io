@@ -333,7 +333,7 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 ## fy4-15-L1-10
 **Find:** the order of the energy conversions in a hydroelectric power station.
 **Principle:** Energy is conserved and changes from one form to another.
-**Model answer:** The water in the upper reservoir has potential energy. As it flows down, it turns into kinetic energy, which turns the turbine. The turbine turns the generator, which produces electricity. Part of the energy turns into internal energy, which is transferred to the surroundings as heat.
+**Model answer:** The water in the upper reservoir has potential energy. As the water flows down, this potential energy turns into kinetic energy, which turns the turbine. The turbine turns the generator, which produces electricity. Part of the energy turns into internal energy, which is transferred to the surroundings as heat.
 
 ## fy4-15-L2-12
 **Find:** the truth value of four statements.

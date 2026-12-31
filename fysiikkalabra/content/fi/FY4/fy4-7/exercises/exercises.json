@@ -416,14 +416,14 @@
           "feedback": "Tosi: painon työ riippuu vain korkeuserosta."
         },
         {
-          "text": "Kun kirja työnnetään pöydällä lenkki ja palautetaan lähtökohtaan, kitkan kokonaistyö ei ole nolla.",
+          "text": "Jos kirjaa työnnetään pöytää pitkin lenkin ympäri takaisin lähtökohtaan, kitkan kokonaistyö ei ole nolla.",
           "true": true,
           "feedback": "Tosi: kitka vastustaa liikettä koko lenkin ajan, joten sen työ on koko ajan negatiivinen eikä kumoudu."
         },
         {
           "text": "Kun kirja nostetaan ja lasketaan takaisin lähtökohtaan, painon kokonaistyö on nolla.",
           "true": true,
-          "feedback": "Tosi: nostettaessa painon työ on negatiivinen ja laskettaessa positiivinen ja yhtä suuri."
+          "feedback": "Tosi: nostettaessa painon työ on negatiivinen ja laskettaessa positiivinen ja itseisarvoltaan yhtä suuri."
         },
         {
           "text": "Kitkaan liittyy potentiaalienergia, koska kitka tekee työtä.",

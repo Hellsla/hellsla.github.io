@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 8cf210c7eace69e6
+CONTENT-HASH: fcddcf39e1512255
+SCOPE: delta added-exercise from 8cf210c7eace69e6 base 9521a3754458
 
 ## Blocking
 None.
@@ -8,6 +9,6 @@ None.
 None.
 
 ## Checked
-- Delta: fit value $2.73\,\text{m/s}$ matches the line point used in the substitution.
-- The added order-of-magnitude limit sentence explains the factor-3 rule and agrees with $8.8 \to 10^{3}$.
-- Delta only; unchanged content rests on the previous PASS. No captures opened.
+- L1-11, L1-12, L2-09: levels fit, no repeat of the worked example, natural and clear English.
+- Solutions follow step by step; mistake values 4.92, -2.0 and -1.0 match their feedback.
+- Captures of the lift and photogate tasks and the cyclist figure: legible, no answer drawn.

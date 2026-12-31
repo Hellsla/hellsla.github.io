@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 279d04ed3cf55289
+CONTENT-HASH: fc892f97c8e7f1f4
+SCOPE: delta added-exercise from c0a498239697ea61 base 9521a3754458
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:310 — järkevyyden voimia 120 N ja 3,0 N ei ole laskettu — lisää ”(F = mv : Δt = 0,060 kg · 4,0 m/s : Δt)”.
 
 ## Checked
-- L3-05: table times, contact time 0.020 s, 270.8 N, comparison 153 N, rounded answers and 2.2 % agree with the answer box.
-- The 2 % tolerance accepts 270 N and rejects the answer that omits the weight (264.9 N).
-- The part c explanation (larger momentum change in the same time) still holds; no step is skipped.
-- Delta only; unchanged content rests on the previous PASS. Captures not opened (text and number changes; layout checks pass).
+- L1-10: impulssiperiaate, harhauttimet perustuvat virhekäsityksiin, painon rooli selitetty.
+- L2-11: suhde 40, virhepalaute käänteiselle suhteelle, ratkaisu seurattavissa.
+- Tasot sopivat; ei toista tehtäviä L2-10 tai L3-02 samanlaisena.
+- Uusissa tehtävissä ei ole kuvia; kaappauksia ei avattu.

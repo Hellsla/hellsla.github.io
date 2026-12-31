@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f896f174c6b5d425
+CONTENT-HASH: 084a51b4a896bf1b
+SCOPE: delta added-exercise from f896f174c6b5d425 base 9521a3754458
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava): language, meaning against the other languages, typography.
-- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390a.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+- Own captures of the added cards fy4-10-L1-09 at 360 and 1280 px, hints and solutions open (360 read in full, 1280 upper part: task, figure, options); no horizontal overflow.
+- Feedback of the unselected options read from exercises.json.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

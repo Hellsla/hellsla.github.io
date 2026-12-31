@@ -419,4 +419,4 @@ The data says nothing about, for example, these factors: the weather and the roa
 **Conversions:** All values are in SI units. No conversions are needed.
 **Substitution:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5.0\,\text{m} - 3.0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$
 **Answer:** $24\,\text{J}$, two significant figures like the given values. The same starting and end points give different work, so friction is not a conservative force and has no potential energy.
-**Reasonableness:** More energy is turned on the longer route, as it should: the route is $2.0\,\text{m}$ longer, and $12\,\text{N} \cdot 2.0\,\text{m} = 24\,\text{J}$.
+**Reasonableness:** More mechanical energy turns into internal energy on the longer route, as it should: the route is $2.0\,\text{m}$ longer, and $12\,\text{N} \cdot 2.0\,\text{m} = 24\,\text{J}$.

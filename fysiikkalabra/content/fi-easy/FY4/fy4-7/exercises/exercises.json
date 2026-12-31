@@ -428,7 +428,7 @@
         {
           "text": "Kitkaan liittyy potentiaalienergia, koska kitka tekee työtä.",
           "true": false,
-          "feedback": "Epätosi: työn tekeminen ei riitä. Potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä."
+          "feedback": "Epätosi: ei riitä, että voima tekee työtä. Potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä."
         }
       ],
       "hints": [

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 57d9b3485796dd56
+CONTENT-HASH: 52fa173316c44b7d
+SCOPE: delta added-exercise from 57d9b3485796dd56 base 9521a3754458
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- batch delta review: rows 287-302 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
-- Opened: 390 px crops fy4-9-fi-ex row 297 (mont3.png), fy4-9-fi-ex row 300 (mont3.png).
+- Own captures of the added cards fy4-9-L1-10, L2-11 at 360 and 1280 px, hints and solutions open (360 read in full, 1280 upper part: task, figure, options); no horizontal overflow.
+- Feedback of the unselected options read from exercises.json.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

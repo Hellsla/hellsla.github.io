@@ -1,15 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: b3c39d3b61a55dbe
+VERDICT: FAIL
+CONTENT-HASH: cefe08ebf4d023d4
 
 ## Blocking
-(none)
+- [Major] exercises.json fy4-10-L1-09 choice 2 feedback — "Liikemäärät yhteensä pysyvät samana." — number agreement error — "Yhteenlaskettu liikemäärä pysyy samana."
+- [Major] exercises.json fy4-10-L1-09 choice 4 feedback — "Kimmottomassa törmäyksessä (vaunut eivät kimpoa ennalleen) osa liike-energiasta muuttuu muuksi energiaksi." — "kimpoa ennalleen" means nothing; an S2 reader cannot learn the term from it — "Kimmottomassa törmäyksessä (törmäys, jossa liike-energia ei säily) osa liike-energiasta muuttuu muuksi energiaksi."
+- [Major] exercises.json fy4-10-L1-09 text — "Miksi vaunujen liikemäärät yhteensä ovat törmäyksen jälkeen samat kuin ennen sitä?" — not said this way — "Miksi vaunujen yhteenlaskettu liikemäärä on törmäyksen jälkeen sama kuin ennen törmäystä?"
 
 ## Polish
-(none)
+- [Minor] fy4-10-L1-09 correct option — "joten muutokset kumoavat toisensa" does not say which changes — "joten liikemäärien muutokset kumoavat toisensa".
 
 ## Checked
-- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava) and the two "cannot be assumed to be conserved" sentences: language, meaning against the other languages, typography.
-- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+- Own element captures from preview/fi-easy, solution and hint opened, 360 and 1280 px: L1-09 (no figure).
+- No .katex-error, no overflow. Wrong-option feedback judged from the source. Packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5

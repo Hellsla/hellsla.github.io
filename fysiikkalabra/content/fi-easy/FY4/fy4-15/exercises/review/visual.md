@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7405e90213c7bc77
+CONTENT-HASH: c508b27a79788947
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 13-20 Tarkempi lasku — "ks." is hard for an S2 reader and the chapter name is not set off — "Katso FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*."
+- [Minor] fy4-15-L2-12 statement 2 — "Roottorin läpi virtaa yhtä paljon ilmaa, olipa se missä asennossa tahansa tuuleen nähden." — "se" can be read as the air — "Roottorin läpi virtaa yhtä paljon ilmaa, olipa roottori missä asennossa tahansa tuuleen nähden."
 
 ## Checked
-- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
-- 390 px: 13-2, 13-20 (changed), 13-24. 1280 px: 13-2.
-- Both changed sentences read clearly and the maths renders.
+- Delta. Own element captures from preview/fi-easy, solutions and hints opened, 360 and 1280 px: L1-10, L2-12 (no figures).
+- Arrow chains wrap cleanly at 360 px; no .katex-error, no overflow. The changed reason_prompt, tolerance and wrong-option feedback judged from the diff. Packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

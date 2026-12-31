@@ -164,7 +164,7 @@
      "kind": [
       "concept"
      ],
-     "text": "Pallo heitetään suoraan ylös. Ilma on tyyni eli tuulta ei ole. Ilman nostetta ei oteta huomioon.\n\nMissä vaihtoehdossa nousevaan palloon vaikuttavat voimat on piirretty oikein?",
+     "text": "Pallo heitetään suoraan ylös. Ilma on tyyni eli tuulta ei ole. Ilman aiheuttamaa nostetta ei oteta huomioon.\n\nMissä vaihtoehdossa nousevaan palloon vaikuttavat voimat on piirretty oikein?",
      "answer": "Paino alaspäin ja ilmanvastus alaspäin.",
      "unit": "",
      "tolerance": 0.02,
@@ -178,7 +178,7 @@
       {
        "text": "Paino alaspäin ja ilmanvastus ylöspäin.",
        "figure": "fy4-14/laki-ylos",
-       "feedback": "Ilmanvastus vastustaa liikettä ilman suhteen. Nouseva pallo liikkuu ylöspäin, joten ilmanvastus osoittaa alaspäin."
+       "feedback": "Ilmanvastus vastustaa kappaleen liikettä ilmaan nähden. Nouseva pallo liikkuu ylöspäin, joten ilmanvastus osoittaa alaspäin."
       },
       {
        "text": "Vain paino.",

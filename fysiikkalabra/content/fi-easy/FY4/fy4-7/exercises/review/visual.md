@@ -1,16 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 87257b89bcb3eb99
+VERDICT: FAIL
+CONTENT-HASH: 2dec1d3b6f9a69d4
 
 ## Blocking
-(none)
+- [Major] solutions.md fy4-7-L2-11 Mallivastaus — "Pelkkä työn tekeminen ei riitä potentiaalienergiaan, joten väite 4 on epätosi." — a squeezed sentence; work does not "suffice to" potential energy — "Se, että voima tekee työtä, ei vielä riitä: potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä. Väite 4 on siis epätosi."
+- [Major] exercises.json fy4-7-L2-11 statement 4 feedback — "Epätosi: työn tekeminen ei riitä." — does not say what it is not enough for — "Epätosi: ei riitä, että voima tekee työtä."
+- [Major] solutions.md fy4-7-L2-12 Vastaus — "Alku- ja loppukohta ovat samat, mutta työ on eri." — colloquial, not said this way — "Alku- ja loppukohta ovat samat, mutta kitkan työ on eri reiteillä erisuuri."
 
 ## Polish
-(none)
+- [Minor] figure fy4-7/reitit — the curve looks more than 5/3 times the straight route and nothing says the drawing is schematic — add "kaaviokuva" to the description or flatten the curve.
 
 ## Checked
-- Delta: own 390 px element capture from the built preview of 11-14 (fy4-7-L2-05), solution open.
-- 1,002 J agrees in the calculation and the table, sum 7,062 J renders; no KaTeX errors, page width 390 px.
-- 1280 px not re-opened (digits only).
+- Own element captures from preview/fi-easy, solutions and hints opened, 360 and 1280 px: L1-10, L2-11, L2-12 with figure fy4-7/reitit.
+- No .katex-error, no overflow. Wrong-option feedback judged from the source. Packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 3 · accessibility 5

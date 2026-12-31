@@ -389,7 +389,7 @@ Aineisto ei kerro esimerkiksi näistä asioista: sää ja tien pinta (kitka), n�
 ## fy4-7-L2-11
 **Kysytty:** ovatko neljä väitettä tosia vai epätosia.
 **Periaate:** Konservatiivisen voiman työ riippuu vain alku- ja loppukohdasta. Siksi suljetulla reitillä (takaisin lähtökohtaan) työ on nolla.
-**Mallivastaus:** Painon työ riippuu vain korkeuserosta, joten väitteet 1 ja 3 ovat tosia. Kitka vastustaa liikettä koko matkan, joten väite 2 on tosi. Pelkkä työn tekeminen ei riitä potentiaalienergiaan, joten väite 4 on epätosi.
+**Mallivastaus:** Painon työ riippuu vain korkeuserosta, joten väitteet 1 ja 3 ovat tosia. Kitka vastustaa liikettä koko matkan, joten väite 2 on tosi. Se, että voima tekee työtä, ei vielä riitä: potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä. Väite 4 on siis epätosi.
 
 ## fy4-7-L2-12
 **Annettu:** $F_\mu = 12\,\text{N}$, $s_1 = 3{,}0\,\text{m}$ ja $s_2 = 5{,}0\,\text{m}$
@@ -398,5 +398,5 @@ Aineisto ei kerro esimerkiksi näistä asioista: sää ja tien pinta (kitka), n�
 **Kaava:** $\Delta E = F_\mu s_2 - F_\mu s_1$, joten $\Delta E = F_\mu (s_2 - s_1)$
 **Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5{,}0\,\text{m} - 3{,}0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$
-**Vastaus:** $24\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa arvoissa. Alku- ja loppukohta ovat samat, mutta työ on eri. Siksi kitka ei ole konservatiivinen voima.
+**Vastaus:** $24\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa arvoissa. Alku- ja loppukohta ovat samat, mutta kitkan työ on eri reiteillä erisuuri. Siksi kitka ei ole konservatiivinen voima.
 **Järkevyys:** Pidemmällä reitillä muuttuu enemmän energiaa, kuten pitääkin. Reitti on $2{,}0\,\text{m}$ pidempi, ja $12\,\text{N} \cdot 2{,}0\,\text{m} = 24\,\text{J}$.

@@ -399,7 +399,7 @@
           "feedback": "True: the air gives part of its kinetic energy to the rotor, so its speed decreases."
         },
         {
-          "text": "The rotor of the turbine can be left in any position relative to the wind, and as much air still flows through it.",
+          "text": "The rotor of the turbine can point in any direction relative to the wind, and the same amount of air still flows through it.",
           "true": false,
           "feedback": "False: much less air flows through a rotor that is sideways to the wind. That is why the nacelle is turned to face the wind."
         },
