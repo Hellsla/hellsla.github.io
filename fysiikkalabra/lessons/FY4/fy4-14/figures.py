@@ -397,7 +397,7 @@ def _laki(name, desc, mode, wrong=None):
     if mode == "down": d.force("F_v", (0, -Fv), (cx - 16, cy - h / 2), "drag", tex=r"\overline{F}_\text{v}", lab=(-28, 0), push=True)
     if mode == "throw":
         d.force("F_v", (0, -Fv), (cx - 16, cy - h / 2), "drag", tex=r"\overline{F}_\text{v}", lab=(-28, 0), push=True)
-        d.force("F", (0, Fv * 1.6), (cx + 14, cy + h / 2), "applied", tex=r"\overline{F}", lab=(24, 0), push=True)
+        d.force("F", (0, Fv * 1.6), (cx - 18, cy + h / 2), "applied", tex=r"\overline{F}", lab=(-24, 6), push=True)
     d.draw()
     return f.svg()
 
