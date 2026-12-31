@@ -44,6 +44,9 @@ def codes(img):
 
 CARDS = "fy4-9"       # formula cards and a photograph (2026-12-31)
 CHAIN = "fy4-11"      # a last step whose calculation is printed in rows, the left side first
+ROOMY = "fy4-4"       # pictures that did not fit left pages largely empty (teacher 2026-12-31)
+TEXT_SIZES = """() => [...new Set([...document.querySelectorAll('main p')].filter((e) => e.checkVisibility() && !e.closest('figure, figcaption, .book-qr, .intro-head, .prior'))
+                 .map((e) => Math.round(parseFloat(getComputedStyle(e).fontSize) * 10) / 10))]"""
 SIZES = """() => { const s = (q) => [...document.querySelectorAll(q)].filter((e) => e.checkVisibility()).map((e) => parseFloat(getComputedStyle(e).fontSize));
   return {credit: s('main figcaption .photo-credit'), caption: s('main figcaption'), chain: s('main .eq-chain .katex'), display: s('main .katex-display > .katex'),
           colour: [...document.querySelectorAll('main .eq-chain.lead')].filter((e) => e.checkVisibility()).map((e) => getComputedStyle(e).color === getComputedStyle(document.querySelector('main p')).color)}; }"""
@@ -75,6 +78,10 @@ def main():
         cut, sizes = [], {}
         cards_pdf = pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"],
                                       probe=lambda p: (sizes.update(p.evaluate(SIZES)), cut.extend(clipped_math.clipped(p))))[1]
+        g = pb.SITE / f"{ROOMY}.html"
+        text_sizes = []
+        fills = pb.page_fills(pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"],
+                                                probe=lambda p: text_sizes.extend(p.evaluate(TEXT_SIZES)))[1])
         g = pb.SITE / f"{CHAIN}.html"
         rows_sizes = {}
         pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"], probe=lambda p: rows_sizes.update(p.evaluate(SIZES)))
@@ -152,6 +159,8 @@ def main():
                 if line in ("Yleinen virhekäsitys", "Tiivistelmä"):
                     bare.append(i + 1)
                 break
+    check("no page but the last is left largely empty", len(fills) > 2 and min(fills[:-1]) >= 0.65, str([round(v, 2) for v in fills]))
+    check("making pictures smaller does not make the text smaller", len(text_sizes) == 1, str(text_sizes))
     check("no box title is left alone at the foot of a page", not bare, f"pages {bare}")
     print(f"test_print_book: {len(errors)} failed" if errors else "test_print_book: ok")
     sys.exit(1 if errors else 0)

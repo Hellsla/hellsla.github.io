@@ -94,12 +94,19 @@ table{background:#fff!important;overflow:visible!important}
    on the CI machine, so it could neither be searched nor checked (test_print_book.py) */
 .stop-think-label{letter-spacing:0!important}
 /* a box never splits over two pages (a box taller than a page still breaks, there is no other way) */
-blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,details.opt,.worked .step,.fig,
+blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,.worked .step,.fig,
 figure,.book-qr,.stop-think{break-inside:avoid}
-.book-box{margin:1em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm;break-inside:avoid}
+.book-box{margin:.7em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
 main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
+/* a long box may go on over the page at a natural place (teacher 2026-12-31: no large empty space): between the items or rows
+   of a list, inside a paragraph with three lines on each side. A formula card, a picture with its caption, a calculation,
+   a "Pysähdy ja mieti" box and a step stay whole. */
+main p,main li,main blockquote{orphans:3;widows:3}
+.book-box li{break-inside:avoid}
+/* an item that holds a list of its own may go on over the page: the site's print rule kept the whole of it together */
+main li:has(ul,ol){break-inside:auto!important}
 /* only a box taller than a page may break (print_book.py marks it): there is no other way (2026-12-31) */
 .book-may-break{break-inside:auto!important}
 .intro-row{flex-direction:column!important}svg{max-width:100%;height:auto}img{max-width:100%}
@@ -134,8 +141,19 @@ main svg.zoomable{overflow:clip!important;overflow-clip-margin:4px}
 /* a Pohjatiedot list never breaks in the middle of a row, and a row is never left alone on the next page */
 .prior li,.prior-link,.learn li{break-inside:avoid;orphans:2;widows:2}
 .prior>summary{break-after:avoid}
+.prior li:last-child{break-before:avoid}
 .prior>ul{margin:0!important;padding-bottom:1mm!important}
-details.prior{break-inside:avoid}
+details.prior{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* paper has nothing to press: no control height under a summary or a link, and less room between the blocks (2026-12-31) */
+main :is(summary,.prior-link,.prior-name){min-height:0!important}
+main .stage{margin:1em 0 0!important}main .stage>h2{margin-top:.4em!important}
+main .activity{margin-bottom:.5em!important}
+main .stop-think{margin:.6em 0!important;padding:1.5mm 3mm 1mm!important}main .stop-think-a summary{margin:0!important}
+main .intro-more{margin:2mm 0 0!important}
+main .prior{margin-bottom:.5em!important}main .prior>summary{padding:1mm 2.5mm 0!important}
+/* a Pohjatiedot row is one line where it fits: the name, then what it is used for */
+main .prior li{padding:.25em 0!important}
+main :is(.prior-link,.prior-name,.prior-use,.prior-tag,.prior-ref){display:inline!important;padding:0!important;margin:0 .6em 0 0!important}
 """
 
 
@@ -223,6 +241,77 @@ def shown_url(url):
     return url.replace("https://", "").removesuffix(".html")
 
 
+# Less empty paper (teacher 2026-12-31, "Vihkoissa ei saa olla noin paljon tyhjää"): a page ends early when the picture that
+# should come next does not fit. Each picture is tried after the paragraph that follows it and at 85 % of its width (the picture
+# only, never the text beside it); a change stays only when the chapter has fewer pages or less empty space.
+FILL_AIM = 0.92
+FIT_MARK = r"""() => {
+  let n = 0;
+  const seen = (e) => e.getClientRects().length > 0;
+  // what may move: a picture block with no paragraph of the running text in it
+  for (const e of document.querySelectorAll('main .fig, main figure.unit-photo, main .fig-row'))
+    if (seen(e) && !e.parentElement.closest('.fig, figure, .fig-row') && !e.querySelector(':scope > p')) e.dataset.move = n++;
+  // what may shrink: the outermost drawing or photograph itself, not the small pictures inside it or a formula's
+  for (const e of document.querySelectorAll('main .fig svg, main .fig img, main .fig-row svg, main figure.unit-photo img'))
+    if (seen(e) && !e.parentElement.closest('svg, .katex') && e.getBoundingClientRect().width > 100) e.dataset.shrink = n++;
+  return [...document.querySelectorAll('[data-move],[data-shrink]')].flatMap((e) =>
+    [['move', e.dataset.move], ['shrink', e.dataset.shrink]].filter((x) => x[1] !== undefined).map(([how, i]) => [+i, how]));
+}"""
+FIT_DO = r"""([i, how]) => {
+  const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'shrink') { e.style.setProperty('width', 0.85 * e.getBoundingClientRect().width + 'px', 'important'); e.style.setProperty('height', 'auto', 'important'); return true; }
+  // past the next paragraph, unless the words around the picture point at its place
+  const next = e.nextElementSibling, near = (x) => x ? x.textContent : '';
+  if (!next || !next.matches('p') || /(alla|yllä|edellä)\s*(olev|näky)|viereis|seuraava(ssa|n)? kuva|\b(below|above)\b/i.test(near(next) + near(e.previousElementSibling))) return false;
+  next.after(e); return true; }"""
+FIT_UNDO = r"""([i, how]) => {
+  const e = document.querySelector('[data-' + how + '="' + i + '"]');
+  if (how === 'shrink') { e.style.removeProperty('width'); e.style.removeProperty('height'); } else e.previousElementSibling.before(e); }"""
+
+
+def page_fills(pdf):
+    """How far down each A5 page of a printed chapter the content reaches, 0..1 of the text area (10 mm from the top, 188 mm high)."""
+    import pypdfium2   # requirements-ci.txt
+    out = []
+    for pg in pypdfium2.PdfDocument(pdf):
+        img = pg.render(scale=1).to_pil().convert("L")
+        k = img.height / 210
+        box = img.crop((0, round(10 * k), img.width, round(199 * k))).point(lambda v: 255 if v < 232 else 0).getbbox()
+        out.append(min(1.0, box[3] / (188 * k)) if box else 0.0)
+    return out
+
+
+def emptiness(fills):
+    """(pages, the empty space of the pages before the last one below the aim): smaller is better."""
+    return len(fills), sum((FILL_AIM - v) ** 2 for v in fills[:-1] if v < FILL_AIM)
+
+
+def a5_pdf(page):
+    """The page as A5 pages. The site's "afterprint" closes what "beforeprint" opened (lesson.js): it is opened again, so that
+    the next render and the checks see the same page."""
+    pdf = page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
+    page.evaluate("() => window.dispatchEvent(new Event('beforeprint'))")
+    return pdf
+
+
+def fit_pages(page, pdf):
+    best = emptiness(page_fills(pdf))
+    if not best[1]:
+        return pdf
+    for step in page.evaluate(FIT_MARK):
+        if not page.evaluate(FIT_DO, step):
+            continue
+        new = a5_pdf(page)
+        score = emptiness(page_fills(new))
+        if score < best:
+            pdf, best = new, score
+            if not best[1]:
+                break
+        else:
+            page.evaluate(FIT_UNDO, step)
+    return pdf
+
+
 def render_chapter(page, f, url, label, probe=None):
     """(the chapter title as HTML, its A5 pages as a PDF). probe: called with the page just before it is printed (the checks)."""
     page.goto(f.as_uri(), wait_until="networkidle")
@@ -299,9 +388,10 @@ def render_chapter(page, f, url, label, probe=None):
       const hero = document.createElement('div'); hero.className = 'book-hero'; media.before(hero);
       hero.appendChild(media); hero.insertAdjacentHTML('beforeend', b); }""", box)
     page.evaluate(LONE_FIRST_ROW)
+    pdf = fit_pages(page, a5_pdf(page))
     if probe:
         probe(page)
-    return title, page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
+    return title, pdf
 
 
 FONTS = SITE / "vendor/fonts"

@@ -51,9 +51,41 @@ julkaistu vihko.
   aiemman version yhteenvetoarkit.
 - Vihkoissa on teoria ja esimerkit, ei tehtäviä eikä vastausosiota (kuten ennenkin).
 
+## Tiivistys (opettaja 2026-12-31: "Vihkoissa ei saa olla noin paljon tyhjää")
+
+Tehty ja mitattu **vain FY4:n suomenkielisillä osilla 2 ja 4**. Yllä oleva sivumäärätaulukko ja koneelliset tarkistukset
+koskevat edellistä, tiivistämätöntä rakennusta. Muut 56 osaa rakennetaan vasta, kun tämä on hyväksytty.
+
+Täyttöaste on sivun alimman sisällön kohta tekstialueella. Luvun viimeinen sivu on laskettu erikseen.
+
+| Osat 2 ja 4 yhteensä | NYT (9022f67ab) | UUSI | tavoite |
+|---|---|---|---|
+| sivuja | 112 | 100 | selvästi vähemmän |
+| mediaani | 84 % | 94 % | vähintään 92 % |
+| sivuja, jotka vähintään 80 % täynnä | 65 % | 91 % | vähintään 90 % |
+| alle 65 % täysiä | 7 | 1 | 0 |
+| jakauma alle 50 / 50–65 / 65–80 / 80–92 / vähintään 92 % | 1 / 6 / 26 / 29 / 32 | 0 / 1 / 6 / 24 / 50 | |
+| lukujen viimeisiä sivuja alle 25 % | 1 | 0 | 0 |
+
+Vertailuaukeamat: `tiivistys-1-fy4-luku6.jpg`, `tiivistys-2-fy4-luku14.jpg`. Näytteet `FY4-fi-osa2.pdf` ja `FY4-fi-osa4.pdf`
+ovat uutta versiota.
+
+Mitä muuttui:
+
+- Pohjatiedot-rivin nimi ja selite ovat samalla rivillä. Pysähdy ja mieti -laatikon ja lukujen väliotsikoiden tyhjä väli on pienempi.
+- Tiivistelmä, Yleinen virhekäsitys, Pohjatiedot, pitkä luettelokohta ja kappale saavat jatkua seuraavalle sivulle
+  (kappaleessa vähintään 3 riviä kummallakin puolella).
+- Kun kuva ei mahdu, rakennus kokeilee siirtää sen seuraavan kappaleen jälkeen tai pienentää sitä 15 % (vain kuvaa). Muutos
+  jää, jos tyhjää tulee vähemmän. Tekstikoot eivät muutu.
+- Pienennetyn kuvan sisäiset merkinnät pienenevät samassa suhteessa. B 307–309 antaa vähimmäiskoon tekstille (8,2 pt),
+  ei kuvan merkinnöille.
+
+Tavoite, joka ei täyty: yksi sivu on 57 % (osa 4, sivu 42 tiedostossa). Sillä alkaa esimerkki, ja seuraava vaihe, jossa on
+voimakuvio, ei mahdu. Vaihetta ei katkaista.
+
 ## Avoimet asiat opettajalle
 
-1. **Kokonaiset laatikot maksavat tyhjää tilaa.** Alle 55 % täysiä sivuja (lukujen viimeisiä lukuun ottamatta) on 63, joista
+1. **Edellisen rakennuksen tyhjä tila** (korjaus yllä FY4:n osille 2 ja 4). Alle 55 % täysiä sivuja (lukujen viimeisiä lukuun ottamatta) on 63, joista
    17 alle 40 %. Julkaistuissa vihkoissa niitä on 6. Uusi sääntö muuttaa hyväksyttyä ulkoasua (`pari-3-laatikko.jpg`), joten
    se tarvitsee opettajan hyväksynnän.
 2. 13 sivua päättyy edelleen kaksoispisteeseen (julkaistuissa 73), esim. FY4 osa 4 s. 146: selain
