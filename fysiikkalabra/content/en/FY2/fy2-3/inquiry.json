@@ -192,7 +192,7 @@
       "type": "experiment",
       "title": "Experiment 2: the kilowatt-hour",
       "optional": true,
-      "intro": "Device A is a kettle ($2000\\,\\text{W}$). Change only its usage time $t_\\text{A}$ and record the readouts of the simulation at three or more usage times. Look at the energy $E_\\text{A}$ in kilowatt-hours.",
+      "intro": "Device A is a kettle ($2000\\,\\text{W}$). Change only its usage time $t_\\text{A}$ and record the readouts of the simulation at three or more usage times. Follow the energy $E_\\text{A}$ given in kilowatt-hours and find the usage time at which it is $1\\,\\text{kWh}$.",
       "initial": {
         "A": "keitin",
         "tA": 10,

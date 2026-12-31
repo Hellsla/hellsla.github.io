@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 56221518135590a8
+CONTENT-HASH: 6f926f4d983e6fce
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta with an empty diff: the set is the version already passed; hash confirmed at start and end.
+compact delta review: items 16 and 17, rounding reason and part e answer match the question.

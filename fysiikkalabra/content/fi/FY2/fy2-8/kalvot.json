@@ -362,7 +362,7 @@
    "title": "Ratkaisu: perheen päästöt",
    "box": "Ratkaisu 1",
    "cols": "c64",
-   "notes": "Tuulivoimalla sama sähkö: noin $58\\,\\text{kg}$, noin $41$ kertaa vähemmän.",
+   "notes": "Sama sähkö tuulivoimalla: noin $58\\,\\text{kg}$. Maakaasun päästö on siihen verrattuna noin $41$-kertainen.",
    "left": [
     {
      "p": "$E = 4800\\,\\text{kWh}$, $\\ e = 490\\,\\text{g/kWh}$",

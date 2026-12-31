@@ -137,13 +137,13 @@
       "unit": "MJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     },
     {
       "id": "fy2-3-L1-10",
       "level": 1,
-      "text": "Kuvaajassa on kahden laitteen, A ja B, muuntama sähköenergia ajan funktiona, ja kumpikin laite muuntaa energiaa tasaisesti. Lue kuvaajasta kummankin suoran kaksi pistettä ja laske laitteiden tehot. Kuinka moninkertainen laitteen A teho on laitteen B tehoon verrattuna? Anna vastaus lukuna (suhde ilman yksikköä).",
+      "text": "Kuvaajassa on kahden laitteen, A ja B, muuntama sähköenergia ajan funktiona, ja kumpikin laite muuntaa energiaa tasaisesti. Lue kuvaajasta kummaltakin suoralta kaksi pistettä ja laske laitteiden tehot. Kuinka moninkertainen laitteen A teho on laitteen B tehoon verrattuna? Anna vastaus lukuna (suhde ilman yksikköä).",
       "figure": "fy2-3/graph-ab",
       "answer": 3,
       "unit": "",
@@ -204,7 +204,7 @@
       "id": "fy2-3-L2-05",
       "level": 2,
       "core": true,
-      "text": "Taulukossa on kotitalouden laitteiden teho ja keskimääräinen käyttöaika vuorokaudessa. Laske laitteiden vuorokaudessa kuluttama sähköenergia yhteensä kilowattitunteina. Mikä laite kuluttaa eniten energiaa, vaikka sillä ei ole suurin teho?",
+      "text": "Taulukossa on kotitalouden laitteiden teho ja keskimääräinen käyttöaika vuorokaudessa. Laske laitteiden vuorokaudessa kuluttama sähköenergia yhteensä kilowattitunteina. Mikä laite kuluttaa eniten energiaa, vaikka sen teho ei ole suurin?",
       "kind": [
         "data",
         "reasoning"
@@ -251,7 +251,7 @@
     {
       "id": "fy2-3-L2-06",
       "level": 2,
-      "text": "Oppilas ratkaisee tehtävän: \"Uunin teho on $2{,}0\\,\\text{kW}$, ja se on päällä $90\\,\\text{min}$. Energia on $E = P\\,t = 2{,}0\\,\\text{kW} \\cdot 90 = 180\\,\\text{kWh}$.\" Tulos on epäuskottava. Etsi virhe ja laske uunin kuluttama energia oikein kilowattitunteina.",
+      "text": "Opiskelija ratkaisee tehtävän: \"Uunin teho on $2{,}0\\,\\text{kW}$, ja se on päällä $90\\,\\text{min}$. Energia on $E = P\\,t = 2{,}0\\,\\text{kW} \\cdot 90 = 180\\,\\text{kWh}$.\" Tulos on epäuskottava. Etsi virhe ja laske uunin kuluttama energia oikein kilowattitunteina.",
       "kind": [
         "error"
       ],
@@ -263,7 +263,7 @@
       "id": "fy2-3-L2-07",
       "level": 2,
       "core": true,
-      "text": "Kokeessa luettiin sähköenergiamittarin lukema $E$ kilowattitunteina $10\\,\\text{min}$ välein, kun vain yksi lämmitin oli päällä. Piirrä mittauspisteistä kuvaaja, sovita pisteisiin suora ja määritä sen kulmakertoimesta lämmittimen teho. Anna vastaus watteina. Miksi suora kulkee origon kautta, ja mitä sen jyrkkyys kertoo?",
+      "text": "Kokeessa luettiin sähköenergiamittarin lukema $E$ kilowattitunteina $10\\,\\text{min}$:n välein, kun vain yksi lämmitin oli päällä. Piirrä mittauspisteistä kuvaaja, sovita pisteisiin suora ja määritä sen kulmakertoimesta lämmittimen teho. Anna vastaus watteina. Miksi suora kulkee origon kautta, ja mitä sen jyrkkyys kertoo?",
       "kind": [
         "data",
         "graph",
@@ -329,18 +329,18 @@
         },
         {
           "text": "Teho pysyy samana.",
-          "feedback": "Energia on kyllä sama, mutta teho ei riipu vain energiasta. Teho kertoo, kuinka nopeasti energia muuntuu, ja nopeampi muuntuminen samassa energiassa tarkoittaa suurempaa tehoa."
+          "feedback": "Energia on kyllä sama, mutta teho ei riipu vain energiasta. Teho kertoo, kuinka nopeasti energia muuntuu: kun sama energia muuntuu lyhyemmässä ajassa, teho on suurempi."
         },
         {
           "text": "Teho kasvaa nelinkertaiseksi.",
-          "feedback": "Aika puolittuu vain kerran, ja teho riippuu ajasta suoraan käänteisesti, ei neliönä. Ajan puolittuminen kaksinkertaistaa tehon, ei nelinkertaista sitä."
+          "feedback": "Teho on kääntäen verrannollinen aikaan, ei ajan neliöön. Siksi ajan puolittuminen kaksinkertaistaa tehon eikä nelinkertaista sitä."
         }
       ]
     },
     {
       "id": "fy2-3-L2-09",
       "level": 2,
-      "text": "Aikuinen saa ravinnosta energiaa noin $10\\,\\text{MJ}$ vuorokaudessa, ja keho muuntaa sen tasaisesti koko vuorokauden aikana. Teho on muunnettu energia jaettuna ajalla, $P = \\Delta E/\\Delta t$. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen teho kehossa on. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Aikuinen saa ravinnosta energiaa noin $10\\,\\text{MJ}$ vuorokaudessa, ja keho muuntaa sen tasaisesti koko vuorokauden aikana. Teho on muunnettu energia jaettuna ajalla, $P = \\Delta E/\\Delta t$. Arvioi ensin päässä, mitä suuruusluokkaa kehon keskimääräinen teho on. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -351,7 +351,7 @@
       "choices": [
         {
           "text": "$10^{-1}\\,\\text{W}$",
-          "feedback": "Tämä syntyy, jos mega luetaan kiloksi: $10\\,\\text{MJ}$ olisi silloin $10^{4}\\,\\text{J}$ ja $P = \\tfrac{10^{4}\\,\\text{J}}{86\\,400\\,\\text{s}} = 0{,}12\\,\\text{W}$. Mega on kuitenkin $10^{6}$, joten energia on $1{,}0\\cdot10^{7}\\,\\text{J}$."
+          "feedback": "Saat tämän tuloksen, jos luet megan kiloksi: $10\\,\\text{MJ}$ olisi silloin $10^{4}\\,\\text{J}$ ja $P = \\tfrac{10^{4}\\,\\text{J}}{86\\,400\\,\\text{s}} = 0{,}12\\,\\text{W}$. Mega on kuitenkin $10^{6}$, joten energia on $1{,}0\\cdot10^{7}\\,\\text{J}$."
         },
         {
           "text": "$10^{1}\\,\\text{W}$",
@@ -424,7 +424,7 @@
     {
       "id": "fy2-3-L3-04",
       "level": 3,
-      "text": "Taulukossa on esimerkkiaineisto, joka on tehty Fingridin tuntitietojen tyyppiseksi: Suomen sähkönkulutuksen ja kotimaisen sähköntuotannon keskiteho kunakin tuntina arkiaamuna. Kun kulutus ylittää tuotannon, erotus katetaan sähkön tuonnilla ja säätövoimalla.\n\nLaske aikavälillä, jolloin kulutus ylittää tuotannon, puuttuva sähköenergia yhteensä gigawattitunteina.\n\nPerustele kirjallisesti, milloin kulutus on suurimmillaan, kuinka suuri säätövoiman teho vähintään tarvitaan ja millainen voimalaitos soveltuu tehtävään.",
+      "text": "Taulukossa on esimerkkiaineisto, joka muistuttaa Fingridin tuntitietoja. Siinä on Suomen sähkönkulutuksen ja kotimaisen sähköntuotannon keskiteho arkiaamun jokaisena tuntina. Kun kulutus ylittää tuotannon, erotus katetaan sähkön tuonnilla ja säätövoimalla.\n\nLaske, kuinka monta gigawattituntia sähköenergiaa puuttuu yhteensä sillä aikavälillä, jolla kulutus ylittää tuotannon.\n\nPerustele kirjallisesti, milloin kulutus on suurimmillaan, kuinka suuri säätövoiman tehon on vähintään oltava ja millainen voimalaitos soveltuu tehtävään.",
       "kind": [
         "data",
         "reasoning"
@@ -489,7 +489,7 @@
     {
       "id": "fy2-3-L3-05",
       "level": 3,
-      "text": "Vanhan jääkaapin sähkönkulutusta seurattiin mittaamalla, kuinka kauan kompressori käy ja kuinka kauan se on seis. Kompressorin teho käydessään on $100\\,\\text{W}$, ja muut kulutukset jätetään huomiotta.\n\nUuden jääkaapin vuosikulutus on $130\\,\\text{kWh}$. Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$, ja vuodessa on $8760\\,\\text{h}$.\n\nMääritä taulukon avulla vanhan jääkaapin keskiteho ja vuosikulutus ja laske, kuinka monta euroa vuodessa säästyy uuteen vaihtamalla.\n\nArvioi kirjallisesti, kannattaako uusi $600\\,\\text{€}$ maksava jääkaappi hankkia pelkän sähkön säästön vuoksi, ja mitkä oletukset tulokseen vaikuttavat.",
+      "text": "Vanhan jääkaapin sähkönkulutusta seurattiin mittaamalla, kuinka kauan kompressori käy ja kuinka kauan se on seis. Kompressorin teho käydessään on $100\\,\\text{W}$, ja muut kulutukset jätetään huomiotta.\n\nUuden jääkaapin vuosikulutus on $130\\,\\text{kWh}$. Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$, ja vuodessa on $8760\\,\\text{h}$.\n\nMääritä taulukon avulla vanhan jääkaapin keskiteho ja vuosikulutus ja laske, kuinka monta euroa vuodessa säästyy, kun jääkaappi vaihdetaan uuteen.\n\nArvioi kirjallisesti, kannattaako uusi $600\\,\\text{€}$ maksava jääkaappi hankkia pelkän sähkön säästön vuoksi, ja mitkä oletukset tulokseen vaikuttavat.",
       "kind": [
         "data",
         "model",
@@ -536,7 +536,7 @@
     {
       "id": "fy2-3-L3-06",
       "level": 3,
-      "text": "Yle kertoi artikkelissa <a href=\"https://yle.fi/a/74-20045312\" target=\"_blank\" rel=\"noopener\">Yle: Vaasan sähkö ei hyvitä miinukselle painuvaa pörssisähkön hintaa asiakkailleen</a> (julkaistu 16. elokuuta 2023, luettu 16. marraskuuta 2026) siitä, miksi pörssisähkön hinta voi painua miinukselle ja miten sähkönmyyjät kohtelevat negatiivisia tunteja. Artikkeli on yli kolme vuotta vanha, joten sen yksityiskohdat voivat olla vanhentuneet, mutta hinnanmuodostuksen periaate ei ole. Artikkelin mukaan välityspalkkio on esimerkiksi Vaasan sähköllä $0{,}41\\,\\text{snt/kWh}$, ja Vaasan sähkö käsittelee negatiivisen tuntihinnan nollana. Artikkelin mukaan välityspalkkio on Oomilla $0{,}25\\,\\text{snt/kWh}$ ja Vattenfallilla $0{,}50\\,\\text{snt/kWh}$.\n\na) Selitä artikkelin avulla, missä tilanteessa sähkön markkinahinta voi muuttua negatiiviseksi.\n\nb) Sähkölaite käyttää tasaisesti tehoa $2{,}0\\,\\text{kW}$ neljän tunnin ajan. Laske kulutettu sähköenergia ja sen kustannus markkinahinnalla $-5{,}0\\,\\text{snt/kWh}$. Negatiivinen kustannus tarkoittaa hyvitystä. Anna kustannus sentteinä.\n\nc) Vertaa kohdan b) tulosta tilanteeseen, jossa markkinahinta on $+15\\,\\text{snt/kWh}$. Selitä, miksi negatiivinen markkinahinta ei välttämättä tarkoita kuluttajalle ilmaista sähköä. Voit käyttää artikkelin välityspalkkiota ja sitä, että Fingridin sivulla <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) aluehinta ilmoitetaan ilman veroja ja sähkön siirtokustannuksia.\n\nd) Arvioi, miten sähkön varastointi ja kulutuksen ajoittaminen voivat vaikuttaa sähköjärjestelmän toimintaan.\n\nVastauskenttään tulee kohdan b) kustannus. Kohdat a), c) ja d) arvioit itse mallivastauksen perusteella: tarkista, mitä kriteereitä vastauksesi täyttää ja mitä siitä puuttuu.",
+      "text": "Yle kertoi artikkelissa <a href=\"https://yle.fi/a/74-20045312\" target=\"_blank\" rel=\"noopener\">Yle: Vaasan sähkö ei hyvitä miinukselle painuvaa pörssisähkön hintaa asiakkailleen</a> (julkaistu 16. elokuuta 2023, luettu 16. marraskuuta 2026) siitä, miksi pörssisähkön hinta voi painua miinukselle ja miten sähkönmyyjät kohtelevat negatiivisia tunteja. Artikkeli on yli kolme vuotta vanha, joten sen yksityiskohdat voivat olla vanhentuneet, mutta hinnanmuodostuksen periaate ei ole. Artikkelin mukaan välityspalkkio on esimerkiksi Vaasan sähköllä $0{,}41\\,\\text{snt/kWh}$, ja Vaasan sähkö käsittelee negatiivisen tuntihinnan nollana. Artikkelin mukaan välityspalkkio on Oomilla $0{,}25\\,\\text{snt/kWh}$ ja Vattenfallilla $0{,}50\\,\\text{snt/kWh}$.\n\na) Selitä artikkelin avulla, missä tilanteessa sähkön markkinahinta voi muuttua negatiiviseksi.\n\nb) Sähkölaite toimii tasaisella $2{,}0\\,\\text{kW}$:n teholla neljän tunnin ajan. Laske kulutettu sähköenergia ja sen kustannus markkinahinnalla $-5{,}0\\,\\text{snt/kWh}$. Negatiivinen kustannus tarkoittaa hyvitystä. Anna kustannus sentteinä.\n\nc) Vertaa kohdan b) tulosta tilanteeseen, jossa markkinahinta on $+15\\,\\text{snt/kWh}$. Selitä, miksi negatiivinen markkinahinta ei välttämättä tarkoita kuluttajalle ilmaista sähköä. Voit käyttää artikkelin välityspalkkiota ja sitä, että Fingridin sivulla <a href=\"https://www.fingrid.fi/sahkomarkkinat/sahkojarjestelman-tila/\" target=\"_blank\" rel=\"noopener\">Fingrid: Sähköjärjestelmän tila</a> (luettu 16. marraskuuta 2026) aluehinta ilmoitetaan ilman veroja ja sähkön siirtokustannuksia.\n\nd) Arvioi, miten sähkön varastointi ja kulutuksen ajoittaminen voivat vaikuttaa sähköjärjestelmän toimintaan.\n\nVastauskenttään tulee kohdan b) kustannus. Kohdat a), c) ja d) arvioit itse mallivastauksen perusteella: tarkista, mitä kriteereitä vastauksesi täyttää ja mitä siitä puuttuu.",
       "kind": [
         "data",
         "reasoning"

@@ -9,7 +9,7 @@
 ## Ydinajatus
 Voimalaitos ei tuota energiaa tyhjästä, vaan muuttaa luonnonvaran energian sähköksi ja usein myös lämmöksi. Putoavan veden ja tuulen liike-energia, auringon säteilyenergia, uraanin ydinenergia ja polttoaineen kemiallinen energia kulkevat turbiinin ja generaattorin tai aurinkopaneelin kautta sähköverkkoon. Energia säilyy, mutta osa siitä päätyy aina lämpönä ympäristöön (luku *Hyötysuhde*).
 
-<svg data-fig="plants" viewBox="0 0 600 376" role="img" aria-label="Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa." style="max-width:100%;font-size:24px">
+<svg data-fig="plants" viewBox="0 0 600 376" role="img" aria-label="Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry pyörittää turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa." style="max-width:100%;font-size:24px">
   <rect x="496" y="14" width="88" height="308" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <foreignObject x="500" y="153.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sähkö}$</div></foreignObject>
   <rect x="16" y="14" width="132" height="44" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
@@ -74,7 +74,7 @@ Vesi, tuuli ja auringonsäteily ovat uusiutuvia: ne eivät lopu käytettäessä.
 <figure class="unit-photo"><img src="pics/fy2/summa-wind-turbines.webp" alt="Valkoisia tuulivoimaloita meren rannalla sinistä taivasta vasten."><figcaption>Summan tuulivoimapuiston voimaloita Haminassa. Tuulivoimala muuttaa tuulen liike-energiaa sähköksi.</figcaption></figure>
 
 ### Kolme ominaisuutta: miten voimala toimii verkossa
-Sähköä ei voi varastoida suuria määriä suoraan verkkoon, joten tuotannon ja tuonnin on joka hetki katettava kulutus, vienti ja verkon häviöt. Myös sähkövarastot voivat tasata eroa. Jos sähköä on liian vähän, verkon taajuus laskee alle $50\,\text{Hz}$:n, ja tehoa on lisättävä heti. Siksi voimaloita kuvataan sen mukaan, kuinka niiden tehoon voi vaikuttaa. Ryhmät ovat hyödyllisiä ominaisuuksia, eivät toisensa poissulkevia luokkia: vesivoima on hyvin säädettävää mutta riippuu myös sateista.
+Sähköä ei voi varastoida suuria määriä suoraan verkkoon, joten tuotannon ja tuonnin on joka hetki katettava kulutus, vienti ja verkon häviöt. Myös sähkövarastot voivat tasata eroa. Jos sähköä on liian vähän, verkon taajuus laskee alle $50\,\text{Hz}$:n, ja tehoa on lisättävä heti. Siksi voimaloita kuvataan sen mukaan, kuinka niiden tehoon voi vaikuttaa. Ryhmät kuvaavat voimaloiden ominaisuuksia eivätkä sulje toisiaan pois: vesivoima on hyvin säädettävää, mutta se riippuu myös sateista.
 
 | Ominaisuus | Tyypillisiä voimaloita | Teho |
 |---|---|---|
@@ -96,7 +96,7 @@ Eri tuotantotapoja vertaillaan samoilla kysymyksillä:
 - **Hinta:** kuinka paljon sähkö maksaa tuottaa.
 - **Teho:** kuinka suuri yksi voimala on.
 - **Kuljetettavuus:** voiko energialähteen tuoda voimalaan, kuten polttoaineen, vai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on.
-- **Varastoitavuus:** polttoaineen ja vesialtaan voi varastoida, tuulta ja auringonsäteilyä ei.
+- **Varastoitavuus:** polttoainetta voi varastoida ja vettä kerätä altaaseen, mutta tuulta ja auringonsäteilyä ei voi varastoida.
 - **Turvallisuus:** onnettomuuden vaikutus ja riski.
 - **Ympäristö:** päästöt, maankäyttö, luonto ja jätteet.
 
@@ -149,7 +149,7 @@ E = P \cdot t
 missä $E$ on tuotettu energia, $P$ voimalan teho ja $t$ aika. Kun teho on kilowatteina ja aika tunteina, energia on kilowattitunteina. Tavallisessa $365$ vuorokauden vuodessa on $t = 8760\,\text{h}$. Karkausvuodessa on $8784\,\text{h}$. Tämän luvun esimerkkilaskuissa käytetään tavallisen vuoden pituutta, ellei muuta ilmoiteta. Suuret energiat ilmoitetaan usein gigawatti- ja teravattitunteina: $1\,\text{GWh} = 10^{6}\,\text{kWh}$ ja $1\,\text{TWh} = 10^{9}\,\text{kWh}$.
 
 ```pysahdy
-Voimala tuottaa vakioteholla $2{,}0\,\text{MW}$ ajan $3\,\text{h}$. Kuinka paljon energiaa se tuottaa?
+Voimala toimii $3\,\text{h}$ vakioteholla $2{,}0\,\text{MW}$. Kuinka paljon energiaa se tuottaa?
 ---
 Energia on teho kertaa aika: $E = P \cdot t$.
 Siis $E = 2{,}0\,\text{MW} \cdot 3\,\text{h} = 6{,}0\,\text{MWh}$.
@@ -206,9 +206,9 @@ Tuuli vaihtelee, joten voimala ei tuota nimellisteholla koko ajan. Osuus on $1{,
 ```
 
 ### Suuruusluokat
-Yhden voimalan teho voi olla tuhat kertaa suurempi kuin toisen. Siksi suuruusluokkia vertaillaan kymmenen potensseilla. Kuvan vaaka-akselilla jokainen askel pystyviivalta seuraavalle on kymmenkertainen, joten pisteiden välimatka kertoo, montako kertaa kymmenen teho kasvaa.
+Yhden voimalan teho voi olla tuhatkertainen toisen voimalan tehoon verrattuna. Siksi suuruusluokkia vertaillaan kymmenen potensseilla. Kuvan vaaka-akselilla teho kymmenkertaistuu aina, kun siirrytään pystyviivalta seuraavalle. Pisteiden välimatka kertoo siis, kuinka monta kertaa teho kymmenkertaistuu.
 
-<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="Yksittäisten voimalaitosten tehot yhdellä vaakasuoralla logaritmisella akselilla, jossa jokainen väli on kymmenkertainen edelliseen: omakotitalon aurinkopaneelit noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viiteviivan päässä oman pisteensä yläpuolella. Pisteen paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla." style="max-width:100%;font-size:24px">
+<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="Yksittäisten voimalaitosten tehot yhdellä vaakasuoralla logaritmisella akselilla, jossa jokainen väli on kymmenkertainen edelliseen: omakotitalon aurinkopaneelit noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viiteviivan päässä oman pisteensä yläpuolella. Pisteen paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3:n teho on noin 320-kertainen tuulivoimalaan verrattuna, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla." style="max-width:100%;font-size:24px">
   <line x1="44" y1="24" x2="44" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="122" y1="24" x2="122" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="200" y1="24" x2="200" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -274,7 +274,7 @@ Esimerkkinä oleva tuulivoimala on nimellisteholtaan $5{,}0\,\text{MW}$ ja tuott
 
 **Tunnetut ja kysytty.** Energia $E = 14\,\text{GWh}$, aika $t = 8760\,\text{h}$ ja nimellisteho $P_\text{nim} = 5{,}0\,\text{MW}$.
 
-Kysytään keskiteho $P_\text{ka}$ ja sen osuus nimellistehosta.
+Kysytään keskitehoa $P_\text{ka}$ ja sen osuutta nimellistehosta.
 
 <!-- vaihe -->
 
@@ -326,4 +326,4 @@ Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Tuulivoi
 - Voimaloita kuvataan ominaisuuksilla, jotka eivät sulje toisiaan pois: sääriippuvainen (tuuli, aurinko), hyvin säädettävä (vesi, polttoaine) ja yleensä tasaisesti ajettava perusvoima (ydinvoima).
 - Vakioteholla tuotettu energia on $E = P \cdot t$ (vaihtelevalla teholla $P$ on keskiteho); keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
 - Voimaloita vertaillaan hinnan, tehon, kuljetettavuuden, varastoitavuuden, turvallisuuden ja ympäristövaikutusten mukaan.
-- Suuruusluokat vertaillaan kymmenen potensseilla: Olkiluoto 3:n nimellisteho on yli kolmesataa tuulivoimalan nimellistehoa.
+- Suuruusluokkia vertaillaan kymmenen potensseilla: Olkiluoto 3:n nimellisteho on yli kolmesataakertainen tuulivoimalan nimellistehoon verrattuna.

@@ -72,7 +72,7 @@
           "feedback": "Ajattele, että neljännes lähtevästä energiasta muuttuisi lämmöksi. Silloin joka neljäs voimalaitosten tuottama energiayksikkö lämmittäisi vain johtimia ja muuntajia. Pitkät matkat siirretään korkealla jännitteellä juuri siksi, että häviö pysyy pienenä. Suomessa häviö on noin $4\\,\\%$."
         },
         {
-          "text": "Noin puolet, koska energia häviää aina vähintään puolittain.",
+          "text": "Noin puolet, koska siirrossa häviää aina vähintään puolet energiasta.",
           "figure": "fy2-7/opt-loss-50",
           "feedback": "Jos puolet hukkuisi, voimalaitosten pitäisi tuottaa kaksinkertaisesti se, mitä käyttäjät tarvitsevat. Häviö ei ole kiinteä osuus. Se riippuu jännitteestä, matkasta ja johtimista. Suomessa se on noin $4\\,\\%$."
         }
@@ -85,7 +85,7 @@
       "title": "Ennuste 2: miksi korkea jännite",
       "justify": true,
       "layout": "models",
-      "prompt": "Pitkät sähkölinjat käyttävät jännitteitä $110\\text{–}400\\,\\text{kV}$. Mikä selitys sopii parhaiten?",
+      "prompt": "Pitkissä voimalinjoissa jännite on $110\\text{–}400\\,\\text{kV}$. Mikä selitys sopii parhaiten?",
       "choices": [
         {
           "text": "Korkealla jännitteellä voi siirtää enemmän energiaa kuin matalalla, koska korkea jännite on voimakkaampaa sähköä.",
@@ -135,7 +135,7 @@
             "feedback": "Tämä on häviö terawattitunteina, ei prosenttina. Jaa häviö lähtevällä energialla ja ilmoita osuus prosentteina."
           }
         ],
-        "solution": "**Annettu:** verkkoon hankittu energia $E_\\text{lähtö} = 36{,}0\\,\\text{TWh}$ ja asiakkaiden käyttämä energia $E_\\text{perille} = 32{,}7\\,\\text{TWh}$ (Energiateollisuus, 2024)\n\n**Kysytty:** häviön osuus lähtevästä energiasta prosentteina\n\n**Periaate:** Energia ei katoa. Osa energiasta lähtee mutta ei tule asiakkaille. Tämä osa on muuttunut lämmöksi ympäristöön. Se on siirtohäviötä. Osuus lasketaan lähtevästä energiasta. Prosentti kertoo, kuinka suuri osa verkkoon syötetystä lämmöstä hävisi.\n\n**Kaava:** $E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille}$ ja $\\text{osuus} = \\dfrac{E_\\text{häviö}}{E_\\text{lähtö}}$\n\n**Muunnokset:** Yksikkömuunnoksia ei tarvita, koska molemmat energiat ovat terawattitunteina. Osuus muutetaan prosentiksi. Se kerrotaan sadalla: $0{,}0917 = 0{,}0917 \\cdot 100\\,\\% = 9{,}17\\,\\%$.\n\n**Sijoitus:** $$\n\\begin{aligned}\nE_\\text{häviö} &= 36{,}0\\,\\text{TWh} \\\\\n&- 32{,}7\\,\\text{TWh} \\\\\n&= 3{,}3\\,\\text{TWh}\n\\end{aligned}\n$$, ja $\\text{osuus} = 3{,}3\\,\\text{TWh} : 36{,}0\\,\\text{TWh} = 0{,}0917 = 9{,}17\\,\\%$\n\n**Vastaus:** $9{,}2\\,\\%$, kaksi merkitsevää numeroa. Syy on, että erotus $3{,}3\\,\\text{TWh}$ tunnetaan kahden numeron tarkkuudella.\n\n**Järkevyys:** Kymmenen prosenttia luvusta $36{,}0\\,\\text{TWh}$ olisi $3{,}6\\,\\text{TWh}$. Häviö $3{,}3\\,\\text{TWh}$ on vähän pienempi. Siksi noin $9\\,\\%$ on oikean suuruinen. Se on yli kaksi kertaa sähköverkon noin $4\\,\\%$:n häviö."
+        "solution": "**Annettu:** verkkoon hankittu energia $E_\\text{lähtö} = 36{,}0\\,\\text{TWh}$ ja asiakkaiden käyttämä energia $E_\\text{perille} = 32{,}7\\,\\text{TWh}$ (Energiateollisuus, 2024)\n\n**Kysytty:** häviön osuus lähtevästä energiasta prosentteina\n\n**Periaate:** Energia ei katoa. Osa energiasta lähtee mutta ei tule asiakkaille. Tämä osa on siirtynyt lämpönä ympäristöön. Se on siirtohäviötä. Osuus lasketaan lähtevästä energiasta. Prosentti kertoo, kuinka suuri osa verkkoon syötetystä lämmöstä hävisi.\n\n**Kaava:** $E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille}$ ja $\\text{osuus} = \\dfrac{E_\\text{häviö}}{E_\\text{lähtö}}$\n\n**Muunnokset:** Yksikkömuunnoksia ei tarvita, koska molemmat energiat ovat terawattitunteina. Osuus muutetaan prosentiksi. Se kerrotaan sadalla: $0{,}0917 = 0{,}0917 \\cdot 100\\,\\% = 9{,}17\\,\\%$.\n\n**Sijoitus:** $$\n\\begin{aligned}\nE_\\text{häviö} &= 36{,}0\\,\\text{TWh} \\\\\n&- 32{,}7\\,\\text{TWh} \\\\\n&= 3{,}3\\,\\text{TWh}\n\\end{aligned}\n$$, ja $\\text{osuus} = 3{,}3\\,\\text{TWh} : 36{,}0\\,\\text{TWh} = 0{,}0917 = 9{,}17\\,\\%$\n\n**Vastaus:** $9{,}2\\,\\%$, kaksi merkitsevää numeroa. Syy on, että erotus $3{,}3\\,\\text{TWh}$ tunnetaan kahden numeron tarkkuudella.\n\n**Järkevyys:** Kymmenen prosenttia luvusta $36{,}0\\,\\text{TWh}$ olisi $3{,}6\\,\\text{TWh}$. Häviö $3{,}3\\,\\text{TWh}$ on vähän pienempi. Siksi noin $9\\,\\%$ on oikean suuruinen. Se on yli kaksi kertaa sähköverkon noin $4\\,\\%$:n häviö."
       }
     },
     {
@@ -206,12 +206,12 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Johtopäätös: miksi energia siirretään näin?",
-      "prompt": "Kirjoita aineistojen perusteella: Miksi voimalinjoissa käytetään korkeaa jännitettä? Kuinka suuri osa energiasta häviää sähköverkossa ja kaukolämpöverkossa? Mitä häviölle tapahtuu energiana? Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoa.",
-      "model": "Sama teho siirtyy korkealla jännitteellä pienemmällä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta on. Mallin esimerkissä $10\\,\\text{MW}$:n siirrosta häviää jännitteellä $20\\,\\text{kV}$ $8{,}0\\,\\%$. Jännitteellä $400\\,\\text{kV}$ häviää vain $0{,}020\\,\\%$. Siksi pitkät matkat siirretään korkealla jännitteellä. Suomessa sähköverkon häviö oli vuonna 2024 noin $4\\,\\%$ ja kaukolämpöverkon noin $9\\,\\%$ (Energiateollisuus). Kaukolämmön häviö on suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää. Lämpöä karkaa eristeen läpi koko matkalla. Häviö ei katoa vaan muuttuu lämmöksi ympäristöön. Energia siis säilyy, mutta käyttäjä ei saa sitä hyötyyn.",
+      "prompt": "Kirjoita aineistojen perusteella: Miksi voimalinjoissa käytetään korkeaa jännitettä? Kuinka suuri osa energiasta häviää sähköverkossa ja kaukolämpöverkossa? Mitä häviöön menneelle energialle tapahtuu? Kerro myös, mitkä luvut ovat mallin arvoja ja mitkä tilastotietoa.",
+      "model": "Sama teho siirtyy korkealla jännitteellä pienemmällä sähkövirralla. Johdin lämpenee sitä enemmän, mitä suurempi virta on. Mallin esimerkissä $10\\,\\text{MW}$:n siirrosta häviää jännitteellä $20\\,\\text{kV}$ $8{,}0\\,\\%$. Jännitteellä $400\\,\\text{kV}$ häviää vain $0{,}020\\,\\%$. Siksi pitkät matkat siirretään korkealla jännitteellä. Suomessa sähköverkon häviö oli vuonna 2024 noin $4\\,\\%$ ja kaukolämpöverkon noin $9\\,\\%$ (Energiateollisuus). Kaukolämmön häviö on suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää. Lämpöä karkaa eristeen läpi koko matkalla. Häviöenergia ei katoa vaan siirtyy lämpönä ympäristöön. Energia siis säilyy, mutta käyttäjä ei saa sitä hyötyyn.",
       "criteria": [
         "Selitin, että korkealla jännitteellä sama teho siirtyy pienemmällä sähkövirralla ja siksi johdin lämpenee vähemmän.",
         "Käytin lukuja: sähköverkon häviö noin $4\\,\\%$ ja kaukolämmön noin $9\\,\\%$.",
-        "Sanoin, että häviö on lämpöä ympäristöön eikä energia katoa.",
+        "Sanoin, että häviöenergia siirtyy lämpönä ympäristöön eikä energia katoa.",
         "Mainitsin, että taulukon $10\\,\\text{MW}$:n arvot olivat mallin esimerkkejä. Häviöt $4\\,\\%$ ja $9\\,\\%$ ovat tilastotietoa."
       ]
     },
@@ -392,7 +392,7 @@
       "type": "explain",
       "title": "4. Selitä ja perustele",
       "optional": true,
-      "prompt": "Tuulivoimaa syntyy yöllä, kun sähköä ei tarvita paljon. Selitä, miten energiaa voidaan siirtää ajassa. Selitä myös, miksi varastoinnissakaan kaikki energia ei tule takaisin.",
+      "prompt": "Tuulivoimalat tuottavat sähköä myös yöllä, jolloin sähköä ei tarvita paljon. Selitä, miten energiaa voidaan siirtää ajassa. Selitä myös, miksi varastoinnissakaan kaikki energia ei tule takaisin.",
       "criteria": [
         "Nimesin ainakin yhden varaston (akku, pumppuvoimala tai lämpövarasto) ja sanoin, mikä energialaji siinä varastoituu.",
         "Selitin, että energia otetaan varastoon silloin kun sitä on liikaa ja otetaan käyttöön myöhemmin.",

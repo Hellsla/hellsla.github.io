@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cd2707a933653088
+CONTENT-HASH: d2fa9253c436e1d0
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta only: the conclusion prompt now asks whether the numbers are model values or measurements.
-- The model answer and criterion 4 already answer it (model values from rated powers).
-- Nothing is disclosed before the student acts; wording is clear at this level.
+compact delta review: item 10, experiment now says which usage time to find; consistent with the question and hint.

@@ -31,7 +31,7 @@ Se on hyötyä, koska lämmittimen hyödyksi on määritelty lämpö. Sama lämp
 ```
 
 ### Hyötysuhde kertoo hyödyn osuuden
-Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy eikä hyötyä voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy määriteltyyn hyödylliseen käyttötarkoitukseen: se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, joka leviää ympäristöön. Kun laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon: sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö: käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$.
+Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta. Hyötysuhde on enintään $100\,\%$, koska energia säilyy eikä hyötyä voi saada enemmän kuin energiaa otetaan. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei muutu hyötyenergiaksi: se muuttuu esimerkiksi kitkassa tai johtimissa lämpöenergiaksi, joka leviää ympäristöön. Kun laitteen hyöty on muuta kuin lämpöä, hyötysuhde vaihtelee paljon: sähkömoottori pääsee noin $90\,\%$:iin, mutta lamppu ja polttomoottori jäävät selvästi alle $100\,\%$:n. Sähkölämmittimessä hyöty on itse lämpö: käytännössä kaikki sähköenergia muuttuu huonetta lämmittäväksi lämpöenergiaksi, joten hyötysuhde on lähes $100\,\%$. Ihanteellisen, häviöttömän laitteen hyötysuhde olisi $100\,\%$.
 
 Lämpövoimakoneen, kuten polttomoottorin, on aina luovutettava osa energiasta lämpönä ympäristöön, joten sen hyötysuhde jää selvästi alle $100\,\%$:n. Lämpöpumpulle joskus ilmoitettu $300$–$400\,\%$ on lämpökerroin eikä hyötysuhde: pumppu siirtää lämpöä ulkoa, joten lämpöä saadaan enemmän kuin sähköä kuluu.
 
@@ -86,7 +86,7 @@ Hyötysuhde on $20\,\text{J} : 50\,\text{J} = 0{,}40$ eli $40\,\%$.
 ```
 
 ### Kahden lampun vertailu
-Lamppu, jonka hyötysuhde on pieni, tarvitsee saman hyödyn saamiseen suuremman tehon. Valotehoon $3\,\text{W}$ tarvitaan hehkulampulta $60\,\text{W}$ mutta ledilampulta vain $10\,\text{W}$, koska hyötysuhteet ovat $5\,\%$ ja $30\,\%$. Kuviossa nuolten paksuudet ovat samassa mittakaavassa: vihreät valotehon nuolet ovat yhtä paksut, mutta hehkulampun tuleva nuoli on kuusi kertaa paksumpi.
+Lamppu, jonka hyötysuhde on pieni, tarvitsee saman hyödyn saamiseen suuremman tehon. Valotehon $3\,\text{W}$ tuottamiseen hehkulamppu tarvitsee $60\,\text{W}$ mutta ledilamppu vain $10\,\text{W}$, koska hyötysuhteet ovat $5\,\%$ ja $30\,\%$. Kuviossa nuolten paksuudet ovat samassa mittakaavassa: vihreät valotehon nuolet ovat yhtä paksut, mutta hehkulampun tuleva nuoli on kuusi kertaa niin paksu kuin ledilampun.
 
 Tässä yksinkertaistetussa mallissa lampun hyödylliseksi energiaksi määritellään näkyvä säteilyenergia, ja sen tehoa sanotaan valotehoksi. Käytännössä lampun valon määrää kuvaa paremmin valovirta, jonka yksikkö on lumen (lm) ja joka ottaa huomioon silmän erilaisen herkkyyden eri aallonpituuksille. Siksi kaksi lamppua, joiden valovirta on sama, eivät välttämättä säteile näkyvää valoa yhtä suurella teholla.
 
@@ -171,7 +171,7 @@ Moni ajattelee, että häviöissä energia katoaa. Energia säilyy kuitenkin kai
 Toinen virhe on pitää suuritehoista laitetta tehokkaana. Hyötysuhde on suhdeluku, ei määrä. $100\,\text{W}$:n hehkulamppu antaa valoa $5\,\text{W}$ ja $60\,\text{W}$:n lamppu $3\,\text{W}$, mutta molempien hyötysuhde on $5\,\%$. Suuritehoinen laite käyttää enemmän energiaa, mutta teho ei kerro, kuinka suuri osa energiasta on hyötyä.
 
 ## Tiivistelmä
-- Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta: $\eta = \tfrac{E_\text{a}}{E_\text{o}} = \tfrac{P_\text{a}}{P_\text{o}}$. Se ilmoitetaan usein prosentteina ja on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa energiasta ei päädy hyötyyn; sähkölämmittimellä se on lähes $100\,\%$.
+- Hyötysuhde on hyötyenergian osuus laitteeseen otetusta energiasta: $\eta = \tfrac{E_\text{a}}{E_\text{o}} = \tfrac{P_\text{a}}{P_\text{o}}$. Se ilmoitetaan usein prosentteina ja on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa energiasta ei muutu hyötyenergiaksi; sähkölämmittimellä se on lähes $100\,\%$.
 - Energia säilyy: $E_\text{o} = E_\text{a} + E_\text{h}$. Häviöt ovat yleensä lämpöä, joka leviää ympäristöön.
 - Energiavirtakuviossa nuolen paksuus on verrannollinen energiaan tai tehoon, ja hyötysuhde on hyötynuolen osuus tulevasta nuolesta.
 - Tasaisesti käyvän laitteen hyötysuhde ei riipu käyntiajasta, koska aika supistuu energioiden suhteesta. Käyttötilanne voi muuttaa sitä: esimerkiksi bensiinimoottorin hyötysuhde on pienellä kuormalla selvästi pienempi.

@@ -131,7 +131,7 @@ This amount of energy therefore corresponds to heating a small town for a year, 
 &400\,000\,000 : 40 \\
 &= 10\,000\,000
 \end{aligned}
-$$ litres, so about ten million litres is the right order of magnitude. The litres remain in the result, because the megajoules cancel. The difference from uranium is huge, which fits the fact that much more nuclear energy is released from the same amount of matter than in burning.
+$$ litres, so about ten million litres is the right order of magnitude. The litres remain in the result, because the megajoules cancel. The difference from uranium is huge, which fits the fact that nuclear reactions release much more energy per kilogram than burning does.
 
 ## fy2-2-L1-06
 **Find:** which of the four energies given in different units is the greatest.

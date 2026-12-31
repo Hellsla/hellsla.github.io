@@ -15,7 +15,7 @@ POT, KIN, THM = GOOD, HEAT, HOT          # potential, kinetic and thermal energy
 def hero():
     """The chapter's opening illustration: a ball bouncing ever lower across a gym floor until it lies still."""
     f = H.hero("fy21-hero", "Kuvitus: liikuntasalin puulattialla pomppiva pallo vasemmalta oikealle. Katkoviivoin piirretyt kaaret madaltuvat "
-               "pomppu pomppulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre.")
+               "pomppu pompulta, ja lopussa pallo on levossa lattialla. Jokaisessa osumakohdassa pieni lämpöväre.")
     f.rect(0, 0, 1200, 440, grad(f, "fy21h-wall", WHITE, PAPER))
     for k in range(3): f.rect(0, 40 + k * 4, 1200, 2, RULE_LIGHT)
     for x0 in (60, 900):                                                     # wall bars

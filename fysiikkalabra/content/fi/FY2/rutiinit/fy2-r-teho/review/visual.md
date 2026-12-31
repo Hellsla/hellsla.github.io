@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d18d86d7761baf00
+CONTENT-HASH: ceb8dda58cd03ca9
 
 ## Blocking
 - none
@@ -8,6 +8,7 @@ CONTENT-HASH: d18d86d7761baf00
 - none
 
 ## Checked
-- /tmp/claude-0/s/715967074895/scratchpad/vis/fy2-r-teho-360.png and fy2-r-teho-1280.png (fi | en | fi-easy, solutions open).
-- New layout: short formulas stay in the sentence, punctuation stays with its formula, no clipping or overflow seen.
-- ⇒ steps in display boxes start their own row and stay legible.
+- delta review: diff read; fi and fi-easy 360 px captures with solution open viewed; en unchanged, not opened; the changed mistake feedback is not shown in the captures, judged from the diff.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

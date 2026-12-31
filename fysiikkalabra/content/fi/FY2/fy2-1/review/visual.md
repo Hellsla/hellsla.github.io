@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8b22b7f5f09f77b4
+CONTENT-HASH: bf24cfb8be426e1f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy2-1-stage-tutki-390-3 (conclusion prompt at 390 px), judged with the diff; model answer and criteria read in inquiry.json (hidden until opened).
-- The added sentence is correct, sits inside the card and wraps without clipping; the surrounding layout holds.
+- batch delta review: diff read in full; opened open-tarkista-1280-2 (hints, feedback; wraps and KaTeX fine).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

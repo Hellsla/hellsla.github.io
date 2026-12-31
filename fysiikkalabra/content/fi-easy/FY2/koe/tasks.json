@@ -921,7 +921,7 @@
      "id": "d",
      "kind": "calc",
      "points": 7,
-     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Perustele vastauksesi laskemalla tarvittavat suureet. Käytä taulukon alla olevia tietoja.",
+     "text": "Arvioi väitettä: ”Suomessa on jo enemmän tuulivoimaa kuin ydinvoimaa, joten tuulivoima voisi korvata ydinvoiman.” Perustele vastauksesi laskemalla tuulivoiman ja ydinvoiman vuosituotannot. Käytä taulukon jälkeen annettuja tietoja.",
      "answer": [
       {
        "name": "wind",
@@ -994,7 +994,7 @@
    "title": "Lihasvoimaa vai sähköä?",
    "source": "example",
    "source_note": "Hyötysuhteet ovat tyypillisiä arvoja.",
-   "text": "Pyöräilijä polkee tunnin ajan. Hänen lihaksensa antavat polkimille tehon $150\\,\\text{W}$. Ihmisen lihasten hyötysuhde on noin $25\\,\\%$. Se tarkoittaa, että noin neljäsosa ravinnon energiasta muuttuu polkemiseksi. Sähköavusteisen pyörän akkuun mahtuu $500\\,\\text{Wh}$ energiaa. Moottorin ja voimansiirron yhteinen hyötysuhde on $80\\,\\%$. Voimansiirto on se osa pyörää, joka siirtää voiman pyörille. Banaanista saa ravintoenergiaa noin $0{,}45\\,\\text{MJ}$.",
+   "text": "Pyöräilijä polkee tunnin ajan. Hänen lihaksensa antavat polkimille tehon $150\\,\\text{W}$. Ihmisen lihasten hyötysuhde on noin $25\\,\\%$. Se tarkoittaa, että noin neljäsosa ravinnon energiasta saadaan polkemisessa hyötyenergiaksi. Sähköavusteisen pyörän akkuun mahtuu $500\\,\\text{Wh}$ energiaa. Moottorin ja voimansiirron yhteinen hyötysuhde on $80\\,\\%$. Voimansiirto on se osa pyörää, joka siirtää voiman pyörille. Banaanista saa ravintoenergiaa noin $0{,}45\\,\\text{MJ}$.",
    "parts": [
     {
      "id": "a",
@@ -1029,7 +1029,7 @@
      "id": "b",
      "kind": "calc",
      "points": 5,
-     "text": "Kuinka paljon ravintoenergiaa tunnin polkeminen kuluttaa? Kuinka monta banaania se vastaa?",
+     "text": "Kuinka paljon ravintoenergiaa tunnin polkeminen kuluttaa? Kuinka montaa banaania se vastaa?",
      "answer": [
       {
        "name": "E",
