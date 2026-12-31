@@ -157,6 +157,7 @@ Vaihe 1 (etusivu, kurssisivut KE1–KE7) on verkossa (#2186, B 1126), vaiheet 2 
 - 121.5 Linkki fysiikan etusivulta kemiaan: ei toistaiseksi (opettaja 2026-12-29, B 1153). Ei tehdä ilman opettajan uutta pyyntöä.
 - 121.8 Fysiikan lukujen kielen läpiluku (B 1190, B 1192, B 1195): kaikki yhdeksän kurssia luettu, 6 710 huomiota; korjaukset kurssikohtaisissa PR:issä (FY1 #2245, FY2 #2248, FY3 #2247, FY4 #2251, FY5 #2246, FY6 #2250, FY7 #2253, FY8 #2252, FY9 #2255). Yhdistetään #2230:n jälkeen kurssi kerrallaan. Sisältörivit (`asia.md`) opettajalle yhtenä listana, `jaetut.json`-rivit yhtenä jaettuna pakettina.
 - 121.9 Selkosuomen "oppilas" → "opiskelija" kaikille kursseille yhtenä pakettina (B 1192; FY4:ssä 33 tiedostoa, FY6:ssa 45 kohtaa). Rivin 121.8 jälkeen.
+- 121.10 Kemian sivut samalla logiikalla kuin fysiikan (opettaja 2026-12-31: "huom. ke sivut pitäisi tehdä samalla logiikalla kuin fy s.e. sielläkin olisi nuo tallenna edistyminen ja itsearviot"): tallennus, itsearvio tavoitteittain, moduulisivun Oma eteneminen ja Oma itsearvio, siirto, Jatka, haku; jaettu. Varattu: claude/121-10-ke-edistyminen.
 
 ## 122. Sanastopalkki EN+FI-kalvoissa: jäljellä oleva (opettaja 2026-12-28, B 1125)
 Palkki on kaikissa FY1–FY9:n luvuissa (B 1129, B 1130, B 1132–B 1138; raportit `docs/audits/2026-12-28-palkki-fy1/` … `-fy9/`).
