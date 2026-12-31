@@ -338,4 +338,4 @@ In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the 
 ## fy4-15-L2-12
 **Find:** the truth value of four statements.
 **Principle:** Energy is conserved: the turbine only converts the kinetic energy of the wind.
-**Model answer:** Statements 1 and 3 are true. Statement 2 is false, because much less air flows through the circle swept by a rotor that has turned sideways, and that is why the nacelle is turned to face the wind. Statement 4 is false, because energy does not arise from nothing.
+**Model answer:** Statement 1 is true, because the air gives part of its kinetic energy to the rotor and slows down. Statement 3 is true, because the rotor turns the generator, which produces electrical energy. Statement 2 is false, because much less air flows through the circle swept by a rotor that has turned sideways, and that is why the nacelle is turned to face the wind. Statement 4 is false, because energy does not arise from nothing.

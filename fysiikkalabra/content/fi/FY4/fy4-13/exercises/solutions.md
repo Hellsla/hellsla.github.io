@@ -452,4 +452,4 @@ a alas
 ## fy4-13-L1-09
 **Kysytty:** takimmaiseen laatikkoon kohdistuvat voimat.
 **Periaate:** Voimakuvioon piirretään vain ne voimat, joita muut kappaleet kohdistavat tarkasteltavaan kappaleeseen.
-**Mallivastaus:** Takimmaiseen laatikkoon vaikuttavat Maa (paino), lattia (tukivoima ja kitkavoima) ja naru (jännitysvoima eteenpäin). Voima $F$ kohdistuu etummaiseen laatikkoon, ja etummaisen laatikon paino kohdistuu etummaiseen laatikkoon.
+**Mallivastaus:** Takimmaiseen laatikkoon vaikuttavat Maa (paino), lattia (tukivoima ja kitkavoima) ja naru (jännitysvoima eteenpäin). Voima $F$ kohdistuu etummaiseen laatikkoon, ja etummaisen laatikon paino ei kohdistu takimmaiseen laatikkoon.

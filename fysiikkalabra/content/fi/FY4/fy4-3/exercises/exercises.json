@@ -131,25 +131,25 @@
         "concept"
       ],
       "text": "Bussi ajaa suoralla tiellä ja jarruttaa äkisti. Seisova matkustaja kallistuu eteenpäin.\n\nMikä selittää tämän?",
-      "answer": "Yläruumis jatkaa samalla nopeudella, koska siihen ei vaikuta voimaa, joka hidastaisi sitä yhtä nopeasti kuin bussi hidastaa jalkoja.",
+      "answer": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti kohdistu voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Yläruumis jatkaa samalla nopeudella, koska siihen ei vaikuta voimaa, joka hidastaisi sitä yhtä nopeasti kuin bussi hidastaa jalkoja.",
+          "text": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti kohdistu voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
           "feedback": "Oikein: nopeuden muuttamiseen tarvitaan voima. Lattian kitka hidastaa jalkoja, mutta yläruumiiseen voima välittyy vasta lihasten kautta.",
           "correct": true
         },
         {
-          "text": "Jarrutus työntää matkustajaa eteenpäin, koska bussin jarruttaessa matkustajaan syntyy eteenpäin suuntautuva voima.",
+          "text": "Jarrutus synnyttää matkustajaan eteenpäin suuntautuvan voiman, joka työntää häntä.",
           "feedback": "Jarrutusvoima osoittaa taaksepäin. Matkustajaan ei synny mitään eteenpäin työntävää voimaa."
         },
         {
-          "text": "Matkustajaan vaikuttaa liikkeen voima, joka jää jäljelle ja vie häntä eteenpäin, kun bussi jarruttaa.",
+          "text": "Matkustajassa säilyy liikkeen voima, joka vie häntä eteenpäin, kun bussi jarruttaa.",
           "feedback": "Liikkeellä ei ole omaa voimaa. Kappale jatkaa liikettään ilman voimaa, ja voimaa tarvitaan vain nopeuden muuttamiseen."
         },
         {
-          "text": "Matkustajan paino siirtyy jarrutuksen aikana osoittamaan eteenpäin, joten hän kallistuu bussin etuosaa kohti.",
+          "text": "Matkustajan painon suunta kääntyy jarrutuksessa eteenpäin, joten hän kallistuu bussin etuosaa kohti.",
           "feedback": "Paino osoittaa aina alaspäin. Eteenpäin kallistuminen johtuu vaakasuorasta liikkeestä, ei painon suunnasta."
         }
       ],

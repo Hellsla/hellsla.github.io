@@ -298,9 +298,9 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 ## fy4-15-L1-10
 **Kysytty:** vesivoimalan energiamuunnosten järjestys.
 **Periaate:** Energia säilyy ja muuntuu muodosta toiseen.
-**Mallivastaus:** Yläaltaan vedellä on potentiaalienergiaa. Alas virratessaan se muuttuu liike-energiaksi, joka pyörittää turbiinia. Turbiini pyörittää generaattoria, joka tuottaa sähköä. Osa energiasta muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
+**Mallivastaus:** Yläaltaan vedellä on potentiaalienergiaa. Kun vesi virtaa alas, potentiaalienergia muuttuu liike-energiaksi, ja virtaava vesi pyörittää turbiinia. Turbiini pyörittää generaattoria, joka tuottaa sähköä. Osa energiasta muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
 
 ## fy4-15-L2-12
 **Kysytty:** neljän väitteen totuusarvo.
 **Periaate:** Energia säilyy: voimala vain muuntaa tuulen liike-energiaa.
-**Mallivastaus:** Väitteet 1 ja 3 ovat tosia. Väite 2 on epätosi, koska sivuttain kääntyneen roottorin pyyhkäisemän ympyrän läpi virtaa paljon vähemmän ilmaa, ja siksi konehuone käännetään tuulta päin. Väite 4 on epätosi, koska energiaa ei synny tyhjästä.
+**Mallivastaus:** Väite 1 on tosi, koska ilma luovuttaa osan liike-energiastaan roottorille ja hidastuu. Väite 3 on tosi, koska roottori pyörittää generaattoria, joka tuottaa sähköenergiaa. Väite 2 on epätosi, koska kun roottori on sivuttain tuuleen nähden, sen pyyhkäisemän ympyrän läpi virtaa paljon vähemmän ilmaa, ja siksi konehuone käännetään tuulta päin. Väite 4 on epätosi, koska energiaa ei synny tyhjästä.

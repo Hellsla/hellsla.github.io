@@ -404,12 +404,12 @@ The data says nothing about, for example, these factors: the weather and the roa
 ## fy4-7-L1-10
 **Find:** which of the forces is conservative.
 **Principle:** A force is conservative if the work it does depends only on the starting and end points.
-**Model answer:** Weight is a conservative force. When an object is lifted from low to high along any path, the work of the weight is the same. The work of sliding friction and air resistance grows with the length of the path.
+**Model answer:** Weight is a conservative force. When an object is lifted from low to high along any path, the work of the weight is the same. The magnitude of the work of sliding friction and air resistance grows with the length of the path.
 
 ## fy4-7-L2-11
 **Find:** the truth value of four statements.
 **Principle:** The work of a conservative force depends only on the starting and end points, so on a closed path it is zero.
-**Model answer:** The work of weight depends only on the height difference, so statements 1 and 3 are true. The work of friction depends on the path, so statements 2 and 4 are false.
+**Model answer:** The work of weight depends only on the height difference, so statements 1 and 3 are true. Friction opposes the motion all the way, so statement 2 is true. Doing work alone is not enough for potential energy, so statement 4 is false.
 
 ## fy4-7-L2-12
 **Given:** $F_\mu = 12\,\text{N}$, $s_1 = 3.0\,\text{m}$ and $s_2 = 5.0\,\text{m}$

@@ -150,8 +150,8 @@
      "feedback": "Impulse is force times time, and it equals the change in momentum. A smaller force acts for a longer time, so the total impulse is the same."
     },
     {
-     "text": "The climber is lighter while the rope stretches, so the rope has to support the climber less.",
-     "feedback": "The climber's mass and weight do not change during the fall. What changes is the time it takes to stop."
+     "text": "Stopping takes longer, so the climber's momentum has time to change less.",
+     "feedback": "The initial and final velocities are the same with both ropes, so the change in momentum is the same. A longer time makes the force smaller, not the change."
     }
    ],
    "hints": [
@@ -410,7 +410,7 @@
   {
    "id": "fy4-9-L2-11",
    "level": 2,
-   "text": "An egg with a mass of $60\\,\\text{g}$ hits the floor at $4.0\\,\\text{m/s}$ and stops without bouncing (example values). A hard floor stops it in $2.0\\,\\text{ms}$ and a foam mat in $80\\,\\text{ms}$.\n\nHow many times larger is the average net force on the hard floor than on the foam mat?",
+   "text": "An egg with a mass of $60\\,\\text{g}$ hits the floor at $4.0\\,\\text{m/s}$ and stops without bouncing. A hard floor stops it in $2.0\\,\\text{ms}$ and a foam mat in $80\\,\\text{ms}$.\n\nHow many times larger is the average net force on the hard floor than on the foam mat?",
    "answer": 40,
    "unit": "",
    "tolerance": 0.02,

@@ -117,8 +117,8 @@
           "correct": true
         },
         {
-          "text": "Kinetic energy of water → potential energy of water → electrical energy → rotational energy of the turbine",
-          "feedback": "Water high up first has potential energy, and electricity is made only when the turbine turns the generator."
+          "text": "Potential energy of water → kinetic energy of water → electrical energy → rotational energy of the turbine",
+          "feedback": "Electricity is made only when the rotating turbine turns the generator."
         },
         {
           "text": "Electrical energy → rotational energy of the turbine → kinetic energy of water → potential energy of water",

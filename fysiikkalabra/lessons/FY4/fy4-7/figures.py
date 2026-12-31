@@ -246,16 +246,16 @@ def ep_kuvaaja():
 
 # Task figure of exercise L2-12: two routes from A to B seen from above; no work or result is shown.
 def reitit():
-    f = Fig("fy47-reitit", 300, "Lattia ylhäältä katsottuna. Laatikko on kohdassa A, ja sieltä kohtaan B kulkee kaksi reittiä: "
+    f = Fig("fy47-reitit", 326, "Lattia ylhäältä katsottuna. Laatikko on kohdassa A, ja sieltä kohtaan B kulkee kaksi reittiä: "
             "suora reitti, jonka pituus on 3,0 metriä, ja mutkainen reitti, jonka pituus on 5,0 metriä.")
-    f.rect(20, 16, 560, 268, SAND_LIGHT, INK, 2, 6)
+    f.rect(20, 16, 560, 294, SAND_LIGHT, INK, 2, 6)
     f.line(110, 150, 490, 150, INK, 3, "12 8")
-    f.path("M110,150 C150,30 230,40 270,120 C310,200 330,270 390,240 C430,220 440,170 490,150", "none", INK, 3)
+    f.path("M110,150 C150,1 230,13 270,113 C310,212 330,299 390,262 C430,237 440,175 490,150", "none", INK, 3)
     f.rect(70, 130, 40, 40, COPPER, INK, 2.5, 4)
     f.circle(110, 150, 6, INK); f.circle(490, 150, 6, INK)
     f.tex(90, 202, r"A", "middle"); f.tex(512, 150, r"B", "start")
     f.tex(385, 126, r"3{,}0\,\text{m}", "middle")
-    f.tex(230, 244, r"5{,}0\,\text{m}", "middle")
+    f.tex(290, 291, r"5{,}0\,\text{m}", "end")
     return f.svg()
 
 

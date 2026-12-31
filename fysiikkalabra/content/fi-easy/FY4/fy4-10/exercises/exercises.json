@@ -100,7 +100,7 @@
    "kind": [
     "concept"
    ],
-   "text": "Kaksi vaunua törmää suoralla, vaakasuoralla radalla. Kitkaa ei oteta huomioon.\n\nMiksi vaunujen liikemäärät yhteensä ovat törmäyksen jälkeen samat kuin ennen sitä?",
+   "text": "Kaksi vaunua törmää suoralla, vaakasuoralla radalla. Kitkaa ja ilmanvastusta ei oteta huomioon.\n\nMiksi vaunujen liikemäärät yhteensä ovat törmäyksen jälkeen samat kuin ennen sitä?",
    "answer": "Vaunut vaikuttavat toisiinsa yhtä suurilla, vastakkaisilla voimilla yhtä kauan, joten muutokset kumoavat toisensa.",
    "unit": "",
    "tolerance": 0.02,
@@ -112,11 +112,11 @@
     },
     {
      "text": "Kummankaan vaunun nopeus ei muutu törmäyksessä, joten niiden liikemäärätkään eivät muutu.",
-     "feedback": "Kummankin vaunun nopeus yleensä muuttuu. Liikemäärät yhteensä pysyvät samana."
+     "feedback": "Kummankin vaunun nopeus muuttuu törmäyksessä. Liikemäärät yhteensä pysyvät samana."
     },
     {
      "text": "Kevyempään vaunuun vaikuttaa suurempi voima, joten raskaampi vaunu ei menetä liikemäärää.",
-     "feedback": "Vaunuihin vaikuttaa yhtä suuri voima. Kevyemmän vaunun nopeus vain muuttuu enemmän."
+     "feedback": "Kumpaankin vaunuun vaikuttaa yhtä suuri voima. Kevyemmän vaunun nopeus vain muuttuu enemmän."
     },
     {
      "text": "Vaunujen liike-energia säilyy törmäyksessä, ja siksi myös niiden liikemäärät yhteensä säilyvät.",

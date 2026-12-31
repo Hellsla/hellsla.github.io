@@ -100,7 +100,7 @@
    "kind": [
     "concept"
    ],
-   "text": "Two carts collide on a straight, horizontal track, and friction is neglected.\n\nWhy is the total momentum of the carts the same after the collision as before it?",
+   "text": "Two carts collide on a straight, horizontal track, and friction and air resistance are neglected.\n\nWhy is the total momentum of the carts the same after the collision as before it?",
    "answer": "The carts exert equal and opposite forces on each other for equally long, so the changes in momentum cancel.",
    "unit": "",
    "tolerance": 0.02,
@@ -112,7 +112,7 @@
     },
     {
      "text": "Neither cart's velocity changes in the collision, so their momenta do not change either.",
-     "feedback": "The velocity of each cart usually changes. The conserved quantity is their total momentum."
+     "feedback": "The velocity of each cart changes in the collision. The conserved quantity is their total momentum."
     },
     {
      "text": "A larger force acts on the lighter cart, so the heavier cart does not lose momentum.",

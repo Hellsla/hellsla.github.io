@@ -151,30 +151,30 @@
         "concept"
       ],
       "text": "Konservatiivinen voima tarkoittaa voimaa, jonka tekemä työ ei riipu reitistä.\n\nMikä seuraavista voimista on konservatiivinen?",
-      "answer": "Paino",
+      "answer": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Paino",
+          "text": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
           "feedback": "Oikein. Painon tekemä työ riippuu vain korkeuserosta, ei reitistä. Siksi painoon liittyy potentiaalienergia (paikkaan liittyvä energia).",
           "correct": true
         },
         {
-          "text": "Liukukitka",
-          "feedback": "Mitä pidempi reitti, sitä suurempi on liukukitkan työ. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
+          "text": "Liukukitka, koska se on koko matkan yhtä suuri.",
+          "feedback": "Mitä pidempi reitti, sitä suurempi on liukukitkan työn suuruus. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
         },
         {
-          "text": "Ilmanvastus",
+          "text": "Ilmanvastus, koska se vastustaa liikettä molempiin suuntiin.",
           "feedback": "Ilmanvastus vastustaa liikettä koko matkan. Siksi sen työ riippuu reitistä."
         },
         {
-          "text": "Käden työntövoima",
-          "feedback": "Työntövoiman voi valita vapaasti. Siksi sen työ ei riipu vain alku- ja loppukohdasta."
+          "text": "Käden työntövoima, koska käsi voi tuoda kappaleen takaisin lähtökohtaan.",
+          "feedback": "Työntäjä päättää työntövoiman suuruuden ja suunnan. Voima ei riipu vain kappaleen paikasta. Siksi työ voi olla eri reiteillä erisuuri."
         }
       ],
       "hints": [
-        "Mihin voimaan liittyy potentiaalienergia?"
+        "Vertaa kahta eri pituista reittiä, joilla on samat alku- ja loppukohdat. Minkä voiman työ ei muutu?"
       ]
     }
   ],
@@ -406,7 +406,7 @@
         "concept"
       ],
       "text": "Kirja nostetaan lattialta hyllylle.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
-      "answer": "1 tosi, 2 epätosi, 3 tosi, 4 epätosi",
+      "answer": "1 tosi, 2 tosi, 3 tosi, 4 epätosi",
       "unit": "",
       "tolerance": 0.02,
       "statements": [
@@ -416,9 +416,9 @@
           "feedback": "Tosi: painon työ riippuu vain korkeuserosta."
         },
         {
-          "text": "Jos kirja liukuu pöytää pitkin, kitkan työ ei riipu reitin pituudesta.",
-          "true": false,
-          "feedback": "Epätosi: mitä pidempi reitti, sitä suuremman työn kitka tekee."
+          "text": "Kirja työnnetään pöydällä lenkin ympäri takaisin lähtökohtaan. Kitkan kokonaistyö ei ole nolla.",
+          "true": true,
+          "feedback": "Tosi: kitka vastustaa liikettä koko lenkin ajan. Siksi sen työ on koko ajan negatiivinen eikä kumoudu."
         },
         {
           "text": "Kun kirja nostetaan ja lasketaan takaisin lähtökohtaan, painon kokonaistyö on nolla.",
@@ -438,7 +438,7 @@
     {
       "id": "fy4-7-L2-12",
       "level": 2,
-      "text": "Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti on $3{,}0\\,\\text{m}$ pitkä ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima on $12\\,\\text{N}$ molemmilla reiteillä. Ilmanvastusta ei oteta huomioon.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
+      "text": "Laatikko liu'utetaan lattiaa pitkin kohdasta A kohtaan B kahta eri reittiä. Suora reitti on $3{,}0\\,\\text{m}$ pitkä ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima on $12\\,\\text{N}$ molemmilla reiteillä. Ilmanvastusta ei oteta huomioon.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
       "answer": 24,
       "unit": "J",
       "tolerance": 0.02,

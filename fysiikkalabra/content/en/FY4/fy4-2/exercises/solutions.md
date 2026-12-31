@@ -287,9 +287,9 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 **Principle:** An object starting from rest falls with uniformly accelerated motion, so $h = \tfrac{1}{2}\,g t^2$. The average of several measurements reduces the random error.
 **Formula:** $h = \tfrac{1}{2}\,g t^2$, so $g = \dfrac{2h}{t^2}$, where $t$ is the average of the times.
 **Conversions:** All values are in SI units. No conversions are needed.
-**Substitution:** $$\begin{aligned} &t = \dfrac{0.497\,\text{s} + 0.492\,\text{s} + 0.493\,\text{s}}{3} \\ &= 0.494\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1.20\,\text{m}}{(0.494\,\text{s})^2} \\ &= 9.835\,\text{m/s}^2 \end{aligned}$$
+**Substitution:** $$\begin{aligned} &t = \dfrac{0.497\,\text{s} + 0.492\,\text{s} + 0.493\,\text{s}}{3} \\ &= 0.494\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1.20\,\text{m}}{(0.494\,\text{s})^2} \\ &= 9.8346\,\text{m/s}^2 \end{aligned}$$
 **Answer:** $9.83\,\text{m/s}^2$, three significant figures like the given values.
-**Reasonableness:** The result differs from the table value $9.81\,\text{m/s}^2$ by only about $0.2\,\%$.
+**Reasonableness:** The result differs from the table value $9.81\,\text{m/s}^2$ by only about $0.3\,\%$.
 
 ## fy4-2-L2-09
 **Given:** $v_1 = -6.0\,\text{m/s}$, $v_2 = -2.0\,\text{m/s}$ and $\Delta t = 4.0\,\text{s}$

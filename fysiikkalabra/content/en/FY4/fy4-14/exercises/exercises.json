@@ -159,42 +159,42 @@
       ]
     },
     {
-      "id": "fy4-14-L1-10",
-      "level": 1,
-      "kind": [
-        "concept"
-      ],
-      "text": "A ball is thrown straight up. The air is still.\n\nWhich option shows correctly the forces acting on the ball at the highest point?",
-      "answer": "Weight only.",
-      "unit": "",
-      "tolerance": 0.02,
-      "choices": [
-        {
-          "text": "Weight only.",
-          "figure": "fy4-14/laki-paino",
-          "feedback": "Correct: at the highest point the velocity of the ball is momentarily zero, so there is no air resistance either. Weight acts all the time.",
-          "correct": true
-        },
-        {
-          "text": "Weight downwards and air resistance upwards.",
-          "figure": "fy4-14/laki-ylos",
-          "feedback": "Air resistance arises from motion relative to the air. At the highest point the ball is momentarily at rest, so air resistance is zero."
-        },
-        {
-          "text": "Weight downwards and air resistance downwards.",
-          "figure": "fy4-14/laki-alas",
-          "feedback": "On the way up air resistance points downwards, but at the highest point the velocity is zero and air resistance vanishes."
-        },
-        {
-          "text": "No force at all, because the ball stops for a moment.",
-          "figure": "fy4-14/laki-ei",
-          "feedback": "Stopping for a moment does not remove forces. Weight still acts and makes the ball fall."
-        }
-      ],
-      "hints": [
-        "What does air resistance depend on?"
-      ],
-      "fbd": "select"
+     "id": "fy4-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A ball is thrown straight up. The air is still, and the buoyancy of air is neglected.\n\nWhich option shows correctly the forces acting on the rising ball?",
+     "answer": "Weight downwards and air resistance downwards.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Weight downwards and air resistance downwards.",
+       "figure": "fy4-14/laki-alas",
+       "feedback": "Correct: the ball is rising, so air resistance opposes the motion and points downwards. Weight acts all the time.",
+       "correct": true
+      },
+      {
+       "text": "Weight downwards and air resistance upwards.",
+       "figure": "fy4-14/laki-ylos",
+       "feedback": "Air resistance opposes motion relative to the air. A rising ball moves upwards, so air resistance points downwards."
+      },
+      {
+       "text": "Weight only.",
+       "figure": "fy4-14/laki-paino",
+       "feedback": "A rising ball moves relative to the air, so air resistance also acts on it."
+      },
+      {
+       "text": "Weight and air resistance downwards and the force of the throw upwards.",
+       "figure": "fy4-14/laki-heitto",
+       "feedback": "The hand pushes the ball only while it touches the ball. After that no force acts upwards."
+      }
+     ],
+     "hints": [
+      "In which direction does the ball move, and which objects exert a force on it?"
+     ],
+     "fbd": "select"
     }
   ],
   "level2": [

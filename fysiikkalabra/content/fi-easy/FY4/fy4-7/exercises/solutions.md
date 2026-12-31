@@ -384,17 +384,17 @@ Aineisto ei kerro esimerkiksi näistä asioista: sää ja tien pinta (kitka), n�
 ## fy4-7-L1-10
 **Kysytty:** mikä voimista on konservatiivinen.
 **Periaate:** Voima on konservatiivinen, jos sen tekemä työ riippuu vain alku- ja loppukohdasta.
-**Mallivastaus:** Paino on konservatiivinen voima. Kun kappale nostetaan alhaalta ylös mitä tahansa reittiä, painon työ on sama. Liukukitkan ja ilmanvastuksen työ kasvaa, kun reitti pitenee.
+**Mallivastaus:** Paino on konservatiivinen voima. Kun kappale nostetaan alhaalta ylös mitä tahansa reittiä, painon työ on sama. Liukukitkan ja ilmanvastuksen työn suuruus kasvaa, kun reitti pitenee.
 
 ## fy4-7-L2-11
 **Kysytty:** ovatko neljä väitettä tosia vai epätosia.
 **Periaate:** Konservatiivisen voiman työ riippuu vain alku- ja loppukohdasta. Siksi suljetulla reitillä (takaisin lähtökohtaan) työ on nolla.
-**Mallivastaus:** Painon työ riippuu vain korkeuserosta, joten väitteet 1 ja 3 ovat tosia. Kitkan työ riippuu reitistä, joten väitteet 2 ja 4 ovat epätosia.
+**Mallivastaus:** Painon työ riippuu vain korkeuserosta, joten väitteet 1 ja 3 ovat tosia. Kitka vastustaa liikettä koko matkan, joten väite 2 on tosi. Pelkkä työn tekeminen ei riitä potentiaalienergiaan, joten väite 4 on epätosi.
 
 ## fy4-7-L2-12
 **Annettu:** $F_\mu = 12\,\text{N}$, $s_1 = 3{,}0\,\text{m}$ ja $s_2 = 5{,}0\,\text{m}$
-**Kysytty:** ero sisäenergiaksi muuttuvassa energiassa, $\Delta E$, yksikössä $\text{J}$
-**Periaate:** Kitka tekee liikettä vastaan työn, jonka suuruus on $F_\mu s$. Saman verran mekaanista energiaa muuttuu sisäenergiaksi. Se siirtyy lämpönä ympäristöön.
+**Kysytty:** kuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi, $\Delta E$, yksikössä $\text{J}$
+**Periaate:** Kitka vastustaa liikettä ja tekee työn, jonka suuruus on $F_\mu s$. Saman verran mekaanista energiaa muuttuu sisäenergiaksi. Se siirtyy lämpönä ympäristöön.
 **Kaava:** $\Delta E = F_\mu s_2 - F_\mu s_1$, joten $\Delta E = F_\mu (s_2 - s_1)$
 **Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5{,}0\,\text{m} - 3{,}0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$

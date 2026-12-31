@@ -131,12 +131,12 @@
         "concept"
       ],
       "text": "Bussi ajaa suoralla tiellä ja jarruttaa yhtäkkiä. Seisova matkustaja kallistuu eteenpäin.\n\nMikä selittää tämän?",
-      "answer": "Yläruumis jatkaa samalla nopeudella, koska mikään voima ei hidasta sitä yhtä nopeasti kuin bussi hidastaa jalkoja.",
+      "answer": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti vaikuta voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Yläruumis jatkaa samalla nopeudella, koska mikään voima ei hidasta sitä yhtä nopeasti kuin bussi hidastaa jalkoja.",
+          "text": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti vaikuta voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
           "feedback": "Oikein. Nopeuden muuttamiseen tarvitaan voima. Lattian kitka hidastaa jalkoja. Yläruumiiseen voima siirtyy vasta lihasten kautta.",
           "correct": true
         },

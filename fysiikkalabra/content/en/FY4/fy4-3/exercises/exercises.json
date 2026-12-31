@@ -131,21 +131,21 @@
         "concept"
       ],
       "text": "A bus is driving on a straight road and brakes suddenly. A standing passenger leans forwards.\n\nWhat explains this?",
-      "answer": "The upper body keeps the same velocity, because no force slows it as quickly as the bus slows the feet.",
+      "answer": "The upper body keeps almost the same velocity for a moment, because no force acts on it at once that would slow it as much as the friction of the floor slows the feet.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The upper body keeps the same velocity, because no force slows it as quickly as the bus slows the feet.",
+          "text": "The upper body keeps almost the same velocity for a moment, because no force acts on it at once that would slow it as much as the friction of the floor slows the feet.",
           "feedback": "Correct: a force is needed to change velocity. The friction of the floor slows the feet, but the force reaches the upper body only through the muscles.",
           "correct": true
         },
         {
-          "text": "Braking pushes the passenger forwards, because when the bus brakes, a forward force arises on the passenger.",
+          "text": "Braking creates a forward force on the passenger, which pushes them.",
           "feedback": "The braking force points backwards. No forward-pushing force arises on the passenger."
         },
         {
-          "text": "A force of motion acts on the passenger, remains and carries the passenger forwards when the bus brakes.",
+          "text": "A force of motion stays in the passenger and carries them forwards when the bus brakes.",
           "feedback": "Motion has no force of its own. An object continues to move without a force, and a force is needed only to change the velocity."
         },
         {

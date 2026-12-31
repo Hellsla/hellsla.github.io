@@ -304,5 +304,5 @@ Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa, ja molemm
 **Kaava:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p : \Delta t_1}{\Delta p : \Delta t_2}$, joten $\dfrac{F_1}{F_2} = \dfrac{\Delta t_2}{\Delta t_1}$
 **Muunnokset:** Ajat ovat samassa yksikössä, joten muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\dfrac{F_1}{F_2} = \dfrac{80\,\text{ms}}{2{,}0\,\text{ms}} \\ &= 40 \end{aligned}$$
-**Vastaus:** $40$, eli kovalla lattialla voima on noin $40$-kertainen. Suhteeseen ei tarvita munan massaa eikä nopeutta.
+**Vastaus:** $40$, kaksi merkitsevää numeroa kuten annetuissa ajoissa. Kovalla lattialla voima on siis noin $40$-kertainen. Suhteeseen ei tarvita munan massaa eikä nopeutta.
 **Järkevyys:** Voimat itse ovat noin $120\,\text{N}$ ja $3{,}0\,\text{N}$, ja $120 : 3{,}0 = 40$.

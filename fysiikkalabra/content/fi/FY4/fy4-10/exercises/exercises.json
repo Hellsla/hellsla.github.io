@@ -100,7 +100,7 @@
    "kind": [
     "concept"
    ],
-   "text": "Kaksi vaunua törmää suoralla, vaakasuoralla radalla, ja kitka jätetään huomiotta.\n\nMiksi vaunujen yhteenlaskettu liikemäärä on törmäyksen jälkeen sama kuin ennen sitä?",
+   "text": "Kaksi vaunua törmää suoralla, vaakasuoralla radalla, ja kitka ja ilmanvastus jätetään huomiotta.\n\nMiksi vaunujen yhteenlaskettu liikemäärä on törmäyksen jälkeen sama kuin ennen sitä?",
    "answer": "Vaunut kohdistavat toisiinsa yhtä suuret ja vastakkaiset voimat yhtä kauan, joten liikemäärien muutokset kumoavat toisensa.",
    "unit": "",
    "tolerance": 0.02,
@@ -112,15 +112,15 @@
     },
     {
      "text": "Kummankaan vaunun nopeus ei muutu törmäyksessä, joten myöskään niiden liikemäärät eivät muutu.",
-     "feedback": "Kummankin vaunun nopeus yleensä muuttuu. Säilyvä suure on niiden yhteenlaskettu liikemäärä."
+     "feedback": "Kummankin vaunun nopeus muuttuu törmäyksessä. Säilyvä suure on niiden yhteenlaskettu liikemäärä."
     },
     {
      "text": "Kevyempään vaunuun kohdistuu suurempi voima, joten raskaampi vaunu ei menetä liikemäärää.",
-     "feedback": "Vaunuihin vaikuttaa yhtä suuri voima. Kevyemmän vaunun nopeus vain muuttuu enemmän."
+     "feedback": "Kumpaankin vaunuun vaikuttaa yhtä suuri voima. Kevyemmän vaunun nopeus vain muuttuu enemmän."
     },
     {
      "text": "Vaunujen liike-energia säilyy törmäyksessä, ja siksi myös niiden yhteenlaskettu liikemäärä säilyy.",
-     "feedback": "Kimmottomassa törmäyksessä liike-energiaa muuttuu muuksi energiaksi, mutta kokonaisliikemäärä säilyy silti."
+     "feedback": "Kimmottomassa törmäyksessä osa liike-energiasta muuttuu muiksi energian muodoiksi, mutta kokonaisliikemäärä säilyy silti."
     }
    ],
    "hints": [

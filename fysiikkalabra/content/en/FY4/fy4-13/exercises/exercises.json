@@ -136,15 +136,15 @@
         {
           "text": "Weight, the floor's normal force, the floor's friction force and the pulling force $F$ forwards.",
           "figure": "fy4-13/taka-f",
-          "feedback": "The force $F$ does not act on the rear crate. Only the string tension acts on it."
+          "feedback": "The force $F$ does not act on the rear crate. Only the string tension pulls it forwards."
         },
         {
-          "text": "Weight, normal force, friction force, string tension and the force $F$ forwards.",
+          "text": "Weight, the floor's normal force, the floor's friction force, string tension and the force $F$ forwards.",
           "figure": "fy4-13/taka-tf",
-          "feedback": "The force $F$ belongs in the diagram of the front crate. It acts on the rear one only through the string, so it is not marked twice."
+          "feedback": "The force $F$ belongs in the diagram of the front crate. Only the string pulls the rear crate forwards, and its tension is smaller than $F$."
         },
         {
-          "text": "Weight, normal force, friction force and the weight of the front crate.",
+          "text": "Weight, the floor's normal force, the floor's friction force and the weight of the front crate.",
           "figure": "fy4-13/taka-g",
           "feedback": "The weight of the front crate acts on the front crate, not on the rear one. In addition, the string tension is missing."
         }

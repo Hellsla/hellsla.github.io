@@ -353,6 +353,6 @@ Alussa nopeus on nolla ja ilmanvastus nolla, ja siksi alun kulmakerroin on lähe
 Rajanopeus $48\,\text{m/s}$ on pienempi kuin noin $53\,\text{m/s}$, jonka luvun kuvaajan malli antaisi samalle massalle, koska tämä hyppääjä putoaa leveämmässä asennossa (suurempi poikkipinta-ala, esimerkiksi väljä puku) kuin kuvaajan hyppääjät.
 
 ## fy4-14-L1-10
-**Kysytty:** palloon lakipisteessä vaikuttavat voimat.
-**Periaate:** Ilmanvastus vastustaa liikettä ilman suhteen ja on nolla, kun kappale ei liiku ilman suhteen.
-**Mallivastaus:** Palloon vaikuttaa vain paino, koska nopeus on lakipisteessä hetken nolla ja ilma on tyyni. Siksi pallon kiihtyvyys on lakipisteessä $g$ alaspäin.
+**Kysytty:** nousevaan palloon vaikuttavat voimat.
+**Periaate:** Ilmanvastus vastustaa liikettä ilman suhteen. Voiman kohdistaa aina jokin toinen kappale.
+**Mallivastaus:** Palloon vaikuttavat paino ja ilmanvastus, molemmat alaspäin. Käsi ei enää koske palloon, joten ylöspäin ei vaikuta mitään voimaa.

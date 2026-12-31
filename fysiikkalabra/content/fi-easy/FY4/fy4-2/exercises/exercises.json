@@ -176,7 +176,7 @@
       "choices": [
         {
           "text": "Negatiivinen, nolla, positiivinen",
-          "feedback": "Oikein. Ensin nopeus alaspäin kasvaa, joten muutos osoittaa alas. Tasaisella nopeudella muutosta ei ole. Kun hissi hidastaa, muutos osoittaa ylös.",
+          "feedback": "Oikein. Ensin alaspäin suuntautuva nopeus kasvaa, joten muutos osoittaa alas. Tasaisella nopeudella muutosta ei ole. Kun hissi hidastaa, muutos osoittaa ylös.",
           "correct": true
         },
         {
@@ -185,7 +185,7 @@
         },
         {
           "text": "Positiivinen, nolla, negatiivinen",
-          "feedback": "Positiivinen ei tarkoita, että vauhti kasvaa. Positiivinen suunta on ylös. Kun nopeus alaspäin kasvaa, muutos osoittaa alas."
+          "feedback": "Positiivinen ei tarkoita, että vauhti kasvaa. Positiivinen suunta on ylös. Kun alaspäin suuntautuva nopeus kasvaa, muutos osoittaa alas."
         },
         {
           "text": "Negatiivinen, negatiivinen, nolla",
@@ -193,14 +193,14 @@
         }
       ],
       "hints": [
-        "Mieti joka vaiheessa, mihin suuntaan nopeus muuttuu."
+        "Mieti jokaisessa vaiheessa, mihin suuntaan nopeus muuttuu."
       ],
       "figure": "fy4-2/hissi"
     },
     {
       "id": "fy4-2-L1-12",
       "level": 1,
-      "text": "Opiskelija pudotti pientä teräskuulaa levosta, eli kuula oli aluksi paikallaan. Putoamiskorkeus oli $1{,}20\\,\\text{m}$. Opiskelija mittasi putoamisajan kolme kertaa valoporteilla (laite mittaa ajan, kun kappale ohittaa sen). Ajat (esimerkkiaineisto) ovat $0{,}497\\,\\text{s}$, $0{,}492\\,\\text{s}$ ja $0{,}493\\,\\text{s}$. Ilmanvastusta ei oteta huomioon.\n\nMääritä putoamiskiihtyvyys aikojen keskiarvon avulla.",
+      "text": "Opiskelija pudotti pientä teräskuulaa levosta, eli kuula oli aluksi paikallaan. Putoamiskorkeus oli $1{,}20\\,\\text{m}$. Opiskelija mittasi putoamisajan kolme kertaa valoporteilla (laite mittaa ajan, kun kappale ohittaa sen). Mitatut ajat olivat $0{,}497\\,\\text{s}$, $0{,}492\\,\\text{s}$ ja $0{,}493\\,\\text{s}$. Ilmanvastusta ei oteta huomioon.\n\nMääritä putoamiskiihtyvyys aikojen keskiarvon avulla.",
       "answer": 9.83,
       "unit": "m/s²",
       "tolerance": 0.02,
@@ -416,6 +416,7 @@
       "tolerance": 0.02,
       "figure": "fy4-2/pyorailija",
       "mistakes": [
+        {"value": -2.0, "feedback": "Alkunopeus on negatiivinen. Vähennä siis $-6{,}0\\,\\text{m/s}$."},
         {
           "value": -1.0,
           "feedback": "Nopeuden muutos on loppunopeus miinus alkunopeus: $-2{,}0\\,\\text{m/s} - (-6{,}0\\,\\text{m/s})$."

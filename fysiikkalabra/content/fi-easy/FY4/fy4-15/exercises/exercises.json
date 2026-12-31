@@ -117,8 +117,8 @@
           "correct": true
         },
         {
-          "text": "Veden liike-energia → veden potentiaalienergia → sähköenergia → turbiinin pyörimisliikkeen energia",
-          "feedback": "Ylhäällä olevalla vedellä on ensin potentiaalienergiaa. Sähkö syntyy vasta, kun turbiini pyörittää generaattoria."
+          "text": "Veden potentiaalienergia → veden liike-energia → sähköenergia → turbiinin pyörimisliikkeen energia",
+          "feedback": "Sähkö syntyy vasta, kun pyörivä turbiini pyörittää generaattoria."
         },
         {
           "text": "Sähköenergia → turbiinin pyörimisliikkeen energia → veden liike-energia → veden potentiaalienergia",
@@ -399,7 +399,7 @@
           "feedback": "Tosi: ilma antaa osan liike-energiastaan roottorille, joten sen nopeus pienenee."
         },
         {
-          "text": "Voimalan roottorin voi jättää mihin asentoon tahansa tuulen suuntaan nähden, ja sen läpi virtaa silti yhtä paljon ilmaa.",
+          "text": "Roottorin läpi virtaa yhtä paljon ilmaa, olipa se missä asennossa tahansa tuuleen nähden.",
           "true": false,
           "feedback": "Epätosi: jos roottori on sivuttain tuuleen nähden, sen läpi virtaa paljon vähemmän ilmaa. Siksi konehuone (voimalan yläosa) käännetään tuulta päin."
         },

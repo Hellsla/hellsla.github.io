@@ -338,5 +338,5 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 **Formula:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p : \Delta t_1}{\Delta p : \Delta t_2}$, so $\dfrac{F_1}{F_2} = \dfrac{\Delta t_2}{\Delta t_1}$
 **Conversions:** The times are in the same unit, so no conversions are needed.
 **Substitution:** $$\begin{aligned} &\dfrac{F_1}{F_2} = \dfrac{80\,\text{ms}}{2.0\,\text{ms}} \\ &= 40 \end{aligned}$$
-**Answer:** $40$, so on the hard floor the force is about $40$ times larger. The ratio needs neither the mass of the egg nor its speed.
+**Answer:** $40$, two significant figures like the given times. So on the hard floor the force is about $40$ times larger. The ratio needs neither the mass of the egg nor its speed.
 **Reasonableness:** The forces themselves are about $120\,\text{N}$ and $3.0\,\text{N}$, and $120 : 3.0 = 40$.

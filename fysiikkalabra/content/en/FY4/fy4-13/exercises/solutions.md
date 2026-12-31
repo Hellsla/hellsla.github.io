@@ -480,4 +480,4 @@ a alas
 ## fy4-13-L1-09
 **Find:** the forces acting on the rear crate.
 **Principle:** A force diagram shows only the forces that other objects exert on the object being studied.
-**Model answer:** The Earth (weight), the floor (normal force and friction) and the string (tension forwards) act on the rear crate. The force $F$ acts on the front crate, and the weight of the front crate acts on the front crate.
+**Model answer:** The Earth (weight), the floor (normal force and friction) and the string (tension forwards) act on the rear crate. The force $F$ acts on the front crate, and the weight of the front crate does not act on the rear one.

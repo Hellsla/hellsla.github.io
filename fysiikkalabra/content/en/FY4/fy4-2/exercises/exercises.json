@@ -200,7 +200,7 @@
     {
       "id": "fy4-2-L1-12",
       "level": 1,
-      "text": "A student dropped a small steel ball from rest from a height of $1.20\\,\\text{m}$ and measured the fall time three times with photogates. The times (example data) are $0.497\\,\\text{s}$, $0.492\\,\\text{s}$ and $0.493\\,\\text{s}$. Air resistance is neglected.\n\nDetermine the acceleration of free fall using the average of the times.",
+      "text": "A student dropped a small steel ball from rest from a height of $1.20\\,\\text{m}$ and measured the fall time three times with photogates. The measured times were $0.497\\,\\text{s}$, $0.492\\,\\text{s}$ and $0.493\\,\\text{s}$. Air resistance is neglected.\n\nDetermine the acceleration of free fall using the average of the times.",
       "answer": 9.83,
       "unit": "m/s²",
       "tolerance": 0.02,
@@ -416,6 +416,7 @@
       "tolerance": 0.02,
       "figure": "fy4-2/pyorailija",
       "mistakes": [
+        {"value": -2.0, "feedback": "The initial velocity is negative: what you subtract is $-6.0\\,\\text{m/s}$."},
         {
           "value": -1.0,
           "feedback": "The change in velocity is the final velocity minus the initial velocity, $-2.0\\,\\text{m/s} - (-6.0\\,\\text{m/s})$."

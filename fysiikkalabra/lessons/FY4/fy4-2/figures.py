@@ -439,7 +439,6 @@ def kuula_portit():
         f.line(160, y, 228, y, IRON, 5)
         f.rect(228, y - 14, 16, 28, IRON, INK, 2, 3); f.rect(316, y - 14, 16, 28, IRON, INK, 2, 3)
         f.line(244, y + 9, 316, y + 9, HOT, 2, "5 4")
-        f.line(244, y + 16, 316, y + 16, IRON, 3)
     f.circle(280, 66, 13, ALUMINIUM, INK, 2.5); f.circle(276, 62, 4, WHITE)
     f.arrow(390, 175, 390, 70, INK, 2, 11); f.arrow(390, 175, 390, 280, INK, 2, 11)
     f.line(336, 70, 402, 70, MUTED, 1.5, "6 5"); f.line(336, 280, 402, 280, MUTED, 1.5, "6 5")

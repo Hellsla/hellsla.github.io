@@ -131,7 +131,7 @@
    "kind": [
     "concept"
    ],
-   "text": "Kiipeilijä putoaa, ja dynaaminen kiipeilyköysi venyy pysäyttäessään putoamisen. Oletetaan, että sekä venyvällä köydellä että lähes venymättömällä köydellä kiipeilijällä on sama nopeus, kun köysi alkaa kiristyä, ja että hän pysähtyy lopuksi.\n\nMiksi venyvän köyden voima kiipeilijään on keskimäärin pienempi?",
+   "text": "Kiipeilijä putoaa, ja dynaaminen kiipeilyköysi pysäyttää putoamisen venymällä. Verrataan venyvää köyttä lähes venymättömään. Kummassakin tapauksessa kiipeilijän nopeus on sama, kun köysi alkaa kiristyä, ja lopulta hän pysähtyy.\n\nMiksi venyvän köyden voima kiipeilijään on keskimäärin pienempi?",
    "answer": "Pysäyttäminen kestää pidempään, joten sama liikemäärän muutos syntyy pienemmällä kokonaisvoimalla.",
    "unit": "",
    "tolerance": 0.02,
@@ -150,8 +150,8 @@
      "feedback": "Impulssi on voiman ja ajan tulo, ja se on yhtä suuri kuin liikemäärän muutos. Pienempi voima vaikuttaa pidempään, joten kokonaisimpulssi on sama."
     },
     {
-     "text": "Kiipeilijä on köyden venyessä kevyempi, joten köyden tarvitsee kannatella häntä vähemmän.",
-     "feedback": "Kiipeilijän massa ja paino eivät muutu putoamisen aikana. Muutos on pysäyttämiseen kuluvassa ajassa."
+     "text": "Pysäyttäminen kestää pidempään, joten kiipeilijän liikemäärä ehtii muuttua vähemmän.",
+     "feedback": "Alku- ja loppunopeus ovat samat kummallakin köydellä, joten liikemäärän muutos on sama. Pidempi aika pienentää voimaa, ei muutosta."
     }
    ],
    "hints": [
@@ -410,7 +410,7 @@
   {
    "id": "fy4-9-L2-11",
    "level": 2,
-   "text": "Kananmuna, jonka massa on $60\\,\\text{g}$, osuu lattiaan nopeudella $4{,}0\\,\\text{m/s}$ ja pysähtyy kimpoamatta (esimerkkiarvot). Kova lattia pysäyttää sen ajassa $2{,}0\\,\\text{ms}$ ja vaahtomuovimatto ajassa $80\\,\\text{ms}$.\n\nKuinka moninkertainen keskimääräinen kokonaisvoima on kovalla lattialla vaahtomuovimattoon verrattuna?",
+   "text": "Kananmuna, jonka massa on $60\\,\\text{g}$, osuu lattiaan nopeudella $4{,}0\\,\\text{m/s}$ ja pysähtyy kimpoamatta. Kova lattia pysäyttää sen ajassa $2{,}0\\,\\text{ms}$ ja vaahtomuovimatto ajassa $80\\,\\text{ms}$.\n\nKuinka moninkertainen keskimääräinen kokonaisvoima on kovalla lattialla vaahtomuovimattoon verrattuna?",
    "answer": 40,
    "unit": "",
    "tolerance": 0.02,

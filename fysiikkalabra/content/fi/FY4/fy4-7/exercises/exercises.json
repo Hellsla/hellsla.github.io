@@ -151,30 +151,30 @@
         "concept"
       ],
       "text": "Mikä seuraavista voimista on konservatiivinen?",
-      "answer": "Paino",
+      "answer": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Paino",
+          "text": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
           "feedback": "Oikein: painon tekemä työ riippuu vain korkeuserosta, ei reitistä. Siksi painoon liittyy potentiaalienergia.",
           "correct": true
         },
         {
-          "text": "Liukukitka",
-          "feedback": "Liukukitkan työ on sitä suurempi, mitä pidempi reitti on. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
+          "text": "Liukukitka, koska se on koko matkan ajan yhtä suuri.",
+          "feedback": "Liukukitkan työn suuruus on sitä suurempi, mitä pidempi reitti on. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
         },
         {
-          "text": "Ilmanvastus",
+          "text": "Ilmanvastus, koska se vastustaa liikettä kumpaankin suuntaan.",
           "feedback": "Ilmanvastus vastustaa liikettä koko matkan, joten sen työ riippuu reitistä."
         },
         {
-          "text": "Käden työntövoima",
-          "feedback": "Työntövoiman voi valita vapaasti, joten sen työ ei riipu pelkästään alku- ja loppukohdasta."
+          "text": "Käden työntövoima, koska käsi voi palauttaa kappaleen lähtökohtaan.",
+          "feedback": "Työntövoiman suuruus ja suunta riippuvat työntäjästä, eivät pelkästään kappaleen paikasta, joten sen työ voi olla eri reiteillä erisuuri."
         }
       ],
       "hints": [
-        "Mihin voimaan liittyy potentiaalienergia?"
+        "Vertaa kahta eri pituista reittiä samojen päätepisteiden välillä. Minkä voiman työ ei muutu?"
       ]
     }
   ],
@@ -406,7 +406,7 @@
         "concept"
       ],
       "text": "Kirja nostetaan lattialta hyllylle.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
-      "answer": "1 tosi, 2 epätosi, 3 tosi, 4 epätosi",
+      "answer": "1 tosi, 2 tosi, 3 tosi, 4 epätosi",
       "unit": "",
       "tolerance": 0.02,
       "statements": [
@@ -416,14 +416,14 @@
           "feedback": "Tosi: painon työ riippuu vain korkeuserosta."
         },
         {
-          "text": "Jos kirja liukuu pöytää pitkin, kitkan työ ei riipu reitin pituudesta.",
-          "true": false,
-          "feedback": "Epätosi: mitä pidempi reitti, sitä suuremman työn kitka tekee."
+          "text": "Kun kirja työnnetään pöydällä lenkki ja palautetaan lähtökohtaan, kitkan kokonaistyö ei ole nolla.",
+          "true": true,
+          "feedback": "Tosi: kitka vastustaa liikettä koko lenkin ajan, joten sen työ on koko ajan negatiivinen eikä kumoudu."
         },
         {
           "text": "Kun kirja nostetaan ja lasketaan takaisin lähtökohtaan, painon kokonaistyö on nolla.",
           "true": true,
-          "feedback": "Tosi: noustessa painon työ on negatiivinen ja laskettaessa yhtä suuri positiivinen."
+          "feedback": "Tosi: nostettaessa painon työ on negatiivinen ja laskettaessa positiivinen ja yhtä suuri."
         },
         {
           "text": "Kitkaan liittyy potentiaalienergia, koska kitka tekee työtä.",
@@ -438,7 +438,7 @@
     {
       "id": "fy4-7-L2-12",
       "level": 2,
-      "text": "Laatikko liu'utetaan lattialla kohdasta A kohtaan B kahta reittiä. Suora reitti on $3{,}0\\,\\text{m}$ ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\\,\\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
+      "text": "Laatikko liu'utetaan lattiaa pitkin kohdasta A kohtaan B kahta eri reittiä. Suora reitti on $3{,}0\\,\\text{m}$ ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\\,\\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
       "answer": 24,
       "unit": "J",
       "tolerance": 0.02,

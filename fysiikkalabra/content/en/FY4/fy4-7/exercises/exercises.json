@@ -151,30 +151,30 @@
         "concept"
       ],
       "text": "Which of the following forces is conservative?",
-      "answer": "Weight",
+      "answer": "Weight, because its work depends only on the height difference between the start and end points.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Weight",
+          "text": "Weight, because its work depends only on the height difference between the start and end points.",
           "feedback": "Correct: the work done by weight depends only on the height difference, not on the path. That is why weight has a potential energy.",
           "correct": true
         },
         {
-          "text": "Sliding friction",
-          "feedback": "The longer the path, the larger the work of sliding friction. Mechanical energy turns into internal energy, and it cannot be recovered."
+          "text": "Sliding friction, because it has the same magnitude all the way.",
+          "feedback": "The longer the path, the larger the magnitude of the work of sliding friction. Mechanical energy turns into internal energy, and it cannot be recovered."
         },
         {
-          "text": "Air resistance",
+          "text": "Air resistance, because it opposes the motion in both directions.",
           "feedback": "Air resistance opposes the motion all the way, so its work depends on the path."
         },
         {
-          "text": "A push by hand",
-          "feedback": "A push can be chosen freely, so its work does not depend only on the starting and end points."
+          "text": "A push by hand, because the hand can bring the object back to its starting point.",
+          "feedback": "The size and direction of a push depend on the person pushing, not only on where the object is, so its work can differ between routes."
         }
       ],
       "hints": [
-        "Which force has a potential energy?"
+        "Compare two routes of different lengths between the same end points. Which force does the same work?"
       ]
     }
   ],
@@ -406,7 +406,7 @@
         "concept"
       ],
       "text": "A book is lifted from the floor onto a shelf.\n\nDecide which statements are true and which are false.",
-      "answer": "1 true, 2 false, 3 true, 4 false",
+      "answer": "1 true, 2 true, 3 true, 4 false",
       "unit": "",
       "tolerance": 0.02,
       "statements": [
@@ -416,9 +416,9 @@
           "feedback": "True: the work of weight depends only on the height difference."
         },
         {
-          "text": "If the book slides along a table, the work of friction does not depend on the length of the path.",
-          "true": false,
-          "feedback": "False: the longer the path, the more work friction does."
+          "text": "When the book is pushed around a loop on a table and back to the starting point, the total work of friction is not zero.",
+          "true": true,
+          "feedback": "True: friction opposes the motion all the way round the loop, so its work is negative all the time and does not cancel."
         },
         {
           "text": "When the book is lifted and lowered back to the starting point, the total work of weight is zero.",

@@ -159,42 +159,42 @@
       ]
     },
     {
-      "id": "fy4-14-L1-10",
-      "level": 1,
-      "kind": [
-        "concept"
-      ],
-      "text": "Pallo heitetään suoraan ylös. Ilma on tyyni eli tuulta ei ole.\n\nMikä vaihtoehdoista näyttää oikein, mitkä voimat vaikuttavat palloon lakipisteessä (korkeimmassa kohdassa)?",
-      "answer": "Vain paino.",
-      "unit": "",
-      "tolerance": 0.02,
-      "choices": [
-        {
-          "text": "Vain paino.",
-          "figure": "fy4-14/laki-paino",
-          "feedback": "Oikein. Lakipisteessä pallon nopeus on hetken nolla, joten ilmanvastustakaan ei ole. Paino vaikuttaa koko ajan.",
-          "correct": true
-        },
-        {
-          "text": "Paino alaspäin ja ilmanvastus ylöspäin.",
-          "figure": "fy4-14/laki-ylos",
-          "feedback": "Ilmanvastus syntyy, kun kappale liikkuu ilman suhteen. Lakipisteessä pallo on hetken paikallaan, joten ilmanvastus on nolla."
-        },
-        {
-          "text": "Paino alaspäin ja ilmanvastus alaspäin.",
-          "figure": "fy4-14/laki-alas",
-          "feedback": "Kun pallo nousee, ilmanvastus osoittaa alaspäin. Lakipisteessä nopeus on nolla, joten ilmanvastus häviää."
-        },
-        {
-          "text": "Ei mitään voimaa, koska pallo pysähtyy hetkeksi.",
-          "figure": "fy4-14/laki-ei",
-          "feedback": "Hetken pysähtyminen ei poista voimia. Paino vaikuttaa edelleen ja saa pallon putoamaan."
-        }
-      ],
-      "hints": [
-        "Mistä ilmanvastus riippuu?"
-      ],
-      "fbd": "select"
+     "id": "fy4-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pallo heitetään suoraan ylös. Ilma on tyyni eli tuulta ei ole. Ilman nostetta ei oteta huomioon.\n\nMissä vaihtoehdossa nousevaan palloon vaikuttavat voimat on piirretty oikein?",
+     "answer": "Paino alaspäin ja ilmanvastus alaspäin.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Paino alaspäin ja ilmanvastus alaspäin.",
+       "figure": "fy4-14/laki-alas",
+       "feedback": "Oikein. Pallo nousee, joten ilmanvastus vastustaa liikettä ja osoittaa alaspäin. Paino vaikuttaa koko ajan.",
+       "correct": true
+      },
+      {
+       "text": "Paino alaspäin ja ilmanvastus ylöspäin.",
+       "figure": "fy4-14/laki-ylos",
+       "feedback": "Ilmanvastus vastustaa liikettä ilman suhteen. Nouseva pallo liikkuu ylöspäin, joten ilmanvastus osoittaa alaspäin."
+      },
+      {
+       "text": "Vain paino.",
+       "figure": "fy4-14/laki-paino",
+       "feedback": "Nouseva pallo liikkuu ilman suhteen. Siksi siihen vaikuttaa myös ilmanvastus."
+      },
+      {
+       "text": "Paino ja ilmanvastus alaspäin sekä heiton voima ylöspäin.",
+       "figure": "fy4-14/laki-heitto",
+       "feedback": "Käsi työntää palloa vain silloin, kun se koskee palloon. Sen jälkeen ylöspäin ei vaikuta mikään voima."
+      }
+     ],
+     "hints": [
+      "Mihin suuntaan pallo liikkuu? Mitkä kappaleet vaikuttavat siihen voimalla?"
+     ],
+     "fbd": "select"
     }
   ],
   "level2": [

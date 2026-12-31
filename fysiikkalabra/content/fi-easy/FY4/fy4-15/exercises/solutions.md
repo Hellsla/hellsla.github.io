@@ -298,4 +298,4 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 ## fy4-15-L2-12
 **Kysytty:** ovatko neljä väitettä tosia vai epätosia.
 **Periaate:** Energia säilyy: voimala vain muuttaa tuulen liike-energiaa sähköksi.
-**Mallivastaus:** Väitteet 1 ja 3 ovat tosia. Väite 2 on epätosi. Sivuttain kääntyneen roottorin lapojen piirtämän ympyrän läpi virtaa paljon vähemmän ilmaa, ja siksi konehuone käännetään tuulta päin. Väite 4 on epätosi, koska energiaa ei synny tyhjästä.
+**Mallivastaus:** Väite 1 on tosi, koska ilma antaa osan liike-energiastaan roottorille ja hidastuu. Väite 3 on tosi, koska roottori pyörittää generaattoria, joka tuottaa sähköä. Väite 2 on epätosi. Sivuttain kääntyneen roottorin lapojen piirtämän ympyrän läpi virtaa paljon vähemmän ilmaa, ja siksi konehuone käännetään tuulta päin. Väite 4 on epätosi, koska energiaa ei synny tyhjästä.
