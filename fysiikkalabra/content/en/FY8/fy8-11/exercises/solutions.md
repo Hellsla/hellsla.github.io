@@ -540,7 +540,7 @@ The argument that the binding energy is released when the nucleus splits is inco
 The number of nucleons is $12$ on both sides, but that does not explain the energy, because the energy comes from the change in binding energy.
 
 ## fy8-11-L3-04
-**Given:** activity per tonne as a function of time (table, example data; $t$ is counted from about $10$ years after removal), target value $A_\text{limit} = 100\,\tfrac{\text{TBq}}{\text{t}}$, half-life of plutonium-239 $24\,100\,\text{a}$
+**Given:** activity per tonne as a function of time (table, example data; $t$ is counted from the moment when about $10$ years have passed since removal), target value $A_\text{limit} = 100\,\tfrac{\text{TBq}}{\text{t}}$, half-life of plutonium-239 $24\,100\,\text{a}$
 
 **Asked:** a) the half-life $T_{1/2}$, b) the time $t$ at which the activity is $100\,\tfrac{\text{TBq}}{\text{t}}$, c) an explanation
 

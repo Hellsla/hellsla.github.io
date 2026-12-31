@@ -140,7 +140,7 @@
   {
    "type": "pohdi",
    "id": "tilavuus",
-   "title": "Tilavuus puolitetaan, lämpötila pysyy. Miksi paine kasvaa?",
+   "title": "Tilavuus puolitetaan, lämpötila pysyy samana. Miksi paine kasvaa?",
    "cols": "c46",
    "left": [
     {
@@ -238,7 +238,7 @@
   {
    "type": "tilanne",
    "id": "muunnos",
-   "title": "Kokeile päässäsi",
+   "title": "Laske päässä",
    "box": "Harjoittele",
    "cols": "c46",
    "left": [
@@ -408,7 +408,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Purkki suljetaan tiiviisti: ilma on $20\\,{}^\\circ\\text{C}$ ja $101\\,\\text{kPa}$. Purkki lämmitetään $80\\,{}^\\circ\\text{C}$:seen. Purkin tilavuus ja ilman määrä pysyvät samoina. Mikä on paine?",
+     "p": "Purkki suljetaan tiiviisti: ilman lämpötila on $20\\,{}^\\circ\\text{C}$ ja paine $101\\,\\text{kPa}$. Purkki lämmitetään $80\\,{}^\\circ\\text{C}$:seen. Purkin tilavuus ja ilman määrä pysyvät samoina. Mikä on paine?",
      "f": false
     },
     {

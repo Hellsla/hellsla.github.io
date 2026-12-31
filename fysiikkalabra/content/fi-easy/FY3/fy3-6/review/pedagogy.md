@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4433b6d5d45b80e0
+CONTENT-HASH: bb909b7545cd3edb
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- batch delta review: 'Mallissa käy toisin / juuri näin' feedback and the added model-assumption request match criteria and model answer; figures legible.
+Ydinajatus, vaihtoteksti, virhekäsitys, check-kohdat, kriteerit ja exit ticket; selkokieli on selvää.

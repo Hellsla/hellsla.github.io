@@ -84,7 +84,7 @@
         },
         {
           "text": "Tasajännitettä ei voi muuntaa, koska muuntaja pystyy vain laskemaan jännitettä eikä nostamaan sitä.",
-          "feedback": "Muuntaja voi sekä nostaa että laskea vaihtojännitettä, ja se riippuu käämien kierrosluvuista. Tasajännitteellä ongelma on vuon muuttumattomuus."
+          "feedback": "Muuntaja voi sekä nostaa että laskea vaihtojännitettä: suunta riippuu käämien kierrosluvuista. Tasajännitteellä muuntaja ei toimi, koska vuo ei muutu."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "id": "fy7-8-L2-01",
       "level": 2,
       "core": true,
-      "text": "Vesivoimala siirtää tehon $50\\,\\text{MW}$ $110\\,\\text{kV}$:n jännitteellä sähköasemalle. Johtimien yhteinen resistanssi on $4{,}0\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka suuri teho johdossa muuttuu sisäenergiaksi? Anna vastaus kilowatteina.",
+      "text": "Vesivoimala siirtää $50\\,\\text{MW}$:n tehon $110\\,\\text{kV}$:n jännitteellä sähköasemalle. Johtimien yhteinen resistanssi on $4{,}0\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka suuri teho johdossa muuttuu sisäenergiaksi? Anna vastaus kilowatteina.",
       "answer": 826.4463,
       "unit": "kW",
       "tolerance": 0.02,
@@ -143,7 +143,7 @@
     {
       "id": "fy7-8-L2-03",
       "level": 2,
-      "text": "Voimalaitos siirtää tehon $100\\,\\text{MW}$ $220\\,\\text{kV}$:n jännitteellä johtoa pitkin, jonka johtimien yhteinen resistanssi on $4{,}8\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka monta prosenttia siirrettävästä tehosta muuttuu johdossa sisäenergiaksi?",
+      "text": "Voimalaitos siirtää $100\\,\\text{MW}$:n tehon $220\\,\\text{kV}$:n jännitteellä johtoa pitkin, jonka johtimien yhteinen resistanssi on $4{,}8\\,\\Omega$. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka monta prosenttia siirrettävästä tehosta muuttuu johdossa sisäenergiaksi?",
       "answer": 0.9917,
       "unit": "%",
       "tolerance": 0.02
@@ -205,7 +205,7 @@
     {
       "id": "fy7-8-L2-06",
       "level": 2,
-      "text": "Pienoismuuntajan ensiökäämi on kytketty jännitteeseen $U_1 = 230\\,\\text{V}$. Toisiokäämiin kytkettiin eri suuruisia kuormia.\n\nKullakin kuormalla mitattiin toisiojännite $U_2$, toisiovirta $I_2$ ja ensiövirta $I_1$ (esimerkkiaineisto). Oletetaan, että ensiöteho on $P_1 = U_1 I_1$.\n\na) Laske jokaiselle riville ensiöteho $P_1$, toisioteho $P_2$ ja hyötysuhde $\\eta = P_2 : P_1$.\n\nb) Millä kuormalla hyötysuhde on suurin? Selitä, miksi hyötysuhde on pienin pienimmällä kuormalla.\n\nAnna vastauslaatikkoon kohdan a) hyötysuhde rivillä, jolla toisiovirta on suurin, prosentteina.",
+      "text": "Pienoismuuntajan ensiökäämi on kytketty jännitteeseen $U_1 = 230\\,\\text{V}$. Toisiokäämiin kytkettiin erisuuruisia kuormia.\n\nKullakin kuormalla mitattiin toisiojännite $U_2$, toisiovirta $I_2$ ja ensiövirta $I_1$ (esimerkkiaineisto). Oletetaan, että ensiöteho on $P_1 = U_1 I_1$.\n\na) Laske jokaiselle riville ensiöteho $P_1$, toisioteho $P_2$ ja hyötysuhde $\\eta = P_2 : P_1$.\n\nb) Millä kuormalla hyötysuhde on suurin? Selitä, miksi hyötysuhde on pienin pienimmällä kuormalla.\n\nAnna vastauslaatikkoon kohdan a) hyötysuhde rivillä, jolla toisiovirta on suurin, prosentteina.",
       "kind": [
         "data"
       ],
@@ -251,7 +251,7 @@
     {
       "id": "fy7-8-L2-07",
       "level": 2,
-      "text": "Oppilas ratkaisi tehtävän: ”Ideaalinen muuntaja nostaa verkkojännitteen $230\\,\\text{V}$ jännitteeksi $2300\\,\\text{V}$. Ensiövirta on $2{,}0\\,\\text{A}$. Jännite kasvaa kymmenkertaiseksi, mutta muuntaja ei muuta virtaa, joten toisiovirta on $2{,}0\\,\\text{A}$. Teho kasvaa arvoon $2300\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 4600\\,\\text{W}$.”\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Laske toisiovirta oikein.\n\nAnna vastauslaatikkoon kohdan b) toisiovirta ampeereina.",
+      "text": "Opiskelija ratkaisi tehtävän näin: ”Ideaalinen muuntaja nostaa verkkojännitteen $230\\,\\text{V}$ jännitteeksi $2300\\,\\text{V}$. Ensiövirta on $2{,}0\\,\\text{A}$. Jännite kasvaa kymmenkertaiseksi, mutta muuntaja ei muuta virtaa, joten toisiovirta on $2{,}0\\,\\text{A}$. Teho kasvaa arvoon $2300\\,\\text{V} \\cdot 2{,}0\\,\\text{A} = 4600\\,\\text{W}$.”\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske toisiovirta oikein.\n\nAnna vastauslaatikkoon kohdan b) toisiovirta ampeereina.",
       "kind": [
         "error"
       ],
@@ -335,7 +335,7 @@
     {
       "id": "fy7-8-L3-02",
       "level": 3,
-      "text": "Suunnitteilla on $400\\,\\text{kV}$:n voimajohto, jonka on siirrettävä tehoa $400\\,\\text{MW}$. Johdon häviöteho saa olla enintään $1{,}0\\,\\%$ siirrettävästä tehosta. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka suuri johtimien yhteinen resistanssi saa enintään olla?",
+      "text": "Suunnitteilla on $400\\,\\text{kV}$:n voimajohto, jolla pitää siirtää $400\\,\\text{MW}$:n teho. Johdon häviöteho saa olla enintään $1{,}0\\,\\%$ siirrettävästä tehosta. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka suuri johtimien yhteinen resistanssi saa enintään olla?",
       "answer": 4.0,
       "unit": "Ω",
       "tolerance": 0.02
@@ -343,7 +343,7 @@
     {
       "id": "fy7-8-L3-03",
       "level": 3,
-      "text": "Vanha $220\\,\\text{kV}$:n voimajohto muutetaan $400\\,\\text{kV}$:n johdoksi niin, että johtimet ja niiden resistanssi pysyvät samoina. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka moninkertainen teho samaa johtoa voidaan siirtää niin, että häviöteho on edelleen yhtä suuri osuus siirrettävästä tehosta kuin ennen?",
+      "text": "Vanha $220\\,\\text{kV}$:n voimajohto muutetaan $400\\,\\text{kV}$:n johdoksi niin, että johtimet ja niiden resistanssi pysyvät samoina. Siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla. Kuinka moninkertainen teho johtoa pitkin voidaan muutoksen jälkeen siirtää, jos häviötehon osuus siirrettävästä tehosta pysyy ennallaan?",
       "answer": 3.3058,
       "unit": "kertaa",
       "tolerance": 0.02,
@@ -354,7 +354,7 @@
     {
       "id": "fy7-8-L3-04",
       "level": 3,
-      "text": "Suunnittelija vertaa kahta tapaa siirtää tuulipuiston teho sähköasemalle $150\\,\\text{km}$:n päähän. Vaihtoehto A on $220\\,\\text{kV}$:n johto ja vaihtoehto B $400\\,\\text{kV}$:n johto, kummassakin samanlaiset johtimet.\n\nOletetaan, että siirrettävä teho on vakio $200\\,\\text{MW}$ koko vuoden, $8760\\,\\text{h}$. Johtimien yhteinen resistanssi on $0{,}040\\,\\Omega$ johdon kilometriä kohti. Luvut ovat esimerkkiaineistoa, ja siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla.\n\na) Laske johtimien resistanssi ja johdon virta kummassakin vaihtoehdossa.\n\nb) Laske häviöteho ja vuodessa johtoon hukkuva energia kummassakin vaihtoehdossa megawattitunteina.\n\nc) Sähkön hinta on $50\\,\\text{€/MWh}$. Kuinka monta miljoonaa euroa vuodessa vaihtoehto B säästää häviöenergian arvossa verrattuna vaihtoehtoon A? Perustele lisäksi kirjallisesti, miksi häviö pienenee, vaikka siirrettävä teho on sama.\n\nAnna vastauslaatikkoon kohdan c) säästö miljoonina euroina.",
+      "text": "Suunnittelija vertaa kahta tapaa siirtää tuulipuiston teho sähköasemalle $150\\,\\text{km}$:n päähän. Vaihtoehto A on $220\\,\\text{kV}$:n johto ja vaihtoehto B $400\\,\\text{kV}$:n johto, kummassakin samanlaiset johtimet.\n\nOletetaan, että siirrettävä teho on vakio $200\\,\\text{MW}$ koko vuoden, $8760\\,\\text{h}$. Johtimien yhteinen resistanssi on $0{,}040\\,\\Omega$ johdon kilometriä kohti. Luvut ovat esimerkkiaineistoa, ja siirtoa kuvataan yksinkertaistetulla kaksijohtimisella mallilla.\n\na) Laske johtimien resistanssi ja johdon virta kummassakin vaihtoehdossa.\n\nb) Laske häviöteho ja vuodessa johtoon hukkuva energia kummassakin vaihtoehdossa megawattitunteina.\n\nc) Sähkön hinta on $50\\,\\text{€/MWh}$. Kuinka monta miljoonaa euroa vähemmän häviöenergia maksaa vuodessa vaihtoehdossa B kuin vaihtoehdossa A? Perustele lisäksi kirjallisesti, miksi häviö pienenee, vaikka siirrettävä teho on sama.\n\nAnna vastauslaatikkoon kohdan c) säästö miljoonina euroina.",
       "kind": [
         "model",
         "reasoning"
@@ -370,7 +370,7 @@
     {
       "id": "fy7-8-L3-05",
       "level": 3,
-      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon, joka muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostehon neliöön, kun jännite on vakio, ja määritä vakiot $P_0$ ja $a$ taulukosta. Laske $a$ suurimman kuorman riviltä, koska siinä häviötehon suhteellinen lukuvirhe on pienin.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostehon arvo mallin avulla.\n\nAnna vastauslaatikkoon kohdan c) ulostehon arvo kilowatteina.",
+      "text": "Jakelumuuntajan ulostuloteho $P_\\text{ulos}$ ja sisääntuloteho $P_\\text{sisään}$ mitattiin eri kuormilla (esimerkkiaineisto). Ilman kuormaa muuntaja ottaa silti tehon, joka muuttuu rautasydämessä sisäenergiaksi. Häviöteho on $P_\\text{h} = P_\\text{sisään} - P_\\text{ulos}$.\n\na) Laske jokaiselle riville häviöteho ja hyötysuhde $\\eta = P_\\text{ulos} : P_\\text{sisään}$.\n\nb) Häviötehoa kuvaa malli $P_\\text{h} = P_0 + a P_\\text{ulos}^2$. Perustele, miksi kuormasta riippuva osa on verrannollinen ulostulotehon neliöön, kun jännite on vakio, ja määritä vakiot $P_0$ ja $a$ taulukosta. Laske $a$ suurimman kuorman riviltä, koska siinä häviötehon suhteellinen lukuvirhe on pienin.\n\nc) Hyötysuhde on suurin kuormalla, jolla vakiohäviö $P_0$ on yhtä suuri kuin kuormasta riippuva häviö $a P_\\text{ulos}^2$. Laske tämä ulostulotehon arvo mallin avulla.\n\nAnna vastauslaatikkoon kohdan c) ulostulotehon arvo kilowatteina.",
       "kind": [
         "data",
         "model"

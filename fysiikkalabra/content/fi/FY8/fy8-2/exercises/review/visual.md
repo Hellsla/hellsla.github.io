@@ -1,15 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 8fa284fcddbdf9cf
+CONTENT-HASH: ac6dee986261656e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: own 390 px element captures of the built preview (fi), solutions opened: fy8-2-L3-06 (Reading the graph, answer, reasonableness, model answer).
-- The changed sentences wrap inside the card; no KaTeX errors, no clipped boxes, page width 390. No 1280 px capture; the diff changes solution text and numbers only.
-
-## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+batch delta review: changed reading-of-graph sentence in solutions.md read in the diff; text only.

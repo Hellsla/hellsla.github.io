@@ -411,7 +411,7 @@
      "f": false
     },
     {
-     "p": "**Pienempi piste** lähettää lyhyempää aallonpituutta.",
+     "p": "**Pienempi piste** lähettää lyhytaaltoisempaa valoa.",
      "f": "b"
     },
     {
@@ -444,7 +444,7 @@
      "p": "**Laserdiodit** ovat useimmiten kvanttikaivolasereita."
     },
     {
-     "p": "**Aurinkokennoihin** tutkitaan kvanttipistekerroksia."
+     "p": "**Aurinkokennoja** varten tutkitaan kvanttipistekerroksia."
     },
     {
      "p": "**Kubitteja** tehdään esimerkiksi kvanttipisteisiin suljetuista elektroneista."
@@ -460,7 +460,7 @@
   {
    "type": "pohdi",
    "id": "lopuksi",
-   "title": "Miksi laser on kapea ja yksivärinen, taskulamppu ei?",
+   "title": "Miksi laserin valo on kapea ja yksivärinen säde, mutta taskulampun valo ei?",
    "cols": "c46",
    "left": [
     {

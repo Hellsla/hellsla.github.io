@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fd0faa1b04fcfd74
+CONTENT-HASH: d9dfa8cf63867f4f
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-3.html with the solutions open (changed steps only).
-- Cards: 3-9, 3-24, the 4,7 mT reasonableness card, 3-22 with figure task-two-wires.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+batch delta review of the 121.8 language corrections: captures open-exercises-1280-3, open-exercises-L3-1280-6; changed rows in the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

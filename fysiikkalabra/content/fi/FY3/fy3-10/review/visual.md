@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4cd40d018dfaa612
+CONTENT-HASH: 299e495442c5d5d9
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: sim-390, figures 1-4 at 390 px, fig-row-1280; other changed text judged from the diff (captures match the hash).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+Diff; kuvat: teoria 1280.

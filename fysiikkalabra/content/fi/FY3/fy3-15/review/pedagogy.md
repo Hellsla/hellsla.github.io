@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ad33d606fa91640c
+CONTENT-HASH: 69666899ea819ed9
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-batch delta review: chain-efficiency summary bullet; clear and consistent with the worked example's "pienempi kuin heikoimman vaiheen".
+Johdantokysymys, ennusteiden palautteet, tutkimustekstit, selitystehtävä, kriteerit ja kalvot.

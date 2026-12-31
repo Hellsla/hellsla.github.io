@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d0a491d1a2aa9e3e
+CONTENT-HASH: 8ceec53a73598405
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy7-8-L2-10 (card 8-18) — under the boxed 13 MW the text begins "On häviöteho pääjännitteellä …", a fragment — write "$13\,\text{MW}$. Tämä on häviöteho …" (older opening, seen in the changed paragraph).
+
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-8.html with the solutions open (changed steps only).
-- Cards: 8-4, 8-7, 8-13, 8-17 (approved graph), 8-18, 8-21, 8-22, 8-23.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+- batch delta review of the 121.8 language corrections: diff read; open L2 efficiency solution (L2-1280-7).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

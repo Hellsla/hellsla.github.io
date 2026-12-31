@@ -4,7 +4,7 @@
  "variantit": {
   "sade": {
    "tilanne": {
-    "kammio": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$ ja varaus $1{,}602\\cdot10^{-19}\\,\\text{C}$."
+    "kammio": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ kohtisuoraan ${{B}}\\,\\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$ ja varaus $1{,}602\\cdot10^{-19}\\,\\text{C}$."
    },
    "kysymys": "Mikä on protonin radan säde? Vastaa yksikössä $\\text{cm}$.",
    "ratkaisu": [
@@ -52,7 +52,7 @@
   }
  },
  "virheet": {
-  "sade-kaanteinen": "Säteen kaava on käännetty: nopea ja raskas hiukkanen kulkee suurella säteellä.",
+  "sade-kaanteinen": "Säteen kaava on väärin päin: nopea ja raskas hiukkanen kulkee suurella säteellä.",
   "nopeus-cm": "Muunna säde metreiksi ennen sijoitusta.",
   "kentta-cm": "Muunna säde metreiksi ennen sijoitusta."
  }

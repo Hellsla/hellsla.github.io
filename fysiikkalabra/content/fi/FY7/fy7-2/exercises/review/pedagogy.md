@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: f89b35b1b25b1f96
+CONTENT-HASH: 7eee710ed353f0e6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: |q| varauksen suuruutena merkitty johdonmukaisesti tehtävissä, palautteissa ja ratkaisuissa.
-- Lisätarkkuus välituloksissa (1,4215; 1,786; 1,915) ja suuruusluokan rajan perustelu seurattavia.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: mass spectrometer stem wording; meaning unchanged.

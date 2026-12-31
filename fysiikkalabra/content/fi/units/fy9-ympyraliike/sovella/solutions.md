@@ -1,9 +1,9 @@
 ## fy9-ympyraliike-s1
 
 ### a)
-**Annettu:** trailerin massa $m_\text{t} = 165\,\text{kg}$ ja painopiste etäisyydellä $r_\text{t} = 0{,}58\,\text{m}$ akselin edessä; veneen ja moottorin massa $m_\text{v} = 430\,\text{kg}$ ja painopiste etäisyydellä $r_\text{v} = 0{,}12\,\text{m}$ akselin edessä; kytkin etäisyydellä $r_\text{k} = 3{,}25\,\text{m}$ akselin edessä; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** kytkimen vetoaisaan kohdistama pystysuora voima $F$ ja aisapaino $F : g$
-**Periaate:** Valitaan kappaleeksi traileri ja vene yhdessä. Voimakuviossa niihin vaikuttavat trailerin paino $\overline{G}_\text{t}$ ja veneen paino $\overline{G}_\text{v}$ painopisteistä alas, maan tukivoima $\overline{N}$ pyörien kohdalta ylös ja kytkimen voima $\overline{F}$ vetoaisan päästä ylös. Kytkimen vaakasuora voima on levossa nolla.
+**Annettu:** trailerin massa $m_\text{t} = 165\,\text{kg}$ ja painopiste etäisyydellä $r_\text{t} = 0{,}58\,\text{m}$ akselin edessä; veneen ja moottorin massa $m_\text{v} = 430\,\text{kg}$ ja painopiste etäisyydellä $r_\text{v} = 0{,}12\,\text{m}$ akselin edessä; vetokoukku etäisyydellä $r_\text{k} = 3{,}25\,\text{m}$ akselin edessä; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** vetokoukun vetoaisaan kohdistama pystysuora voima $F$ ja aisapaino $F : g$
+**Periaate:** Valitaan kappaleeksi traileri ja vene yhdessä. Voimakuviossa niihin vaikuttavat trailerin paino $\overline{G}_\text{t}$ ja veneen paino $\overline{G}_\text{v}$ painopisteistä alas, maan tukivoima $\overline{N}$ pyörien kohdalta ylös ja vetokoukun voima $\overline{F}$ vetoaisan päästä ylös. Vetokoukun vaakasuora voima on levossa nolla.
 
 Traileri on levossa, joten se on tasapainossa: voimien summa ja momenttien summa ovat nolla. Momenttipisteeksi valitaan akseli, jolloin tuntemattoman tukivoiman varsi on nolla. Voimat ovat pystysuoria ja etäisyydet vaakasuoria, joten etäisyydet ovat voimien varsia (luku *Kappaleen tasapaino: voimat ja momentit*).
 **Kaava:** $F r_\text{k} - m_\text{t} g\, r_\text{t} - m_\text{v} g\, r_\text{v} = 0$, joten $F = \dfrac{(m_\text{t} r_\text{t} + m_\text{v} r_\text{v})\,g}{r_\text{k}}$ ja aisapaino $m_\text{a} = \dfrac{F}{g} = \dfrac{m_\text{t} r_\text{t} + m_\text{v} r_\text{v}}{r_\text{k}}$
@@ -18,17 +18,17 @@ Traileri on levossa, joten se on tasapainossa: voimien summa ja momenttien summa
 \end{aligned}
 $$, joten $F = \dfrac{1445\,\text{N} \cdot \text{m}}{3{,}25\,\text{m}} = 444{,}6\,\text{N}$, ja aisapaino on $\dfrac{444{,}6\,\text{N}}{9{,}81\,\text{m/s}^2} = 45{,}3\,\text{kg}$.
 **Vastaus:** $F \approx 440\,\text{N}$ ja aisapaino noin $45\,\text{kg}$, kaksi merkitsevää numeroa kuten painopisteiden etäisyyksissä $0{,}58\,\text{m}$ ja $0{,}12\,\text{m}$. Aisapaino on ohjeen alarajaa $50\,\text{kg}$ pienempi.
-**Järkevyys:** Yhteinen painopiste on $\tfrac{147{,}3\,\text{kg} \cdot \text{m}}{595\,\text{kg}} \approx 0{,}25\,\text{m}$ akselin edessä eli noin $\tfrac{0{,}25}{3{,}25} \approx 8\,\%$ kytkimen etäisyydestä. Kytkin kantaa siis noin $8\,\%$ koko massasta $595\,\text{kg}$, noin $45\,\text{kg}$, kuten saatiin.
+**Järkevyys:** Yhteinen painopiste on $\tfrac{147{,}3\,\text{kg} \cdot \text{m}}{595\,\text{kg}} \approx 0{,}25\,\text{m}$ akselin edessä eli noin $\tfrac{0{,}25}{3{,}25} \approx 8\,\%$ vetokoukun etäisyydestä. Vetokoukku kantaa siis noin $8\,\%$ koko massasta $595\,\text{kg}$, noin $45\,\text{kg}$, kuten saatiin.
 
 ### b)
 **Annettu:** a-kohdasta $F = 444{,}6\,\text{N}$; massat $m_\text{t} = 165\,\text{kg}$ ja $m_\text{v} = 430\,\text{kg}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** maan pyöriin kohdistama tukivoima $N$
-**Periaate:** Traileri on levossa, joten pystysuorien voimien summa on nolla: ylöspäin vaikuttavat tukivoima ja kytkimen voima kantavat yhdessä trailerin ja veneen painot (luku *Kappaleen tasapaino: voimat ja momentit*).
+**Periaate:** Traileri on levossa, joten pystysuorien voimien summa on nolla: ylöspäin vaikuttavat tukivoima ja vetokoukun voima kantavat yhdessä trailerin ja veneen painot (luku *Kappaleen tasapaino: voimat ja momentit*).
 **Kaava:** $N + F - (m_\text{t} + m_\text{v})g = 0$, joten $N = (m_\text{t} + m_\text{v})g - F$
 **Muunnokset:** Lopuksi $1\,\text{N} = 0{,}001\,\text{kN}$.
 **Sijoitus:** $N = 595\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 - 444{,}6\,\text{N} = 5837\,\text{N} - 444{,}6\,\text{N} = 5392\,\text{N} = 5{,}39\,\text{kN}$
-**Vastaus:** $N \approx 5{,}39\,\text{kN}$, kolme merkitsevää numeroa, koska suurin osa tulee painosta, jonka massat on annettu kolmella numerolla.
-**Järkevyys:** Pyörät kantavat $\tfrac{5392}{5837} \approx 92\,\%$ painosta, koska yhteinen painopiste on lähellä akselia. Tukivoimaa vastaa noin $550\,\text{kg}$:n massa, ja massoja yhteensä on $595\,\text{kg}$: kytkin ja pyörät kantavat yhdessä koko painon.
+**Vastaus:** $N \approx 5{,}39\,\text{kN}$, kolme merkitsevää numeroa, koska tulos määräytyy lähinnä massoista, jotka on annettu kolmella numerolla.
+**Järkevyys:** Pyörät kantavat $\tfrac{5392}{5837} \approx 92\,\%$ painosta, koska yhteinen painopiste on lähellä akselia. Tukivoimaa vastaa noin $550\,\text{kg}$:n massa, ja massoja yhteensä on $595\,\text{kg}$: vetokoukku ja pyörät kantavat yhdessä koko painon.
 
 ### c)
 **Annettu:** tavoiteltu aisapaino $m_\text{a} = 60\,\text{kg}$; a-kohdan massat ja etäisyydet; veneen siirto $\Delta x$ eteenpäin
@@ -45,18 +45,18 @@ m_\text{v} \Delta x &= 195\,\text{kg} \cdot \text{m} \\
 \end{aligned}
 $$, joten $\Delta x = \dfrac{47{,}7\,\text{kg} \cdot \text{m}}{430\,\text{kg}} = 0{,}1109\,\text{m} = 0{,}1109 \cdot 100\,\text{cm} = 11{,}1\,\text{cm}$
 **Vastaus:** Venettä siirretään noin $11\,\text{cm}$ eteenpäin, kaksi merkitsevää numeroa kuten painopisteiden etäisyyksissä.
-**Järkevyys:** Kun $430\,\text{kg}$ siirtyy $0{,}111\,\text{m}$, momentti kasvaa $47{,}7\,\text{kg} \cdot \text{m}$, ja jaettuna kytkimen varrella $3{,}25\,\text{m}$ se lisää aisapainoa $\tfrac{47{,}7}{3{,}25}\,\text{kg} \approx 15\,\text{kg}$: $45\,\text{kg} + 15\,\text{kg} = 60\,\text{kg}$. Pieni siirto riittää, koska vene on raskas.
+**Järkevyys:** Kun $430\,\text{kg}$ siirtyy $0{,}111\,\text{m}$, momentti kasvaa $47{,}7\,\text{kg} \cdot \text{m}$, ja jaettuna vetokoukun varrella $3{,}25\,\text{m}$ se lisää aisapainoa $\tfrac{47{,}7}{3{,}25}\,\text{kg} \approx 15\,\text{kg}$: $45\,\text{kg} + 15\,\text{kg} = 60\,\text{kg}$. Pieni siirto riittää, koska vene on raskas.
 
 ### d)
 **Kysytty:** miten akselin taakse lastattu $30\,\text{kg}$ muuttaa aisapainoa, ja miksi liian pieni aisapaino on vaarallinen
-**Periaate:** Akselin takana oleva paino kiertää traileria akselin ympäri vastakkaiseen suuntaan kuin akselin edessä olevat painot, joten se pienentää kytkimen tarvitsemaa momenttia (luku *Kappaleen tasapaino: voimat ja momentit*).
-**Mallivastaus:** Kuorman momentti akselin suhteen on $30\,\text{kg} \cdot g \cdot 1{,}40\,\text{m}$, ja se vähentää kytkimen voiman momenttia. Aisapaino pienenee $\tfrac{30\,\text{kg} \cdot 1{,}40\,\text{m}}{3{,}25\,\text{m}} \approx 13\,\text{kg}$, eli a-kohdan $45\,\text{kg}$:sta noin $32\,\text{kg}$:iin. Jos takana olisi vielä enemmän kuormaa, trailerin ja kuorman yhteinen painopiste siirtyisi akselin taakse.
+**Periaate:** Akselin takana oleva paino kiertää traileria akselin ympäri vastakkaiseen suuntaan kuin akselin edessä olevat painot, joten se pienentää momenttia, joka vetokoukun voimalta tarvitaan (luku *Kappaleen tasapaino: voimat ja momentit*).
+**Mallivastaus:** Kuorman momentti akselin suhteen on $30\,\text{kg} \cdot g \cdot 1{,}40\,\text{m}$, ja se vähentää vetokoukun voiman momenttia. Aisapaino pienenee $\tfrac{30\,\text{kg} \cdot 1{,}40\,\text{m}}{3{,}25\,\text{m}} \approx 13\,\text{kg}$, eli a-kohdan $45\,\text{kg}$:sta noin $32\,\text{kg}$:iin. Jos takana olisi vielä enemmän kuormaa, trailerin ja kuorman yhteinen painopiste siirtyisi akselin taakse.
 
-Silloin aisapaino olisi negatiivinen: kytkimen pitäisi vetää vetoaisaa alaspäin, ja traileri nostaisi auton takapäätä. Takapyörien tukivoima ja siten niiden lepokitkan yläraja pienenisivät, jolloin pito jarrutuksessa ja kaarteissa heikkenee. Pieni positiivinen aisapaino pitää trailerin painopisteen akselin edessä. Siksi raskas kuorma lastataan akselin kohdalle tai hieman sen eteen.
+Silloin aisapaino olisi negatiivinen: vetokoukun pitäisi vetää vetoaisaa alaspäin, ja traileri nostaisi auton takapäätä. Takapyörien tukivoima ja siten niiden lepokitkan yläraja pienenisivät, jolloin pito jarrutuksessa ja kaarteissa heikkenee. Pieni positiivinen aisapaino pitää trailerin painopisteen akselin edessä. Siksi raskas kuorma lastataan akselin kohdalle tai hieman sen eteen.
 
 ### Yleisiä virheitä
-- Momentit lasketaan kytkimen suhteen, mutta tukivoimaa $N$ ei oteta mukaan, tai momenttiehtoon kirjoitetaan sekä $N$ että sen varsi akselin suhteen.
-- Etäisyyksiä mitataan väärästä kohdasta: painopisteiden etäisyydet ovat akselista, ja kytkimen voiman varsi on $3{,}25\,\text{m}$, ei $3{,}25\,\text{m} - 0{,}58\,\text{m}$.
+- Momentit lasketaan vetokoukun suhteen, mutta tukivoimaa $N$ ei oteta mukaan, tai momenttiehtoon kirjoitetaan sekä $N$ että sen varsi akselin suhteen.
+- Etäisyyksiä mitataan väärästä kohdasta: painopisteiden etäisyydet ovat akselista, ja vetokoukun voiman varsi on $3{,}25\,\text{m}$, ei $3{,}25\,\text{m} - 0{,}58\,\text{m}$.
 - Aisapaino ilmoitetaan newtoneina ja massana sekaisin: $445\,\text{N}$ ei ole $445\,\text{kg}$.
 - d-kohdassa akselin taakse lastattu paino lisätään aisapainoon, vaikka sen momentti on vastakkaissuuntainen.
 
@@ -109,15 +109,15 @@ $$, $g = 9{,}81\,\text{m/s}^2$
 **Kaava:** kiertymä $\varphi = 360^\circ \cdot \dfrac{T}{T_\text{Maa}}$ ja matka $s = 2\pi R \cdot \dfrac{T}{T_\text{Maa}}$
 **Muunnokset:** $T_\text{Maa} = 23 \cdot 3600\,\text{s} + 56 \cdot 60\,\text{s} = 86\,160\,\text{s}$
 **Sijoitus:** $\dfrac{T}{T_\text{Maa}} = \dfrac{6083\,\text{s}}{86\,160\,\text{s}} = 0{,}07060$, joten $\varphi = 360^\circ \cdot 0{,}07060 = 25{,}4^\circ$ ja $s = 2\pi \cdot 6371\,\text{km} \cdot 0{,}07060 = 2826\,\text{km}$
-**Vastaus:** Maa kiertyy noin $25{,}4^\circ$, ja päiväntasaajan kohta siirtyy noin $2830\,\text{km}$, kolme merkitsevää numeroa kuten kiertoajassa.
-**Järkevyys:** Kiertymä on noin neljätoistaosa täydestä kierroksesta, kuten pitää, kun satelliitti kiertää noin $14$ kertaa vuorokaudessa: $14 \cdot 25{,}4^\circ \approx 360^\circ$. Siksi satelliitti kuvaa joka kierroksella eri kaistaa, ja Suomen kohdalla, jossa leveyspiirin ympärysmitta on pienempi, kaistat ovat lähempänä toisiaan.
+**Vastaus:** Maa kiertyy noin $25{,}4^\circ$, ja päiväntasaajalla oleva paikka siirtyy noin $2830\,\text{km}$, kolme merkitsevää numeroa kuten kiertoajassa.
+**Järkevyys:** Kiertymä on noin neljästoistaosa täydestä kierroksesta, kuten pitää, kun satelliitti kiertää noin $14$ kertaa vuorokaudessa: $14 \cdot 25{,}4^\circ \approx 360^\circ$. Siksi satelliitti kuvaa joka kierroksella eri kaistaa, ja Suomen kohdalla, jossa leveyspiirin ympärysmitta on pienempi, kaistat ovat lähempänä toisiaan.
 
 ### d)
 **Kysytty:** miksi tarkkoihin pohjoisiin mittauksiin käytetään napojen yli kiertävää rataa geostationaarisen sijaan
 **Periaate:** Geostationaarisen satelliitin kiertoaika on Maan pyörähdysaika, joten sen rata on päiväntasaajan yläpuolella tietyllä etäisyydellä. Napojen yli kiertävän radan korkeus voidaan valita (luku *Satelliitit ja planeetat ympyräradalla*).
 **Mallivastaus:** Ehdotuksessa on hyvä puoli: geostationaarinen satelliitti näkee saman alueen koko ajan, joten sillä voi seurata esimerkiksi pilvien liikettä jatkuvasti. Tarkkoihin mittauksiin pohjoisilta alueilta se sopii kuitenkin huonosti kahdesta syystä.
 
-Ensinnäkin se on $35\,800\,\text{km}$:n korkeudella eli noin $\tfrac{35\,800}{830} \approx 43$ kertaa korkeammalla kuin napojen yli kiertävä satelliitti, ja vinosti Suomeen katsottuna etäisyys on vielä suurempi, yli $38\,000\,\text{km}$. Siksi samalla mittalaitteella yksityiskohdat näkyvät paljon epätarkempina.
+Ensinnäkin se on $35\,800\,\text{km}$:n korkeudella eli noin $\tfrac{35\,800}{830} \approx 43$-kertaisella korkeudella napojen yli kiertävään satelliittiin verrattuna, ja vinosti Suomeen katsottuna etäisyys on vielä suurempi, yli $38\,000\,\text{km}$. Siksi samalla mittalaitteella yksityiskohdat näkyvät paljon epätarkempina.
 
 Toiseksi geostationaarinen rata on päiväntasaajan tasossa, joten se näkee Suomen hyvin vinosta kulmasta, matalalla horisontin yllä, eikä napa-alueita lainkaan. Napojen yli kiertävä satelliitti kulkee noin $830\,\text{km}$:n korkeudella jokaisella kierroksella pohjoisen alueiden yli. Siksi molempia ratoja käytetään: geostationaarisia jatkuvaan seurantaan ja napojen yli kiertäviä tarkkoihin mittauksiin.
 
@@ -272,7 +272,7 @@ Lasketaan taulukkoon: $\tfrac{1}{T^2}$ on $2{,}78$, $2{,}04$, $1{,}56$, $1{,}11$
   <foreignObject x="272.5" y="287.5" width="164" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 1{,}95\,\text{N}\cdot\text{s}^2$</span></div></foreignObject>
 </svg>
 
-**Mallivastaus:** Pisteet ovat lähes suoralla, joten malli $F \propto \tfrac{1}{T^2}$ sopii aineistoon. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Sovitettu suora leikkaa pystyakselin lähellä origoa, noin $0{,}03\,\text{N}$:n kohdalla, mikä sopii malliin: jos alusta ei pyöri, lanka ei vedä kärryä. Suoran kulmakerroin kertoo, kuinka paljon voimaa tarvitaan suureen $\tfrac{1}{T^2}$ yksikköä kohti.
+**Mallivastaus:** Pisteet ovat lähes suoralla, joten malli $F \propto \tfrac{1}{T^2}$ sopii aineistoon. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Sovitettu suora leikkaa pystyakselin lähellä origoa, noin $0{,}03\,\text{N}$:n kohdalla, mikä sopii malliin: jos alusta ei pyöri, lanka ei vedä kärryä. Suoran kulmakerroin kertoo, kuinka paljon voima kasvaa, kun suure $\tfrac{1}{T^2}$ kasvaa yhdellä yksiköllä.
 
 ### c)
 **Annettu:** sovitetun suoran pisteet $(0{,}50\,\tfrac{1}{\text{s}^2}; 1{,}01\,\text{N})$ ja $(2{,}50\,\tfrac{1}{\text{s}^2}; 4{,}91\,\text{N})$; säde $r = 0{,}250\,\text{m}$; punnittu massa $0{,}200\,\text{kg}$
@@ -293,7 +293,7 @@ Lasketaan taulukkoon: $\tfrac{1}{T^2}$ on $2{,}78$, $2{,}04$, $1{,}56$, $1{,}11$
 **Kaava:** $F_\text{max} = k \cdot \dfrac{1}{T_\text{min}^2}$, joten $T_\text{min} = \sqrt{\dfrac{k}{F_\text{max}}}$
 **Muunnokset:** Ei tarvita: $\sqrt{\tfrac{\text{N} \cdot \text{s}^2}{\text{N}}} = \text{s}$.
 **Sijoitus:** $T_\text{min} = \sqrt{\dfrac{1{,}95\,\text{N} \cdot \text{s}^2}{8{,}0\,\text{N}}} = \sqrt{0{,}244\,\text{s}^2} = 0{,}494\,\text{s}$
-**Vastaus:** $T_\text{min} \approx 0{,}50\,\text{s}$ eli noin $2$ kierrosta sekunnissa. Kaksi merkitsevää numeroa kuten langan kestävyydessä $8{,}0\,\text{N}$; lyhimmän sallitun ajan alaraja pyöristetään ylöspäin, jotta voima pysyy rajan alla.
+**Vastaus:** $T_\text{min} \approx 0{,}50\,\text{s}$ eli noin $2$ kierrosta sekunnissa. Kaksi merkitsevää numeroa kuten langan kestävyydessä $8{,}0\,\text{N}$; lyhin sallittu aika pyöristetään ylöspäin, jotta voima pysyy rajan alla.
 **Järkevyys:** Lyhin mitattu kierrosaika oli $0{,}60\,\text{s}$ ja voima $5{,}42\,\text{N}$. Voima kasvaa kierrosajan neliön käänteisluvun mukaan: $5{,}42\,\text{N} \cdot \left(\tfrac{0{,}60}{0{,}494}\right)^2 \approx 8{,}0\,\text{N}$, joten tulos on johdonmukainen. Ennuste on ekstrapolointi: $\tfrac{1}{T^2} \approx 4{,}1\,\tfrac{1}{\text{s}^2}$, kun suurin mitattu arvo on $2{,}8\,\tfrac{1}{\text{s}^2}$.
 
 Se pätee, jos kärry pysyy samalla etäisyydellä eikä lanka veny. Lisäksi kierrosajan epävarmuus on muutaman prosentin luokkaa, joten turvallinen kierrosaika valitaan selvästi pidemmäksi, esimerkiksi vähintään $0{,}6\,\text{s}$.
@@ -326,7 +326,7 @@ Ilman gravitaatiota asema jatkaisi suoraan pois radaltaan. Astronautit leijuvat,
 ### b)
 **Kysytty:** miksi astronautti tuntee itsensä painavaksi pyörivän renkaan lattialla, mihin suuntaan on ”alas”, ja millä kierrosajalla lattian voima vastaa Maan pintaa
 **Periaate:** Renkaan mukana kulkeva astronautti on tasaisessa ympyräliikkeessä, joten häneen vaikuttavien voimien summa osoittaa renkaan keskipisteeseen: $\Sigma F = m\tfrac{v^2}{r}$. Ratanopeus on $v = \tfrac{2\pi r}{T}$ (luvut *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö* ja *Ympyrärata: jaksonaika ja ratanopeus*).
-**Mallivastaus:** Aseman sisällä astronauttiin vaikuttaa vain lattian tukivoima, kun Maan gravitaatio jätetään huomiotta, koska se vaikuttaa asemaan samalla tavalla. Astronautti kulkee renkaan mukana ympyrää, joten hänen kokonaisvoimansa on osoitettava renkaan keskipisteeseen.
+**Mallivastaus:** Aseman sisällä astronauttiin vaikuttaa vain lattian tukivoima, kun Maan gravitaatio jätetään huomiotta, koska se vaikuttaa asemaan samalla tavalla. Astronautti kulkee renkaan mukana ympyrää, joten häneen vaikuttavan kokonaisvoiman on osoitettava renkaan keskipisteeseen.
 
 Ulkoseinä eli lattia painaa siksi hänen jalkapohjiaan kohti keskipistettä voimalla $N = m\tfrac{v^2}{r}$. Sama painallus jalkapohjissa tuntuu Maan pinnalla painon tukemiselta, joten astronautti tuntee itsensä painavaksi, ja ”alas” on poispäin renkaan keskipisteestä, kohti ulkoseinää.
 
@@ -343,7 +343,7 @@ $$, eli rengas pyörii noin kolme kierrosta minuutissa, ja lattian ratanopeus on
 **Periaate:** Kun kappaleeseen ei vaikuta voimia, se jatkaa Newtonin ensimmäisen lain mukaan tasaista suoraviivaista liikettä sillä nopeudella, joka sillä oli. Ympyräradalla nopeus on radan tangentin suuntainen (luku *Ympyrärata: jaksonaika ja ratanopeus*).
 **Mallivastaus:** Kädessä avain kiertää ympyrää astronautin mukana, ja käsi antaa sille keskipisteeseen osoittavan voiman. Kun astronautti päästää irti, avaimeen ei enää vaikuta voimia, koska Maan gravitaatio jätetään huomiotta.
 
-Ulkopuolelta katsottuna avain jatkaa siksi suoraan radan tangentin suuntaan sillä nopeudella, joka sillä oli irtoamishetkellä. Lattia kuitenkin kaartaa avaimen radan ali, joten suora rata osuu hetken kuluttua lattiaan. Astronautista näyttää siltä, että avain putoaa ”alas” lattialle aivan kuin Maassa.
+Ulkopuolelta katsottuna avain jatkaa siksi suoraan radan tangentin suuntaan sillä nopeudella, joka sillä oli irtoamishetkellä. Lattia kuitenkin kaartuu avaimen reitille, joten suora rata osuu hetken kuluttua lattiaan. Astronautista näyttää siltä, että avain putoaa ”alas” lattialle aivan kuin Maassa.
 
 Avain ei kiihdy ulospäin, eikä mikään voima työnnä sitä: lattia tulee sitä vastaan. Koska käsi on lähempänä keskipistettä kuin lattia, käden ratanopeus on hieman pienempi kuin lattian, joten avain osuu lattiaan hieman taaempana kuin suoraan jalkojen kohdalla, pyörimissuuntaa vastaan.
 
@@ -379,7 +379,7 @@ $$, joten $m_\text{k} = \dfrac{4800\,\text{g} \cdot \text{cm}}{42{,}0\,\text{cm}
 ### b)
 **Kysytty:** raportin johtopäätöksen ja luotettavuuden arviointi ja puutteiden perustelut
 **Periaate:** Momenttiehtoon kuuluvat kaikki voimat, joilla on varsi valitun pisteen suhteen. Systemaattinen virhe siirtää tulosta yhteen suuntaan, satunnainen hajottaa tuloksia molempiin suuntiin (luvut *Kappaleen tasapaino: voimat ja momentit* ja *Mittaaminen ja mittauksen luotettavuus*).
-**Mallivastaus:** Raportin johtopäätös on väärä. Suurin puute on laskumallissa: tukiterä ei ollut mitan painopisteessä, joten mitan oma paino vaikutti varrella $10{,}0\,\text{cm}$ ja kiersi mittaa samaan suuntaan kuin kivi. Kun sen momentti jätettiin pois, kiven momentiksi jäi liikaa, ja tulos oli systemaattisesti noin $26\,\%$ liian suuri.
+**Mallivastaus:** Raportin johtopäätös on väärä. Suurin puute on laskumallissa: tukiterä ei ollut mitan painopisteessä, joten mitan oma paino vaikutti varrella $10{,}0\,\text{cm}$ ja kiersi mittaa samaan suuntaan kuin kivi. Kun sen momentti jätettiin pois, kiven momentista tuli liian suuri, ja tulos oli systemaattisesti noin $26\,\%$ liian suuri.
 
 Oikealla momenttiehdolla tulos on $114\,\text{g}$, ja ero vaakaan on vain noin $1\,\%$. Kitka ei selitä eroa: terän kitka tekisi tasapainokohdasta hieman epätarkan kumpaankin suuntaan, mutta ei aiheuttaisi suurta yhdensuuntaista virhettä.
 
@@ -532,7 +532,7 @@ $$
 **Periaate:** Aurinkopaneeli tuottaa sähköä vain, kun siihen osuu auringonvaloa. Keskimääräinen teho $P = \tfrac{E}{t}$ ei kerro, miten teho vaihtelee ajan $t$ kuluessa (luku *Sähköenergia kotona*).
 **Mallivastaus:** Asema kiertää Maan $92\,\text{min}$:ssa eli lähes $16$ kertaa vuorokaudessa. Lähes joka kierroksella se kulkee Maan varjon läpi, koska Maa jää Auringon ja aseman väliin. Matalalla radalla varjo peittää suuren osan kierroksesta.
 
-Kun Aurinko on ratatasossa, asema on varjon reunalla, kun sen suunta Maan keskipisteestä katsottuna poikkeaa Auringosta poispäin osoittavasta suunnasta kulman $\theta$, jolle $\sin\theta = \tfrac{R}{r}$, joten $\theta \approx 70{,}2^\circ$. Varjossa on silloin osuus $\tfrac{2\theta}{360^\circ} \approx 39\,\%$ kierroksesta eli noin $36\,\text{min}$. Varjossa paneelit eivät tuota sähköä, mutta aseman laitteet tarvitsevat sitä koko ajan.
+Oletetaan, että Aurinko on ratatasossa. Mitataan kulma Maan keskipisteessä varjon keskilinjasta, joka osoittaa Auringosta poispäin. Asema on varjon reunalla, kun tämä kulma on $\theta$, jolle $\sin\theta = \tfrac{R}{r}$, joten $\theta \approx 70{,}2^\circ$. Varjossa on silloin osuus $\tfrac{2\theta}{360^\circ} \approx 39\,\%$ kierroksesta eli noin $36\,\text{min}$. Varjossa paneelit eivät tuota sähköä, mutta aseman laitteet tarvitsevat sitä koko ajan.
 
 Siksi akut ladataan auringonvalossa, ja varjossa ne syöttävät laitteita. d-kohdan $84\,\text{kW}$ on keskiarvo, joka peittää tämän vaihtelun: tuotanto on varjossa nolla ja valossa keskiarvoa suurempi. Jos asema on varjossa $39\,\%$ ajasta, paneelien on tuotettava valossa keskimäärin $\tfrac{84\,\text{kW}}{0{,}61} \approx 140\,\text{kW}$. Ilman energian varastointia sähkö katkeaisi noin $92\,\text{min}$:n välein.
 
@@ -555,7 +555,7 @@ Siksi akut ladataan auringonvalossa, ja varjossa ne syöttävät laitteita. d-ko
 **Annettu:** kuvaajalle merkitty piste: ratanopeus $v = 15\,\text{m/s}$ ja normaalikiihtyvyys $a_\text{n} = 3{,}0\,\text{m/s}^2$
 **Kysytty:** kaarteen säde $r$
 **Periaate:** Auto kulkee ympyrän muotoista rataa tasaisella nopeudella, joten sen kiihtyvyys on normaalikiihtyvyys $a_\text{n} = \dfrac{v^2}{r}$ kohti ympyrän keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*). Kuvaajan jokaisessa pisteessä säde on sama, joten yksi tarkasti luettava piste riittää.
-**Kuvaajan lukeminen:** Käyrälle merkitty piste on apuviivoin luettavissa: vaaka-akselilta $15\,\text{m/s}$ ja pystyakselilta $3{,}0\,\text{m/s}^2$.
+**Kuvaajan lukeminen:** Käyrälle merkityn pisteen arvot luetaan apuviivojen avulla: vaaka-akselilta $15\,\text{m/s}$ ja pystyakselilta $3{,}0\,\text{m/s}^2$.
 **Kaava:** $a_\text{n} = \dfrac{v^2}{r}$, joten $r = \dfrac{v^2}{a_\text{n}}$
 **Muunnokset:** Ei tarvita: nopeus on yksikössä $\text{m/s}$ ja kiihtyvyys yksikössä $\text{m/s}^2$.
 **Sijoitus:** $$
@@ -589,7 +589,7 @@ F &= m a_\text{n} \\
 &= 3{,}6\,\text{kN}
 \end{aligned}
 $$
-**Vastaus:** $F \approx 3{,}6\,\text{kN}$ kohti kaarteen keskipistettä, kaksi merkitsevää numeroa kuten kiihtyvyydellä.
+**Vastaus:** $F \approx 3{,}6\,\text{kN}$ kohti kaarteen keskipistettä, kaksi merkitsevää numeroa kuten kiihtyvyydessä.
 **Järkevyys:** Auton paino on $$
 \begin{aligned}
 mg &= 1200\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\
@@ -657,7 +657,7 @@ $$.
 Raskaampi auto tarvitsee siis suuremman kitkavoiman, mutta renkaat antavat sitä yhtä paljon enemmän: molemmat ovat verrannollisia massaan, ja tarvittava kitka on edelleen noin $61\,\%$ suurimmasta. Kuorma ei siis tee kaarteesta liukkaampaa.
 
 ### Yleisiä virheitä
-- a-kohdassa säteeksi otetaan $a_\text{n} : v^2$ eli luvut jaetaan väärin päin, tai nopeus unohdetaan neliöstä.
+- a-kohdassa säteeksi otetaan $a_\text{n} : v^2$ eli luvut jaetaan väärin päin, tai nopeus unohdetaan korottaa neliöön.
 - b-kohdassa piirretään keskipakoisvoima tai kitka osoittamaan ulos kaarteesta. Kaarteessa ainoa vaakavoima on lepokitka kohti keskipistettä.
 - c-kohdassa käytetään liukukitkaa tai kitkakerrointa kerrottuna nopeudella. Rajalla käytetään lepokitkan suurinta arvoa $\mu_0 mg$, ja nopeus saadaan liikeyhtälöstä.
 - d-kohdassa oletetaan, että raskaampi auto ajaa kaarteen hitaammin tai nopeammin. Massa supistuu liikeyhtälöstä, joten nopeusraja ei riipu siitä.
@@ -684,7 +684,7 @@ $$ nopeudella noin $19\,\text{m/s}$.
 **Kysytty:** vaijerin voima $T$
 **Periaate:** Valitaan kappaleeksi tanko ja kyltti. Voimakuviossa kyltin paino $\overline{G}_\text{s}$ osoittaa tangon päästä alas, tangon paino $\overline{G}_\text{t}$ tangon keskeltä alas, vaijerin voima $\overline{T}$ tangon päästä vinosti ylös seinää kohti ja saranan voima $\overline{F}_\text{s}$ saranasta. Kappale on levossa, joten se on tasapainossa: voimien summa ja momenttien summa ovat nollia (luku *Kappaleen tasapaino: voimat ja momentit*).
 
-Momenttipisteeksi valitaan sarana, koska sen suhteen tuntemattoman saranan voiman varsi on nolla. Tangon paino vaikuttaa painopisteestä, joka on tasa-aineisen tangon keskellä etäisyydellä $\tfrac{L}{2}$. Vaijerin voimasta tankoa vastaan kohtisuora komponentti $T\sin\theta$ kiertää tankoa varrella $L$. Painot kiertävät vastakkaiseen suuntaan.
+Momenttipisteeksi valitaan sarana, koska sen suhteen tuntemattoman saranan voiman varsi on nolla. Tangon paino vaikuttaa painopisteessä, joka on tasa-aineisen tangon keskellä etäisyydellä $\tfrac{L}{2}$. Vaijerin voimasta tankoa vastaan kohtisuora komponentti $T\sin\theta$ kiertää tankoa varrella $L$. Painot kiertävät vastakkaiseen suuntaan.
 **Kuvaajan lukeminen:** Kuvasta luetaan tangon pituus $L = 1{,}20\,\text{m}$ ja vaijerin ja tangon välinen kulma $\theta = 30{,}0^\circ$.
 **Kaava:** Momenttien summa saranan suhteen on nolla: $$
 \begin{aligned}
@@ -810,7 +810,7 @@ H' &= T\cos 45^\circ \\
 $$ Aiemmin vaakakomponentti oli $331\,\text{N}$, joten myös saranan voima pienenee. Kiinnitys korkeammalle rasittaa siis sekä vaijeria että saranaa vähemmän.
 
 ### Yleisiä virheitä
-- a-kohdassa tangon paino otetaan tangon päähän tai sen momentti unohdetaan. Tasa-aineisen tangon paino vaikuttaa keskeltä, varrella $\tfrac{L}{2}$.
+- a-kohdassa tangon paino otetaan tangon päähän tai sen momentti unohdetaan. Tasa-aineisen tangon paino vaikuttaa tangon keskellä, varrella $\tfrac{L}{2}$.
 - a-kohdassa vaijerin voiman varreksi otetaan $L$ ilman kulmaa. Vain tankoa vastaan kohtisuora komponentti $T\sin\theta$ kiertää tankoa, tai varsi on $L\sin\theta$.
 - b-kohdassa saranan voimaksi otetaan vain vaakakomponentti tai pystykomponentti. Voima on molempien komponenttien vektorisumma.
 - d-kohdassa oletetaan, että jyrkempi vaijeri kasvattaa voimaa. Pystykomponentti pysyy samana, joten koko voima pienenee.

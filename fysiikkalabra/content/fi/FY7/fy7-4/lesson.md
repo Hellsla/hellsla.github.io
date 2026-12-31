@@ -28,7 +28,7 @@ Luvussa *Varatun hiukkasen liike sähkö- ja magneettikentässä* magneettikentt
 </svg>
 
 ### Voiman suunta
-Voima on aina kohtisuorassa sekä virran suuntaa että magneettikenttää vastaan. Suunnan saa **oikean käden säännöllä**: kun ojennetun oikean käden peukalo osoittaa virran suuntaan ja muut sormet magneettikentän suuntaan, voima osoittaa kämmenestä ulos. Se on sama sääntö kuin positiiviselle varatulle hiukkaselle, sillä virran suunta on positiivisen varauksen liikkeen suunta. Se on eri sääntö kuin luvussa *Virtajohtimen ja käämin magneettikenttä*: siellä koukistetut sormet näyttivät johtimen oman kentän kiertosuunnan, tässä ojennettu käsi näyttää voiman suunnan, kun kentän suunta jo tunnetaan. Kun virran tai kentän suunta käännetään, voiman suunta kääntyy. Jos johdin on kentän suuntainen, voimaa ei synny lainkaan.
+Voima on aina kohtisuorassa sekä virran suuntaa että magneettikenttää vastaan. Suunnan saa **oikean käden säännöllä**: kun ojennetun oikean käden peukalo osoittaa virran suuntaan ja muut sormet magneettikentän suuntaan, voima osoittaa kämmenestä ulos. Sääntö on sama kuin positiiviselle varatulle hiukkaselle, sillä virran suunta on positiivisen varauksen liikkeen suunta. Sääntö on kuitenkin eri kuin luvussa *Virtajohtimen ja käämin magneettikenttä*: siellä koukistetut sormet näyttivät johtimen oman kentän kiertosuunnan, tässä ojennettu käsi näyttää voiman suunnan, kun kentän suunta jo tunnetaan. Kun virran tai kentän suunta käännetään, voiman suunta kääntyy. Jos johdin on kentän suuntainen, voimaa ei synny lainkaan.
 
 ```pysahdy
 Johtimessa kulkee virta kohtisuoraan magneettikenttää vastaan, ja voima työntää johdinta ylöspäin. Mihin suuntaan voima osoittaa, jos virran suunta käännetään mutta kenttä pidetään ennallaan?
@@ -85,7 +85,7 @@ Kun suorassa johtimessa kulkee virta $I$ ja johdin on homogeenisessa magneettike
 ```kaavat
 suoraan johtimeen kohdistuva magneettinen voima :: F = I l B \sin\alpha
 ```
-missä $F$ on voima (N), $I$ virta (A), $l$ kentässä olevan johtimen osan pituus (m), $B$ magneettivuon tiheys (T) ja $\alpha$ johtimen ja kentän välinen kulma. Voimaa synnyttää vain kentän johtimeen kohtisuora komponentti $B \sin\alpha$. Voima on suurin, kun johdin on kohtisuorassa kenttää vastaan ($\sin 90^\circ = 1$), ja nolla, kun johdin on kentän suuntainen ($\sin 0^\circ = 0$). Kulmassa $30^\circ$ voima on puolet suurimmasta arvosta, koska $\sin 30^\circ = 0{,}5$. Kaavasta saadaan teslan yksikkö: $1\,\text{T} = 1\,\tfrac{\text{N}}{\text{A}\cdot\text{m}}$.
+missä $F$ on voima (N), $I$ virta (A), $l$ kentässä olevan johtimen osan pituus (m), $B$ magneettivuon tiheys (T) ja $\alpha$ johtimen ja kentän välinen kulma. Voiman synnyttää vain kentän johdinta vastaan kohtisuora komponentti $B \sin\alpha$. Voima on suurin, kun johdin on kohtisuorassa kenttää vastaan ($\sin 90^\circ = 1$), ja nolla, kun johdin on kentän suuntainen ($\sin 0^\circ = 0$). Kulmassa $30^\circ$ voima on puolet suurimmasta arvosta, koska $\sin 30^\circ = 0{,}5$. Kaavasta saadaan teslan yksikkö: $1\,\text{T} = 1\,\tfrac{\text{N}}{\text{A}\cdot\text{m}}$.
 
 <svg data-fig="angle" viewBox="0 0 600 340" role="img" aria-label="Periaatekuva ylhäältä, ei mittakaavassa. Vaakasuorat vihreät kenttäviivat osoittavat oikealle. Johdin on kulmassa alfa kenttään nähden, ja virta kulkee johdinta pitkin yläoikealle. Kentän johtimeen kohtisuora komponentti B sin alfa on piirretty katkoviivalla. Voima osoittaa paperiin päin, mitä kuvaa risti ympyrän sisällä johtimen keskellä." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-4-angle.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -103,7 +103,7 @@ Voima on $F = I l B \sin\alpha = 4{,}0\,\text{A} \cdot 0{,}50\,\text{m} \cdot 0{
 ```
 
 ### Kahden virtajohtimen välinen voima
-Kahden pitkän, suoran ja rinnakkaisen virtajohtimen välillä on voima, koska kumpikin on toisen magneettikentässä. Luvussa *Virtajohtimen ja käämin magneettikenttä* johtimen $1$ kenttä kiertää sitä ympyröinä, ja etäisyydellä $r$ sen suuruus on $B_1$. Johtimen $2$ kohdalla kenttä on kohtisuorassa johdinta $2$ vastaan, joten johtimen $2$ osaan, jonka pituus on $l$, kohdistuu voima $F$:
+Kahden pitkän, suoran ja rinnakkaisen virtajohtimen välillä on voima, koska kumpikin on toisen magneettikentässä. Johtimen $1$ kenttä kiertää johdinta ympyröinä (luku *Virtajohtimen ja käämin magneettikenttä*), ja etäisyydellä $r$ sen suuruus on $B_1$. Johtimen $2$ kohdalla kenttä on kohtisuorassa johdinta $2$ vastaan, joten johtimen $2$ osaan, jonka pituus on $l$, kohdistuu voima $F$:
 ```latex
 \begin{aligned}
 &B_1 = \frac{\mu_0 I_1}{2\pi r} \\[6pt]

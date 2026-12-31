@@ -55,7 +55,7 @@
      "f": false
     },
     {
-     "p": "**C:** jäätä jää jäljelle. Perustellaan kohta laskemalla."
+     "p": "**C:** jäätä jää jäljelle. Perustellaan tämä pian laskemalla."
     }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palataan lukuarvoihin myöhemmin."
@@ -359,7 +359,7 @@
      "f": false
     }
    ],
-   "notes": "Jään lämpötila on jo $0$ astetta, joten lämmitystä ei tarvita. Jos jää olisi kylmempää, siitä kuluisi ensin $Q_\\text{j,läm}$."
+   "notes": "Jään lämpötila on jo $0$ astetta, joten lämmitystä ei tarvita. Jos jää olisi kylmempää, sen lämmittämiseen kuluisi ensin $Q_\\text{j,läm}$."
   },
   {
    "type": "kokeile",

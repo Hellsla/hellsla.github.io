@@ -22,7 +22,7 @@
     },
     {
      "text": "Satunnaisvirhe: keskiarvo poistaa sen.",
-     "feedback": "Satunnaisvirhe vie tuloksia vuoroin toiseen ja vuoroin toiseen suuntaan. Tässä virhe on joka kerta samaan suuntaan, eikä keskiarvo poista sitä."
+     "feedback": "Satunnaisvirhe vie tuloksia vuoroin yhteen ja vuoroin toiseen suuntaan. Tässä virhe on joka kerta samaan suuntaan, eikä keskiarvo poista sitä."
     },
     {
      "text": "Karkea virhe: yksi tulos poikkeaa muista.",
@@ -113,7 +113,7 @@
     "fy1-3"
    ],
    "nimi": "Suhteellinen epävarmuus",
-   "kysymys": "Pituus on mitattu tulokseen $25{,}0\\,\\text{cm} \\pm 0{,}5\\,\\text{cm}$. Laske suhteellinen epävarmuus prosentteina.",
+   "kysymys": "Pituuden mittaustulos on $25{,}0\\,\\text{cm} \\pm 0{,}5\\,\\text{cm}$. Laske suhteellinen epävarmuus prosentteina.",
    "answer": 2.0,
    "unit": "%",
    "tolerance": 0.02,
@@ -249,7 +249,7 @@
     "fy1-2"
    ],
    "nimi": "Millisekunti",
-   "kysymys": "Mikä on yksikön $\\text{ms}$ eli millisekunnin arvo sekunteina?",
+   "kysymys": "Kuinka monta sekuntia on yksi millisekunti ($\\text{ms}$)?",
    "choices": [
     {
      "text": "$10^{3}\\,\\text{s}$",
@@ -478,7 +478,7 @@
     },
     {
      "value": 0.5625,
-     "feedback": "Jaoit pelkän pisteen $s$ ajalla $t$. Kulmakerroin lasketaan pisteiden erotuksista, koska suora ei kulje origon kautta."
+     "feedback": "Jaoit yhden pisteen matkan $s$ sen ajalla $t$. Kulmakerroin lasketaan pisteiden erotuksista, koska suora ei kulje origon kautta."
     }
    ],
    "ratkaisu": [
@@ -918,7 +918,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on suoraan verrannollinen vaaka-akselin suureeseen: $y = kx$.",
     "**Päätelmä:** Valitaan $y = p$ ja $x = 1/V$. Silloin $p = a \\cdot \\dfrac{1}{V} = a\\,x$, ja kulmakerroin on $k = a$."
    ]
   },
@@ -956,7 +956,7 @@
     }
    ],
    "ratkaisu": [
-    "**Periaate:** Mittausalue valitaan niin suureksi, että suhteellinen epävarmuus $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ jää pieneksi.",
+    "**Periaate:** Mitattava pituus valitaan niin suureksi, että suhteellinen epävarmuus $\\varepsilon = \\dfrac{\\Delta x}{\\bar{x}}$ jää pieneksi.",
     "**Päätelmä:** Yhden arkin paksuus ($\\approx 0{,}1\\,\\text{mm}$) on pienempi kuin viivaimen epävarmuus ($\\approx 0{,}5\\,\\text{mm}$). Siksi mitataan esimerkiksi $500$ arkin pino ja jaetaan korkeus luvulla $500$.",
     "**Huomio:** Menetelmä toimii, jos kaikki arkit ovat yhtä paksuja."
    ]

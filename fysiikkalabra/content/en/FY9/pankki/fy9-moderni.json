@@ -478,7 +478,7 @@
     "**From the figure:** The upper level is $E_\\text{y} = -0.850\\,\\text{eV}$ ($n = 4$) and the lower is $E_\\text{a} = -3.40\\,\\text{eV}$ ($n = 2$).",
     "**Principle:** The photon energy is the difference between the levels: $hf = E_\\text{y} - E_\\text{a}$.",
     "**Substitution:** $hf = -0.850\\,\\text{eV} - (-3.40\\,\\text{eV}) = 2.55\\,\\text{eV}$.",
-    "**Reasonableness:** The energy is in the range of visible light: the wavelength is about $486\\,\\text{nm}$, the blue line of the hydrogen spectrum."
+    "**Reasonableness:** The energy is in the range of visible light: the wavelength is about $486\\,\\text{nm}$, the cyan line of the hydrogen spectrum."
    ]
   },
   {

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: c082c50a4c9ad65a
+CONTENT-HASH: 9e224f17a6d4af2d
 
-Delta review (24.12.2026, d92d32ba7 against origin/main): one Sovella answer tolerance (0.03 to 0.02); no displayed text, formula or figure changed; the rest not re-judged.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,8 @@ None.
 None.
 
 ## Checked
-- Source diff only (kaasut.diff); no capture opened, nothing visible changes.
+- Read all 52 changed fi rows outside the task bank in the old/new list (inquiry 14, Sovella 30, exit ticket 1, slides 4, teacher guide 1, unit.md 2): grammar, case after formulas and units, punctuation, wording, LaTeX.
+- Opened the fi sample capture(s) of this unit at 390 px: rendering, wrapping and maths of the sampled sentences; the other rows from the list only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

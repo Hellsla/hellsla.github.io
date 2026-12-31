@@ -66,7 +66,7 @@
 **Muunnokset:** $P_0 = 1{,}0\,\text{mW} = 1{,}0 \cdot 10^{-3}\,\text{W}$ ja $P = 1{,}0\,\mu\text{W} = 1{,}0 \cdot 10^{-6}\,\text{W}$
 **Sijoitus:** $A = 10\,\text{dB} \cdot \lg \dfrac{1{,}0 \cdot 10^{-3}\,\text{W}}{1{,}0 \cdot 10^{-6}\,\text{W}} = 10\,\text{dB} \cdot \lg 1000 = 30\,\text{dB}$, joten $L = \dfrac{30\,\text{dB}}{0{,}20\,\text{dB/km}} = 150\,\text{km}$
 **Vastaus:** $150\,\text{km}$ eli $1{,}5 \cdot 10^{2}\,\text{km}$, kaksi merkitsevää numeroa kuten vaimennuskerroin $0{,}20\,\text{dB/km}$.
-**Järkevyys:** Teho saa pienentyä tuhannesosaan, eli kolme kertaa kymmenesosaan, mikä on $3 \cdot 10\,\text{dB}$. Kun jokainen $10\,\text{dB}$ vaatii $50\,\text{km}$ kuitua, pituus on $150\,\text{km}$. Se on samaa suuruusluokkaa kuin todellisten yhteyksien vahvistinväli.
+**Järkevyys:** Teho saa pienentyä tuhannesosaan, eli kolme kertaa kymmenesosaan, mikä on $3 \cdot 10\,\text{dB}$. Vaimennus on $10\,\text{dB}$ jokaista $50\,\text{km}$:n matkaa kohti, joten pituus on $150\,\text{km}$. Se on samaa suuruusluokkaa kuin todellisten yhteyksien vahvistinväli.
 
 ## fy7-16-L2-03
 **Annettu:** keittoalueen teho $P = 2{,}0\,\text{kW}$, veteen siirtyvä osuus $\eta = 85\,\%$, veden massa $m = 1{,}5\,\text{kg}$, alkulämpötila $15\,{}^\circ\text{C}$, loppulämpötila $100\,{}^\circ\text{C}$, taulukosta veden ominaislämpökapasiteetti $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
@@ -86,7 +86,7 @@
 **Muunnokset:** Lopuksi $1\,\text{kWh} = 1000\,\text{Wh}$.
 **Sijoitus:** $$\begin{aligned} &\Delta E \\ &= 365 \cdot (21{,}01\,\text{Wh} - 14{,}26\,\text{Wh}) \\ &= 365 \cdot 6{,}75\,\text{Wh} \\ &= 2463{,}75\,\text{Wh} \\ &= 2{,}464\,\text{kWh} \end{aligned}$$
 **Vastaus:** $2{,}46\,\text{kWh}$, kolme merkitsevää numeroa kuten erotus $6{,}75\,\text{Wh}$.
-**Järkevyys:** Arvio: noin $7\,\text{Wh}$ päivässä on noin $2{,}5\,\text{kWh}$ vuodessa. Määrä on pieni yhdelle ihmiselle, suunnilleen saman verran kuin $1\,\text{kW}$:n vedenkeitin käyttää kahdessa ja puolessa tunnissa, mutta miljoonien puhelinten yhteinen hukka on suuri.
+**Järkevyys:** Arvio: noin $7\,\text{Wh}$ päivässä on noin $2{,}5\,\text{kWh}$ vuodessa. Määrä on pieni yhdelle ihmiselle, suunnilleen yhtä paljon energiaa kuin $1\,\text{kW}$:n vedenkeitin kuluttaa kahdessa ja puolessa tunnissa, mutta miljoonien puhelinten yhteinen hukka on suuri.
 
 ## fy7-16-L3-01
 **Annettu:** kaapelin pituus $L = 1172\,\text{km}$, vaimennuskerroin $a = 0{,}18\,\text{dB/km}$, yhden osuuden suurin vaimennus $A_\text{max} = 20\,\text{dB}$
@@ -95,7 +95,7 @@
 **Kaava:** $$\begin{aligned} A_\text{max} &= a\,l_\text{max} \\ l_\text{max} &= \frac{A_\text{max}}{a} \\ k &\ge \frac{L}{l_\text{max}} \\ \text{vahvistimien määrä} &= k - 1 \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituudet ovat kilometreinä ja vaimennukset desibeleinä.
 **Sijoitus:** $l_\text{max} = \dfrac{20\,\text{dB}}{0{,}18\,\text{dB/km}} = 111{,}1\,\text{km}$, joten $\dfrac{L}{l_\text{max}} = \dfrac{1172\,\text{km}}{111{,}1\,\text{km}} = 10{,}55$. Osuuksia tarvitaan siis $k = 11$, ja vahvistimia $11 - 1 = 10$.
-**Vastaus:** vähintään $10$ vahvistinta. Lukumäärä on kokonaisluku, ja se pyöristetään ylöspäin osuuksien määränä, koska $10$ osuutta olisi liian pitkiä.
+**Vastaus:** vähintään $10$ vahvistinta. Lukumäärä on kokonaisluku. Osuuksien määrä pyöristetään ylöspäin, koska $10$ osuutta käytettäessä osuudet olisivat liian pitkiä.
 **Järkevyys:** Koko kaapelin vaimennus olisi ilman vahvistimia $$\begin{aligned} &0{,}18\,\text{dB/km} \cdot 1172\,\text{km} \\ &= 211\,\text{dB} \end{aligned}$$, ja $211\,\text{dB} : 20\,\text{dB} \approx 10{,}5$ osuutta. Osuuden pituus $1172\,\text{km} : 11 = 107\,\text{km}$ on hieman yli todellisten yhteyksien tyypillisen $50$–$100\,\text{km}$:n vahvistinvälin.
 
 ## fy7-16-L3-02
@@ -150,10 +150,10 @@ Vaihtoehto, jonka mukaan sulamislämpötila estää lämpenemisen, on väärä, 
 **Kysytty:** etäisyys $d$, jolla hyötysuhde laskee arvoon $50\,\%$, millimetreinä
 **Periaate:** Etäisyyden kasvaessa vastaanotinkäämin läpi kulkeva vuo pienenee jyrkästi, joten hyötysuhde laskee. Raja $50\,\%$ on mittausten $58\,\%$ ja $44\,\%$ välissä, joten etäisyys saadaan kuvaajasta tai lineaarisella interpoloinnilla näiden kahden pisteen välillä.
 **Kuvaajan lukeminen:** Piirrä pisteet $(3;\ 81)$, $(6;\ 73)$, $(10;\ 58)$, $(15;\ 44)$, $(20;\ 31)$ ja $(25;\ 22)$ ja yhdistä ne sujuvalla käyrällä. Vedä vaakasuora viiva korkeudelle $50\,\%$. Käyrä leikkaa sen pisteiden $d = 10\,\text{mm}$ ja $d = 15\,\text{mm}$ välissä, vähän yli puolivälin eli yli $12{,}5\,\text{mm}$.
-**Kaava:** $d = d_1 + (d_2 - d_1) \cdot \dfrac{\eta_1 - 50\,\%}{\eta_1 - \eta_2}$, missä $(d_1;\ \eta_1)$ ja $(d_2;\ \eta_2)$ ovat rajan ympärillä olevat mittauspisteet
+**Kaava:** $d = d_1 + (d_2 - d_1) \cdot \dfrac{\eta_1 - 50\,\%}{\eta_1 - \eta_2}$, missä $(d_1;\ \eta_1)$ ja $(d_2;\ \eta_2)$ ovat rajan molemmin puolin olevat mittauspisteet
 **Muunnokset:** Ei tarvita: etäisyydet ovat millimetreinä ja hyötysuhteet prosentteina, ja yksiköt supistuvat suhteessa.
 **Sijoitus:** $d = 10\,\text{mm} + 5\,\text{mm} \cdot \dfrac{58\,\% - 50\,\%}{58\,\% - 44\,\%} = 10\,\text{mm} + 5\,\text{mm} \cdot 0{,}571 = 12{,}86\,\text{mm}$
-**Vastaus:** $13\,\text{mm}$, kaksi merkitsevää numeroa. Mittaus on tehty noin millimetrin tarkkuudella, joten kuvaajasta luettu arvo $12$–$13\,\text{mm}$ on yhtä hyvä (sujuva käyrä kulkee lineaarista välistä hieman alempana).
+**Vastaus:** $13\,\text{mm}$, kaksi merkitsevää numeroa. Mittaus on tehty noin millimetrin tarkkuudella, joten kuvaajasta luettu arvo $12$–$13\,\text{mm}$ on yhtä hyvä (sujuva käyrä kulkee pisteiden välistä yhdysjanaa hieman alempana).
 **Järkevyys:** Hyötysuhde $50\,\%$ on lähempänä arvoa $44\,\%$ kuin arvoa $58\,\%$ (eroa $6$ ja $8$ prosenttiyksikköä), joten tulos on vähän yli puolivälin eli yli $12{,}5\,\text{mm}$, kuten pitää. Hyötysuhde laskee kaikilla väleillä, mikä sopii siihen, että vuo heikkenee etäisyyden kasvaessa.
 
 ## fy7-16-L2-06
@@ -174,7 +174,7 @@ Vaihtoehto, jonka mukaan sulamislämpötila estää lämpenemisen, on väärä, 
 **Kaava:** $$\begin{aligned} A &= 10\,\text{dB} \cdot \lg\frac{P_0}{P} \\ \lg\frac{P_0}{P} &= \frac{A}{10\,\text{dB}} \\ \frac{P_0}{P} &= 10^{A / (10\,\text{dB})} \\ \frac{P}{P_0} &= 10^{-A / (10\,\text{dB})} \end{aligned}$$
 **Muunnokset:** Lopuksi suhde kerrotaan sadalla prosenteiksi.
 **Sijoitus:** $\dfrac{P}{P_0} = 10^{-20\,\text{dB} / (10\,\text{dB})} = 10^{-2} = 0{,}010$, joten perille saapuu $0{,}010 \cdot 100\,\% = 1{,}0\,\%$
-**Vastaus:** a) Virhe on se, että desibelit tulkittiin prosenteiksi. Desibelit lasketaan yhteen ja tehojen suhteet kerrotaan: kaksi $10\,\text{dB}$:n osuutta pienentää tehon kymmenesosan kymmenesosaan. b) $1{,}0\,\%$ lähetetystä tehosta saapuu perille. Opiskelijan arvo $80\,\%$ vastaisi vaimennusta vain noin $1\,\text{dB}$.
+**Vastaus:** a) Virhe on se, että desibelit tulkittiin prosenteiksi. Desibelit lasketaan yhteen ja tehojen suhteet kerrotaan: kaksi $10\,\text{dB}$:n osuutta pienentää tehon kymmenesosan kymmenesosaan. b) $1{,}0\,\%$ lähetetystä tehosta saapuu perille. Opiskelijan arvo $80\,\%$ vastaisi vain noin $1\,\text{dB}$:n vaimennusta.
 **Järkevyys:** Vaimennus $20\,\text{dB}$ on $2 \cdot 10\,\text{dB}$, joten teho on $\tfrac{1}{10} \cdot \tfrac{1}{10} = \tfrac{1}{100}$ eli $1\,\%$. Opiskelijan arvon tarkistus: $10\,\text{dB} \cdot \lg \dfrac{1}{0{,}80} = 0{,}97\,\text{dB}$, joten $80\,\%$ vastaisi noin $1\,\text{dB}$:n vaimennusta eikä $20\,\text{dB}$:ä.
 
 ## fy7-16-L2-08
@@ -198,7 +198,7 @@ $$\begin{aligned}
 
 Edestakainen kulkuaika on noin $12\,\text{ms}$ eli kymmenen millisekunnin suuruusluokkaa. Tarkistus: jokainen kilometri viivästyttää signaalia noin $4{,}9\,\mu\text{s}$, ja $2400 \cdot 4{,}9\,\mu\text{s} \approx 11{,}8\,\text{ms}$.
 
-Väärät suuruusluokat syntyvät yksikkövirheistä. Jos pituus sijoitetaan kilometrien lukuarvona, tulos on tuhat kertaa liian pieni, noin $12\,\mu\text{s}$. Jos $1200\,\text{km}$ kirjoitetaan muotoon $1{,}2 \cdot 10^5\,\text{m}$, tulos on kymmenen kertaa liian pieni. Jos nopeudeksi otetaan $300\,000$ eli nopeus kilometreinä sekunnissa ja pituus metreinä, tulos on tuhat kertaa liian suuri, noin $12\,\text{s}$.
+Väärät suuruusluokat syntyvät yksikkövirheistä. Jos pituus sijoitetaan kilometrien lukuarvona, tulos on tuhannesosa oikeasta, noin $12\,\mu\text{s}$. Jos $1200\,\text{km}$ kirjoitetaan muotoon $1{,}2 \cdot 10^5\,\text{m}$, tulos on kymmenesosa oikeasta. Jos nopeudeksi otetaan $300\,000$ eli nopeus kilometreinä sekunnissa ja pituus metreinä, tulos on tuhatkertainen oikeaan verrattuna, noin $12\,\text{s}$.
 
 ## fy7-16-L3-04
 **Annettu:** $N = 15$, $f = 130\,\text{kHz}$, taulukon $d$ ja $e_0$, latauksen raja $e_0 = 1{,}0\,\text{V}$, uusi taajuus $f' = 100\,\text{kHz}$ ja sama vuo
@@ -211,7 +211,7 @@ b) $\Phi_{\min} = \dfrac{1{,}0\,\text{V}}{15 \cdot 2\pi \cdot 1{,}00 \cdot 10^{5
 **Vastaus:** $13\,\text{mm}$, kaksi merkitsevää numeroa; interpolointi on arvio, koska vuo ei pienene lineaarisesti.
 
 c) Sama vuo vaihtelee taajuudella $100\,\text{kHz}$ hitaammin kuin taajuudella $130\,\text{kHz}$, joten indusoituva jännite on pienempi. Raja $1{,}0\,\text{V}$ ylittyy vain suuremmalla vuolla eli lähempänä laturia. Etäisyyden saisi takaisin lisäämällä vastaanotinkäämin kierroksia, koska jännite on suoraan verrannollinen kierrosten lukumäärään.
-**Järkevyys:** Raja-arvo $0{,}1061\,\mu\text{Wb}$ on pienempi kuin vuo etäisyydellä $12\,\text{mm}$ mutta suurempi kuin etäisyydellä $16\,\text{mm}$, joten $13{,}3\,\text{mm}$ on näiden välissä. Taajuudella $130\,\text{kHz}$ raja-arvo olisi $0{,}0816\,\mu\text{Wb}$ ja etäisyys noin $15{,}0\,\text{mm}$, joten taajuuden lasku lyhentää toimintaetäisyyttä, kuten c-kohdassa. Kierrosten lisäys $15$:stä $20$:een kasvattaisi jännitettä kertoimella $1{,}33$ ja korvaisi taajuuden laskun kertoimella $1{,}30$.
+**Järkevyys:** Raja-arvo $0{,}1061\,\mu\text{Wb}$ on pienempi kuin vuo etäisyydellä $12\,\text{mm}$ mutta suurempi kuin etäisyydellä $16\,\text{mm}$, joten $13{,}3\,\text{mm}$ on näiden välissä. Taajuudella $130\,\text{kHz}$ raja-arvo olisi $0{,}0816\,\mu\text{Wb}$ ja etäisyys noin $15{,}0\,\text{mm}$, joten taajuuden lasku lyhentää toimintaetäisyyttä, kuten c-kohdassa. Kierrosten lisäys $15$:stä $20$:een kasvattaisi jännitteen $1{,}33$-kertaiseksi, mikä riittäisi korvaamaan taajuuden laskun, johon tarvitaan kerroin $1{,}30$.
 
 ## fy7-16-L3-05
 **Annettu:** $f = 30\,\text{kHz}$, $B_0 = 3{,}0\,\text{mT}$, $r = 9{,}0\,\text{cm}$, $R_\text{A} = 0{,}040\,\Omega$, $R_\text{B} = 0{,}050\,\Omega$, $R_\text{C} = 0{,}080\,\Omega$, kenttä homogeeninen ja kohtisuorassa pohjaa vastaan
@@ -221,9 +221,9 @@ c) Sama vuo vaihtelee taajuudella $100\,\text{kHz}$ hitaammin kuin taajuudella $
 **Muunnokset:** $f = 3{,}0 \cdot 10^{4}\,\text{Hz}$, $B_0 = 3{,}0 \cdot 10^{-3}\,\text{T}$, $r = 0{,}090\,\text{m}$ ja $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** a) $\Phi_0 = 3{,}0 \cdot 10^{-3}\,\text{T} \cdot \pi \cdot (0{,}090\,\text{m})^2 = 7{,}63 \cdot 10^{-5}\,\text{Wb}$ ja $$\begin{aligned} e_0 &= 2\pi \cdot 3{,}0 \cdot 10^{4}\,\text{Hz} \\ &\cdot 7{,}63 \cdot 10^{-5}\,\text{Wb} \\ &= 14{,}39\,\text{V} \end{aligned}$$. Tehot $P = \dfrac{(14{,}39\,\text{V})^2}{2R}$ ovat kattilalle A $2{,}59\,\text{kW}$, B $2{,}07\,\text{kW}$ ja C $1{,}29\,\text{kW}$.
 b) $f_\text{C} = 30\,\text{kHz} \cdot \sqrt{\dfrac{0{,}080\,\Omega}{0{,}040\,\Omega}} = 30\,\text{kHz} \cdot \sqrt{2} = 42{,}43\,\text{kHz}$
-**Vastaus:** $42\,\text{kHz}$, kaksi merkitsevää numeroa kuten lähtötiedot. Kattilan C resistanssi on kaksinkertainen, joten sen teho on puolet; taajuuden nosto kasvattaa vuon muutosnopeutta ja jännitettä, ja teho kasvaa taajuuden neliössä.
+**Vastaus:** $42\,\text{kHz}$, kaksi merkitsevää numeroa kuten lähtötiedot. Kattilan C resistanssi on kaksinkertainen, joten sen teho on puolet kattilan A tehosta; taajuuden nosto kasvattaa vuon muutosnopeutta ja jännitettä, ja teho kasvaa taajuuden neliössä.
 
-c) Pyörrevirran oma magneettikenttä jätettiin huomiotta: Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ovat mallin antamaa pienemmät.
+c) Pyörrevirran oma magneettikenttä jätettiin huomiotta: Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ovat pienemmät kuin mallin antamat.
 
 Hyvin johtavassa pohjassa (alumiini, kupari) pyörrevirran oma kenttä kumoaa suuren osan vuosta, joten malli ei päde niille; teräksen ferromagnetismi taas lisää lämpenemistä.
 **Järkevyys:** Tehojen suhde $2{,}59\,\text{kW} : 1{,}29\,\text{kW} = 2{,}0$ vastaa resistanssien suhdetta $0{,}080 : 0{,}040 = 2{,}0$. Taajuuden nosto kertoimella $\sqrt{2} = 1{,}414$ kasvattaa tehon kertoimella $1{,}414^2 = 2{,}0$, joten kattilan C teho taajuudella $42{,}4\,\text{kHz}$ on $1{,}29\,\text{kW} \cdot 2{,}0 = 2{,}59\,\text{kW}$.
@@ -231,7 +231,7 @@ Hyvin johtavassa pohjassa (alumiini, kupari) pyörrevirran oma kenttä kumoaa su
 ## fy7-16-L2-09
 **Annettu:** $e_0 = 4{,}2\,\text{V}$ etäisyydellä $3\,\text{mm}$, taajuus, kierrosluku ja lähetinkäämin virta eivät muutu, kuvasta luettavat viivamäärät
 **Kysytty:** jännitteen huippuarvo $e_0'$ etäisyydellä $6\,\text{mm}$ voltteina
-**Periaate:** Jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, $e_0$ on verrannollinen vuohon $\Phi_0$. Kuvan kenttäviivat on piirretty yhtä suurin vuoaskelin, joten vastaanotinkäämin läpi kulkevien viivojen lukumäärä $n$ on verrannollinen vuohon ja siten jännitteeseen.
+**Periaate:** Jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, $e_0$ on verrannollinen vuohon $\Phi_0$. Kuvan kenttäviivat on piirretty niin, että vierekkäisten viivojen väliin jää aina yhtä suuri vuo, joten vastaanotinkäämin läpi kulkevien viivojen lukumäärä $n$ on verrannollinen vuohon ja siten jännitteeseen.
 **Kuvaajan lukeminen:** Lasketaan tummennetut viivat, jotka kulkevat vastaanotinkäämin läpi. Käämin keskilinjan kummallakin puolella niitä on vasemmalla ($3\,\text{mm}$) $6$ ja oikealla ($6\,\text{mm}$) $4$. Jos lasket molemmat puolet, saat $12$ ja $8$; suhde on sama.
 **Kaava:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Muunnokset:** Ei tarvita: viivamäärien suhde on yksikötön, ja jännite pysyy voltteina.
@@ -242,7 +242,7 @@ Hyvin johtavassa pohjassa (alumiini, kupari) pyörrevirran oma kenttä kumoaa su
 ## fy7-16-L2-10
 **Annettu:** kuvaajan käyrä $P : P_0$ pituuden $L$ funktiona, uuden kuidun pituus $L = 70\,\text{km}$
 **Kysytty:** vaimennuskerroin $a$ ja teho $P : P_0$ prosentteina pituudella $70\,\text{km}$
-**Periaate:** Kuitu on koko matkalta samanlaista, joten $A = aL$, ja vaimennus kertoo tehon suhteen: $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$. Kun teho on puolittunut, $P_0 : P = 2$, joten vaimennus tunnetaan ilman tehojen lukuarvoja. Vaimennuskerroin saadaan jakamalla se puolittumiseen tarvittavalla pituudella.
+**Periaate:** Kuitu on koko matkalta samanlaista, joten $A = aL$, ja vaimennus kertoo tehojen suhteen: $A = 10\,\text{dB} \cdot \lg \dfrac{P_0}{P}$. Kun teho on puolittunut, $P_0 : P = 2$, joten vaimennus tunnetaan ilman tehojen lukuarvoja. Vaimennuskerroin saadaan jakamalla se puolittumiseen tarvittavalla pituudella.
 **Kuvaajan lukeminen:** Vedä vaakasuora viiva korkeudelle $50\,\%$ ja mene sen ja käyrän leikkauspisteestä pystysuoraan alas vaaka-akselille. Kohta on $L_{1/2} = 10\,\text{km}$. Kuvaaja päättyy $40\,\text{km}$:iin, joten kysytty pituus $70\,\text{km}$ lasketaan vaimennuskertoimella eikä lueta kuvaajasta.
 **Kaava:** $$\begin{aligned} A &= 10\,\text{dB} \cdot \lg\frac{P_0}{P} \\ A &= aL \\ a &= \frac{A_{1/2}}{L_{1/2}} \\ &= \frac{10\,\text{dB} \cdot \lg 2}{L_{1/2}} \\ \frac{P}{P_0} &= 10^{-A / (10\,\text{dB})} \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituudet ovat kilometreinä ja vaimennuskerroin lasketaan yksikössä $\text{dB/km}$.

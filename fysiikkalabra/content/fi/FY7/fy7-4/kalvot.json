@@ -10,7 +10,7 @@
      "left": [
        {"p": "Johdin nähdään päästä päin. Virta kulkee siinä paperista ulos.", "f": false},
        {"options": [{"fig": "kalvo/opt-left"}, {"fig": "kalvo/opt-right"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-down"}], "f": false},
-       {"p": "**C:** ylöspäin. Voima on kohtisuorassa sekä virtaa että kenttää vastaan, ei kenttäviivojen suuntaan."}
+       {"p": "**C:** ylöspäin. Voima on kohtisuorassa sekä virtaa että kenttää vastaan, ei kenttäviivojen suuntainen."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkistakaa suunta seuraavan kalvon simulaatiossa ja palatkaa perusteluun oikean käden säännön jälkeen."},
 
@@ -48,16 +48,16 @@
      "left": [
        {"p": "Suora johdin homogeenisessa kentässä:", "f": false},
        {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true, "f": false},
-       {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"]], "f": "s"},
-       {"p": "$\\alpha$\u2003johtimen ja kentän kulma", "f": "s"},
-       {"p": "Voimaa synnyttää vain johtimeen kohtisuora komponentti $B\\sin\\alpha$."},
+       {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "magneettivuon tiheys ($\\text{T}$)"]], "f": "s"},
+       {"p": "$\\alpha$\u2003johtimen ja kentän välinen kulma", "f": "s"},
+       {"p": "Voiman synnyttää vain johdinta vastaan kohtisuora komponentti $B\\sin\\alpha$."},
        {"p": "$\\alpha = 90^\\circ$: suurin voima. $\\alpha = 0^\\circ$: voima on nolla."},
        {"math": "1\\,\\text{T} = 1\\,\\tfrac{\\text{N}}{\\text{A}\\cdot\\text{m}}"}
      ],
      "right": [{"fig": "kalvo/angle", "f": false}],
      "notes": "Kysy: kuinka suuri voima on kulmassa $30^\\circ$ verrattuna suurimpaan? Puolet, koska $\\sin 30^\\circ = 0{,}5$."},
 
-    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Johdin magneetin navoissa", "box": "Esimerkki 1", "cols": "c64",
+    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Johdin magneetin napojen välissä", "box": "Esimerkki 1", "cols": "c64",
      "left": [
        {"p": "Suorasta johtimesta $8{,}0\\,\\text{cm}$ on homogeenisessa magneettikentässä, jonka magneettivuon tiheys on $0{,}12\\,\\text{T}$. Johtimessa kulkee $3{,}5\\,\\text{A}$:n virta.", "f": false},
        {"p": "Kuinka suuri voima johtimeen kohdistuu, kun se\u00a0on", "f": false},
@@ -66,7 +66,7 @@
      ],
      "right": [{"fig": "kalvo/ex1", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: johdin magneetin navoissa", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: johdin magneetin napojen välissä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "$l = 8{,}0\\,\\text{cm} = 0{,}080\\,\\text{m}$, $\\ I = 3{,}5\\,\\text{A}$, $\\ B = 0{,}12\\,\\text{T}$", "f": false},
        {"h": "a) Kohtisuorassa $\\sin 90^\\circ = 1$"},

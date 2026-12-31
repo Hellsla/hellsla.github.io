@@ -11,17 +11,17 @@
         "fy5-1",
         "fy4-5"
       ],
-      "text": "Perhe vie $4{,}6\\,\\text{m}$:n alumiiniveneen mökille yksiakselisella trailerilla. Trailerin vetoaisa on kiinni auton vetokoukussa, ja kytkin kohdistaa vetoaisaan pystysuoran voiman. Tämän voiman suuruutta massana ilmaistuna kutsutaan aisapainoksi. Trailerin ohjeen mukaan aisapainon pitäisi olla $50\\text{–}75\\,\\text{kg}$. Traileri seisoo vaakasuoralla pihalla, ja vetoaisa on vaakasuorassa.\n\nVaakasuorat etäisyydet on mitattu trailerin akselista eteenpäin, kohti vetokoukkua:\n\n- trailerin massa $165\\,\\text{kg}$, painopiste $0{,}58\\,\\text{m}$ akselin edessä\n- veneen ja perämoottorin massa yhteensä $430\\,\\text{kg}$, yhteinen painopiste $0{,}12\\,\\text{m}$ akselin edessä\n- kytkin $3{,}25\\,\\text{m}$ akselin edessä",
+      "text": "Perhe vie $4{,}6\\,\\text{m}$:n alumiiniveneen mökille yksiakselisella trailerilla. Trailerin vetoaisa on kiinni auton vetokoukussa, ja vetokoukku kohdistaa vetoaisaan pystysuoran voiman. Tämän voiman suuruutta massana ilmaistuna kutsutaan aisapainoksi. Trailerin ohjeen mukaan aisapainon pitäisi olla $50\\text{–}75\\,\\text{kg}$. Traileri seisoo vaakasuoralla pihalla, ja vetoaisa on vaakasuorassa.\n\nVaakasuorat etäisyydet on mitattu trailerin akselista eteenpäin, kohti vetokoukkua:\n\n- trailerin massa $165\\,\\text{kg}$, painopiste $0{,}58\\,\\text{m}$ akselin edessä\n- veneen ja perämoottorin massa yhteensä $430\\,\\text{kg}$, yhteinen painopiste $0{,}12\\,\\text{m}$ akselin edessä\n- vetokoukku $3{,}25\\,\\text{m}$ akselin edessä",
       "parts": [
         {
           "id": "a",
           "kind": "calc",
           "points": 5,
-          "text": "Piirrä trailerin ja veneen voimakuvio. Kuinka suuri on kytkimen vetoaisaan kohdistama pystysuora voima? Mikä on aisapaino?",
+          "text": "Piirrä trailerin ja veneen voimakuvio. Kuinka suuri on vetokoukun vetoaisaan kohdistama pystysuora voima? Mikä on aisapaino?",
           "hints": [
             "Minkä pisteen ympäri trailerin ja veneen kokonaisuus voisi kiertyä? Minkä voiman momentti on silloin nolla?",
             "Levossa momenttien summa on nolla: toiseen suuntaan kiertävien momenttien summa on yhtä suuri kuin toiseen suuntaan kiertävien. Voiman momentti on voima kertaa varsi, $M = Fd$.",
-            "Valitse pyörimisakseliksi trailerin akseli. Kytkimen voiman varsi on $3{,}25\\,\\text{m}$ ja painojen varret ovat painopisteiden etäisyydet akselista. Kirjoita yhtälö symbolein ennen lukuja. Aisapaino on voima jaettuna kiihtyvyydellä $g$."
+            "Valitse pyörimisakseliksi trailerin akseli. Vetokoukun voiman varsi on $3{,}25\\,\\text{m}$ ja painojen varret ovat painopisteiden etäisyydet akselista. Kirjoita yhtälö symbolein ennen lukuja. Aisapaino on voima jaettuna kiihtyvyydellä $g$."
           ],
           "answer": [
             {
@@ -41,7 +41,7 @@
             {
               "key": "fbd_forces",
               "points": 1,
-              "detail": "Kappaleena traileri ja vene: painot $\\overline{G}_\\text{t}$ ja $\\overline{G}_\\text{v}$ painopisteistä alas, akselin tukivoima $\\overline{N}$ ja kytkimen voima $\\overline{F}$ ylös."
+              "detail": "Kappaleena traileri ja vene: painot $\\overline{G}_\\text{t}$ ja $\\overline{G}_\\text{v}$ painopisteistä alas, akselin tukivoima $\\overline{N}$ ja vetokoukun voima $\\overline{F}$ ylös."
             },
             {
               "text": "Perustelee momenttipisteen: akselin suhteen tukivoiman $N$ varsi on nolla.",
@@ -73,7 +73,7 @@
           "hints": [
             "Mitkä pystysuorat voimat vaikuttavat trailerin ja veneen kokonaisuuteen? Mikä on niiden summa, kun kokonaisuus on levossa?",
             "Pystysuunnassa $\\Sigma F = 0$: ylöspäin vaikuttavien voimien summa on yhtä suuri kuin alaspäin vaikuttavien.",
-            "Painot yhteensä ovat $(m_\\text{t} + m_\\text{v})g$. Vähennä siitä a-kohdan kytkimen voima. Näin saat molempien pyörien yhteisen voiman $N$."
+            "Painot yhteensä ovat $(m_\\text{t} + m_\\text{v})g$. Vähennä siitä a-kohdan vetokoukun voima. Näin saat molempien pyörien yhteisen voiman $N$."
           ],
           "answer": {
             "value": 5.392,
@@ -84,7 +84,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Etenemisen suhteen $N + F = (m_\\text{t} + m_\\text{v})g$, joten $N = (m_\\text{t} + m_\\text{v})g - F$"
+              "detail": "Traileri ei liiku pystysuunnassa: $N + F = (m_\\text{t} + m_\\text{v})g$, joten $N = (m_\\text{t} + m_\\text{v})g - F$"
             },
             {
               "key": "calculation",
@@ -105,7 +105,7 @@
           "text": "Venettä voi siirtää trailerilla eteenpäin. Kuinka paljon venettä on siirrettävä, jotta aisapaino on $60\\,\\text{kg}$?",
           "hints": [
             "Mikä muuttuu, kun venettä siirretään eteenpäin, ja mikä pysyy samana? Minkä voiman varsi muuttuu?",
-            "Kirjoita momenttiehto akselin suhteen kuten a-kohdassa. Veneen painopisteen etäisyys on nyt $0{,}12\\,\\text{m} + \\Delta x$, ja kytkimen voima on tavoitteen mukainen aisapaino kertaa $g$.",
+            "Kirjoita momenttiehto akselin suhteen kuten a-kohdassa. Veneen painopisteen etäisyys on nyt $0{,}12\\,\\text{m} + \\Delta x$, ja vetokoukun voima on tavoitteen mukainen aisapaino kertaa $g$.",
             "Kiihtyvyys $g$ supistuu yhtälöstä. Ratkaise $\\Delta x$ symbolein ja sijoita vasta sitten. Muunna lopuksi vastaus senttimetreiksi."
           ],
           "answer": {
@@ -143,8 +143,8 @@
           "text": "Mökkimatkaa varten veneen perään, $1{,}40\\,\\text{m}$ akselin taakse, lastataan $30\\,\\text{kg}$ polttoainetta ja varusteita. Miten aisapaino muuttuu a-kohdan tilanteesta? Miksi liian pieni tai negatiivinen aisapaino on vaarallinen?",
           "hints": [
             "Kummalla puolella akselia lisäkuorma on? Mihin suuntaan se yrittää kiertää kokonaisuutta akselin ympäri verrattuna veneen ja trailerin painoihin?",
-            "Akselin takana oleva paino kiertää kokonaisuutta vastakkaiseen suuntaan kuin akselin edessä olevat painot. Momenttiehdossa sen momentti vähentää kytkimen tarvitsemaa voimaa.",
-            "Laske kuorman momentti akselin suhteen: massa kertaa $g$ kertaa varsi. Jaa se kytkimen varrella, niin saat aisapainon muutoksen. Mieti lopuksi: mitä kytkimen pitäisi tehdä, jos aisapaino menisi nollan alle?"
+            "Akselin takana oleva paino kiertää kokonaisuutta vastakkaiseen suuntaan kuin akselin edessä olevat painot. Momenttiehdossa sen momentti pienentää voimaa, joka vetokoukulta tarvitaan.",
+            "Laske kuorman momentti akselin suhteen: massa kertaa $g$ kertaa varsi. Jaa se vetokoukun varrella, niin saat aisapainon muutoksen. Mieti lopuksi: mitä vetokoukun pitäisi tehdä, jos aisapaino menisi nollan alle?"
           ],
           "criteria": [
             {
@@ -155,7 +155,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Liian pieni aisapaino keventää vetokoukkua; jos yhteinen painopiste siirtyy akselin taakse, aisapaino on negatiivinen ja kytkin joutuu pitämään vetoaisaa alhaalla, jolloin traileri nostaa auton takapäätä ja takapyörien pito heikkenee."
+              "detail": "Liian pieni aisapaino kuormittaa vetokoukkua liian vähän; jos yhteinen painopiste siirtyy akselin taakse, aisapaino on negatiivinen ja vetokoukku joutuu pitämään vetoaisaa alhaalla, jolloin traileri nostaa auton takapäätä ja takapyörien pito heikkenee."
             }
           ]
         }
@@ -239,7 +239,7 @@
           "hints": [
             "Minkä lain mukaan Maa vetää satelliittia? Mikä etäisyys siihen sijoitetaan?",
             "Gravitaatiovoima on $F = \\gamma\\dfrac{Mm}{r^2}$, ja paino maanpinnalla on $G = mg$.",
-            "Käytä etäisyytenä Maan keskipisteestä mitattua rataa, älä pelkkää korkeutta. Prosenttiosuus saadaan jakamalla radan voima painolla $mg$."
+            "Käytä etäisyytenä Maan keskipisteestä mitattua radan sädettä, älä pelkkää korkeutta. Prosenttiosuus saadaan jakamalla radalla vaikuttava gravitaatiovoima painolla $mg$."
           ],
           "answer": {
             "value": 31.5,
@@ -273,7 +273,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Satelliitin radan taso pysyy avaruudessa lähes paikallaan, ja Maa pyörii sen alla. Kuinka monta astetta Maa kiertyy yhden satelliitin kierroksen aikana? Kuinka pitkän matkan päiväntasaajan kohta siirtyy samassa ajassa?",
+          "text": "Satelliitin radan taso pysyy avaruudessa lähes paikallaan, ja Maa pyörii sen alla. Kuinka monta astetta Maa kiertyy yhden satelliitin kierroksen aikana? Kuinka pitkän matkan päiväntasaajalla oleva paikka siirtyy samassa ajassa?",
           "hints": [
             "Kuinka suuri osa Maan pyörähdysajasta kuluu satelliitin yhteen kierrokseen?",
             "Maa pyörii tasaisesti, joten kiertymä on osuus $\\dfrac{T}{T_\\text{Maa}}$ kierroksesta $360^\\circ$. Päiväntasaajan kohdan matka on sama osuus Maan ympärysmitasta $2\\pi R$.",
@@ -323,19 +323,19 @@
           ],
           "criteria": [
             {
-              "text": "Perustelee etäisyydellä: geostationaarinen rata on yli $40$ kertaa kauempana kuin $830\\,\\text{km}$, joten samalla laitteella yksityiskohdat näkyvät paljon epätarkempina.",
+              "text": "Perustelee etäisyydellä: geostationaarisen radan korkeus on yli $40$-kertainen $830\\,\\text{km}$:iin verrattuna, joten samalla laitteella yksityiskohdat näkyvät paljon epätarkempina.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Perustelee radan paikalla: geostationaarinen rata on päiväntasaajan tasossa, joten se näkee Suomen hyvin vinosta kulmasta eikä napa-alueita lainkaan; napojen yli kiertävä satelliitti kulkee jokaisella kierroksella pohjoisen yli.",
+              "text": "Perustelee radan paikalla: geostationaarinen rata on päiväntasaajan tasossa, joten sieltä satelliitti näkee Suomen hyvin vinosta kulmasta eikä napa-alueita lainkaan; napojen yli kiertävä satelliitti kulkee jokaisella kierroksella pohjoisen yli.",
               "tag": "concept",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Ehdotuksessa on hyvä puoli, jatkuva näkyvyys, mutta tarkkoihin pohjoisiin mittauksiin matala napojen yli kulkeva rata sopii paremmin."
+              "detail": "Ehdotuksessa on hyvä puoli, jatkuva näkyvyys, mutta tarkkoihin mittauksiin pohjoisilla alueilla matala napojen yli kulkeva rata sopii paremmin."
             }
           ]
         }
@@ -357,7 +357,7 @@
         "fy5-3",
         "fy1-4"
       ],
-      "text": "Fysiikan tunnilla tutkittiin pyörivää alustaa. Alustalla on kiskot, joilla pieni kärry kulkee lähes kitkatta. Kärry on kiinni langalla, joka kulkee alustan pyörimisakselilla olevaan voima-anturiin. Kärryn painopisteen etäisyys akselista pidettiin koko ajan samana, $0{,}250\\,\\text{m}$, ja kärryn massa punnittiin: $0{,}200\\,\\text{kg}$. Alustaa pyöritettiin moottorilla tasaisesti eri nopeuksilla. Kymmenen kierroksen aika mitattiin sekuntikellolla, ja voima luettiin anturin näytöltä.\n\n| $10T\\ (\\text{s})$ | $F\\ (\\text{N})$ |\n|---|---|\n| $6{,}0$ | $5{,}42$ |\n| $7{,}0$ | $4{,}07$ |\n| $8{,}0$ | $3{,}05$ |\n| $9{,}5$ | $2{,}21$ |\n| $11{,}0$ | $1{,}65$ |\n| $13{,}0$ | $1{,}19$ |\n| $15{,}0$ | $0{,}88$ |",
+      "text": "Fysiikan tunnilla tutkittiin pyörivää alustaa. Alustalla on kiskot, joilla pieni kärry kulkee lähes kitkatta. Kärry on kiinnitetty lankaan, joka kulkee alustan pyörimisakselilla olevaan voima-anturiin. Kärryn painopisteen etäisyys akselista pidettiin koko ajan samana, $0{,}250\\,\\text{m}$, ja kärryn massa punnittiin: $0{,}200\\,\\text{kg}$. Alustaa pyöritettiin moottorilla tasaisesti eri nopeuksilla. Kymmenen kierroksen aika mitattiin sekuntikellolla, ja voima luettiin anturin näytöltä.\n\n| $10T\\ (\\text{s})$ | $F\\ (\\text{N})$ |\n|---|---|\n| $6{,}0$ | $5{,}42$ |\n| $7{,}0$ | $4{,}07$ |\n| $8{,}0$ | $3{,}05$ |\n| $9{,}5$ | $2{,}21$ |\n| $11{,}0$ | $1{,}65$ |\n| $13{,}0$ | $1{,}19$ |\n| $15{,}0$ | $0{,}88$ |",
       "parts": [
         {
           "id": "a",
@@ -367,7 +367,7 @@
           "hints": [
             "Mikä on kierrosaika, kun mitattiin kymmenen kierroksen aika? Millainen on pisteiden muoto, kun piirrät ne?",
             "Langan voima antaa kärrylle normaalikiihtyvyyden: $F = m\\dfrac{v^2}{r}$, ja nopeus on $v = \\dfrac{2\\pi r}{T}$. Miten $F$ riippuu $T$:stä näiden mukaan?",
-            "Laske taulukkoon kierrosaika $T = \\dfrac{10T}{10}$ ja piirrä pisteet. Tarkista, pienenevätkö voima yhtä paljon jokaisella saman suuruisella kierrosajan lisäyksellä."
+            "Laske taulukkoon kierrosaika $T = \\dfrac{10T}{10}$ ja piirrä pisteet. Tarkista, pieneneekö voima yhtä paljon jokaisella samansuuruisella kierrosajan lisäyksellä."
           ],
           "criteria": [
             {
@@ -565,7 +565,7 @@
           "points": 5,
           "text": "Selitä, miksi astronautti tuntee pyörivän renkaan lattialla seisoessaan olevansa painava. Mihin suuntaan hänelle on ”alas”? Arvioi kierrosaika, jolla lattia painaa astronauttia yhtä suurella voimalla kuin Maan pinta.",
           "hints": [
-            "Mihin suuntaan astronautin kokonaisvoiman täytyy osoittaa, kun hän kulkee ympyrärataa renkaan mukana? Mikä voima sen antaa?",
+            "Mihin suuntaan astronauttiin vaikuttavan kokonaisvoiman täytyy osoittaa, kun hän kulkee ympyrärataa renkaan mukana? Mikä voima sen antaa?",
             "Lattian tukivoima antaa normaalikiihtyvyyden: $N = m\\dfrac{v^2}{r}$. Tavallisen painon tunne vaatii saman tukivoiman kuin Maan pinnalla, $N = mg$.",
             "Yhdistä ehdot: $\\dfrac{v^2}{r} = g$ ja $v = \\dfrac{2\\pi r}{T}$. Massa supistuu, joten ratkaise $T$ symbolein. Mieti, mihin suuntaan lattia on astronautin jalkoihin nähden."
           ],
@@ -686,7 +686,7 @@
           "text": "Arvioi raportin johtopäätöstä ja mittauksen luotettavuutta. Nimeä raportin puutteet ja perustele ne.",
           "hints": [
             "Selittääkö tukiterän kitka näin suuren eron? Mitä raportin laskusta puuttuu?",
-            "Tarkista, ovatko kaikki momentit mukana momenttiehdossa. Vertaa sitä, vaikuttaako kitka molempiin suuntiin vai vain yhteen suuntaan.",
+            "Tarkista, ovatko kaikki momentit mukana momenttiehdossa. Mieti, vaikuttaako kitka molempiin suuntiin vai vain yhteen suuntaan.",
             "Arvioi myös, kuinka tarkasti tasapainokohdan voi lukea: jos se vaihtelee $\\pm 0{,}5\\,\\text{cm}$, kuinka paljon massa muuttuu? Montako numeroa tuloksessa on järkevää ilmoittaa? Montako mittausta raportissa tehtiin?"
           ],
           "criteria": [
@@ -703,7 +703,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Raportista puuttuu epävarmuus: tasapainokohdan lukeminen noin $\\pm 0{,}5\\,\\text{cm}$ antaa massaan noin $\\pm 1{,}5\\,\\text{g}$, joten $142{,}857\\,\\text{g}$ ilmoittaa liikaa numeroita."
+              "detail": "Raportista puuttuu epävarmuus: noin $\\pm 0{,}5\\,\\text{cm}$:n epävarmuus tasapainokohdassa aiheuttaa massaan noin $\\pm 1{,}5\\,\\text{g}$:n epävarmuuden, joten $142{,}857\\,\\text{g}$ on ilmoitettu liian monella numerolla."
             },
             {
               "key": "conclusion",
@@ -1133,7 +1133,7 @@
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "Kuvaajalle merkitty piste luetaan apuviivoilta: $v = 15\\,\\text{m/s}$ ja $a_\\text{n} = 3{,}0\\,\\text{m/s}^2$."
+              "detail": "Kuvaajaan merkityn pisteen arvot luetaan apuviivojen avulla: $v = 15\\,\\text{m/s}$ ja $a_\\text{n} = 3{,}0\\,\\text{m/s}^2$."
             },
             {
               "key": "equation",
@@ -1224,7 +1224,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Suurin kitka $\\mu_0 g$ antaa kuvaajan mukaan $a_\\text{n} \\approx 4{,}9\\,\\text{m/s}^2$ nopeudella noin $19\\,\\text{m/s}$, ja $15\\,\\text{m/s}$ on sitä pienempi."
+              "detail": "Suurinta kitkaa vastaa kiihtyvyys $\\mu_0 g \\approx 4{,}9\\,\\text{m/s}^2$, joka kuvaajan mukaan saavutetaan nopeudella noin $19\\,\\text{m/s}$; $15\\,\\text{m/s}$ on sitä pienempi."
             }
           ]
         },
@@ -1267,7 +1267,7 @@
     },
     {
       "id": "fy9-ympyraliike-s9",
-      "title": "Kyltti seinän tangossa",
+      "title": "Kyltti seinään kiinnitetyn tangon päässä",
       "source": "example",
       "source_note": "Tilanne ja luvut ovat keksittyjä esimerkkejä.",
       "skills": [
@@ -1363,7 +1363,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Vaijeri kestää enintään $600\\,\\text{N}$:n voiman. Kuinka suuri on suurin kyltin massa, jota vaijeri vielä pitää?",
+          "text": "Vaijeri kestää enintään $600\\,\\text{N}$:n voiman. Kuinka suuri kyltin massa saa enintään olla, jotta vaijeri kestää?",
           "hints": [
             "Mikä ehto asettaa suurimman massan? Kuinka suuri voima vaijerissa on silloin?",
             "Käytä samaa momenttiehtoa kuin a-kohdassa, mutta tuntematon on nyt $m_\\text{s}$ ja vaijerin voima on $T = T_\\text{max}$.",

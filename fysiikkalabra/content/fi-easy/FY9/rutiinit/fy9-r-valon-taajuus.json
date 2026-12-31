@@ -17,7 +17,7 @@
     "**Muunnokset.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
     "**Laskeminen.** $f=\\dfrac{2{,}998\\cdot10^{8}\\,\\text{m/s}}{ {{lam}}\\cdot10^{-9}\\,\\text{m} }$",
     "**Vastaus.** $f={{a}}\\,\\text{THz}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Näkyvän ja lähi-infrapunavalon taajuus on muutama sata terahertsiä. Lyhyempi aallonpituus antaa suuremman taajuuden."
+    "**Onko järkevä?** Näkyvän valon ja lähi-infrapunasäteilyn taajuus on muutama sata terahertsiä. Lyhyempi aallonpituus antaa suuremman taajuuden."
    ]
   },
   "aallonpituus": {

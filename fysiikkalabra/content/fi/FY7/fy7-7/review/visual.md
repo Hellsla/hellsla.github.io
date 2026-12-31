@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: da2c6d18c6b26678
+CONTENT-HASH: ade7b4132249a6c7
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- delta re-check of 117.4: the re-broken exit answer chain; captures 5-fy7-7-pohdinta at 390 and 1280 px (fi, en, fi-easy), answer open: all of the chain visible, nothing clipped. Earlier figures not re-opened.
+- batch delta review of the 121.8 language corrections: diff read; both predictions opened, 1280; slides montage.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -78,7 +78,7 @@
     {
       "id": "fy7-9-L1-07",
       "level": 1,
-      "text": "GPS-satelliitti kiertää Maata noin $20\\,200\\,\\text{km}$:n korkeudella. Kuinka kauan satelliitin radiosignaalilla kestää kulkea suoraan vastaanottimen yläpuolella olevasta satelliitista vastaanottimeen? Radioaallon nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus millisekunteina.",
+      "text": "GPS-satelliitti kiertää Maata noin $20\\,200\\,\\text{km}$:n korkeudella. Satelliitti on suoraan vastaanottimen yläpuolella. Kuinka kauan radiosignaalin kulku satelliitista vastaanottimeen kestää? Radioaallon nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus millisekunteina.",
       "answer": 67.3333,
       "unit": "ms",
       "tolerance": 0.02,
@@ -103,7 +103,7 @@
       "unit": "K",
       "tolerance": 0.02,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Luonnonvakiot*."
+        "Arvo löytyy MAFY-taulukosta *Luonnonvakiot*."
       ]
     },
     {
@@ -184,7 +184,7 @@
       "id": "fy7-9-L2-05",
       "level": 2,
       "core": true,
-      "text": "Spektrometrillä mitattiin kolmen valonlähteen säteilyn spektrin huipun aallonpituus (esimerkkiaineisto). Kaikkien kolmen lähteen oletetaan säteilevän kuin musta kappale.\n\na) Laske lähteiden pintalämpötilat.\n\nb) Mikä lähteistä on kuumin? Kuuluuko spektrin huippu näkyvän valon alueelle ($380\\,\\text{nm}$–$750\\,\\text{nm}$) jonkin lähteen kohdalla? Perustele tuloksilla.\n\nKirjoita vastauslaatikkoon a-kohdasta hehkulangan lämpötila kelvineinä.",
+      "text": "Spektrometrillä mitattiin kolmen valonlähteen säteilyn spektrin huipun aallonpituus (esimerkkiaineisto). Kaikkien kolmen lähteen oletetaan säteilevän kuin musta kappale.\n\na) Laske lähteiden pintalämpötilat.\n\nb) Mikä lähteistä on kuumin? Onko jonkin lähteen spektrin huippu näkyvän valon alueella ($380\\,\\text{nm}$–$750\\,\\text{nm}$)? Perustele tuloksilla.\n\nKirjoita vastauslaatikkoon a-kohdasta hehkulangan lämpötila kelvineinä.",
       "kind": [
         "data"
       ],
@@ -216,7 +216,7 @@
     {
       "id": "fy7-9-L2-06",
       "level": 2,
-      "text": "Valimossa teräsharkko kuumennetaan lämpötilaan $1500\\,{}^\\circ\\text{C}$. Opiskelija laski harkon mustan kappaleen säteilyn spektrin huipun aallonpituuden näin:\n\n$$\\begin{aligned} \\lambda_\\text{max} &= \\dfrac{b}{t} \\\\ &= \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1500} \\\\ &= 1{,}93\\,\\mu\\text{m} \\end{aligned}$$\n\na) Selitä, mikä opiskelijan ratkaisussa on virhe.\n\nb) Laske huipun aallonpituus oikein mikrometreinä.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
+      "text": "Valimossa teräsharkko kuumennetaan lämpötilaan $1500\\,{}^\\circ\\text{C}$. Harkko oletetaan mustaksi kappaleeksi. Opiskelija laski sen säteilyn spektrin huipun aallonpituuden näin:\n\n$$\\begin{aligned} \\lambda_\\text{max} &= \\dfrac{b}{t} \\\\ &= \\dfrac{2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{1500} \\\\ &= 1{,}93\\,\\mu\\text{m} \\end{aligned}$$\n\na) Selitä, mikä opiskelijan ratkaisussa on väärin.\n\nb) Laske huipun aallonpituus oikein mikrometreinä.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
       "kind": [
         "error"
       ],
@@ -230,7 +230,7 @@
     {
       "id": "fy7-9-L2-07",
       "level": 2,
-      "text": "Oppilaat tutkivat, miten hehkulampun langan säteilyn spektrin huipun aallonpituus riippuu langan lämpötilasta. Langan lämpötila ja spektrin huippu mitattiin neljällä eri jännitteellä (esimerkkiaineisto). Lanka oletetaan mustaksi kappaleeksi.\n\na) Laske jokaisen mittauksen tulo $\\lambda_\\text{max} T$ yksikössä $10^{-3}\\,\\text{m} \\cdot \\text{K}$.\n\nb) Laske tulojen keskiarvo $b_{\\text{ka}}$ ja vertaa sitä Wienin siirtymälain vakioon $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Tukevatko mittaukset lakia?\n\nKirjoita vastauslaatikkoon b-kohdan keskiarvo yksikössä $10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
+      "text": "Opiskelijat tutkivat, miten hehkulampun langan säteilyn spektrin huipun aallonpituus riippuu langan lämpötilasta. Langan lämpötila ja spektrin huippu mitattiin neljällä eri jännitteellä (esimerkkiaineisto). Lanka oletetaan mustaksi kappaleeksi.\n\na) Laske jokaisen mittauksen tulo $\\lambda_\\text{max} T$ yksikössä $10^{-3}\\,\\text{m} \\cdot \\text{K}$.\n\nb) Laske tulojen keskiarvo $b_{\\text{ka}}$ ja vertaa sitä Wienin siirtymälain vakioon $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Tukevatko mittaukset lakia?\n\nKirjoita vastauslaatikkoon b-kohdan keskiarvo yksikössä $10^{-3}\\,\\text{m} \\cdot \\text{K}$.",
       "kind": [
         "data",
         "experiment"
@@ -271,7 +271,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Sähköhellan säteilylevyn pinnan säteilyn spektrin huipun aallonpituus $\\lambda_\\text{max}$ mitattiin infrapunaspektrometrillä neljällä tehoasetuksella, ja tulokset ovat taulukossa. Levyn pinta oletetaan mustaksi kappaleeksi, ja jokaisen aallonpituuden epävarmuus on $\\pm 0{,}10\\,\\mu\\text{m}$. Wienin siirtymälain vakio on $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.\n\nMikä johtopäätös mittauksista on perusteltu?",
+      "text": "Sähköhellan kuuma säteilylevy lähettää lämpösäteilyä. Säteilyn spektrin huipun aallonpituus $\\lambda_\\text{max}$ mitattiin infrapunaspektrometrillä neljällä tehoasetuksella, ja tulokset ovat taulukossa. Levyn pinta oletetaan mustaksi kappaleeksi, ja jokaisen aallonpituuden epävarmuus on $\\pm 0{,}10\\,\\mu\\text{m}$. Wienin siirtymälain vakio on $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$.\n\nMikä johtopäätös mittauksista on perusteltu?",
       "answer": "Asetuksella 4 levyn absoluuttinen lämpötila on noin $1{,}4$ kertaa niin suuri kuin asetuksella 1.",
       "unit": "",
       "tolerance": 0.02,
@@ -303,7 +303,7 @@
       "choices": [
         {
           "text": "Asetuksella 3 levyn absoluuttinen lämpötila on noin $13\\,\\text{K}$ suurempi kuin asetuksella 2.",
-          "feedback": "Tämä pitää mittausepävarmuuden sisään jäävää eroa todellisena. Huiput $3{,}40\\,\\mu\\text{m}$ ja $3{,}35\\,\\mu\\text{m}$ eroavat vain $0{,}05\\,\\mu\\text{m}$, mikä on vähemmän kuin kummankin lukeman epävarmuus $\\pm 0{,}10\\,\\mu\\text{m}$. Mittauksista ei voi päätellä, kummalla asetuksella levy on kuumempi."
+          "feedback": "Tässä mittausepävarmuuden sisään jäävää eroa on pidetty todellisena. Huiput $3{,}40\\,\\mu\\text{m}$ ja $3{,}35\\,\\mu\\text{m}$ eroavat vain $0{,}05\\,\\mu\\text{m}$, mikä on vähemmän kuin kummankin lukeman epävarmuus $\\pm 0{,}10\\,\\mu\\text{m}$. Mittauksista ei voi päätellä, kummalla asetuksella levy on kuumempi."
         },
         {
           "text": "Asetuksella 4 levyn absoluuttinen lämpötila on noin $1{,}4$ kertaa niin suuri kuin asetuksella 1.",
@@ -312,11 +312,11 @@
         },
         {
           "text": "Asetuksella 4 levyn celsiuslämpötila on noin $1{,}4$ kertaa niin suuri kuin asetuksella 1.",
-          "feedback": "Tämä sekoittaa celsiusasteet ja kelvinit. Wienin siirtymälaissa lämpötila on absoluuttinen, joten suhde $1{,}4$ koskee kelvinejä. Celsiusasteina lämpötilat ovat noin $434\\,{}^\\circ\\text{C}$ ja $726\\,{}^\\circ\\text{C}$, ja niiden suhde on noin $1{,}7$."
+          "feedback": "Tässä celsiusasteet ja kelvinit ovat menneet sekaisin. Wienin siirtymälaissa lämpötila on absoluuttinen, joten suhde $1{,}4$ koskee kelvinejä. Celsiusasteina lämpötilat ovat noin $434\\,{}^\\circ\\text{C}$ ja $726\\,{}^\\circ\\text{C}$, ja niiden suhde on noin $1{,}7$."
         },
         {
           "text": "Asetuksella 4 levyn absoluuttinen lämpötila on noin $0{,}7$ kertaa niin suuri kuin asetuksella 1.",
-          "feedback": "Tämä lukee riippuvuuden väärin päin, ikään kuin huippu pitenisi lämpötilan kasvaessa. Huipun aallonpituus on kääntäen verrannollinen lämpötilaan, joten lyhyempi huippu asetuksella 4 tarkoittaa korkeampaa lämpötilaa, ja suhde on $4{,}10 : 2{,}90 \\approx 1{,}4$."
+          "feedback": "Tässä riippuvuus on tulkittu väärin päin, ikään kuin huipun aallonpituus kasvaisi lämpötilan kasvaessa. Huipun aallonpituus on kääntäen verrannollinen lämpötilaan, joten lyhyempi huippu asetuksella 4 tarkoittaa korkeampaa lämpötilaa, ja suhde on $4{,}10 : 2{,}90 \\approx 1{,}4$."
         }
       ]
     },
@@ -390,7 +390,7 @@
     {
       "id": "fy7-9-L3-04",
       "level": 3,
-      "text": "Tähtitieteilijä mittasi kolmen tähden säteilyn spektrin huipun aallonpituuden ja kirjasi tähden havaitun värin (esimerkkiaineisto). Tähtien oletetaan säteilevän kuin mustat kappaleet.\n\na) Laske tähtien pintalämpötilat.\n\nb) Kuinka monta kertaa kuumempi tähti C on kuin tähti A?\n\nc) Tähden C spektrin huippu on ultraviolettialueella, mutta tähti näkyy sinivalkoisena. Tähden A huippu on infrapunassa, mutta tähti näkyy punaisena. Selitä, miksi huipun paikka ja näkyvä väri eivät ole sama asia.\n\nKirjoita vastauslaatikkoon b-kohdan lämpötilojen suhde.",
+      "text": "Tähtitieteilijä mittasi kolmen tähden säteilyn spektrin huipun aallonpituuden ja kirjasi tähden havaitun värin (esimerkkiaineisto). Tähtien oletetaan säteilevän kuin mustat kappaleet.\n\na) Laske tähtien pintalämpötilat.\n\nb) Kuinka moninkertainen tähden C pintalämpötila on tähden A pintalämpötilaan verrattuna?\n\nc) Tähden C spektrin huippu on ultraviolettialueella, mutta tähti näkyy sinivalkoisena. Tähden A huippu on infrapunassa, mutta tähti näkyy punaisena. Selitä, miksi huipun paikka ja näkyvä väri eivät ole sama asia.\n\nKirjoita vastauslaatikkoon b-kohdan lämpötilojen suhde.",
       "kind": [
         "data",
         "reasoning"
@@ -427,7 +427,7 @@
     {
       "id": "fy7-9-L3-05",
       "level": 3,
-      "text": "Seppä ottaa uunista hehkuvan rautatangon ja antaa sen jäähtyä ilmassa. Tangon säteilyn spektrin huipun aallonpituus mitattiin spektrometrillä neljänä ajanhetkenä (esimerkkiaineisto). Tanko oletetaan mustaksi kappaleeksi, ja pimeässä sen hehku näkyy silmälle vain, kun lämpötila on yli $800\\,\\text{K}$.\n\na) Laske tangon lämpötila jokaisella ajanhetkellä.\n\nb) Laske tangon keskimääräinen jäähtymisnopeus koko mittausjakson ajalta yksikössä $\\text{K/min}$.\n\nc) Arvioi, kuinka monta minuuttia ensimmäisestä mittauksesta hehku sammuu, kun jäähtymisen oletetaan jatkuvan keskimääräisellä nopeudella. Onko tangon todellinen hehkuaika arviota lyhyempi vai pidempi? Perustele taulukon tiedoilla.\n\nKirjoita vastauslaatikkoon c-kohdan arvio minuutteina.",
+      "text": "Seppä ottaa uunista hehkuvan rautatangon ja antaa sen jäähtyä ilmassa. Tangon säteilyn spektrin huipun aallonpituus mitattiin spektrometrillä neljänä ajanhetkenä (esimerkkiaineisto). Tanko oletetaan mustaksi kappaleeksi, ja pimeässä sen hehku näkyy silmälle vain, kun lämpötila on yli $800\\,\\text{K}$.\n\na) Laske tangon lämpötila jokaisella ajanhetkellä.\n\nb) Laske tangon keskimääräinen jäähtymisnopeus koko mittausjakson ajalta yksikössä $\\text{K/min}$.\n\nc) Arvioi, kuinka monen minuutin kuluttua ensimmäisestä mittauksesta hehku sammuu, kun jäähtymisen oletetaan jatkuvan keskimääräisellä nopeudella. Onko tangon todellinen hehkuaika arviota lyhyempi vai pidempi? Perustele taulukon tiedoilla.\n\nKirjoita vastauslaatikkoon c-kohdan arvio minuutteina.",
       "kind": [
         "data",
         "model"

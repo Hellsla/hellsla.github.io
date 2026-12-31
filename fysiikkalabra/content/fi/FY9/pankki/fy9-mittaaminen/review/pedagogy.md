@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a1d4fe3234f89b60
+CONTENT-HASH: 78f633040943b938
 
-Delta: vain uudet 'mistakes'-kohdat (fi, en, fi-easy), B 593.
+Delta review of the Finnish language read-through (work queue 121.8, docs/audits/2026-12-30-kieli-fy9): the changed sentences only; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-- Aiemman raportin Polish-kohta (p-11 ja p-12 kuvan hyödyntäminen), ei tarkistettu uudelleen.
+None.
 
 ## Checked
-p-2 (3,013), p-7 (36000), p-9 (116), p-10 (40), p-19 (0,01463). Palautteet nimeävät tarkistettavan asian (jakaja, tunti sekunneiksi, yksikkö, pinnan nousu, prosentit) ilman vastausta; kolme kieltä vastaavat toisiaan.
+- 19 changed bank rows (all languages) read; choices, keys and values unchanged per brief.
+- p-8, p-14, p-26, p-28 questions and feedbacks read; same demand, clearer.

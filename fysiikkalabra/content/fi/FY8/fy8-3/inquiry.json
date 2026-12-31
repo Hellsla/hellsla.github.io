@@ -77,7 +77,7 @@
         {
           "text": "Aallonpituus pysyy samana, koska siirtymä päättyy aina samalle tasolle.",
           "figure": "fy8-3/opt-vaakasuora",
-          "feedback": "Mallissa käy toisin: aallonpituus vaihtuu $656\\,\\text{nm}$:stä $410\\,\\text{nm}$:iin. Fotonin energia on lähtö- ja lopputason erotus, joten se riippuu myös lähtötasosta."
+          "feedback": "Mallissa käy toisin: aallonpituus muuttuu $656\\,\\text{nm}$:stä $410\\,\\text{nm}$:iin. Fotonin energia on lähtö- ja lopputason erotus, joten se riippuu myös lähtötasosta."
         }
       ]
     },
@@ -101,7 +101,7 @@
         },
         {
           "text": "Punaista valoa, koska siirtymä on vain yhden tason mittainen, kuten siirtymä $3 \\to 2$.",
-          "feedback": "Mallissa käy toisin: aallonpituus on $122\\,\\text{nm}$, ultraviolettia. Tasojen numeroiden ero ei ratkaise vaan energiaero: $E_2 - E_1 = 10{,}2\\,\\text{eV}$, kun taas $E_3 - E_2 = 1{,}89\\,\\text{eV}$. Alimmat tasot ovat kaukana toisistaan."
+          "feedback": "Mallissa käy toisin: aallonpituus on $122\\,\\text{nm}$, ultraviolettia. Ratkaisevaa ei ole tasojen numeroiden ero vaan energiaero: $E_2 - E_1 = 10{,}2\\,\\text{eV}$, kun taas $E_3 - E_2 = 1{,}89\\,\\text{eV}$. Alimmat tasot ovat kaukana toisistaan."
         },
         {
           "text": "Infrapunasäteilyä, koska perustila on alin taso ja siellä energiaa on vähiten.",
@@ -117,7 +117,7 @@
       "id": "ennuste-3",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 3: liian suuri fotoni",
+      "title": "Ennuste 3: fotonin energia tasojen erotusten välissä",
       "justify": true,
       "reveal": {
         "after": "koe-3",
@@ -127,20 +127,20 @@
       "choices": [
         {
           "text": "Fotoni absorboituu, elektroni siirtyy tasolle $n = 2$ ja ylimääräinen $0{,}8\\,\\text{eV}$ jää atomille liike-energiaksi.",
-          "feedback": "Mallissa käy toisin: fotoni $11{,}00\\,\\text{eV}$ menee läpi, ja $10{,}20\\,\\text{eV}$:n ja $12{,}10\\,\\text{eV}$:n fotonit absorboituvat. Atomi voi ottaa fotonin vain kokonaan, ja fotonin energian täytyy olla täsmälleen tasojen erotus; ylimäärää ei voi jättää sidotulle elektronille."
+          "feedback": "Mallissa käy toisin: $11{,}00\\,\\text{eV}$:n fotoni menee läpi, ja $10{,}20\\,\\text{eV}$:n ja $12{,}10\\,\\text{eV}$:n fotonit absorboituvat. Atomi voi ottaa fotonin vain kokonaan, ja fotonin energian täytyy olla täsmälleen tasojen erotus; ylimäärää ei voi jättää sidotulle elektronille."
         },
         {
           "text": "Fotoni ei absorboidu vaan menee atomin ohi, koska sen energia ei ole minkään tasoparin erotus.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: $10{,}20\\,\\text{eV}$ ja $12{,}10\\,\\text{eV}$ absorboituvat, $11{,}00\\,\\text{eV}$ menee läpi, ja $14{,}00\\,\\text{eV}$ ionisoi atomin. Sidottu elektroni voi olla vain energiatasoilla, joten fotoni absorboituu vain, jos sen energia vie elektronin täsmälleen jollekin tasolle."
+          "feedback": "Mallissa käy juuri näin: $10{,}20\\,\\text{eV}$:n ja $12{,}10\\,\\text{eV}$:n fotonit absorboituvat, $11{,}00\\,\\text{eV}$:n fotoni menee läpi, ja $14{,}00\\,\\text{eV}$:n fotoni ionisoi atomin. Sidottu elektroni voi olla vain energiatasoilla, joten fotoni absorboituu vain, jos sen energia vie elektronin täsmälleen jollekin tasolle."
         },
         {
           "text": "Fotoni absorboituu ja nostaa elektronin tasojen $2$ ja $3$ väliin.",
-          "feedback": "Mallissa käy toisin: fotoni $11{,}00\\,\\text{eV}$ menee läpi. Tasojen välissä ei ole sallittuja tiloja; vetyatomin energia voi olla vain $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$."
+          "feedback": "Mallissa käy toisin: $11{,}00\\,\\text{eV}$:n fotoni menee läpi. Tasojen välissä ei ole sallittuja tiloja; vetyatomin energia voi olla vain $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$."
         },
         {
           "text": "Fotoni ionisoi atomin, koska sen energia on suurempi kuin ensimmäiseen viritystilaan tarvittava.",
-          "feedback": "Mallissa käy toisin: ionisaatio alkaa vasta $13{,}6\\,\\text{eV}$:sta, ja $14{,}00\\,\\text{eV}$:n fotoni ionisoi. Fotoni $11{,}00\\,\\text{eV}$ menee läpi."
+          "feedback": "Mallissa käy toisin: ionisaatio alkaa vasta $13{,}6\\,\\text{eV}$:sta, ja $14{,}00\\,\\text{eV}$:n fotoni ionisoi. $11{,}00\\,\\text{eV}$:n fotoni menee läpi."
         }
       ]
     },
@@ -149,8 +149,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse emissio tai absorptio, aseta tasot ja paina painiketta. Seuraa elektronia Bohrin kuvassa ja energiatasokaaviossa ja katso, mihin viiva syntyy spektriin.",
-      "howto": "*Tilanne* valitsee emission tai absorption. **Emissiossa** valitset ylemmän tason $n_\\text{y}$ ($2$–$6$) ja alemman tason $n_\\text{a}$ ($1$–$3$) ja painat *Siirtymä*: elektroni putoaa, fotoni lähtee, ja sen viiva jää spektrinauhaan. **Absorptiossa** valitset atomin tilan $n_\\text{a}$ ja saapuvan fotonin energian $hf$ ja painat *Lähetä fotoni*. Lukemissa näkyvät tasojen energiat, fotonin energia ja aallonpituus sekä absorption tulos. Spektrinauhassa on kolme osaa, joilla kullakin on oma aallonpituusasteikkonsa: ultravioletti, näkyvä valo ja infrapuna. Oranssi kolmio näyttää nykyisen fotonin paikan. *Tyhjennä spektri* poistaa kerätyt viivat. *Nopeus* muuttaa vain animaation tahtia.",
-      "model": "Tasojen energiat ovat annettu tieto $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, ja energian nollakohta on vapaa, levossa oleva elektroni. Bohrin kuvan ratojen säteet ovat kaavamaisia: Bohrin mallissa säde kasvaa kuten $n^2$. Energiatasokaavio on mittakaavassa tasosta $n = 2$ ylöspäin; tasojen $1$ ja $2$ väliä on lyhennetty. Absorptiossa fotonin energian on oltava tasojen erotus $0{,}03\\,\\text{eV}$:n tarkkuudella; malli laskee tasot $n = 30$ asti, vaikka kuvissa näkyy kuusi. Lähellä arvoa $13{,}6\\,\\text{eV}$ ylemmät tasot ovat niin tiheässä, että perustilasta jokainen liukusäätimen arvo välillä $13{,}20$–$13{,}55\\,\\text{eV}$ osuu jonkin tason erotukseen ja absorboituu. Jokainen fotoni osuu atomiin, joka on tilassa $n_\\text{a}$. Arvot ovat mallin laskemia, eivät mittauksia.",
+      "howto": "Valitse kohdassa *Tilanne* emissio tai absorptio. **Emissiossa** valitset ylemmän tason $n_\\text{y}$ ($2$–$6$) ja alemman tason $n_\\text{a}$ ($1$–$3$) ja painat *Siirtymä*: elektroni putoaa, fotoni lähtee, ja sen viiva jää spektrinauhaan. **Absorptiossa** valitset atomin tilan $n_\\text{a}$ ja saapuvan fotonin energian $hf$ ja painat *Lähetä fotoni*. Lukemissa näkyvät tasojen energiat, fotonin energia ja aallonpituus sekä absorption tulos. Spektrinauhassa on kolme osaa, joilla kullakin on oma aallonpituusasteikkonsa: ultravioletti, näkyvä valo ja infrapuna. Oranssi kolmio näyttää nykyisen fotonin paikan. *Tyhjennä spektri* poistaa kerätyt viivat. *Nopeus* muuttaa vain animaation tahtia.",
+      "model": "Tasojen energiat ovat annettu tieto $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, ja energian nollakohta on vapaa, levossa oleva elektroni. Bohrin kuvan ratojen säteet ovat kaavamaisia: Bohrin mallissa säde kasvaa kuten $n^2$. Energiatasokaavio on mittakaavassa tasosta $n = 2$ ylöspäin; tasojen $1$ ja $2$ väliä on lyhennetty. Absorptiossa fotonin energian on oltava tasojen erotus $0{,}03\\,\\text{eV}$:n tarkkuudella; malli laskee tasot tasoon $n = 30$ asti, vaikka kuvissa näkyy kuusi. Lähellä arvoa $13{,}6\\,\\text{eV}$ ylemmät tasot ovat niin tiheässä, että perustilasta jokainen liukusäätimen arvo välillä $13{,}20$–$13{,}55\\,\\text{eV}$ osuu jonkin tason erotukseen ja absorboituu. Jokainen fotoni osuu atomiin, joka on tilassa $n_\\text{a}$. Arvot ovat mallin laskemia, eivät mittauksia.",
       "calc": "Emissiossa fotonin energia ja aallonpituus ovat\n\n$$hf = E_\\text{y} - E_\\text{a}, \\qquad \\lambda = \\frac{hc}{E_\\text{y} - E_\\text{a}},$$\n\nmissä energiaero muunnetaan jouleiksi kertomalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\tfrac{\\text{J}}{\\text{eV}}$. Absorptiossa malli etsii tason $m > n_\\text{a}$, jolle $E_m - E_\\text{a} = hf$. Jos $hf \\geq -E_\\text{a}$, elektroni irtoaa, ja sen liike-energia on $E_\\text{k} = hf + E_\\text{a}$."
     },
     {
@@ -234,7 +234,7 @@
       "id": "koe-3",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 3: mitkä fotonit perustila absorboi?",
+      "title": "Koe 3: mitkä fotonit perustilassa oleva atomi absorboi?",
       "intro": "Testaa ennuste 3. Atomi on perustilassa $n_\\text{a} = 1$; muuta vain saapuvan fotonin energiaa. Kirjaa ainakin energiat $10{,}20\\,\\text{eV}$, $11{,}00\\,\\text{eV}$, $12{,}10\\,\\text{eV}$ ja $14{,}00\\,\\text{eV}$ ja paina välillä *Lähetä fotoni*. Sarake *taso jälkeen* kertoo, mille tasolle elektroni päätyi.",
       "initial": {
         "mode": "abs",
@@ -284,11 +284,11 @@
         "koe-3"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella: miksi Balmerin sarjan aallonpituudet lyhenevät ja tihenevät, kun lähtötaso nousee? Mitkä fotonit perustilassa oleva atomi absorboi?",
-      "model": "Fotonin energia on tasojen erotus $E_\\text{y} - E_\\text{a}$. Kun lähtötaso nousee, erotus kasvaa ($1{,}89\\,\\text{eV}$, $2{,}55\\,\\text{eV}$, $2{,}86\\,\\text{eV}$, $3{,}02\\,\\text{eV}$) ja aallonpituus lyhenee ($656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$, $410\\,\\text{nm}$). Erot pienenevät, koska ylemmät tasot ovat lähellä toisiaan. Valinnaisen kokeen 2 arvot näyttävät lisäksi, että perustilaan päättyvien siirtymien energiat ovat yli $10\\,\\text{eV}$ ja aallonpituudet alle $122\\,\\text{nm}$, joten ne ovat ultraviolettia. Perustilan atomi absorboi vain fotonit, joiden energia on tasojen erotus ($10{,}20\\,\\text{eV}$, $12{,}10\\,\\text{eV}$), ei fotonia $11{,}00\\,\\text{eV}$. Vähintään $13{,}6\\,\\text{eV}$:n fotoni ionisoi, ja ylimäärä jää elektronin liike-energiaksi. Arvot ovat mallin laskemia tasoista $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.",
+      "model": "Fotonin energia on tasojen erotus $E_\\text{y} - E_\\text{a}$. Kun lähtötaso nousee, erotus kasvaa ($1{,}89\\,\\text{eV}$, $2{,}55\\,\\text{eV}$, $2{,}86\\,\\text{eV}$, $3{,}02\\,\\text{eV}$) ja aallonpituus lyhenee ($656\\,\\text{nm}$, $486\\,\\text{nm}$, $434\\,\\text{nm}$, $410\\,\\text{nm}$). Erot pienenevät, koska ylemmät tasot ovat lähellä toisiaan. Valinnaisen kokeen 2 arvot näyttävät lisäksi, että perustilaan päättyvien siirtymien energiat ovat yli $10\\,\\text{eV}$ ja aallonpituudet alle $122\\,\\text{nm}$, joten ne ovat ultraviolettia. Perustilassa oleva atomi absorboi vain fotonit, joiden energia on tasojen erotus ($10{,}20\\,\\text{eV}$, $12{,}10\\,\\text{eV}$), ei $11{,}00\\,\\text{eV}$:n fotonia. Vähintään $13{,}6\\,\\text{eV}$:n fotoni ionisoi, ja ylimäärä jää elektronin liike-energiaksi. Arvot ovat mallin laskemia tasoista $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.",
       "criteria": [
         "Selitin aallonpituuden muutoksen tasojen energiaerolla ja kaavalla $\\lambda = \\tfrac{hc}{E_\\text{y} - E_\\text{a}}$.",
         "Perustelin viivojen tihenemisen sillä, että ylemmät tasot ovat lähellä toisiaan.",
-        "Kerroin, että vain tasojen erotuksen suuruinen fotoni absorboituu ja että ionisaatio vaatii vähintään $13{,}6\\,\\text{eV}$."
+        "Kerroin, että fotoni absorboituu vain, jos sen energia on tasojen erotuksen suuruinen, ja että ionisaatio vaatii vähintään $13{,}6\\,\\text{eV}$."
       ]
     },
     {
@@ -359,7 +359,7 @@
       "tolerance": 0.02,
       "hints": [
         "Laske ensin fotonin energia elektronivoltteina ja tason $n = 4$ energia. Kuinka paljon energiaa elektronin irrottaminen tästä tilasta vaatii?",
-        "Elektroni nousee tasolta $E_4 = -\\tfrac{13{,}6\\,\\text{eV}}{16}$ energiaan nolla, ja fotonin loppuenergia jää liike-energiaksi: $E_\\text{k} = hf + E_4$.",
+        "Elektroni nousee tasolta $E_4 = -\\tfrac{13{,}6\\,\\text{eV}}{16}$ energiaan nolla, ja loppu fotonin energiasta jää elektronin liike-energiaksi: $E_\\text{k} = hf + E_4$.",
         "$hf = \\dfrac{hc}{\\lambda} = \\dfrac{1{,}9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{656 \\cdot 10^{-9}\\,\\text{m}} = 3{,}0282 \\cdot 10^{-19}\\,\\text{J}$; muunna tämä elektronivolteiksi ja lisää $E_4 = -0{,}850\\,\\text{eV}$."
       ],
       "mistakes": [
@@ -372,7 +372,7 @@
           "feedback": "Lisäsit irrotusenergian fotonin energiaan. Elektronin irrottaminen kuluttaa energiaa: $E_\\text{k} = hf - 0{,}850\\,\\text{eV}$, koska $E_4 = -0{,}850\\,\\text{eV}$."
         }
       ],
-      "solution": "**Annettu:** atomi tilassa $n = 4$, $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, valon aallonpituus $\\lambda = 656\\,\\text{nm}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$\n\n**Kysytty:** irronneen elektronin liike-energia $E_\\text{k}$ elektronivoltteina\n\n**Periaate:** Ionisaatiossa elektroni nousee tasolta $E_4$ energiaan nolla, ja koska vapaalla elektronilla ei ole tasoja, fotonin energian ei tarvitse olla tasojen erotus, vaan ylimäärä jää liike-energiaksi. Energia säilyy, joten $hf + E_4 = E_\\text{k}$.\n\n**Kaava:** $hf + E_4 = E_\\text{k}$ ja $hf = \\dfrac{hc}{\\lambda}$, joten\n\n$$E_\\text{k} = \\frac{hc}{\\lambda} + E_4$$\n\n**Muunnokset:** $\\lambda = 656\\,\\text{nm} = 656 \\cdot 10^{-9}\\,\\text{m}$; fotonin energia jouleista elektronivolteiksi sijoittamalla $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\n**Sijoitus:** $$\n\\begin{aligned}\n&hf \\\\\n&= \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{656 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&= 3{,}0282 \\cdot 10^{-19}\\,\\text{J} \\\\\n&= \\dfrac{3{,}0282 \\cdot 10^{-19}}{1{,}602 \\cdot 10^{-19}}\\,\\text{eV} \\\\\n&= 1{,}8902\\,\\text{eV}\n\\end{aligned}\n$$. $E_4 = -\\dfrac{13{,}6\\,\\text{eV}}{16} = -0{,}850\\,\\text{eV}$. $E_\\text{k} = 1{,}8902\\,\\text{eV} - 0{,}850\\,\\text{eV} = 1{,}0402\\,\\text{eV}$\n\n**Vastaus:** $1{,}04\\,\\text{eV}$, kolme merkitsevää numeroa kuten aallonpituudessa $656\\,\\text{nm}$ ja arvossa $13{,}6\\,\\text{eV}$.\n\n**Järkevyys:** Liike-energia on positiivinen ja pienempi kuin fotonin energia $1{,}89\\,\\text{eV}$, kuten pitää. Perustilasta sama punainen fotoni ei ionisoisi, koska siihen tarvitaan $13{,}6\\,\\text{eV}$: korkeassa viritystilassa elektroni on niin heikosti sidottu, että näkyvä valo riittää."
+      "solution": "**Annettu:** atomi tilassa $n = 4$, $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$, valon aallonpituus $\\lambda = 656\\,\\text{nm}$, $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$\n\n**Kysytty:** irronneen elektronin liike-energia $E_\\text{k}$ elektronivoltteina\n\n**Periaate:** Ionisaatiossa elektroni nousee tasolta $E_4$ energiaan nolla. Vapaalla elektronilla ei ole tasoja, joten fotonin energian ei tarvitse olla tasojen erotus. Ylimäärä jää elektronin liike-energiaksi. Energia säilyy, joten $hf + E_4 = E_\\text{k}$.\n\n**Kaava:** $hf + E_4 = E_\\text{k}$ ja $hf = \\dfrac{hc}{\\lambda}$, joten\n\n$$E_\\text{k} = \\frac{hc}{\\lambda} + E_4$$\n\n**Muunnokset:** $\\lambda = 656\\,\\text{nm} = 656 \\cdot 10^{-9}\\,\\text{m}$; fotonin energia jouleista elektronivolteiksi sijoittamalla $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$.\n\n**Sijoitus:** $$\n\\begin{aligned}\n&hf \\\\\n&= \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{656 \\cdot 10^{-9}\\,\\text{m}} \\\\\n&= 3{,}0282 \\cdot 10^{-19}\\,\\text{J} \\\\\n&= \\dfrac{3{,}0282 \\cdot 10^{-19}}{1{,}602 \\cdot 10^{-19}}\\,\\text{eV} \\\\\n&= 1{,}8902\\,\\text{eV}\n\\end{aligned}\n$$. $E_4 = -\\dfrac{13{,}6\\,\\text{eV}}{16} = -0{,}850\\,\\text{eV}$. $E_\\text{k} = 1{,}8902\\,\\text{eV} - 0{,}850\\,\\text{eV} = 1{,}0402\\,\\text{eV}$\n\n**Vastaus:** $1{,}04\\,\\text{eV}$, kolme merkitsevää numeroa kuten aallonpituudessa $656\\,\\text{nm}$ ja arvossa $13{,}6\\,\\text{eV}$.\n\n**Järkevyys:** Liike-energia on positiivinen ja pienempi kuin fotonin energia $1{,}89\\,\\text{eV}$, kuten pitää. Perustilasta sama punainen fotoni ei ionisoisi, koska siihen tarvitaan $13{,}6\\,\\text{eV}$: korkeassa viritystilassa elektroni on niin heikosti sidottu, että näkyvä valo riittää."
     },
     {
       "id": "harjoitukset",

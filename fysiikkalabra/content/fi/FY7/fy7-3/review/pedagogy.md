@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: aab42fceb4aabe6c
+CONTENT-HASH: 813ff11238730e0e
 
 ## Blocking
+(none)
 
 ## Polish
-- Vaihe 7: kun etäisyyttä muutetaan, pieni virta antaa hyvin pienen kulman; voisi neuvoa pitämään virran esimerkiksi arvossa $2\,\text{A}$.
+- content/fi/FY7/fy7-3/inquiry.json:18 — "sen yläpuolella kulkee ... kuparijohdin. Johdin on aivan neulan yläpuolella." repeats itself — say "aivan neulan yläpuolella" once in the first sentence.
 
 ## Checked
-batch delta review: step 7 now matches the choose-one-variable task and its distance range suits the model data; the self-check criteria are observable, first person like the lesson's other criteria.
+batch delta review of the 121.8 language corrections: hook, predictions, feedback, past-tense criteria and lesson sentences stay clear and consistent.

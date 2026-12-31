@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 43b0198a5d3ba9cc
-
-Round: 1
+CONTENT-HASH: e3380e3f4d5a4c35
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta, dose-concept option feedback: it now separates gray (energy per mass) from sievert (weighted), and repairs the misconception without giving away the right option.
-- Delta, L2-10: tolerance 0,07 (about ±1 µSv/h) matches the stated reading precision of the graph.
-- Hash identical at start and end.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

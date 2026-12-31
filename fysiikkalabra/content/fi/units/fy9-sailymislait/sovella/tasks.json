@@ -169,7 +169,7 @@
   },
   {
    "id": "fy9-sailymislait-s2",
-   "title": "Curlingkiven lyönti",
+   "title": "Curlingkiven heitto",
    "source": "example",
    "source_note": "Heiton luvut ovat keksitty esimerkki. Curlingkiven massa ja kitkakertoimen suuruusluokka vastaavat todellista lajia.",
    "skills": [
@@ -186,7 +186,7 @@
      "text": "Kuinka suuri on kiven ja jään välinen kitkakerroin?",
      "hints": [
       "Mikä voima tekee työtä kiven liukuessa jäällä, ja mitä sen työ tekee kiven liike-energialle?",
-      "Energiaperiaate: liike-energia lähdössä miinus kitkan työ on liike-energia osumahetkellä, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. Kitkavoima on $\\mu N$, ja vaakasuoralla jäällä tukivoima on yhtä suuri kuin paino.",
+      "Energiaperiaate: liike-energia lähdössä miinus kitkan työn itseisarvo on liike-energia osumahetkellä, $\\tfrac12 mv_0^2 - \\mu mg s = \\tfrac12 mv_1^2$. Kitkavoima on $\\mu N$, ja vaakasuoralla jäällä tukivoima on yhtä suuri kuin paino.",
       "Massa supistuu yhtälöstä: ratkaise $\\mu$ ensin symbolein. Käytä lähtönopeutta, osumahetken nopeutta ja matkaa $27{,}0\\,\\text{m}$."
      ],
      "answer": {
@@ -351,7 +351,7 @@
        "points": 1
       },
       {
-       "text": "Perustelee kuvaajan kaarevuudella ja fysiikalla: jarrutusmatka kasvaa nopeuden neliössä, joten pysähtymismatka kasvaa nopeammin kuin nopeus.",
+       "text": "Perustelee kuvaajan kaarevuudella ja fysiikalla: jarrutusmatka on verrannollinen nopeuden neliöön, joten pysähtymismatka kasvaa nopeammin kuin nopeus.",
        "tag": "graph",
        "points": 2
       }
@@ -376,7 +376,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Nopeudet yksikössä $\\text{m/s}$ sijoittamalla ja suure $s_\\text{p} : v_0$ sekunteina jokaiselle mittaukselle."
+       "detail": "Nopeudet muunnetaan yksikköön $\\text{m/s}$ sijoittamalla, ja suure $s_\\text{p} : v_0$ lasketaan sekunteina jokaiselle mittaukselle."
       },
       {
        "key": "graph_fit",
@@ -436,7 +436,7 @@
      "id": "d",
      "kind": "calc",
      "points": 5,
-     "text": "Kuinka suuri on renkaiden ja märän asfaltin välinen kitkakerroin? Arvioi mallin avulla pysähtymismatka nopeudesta $100\\,\\text{km/h}$ samalla tiellä, ja arvioi arvion luotettavuutta.",
+     "text": "Kuinka suuri on renkaiden ja märän asfaltin välinen kitkakerroin? Arvioi mallin avulla pysähtymismatka nopeudesta $100\\,\\text{km/h}$ samalla tiellä, ja pohdi, kuinka luotettava tulos on.",
      "hints": [
       "Mikä voima hidastaa autoa lukkojarrutuksessa vaakasuoralla tiellä, ja mistä sen suuruus riippuu?",
       "Lukkojarrutuksen rajalla kitkavoima antaa hidastuvuuden: $\\mu mg = ma$, joten $\\mu = a : g$. Pysähtymismatka on $s_\\text{p} = v_0 t_\\text{r} + \\dfrac{v_0^2}{2a}$.",
@@ -567,7 +567,7 @@
      "hints": [
       "Mistä suureista voimalan teho riippuu? Mitä tapahtuu tulolle, kun yksi tekijä kasvaa kolmanneksella?",
       "Voimalan teho on $P = \\eta \\rho Q g h$: se on verrannollinen sekä virtaamaan $Q$ että putouskorkeuteen $h$.",
-      "Laske nykyinen teho sijoittamalla SI-yksiköissä ja vertaa sitten, kuinka monta kertaa suurempi $h$ olisi korotetulla padolla ja kuinka monta kertaa suurempi $Q$ olisi kolmanneksen kasvun jälkeen."
+      "Laske nykyinen teho sijoittamalla SI-yksiköissä ja vertaa sitten, kuinka moninkertaiseksi $h$ kasvaisi korotetulla padolla ja kuinka moninkertaiseksi $Q$ kasvaisi kolmanneksen lisäyksellä."
      ],
      "criteria": [
       {
@@ -669,7 +669,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Ero on systemaattinen: liikemäärä pieneni joka kerta, ja suhteellinen ero on suurin hitaimmassa kokeessa ($-12\\,\\%$) ja pienin nopeimmassa ($-3\\,\\%$), kuten vakiosuuruisen vastusvoiman vaikutuksesta odottaa."
+       "detail": "Ero on systemaattinen: liikemäärä pieneni joka kerta, ja suhteellinen ero on suurin hitaimmassa kokeessa ($-12\\,\\%$) ja pienin nopeimmassa ($-3\\,\\%$), kuten vakiosuuruisen vastusvoiman vaikutuksesta voi odottaa."
       },
       {
        "key": "conclusion",
@@ -695,7 +695,7 @@
        "points": 2
       },
       {
-       "text": "Vierimisvastuksen vaikutus pienennetään tai mitataan: esimerkiksi ilmatyynyrata tai rata kallistetaan niin, että kärry liikkuu tasaisella nopeudella.",
+       "text": "Vierimisvastuksen vaikutus pienennetään tai mitataan: esimerkiksi käytetään ilmatyynyrataa tai kallistetaan rataa niin, että kärry liikkuu tasaisella nopeudella.",
        "tag": "experiment",
        "points": 1
       },
@@ -705,7 +705,7 @@
        "detail": "Toistoja tehdään useita, ja nopeuden ja massan epävarmuudesta arvioidaan, kuinka suuri ero liikemäärissä on vielä mittaustarkkuuden rajoissa."
       },
       {
-       "text": "Mittauksia tehdään eri massoilla ja nopeuksilla, ja liikemäärät verrataan; lisäksi lasketaan liike-energian muutos ja verrataan teoreettiseen osuuteen $\\tfrac{m_\\text{B}}{m_\\text{A} + m_\\text{B}}$.",
+       "text": "Mittauksia tehdään eri massoilla ja nopeuksilla, ja liikemääriä verrataan; lisäksi lasketaan liike-energian muutos ja verrataan teoreettiseen osuuteen $\\tfrac{m_\\text{B}}{m_\\text{A} + m_\\text{B}}$.",
        "tag": "experiment",
        "points": 2
       }
@@ -819,7 +819,7 @@
      "text": "Kuinka suuren keskimääräisen voiman maa kohdistaa paaluun, kun paalu painuu syvemmälle?",
      "hints": [
       "Mitä energiamuotoja järkäleellä ja paalulla on heti törmäyksen jälkeen, ja mitä niille tapahtuu paalun painuessa?",
-      "Energiaperiaate: liike-energia ja potentiaalienergian väheneminen kuluvat maan voiman työhön, joka vastustaa liikettä ja on $-Fs$.",
+      "Energiaperiaate: liike-energia ja potentiaalienergian väheneminen kuluvat työhön maan voimaa vastaan; maan voima vastustaa liikettä, joten sen työ on $-Fs$.",
       "Painuma on $s = 18\\,\\text{mm} = 0{,}018\\,\\text{m}$ ja potentiaalienergian muutos $(M + m)\\,g s$. Käytä liike-energiana b-kohdan törmäyksen jälkeistä arvoa ja ratkaise $F$ symbolein."
      ],
      "answer": {
@@ -1064,7 +1064,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Nopeus ei muutu: se on edelleen $5{,}0\\,\\text{m/s}$, koska massa ei vaikuta nopeuteen, kun ilmanvastus on merkityksetön. Painavampaan kelkkaan kohdistuva kitka tekee suuremman työn, eli enemmän mekaanista energiaa muuttuu sisäenergiaksi, mutta sillä on myös enemmän energiaa alussa."
+       "detail": "Nopeus ei muutu: se on edelleen $5{,}0\\,\\text{m/s}$, koska massa ei vaikuta nopeuteen, kun ilmanvastus on merkityksetön. Painavampaan kelkkaan kohdistuva kitka tekee suuremman työn, eli enemmän mekaanista energiaa muuttuu sisäenergiaksi, mutta raskaammalla kelkalla on myös enemmän energiaa alussa."
       }
      ]
     }

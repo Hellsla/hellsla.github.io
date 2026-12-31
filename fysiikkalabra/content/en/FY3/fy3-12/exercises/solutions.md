@@ -56,7 +56,7 @@
 **Formula:** $$\begin{aligned} P &= P_\text{s} + P_\text{y} \\ &= (U_\text{s} A_\text{s} + U_\text{y} A_\text{y})(T_\text{in} - T_\text{out}) \\ T_\text{out} &= T_\text{in} - \dfrac{P}{U_\text{s} A_\text{s} + U_\text{y} A_\text{y}} \end{aligned}$$
 **Conversions:** The power is converted to watts: $2.0\,\text{kW} = 2000\,\text{W}$. The temperature difference is the same in kelvins and in degrees Celsius, so the outdoor temperature can be calculated directly in degrees Celsius.
 **Substitution:** $$\begin{aligned} &U_\text{s} A_\text{s} + U_\text{y} A_\text{y} \\ &= 0.50 \cdot 70\,\tfrac{\text{W}}{\text{K}} + 0.30 \cdot 50.0\,\tfrac{\text{W}}{\text{K}} \\ &= 50\,\tfrac{\text{W}}{\text{K}} \end{aligned}$$. $T_\text{out} = 20\,{}^\circ\text{C} - \dfrac{2000\,\text{W}}{50\,\tfrac{\text{W}}{\text{K}}} = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$
-**Answer:** $-20\,{}^\circ\text{C}$, two significant figures. The limiting data are the power $2.0\,\text{kW}$ and the conduction coefficient $50\,\tfrac{\text{W}}{\text{K}}$ (the sum $35 + 15.0$ keeps two figures, because the wall term $0.50 \cdot 70$ is a two-figure value), so $\Delta T = 40\,\text{K}$ and $T = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$ in whole degrees.
+**Answer:** $-20\,{}^\circ\text{C}$, two significant figures. The limiting data are the power $2.0\,\text{kW}$ and the sum of the products of U-value and area, $50\,\tfrac{\text{W}}{\text{K}}$ (the sum $35 + 15.0$ keeps two figures, because the wall term $0.50 \cdot 70$ is a two-figure value), so $\Delta T = 40\,\text{K}$ and $T = 20\,{}^\circ\text{C} - 40\,\text{K} = -20\,{}^\circ\text{C}$ in whole degrees.
 **Reasonableness:** Back-calculation: $50\,\tfrac{\text{W}}{\text{K}} \cdot 40\,\text{K} = 2000\,\text{W}$, which is the power of the radiators. The result is below the indoor temperature, as it should be. In colder weather the loss exceeds $2.0\,\text{kW}$, and the cabin cools until the balance settles at a lower indoor temperature.
 
 ## fy3-12-L2-02
@@ -261,7 +261,7 @@ Wall: $UA = 15.3\,\text{W/K}$, $P = 15.3\,\text{W/K} \cdot 30\,\text{K} = 459\,\
 
 From smallest to largest: door, roof, windows, wall.
 
-The U-value alone would give the wrong order, because the windows and the door have a large U-value but a small area, and the area alone would also give it wrong, because the wall has a small U-value but a large area.
+The U-value alone would give the wrong order, because the windows and the door have a large U-value but a small area, and the area alone would also give it wrong, because the roof has a small U-value but a large area.
 
 The results are given with two significant figures, because the U-values are given with two: about $60\,\text{W}$, $220\,\text{W}$, $290\,\text{W}$ and $460\,\text{W}$. Estimate: the wall's $UA \approx 0.2 \cdot 90 = 18\,\text{W/K}$ is the largest and the door's $2\,\text{W/K}$ the smallest, which fits.
 

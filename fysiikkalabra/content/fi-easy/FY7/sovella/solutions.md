@@ -194,7 +194,7 @@ $\approx 5{,}2\,\text{MW}$.
 
 *Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho_\text{Al} l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
-*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä. $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa. Saman tuloksen saamiseksi johdinta on siis paksunnettava $30$-kertaisesti.
+*Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä. $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa. Saman tuloksen saamiseksi poikkipinta-ala on siis kasvatettava noin $30$-kertaiseksi.
 
 *Johtopäätös.* Ehdotus toimisi periaatteessa, mutta johto olisi valtavan raskas ja kallis. Siksi pitkät siirrot tehdään suurella jännitteellä. Jännite lasketaan muuntajalla vasta käyttöpaikan lähellä.
 

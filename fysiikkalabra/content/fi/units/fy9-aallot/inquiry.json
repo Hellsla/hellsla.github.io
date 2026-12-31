@@ -19,7 +19,7 @@
    "stage": "herata",
    "type": "hook",
    "text": "Uimahallissa uinninvalvoja puhaltaa pilliin, jonka vihellyksen taajuus on $3{,}0\\,\\text{kHz}$. Yksi uimareista on juuri sukeltanut altaan pohjalle ja kuulee vihellyksen veden alla. Äänen nopeus on hallin lämpimässä ilmassa noin $350\\,\\text{m/s}$ ja vedessä noin $1500\\,\\text{m/s}$. Kokeessa tällainen tilanne voi olla tehtävän alku: luvut on annettu, mutta kaavaa ei.",
-   "question": "Kuuleeko sukeltaja vihellyksen eri korkeudelta kuin pinnalla, ja kuinka pitkä äänen aallonpituus on ilmassa ja vedessä?"
+   "question": "Kuuleeko sukeltaja vihellyksen eri korkuisena kuin pinnalla, ja kuinka pitkä äänen aallonpituus on ilmassa ja vedessä?"
   },
   {
    "id": "lt-1",
@@ -60,7 +60,7 @@
      "feedback": "Matka kaksinkertaistuu, mutta myös jousen voima ja kiihtyvyys kaksinkertaistuvat, joten punnus liikkuu nopeammin. Jaksonaika $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ ei riipu amplitudista. Kertaa luvussa *Jousivärähtelijä ja heiluri*."
     },
     {
-     "text": "Jaksonaika pysyy, ja energia kaksinkertaistuu kuten venymäkin.",
+     "text": "Jaksonaika pysyy samana, ja energia kaksinkertaistuu kuten venymäkin.",
      "feedback": "Jaksonaika pysyy samana, mutta energia riippuu amplitudin neliöstä, $E = \\tfrac12 kA^2$. Kaksinkertainen amplitudi antaa nelinkertaisen energian. Kertaa luvussa *Jousivoima ja jousen energia*."
     }
    ]
@@ -143,7 +143,7 @@
      "feedback": "Lähestyvän lähteen ääni on korkeampi kuin sireenin oma, mutta tasaisella nopeudella korkeus pysyy samana: se riippuu nopeudesta, ei etäisyydestä. Lähestyessä kasvaa voimakkuus. Kertaa luvussa *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*."
     },
     {
-     "text": "Korkeus on tasaisen korkea ja laskee ohitushetkellä.",
+     "text": "Ääni on tasaisen korkea, ja sen korkeus laskee ohitushetkellä.",
      "feedback": "Oikein. Lähestyessä $f = f_0 \\cdot \\tfrac{v}{v - v_\\text{L}}$ ja loitotessa $f = f_0 \\cdot \\tfrac{v}{v + v_\\text{L}}$, ja kumpikin on vakio. Korkeus laskee ohitushetkellä. Kertaa tarvittaessa luvussa *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*.",
      "correct": true
     },
@@ -159,8 +159,8 @@
    "type": "interpret",
    "title": "Kaksi pahviputkea",
    "source": "example",
-   "source_note": "Keksitty esimerkki: taajuudet on laskettu putkien ominaistaajuuksista äänen nopeudella $343\\,\\text{m/s}$, ja niihin on lisätty mittausten kaltaista vaihtelua. Putken päätä ei ole korjattu.",
-   "text": "Fysiikan tunnilla tutkittiin kahta samanlaista pahviputkea, joiden pituus on $0{,}600\\,\\text{m}$. Toinen putki seisoi toinen pää tiiviisti pöytää vasten, toista pidettiin ilmassa niin, että sen molemmat päät olivat auki. Kumpaakin putkea naputettiin, ja puhelimen taajuusanalyysisovellus näytti äänen spektrissä neljä selvää piikkiä. Luokan lämpötila oli $20\\,{}^\\circ\\text{C}$.\n\n| Piikki | A: $f\\ (\\text{Hz})$ | B: $f\\ (\\text{Hz})$ |\n|---|---|---|\n| 1 | $284$ | $142$ |\n| 2 | $573$ | $430$ |\n| 3 | $857$ | $713$ |\n| 4 | $1146$ | $1001$ |\n\nPäättele taajuuksien suhteista, kumpi putki seisoi pöytää vasten, ja määritä kummankin putken mittauksista äänen nopeus. Vastaa alla putken B luvulla. Mallivastauksessa verrataan molempia putkia.",
+   "source_note": "Keksitty esimerkki: taajuudet on laskettu putkien ominaistaajuuksista äänen nopeudella $343\\,\\text{m/s}$, ja niihin on lisätty mittausten kaltaista vaihtelua. Putken pään korjausta ei ole otettu huomioon.",
+   "text": "Fysiikan tunnilla tutkittiin kahta samanlaista pahviputkea, joiden pituus on $0{,}600\\,\\text{m}$. Toinen putki seisoi toinen pää tiiviisti pöytää vasten, toista pidettiin ilmassa niin, että sen molemmat päät olivat auki. Kumpaakin putkea naputettiin, ja puhelimen taajuusanalyysisovellus näytti äänen spektrissä neljä selvää piikkiä. Luokan lämpötila oli $20\\,{}^\\circ\\text{C}$.\n\n| Piikki | A: $f\\ (\\text{Hz})$ | B: $f\\ (\\text{Hz})$ |\n|---|---|---|\n| 1 | $284$ | $142$ |\n| 2 | $573$ | $430$ |\n| 3 | $857$ | $713$ |\n| 4 | $1146$ | $1001$ |\n\nPäättele taajuuksien suhteista, kumpi putki seisoi pöytää vasten, ja määritä kummankin putken mittauksista äänen nopeus. Anna vastaukseksi putken B mittauksista saatu nopeus. Mallivastauksessa verrataan molempia putkia.",
    "question": {
     "type": "numeric",
     "prompt": "Kuinka suuri äänen nopeus saadaan putken B taajuuksista?",
@@ -209,7 +209,7 @@
     },
     {
      "text": "Pulssi kulkee syvyyden kahdesti, joten tulos pitää puolittaa.",
-     "feedback": "Oikein. Kulkuaika on meno ja paluu, joten $d = \\tfrac{vt}{2} = \\tfrac{1480\\,\\text{m/s} \\cdot 0{,}024\\,\\text{s}}{2} \\approx 18\\,\\text{m}$.",
+     "feedback": "Oikein. Kulkuaikaan sisältyy sekä meno että paluu, joten $d = \\tfrac{vt}{2} = \\tfrac{1480\\,\\text{m/s} \\cdot 0{,}024\\,\\text{s}}{2} \\approx 18\\,\\text{m}$.",
      "correct": true
     },
     {
@@ -313,7 +313,7 @@
      "feedback": "Unohdit kertoimen $2\\pi$: $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ ja $f = \\tfrac{1}{T}$."
     }
    ],
-   "solution": "**Annettu:** korin massa $m_\\text{kori} = 1200\\,\\text{kg}$, kuljettajan massa $m = 90\\,\\text{kg}$, lisäpainuma $x = 8{,}0\\,\\text{mm}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** korin värähtelyn taajuus $f$ yksikössä $\\text{Hz}$\n\n**Periaate:** Neljä jousta kantaa koria yhdessä kuin yksi jousi, jonka jousivakio on $k$. Kun kori on taas levossa, kuljettajan paino on jousten lisävoima, ja harmonisessa jousessa lisävoima on verrannollinen lisäpainumaan (luku *Jousivoima ja jousen energia*).\n\nKun koria painetaan ja se päästetään, koriin ja kuljettajaan vaikuttavat paino ja jousten harmoninen voima. Paino vain siirtää tasapainoasemaa, joten kori ja kuljettaja värähtelevät jaksonajalla $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ (luku *Jousivärähtelijä ja heiluri*).\n\n**Kaava:** $mg = kx$, joten $k = \\dfrac{mg}{x}$, ja $f = \\dfrac{1}{T} = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m_\\text{kori} + m}}$\n\n**Muunnokset:** $8{,}0\\,\\text{mm} = 8{,}0 \\cdot 0{,}001\\,\\text{m} = 0{,}0080\\,\\text{m}$\n\n**Sijoitus:** $k = \\dfrac{90\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}}{0{,}0080\\,\\text{m}} = 110\\,363\\,\\text{N/m}$, joten $f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{110\\,363\\,\\tfrac{\\text{N}}{\\text{m}}}{1290\\,\\text{kg}}} = \\dfrac{1}{2\\pi} \\cdot 9{,}249\\,\\tfrac{1}{\\text{s}} = 1{,}472\\,\\text{Hz}$\n\n**Vastaus:** $f \\approx 1{,}5\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten painuma $8{,}0\\,\\text{mm}$.\n\n**Järkevyys:** Jaksonaika on $T = \\tfrac{1}{f} \\approx 0{,}68\\,\\text{s}$: kori heilahtaa ylös ja alas vähän yli kerran sekunnissa, mikä vastaa auton keinumista kuopan jälkeen. Jos koko $1290\\,\\text{kg}$ painaisi jousia, painuma olisi $\\tfrac{1290 \\cdot 9{,}81\\,\\text{N}}{110\\,363\\,\\text{N/m}} \\approx 0{,}11\\,\\text{m}$, mikä on autolle tavallinen jousen liike."
+   "solution": "**Annettu:** korin massa $m_\\text{kori} = 1200\\,\\text{kg}$, kuljettajan massa $m = 90\\,\\text{kg}$, lisäpainuma $x = 8{,}0\\,\\text{mm}$, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** korin värähtelyn taajuus $f$ yksikössä $\\text{Hz}$\n\n**Periaate:** Neljä jousta kantaa koria yhdessä kuin yksi jousi, jonka jousivakio on $k$. Kun kori on taas levossa, kuljettajan paino on jousten lisävoima, ja harmonisessa jousessa lisävoima on verrannollinen lisäpainumaan (luku *Jousivoima ja jousen energia*).\n\nKun koria painetaan ja se päästetään, koriin ja kuljettajaan vaikuttavat paino ja jousten harmoninen voima. Paino vain siirtää tasapainoasemaa, joten kori ja kuljettaja värähtelevät jaksonajalla $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ (luku *Jousivärähtelijä ja heiluri*).\n\n**Kaava:** $mg = kx$, joten $k = \\dfrac{mg}{x}$, ja $f = \\dfrac{1}{T} = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m_\\text{kori} + m}}$\n\n**Muunnokset:** $8{,}0\\,\\text{mm} = 8{,}0 \\cdot 0{,}001\\,\\text{m} = 0{,}0080\\,\\text{m}$\n\n**Sijoitus:** $k = \\dfrac{90\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2}}{0{,}0080\\,\\text{m}} = 110\\,363\\,\\text{N/m}$, joten $f = \\dfrac{1}{2\\pi}\\sqrt{\\dfrac{110\\,363\\,\\tfrac{\\text{N}}{\\text{m}}}{1290\\,\\text{kg}}} = \\dfrac{1}{2\\pi} \\cdot 9{,}249\\,\\tfrac{1}{\\text{s}} = 1{,}472\\,\\text{Hz}$\n\n**Vastaus:** $f \\approx 1{,}5\\,\\text{Hz}$, kaksi merkitsevää numeroa kuten painuma $8{,}0\\,\\text{mm}$.\n\n**Järkevyys:** Jaksonaika on $T = \\tfrac{1}{f} \\approx 0{,}68\\,\\text{s}$: kori heilahtaa ylös ja alas noin puolitoista kertaa sekunnissa, mikä vastaa auton keinumista kuopan jälkeen. Jos koko $1290\\,\\text{kg}$ painaisi jousia, painuma olisi $\\tfrac{1290 \\cdot 9{,}81\\,\\text{N}}{110\\,363\\,\\text{N/m}} \\approx 0{,}11\\,\\text{m}$, mikä on autolle tavallinen jousen liike."
   },
   {
    "id": "poiju",
@@ -381,7 +381,7 @@
    "unit": "m",
    "tolerance": 0.03,
    "hints": [
-    "Kuinka moninkertainen intensiteetti on $20\\,\\text{m}$:n päässä kuin kysytyssä kohdassa?",
+    "Kuinka moninkertainen intensiteetti on $20\\,\\text{m}$:n päässä verrattuna kysyttyyn kohtaan?",
     "$L_1 - L_2 = 10\\,\\text{dB} \\cdot \\lg \\tfrac{I_1}{I_2}$, joten $\\tfrac{I_1}{I_2} = 10^{1{,}9}$.",
     "Pistemäiselle lähteelle $I = \\tfrac{P}{4\\pi r^2}$, joten $\\tfrac{I_1}{I_2} = \\tfrac{r_2^2}{r_1^2}$ ja $r_2 = r_1\\sqrt{\\tfrac{I_1}{I_2}}$."
    ],
@@ -416,7 +416,7 @@
     },
     {
      "text": "Interferenssiä ei synny, koska kuulija on eri etäisyyksillä kaiuttimista.",
-     "feedback": "Interferenssi syntyy juuri siksi, että matkat ovat erisuuret: kauempaa tuleva aalto on jäljessä matkaeron verran. Matkaero $\\tfrac{\\lambda}{2}$ antaa heikentävän interferenssin. Kertaa luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi*."
+     "feedback": "Interferenssi syntyy aina, kun aallot kohtaavat, ja matkaero ratkaisee, vahvistavatko vai heikentävätkö ne toisiaan: kauempaa tuleva aalto on jäljessä matkaeron verran. Matkaero $\\tfrac{\\lambda}{2}$ antaa heikentävän interferenssin. Kertaa luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi*."
     },
     {
      "text": "Kuulija on heikentävän interferenssin kohdassa: matkaero on $\\tfrac{\\lambda}{2}$.",
@@ -462,12 +462,12 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "3. Selitä",
-   "prompt": "Laboratoriossa on jousen varassa värähtelevä punnus ja langan varassa heiluva punnus. Kummassakin punnus vaihdetaan kaksi kertaa raskaampaan, ja heilahdukset pidetään pieninä. Toisen jaksonaika kasvaa, toisen ei muutu. Selitä voimien ja Newtonin toisen lain avulla, kumman jaksonaika kasvaa ja miksi.",
+   "prompt": "Laboratoriossa on jousen varassa värähtelevä punnus ja langan varassa heiluva punnus. Kummassakin punnus vaihdetaan toiseen, jonka massa on kaksinkertainen, ja heilahdukset pidetään pieninä. Toisen jaksonaika kasvaa, toisen ei muutu. Selitä voimien ja Newtonin toisen lain avulla, kumman jaksonaika kasvaa ja miksi.",
    "criteria": [
-    "Vastaus toteaa, että jousivärähtelijän jaksonaika kasvaa ($T = 2\\pi\\sqrt{\\tfrac{m}{k}}$) ja heilurin jaksonaika pysyy samana ($T = 2\\pi\\sqrt{\\tfrac{l}{g}}$).",
-    "Vastaus perustelee, että jousen voima $F = -kx$ riippuu vain poikkeamasta eikä massasta, joten kaksinkertainen massa saa samassa kohdassa puolet pienemmän kiihtyvyyden.",
-    "Vastaus perustelee, että heilurissa palauttava voima on painon radan suuntainen komponentti, joka kaksinkertaistuu massan mukana, joten kiihtyvyys pysyy samana.",
-    "Vastaus päättelee, että pienempi kiihtyvyys samoissa kohdissa tarkoittaa hitaampaa liikettä ja pidempää jaksonaikaa, ja mainitsee, että heilurin kaava pätee pienillä heilahduksilla."
+    "Totesin, että jousivärähtelijän jaksonaika kasvaa ($T = 2\\pi\\sqrt{\\tfrac{m}{k}}$) ja heilurin jaksonaika pysyy samana ($T = 2\\pi\\sqrt{\\tfrac{l}{g}}$).",
+    "Perustelin, että jousen voima $F = -kx$ riippuu vain poikkeamasta eikä massasta, joten kaksinkertainen massa saa samassa kohdassa puolet pienemmän kiihtyvyyden.",
+    "Perustelin, että heilurissa palauttava voima on painon radan suuntainen komponentti, joka kaksinkertaistuu massan mukana, joten kiihtyvyys pysyy samana.",
+    "Päättelin, että pienempi kiihtyvyys samoissa kohdissa tarkoittaa hitaampaa liikettä ja pidempää jaksonaikaa, ja mainitsin, että heilurin kaava pätee pienillä heilahduksilla."
    ],
    "model": "Jousivärähtelijän jaksonaika kasvaa, heilurin ei. Jousen voima $F = -kx$ riippuu vain jousesta ja poikkeamasta, ei punnuksen massasta. Kun massa kaksinkertaistuu, sama voima antaa Newtonin toisen lain $a = \\tfrac{F}{m}$ mukaan samassa kohdassa vain puolet kiihtyvyydestä. Punnus liikkuu hitaammin, ja jaksonaika kasvaa: $T = 2\\pi\\sqrt{\\tfrac{m}{k}}$ kasvaa kertoimella $\\sqrt{2} \\approx 1{,}4$. Heilurissa punnusta palauttaa painon radan suuntainen komponentti $mg\\sin\\alpha$. Se kaksinkertaistuu massan mukana, joten kiihtyvyys $g\\sin\\alpha$ pysyy samana, kuten vapaassa pudotuksessa. Siksi heilurin jaksonaika $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$ ei riipu massasta. Kaava $T = 2\\pi\\sqrt{\\tfrac{l}{g}}$ pätee pienillä heilahduksilla, joilla heilurin palauttava voima on harmoninen.",
    "practice": "Kertaa jaksonajat luvussa [*Jousivärähtelijä ja heiluri*](fy5-9.html) ja jousen voima luvussa [*Jousivoima ja jousen energia*](fy5-8.html)."

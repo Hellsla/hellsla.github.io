@@ -9,7 +9,7 @@
    "kysymys": "Kuinka paksu on ohuin tällainen pinnoite? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $n={{n}}$. Kysytty: kalvon paksuus $d$.",
-    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntää vaihettaan puoli aallonpituutta, joten muutokset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
+    "**Periaate.** Kalvon kummassakin pinnassa heijastuvan valon vaihe muuttuu puolen aallonpituuden verran, joten muutokset kumoavat toisensa. Heikentävän interferenssin ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\; d=\\dfrac{\\lambda}{4n}$",
     "**Muunnokset.** Ei tarvita: pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Sijoitus.** $d=\\dfrac{ {{lam}}\\,\\text{nm}}{4\\cdot{{n}}}$",
@@ -25,7 +25,7 @@
    "kysymys": "Mille aallonpituudelle pinnoite on mitoitettu? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$.",
-    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntää vaihettaan puoli aallonpituutta, joten muutokset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
+    "**Periaate.** Kalvon kummassakin pinnassa heijastuvan valon vaihe muuttuu puolen aallonpituuden verran, joten muutokset kumoavat toisensa. Heikentävän interferenssin ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\;\\lambda=4nd$",
     "**Muunnokset.** Ei tarvita: pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Sijoitus.** $\\lambda=4\\cdot{{n}}\\cdot{{d}}\\,\\text{nm}$",
@@ -36,9 +36,9 @@
   }
  },
  "virheet": {
-  "paksuus-puoli": "Valo kulkee kalvon läpi kahteen kertaan, joten matkaero on $2nd$. Heikennys vaatii $2nd=\\tfrac12\\lambda$.",
+  "paksuus-puoli": "Valo kulkee kalvon läpi kahteen kertaan, joten matkaero on $2nd$. Heikentävän interferenssin ehto on $2nd=\\tfrac12\\lambda$.",
   "paksuus-ei-n": "Aallonpituus kalvossa on lyhyempi kuin ilmassa: jaa myös taitekertoimella.",
-  "aallonpituus-puoli": "Heikentävä ehto on $2nd=\\tfrac12\\lambda$, joten $\\lambda$ on kaksi kertaa $2nd$.",
+  "aallonpituus-puoli": "Heikentävän interferenssin ehto on $2nd=\\tfrac12\\lambda$, joten $\\lambda$ on kaksi kertaa $2nd$.",
   "aallonpituus-ei-n": "Optinen matkaero sisältää taitekertoimen: $2nd$."
  }
 }

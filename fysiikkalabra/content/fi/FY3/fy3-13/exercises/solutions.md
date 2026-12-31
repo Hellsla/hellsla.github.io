@@ -6,7 +6,7 @@
 **Muunnokset:** Muunnoksia ei tarvita: $p_0$ ja $k$ ovat kilopascaleina, joten kPa supistuu pois ja tulos jää celsiusasteiksi, kuten kysytään.
 **Sijoitus:** $\theta_0 = -\dfrac{98{,}0\,\text{kPa}}{0{,}360\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -272{,}22\,{}^\circ\text{C}$
 **Vastaus:** $-272\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten arvoissa $98{,}0\,\text{kPa}$ ja $0{,}360$.
-**Järkevyys:** Paine laskee $0{,}360\,\text{kPa}$ jokaista astetta kohti, joten $98\,\text{kPa}$ loppuu noin $98/0{,}36 \approx 270$ asteen jälkeen, mikä on lähellä tulosta. Tulos on myös lähellä absoluuttista nollapistettä $-273{,}15\,{}^\circ\text{C}$. Tarkistus: $$\begin{aligned} p &= 98{,}0\,\text{kPa} \\ &+ 0{,}360\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-272{,}22\,{}^\circ\text{C}) \\ &= 0\,\text{kPa} \end{aligned}$$.
+**Järkevyys:** Paine laskee $0{,}360\,\text{kPa}$ jokaista astetta kohti, joten paine putoaa arvosta $98\,\text{kPa}$ nollaan, kun lämpötila laskee noin $98/0{,}36 \approx 270$ astetta. Tämä on lähellä tulosta. Tulos on myös lähellä absoluuttista nollapistettä $-273{,}15\,{}^\circ\text{C}$. Tarkistus: $$\begin{aligned} p &= 98{,}0\,\text{kPa} \\ &+ 0{,}360\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot (-272{,}22\,{}^\circ\text{C}) \\ &= 0\,\text{kPa} \end{aligned}$$.
 
 ## fy3-13-L1-02
 **Annettu:** kaksi pistettä suoralta: $(\theta_1, p_1) = (20{,}0\,{}^\circ\text{C};\ 105{,}0\,\text{kPa})$ ja $(\theta_2, p_2) = (80{,}0\,{}^\circ\text{C};\ 127{,}0\,\text{kPa})$
@@ -26,7 +26,7 @@
 **Muunnokset:** Molemmat arvot ovat celsiusasteina samalla asteikolla. Lämpötilojen erotus on sama celsiusasteina ja kelvineinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $d = |-267{,}90\,{}^\circ\text{C} - (-273{,}15\,{}^\circ\text{C})| = |5{,}25\,{}^\circ\text{C}| = 5{,}25\,{}^\circ\text{C}$
 **Vastaus:** $5{,}25\,{}^\circ\text{C}$, kolme merkitsevää numeroa, koska molemmat lämpötilat, $-267{,}90\,{}^\circ\text{C}$ ja $-273{,}15\,{}^\circ\text{C}$, on annettu sadasosan tarkkuudella ja erotuksessa on yhtä monta desimaalia kuin epätarkimmassa luvussa.
-**Järkevyys:** Ryhmän tulos on vähemmän negatiivinen kuin hyväksytty arvo, joten erotus on positiivinen ja tulos on hieman liian lämmin. Tarkistus: $-273{,}15\,{}^\circ\text{C} + 5{,}25\,{}^\circ\text{C} = -267{,}90\,{}^\circ\text{C}$. Poikkeama on vain noin $5{,}25/273 \approx 2\,\%$ koko ekstrapolointimatkasta, joten tulos on hyvä.
+**Järkevyys:** Ryhmän tulos on vähemmän negatiivinen kuin hyväksytty arvo, joten erotus on positiivinen ja tulos on hieman liian korkea. Tarkistus: $-273{,}15\,{}^\circ\text{C} + 5{,}25\,{}^\circ\text{C} = -267{,}90\,{}^\circ\text{C}$. Poikkeama on vain noin $5{,}25/273 \approx 2\,\%$ koko ekstrapolointimatkasta, joten tulos on hyvä.
 
 ## fy3-13-L1-04
 **Annettu:** jyrkemmän ääriviivan nollapaineen lämpötila $\theta_{0,\text{max}} = -258\,{}^\circ\text{C}$ ja loivemman $\theta_{0,\text{min}} = -284\,{}^\circ\text{C}$
@@ -71,7 +71,7 @@
 ## fy3-13-L2-03
 **Annettu:** ilmanpaine $p_\text{ilma} = 101{,}0\,\text{kPa}$; mittarin ylipaine $p_\text{y,1} = 9{,}0\,\text{kPa}$ lämpötilassa $\theta_1 = 30{,}0\,{}^\circ\text{C}$ ja $p_\text{y,2} = 31{,}0\,\text{kPa}$ lämpötilassa $\theta_2 = 90{,}0\,{}^\circ\text{C}$
 **Kysytty:** lämpötila $\theta_0$ celsiusasteina, jossa kaasun absoluuttinen paine on nolla
-**Periaate:** Kaasun paine tarkoittaa absoluuttista painetta, ja vain se on lineaarinen lämpötilan suhteen niin, että suoran nolla ennustaa tyhjiön. Mittari näyttää ylipainetta ilmanpaineeseen verrattuna, joten ilmanpaine on lisättävä ennen kuin suoraa sovitetaan.
+**Periaate:** Kaasun paine tarkoittaa absoluuttista painetta, ja vain siitä piirretyn suoran nollakohta kertoo, milloin kaasun paine olisi nolla. Mittari näyttää ylipainetta ilmanpaineeseen verrattuna, joten ilmanpaine on lisättävä ennen kuin suoraa sovitetaan.
 **Kaava:** $$\begin{aligned} p &= p_\text{y} + p_\text{ilma} \\ k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \end{aligned}$$
 **Muunnokset:** Ylipaineet muunnetaan absoluuttisiksi paineiksi: $p_1 = 9{,}0\,\text{kPa} + 101{,}0\,\text{kPa} = 110{,}0\,\text{kPa}$ ja $p_2 = 31{,}0\,\text{kPa} + 101{,}0\,\text{kPa} = 132{,}0\,\text{kPa}$. Yksiköt ovat jo kilopascaleja ja celsiusasteita.
 **Sijoitus:** $k = \dfrac{(132{,}0 - 110{,}0)\,\text{kPa}}{(90{,}0 - 30{,}0)\,{}^\circ\text{C}} = \dfrac{22{,}0\,\text{kPa}}{60{,}0\,{}^\circ\text{C}} = 0{,}36667\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 30{,}0\,{}^\circ\text{C} - \dfrac{110{,}0\,\text{kPa}}{0{,}36667\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = 30{,}0\,{}^\circ\text{C} - 300\,{}^\circ\text{C} = -270\,{}^\circ\text{C}$
@@ -96,7 +96,7 @@
 **Muunnokset:** Muunnoksia ei tarvita: paineet ovat kilopascaleina ja lämpötilat celsiusasteina, ja lämpötilaero $100{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 80{,}0\,{}^\circ\text{C}$ on sama kelvineinä.
 **Sijoitus:** Jyrkin: $k = \dfrac{(138{,}0 - 105{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{105{,}0\,\text{kPa}}{0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234{,}55\,{}^\circ\text{C}$. Loivin: $k = \dfrac{(136{,}0 - 107{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{107{,}0\,\text{kPa}}{0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275{,}17\,{}^\circ\text{C}$. Siis $\Delta\theta_0 = \dfrac{-234{,}55 - (-275{,}17)}{2}\,{}^\circ\text{C} = 20{,}31\,{}^\circ\text{C}$
 **Vastaus:** $20\,{}^\circ\text{C}$ (tarkasti $20{,}3\,{}^\circ\text{C}$), kaksi merkitsevää numeroa, koska nollapisteet $-235\,{}^\circ\text{C}$ ja $-275\,{}^\circ\text{C}$ tunnetaan kolmella numerolla eli kokonaisina asteina ja niiden erotus $$40\,{}^\circ\text{C}$$ on kahden numeron luku. Kolmas numero vaatisi lähtöarvot sadasosan tarkkuudella, mikä ei sovi epävarmuuteen $\pm 1{,}0\,\text{kPa}$.
-**Järkevyys:** Väli $-275{,}2\ldots -234{,}5\,{}^\circ\text{C}$ sisältää hyväksytyn arvon $-273{,}15\,{}^\circ\text{C}$. Tulos on suurempi kuin seitsemän pisteen aineiston $18\,{}^\circ\text{C}$, kuten pitääkin: kahden pisteen suoralla ei ole muita rajoitteita, joten jyrkin suora saa nousta toisessa päässä ja laskea toisessa epävarmuusjanan ääreen. Seitsemän pisteen aineistossa jokaisen suoran täytyy kulkea myös viiden välipisteen janojen kautta, mikä kaventaa sallittujen kulmakertoimien väliä.
+**Järkevyys:** Väli $-275{,}2\ldots -234{,}5\,{}^\circ\text{C}$ sisältää hyväksytyn arvon $-273{,}15\,{}^\circ\text{C}$. Tulos on suurempi kuin seitsemän pisteen aineiston $18\,{}^\circ\text{C}$, kuten pitääkin: kahden pisteen suoralla ei ole muita rajoitteita, joten jyrkin suora saa kulkea toisen epävarmuusjanan alapään ja toisen yläpään kautta. Seitsemän pisteen aineistossa jokaisen suoran täytyy kulkea myös viiden välipisteen janojen kautta, mikä kaventaa sallittujen kulmakertoimien väliä.
 
 ## fy3-13-L3-02
 **Annettu:** $p_0 = 100{,}0\,\text{kPa}$ lämpötilassa $0\,{}^\circ\text{C}$, tavoitelämpötila $T = 77{,}0\,\text{K}$ ja $p \propto T$ kelvineinä; typpi tiivistyy tässä paineessa nesteeksi vasta noin $67\,\text{K}$:ssä
@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
 **Vastaus:** $-370\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten paineissa; tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
 **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$, eli kulmakerroin pienenee arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$, joten kahden kasvun eron epävarmuus on enintään $2{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat tätäkin enemmän: kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla.
+Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$, joten kahden kasvun eron epävarmuus on enintään $2{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat tätäkin enemmän. Kyse ei siis ole hajonnasta, vaan pisteet eivät ole suoralla eikä malli päde.
 
 Vuodossa kuumasta pullosta poistuu kaasua, joten ainemäärä pienenee ja paine kasvaa vähemmän kuin vuodottomassa pullossa. Päätepisteiden suoran kulmakerroin $0{,}267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ on liian pieni, ja pieni kulmakerroin vie nollapaineen liian kauas, kohtaan $-370\,{}^\circ\text{C}$.
 **Järkevyys:** Kahden ensimmäisen pisteen kulmakerroin $0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ antaisi $20\,{}^\circ\text{C} - 104{,}0\,\text{kPa} : 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, joka on lähempänä oikeaa arvoa, koska vuotoa on ehtinyt tapahtua vähemmän. Tulos $-370\,{}^\circ\text{C}$ poikkeaa hyväksytystä arvosta $-273{,}15\,{}^\circ\text{C}$ lähes sadalla asteella, mikä on liikaa pelkäksi mittausepävarmuudeksi.
@@ -278,7 +278,7 @@ Tulos on järkevä: paineen kasvu lämpötilan mukana sopii suljettuun jäykkä�
 **Kaava:** $$\begin{aligned} T &= \theta + T_0 \\ 0 &= \theta_0 + T_0 \\ \theta_0 &= -T_0 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita: $T_0$ on jo taulukossa, ja lämpötilan muutos on yhtä suuri kelvineinä ja celsiusasteina.
 **Sijoitus:** $\theta_0 = -273{,}15\,{}^\circ\text{C}$
-**Vastaus:** $$\begin{aligned} \theta_0 &= -273{,}15\,{}^\circ\text{C} \\ &\approx -273\,{}^\circ\text{C} \end{aligned}$$. Arvo $T_0 = 273{,}15\,\text{K}$ on MAFY-taulukosta (yksikkömuunnoksia); taulukon arvo on sovittu tarkaksi, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $$\begin{aligned} \theta_0 &= -273{,}15\,{}^\circ\text{C} \\ &\approx -273\,{}^\circ\text{C} \end{aligned}$$. Arvo $T_0 = 273{,}15\,\text{K}$ on MAFY-taulukosta (yksikkömuunnoksia); taulukon arvo on sovittu tarkaksi, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Tulos on samaa kokoluokkaa kuin kaasun painemittauksista ekstrapoloidut arvot, noin $-270\,{}^\circ\text{C}$. Se on myös selvästi alempana kuin nestetypen kiehumispiste $-195{,}8\,{}^\circ\text{C}$, mikä sopii, koska nestetyppeä voi jäähdyttää pidemmälle. Kelvinasteikko alkaa absoluuttisesta nollapisteestä, joten negatiivista kelvinlämpötilaa eikä tätä kylmempää lämpötilaa ole.
 
 ## fy3-13-L2-09

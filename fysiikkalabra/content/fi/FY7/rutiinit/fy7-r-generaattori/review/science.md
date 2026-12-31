@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4155715b4805c22f
+CONTENT-HASH: 05b79eb8d4d6d4a8
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: the uniform field perpendicular to the axis is now stated in both variants and all languages, which is the condition for e₀ = NBA·2πf. Earlier polish item fixed.
-- The other change is notation (71 % in LaTeX).
-- All 600 rows recomputed again: agree.
+batch delta review of the 121.8 language corrections: "homogeeninen" and the named quantities agree with e₀ = NBA·2πf in both variants.

@@ -43,7 +43,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 39.47, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
+        {"value": 39.47, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."},
         {"value": 19.2, "feedback": "Käytit kulmaa, joka on mitattu pinnasta. Taittumis- ja heijastuslaissa kulmat mitataan pinnan normaalista."}
       ]
     },
@@ -55,8 +55,8 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 28.9, "feedback": "Taitekerroin on suhteessa väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."},
-        {"value": 53.2, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 28.9, "feedback": "Taitekertoimien suhde on väärin päin. Tarkista, kumpi aine on optisesti tiheämpää ja kääntyykö säde normaaliin päin vai siitä poispäin."},
+        {"value": 53.2, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -115,7 +115,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 28.1, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+        {"value": 28.1, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
       ]
     },
     {
@@ -127,10 +127,10 @@
       "unit": "°",
       "tolerance": 0.02,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Taitekertoimia*."
+        "Arvo löytyy MAFY-taulukosta *Taitekertoimia*."
       ],
         "mistakes": [
-          {"value": 39.01, "feedback": "Laskit taitekertoimella suoraan kulmista. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
+          {"value": 39.01, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
         ]
     }
   ],
@@ -270,18 +270,18 @@
         "error",
         "reasoning"
       ],
-      "text": "Laserin säde kulkee lasikuution sisällä ja osuu kuution yläpintaan niin, että säteen ja pinnan välinen kulma on $60{,}0^\\circ$. Säde jatkaa pinnan läpi ilmaan. Lasin taitekerroin on $1{,}52$ ja ilman $1{,}00$.\n\nOppilas laskee säteen taitekulman ilmassa.\n\nRivi 1: valo siirtyy lasista ilmaan eli optisesti harvempaan aineeseen, joten se taittuu normaalista poispäin.\n\nRivi 2: tulokulma mitataan pinnan normaalista, joten $\\alpha_1 = 90^\\circ - 60{,}0^\\circ = 30{,}0^\\circ$.\n\nRivi 3: taittumislaista $\\sin\\alpha_2 = \\dfrac{1{,}00 \\cdot \\sin 30{,}0^\\circ}{1{,}52}$, eli $\\sin\\alpha_2 = 0{,}329$.\n\nRivi 4: taitekulma ilmassa on $\\alpha_2 = 19{,}2^\\circ$ normaalista mitattuna.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
+      "text": "Laserin säde kulkee lasikuution sisällä ja osuu kuution yläpintaan niin, että säteen ja pinnan välinen kulma on $60{,}0^\\circ$. Säde jatkaa pinnan läpi ilmaan. Lasin taitekerroin on $1{,}52$ ja ilman $1{,}00$.\n\nOpiskelija laskee säteen taitekulman ilmassa.\n\nRivi 1: valo siirtyy lasista ilmaan eli optisesti harvempaan aineeseen, joten se taittuu normaalista poispäin.\n\nRivi 2: tulokulma mitataan pinnan normaalista, joten $\\alpha_1 = 90^\\circ - 60{,}0^\\circ = 30{,}0^\\circ$.\n\nRivi 3: taittumislaista $\\sin\\alpha_2 = \\dfrac{1{,}00 \\cdot \\sin 30{,}0^\\circ}{1{,}52}$, eli $\\sin\\alpha_2 = 0{,}329$.\n\nRivi 4: taitekulma ilmassa on $\\alpha_2 = 19{,}2^\\circ$ normaalista mitattuna.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
       "answer": "Rivi 3: taittumislain sijoitus",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
           "text": "Rivi 1: taittumisen suunta",
-          "feedback": "Rivi 1 on oikein: lasin taitekerroin $1{,}52$ on suurempi kuin ilman, joten ilmaan tuleva säde taittuu normaalista poispäin. Jos rivin luulee virheelliseksi, ajattelee, että valo taittuu aina kohti normaalia."
+          "feedback": "Rivi 1 on oikein: lasin taitekerroin $1{,}52$ on suurempi kuin ilman, joten ilmaan tuleva säde taittuu normaalista poispäin. Rivi näyttää virheelliseltä, jos ajattelee, että valo taittuu aina kohti normaalia."
         },
         {
           "text": "Rivi 2: tulokulma",
-          "feedback": "Rivi 2 on oikein: normaali on kohtisuorassa pintaa vastaan, joten pinnasta mitattu $60{,}0^\\circ$ on normaalista mitattuna $30{,}0^\\circ$. Jos rivin luulee virheelliseksi, mittaa tulokulman pinnasta eikä normaalista."
+          "feedback": "Rivi 2 on oikein: normaali on kohtisuorassa pintaa vastaan, joten pinnasta mitattu $60{,}0^\\circ$ on normaalista mitattuna $30{,}0^\\circ$. Rivi näyttää virheelliseltä, jos mittaa tulokulman pinnasta eikä normaalista."
         },
         {
           "text": "Rivi 3: taittumislain sijoitus",
@@ -290,7 +290,7 @@
         },
         {
           "text": "Rivi 4: taitekulma",
-          "feedback": "Rivi 4 on rivin 3 arvolla laskettu oikein: kulma, jonka sini on $0{,}329$, on $19{,}2^\\circ$. Jos rivin luulee virheelliseksi, tarkistaa vain viimeisen laskun eikä sitä, mistä sen luku tuli. Virhe näkyy tässä: $19{,}2^\\circ$ on pienempi kuin tulokulma."
+          "feedback": "Rivi 4 on rivin 3 arvolla laskettu oikein: kulma, jonka sini on $0{,}329$, on $19{,}2^\\circ$. Rivi näyttää virheelliseltä, jos tarkistaa vain lopputuloksen eikä sitä, mistä sinin arvo tuli. Virhe näkyy tässä: $19{,}2^\\circ$ on pienempi kuin tulokulma."
         },
         {
           "text": "Laskussa ei ole virhettä",
@@ -345,7 +345,7 @@
     {
       "id": "fy7-10-L3-04",
       "level": 3,
-      "text": "Altaan pohjalla on pieni esine $d = 60{,}0\\,\\text{cm}$:n syvyydellä vedenpinnasta. Opiskelija katsoo esinettä ilmasta eri kulmista $\\alpha_2$ pinnan normaaliin nähden ja mittaa kunkin katselukulman kohdalla näennäisen syvyyden $h'$ eli syvyyden, jossa esine näyttää olevan. Mittaukset ovat esimerkkiaineistoa.\n\nSilmään tuleva säde ja esineestä pinnan samaan pisteeseen kulkeva säde ovat samassa pystytasossa.\n\nOletetaan, että esine näyttää olevan suoraan todellisen paikkansa yläpuolella.\n\nPinnan piste on vaakasuunnassa etäisyydellä $x$ esineen kohdalta. Vedessä säteen ja normaalin välinen kulma on $\\alpha_1$, ja näennäiseen paikkaan piirretty jatke muodostaa normaalin kanssa kulman $\\alpha_2$.\n\na) Piirrä tilanteesta kuva. Johda näistä tiedoista yhtälö, josta $\\alpha_1$ voidaan laskea, ja laske $\\alpha_1$ jokaiselle taulukon riville.\n\nb) Laske taitekerroin $n$ jokaiselle riville Snellin laista, kun ilman taitekerroin on $1{,}00$. Määritä veden taitekerroin näiden neljän arvon keskiarvona. Summa kannattaa laskea erikseen.\n\nc) Perustele, miksi näennäinen syvyys on todellista syvyyttä pienempi ja miksi se pienenee katselukulman kasvaessa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos eli veden taitekerroin.",
+      "text": "Altaan pohjalla on pieni esine $d = 60{,}0\\,\\text{cm}$:n syvyydellä vedenpinnasta. Opiskelija katsoo esinettä ilmasta eri kulmista $\\alpha_2$ pinnan normaaliin nähden ja mittaa kunkin katselukulman kohdalla näennäisen syvyyden $h'$ eli syvyyden, jossa esine näyttää olevan. Mittaukset ovat esimerkkiaineistoa.\n\nSilmään tuleva säde ja esineestä pinnan samaan pisteeseen kulkeva säde ovat samassa pystytasossa.\n\nOletetaan, että esine näyttää olevan suoraan todellisen paikkansa yläpuolella.\n\nPinnan piste on vaakasuunnassa etäisyydellä $x$ esineen kohdalta. Vedessä säteen ja normaalin välinen kulma on $\\alpha_1$, ja silmään tulevan säteen jatke, joka kulkee esineen näennäisen paikan kautta, muodostaa normaalin kanssa kulman $\\alpha_2$.\n\na) Piirrä tilanteesta kuva. Johda näistä tiedoista yhtälö, josta $\\alpha_1$ voidaan laskea, ja laske $\\alpha_1$ jokaiselle taulukon riville.\n\nb) Laske taitekerroin $n$ jokaiselle riville Snellin laista, kun ilman taitekerroin on $1{,}00$. Määritä veden taitekerroin näiden neljän arvon keskiarvona. Summa kannattaa laskea erikseen.\n\nc) Perustele, miksi näennäinen syvyys on todellista syvyyttä pienempi ja miksi se pienenee katselukulman kasvaessa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos eli veden taitekerroin.",
       "kind": [
         "data",
         "model",

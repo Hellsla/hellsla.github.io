@@ -31,7 +31,7 @@
 ## fy7-3-L1-04
 **Annettu:** johdin, virta $I = 2{,}5\,\text{A}$, etäisyys $r = 5{,}0\,\text{mm}$; toisen johtimen vaikutus jätetään huomiotta; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** magneettivuon tiheys $B$ millitesloina
-**Periaate:** Johto on paljon pidempi kuin etäisyys $5\,\text{mm}$, joten johdinta voi käsitellä pitkänä suorana johtimena. Tehtävässä lasketaan vain toisen johtimen kenttä.
+**Periaate:** Johto on paljon pidempi kuin etäisyys $5\,\text{mm}$, joten johdinta voi käsitellä pitkänä suorana johtimena. Tehtävässä lasketaan vain yhden johtimen kenttä.
 **Kaava:** $B = \dfrac{\mu_0 I}{2\pi r}$
 **Muunnokset:** $r = 5{,}0 \cdot 0{,}001\,\text{m} = 0{,}0050\,\text{m}$; lopuksi $1\,\text{mT} = 10^{-3}\,\text{T}$.
 **Sijoitus:** $B = \dfrac{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 2{,}5\,\text{A}}{2\pi \cdot 0{,}0050\,\text{m}} = 1{,}0 \cdot 10^{-4}\,\text{T} = 0{,}10\,\text{mT}$
@@ -51,7 +51,7 @@
 ## fy7-3-L1-06
 **Kysytty:** miten pystysuoran virtajohtimen kenttä kiertää ylhäältä katsottuna ja miten kierto muuttuu, kun virta käännetään.
 **Periaate:** Virtajohtimen kenttäviivat ovat johtimen ympärillä samankeskisiä ympyröitä, ja kentän suunta saadaan oikean käden säännöllä: kun peukalo osoittaa virran suuntaan, koukistetut sormet kiertävät kentän suuntaan. Virta ylöspäin tarkoittaa ylhäältä katsottuna virtaa katsojaa kohti, jolloin sormet kiertävät vastapäivään. Kenttä syntyy virrasta, joten virran suunnan kääntäminen kääntää myös kentän.
-**Mallivastaus:** Kenttäviivat ovat johtimen ympärillä ympyröitä, jotka kiertävät ylhäältä katsottuna vastapäivään. Kun virta käännetään, peukalo osoittaa alas ja kierto kääntyy myötäpäivään. Kierron suunta ei riipu johtimen aineesta vaan virran suunnasta. Sääntönä on oikean käden sääntö, ei vasemman käden sääntö. Kenttäviivat eivät ole suoria johtimesta poispäin osoittavia viivoja, koska ne kiertävät johdinta ympyröinä.
+**Mallivastaus:** Kenttäviivat ovat johtimen ympärillä ympyröitä, jotka kiertävät ylhäältä katsottuna vastapäivään. Kun virta käännetään, peukalo osoittaa alas ja kierto kääntyy myötäpäivään. Kierron suunta ei riipu johtimen aineesta vaan virran suunnasta. Suunta päätellään oikean käden säännöllä, ei vasemman käden säännöllä. Kenttäviivat eivät ole suoria johtimesta poispäin osoittavia viivoja, koska ne kiertävät johdinta ympyröinä.
 
 ## fy7-3-L1-07
 **Annettu:** alussa $N_1 = 400$, lopussa $N_2 = 1000$, pituus $l = 20\,\text{cm}$ ja virta $I = 0{,}75\,\text{A}$ pysyvät samoina; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -66,11 +66,11 @@
 ## fy7-3-L1-08
 **Annettu:** virta $I = 2{,}0\,\text{A}$ molemmissa; käämissä $N = 250$ ja $l = 10\,\text{cm}$; johtimen etäisyys $r = 2{,}0\,\text{cm}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** suhde $B_\text{käämi} : B_\text{johdin}$
-**Periaate:** Käämin keskikenttä lasketaan pitkän käämin kaavalla ja johtimen kenttä pitkän suoran johtimen kaavalla. Lopuksi lasketaan kenttien suhde.
+**Periaate:** Käämin keskikohdan kenttä lasketaan pitkän käämin kaavalla ja johtimen kenttä pitkän suoran johtimen kaavalla. Lopuksi lasketaan kenttien suhde.
 **Kaava:** $$\begin{aligned} B_\text{käämi} &= \mu_0 \dfrac{N I}{l} \\ B_\text{johdin} &= \dfrac{\mu_0 I}{2\pi r} \\ B_\text{käämi} : B_\text{johdin} &= \dfrac{B_\text{käämi}}{B_\text{johdin}} \end{aligned}$$
 **Muunnokset:** $l = 0{,}10\,\text{m}$ ja $r = 0{,}020\,\text{m}$.
 **Sijoitus:** $B_\text{käämi} = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{250 \cdot 2{,}0\,\text{A}}{0{,}10\,\text{m}} = 6{,}283 \cdot 10^{-3}\,\text{T}$ ja $B_\text{johdin} = \dfrac{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 2{,}0\,\text{A}}{2\pi \cdot 0{,}020\,\text{m}} = 2{,}0 \cdot 10^{-5}\,\text{T}$, joten $\dfrac{B_\text{käämi}}{B_\text{johdin}} = \dfrac{6{,}283 \cdot 10^{-3}\,\text{T}}{2{,}0 \cdot 10^{-5}\,\text{T}} = 314$
-**Vastaus:** noin $310$ kertaa, kaksi merkitsevää numeroa kuten virta $2{,}0\,\text{A}$ ja etäisyys $2{,}0\,\text{cm}$.
+**Vastaus:** noin $310$-kertainen, kaksi merkitsevää numeroa kuten virta $2{,}0\,\text{A}$ ja etäisyys $2{,}0\,\text{cm}$.
 **Järkevyys:** Käämin kenttä $6{,}3\,\text{mT}$ on noin $130$-kertainen Maan kenttään $50\,\mu\text{T}$ verrattuna, ja johtimen kenttä $20\,\mu\text{T}$ on noin $40\,\%$ Maan kentästä. Käämi keskittää virran moneen kierrokseen, joten sen kenttä on paljon voimakkaampi kuin yhden johtimen kenttä samalla virralla.
 
 ## fy7-3-L1-09
@@ -88,7 +88,7 @@
 
 **Vastaus:** $10^{-2}\,\text{T}$.
 
-**Järkevyys:** Jos kierrokset ovat $450\ldots550$ ja pituus $0{,}23\ldots0{,}28\,\text{m}$, tulos on $4{,}0\ldots6{,}0\,\text{mT}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin sata kertaa Maan magneettikenttä $50\,\mu\text{T}$, ja sellaisen kentän tekee pieni käämi, jossa kulkee muutaman ampeerin virta.
+**Järkevyys:** Jos kierroksia on $450\ldots550$ ja pituus $0{,}23\ldots0{,}28\,\text{m}$, tulos on $4{,}0\ldots6{,}0\,\text{mT}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin sata kertaa Maan magneettikenttä $50\,\mu\text{T}$, ja sellaisen kentän tekee pieni käämi, jossa kulkee muutaman ampeerin virta.
 
 ## fy7-3-L2-01
 **Annettu:** tavoitekenttä $B = 20\,\text{mT}$, kierroksia $N = 1200$, pituus $l = 0{,}30\,\text{m}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -139,12 +139,12 @@
 **Muunnokset:** $k = 2{,}51\,\tfrac{\text{mT}}{\text{A}} = 2{,}51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}}$; lopuksi $1\,\mu\text{Vs/(Am)} = 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$.
 **Sijoitus:** $\mu_0 = \dfrac{2{,}51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}} \cdot 0{,}300\,\text{m}}{600} = 1{,}26 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Vastaus:** $1{,}26\,\mu\text{Vs/(Am)}$, kolme merkitsevää numeroa kuten kulmakerroin ja pituus $0{,}300\,\text{m}$. Silmämääräinen sovitus vaihtelee, joten noin $1{,}21\text{–}1{,}31\,\mu\text{Vs/(Am)}$ ($\pm 4\,\%$) on hyvä vastaus.
-**Järkevyys:** Tulos on lähes sama kuin kirjallisuusarvo $4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} = 1{,}257 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$. Vakiotermi $0{,}06\,\text{mT}$ on samaa suuruusluokkaa kuin Maan kenttä $0{,}05\,\text{mT}$, joka on osa vakiotermiä; loput on anturin nollakohtaa. Suora antaa virralla $1{,}5\,\text{A}$ arvon $0{,}06\,\text{mT} + 2{,}51\,\tfrac{\text{mT}}{\text{A}} \cdot 1{,}5\,\text{A} = 3{,}83\,\text{mT}$, mikä vastaa taulukon $3{,}80\,\text{mT}$.
+**Järkevyys:** Tulos on lähes sama kuin kirjallisuusarvo $4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} = 1{,}257 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$. Vakiotermi $0{,}06\,\text{mT}$ on samaa suuruusluokkaa kuin Maan kenttä $0{,}05\,\text{mT}$, joka on osa vakiotermiä; loppuosa johtuu anturin nollakohdasta. Suora antaa virralla $1{,}5\,\text{A}$ arvon $0{,}06\,\text{mT} + 2{,}51\,\tfrac{\text{mT}}{\text{A}} \cdot 1{,}5\,\text{A} = 3{,}83\,\text{mT}$, mikä vastaa taulukon $3{,}80\,\text{mT}$.
 
 ## fy7-3-L2-06
 **Annettu:** taulukon mittauspisteet $(r;\ B)$: $(1{,}0\,\text{cm};\ 161\,\mu\text{T})$, $(2{,}0\,\text{cm};\ 79\,\mu\text{T})$ ja $(4{,}0\,\text{cm};\ 41\,\mu\text{T})$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** magneettivuon tiheys $B$ etäisyydellä $3{,}0\,\text{cm}$ mikrotesloina
-**Periaate:** Pitkän suoran johtimen kentälle $B = \tfrac{\mu_0 I}{2\pi r}$, joten $B \cdot r = \tfrac{\mu_0 I}{2\pi}$ on vakio, jos $B$ on kääntäen verrannollinen etäisyyteen. Vakiosta saadaan virta, ja virralla lasketaan kenttä uudessa kohdassa.
+**Periaate:** Pitkän suoran johtimen kentälle pätee $B = \tfrac{\mu_0 I}{2\pi r}$, joten $B \cdot r = \tfrac{\mu_0 I}{2\pi}$ on vakio, jos $B$ on kääntäen verrannollinen etäisyyteen. Vakiosta saadaan virta, ja virralla lasketaan kenttä uudessa kohdassa.
 **Kuvaajan lukeminen:** Tulot ovat $1{,}0\,\text{cm} \cdot 161\,\mu\text{T} = 161\,\mu\text{T}\,\text{cm}$, $2{,}0\,\text{cm} \cdot 79\,\mu\text{T} = 158\,\mu\text{T}\,\text{cm}$ ja $4{,}0\,\text{cm} \cdot 41\,\mu\text{T} = 164\,\mu\text{T}\,\text{cm}$. Ne poikkeavat keskiarvostaan $161\,\mu\text{T}\,\text{cm}$ alle $2\,\%$, joten tulo on käytännössä vakio ja $B$ on kääntäen verrannollinen etäisyyteen $r$.
 **Kaava:** $I = \dfrac{2\pi \cdot B r}{\mu_0}$ ja $B = \dfrac{\mu_0 I}{2\pi r}$
 **Muunnokset:** $B r = 161\,\mu\text{T}\,\text{cm} = 161 \cdot 10^{-6}\,\text{T} \cdot 0{,}01\,\text{m} = 1{,}61 \cdot 10^{-6}\,\text{T}\,\text{m}$ ja $r = 3{,}0\,\text{cm} = 0{,}030\,\text{m}$; lopuksi $1\,\mu\text{T} = 10^{-6}\,\text{T}$.
@@ -185,7 +185,7 @@ Arvio on karkea, koska todellinen käämi ei ole pitkä paksuuteensa verrattuna.
 ## fy7-3-L3-03
 **Annettu:** kaksi pitkää yhdensuuntaista johdinta, etäisyys $d = 10\,\text{cm}$, samansuuntaiset virrat $I_1 = 4{,}0\,\text{A}$ ja $I_2 = 6{,}0\,\text{A}$
 **Kysytty:** kentän nollakohdan etäisyys $x$ johtimesta, jossa kulkee virta $I_1$, senttimetreinä
-**Periaate:** Oikean käden säännön mukaan samansuuntaisten virtojen kentät osoittavat johtimien välissä vastakkaisiin suuntiin, joten jossakin välin kohdassa ne kumoavat toisensa. Siellä kenttien suuruudet ovat yhtä suuret. Heikomman virran johdinta on oltava lähempänä, jotta sen kenttä on yhtä vahva.
+**Periaate:** Oikean käden säännön mukaan samansuuntaisten virtojen kentät osoittavat johtimien välissä vastakkaisiin suuntiin, joten jossakin johtimien välisessä kohdassa ne kumoavat toisensa. Siellä kenttien suuruudet ovat yhtä suuret. Heikomman virran johdinta on oltava lähempänä, jotta sen kenttä on yhtä vahva.
 **Kaava:** $$\begin{aligned} B_1 &= B_2 \\ \dfrac{\mu_0 I_1}{2\pi x} &= \dfrac{\mu_0 I_2}{2\pi (d - x)} \\ I_1 (d - x) &= I_2 x \\ I_1 d &= (I_1 + I_2) x \\ x &= \dfrac{I_1 d}{I_1 + I_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\mu_0$ ja $2\pi$ supistuvat, ja kun $d$ sijoitetaan senttimetreinä, $x$ saadaan senttimetreinä.
 **Sijoitus:** $x = \dfrac{4{,}0\,\text{A} \cdot 10\,\text{cm}}{4{,}0\,\text{A} + 6{,}0\,\text{A}} = 4{,}0\,\text{cm}$
@@ -211,7 +211,7 @@ Kun virta on suuri, johtimen kenttä on paljon suurempi kuin $B_\text{h}$, ja ko
 ## fy7-3-L3-05
 **Annettu:** langan pituus $L = 30\,\text{m}$, metallin halkaisija $0{,}50\,\text{mm}$, eristeineen $d_\text{e} = 0{,}55\,\text{mm}$, $\rho = 1{,}7 \cdot 10^{-8}\,\Omega\,\text{m}$, putken halkaisija $d = 3{,}0\,\text{cm}$, jännite $U = 6{,}0\,\text{V}$; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** magneettivuon tiheys $B$ käämin keskellä millitesloina
-**Periaate:** Yhden kierroksen langan pituus on $\pi d$, ja tiiviissä kerroksessa jokainen kierros vie pituutta eristeellisen langan paksuuden $d_\text{e}$ verran. Virran rajoittaa langan resistanssi $R = \rho L : A$ ja $I = U : R$ (FY6). Käämi oletetaan pitkäksi, joten kenttä on $B = \mu_0 \tfrac{N I}{l}$.
+**Periaate:** Yhteen kierrokseen kuluu lankaa $\pi d$:n verran, ja tiiviissä kerroksessa jokainen kierros vie pituutta eristeellisen langan paksuuden $d_\text{e}$ verran. Virran rajoittaa langan resistanssi $R = \rho L : A$ ja $I = U : R$ (FY6). Käämi oletetaan pitkäksi, joten kenttä on $B = \mu_0 \tfrac{N I}{l}$.
 **Kaava:** $$\begin{aligned} N &= \dfrac{L}{\pi d} \\ l &= N d_\text{e} \\ A &= \pi \left(\dfrac{d_\text{m}}{2}\right)^2 \\ R &= \dfrac{\rho L}{A} \\ I &= \dfrac{U}{R} \\ B &= \mu_0 \dfrac{N I}{l} \end{aligned}$$
 **Muunnokset:** $d = 0{,}030\,\text{m}$, $d_\text{e} = 0{,}55 \cdot 10^{-3}\,\text{m}$ ja metallin halkaisija $d_\text{m} = 0{,}50 \cdot 10^{-3}\,\text{m}$; lopuksi $1\,\text{mT} = 10^{-3}\,\text{T}$.
 **Sijoitus:** a) $N = \dfrac{30\,\text{m}}{\pi \cdot 0{,}030\,\text{m}} = 318$ ja $l = 318{,}3 \cdot 0{,}55 \cdot 10^{-3}\,\text{m} = 0{,}175\,\text{m}$. Pituus on noin $5{,}8$-kertainen halkaisijaan nähden, joten käämi on riittävän pitkä.
@@ -219,7 +219,7 @@ Kun virta on suuri, johtimen kenttä on paljon suurempi kuin $B_\text{h}$, ja ko
 b) $A = \pi \cdot (0{,}25 \cdot 10^{-3}\,\text{m})^2 = 1{,}96 \cdot 10^{-7}\,\text{m}^2$, $R = \dfrac{1{,}7 \cdot 10^{-8}\,\Omega\,\text{m} \cdot 30\,\text{m}}{1{,}96 \cdot 10^{-7}\,\text{m}^2} = 2{,}60\,\Omega$ ja $I = \dfrac{6{,}0\,\text{V}}{2{,}60\,\Omega} = 2{,}31\,\text{A}$. c) $B = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot \dfrac{318{,}3 \cdot 2{,}31\,\text{A}}{0{,}175\,\text{m}} = 5{,}28 \cdot 10^{-3}\,\text{T} = 5{,}28\,\text{mT}$
 **Vastaus:** $5{,}3\,\text{mT}$, kaksi merkitsevää numeroa kuten jännite $6{,}0\,\text{V}$ ja halkaisija $3{,}0\,\text{cm}$.
 **Järkevyys:** Tiiviissä yhden kerroksen käämissä $N : l = 1 : d_\text{e}$, joten $$\begin{aligned} B &= \mu_0 I : d_\text{e} \\ &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 2{,}31\,\text{A} \\ &: 0{,}55 \cdot 10^{-3}\,\text{m} \\ &= 5{,}28\,\text{mT} \end{aligned}$$, sama tulos. Kenttä on noin $100$-kertainen Maan kenttään verrattuna. Teho on $U I = 6{,}0\,\text{V} \cdot 2{,}31\,\text{A} = 13{,}9\,\text{W}$, joten ohut lanka lämpenee ja sähkömagneettia voi käyttää vain lyhyitä aikoja.
-**Perustelu kohtaan d):** Kun lanka on kaksi kertaa pidempi, resistanssi $R = \rho L : A$ kaksinkertaistuu ja virta $I = U : R$ puolittuu arvoon $1{,}16\,\text{A}$. Kierroksia on kaksi kertaa enemmän, mutta ne ovat yhdessä kerroksessa, joten käämin pituus $l$ kaksinkertaistuu ja kierrostiheys $N : l$ pysyy samana.
+**Perustelu kohtaan d):** Kun lanka on kaksi kertaa niin pitkä, resistanssi $R = \rho L : A$ kaksinkertaistuu ja virta $I = U : R$ puolittuu arvoon $1{,}16\,\text{A}$. Kierroksia on kaksi kertaa niin paljon, mutta ne ovat yhdessä kerroksessa, joten käämin pituus $l$ kaksinkertaistuu ja kierrostiheys $N : l$ pysyy samana.
 
 Kenttä $B = \mu_0 \tfrac{N}{l} I$ puolittuu siis arvoon $2{,}6\,\text{mT}$. Jos kerroksia olisi kaksi, $l$ pysyisi samana ja kenttä pysyisi ennallaan, mutta tehtävässä käämi on yksikerroksinen.
 
@@ -265,7 +265,7 @@ Kenttä kasvaa siis noin $1{,}5\,\text{mT}$:sta noin $2{,}3\,\text{mT}$:iin. Pel
 **Annettu:** kuvaaja $B(r)$ pitkälle suoralle johtimelle; $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Kysytty:** johtimen virta $I$ ampeereina
 **Periaate:** Pitkän suoran johtimen kenttä on $B = \dfrac{\mu_0 I}{2\pi r}$. Kun yksi kuvaajan piste $(r, B)$ luetaan, kaavasta voi ratkaista virran.
-**Kuvaajan lukeminen:** Etäisyydellä $r = 2{,}0\,\text{cm}$ käyrä on kolmannella vaakaviivalla ruudukon välin ollessa $20\,\mu\text{T}$, joten $B = 3 \cdot 20\,\mu\text{T} = 60\,\mu\text{T}$. Tarkistus: etäisyydellä $1{,}0\,\text{cm}$ kenttä on $120\,\mu\text{T}$ ja etäisyydellä $4{,}0\,\text{cm}$ se on $30\,\mu\text{T}$, joten $B$ on kääntäen verrannollinen etäisyyteen.
+**Kuvaajan lukeminen:** Etäisyydellä $r = 2{,}0\,\text{cm}$ käyrä on kolmannella vaakaviivalla, kun ruudukon viivat ovat $20\,\mu\text{T}$:n välein, joten $B = 3 \cdot 20\,\mu\text{T} = 60\,\mu\text{T}$. Tarkistus: etäisyydellä $1{,}0\,\text{cm}$ kenttä on $120\,\mu\text{T}$ ja etäisyydellä $4{,}0\,\text{cm}$ se on $30\,\mu\text{T}$, joten $B$ on kääntäen verrannollinen etäisyyteen.
 **Kaava:** $$\begin{aligned} B &= \dfrac{\mu_0 I}{2\pi r} \\ I &= \dfrac{2\pi r B}{\mu_0} \end{aligned}$$
 **Muunnokset:** $r = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ ja $B = 60\,\mu\text{T} = 60 \cdot 10^{-6}\,\text{T}$
 **Sijoitus:** $I = \dfrac{2\pi \cdot 0{,}020\,\text{m} \cdot 60 \cdot 10^{-6}\,\text{T}}{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}} = 6{,}0\,\text{A}$

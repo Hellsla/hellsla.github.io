@@ -280,7 +280,7 @@ Vetyatomissa mitä enemmän solmuja, sitä suurempi energia. Kielellä mitä ene
 **Järkevyys:** Tilassa $m = 2$ aallonpituus $0{,}80\,\text{m}$ on yhtä suuri kuin kielen pituus. Sen taajuus $\dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ on lukujen $40\,\text{Hz}$ ja $120\,\text{Hz}$ välissä. Taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$ ovat peräkkäisiä perustaajuuden $40\,\text{Hz}$ monikertoja, kuten kupujen lukumäärän mukaan pitääkin.
 
 ## fy8-5-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä.
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä.
 **Periaate:** Orbitaalin raja on sovittu todennäköisyysraja eikä seinä. Rajan $90\,\%$ sisään osuu keskimäärin $90\,\%$ mittauksista. Ulkopuolelle osuu siis $1 - 0{,}90 = 0{,}10$ eli joka kymmenes mittaus. Monessa mittauksessa osuus on likimain tämä todennäköisyys, $P \approx \tfrac{k}{N}$.
 **Mallivastaus:** Raja on sovittu todennäköisyysraja. Sen sisään osuu noin yhdeksän kymmenesosaa mittauksista, ja loput osuvat ulkopuolelle. Ulkopuolelle odotetaan $0{,}10 \cdot 2000 = 200$ osumaa. Havaittu luku $205$ sopii tähän: $\tfrac{205}{2000} = 10{,}25\,\%$. Simulaatio toimii siis oikein. Osumat rajan ulkopuolella kuuluvat aaltomallin todennäköisyysjakaumaan. Ne eivät johdu elektronin nopeasta kiitämisestä eivätkä mittausvirheestä. Jokainen mittaus antaa yhden pisteen. Tarkempikin mittaus löytäisi elektronin joka kymmenennellä kerralla rajan ulkopuolelta.
 

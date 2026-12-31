@@ -93,7 +93,7 @@ $$
 **Muunnokset:** Grammoja ei tarvitse muuntaa kilogrammoiksi. Massa on sekä osoittajassa että nimittäjässä, joten yksikkö supistuu. Lämpötilat voi sijoittaa celsiusasteina. Tasapainoyhtälössä on vain lämpötilaeroja. Ratkaistussa kaavassa painojen summa on nimittäjässä. Siksi asteikon siirto siirtää myös tulosta saman verran.
 **Sijoitus:** $T = \dfrac{160\,\text{g} \cdot 95\,{}^\circ\text{C} + 40\,\text{g} \cdot 8{,}0\,{}^\circ\text{C}}{160\,\text{g} + 40\,\text{g}} = \dfrac{15\,200 + 320}{200}\,{}^\circ\text{C} = 77{,}6\,{}^\circ\text{C}$
 **Vastaus:** $78\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten lämpötilassa $95\,{}^\circ\text{C}$ ja massassa $40\,\text{g}$.
-**Järkevyys:** Tulos on alkulämpötilojen välissä ja lähellä $95\,{}^\circ\text{C}$:ta. Kuumaa vettä on nimittäin neljä kertaa enemmän. Energiatase toteutuu: $$\begin{aligned} &160\,\text{g} \cdot 17{,}4\,\text{K} \\ &= 40\,\text{g} \cdot 69{,}6\,\text{K} \end{aligned}$$.
+**Järkevyys:** Tulos on alkulämpötilojen välissä ja lähellä $95\,{}^\circ\text{C}$:ta. Kuumaa vettä on nimittäin nelinkertainen määrä kylmään verrattuna. Energiatase toteutuu: $$\begin{aligned} &160\,\text{g} \cdot 17{,}4\,\text{K} \\ &= 40\,\text{g} \cdot 69{,}6\,\text{K} \end{aligned}$$.
 
 ## fy3-6-L2-02
 **Annettu:** teho $P = 100\,\text{W}$, kappaleen massa $m = 0{,}50\,\text{kg}$, lämpötila ajan funktiona kuvaajassa; kaikki lämmittimen energia siirtyy kappaleeseen
@@ -185,8 +185,8 @@ $$
 
 ## fy3-6-L2-07
 **Annettu:** vesi $m_\text{v} = 0{,}50\,\text{kg}$, $T_\text{v} = 20\,{}^\circ\text{C}$; kupari $m_\text{k} = 0{,}20\,\text{kg}$, $T_\text{k} = 100\,{}^\circ\text{C}$; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $c_\text{k} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; ei lämpöhäviöitä
-**Kysytty:** a) oppilaan virhe; b) tasapainolämpötila $T$
-**Periaate:** Eristetyssä astiassa kuparin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Oppilaan keskiarvo olisi oikein vain, jos kappaleiden lämpökapasiteetit $c m$ olisivat yhtä suuret. Nyt veden lämpökapasiteetti on moninkertainen kuparin kapasiteettiin verrattuna. Siksi tasapainolämpötila on lähellä veden alkulämpötilaa, ei puolivälissä.
+**Kysytty:** a) opiskelijan virhe; b) tasapainolämpötila $T$
+**Periaate:** Eristetyssä astiassa kuparin luovuttama lämpömäärä on yhtä suuri kuin veden vastaanottama. Opiskelijan keskiarvo olisi oikein vain, jos kappaleiden lämpökapasiteetit $c m$ olisivat yhtä suuret. Nyt veden lämpökapasiteetti on moninkertainen kuparin kapasiteettiin verrattuna. Siksi tasapainolämpötila on lähellä veden alkulämpötilaa, ei puolivälissä.
 **Kaava:** $$\begin{aligned} Q_\text{luov} &= Q_\text{vast} \\
 Q &= c m \Delta T \\
 c_\text{k} m_\text{k} (T_\text{k} - T) &= c_\text{v} m_\text{v} (T - T_\text{v}) \\
@@ -199,10 +199,10 @@ $$
 **Muunnokset:** Lämpökapasiteetit ovat $c_\text{k} m_\text{k} = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}20\,\text{kg} = 77\,\tfrac{\text{J}}{\text{K}}$ ja $c_\text{v} m_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}50\,\text{kg} = 2095\,\tfrac{\text{J}}{\text{K}}$. Lämpötilat voi sijoittaa celsiusasteina, koska tulos on keskiarvo, jossa suuremman lämpökapasiteetin kappaleen lämpötila painaa enemmän.
 **Sijoitus:** Osoittaja on $77\,\tfrac{\text{J}}{\text{K}} \cdot 100\,{}^\circ\text{C} + 2095\,\tfrac{\text{J}}{\text{K}} \cdot 20\,{}^\circ\text{C} = 49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}$ ja nimittäjä $77\,\tfrac{\text{J}}{\text{K}} + 2095\,\tfrac{\text{J}}{\text{K}} = 2172\,\tfrac{\text{J}}{\text{K}}$, joten $T = \dfrac{49\,600\,\tfrac{\text{J}}{\text{K}} \cdot {}^\circ\text{C}}{2172\,\tfrac{\text{J}}{\text{K}}} = 22{,}84\,{}^\circ\text{C}$
 **Vastaus:** $23\,{}^\circ\text{C}$, kaksi merkitsevää numeroa kuten massassa $0{,}20\,\text{kg}$ ja lämpötilassa $20\,{}^\circ\text{C}$.
-**Järkevyys:** Tulos on alkulämpötilojen välissä ja vain noin $2{,}8\,\text{K}$ veden alkulämpötilan yläpuolella. Energiatase: kupari luovuttaa $77\,\tfrac{\text{J}}{\text{K}} \cdot 77{,}2\,\text{K} \approx 5{,}9\,\text{kJ}$ ja vesi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2{,}84\,\text{K} \approx 5{,}9\,\text{kJ}$. Oppilaan $60\,{}^\circ\text{C}$ vaatisi veden vastaanottavan $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$. Kupari voi kuitenkin luovuttaa enintään $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
+**Järkevyys:** Tulos on alkulämpötilojen välissä ja vain noin $2{,}8\,\text{K}$ veden alkulämpötilan yläpuolella. Energiatase: kupari luovuttaa $77\,\tfrac{\text{J}}{\text{K}} \cdot 77{,}2\,\text{K} \approx 5{,}9\,\text{kJ}$ ja vesi vastaanottaa $2095\,\tfrac{\text{J}}{\text{K}} \cdot 2{,}84\,\text{K} \approx 5{,}9\,\text{kJ}$. Opiskelijan $60\,{}^\circ\text{C}$ vaatisi veden vastaanottavan $2095\,\tfrac{\text{J}}{\text{K}} \cdot 40\,\text{K} = 84\,\text{kJ}$. Kupari voi kuitenkin luovuttaa enintään $77\,\tfrac{\text{J}}{\text{K}} \cdot 80\,\text{K} \approx 6\,\text{kJ}$.
 
 ## fy3-6-L2-08
-**Kysytty:** mikä oppilaan laskun riveistä on väärin.
+**Kysytty:** mikä opiskelijan laskun riveistä on väärin.
 **Periaate:** Lämpömäärä on $Q = c m \Delta T$, missä $\Delta T$ on loppulämpötila miinus alkulämpötila. Jäähtyessä $\Delta T$ ja $Q$ ovat negatiivisia. Miinusmerkki kertoo, että kappale luovuttaa eli antaa energiaa ympäristöön. Laskun voi tarkistaa rivi riviltä: lämpötilan muutos, kaava, sijoitus ja tuloksen tulkinta.
 **Mallivastaus:** Rivi 1: $$\begin{aligned} \Delta T &= 40\,{}^\circ\text{C} - 220\,{}^\circ\text{C} \\ &= -180\,\text{K} \end{aligned}$$ on oikein, koska lämpötilan muutos on sama kelvineinä ja celsiusasteina.
 
@@ -227,7 +227,7 @@ $$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: $T - T_\text{v} = 30\,\text{K}$ ja $T_\text{k} - T = 260\,\text{K}$. Muut suureet ovat SI-yksiköissä.
 **Sijoitus:** $m_\text{k} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 20\,\text{kg} \cdot 30\,\text{K}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 260\,\text{K}} = \dfrac{2\,514\,000\,\text{J}}{208\,000\,\tfrac{\text{J}}{\text{kg}}} = 12{,}09\,\text{kg}$
 **Vastaus:** $12\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $20\,\text{kg}$.
-**Järkevyys:** Kivien lämpötila muuttuu 8,7 kertaa enemmän kuin veden. Se pienentää tarvittavaa massaa. Kivien 5,2 kertaa pienempi $c$ suurentaa sitä. Yhdessä nämä antavat $\dfrac{m_\text{k}}{m_\text{v}} = \dfrac{5{,}2}{8{,}7} \approx 0{,}60$, ja $0{,}60 \cdot 20\,\text{kg} = 12\,\text{kg}$.
+**Järkevyys:** Kivien lämpötilan muutos on 8,7-kertainen veden lämpötilan muutokseen verrattuna. Se pienentää tarvittavaa massaa. Veden $c$ on 5,2-kertainen kivien arvoon verrattuna, ja se suurentaa tarvittavaa massaa. Yhdessä nämä antavat $\dfrac{m_\text{k}}{m_\text{v}} = \dfrac{5{,}2}{8{,}7} \approx 0{,}60$, ja $0{,}60 \cdot 20\,\text{kg} = 12\,\text{kg}$.
 
 ## fy3-6-L3-02
 **Annettu:** $A = 2000\,\text{m}^2$, $h = 1{,}2\,\text{m}$, energia $18\,\text{MJ}$ jokaista neliömetriä kohti, $1000\,\text{kg}$ vettä kuutiometrissä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
@@ -259,7 +259,7 @@ $$
 **Muunnokset:** Hiekan tiheys on $\rho_\text{h} = 1600\,\tfrac{\text{kg}}{\text{m}^3}$. Lämpötila-alue $\Delta T = 50\,\text{K}$ supistuu pois, joten sitä ei tarvita.
 **Sijoitus:** $m_\text{h} = \dfrac{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 1000\,\text{kg}}{800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}} = 5237{,}5\,\text{kg}$, joten $V_\text{h} = \dfrac{5237{,}5\,\text{kg}}{1600\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}27\,\text{m}^3$
 **Vastaus:** $3{,}3\,\text{m}^3$, kaksi merkitsevää numeroa kuten tilavuudessa $1{,}0\,\text{m}^3$.
-**Järkevyys:** Kilogrammaa kohti vesi varastoi noin 5,2 kertaa enemmän kuin hiekka. Hiekka on kuitenkin tiheämpää, joten kuutiometriin mahtuu 1,6 kertaa enemmän massaa. Siksi tilavuuksien suhde on $\dfrac{5{,}2}{1{,}6} \approx 3{,}3$ eikä 5,2.
+**Järkevyys:** Kilogrammaa kohti veteen varastoituu noin 5,2-kertainen energia hiekkaan verrattuna. Hiekka on kuitenkin tiheämpää, joten hiekkakuutiometrin massa on 1,6-kertainen vesikuutiometrin massaan verrattuna. Siksi tilavuuksien suhde on $\dfrac{5{,}2}{1{,}6} \approx 3{,}3$ eikä 5,2.
 
 ## fy3-6-L3-04
 **Annettu:** vesi $m = 0{,}50\,\text{kg}$, $P = 200\,\text{W}$; taulukosta lämpötilat $20{,}0\,{}^\circ\text{C}$ ($0\,\text{s}$), $25{,}6\,{}^\circ\text{C}$ ($60\,\text{s}$), $56{,}8\,{}^\circ\text{C}$ ($480\,\text{s}$) ja $63{,}6\,{}^\circ\text{C}$ ($600\,\text{s}$); taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$

@@ -675,7 +675,7 @@ $$ ja $$
 \end{aligned}
 $$
 **Vastaus:** Aikavälillä $0$–$0{,}40\,\text{s}$ jännite on $2{,}4\,\text{V}$ ja aikavälillä $0{,}60$–$0{,}80\,\text{s}$ $1{,}8\,\text{V}$. Tuloksissa on kaksi merkitsevää numeroa, kuten kuvaajalta luetuissa vuon arvoissa.
-**Järkevyys:** Ensimmäisellä aikavälillä vuo muuttuu enemmän ($8{,}0\,\text{mWb}$ ja $3{,}0\,\text{mWb}$), mutta aikaa on myös kaksi kertaa enemmän. Kuvaajan suora on ensimmäisellä aikavälillä jyrkempi ($20\,\text{mWb/s}$ ja $15\,\text{mWb/s}$). Siksi jännitteen on oltava suurempi: $2{,}4\,\text{V} > 1{,}8\,\text{V}$.
+**Järkevyys:** Ensimmäisellä aikavälillä vuo muuttuu enemmän ($8{,}0\,\text{mWb}$ ja $3{,}0\,\text{mWb}$), mutta aikaväli on myös kaksi kertaa niin pitkä. Kuvaajan suora on ensimmäisellä aikavälillä jyrkempi ($20\,\text{mWb/s}$ ja $15\,\text{mWb/s}$). Siksi jännitteen on oltava suurempi: $2{,}4\,\text{V} > 1{,}8\,\text{V}$.
 
 ### b)
 **Annettu:** a-kohdan jännitteet $2{,}4\,\text{V}$ ja $1{,}8\,\text{V}$, piirin resistanssi $R = 8{,}0\,\Omega$, aikavälit $0{,}40\,\text{s}$ ja $0{,}20\,\text{s}$ sekä aikaväli $0{,}40$–$0{,}60\,\text{s}$, jolla vuo on vakio
@@ -778,7 +778,7 @@ $$
 **Periaate:** Lenzin laki: induktiovirran oma magneettikenttä vastustaa vuon muutosta (luku *Lenzin laki ja pyörrevirrat*). Virran suunta saadaan oikean käden säännöllä.
 **Mallivastaus:** Kun tanko liikkuu pois vastuksesta, tangon, kiskojen ja vastuksen rajaama pinta-ala kasvaa. Silloin ylöspäin osoittava vuo kasvaa.
 
-Lenzin lain mukaan induktiovirran oma kenttä vastustaa kasvua. Siksi sen on osoitettava piirin sisällä alaspäin. Oikean käden säännön mukaan virta kiertää tällaisen kentän ympäri ylhäältä katsottuna myötäpäivään.
+Lenzin lain mukaan induktiovirran oma kenttä vastustaa kasvua. Siksi sen on osoitettava piirin sisällä alaspäin. Oikean käden säännön mukaan tällaisen kentän synnyttää virta, joka kiertää ylhäältä katsottuna myötäpäivään.
 
 Tangossa kulkeva virta on magneettikentässä, ja siihen kohdistuu magneettinen voima. Sen täytyy vastustaa liikettä. Jos voima työntäisi tankoa liikkeen suuntaan, tanko kiihtyisi. Silloin vuo muuttuisi yhä nopeammin ja virta kasvaisi. Energiaa syntyisi tyhjästä. Koska voima vastustaa liikettä, tankoa vetävän henkilön työ on se energia, joka muuttuu vastuksessa sisäenergiaksi (c-kohta).
 
@@ -909,7 +909,7 @@ $$
 
 ### a)
 **Annettu:** levyjen jännite $U = 900\,\text{V}$, väli $d = 2{,}0\,\text{cm}$, magneettivuon tiheys $B_1 = 0{,}30\,\text{T}$
-**Kysytty:** sähkökentän voimakkuus $E$ ja valitsimen läpäisevä nopeus $v$
+**Kysytty:** sähkökentän voimakkuus $E$ ja nopeus $v$, jolla ioni pääsee valitsimen läpi
 **Periaate:** Levyjen välinen kenttä on tasainen, joten $E = U/d$ (luku *Homogeeninen sähkökenttä*). Ioniin vaikuttavat sähköinen voima $qE$ ja magneettinen voima $qvB_1$. Ne osoittavat vastakkaisiin suuntiin (luku *Varatun hiukkasen liike sähkö- ja magneettikentässä*). Ioni kulkee suoraan, kun voimat ovat yhtä suuret.
 **Kaava:** $E = \dfrac{U}{d}$ ja $q E = q v B_1$, josta $v = \dfrac{E}{B_1}$
 **Muunnokset:** $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$.
@@ -1120,7 +1120,7 @@ P_\text{max} &= \dfrac{(17{,}0\,\text{V})^2}{12\,\Omega} \\
 \end{aligned}
 $$
 **Vastaus:** Keskiteho on $12\,\text{W}$ ja suurin hetkellinen teho on $24\,\text{W}$. Tuloksissa on kaksi merkitsevää numeroa, kuten resistanssissa.
-**Järkevyys:** Suurin teho on kaksinkertainen keskitehoon verrattuna: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. Teho on jännitteen neliö. Funktio $\sin^2$ vaihtelee nollan ja yhden välillä, joten sen keskiarvo on $\tfrac12$.
+**Järkevyys:** Suurin teho on kaksinkertainen keskitehoon verrattuna: $P_\text{max} = \dfrac{(\sqrt{2}\,U)^2}{R} = 2P$. Teho on verrannollinen jännitteen neliöön. Funktio $\sin^2$ vaihtelee nollan ja yhden välillä, joten sen keskiarvo on $\tfrac12$.
 
 ### c)
 **Kysytty:** miksi tehollista arvoa ei lasketa keskiarvona, ja mitä se tarkoittaa
@@ -1134,7 +1134,7 @@ Tehollinen arvo on sen tasajännitteen suuruus, joka antaisi samalle vastukselle
 ### d)
 **Annettu:** tehollinen jännite $U = 230\,\text{V}$, taajuus $f = 50\,\text{Hz}$, aika $t = 2{,}0\,\text{ms}$ nollakohdasta (jännite nousussa)
 **Kysytty:** huippuarvo $u_0$ ja hetkellinen jännite $u$ hetkellä $t$
-**Periaate:** Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Jännite on nousussa nollan kohdalla ajanhetkellä $t = 0$. Silloin hetkellinen arvo on $u = u_0 \sin(2\pi f t)$ (luku *Generaattori ja vaihtovirta*).
+**Periaate:** Sinimuotoisen jännitteen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Jännite on nousussa nollan kohdalla ajanhetkellä $t = 0$. Silloin hetkellinen arvo on $u = u_0 \sin(2\pi f t)$ (luku *Generaattori ja vaihtovirta*).
 **Kaava:** $u_0 = \sqrt{2}\,U$ ja $u = u_0 \sin(2\pi f t)$
 **Muunnokset:** $t = 2{,}0\,\text{ms} = 2{,}0 \cdot 10^{-3}\,\text{s}$. Kulma on $2\pi f t = 2\pi \cdot 50\,\text{Hz} \cdot 2{,}0 \cdot 10^{-3}\,\text{s} = 0{,}63\,\text{rad}$ eli $36^\circ$. Laskin asetetaan radiaaneille tai kulma muunnetaan asteiksi.
 **Sijoitus:** $$
@@ -1186,7 +1186,7 @@ N_2 &= 4600 \cdot \dfrac{5{,}0\,\text{V}}{230\,\text{V}} \\
 \end{aligned}
 $$
 **Vastaus:** Toisiokäämissä on noin $100$ kierrosta. Kierrosluku on kokonaisluku. Tulos on laskettu jännitteestä, jossa on kaksi merkitsevää numeroa.
-**Järkevyys:** Jännite pienenee $46$-kertaiseksi ($230/5{,}0 = 46$), joten kierroksia on $46$ kertaa vähemmän: $4600/46 = 100$.
+**Järkevyys:** Ensiöjännite on $46$ kertaa niin suuri kuin toisiojännite ($230/5{,}0 = 46$), joten ensiökäämissä on $46$ kertaa niin paljon kierroksia kuin toisiokäämissä: $4600/46 = 100$.
 
 ### b)
 **Annettu:** $U_2 = 5{,}0\,\text{V}$, $I_2 = 2{,}0\,\text{A}$, $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$; jännite ja virta ovat samassa vaiheessa
@@ -1225,7 +1225,7 @@ Ydin tehdään ohuista, toisistaan eristetyistä rautalevyistä. Silloin ytimeen
 ### d)
 **Annettu:** $U_1 = 230\,\text{V}$, $I_1 = 0{,}052\,\text{A}$ (tehollisia arvoja), jännite ja virta samassa vaiheessa
 **Kysytty:** huippuarvot $u_0$ ja $i_0$; keskitehon tarkistus
-**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen tehollisen arvon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Funktion $\sin^2$ keskiarvo on $\tfrac12$, joten keskiteho on $\tfrac12 u_0 i_0$.
+**Periaate:** Sinimuotoisen suureen huippuarvo on $\sqrt{2}$-kertainen teholliseen arvoon verrattuna. Samassa vaiheessa hetkellinen teho on $p = u_0 i_0 \sin^2(\omega t)$. Funktion $\sin^2$ keskiarvo on $\tfrac12$, joten keskiteho on $\tfrac12 u_0 i_0$.
 **Kaava:** $u_0 = \sqrt{2}\,U_1$, $i_0 = \sqrt{2}\,I_1$ ja $P = \tfrac12 u_0 i_0$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $$
@@ -1303,11 +1303,11 @@ $$
 
 Lenzin lain mukaan pyörrevirtojen oma magneettikenttä vastustaa vuon muutosta. Magneetin alapuolella kenttä työntää magneettia ylöspäin, ja yläpuolella se vetää magneettia ylöspäin. Voima vastustaa putoamista ja hidastaa magneettia. Mitä nopeammin magneetti liikkuu, sitä nopeammin vuo muuttuu. Silloin virta on suurempi ja vastusvoima on suurempi. Siksi magneetti saavuttaa vakionopeuden, jolla vastusvoima on yhtä suuri kuin paino.
 
-Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, ja sähköenergia muuttuu sisäenergiaksi. Kupariputki lämpenee, ja sisäenergia siirtyy lämpönä ympäristöön.
+Potentiaalienergia ei katoa. Kuparilla on resistanssia, joten pyörrevirtojen sähköenergia muuttuu sisäenergiaksi. Kupariputki lämpenee, ja sisäenergia siirtyy lämpönä ympäristöön.
 
 ### d)
 **Kysytty:** putoamisaika rakoputkessa ja magneetin kääntämisen vaikutus
-**Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin laki vastustaa vuon muutosta riippumatta kentän suunnasta.
+**Periaate:** Pyörrevirta tarvitsee suljetun reitin (luku *Lenzin laki ja pyörrevirrat*). Lenzin lain mukaan induktiovirta vastustaa vuon muutosta riippumatta kentän suunnasta.
 **Mallivastaus:** Pitkittäinen rako estää virtaa kiertämästä koko putken ympäri. Pyörrevirrat eivät silti häviä. Magneetin yläpuolella virta kiertää yhteen suuntaan ja alapuolella toiseen suuntaan. Siksi virta pääsee sulkeutumaan raon reunoja pitkin. Vastusvoima pienenee vähän. Magneetti putoaa nopeammin kuin ehjässä putkessa, mutta selvästi hitaammin kuin vapaassa pudotuksessa.
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella. Vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu. Lenzin lain mukaan virran kenttä vastustaa silti vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.

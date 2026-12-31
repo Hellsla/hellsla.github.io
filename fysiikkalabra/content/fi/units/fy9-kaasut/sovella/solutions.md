@@ -63,7 +63,7 @@ Lava pysähtyy siihen, kunnes kompressori käynnistyy. Malli olettaa lämpötila
 **Järkevyys:** Yksi nosto vie säiliön paineesta $250\,\text{kPa}$, eli neljänneksen, koska sylinteriin siirtyvän ilman $pV$ on $663 \cdot 37{,}7 \approx 25\,000\,\text{kPa}\cdot\textsf{l}$ ja säiliön alkuperäinen $pV$ on noin $100\,000\,\text{kPa}\cdot\textsf{l}$.
 
 ### Yleisiä virheitä
-- a-kohdassa pinta-ala lasketaan halkaisijasta säteen sijasta, jolloin ylipaine tulee neljäsosaan.
+- a-kohdassa pinta-ala lasketaan halkaisijasta säteen sijasta, jolloin ylipaineeksi saadaan vain neljäsosa oikeasta arvosta.
 - a-kohdan ylipaine sijoitetaan c-kohdan Boylen lakiin kokonaispaineen sijasta, tai säiliön mittarin lukema $900\,\text{kPa}$ käytetään ilman ilmanpainetta.
 - b-kohdassa ilman työ $p\,\Delta V$ lasketaan kokonaispaineella ja sitä pidetään auton saamana energiana.
 - c-kohdassa unohdetaan, että ilma ei virtaa säiliöstä sylinteriin, kun säiliön paine on pienempi kuin sylinterin.
@@ -317,7 +317,7 @@ $$. Ero johtuu siitä, että kulmakertoimen kautta laskettu tulos ei käytä ole
 **Periaate:** Letkun ilma pysyy huoneenlämmössä ja samassa paineessa, joten sen tilavuus ei muutu hauteen lämmetessä. Ryhmän kirjaama tilavuus on hauteessa olevan ilman tilavuus ja letkun vakiotilavuus yhteensä, koska he lisäsivät letkun $1{,}5\,\text{ml}$ jokaiseen lukemaan.
 
 Vain hauteessa oleva ilma noudattaa lakia $V \propto T$. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan, eikä sitä voi poistaa toistamalla (luku *Absoluuttisen nollapisteen määrittäminen*).
-**Mallivastaus:** Jokaiseen kirjattuun tilavuuteen tulee sama lisä $1{,}5\,\text{ml}$, joten suora siirtyy ylöspäin mutta sen kulmakerroin ei muutu: kulmakertoimen määrää vain hauteessa oleva ilma. Nollakohta on silloin $\theta_0 = -\dfrac{V_0 + 1{,}5\,\text{ml}}{k}$, eli arvio siirtyy kylmemmäksi noin $\dfrac{1{,}5\,\text{ml}}{0{,}135\,\text{ml}/{}^\circ\text{C}} \approx 11\,\text{K}$: tämän ryhmän tulos olisi noin $-290\,{}^\circ\text{C}$.
+**Mallivastaus:** Jokaiseen kirjattuun tilavuuteen tulee sama lisä $1{,}5\,\text{ml}$, joten suora siirtyy ylöspäin mutta sen kulmakerroin ei muutu: kulmakertoimen määrää vain hauteessa oleva ilma. Nollakohta on silloin $\theta_0 = -\dfrac{V_0 + 1{,}5\,\text{ml}}{k}$, eli arvio siirtyy alemmaksi noin $\dfrac{1{,}5\,\text{ml}}{0{,}135\,\text{ml}/{}^\circ\text{C}} \approx 11\,\text{K}$: tämän ryhmän tulos olisi noin $-290\,{}^\circ\text{C}$.
 
 Virhe on systemaattinen, joten useammat toistot tai useampi mittauspiste eivät poista sitä. Koko ilmamäärä on pidettävä hauteessa, tai letkun vakiotilavuus jätetään pois kokonaistilavuudesta: ruiskun ilman ainemäärä pysyy silloinkin vakiona, joten pelkät asteikon lukemat noudattavat lakia $V \propto T$ ja antavat oikean nollakohdan.
 
@@ -358,7 +358,7 @@ $$. Kone ei riko lakeja: se luovuttaa lähes kaiken lämmön kylmempään, ja hy
 **Periaate:** Lämpöpumppu toimii päinvastoin kuin lämpövoimakone: se käyttää sähköenergiaa ja siirtää sen avulla lämpöä kylmästä lämpimään. Sisälle luovutettu lämpö on ulkoa otetun lämmön ja sähköenergian summa (luku *Kaasun tekemä työ ja lämpövoimakone*).
 **Mallivastaus:** Lämpöpumppu ei muuta lämpöä työksi. Se siirtää lämpöä kylmästä $3\,{}^\circ\text{C}$:n merivedestä lämpimiin hytteihin, ja siihen tarvitaan työtä, tässä sähkötehoa $10\,\text{kW}$. Energia säilyy: hytteihin tulee merivedestä otettu $35\,\text{kW} - 10\,\text{kW} = 25\,\text{kW}$ ja sähkön $10\,\text{kW}$, yhteensä $35\,\text{kW}$.
 
-Suhde $35 : 10 = 3{,}5$ on lämpökerroin eikä hyötysuhde: se voi olla yli $1$, koska suurin osa lämmöstä siirretään merestä eikä tehdä sähköstä. Mitään ei synny tyhjästä. Ero esitteen moottoriin on suunnassa ja hinnassa: lämpöpumppu tarvitsee ulkopuolista työtä siirtääkseen lämpöä kylmästä lämpimään, kun taas esitteen moottori lupaa työtä merestä ilman kylmempää ympäristöä.
+Suhde $35 : 10 = 3{,}5$ on lämpökerroin eikä hyötysuhde: se voi olla yli $1$, koska suurin osa lämmöstä siirretään merestä eikä tehdä sähköstä. Mitään ei synny tyhjästä. Ero esitteen moottoriin on siinä, mihin suuntaan lämpö siirtyy ja tarvitaanko siihen työtä: lämpöpumppu tarvitsee ulkopuolista työtä siirtääkseen lämpöä kylmästä lämpimään, kun taas esitteen moottori lupaa työtä merestä ilman kylmempää ympäristöä.
 
 ### Yleisiä virheitä
 - a-kohdassa todetaan vain, että ”energiaa ei synny tyhjästä”, vaikka esite ei väitäkään niin: virhe on toisessa rajassa, kylmemmän ympäristön puuttumisessa.
@@ -446,7 +446,7 @@ $$, joten kiihtyvyys lisää tarvetta noin $12\,\%$, kuten suhde $1{,}2 : 9{,}81
 **Kysytty:** pystysuoran levyn voimakuvio ja pienin alipaine $\Delta p$
 **Periaate:** Paine-eron voima on kohtisuorassa lasin pintaa vastaan, ja nyt pinta on pystysuora, joten voima $F_\text{p} = \Delta p\,A$ on vaakasuora ja painaa levyä laikkaa vasten. Laikan reuna työntää levyä takaisin tukivoimalla $N$.
 
-Vaakasuunnassa levy ei kiihdy, joten $N = F_\text{p}$. Painoa ja kiihdyttävää voimaa vastaan levyä kannattaa vain laikan reunan lepokitka, joka on enintään $\mu_0 N$ (luku *Paino, kitka ja kalteva taso*). Pienimmällä alipaineella lepokitka on suurimmillaan.
+Vaakasuunnassa levy ei kiihdy, joten $N = F_\text{p}$. Pystysuunnassa levyä kannattaa ja kiihdyttää ylöspäin vain laikan reunan lepokitka, joka on enintään $\mu_0 N$ (luku *Paino, kitka ja kalteva taso*). Pienimmällä alipaineella lepokitka on suurimmillaan.
 
 <svg data-fig="fy9-kaasut-s6-pysty" viewBox="0 0 420 400" role="img" aria-label="Voimakuvio: pystyasentoon käännetty lasilevy kapeana pystysuorana suorakulmiona, laikka levyn vasemmalla pinnalla, harmaana. Paino G keskipisteestä suoraan alas. Paine-eron voima F p työntää levyä oikealta vaakasuoraan vasemmalle kohti laikkaa. Laikan reunan tukivoima N työntää levyä vasemmalta vaakasuoraan oikealle; se on yhtä suuri kuin F p. Lepokitka F μ0 lähtee levyn vasemmasta yläkulmasta ylös, ja se on painoa pidempi, koska levy kiihtyy ylöspäin. N on noin 1,7 kertaa kitkan pituinen, koska kitka on pienimmillä alipaineella 0,60 kertaa tukivoima. Erillään oranssi kiihtyvyysnuoli a ylöspäin." style="max-width:100%;font-size:24px">
   <image href="pics/fy9/fy9-kaasut-sovella-fy9-kaasut-s6-pysty.webp" x="0.9" y="0.9" width="417.9" height="399.6" preserveAspectRatio="none"/>
@@ -468,7 +468,7 @@ $$. Pystyasento vaatii enemmän, koska kitka on pienempi kuin sen aiheuttava tuk
 
 ### c)
 **Annettu:** a-kohdan $m = 72{,}0\,\text{kg}$ ja $A = 0{,}070\,69\,\text{m}^2$, kiihtyvyys $a = 1{,}2\,\text{m/s}^2$ ylös, märän lasin lepokitkakerroin $\mu_\text{m} = 0{,}30$, nostimen alipaine $\Delta p_\text{n} = 60\,\text{kPa}$, vaadittu varmuuskerroin $s \ge 2$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** täyttääkö pystynosto märällä lasilla valmistajan ohjeen eli saako nostimen alipaineen ja tarvittavan alipaineen suhteeksi $s = \Delta p_\text{n} / \Delta p_\text{m}$ vähintään $2$
+**Kysytty:** täyttääkö pystynosto märällä lasilla valmistajan ohjeen eli onko nostimen alipaineen ja tarvittavan alipaineen suhde $s = \Delta p_\text{n} / \Delta p_\text{m}$ vähintään $2$
 **Periaate:** Pystyasennossa levyn painon kantaa laikan reunan lepokitka, joka on enintään $\mu N$, ja tukivoima on $N = \Delta p\,A$ kuten b-kohdassa (luku *Paino, kitka ja kalteva taso*). Märällä lasilla kitkakerroin on $\mu_\text{m}$, joten b-kohdan lauseke pätee, kun $\mu_0$ korvataan luvulla $\mu_\text{m}$. Varmuuskerroin on nostimen alipaineen ja noston vaatiman alipaineen suhde.
 **Kaava:** $\Delta p_\text{m} = \dfrac{m(g + a)}{\mu_\text{m} A}$ ja $s = \dfrac{\Delta p_\text{n}}{\Delta p_\text{m}} = \dfrac{\mu_\text{m} A\,\Delta p_\text{n}}{m(g + a)}$
 **Muunnokset:** $\Delta p_\text{n} = 60 \cdot 1000\,\text{Pa} = 60\,000\,\text{Pa}$.
@@ -480,7 +480,7 @@ m(g + a) &= 72{,}0\,\text{kg} \\
 \end{aligned}
 $$, $\Delta p_\text{m} = \dfrac{792{,}7\,\text{N}}{0{,}30 \cdot 0{,}070\,69\,\text{m}^2} = 37\,380\,\text{Pa}$ ja $s = \dfrac{60\,000\,\text{Pa}}{37\,380\,\text{Pa}} = 1{,}6$
 **Mallivastaus:** Märällä lasilla tarvitaan $\Delta p_\text{m} \approx 37\,\text{kPa}$, kaksi merkitsevää numeroa kuten kitkakerroin $0{,}30$. Nostimen $60\,\text{kPa}$ riittää juuri ja juuri pitämään levyn, mutta varmuuskerroin on vain $s \approx 1{,}6$, alle ohjeen vaatiman kahden. Pystynosto märällä lasilla ei täytä ohjetta: asentaja ei saa nostaa märkää levyä pystyssä tällä nostimella, vaan lasi on kuivattava tai on käytettävä kahta laikkaa, jolloin ala kaksinkertaistuu.
-**Järkevyys:** Märkä kitka on puolet kuivasta, joten alipaine on kaksinkertainen kuivaan $18{,}7\,\text{kPa}$:iin verrattuna ($2 \cdot 18{,}7 \approx 37$). Kuivana varmuuskerroin on $60 : 18{,}7 \approx 3{,}2$, ja vaakanostossa $60 : 11{,}2 \approx 5{,}4$. Pystyasento on vaativampi, koska paineen voima on kohtisuorassa lasin pintaa vastaan eli vaakasuora. Se ei kannata painoa lainkaan, vaan painon kantaa kitka.
+**Järkevyys:** Märän lasin kitkakerroin on puolet kuivan lasin kitkakertoimesta, joten alipaine on kaksinkertainen kuivaan $18{,}7\,\text{kPa}$:iin verrattuna ($2 \cdot 18{,}7 \approx 37$). Kuivana varmuuskerroin on $60 : 18{,}7 \approx 3{,}2$, ja vaakanostossa $60 : 11{,}2 \approx 5{,}4$. Pystyasento on vaativampi, koska paineen voima on kohtisuorassa lasin pintaa vastaan eli vaakasuora. Se ei kannata painoa lainkaan, vaan painon kantaa kitka.
 
 ### Yleisiä virheitä
 - a-kohdassa pinta-ala lasketaan halkaisijasta säteen sijasta, tai levyn paksuus jätetään millimetreiksi.
@@ -624,7 +624,7 @@ Jos lämpö otettaisiin talteen kuumempana, höyry pitäisi ottaa turbiinista ai
 &= 60\,\%
 \end{aligned}
 $$
-**Vastaus:** Kaasun B ainemäärä on noin $60\,\%$ kaasun A ainemäärästä, eli $40\,\%$ pienempi. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Samoilla tilavuudella ja lämpötilalla pienempi paine tarkoittaa, että astiassa on vähemmän hiukkasia.
+**Vastaus:** Kaasun B ainemäärä on noin $60\,\%$ kaasun A ainemäärästä, eli $40\,\%$ pienempi. Vastauksessa on kaksi merkitsevää numeroa, kuten kuvaajasta luetuissa arvoissa. Kun tilavuus ja lämpötila ovat samat, pienempi paine tarkoittaa, että astiassa on vähemmän hiukkasia.
 **Järkevyys:** Toisessa lämpötilassa saadaan sama suhde: $\dfrac{30\,\text{kPa}}{50\,\text{kPa}} = 0{,}60$ lämpötilassa $200\,\text{K}$. Suhde ei riipu lämpötilasta, koska kumpikin paine kasvaa samassa suhteessa. Tarkistus ainemäärillä: $n_\text{A} = \dfrac{100\,000\,\text{Pa} \cdot 2{,}0 \cdot 10^{-3}\,\text{m}^3}{8{,}31\,\text{J/(mol K)} \cdot 400\,\text{K}} = 0{,}0602\,\text{mol}$ ja $n_\text{B} = 0{,}0361\,\text{mol}$, joten $0{,}0361 : 0{,}0602 = 0{,}60$. Kaasun B suora on kuvaajassa kaasun A suoraa alempana, mikä sopii pienempään ainemäärään.
 
 ### b)
@@ -642,7 +642,7 @@ k &= \dfrac{100\,\text{kPa} - 50\,\text{kPa}}{400\,\text{K} - 200\,\text{K}} \\ 
 \end{aligned}
 $$
 **Vastaus:** $\theta_0 \approx -273\,{}^\circ\text{C}$. Kaasun B suora on samanlainen: $k = 0{,}15\,\text{kPa/K}$, jolloin $T_0 = 200\,\text{K} - 200\,\text{K} = 0\,\text{K}$. Ainemäärä vaikuttaa vain kulmakertoimeen $\dfrac{nR}{V}$, ei siihen, missä suora leikkaa lämpötila-akselin, joten kaikki suorat päätyvät samaan pisteeseen, absoluuttiseen nollapisteeseen.
-**Järkevyys:** Tulos on absoluuttinen nollapiste $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$, eli yhteneväinen sen kanssa, mitä tilanyhtälö ennustaa. Jatke ulottuu yhtä kauas kuin koko mittausväli ($200\,\text{K}$ mittauspisteistä nollaan), joten kyse on ennusteesta, ei mittauksesta.
+**Järkevyys:** Tulos on absoluuttinen nollapiste $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$, eli sama, jonka tilanyhtälö ennustaa. Jatke ulottuu yhtä kauas kuin koko mittausväli ($200\,\text{K}$ mittauspisteistä nollaan), joten kyse on ennusteesta, ei mittauksesta.
 
 ### c)
 **Annettu:** kaasun A piste $(400\,\text{K};\ 100\,\text{kPa})$, uusi lämpötila $\theta_2 = -20\,{}^\circ\text{C}$; tilavuus ja ainemäärä eivät muutu
@@ -662,7 +662,7 @@ $$
 ### Yleisiä virheitä
 - a-kohdassa kaasujen painetta verrataan eri lämpötiloissa, esimerkiksi kaasun A painetta lämpötilassa $400\,\text{K}$ kaasun B paineeseen lämpötilassa $200\,\text{K}$.
 - a-kohdassa vastataan $40\,\%$, joka on ero, vaikka kysytään, kuinka monta prosenttia $n_\text{B}$ on $n_\text{A}$:sta.
-- b-kohdassa suora jatketaan celsiusasteikon nollaan eikä absoluuttiseen nollapisteeseen, tai lukuun $0$ ei muuteta celsiusasteiksi, jolloin vastaukseksi tulee $0\,{}^\circ\text{C}$.
+- b-kohdassa suora jatketaan celsiusasteikon nollaan eikä absoluuttiseen nollapisteeseen, tai lämpötilaa $0$ kelviniä ei muuteta celsiusasteiksi, jolloin vastaukseksi tulee $0\,{}^\circ\text{C}$.
 - c-kohdassa lämpötilaksi sijoitetaan $-20$ ilman muunnosta kelvineiksi, tai paine lasketaan verrannolla celsiusasteista.
 
 ### Hyväksytään myös
@@ -726,7 +726,7 @@ $$
 **Mallivastaus:** Kaasun lämpötila nousee arvosta $293\,\text{K}$ arvoon $1{,}2 \cdot 10^{3}\,\text{K}$, joten sen hiukkasten keskimääräinen liike-energia ja sisäenergia kasvavat: $\Delta U > 0$. Energian säilymisen mukaan $Q = \Delta U + W_\text{k}$. Kaasun saama lämpö $2{,}60\,\text{kJ}$ riittää sekä työhön $750\,\text{J}$ että sisäenergian kasvuun $1{,}85\,\text{kJ}$. Siksi $Q$ on suurempi kuin $W_\text{k}$. Jos lämpötila pysyisi vakiona, olisi $\Delta U = 0$ ja $Q = W_\text{k}$, mutta tässä lämpötila nousee.
 
 ### Yleisiä virheitä
-- a-kohdassa $W_\text{k}$ jätetään vähentämättä ja $\Delta U$ vastataan samaksi kuin $Q$, tai työ lasketaan väärin tulona $pV_2 = 1000\,\text{J}$ tilavuuden muutoksen $p\,\Delta V$ sijasta.
+- a-kohdassa $W_\text{k}$ jätetään vähentämättä ja vastataan, että $\Delta U$ on yhtä suuri kuin $Q$, tai työ lasketaan väärin tulona $pV_2 = 1000\,\text{J}$ tilavuuden muutoksen $p\,\Delta V$ sijasta.
 - a-kohdassa työ lasketaan yhteen lämmön kanssa, $\Delta U = Q + W_\text{k} = 3350\,\text{J}$, vaikka kaasu tekee työn itse.
 - b-kohdassa lämpötilaksi sijoitetaan $20$ eikä $293\,\text{K}$, tai litrat jätetään muuttamatta kuutiometreiksi.
 - c-kohdassa lämpötilaa ei muuteta celsiusasteista kelvineiksi tai vastataan, että lämpötila nelinkertaistuu celsiusasteina ($80\,{}^\circ\text{C}$).
@@ -757,7 +757,7 @@ $$
 ### b)
 **Annettu:** kuoren ja mittalaitteen massa $0{,}85\,\text{kg}$, heliumin massa $0{,}253\,\text{kg}$ (a-kohta), tilavuus $V = 1{,}5\,\text{m}^3$, ilman moolimassa $M_\text{ilma} = 29{,}0\,\text{g/mol}$, $p = 101\,\text{kPa}$, $T = 288{,}15\,\text{K}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** pallon voimakuvio heti vapautuksen jälkeen ja alkukiihtyvyys $a$
-**Periaate:** Voimakuvassa pallon keskipisteestä lähtee paino $\overline{G}$ alas ja noste $\overline{F}_\text{noste}$ ylös, ja noste on painoa pidempi. Muita voimia ei ole, koska ilmanvastus jätetään huomiotta. Noste on pallon syrjäyttämän ilman paino (Arkhimedeen laki, luku *Noste*), ja syrjäytetyn ilman tilavuus on pallon tilavuus $V$. Ilman tiheys saadaan tilanyhtälöstä. Pallo kiihtyy nettovoiman suuntaan, ja sen mukana liikkuu kuori, mittalaite ja helium (luku *Newtonin toinen laki*).
+**Periaate:** Voimakuviossa pallon keskipisteestä lähtee paino $\overline{G}$ alas ja noste $\overline{F}_\text{noste}$ ylös, ja noste on painoa pidempi. Muita voimia ei ole, koska ilmanvastus jätetään huomiotta. Noste on pallon syrjäyttämän ilman paino (Arkhimedeen laki, luku *Noste*), ja syrjäytetyn ilman tilavuus on pallon tilavuus $V$. Ilman tiheys saadaan tilanyhtälöstä. Pallo kiihtyy nettovoiman suuntaan, ja sen mukana liikkuu kuori, mittalaite ja helium (luku *Newtonin toinen laki*).
 **Kaava:** $F_\text{noste} = \rho_\text{ilma} V g$, $\rho_\text{ilma} = \dfrac{pM_\text{ilma}}{RT}$, $G = (m_\text{kuori} + m_\text{He})\,g$ ja $a = \dfrac{F_\text{noste} - G}{m_\text{kuori} + m_\text{He}}$
 **Muunnokset:** $M_\text{ilma} = 29{,}0 \cdot 10^{-3}\,\text{kg/mol}$ ja $p = 101\,000\,\text{Pa}$.
 **Sijoitus:** $$
@@ -769,7 +769,7 @@ G &= 1{,}103\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 10{,}8\,\text{N} \\
 a &= \dfrac{18{,}0\,\text{N} - 10{,}8\,\text{N}}{1{,}103\,\text{kg}} \\ &= 6{,}51\,\text{m/s}^2
 \end{aligned}
 $$
-**Vastaus:** Alkukiihtyvyys on $a \approx 6{,}5\,\text{m/s}^2$ ylöspäin (laskettu arvo $6{,}51\,\text{m/s}^2$). Tulos on kaksi tai kolme merkitsevää numeroa, koska kuoren massa $0{,}85\,\text{kg}$ on annettu kahdella.
+**Vastaus:** Alkukiihtyvyys on $a \approx 6{,}5\,\text{m/s}^2$ ylöspäin (laskettu arvo $6{,}51\,\text{m/s}^2$). Tulokseen jätetään kaksi tai kolme merkitsevää numeroa, koska kuoren massa $0{,}85\,\text{kg}$ on annettu kahdella.
 **Järkevyys:** Noste on $18{,}0\,\text{N} : 10{,}8\,\text{N} \approx 1{,}7$-kertainen kokonaispainoon verrattuna, joten pallo nousee jyrkästi. Tarkistus: pallo syrjäyttää ilmaa $1{,}223 \cdot 1{,}5\,\text{kg} = 1{,}83\,\text{kg}$, jonka paino on $18{,}0\,\text{N}$. Todellinen alkukiihtyvyys on pienempi, koska ilmanvastus ja pallon mukana liikkuvan ilman hitaus jarruttavat.
 
 ### c)
@@ -790,7 +790,7 @@ Oletukset: heliumin paine ja lämpötila ovat samat kuin ympäröivän ilman, ja
 
 ### Yleisiä virheitä
 - a-kohdassa lämpötilaa ei muuteta kelvineiksi tai painetta pascaleiksi.
-- b-kohdassa ilman tiheytenä käytetään luvun arvoa $1{,}29\,\text{kg/m}^3$, joka on $0\,{}^\circ\text{C}$:n arvo. Lämpötilassa $15\,{}^\circ\text{C}$ tiheys on $1{,}22\,\text{kg/m}^3$, ja ero kasvattaa kiihtyvyyttä noin $14\,\%$ ($7{,}4\,\text{m/s}^2$).
+- b-kohdassa ilman tiheytenä käytetään luvussa *Noste* annettua arvoa $1{,}29\,\text{kg/m}^3$, joka on $0\,{}^\circ\text{C}$:n arvo. Lämpötilassa $15\,{}^\circ\text{C}$ tiheys on $1{,}22\,\text{kg/m}^3$, ja ero kasvattaa kiihtyvyyttä noin $14\,\%$ ($7{,}4\,\text{m/s}^2$).
 - b-kohdassa nosteeksi lasketaan heliumin paino $\rho_\text{He} V g$ syrjäytetyn ilman painon sijasta.
 - b-kohdassa kiihtyvään massaan otetaan vain kuoren massa tai painoon ei lasketa heliumin painoa.
 - c-kohdassa väitetään nosteen pienenevän, koska ilma ohenee, vaikka pallo laajenee samalla.

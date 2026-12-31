@@ -63,7 +63,7 @@ The directions of the current and the field are perpendicular to each other, so 
 **Conversions:** None needed: the distances are compared with each other, so the centimetres cancel.
 **Substitution:** $F_2 = 0.60\,\text{N} \cdot \dfrac{4.0\,\text{cm}}{8.0\,\text{cm}} = 0.60\,\text{N} \cdot 0.50 = 0.30\,\text{N}$
 **Answer:** $0.30\,\text{N}$, two significant figures like the data.
-**Reasonableness:** The distance doubled, so the field and the force halved: $0.60\,\text{N} : 2 = 0.30\,\text{N}$. The force does not drop to a quarter, because it is proportional to the first power of the distance, not to the square.
+**Reasonableness:** The distance doubled, so the field and the force halved: $0.60\,\text{N} : 2 = 0.30\,\text{N}$. The force does not drop to a quarter, because it is inversely proportional to the distance, not to the square of the distance.
 
 ## fy7-4-L1-08
 **Given:** angle $\alpha_1 = 20^\circ$, force $F_1 = 0.050\,\text{N}$, new angle $\alpha_2 = 40^\circ$; $I$, $l$ and $B$ stay the same

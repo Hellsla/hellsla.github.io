@@ -242,11 +242,11 @@ $$, fotoni $413\,\text{nm}$: $3{,}00\,\text{eV}$, fotoni $500\,\text{nm}$: $2{,}
 **Järkevyys:** Absorboituvien fotonien energiat ovat alle ionisaatioenergian $8{,}0\,\text{eV}$, joten atomi jää sidotuksi. Fotoni $300\,\text{nm}$ ($4{,}13\,\text{eV}$) on kahden sallitun erotuksen $3{,}0\,\text{eV}$ ja $5{,}0\,\text{eV}$ välissä. Siksi se menee atomin läpi.
 
 ## fy8-3-L2-07
-**Annettu:** siirtymä $n = 5 \to n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, oppilaan tulos $340\,\text{eV}$
-**Kysytty:** a) oppilaan virhe, b) fotonin energia $hf$ elektronivoltteina
-**Periaate:** Oppilaalla on kaksi virhettä. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan. Fotonin energia ei kuitenkaan riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energian itseisarvo ei kasva luvun $n^2$ mukaan vaan pienenee. Energia $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ on negatiivinen, ja se nousee kohti nollaa, kun $n$ kasvaa.
+**Annettu:** siirtymä $n = 5 \to n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, opiskelijan tulos $340\,\text{eV}$
+**Kysytty:** a) opiskelijan virhe, b) fotonin energia $hf$ elektronivoltteina
+**Periaate:** Opiskelijalla on kaksi virhettä. Väite radan koosta voi pitää paikkansa Bohrin mallissa, jossa säde kasvaa luvun $n^2$ mukaan. Fotonin energia ei kuitenkaan riipu radan koosta vaan tasojen energioiden erotuksesta, $hf = E_\text{y} - E_\text{a}$. Lisäksi tason energian itseisarvo ei kasva luvun $n^2$ mukaan vaan pienenee. Energia $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ on negatiivinen, ja se nousee kohti nollaa, kun $n$ kasvaa.
 
-Oppilaan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13{,}6\,\text{eV}$. Se on mahdotonta siirtymälle sidotulta tasolta.
+Opiskelijan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13{,}6\,\text{eV}$. Se on mahdotonta siirtymälle sidotulta tasolta.
 **Kaava:** $hf = E_5 - E_1$
 **Muunnokset:** Ei tarvita, koska energiat ja vastaus ovat elektronivoltteina.
 **Sijoitus:** $hf = -\dfrac{13{,}6\,\text{eV}}{25} - \left(-13{,}6\,\text{eV}\right) = -0{,}544\,\text{eV} + 13{,}6\,\text{eV} = 13{,}056\,\text{eV}$

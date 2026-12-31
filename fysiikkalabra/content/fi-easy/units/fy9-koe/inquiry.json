@@ -63,7 +63,7 @@
         },
         {
           "text": "Ei mitään, koska oikea kaava kertoo jo itse, mikä periaate on käytössä.",
-          "feedback": "Kaava ei kerro, pätevätkö sen ehdot. Jos mäessä olisi kitkaa, sama rivi antaisi liian suuren nopeuden. Siksi periaate ja sen ehto kirjoitetaan näkyviin. Kertaa luvussa [*Mekaanisen energian säilyminen ja energiaperiaate*](fy4-8.html)."
+          "feedback": "Kaava ei kerro, täyttyvätkö sen ehdot. Jos mäessä olisi kitkaa, sama rivi antaisi liian suuren nopeuden. Siksi periaate ja sen ehto kirjoitetaan näkyviin. Kertaa luvussa [*Mekaanisen energian säilyminen ja energiaperiaate*](fy4-8.html)."
         },
         {
           "text": "Kuva kelkasta ja mäestä, koska kuva korvaa sanallisen perustelun.",
@@ -111,7 +111,7 @@
         },
         {
           "text": "$F = 3\\,\\text{N}$, koska laskin näyttää tulokseksi juuri tämän luvun.",
-          "feedback": "Laskin jättää lopun nollat pois. $3\\,\\text{N}$ näyttää yhden merkitsevän numeron tarkkuuden, vaikka lähtöarvoissa on kaksi. Kirjoita $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
+          "feedback": "Laskin jättää lopun nollat pois. $3\\,\\text{N}$ on ilmoitettu yhden merkitsevän numeron tarkkuudella, vaikka lähtöarvoissa on kaksi. Kirjoita $3{,}0\\,\\text{N}$. Kertaa luvussa [*Mittaaminen ja mittauksen luotettavuus*](fy1-3.html)."
         },
         {
           "text": "$F = 3{,}000\\,\\text{N}$, koska tarkempi luku on aina parempi tulos.",
@@ -186,12 +186,12 @@
         "type": "explain",
         "prompt": "Anna kummallekin vastaukselle pisteet ohjeen mukaan. Kumpi saa enemmän pisteitä? Mitä kummankin pitäisi lisätä tai korjata?",
         "criteria": [
-          "Vastaus kertoo, että A saa vain muunnoksen pisteen. Siitä puuttuvat periaate, symbolinen kaava, yksiköt ja järkevyys.",
-          "Vastaus kertoo, että B saa periaatteen, kaavan, muunnoksen ja sijoituksen pisteet, mutta vastaus $7{,}1\\,\\text{N}$ on laskuvirhe.",
-          "Vastaus kertoo, että B saa enemmän pisteitä, vaikka A:n luku $71$ on lähempänä oikeaa tulosta $71\\,\\text{N}$.",
-          "Vastaus kertoo, että järkevyystarkastelu olisi paljastanut B:n virheen. B olisi voinut esimerkiksi verrata tulosta painoon tai kiihtyvyyteen."
+          "Kerroin, että A saa vain muunnoksen pisteen. Siitä puuttuvat periaate, symbolinen kaava, yksiköt ja järkevyys.",
+          "Kerroin, että B saa periaatteen, kaavan, muunnoksen ja sijoituksen pisteet, mutta vastaus $7{,}1\\,\\text{N}$ on laskuvirhe.",
+          "Kerroin, että B saa enemmän pisteitä, vaikka A:n luku $71$ on lähempänä oikeaa tulosta $71\\,\\text{N}$.",
+          "Kerroin, että järkevyystarkastelu olisi paljastanut B:n virheen. B olisi voinut esimerkiksi verrata tulosta painoon tai kiihtyvyyteen."
         ],
-        "model": "Vastaus A saa yhden pisteen, koska siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat. Kaavaa ei ole ratkaistu symboleilla eli kirjaimilla. Sijoituksessa ei ole yksiköitä. Lopputuloksesta $71{,}04$ puuttuu yksikkö, ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä. Periaate on perusteltu, ja kaava on ratkaistu. Muunnos ja sijoitus yksikköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$. Siksi vastauksen piste menee. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen. Voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$. Laskettu kiihtyvyys oli kuitenkin $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on oikeampi.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksikköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos. Hän voi verrata sitä kokemukseen tai laskea kiihtyvyyden takaisin.",
+        "model": "Vastaus A saa yhden pisteen, koska siinä on muunnos $20 : 3{,}6$. Periaate ja sen perustelu puuttuvat. Kaavaa ei ole ratkaistu symboleilla eli kirjaimilla. Sijoituksessa ei ole yksiköitä. Lopputuloksesta $71{,}04$ puuttuu yksikkö, ja siinä on liikaa numeroita. Järkevyystarkastelua ei ole.\n\nVastaus B saa neljä pistettä. Periaate on perusteltu, ja kaava on ratkaistu. Muunnos ja sijoitus yksikköineen ovat oikein. Viimeisessä kertolaskussa on kuitenkin pilkkuvirhe, sillä $64 \\cdot 1{,}111 \\approx 71$. Siksi vastauksen piste menee. Järkevyystarkastelua ei ole, ja juuri se olisi paljastanut virheen. Voima $7{,}1\\,\\text{N}$ antaisi $64\\,\\text{kg}$:n kappaleelle vain kiihtyvyyden $0{,}11\\,\\text{m/s}^2$. Laskettu kiihtyvyys oli kuitenkin $1{,}1\\,\\text{m/s}^2$. B saa siis enemmän pisteitä, vaikka A:n luku on lähempänä oikeaa.\n\nA:n pitäisi kirjoittaa periaate ja vaiheet yksikköineen ja vastaus $F \\approx 71\\,\\text{N}$. B:n pitäisi tarkistaa tulos. Hän voi verrata sitä kokemukseen tai laskea kiihtyvyyden takaisin.",
         "practice": "Kertaa täydellisen ratkaisun vaiheet luvussa [*Aineen lämpeneminen ja jäähtyminen*](fy3-6.html) ja Newtonin toinen laki luvussa [*Newtonin toinen laki*](fy4-4.html)."
       }
     },
@@ -539,7 +539,7 @@
       "stage": "sovella",
       "type": "numeric",
       "fold": "Kertaustesti FY4",
-      "title": "12. Kytkeytyvä törmäys",
+      "title": "12. Autot jäävät kiinni toisiinsa",
       "prompt": "Tie on liukas. Auton massa on $1250\\,\\text{kg}$ ja nopeus $15{,}0\\,\\text{m/s}$. Auto törmää paikallaan olevaan autoon, jonka massa on $850\\,\\text{kg}$. Autot jäävät kiinni toisiinsa. Kuinka suuri on autojen yhteinen nopeus heti törmäyksen jälkeen? Törmäys kestää lyhyen ajan, joten renkaiden kitkaa ei oteta huomioon.",
       "answer": 8.9286,
       "unit": "m/s",
@@ -652,7 +652,7 @@
       "type": "choice",
       "fold": "Kertaustesti FY6",
       "title": "16. Mittarit",
-      "prompt": "Opiskelija haluaa mitata yleismittareilla kaksi asiaa: pöytälampun läpi kulkevan sähkövirran ja lampun napojen välisen jännitteen. Miten mittarit kytketään?",
+      "prompt": "Pieni lamppu on kytketty paristoon. Opiskelija haluaa mitata yleismittareilla kaksi asiaa: lampun läpi kulkevan sähkövirran ja lampun napojen välisen jännitteen. Miten mittarit kytketään?",
       "choices": [
         {
           "text": "Virtamittari kytketään sarjaan lampun kanssa ja jännitemittari rinnan lampun kanssa.",
@@ -958,10 +958,10 @@
       "title": "3. Selitä",
       "prompt": "Pyöräilijä kaatuu ja lyö päänsä katuun. Selitä fysiikan käsitteillä, miksi pyöräilykypärä pienentää voimaa, joka kohdistuu päähän.",
       "criteria": [
-        "Vastaus kertoo, että pään liikemäärä muuttuu iskussa yhtä paljon kypärän kanssa ja ilman kypärää: nopeus muuttuu nollaksi.",
-        "Vastaus kertoo, että liikemäärän muutos on yhtä suuri kuin voiman impulssi $F\\Delta t$.",
-        "Vastaus kertoo, että kypärän pehmeä kerros painuu kasaan ja pidentää pysähtymisaikaa.",
-        "Vastaus päättelee, että kun aika pitenee, sama liikemäärän muutos vaatii pienemmän keskimääräisen voiman."
+        "Kerroin, että pään liikemäärä muuttuu iskussa yhtä paljon kypärän kanssa ja ilman kypärää: nopeus muuttuu nollaksi.",
+        "Kerroin, että liikemäärän muutos on yhtä suuri kuin voiman impulssi $F\\Delta t$.",
+        "Kerroin, että kypärän pehmeä kerros painuu kasaan ja pidentää pysähtymisaikaa.",
+        "Päättelin, että kun aika pitenee, sama liikemäärän muutos vaatii pienemmän keskimääräisen voiman."
       ],
       "model": "Iskussa pään nopeus muuttuu lyhyessä ajassa nollaksi. Siksi pään liikemäärä muuttuu yhtä paljon kypärän kanssa ja ilman kypärää. Impulssiperiaatteen mukaan liikemäärän muutos on yhtä suuri kuin päähän kohdistuvan voiman impulssi: $F\\Delta t = \\Delta p$.\n\nKypärän kova kuori levittää iskun. Kuoren alla on solumuovia, joka painuu kasaan. Silloin pään pysähtyminen kestää kauemmin, eli $\\Delta t$ kasvaa. Koska $\\Delta p$ pysyy samana, keskimääräinen voima $F = \\tfrac{\\Delta p}{\\Delta t}$ pienenee. Pienempi voima tarkoittaa pienempää hidastuvuutta ja vähemmän vammoja.",
       "practice": "Kertaa impulssi luvussa [*Liikemäärä ja impulssi*](fy4-9.html) ja turvavarusteet luvussa [*Liikenneturvallisuus: jarrutus, turvavyö ja turvatyyny*](fy4-11.html)."

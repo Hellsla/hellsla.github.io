@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 27285fb591d0b6b9
+CONTENT-HASH: effc815c1048e02b
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] sim nuclide chart (sim-390, sim-1280): a lone dark tick hangs under N = 124 below the plot (not from this change); remove it or tick every labelled value.
+- none
 
 ## Checked
-- batch delta review: round 1; contact-1, sim-390, sim-1280, theory-1280-3, own 1280 px captures of the alpha and beta flight (particles stay on the canvas).
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.
