@@ -224,6 +224,17 @@ with sync_playwright() as pw:
     expect("saved work but no practice data: each goal says nothing is known yet and offers a task",
            all("ei vielä tietoa" in g for g in old) and page.locator(".oh-go").count() >= 3 and not page.query_selector(".oh-res"), old)
     expect("and the saved work is kept", all(page.evaluate(ALL).get(k) == v for k, v in OLD.items()))
+    def advised(values, ch="fy4-1"):   # the advice of the chapter's first goal
+        seed(values, MOD); page.click(".my-toggle"); page.wait_for_selector(".oh-col"); page.click(f'.oh-col[data-ch="{ch}"]')
+        page.click(".oh-goal summary")
+        return page.inner_text(".oh-goal .oh-rec")
+    few, start = "Tee vielä tehtävä tai kaksi", "Voit aloittaa oppitunnista"
+    for name, saved in (("a task counted done", "ruukkilabra:tarkistettu"), ("a saved solution", "ruukkilabra:ratkaistu"), ("a self-assessment", "ruukkilabra:itsearvio:fy4-1")):
+        got = advised({saved: OLD[saved]})
+        expect(f"{name} in the chapter, no practice data: not 'start with the lesson'", few in got and start not in got, got)
+    for name, values in (("nothing saved", {}), ("work of another chapter only (fy4-1 is not fy4-11)", OLD)):
+        got = advised(values, "fy4-5" if not values else "fy4-11")
+        expect(f"{name}: start with the lesson", start in got, got)
     seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c", 2: "b"}),
           KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
     page.click(".my-toggle")

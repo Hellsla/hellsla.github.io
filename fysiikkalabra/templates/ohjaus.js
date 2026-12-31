@@ -29,10 +29,16 @@
   const outcome = (r) => (obj(r) && /^(own|hint|sol|todo|saved)$/.test(r.c) ? r.c : '');
 
   const count = (ids, all) => { const n = { own: 0, hint: 0, sol: 0, todo: 0, saved: 0 }; ids.forEach((id) => { const c = outcome(all[id]); if (c) n[c]++; }); return n; };
-  const advice = (lv, goal, all) => {
+  // anything saved of a chapter: a rating, a task counted done or imported as done, a saved solution, a practice record
+  const started = (ch, all) => {
+    const mine = (v) => obj(v) && Object.keys(v).some((id) => id.startsWith(ch + '-'));
+    const rated = read('ruukkilabra:itsearvio:' + ch), items = rated && obj(rated.items) ? Object.values(rated.items) : [], im = read('ruukkilabra:tuotu');
+    return items.some((it) => it && /^[abcdx]$/.test(it.level)) || mine(all) || mine(read('ruukkilabra:tarkistettu')) || mine(read('ruukkilabra:ratkaistu')) || mine(im && im.done);
+  };
+  const advice = (lv, goal, all, ch) => {
     const n = count(goal.main, all), known = n.own + n.hint + n.sol + n.todo, hard = n.todo + n.sol >= REPEATED, knows = lv === 'a' || lv === 'b';
     if (!goal.main.length) return 'rec_thin';          // no task measures this goal yet
-    if (!known) return 'rec_start';
+    if (!known) return started(ch, all) ? 'rec_few' : 'rec_start';   // never "start with the lesson" to one who has begun it
     if (hard) return knows ? 'rec_check' : 'rec_revise';
     if (goal.main.length < THIN) return 'rec_thin';
     if (n.own >= SEVERAL) return knows ? 'rec_move_on' : 'rec_one_more';
@@ -63,7 +69,7 @@
     const n = count(goal.main, all);   // the first part carries the verb the later ones share ("1 ratkaistu vihjeen avulla", then "1 ratkaisun avulla")
     const parts = ['own', 'hint', 'sol', 'todo'].filter((c) => n[c]).map((c, i) => S('mx_' + c + (!i && (c === 'hint' || c === 'sol') ? '_first' : '_n'), { n: n[c] }));
     line(S('mx_practice'), parts.join(', ') || S('mx_no_data'));
-    body.append(el('p', 'oh-rec', S(advice(lv, goal, all))));
+    body.append(el('p', 'oh-rec', S(advice(lv, goal, all, ch.id))));
     const links = el('p', 'oh-links'), link = (key, hash, cls, v) => { const a = el('a', cls, S(key, v)); a.href = ch.id + '.html#' + hash; return a; };
     links.append(link('mx_theory', goal.theory ? 'teoria-t' + k : 'selita'));
     if (goal.sim) links.append(link('mx_sim', goal.sim));
