@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b4cd9c68808daadb
+CONTENT-HASH: 94ebbd83f5e88026
+
+Delta since the previous round.
 
 ## Blocking
 
 ## Polish
-- lesson.md (Common misconception) — "is not certainly harmless" is unnatural — "A package without a hazard pictogram is not necessarily harmless."
-- inquiry.json (`siirto` hint) — "Per what is the ADI given?" — "What is the ADI given per?"
-- figures.json (etiketti label) — "precaution" differs from the taught term — "precautionary statement", on two lines.
 
 ## Checked
-- The language is clear for a learner and terms are used consistently.
-- Predictions, sorting, explanations and checks are answerable from the English text and figures.
-- No answer is disclosed beyond what the Finnish chapter shows.
-- Figure labels, including the H/P statements, are translated.
+- The round 1 wording items are fixed.
+- "Acutely toxic, that is, toxic in the short term" is clear and discloses nothing.
+- The new figure labels "environmental hazard" and "precautionary statement" render legibly at 390 px and match the taught terms.

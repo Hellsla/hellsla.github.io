@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 04da874562018bab
+CONTENT-HASH: f1823b2e47664415
+
+Delta since the previous round.
 
 ## Blocking
 
 ## Polish
-- lesson.md (Varoitusmerkit) — "hapettava", "kiihdyttää" and "herkistävä" are not explained — e.g. "hapettava aine (auttaa muita aineita palamaan)", "herkistävä (voi aiheuttaa allergian)".
-- inquiry.json (`siirto` solution) — "tunnetaan kymmenien milligrammojen tarkkuudella" is heavy — "Päiväraja on laskettu kymmenen milligramman tarkkuudella, joten vastaus annetaan samoin."
-- lesson.md (lähdetaulukko) — "puolueeton" is unexplained — "puolueeton (ei ole kenenkään puolella)".
 
 ## Checked
-- Difficult words are mostly glossed at first use and sentences are split; easier than the standard Finnish.
-- Key concepts are present with plain explanations.
-- Tasks are answerable and no answer is disclosed.
-- Terms match the standard chapter.
+- The earlier items are fixed: "herkistävä", "puolueeton", the effect of "hapettava" and the heavy `siirto` sentence.
+- Split sentences are easier and the meaning is unchanged.
+- The ADI key-concept explanation now says per kilogram of body mass.

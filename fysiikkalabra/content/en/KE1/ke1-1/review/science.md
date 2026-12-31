@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b4cd9c68808daadb
+CONTENT-HASH: 94ebbd83f5e88026
 
 ## Blocking
 
 ## Polish
-- lesson.md:158 — the cited OVA page is in Finnish, so the English names are our translation — write "(in Finnish; names translated)". The symbol names in brackets match the official CLP Annex V names (confidence high); "corroding liquid" is officially "corrosion", and "gas cylinder", "flame over circle" and "exploding bomb" are right.
-- figures.json:26, "ympäristövaara" → "environment" — the table and the alt text say "environmental hazard" — use the same name if it fits.
-- figures.json:45, "turvalauseke" → "precaution" — the term taught is "precautionary statement"; a two-line leader ("precautionary" / "statement") would show it.
 
 ## Checked
-- English CLP wording judged from memory, no official source opened. No wording is believed to differ in meaning: H314 "Causes severe skin burns and eye damage", H319 "Causes serious eye irritation", P305+P351+P338, Danger and Warning — confidence high.
-- P303+P361+P353 — confidence medium-high. The official text puts the last words in brackets, "Rinse skin with water [or shower]"; a label prints it without brackets, as here. Older versions read "water/shower".
-- P280 — confidence medium-high. Newer versions continue "/hearing protection/…"; leaving that out is correct for these products and matches the Finnish.
-- First aid compared sentence by sentence with the Finnish: about 15 min, at least 30 min, 30–60 min, the symptom lists, "even if there are no symptoms", the HUS time over the label's. Nothing added, dropped, strengthened or weakened.
-- 0800 147 111 (around the clock) and 112 are present; the sources and update dates are kept.
-- Home experiment, drain, flame, goggles, ventilation and missing-pictogram sentences keep their meaning and conditions.
-- LD50, ADI, hazard and risk, species and route are kept; the correct options and feedback match the Finnish.
-- Every number in the lesson text equals the Finnish; decimal points throughout.
-- The teacher's approval of the safety sentences covers the Finnish; the English wording still needs it.
+- **Delta**: only 5ebf48dcc6..70e81f3a58 judged; the rest stands on the previous full review (every safety sentence compared with the Finnish).
+- The three earlier polish items are fixed: names marked as translated, "environmental hazard" and "precautionary statement" in the figures.
+- "If a substance gives off vapours, make sure the room is ventilated" keeps the Finnish meaning; the first-aid sentences, 0800 147 111 and 112 are untouched.
+- "Toxic in the short term" is a correct gloss of acute toxicity; the two LD50 values and the answer are unchanged.
+- Symbol names "flame over circle" and "corrosion" agree with CLP Annex V as recorded in developer.md. The developer checked the CLP wording on legislation.gov.uk; I did not open the pages, and it agrees with my own earlier judgement.
+- Sense check: 200, 220 and 240 mg correct.
+- The teacher's approval is still needed for the English safety wording.

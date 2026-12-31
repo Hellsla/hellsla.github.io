@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ae8f4a483ed306df
-
-Round 4 (delta: L2-07 solution).
+CONTENT-HASH: 29d2ccbaeb08878c
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L2-07, Periaate — "syövyttävälle aineelle noudatetaan ... pidempää aikaa" — "syövyttävän aineen kohdalla noudatetaan ... pidempää aikaa".
+- [Minor] L2-07 ratkaisu — "syövyttävälle aineelle noudatetaan" — "syövyttävän aineen kohdalla noudatetaan".
 
 ## Checked
-- L2-07 opened solution at 390 px, rendered from the current preview into the scratchpad (the packet's captures do not include it)
+- Delta 5ebf48dcc6..70e81f3a58: diff of content and lessons.
+- L1-04 option rendered at 390 px from preview: "300 mg" in LaTeX, feedback reads well. The plain "300 mg"/"mg/kg" I had missed earlier is fixed.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

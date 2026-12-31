@@ -1,19 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 04da874562018bab
+VERDICT: PASS
+CONTENT-HASH: f1823b2e47664415
 
 ## Blocking
-- [Major] lesson.md, LD50 and ADI — "annos eli ainemäärä", "se ainemäärä" — *ainemäärä* is the chemistry quantity measured in moles; an S2 student learns it wrongly — "LD50 on annos eli määrä ainetta, johon …"; "Se on määrä, jonka ihminen voi …".
-- [Major] meta.json key_concepts, ADI-arvo — "kehon massakiloa kohti" is missing, so ADI reads as one amount for everybody — "ADI-arvo kertoo, kuinka paljon ainetta jokaista kehon massakiloa kohti voi arvion mukaan saada joka päivä koko elämän ajan ilman merkittävää haittaa."
-- [Major] lesson.md, Etiketin lukeminen — "Valmistaja tai maahantuoja eli yritys, joka tuo tuotteen maahan, tekee sen …": "sen" seems to mean the product — "Tiedotteen tekee valmistaja tai maahantuoja. Maahantuoja on yritys, joka tuo tuotteen maahan. Tiedote tehdään vaarallisesta kemikaalista."
-- [Major] inquiry pred-1 — "välittömästi (heti vaikuttavasti) myrkyllisempi" is not natural Finnish — "Kumpi aine on myrkyllisempi heti eli akuutisti?"
 
 ## Polish
-- [Minor] pictogram table — "syövyttävä (syövyttävä neste)" → "syövyttävä (neste syövyttää kättä ja pintaa)".
+- [Minor] varoitusmerkkitaulukko, hapettava — "aine voi sytyttää paloa tai kiihdyttää sitä" on hieman kankea — "aine voi aiheuttaa tulipalon tai saada palon leviämään nopeammin".
 
 ## Checked
-- contact-1…6 (figures, stages, theory at 390 and 1280)
-- lesson, inquiry, exit ticket and key_concepts source against the Finnish; key_concepts box is closed in the captures
-- Decimal commas and figure texts: no clipping or overflow seen
+- Delta 5ebf48dcc6..70e81f3a58: diff of content and lessons.
+- stage-selita-390-1..8; key concepts rendered at 390 px from preview.
+- All four earlier blockers fixed: "määrä ainetta" for LD50 and ADI, ADI concept per kilogram of body mass, manufacturer/importer sentences, pred-1 (checked in the diff).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

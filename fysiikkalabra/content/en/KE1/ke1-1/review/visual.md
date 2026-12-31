@@ -1,21 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: b4cd9c68808daadb
+VERDICT: PASS
+CONTENT-HASH: 94ebbd83f5e88026
 
 ## Blocking
-- [Major] lesson.md, Sense check (example-390-2) — "a person of $60\,\text{kg}$ $240\,\text{mg}$" renders as "60 kg 240 mg" — reads as one quantity — "and a person of $60\,\text{kg}$ would get $240\,\text{mg}$."
-- [Major] figure etiketti (fig-4-390) — labelled "precaution", while text, glossary and task 1-6 say "precautionary statement" — the diagram teaches the wrong term — "precautionary / statement" on two lines.
-- [Major] lesson.md, Protective equipment — "If vapours evaporate from a substance, take care of ventilation." is not idiomatic — "If a substance gives off vapours, make sure there is good ventilation."
-- [Major] inquiry.json — "Per what is the ADI given?" (hint) → "What is the ADI given per?"; "Which substance is more toxic acutely, that is, immediately?" (pred-1) → "Which substance is more acutely toxic, that is, toxic in the short term?"
 
 ## Polish
-- [Minor] figure merkit — GHS09 "environment"; table and alt text say "environmental hazard".
-- [Minor] figure etiketti — the leader dot touches "DANGER".
-- [Minor] formula m(subst.), m(prod.) — text above uses m(substance).
+- [Minor] pictogram table — "corrosive (corrosion)" does not describe the symbol and only repeats the name — "corrosive (liquid corroding a hand and a surface)", as in the figure description.
 
 ## Checked
-- contact-1…6; fig-4-390, stage-selita-390-2
-- lesson, inquiry and exit ticket source against the Finnish meaning
-- Decimal points and figure texts: no clipping or overflow seen
+- Delta 5ebf48dcc6..70e81f3a58: diff of content and lessons.
+- fig-3-390, fig-4-390, example-390-2, stage-selita-390-1..8, stage-ennusta-390.
+- All four earlier blockers fixed: "would get 240 mg", "precautionary statement", the ventilation sentence, pred-1 (the ADI hint checked in the diff). GHS09 label and DANGER leader are clean.
+- m(subst.)/m(prod.) accepted: full words overflow at 360 px.
 
 ## Scores
-illustrations 4 · typography 5 · English 3 · accessibility 4
+illustrations 4 · typography 4 · English 4 · accessibility 4

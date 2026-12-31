@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 342d4f48bb7c190b
+CONTENT-HASH: cdbfd12013d5c0f5
+
+Delta since the previous round.
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Task texts use short sentences and gloss hard words ("laimea", "ristiriidassa", "riippumaton").
-- All tasks are answerable from the fi-easy chapter and figures.
-- Feedback and solutions keep every step.
-- No answer is disclosed.
+- L1-04 changes are LaTeX formatting only.
+- The L2-07 principle is clearer and matches the theory.
