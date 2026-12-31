@@ -18,6 +18,11 @@ M = 14   # how far outside the box ink is looked for, px
 OPEN = """() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); if (window.flOpenTasks) window.flOpenTasks();
   document.querySelectorAll('main [hidden]').forEach((e) => { if (!e.closest('#sim-root')) e.hidden = false; }); if (window.flFitMath) window.flFitMath();
   const s = document.createElement('style'); s.textContent = '*{animation:none!important;transition:none!important;caret-color:transparent!important}.toc,.topbar,header{position:static!important}'; document.head.append(s); }"""
+# every font and picture in, then two frames: a font or a lazy picture that arrives between two pictures of a box moves or
+# redraws it and reads as a cut glyph (a false alarm on a loaded machine)
+SETTLE = """async () => { await Promise.all([...document.fonts].map((f) => f.load().catch(() => {})));
+  await Promise.all([...document.images].map((i) => { i.loading = 'eager'; return i.decode().catch(() => {}); }));
+  await document.fonts.ready; await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok))); }"""
 LIST = """([sel, roomy]) => [...document.querySelectorAll(sel)].map((e, i) => { const s = getComputedStyle(e), r = e.getBoundingClientRect(), a = e.querySelector('annotation');
   if (roomy && Math.min(parseFloat(s.paddingTop), parseFloat(s.paddingBottom), parseFloat(s.paddingLeft)) >= 6) return null;
   if (s.overflowY === 'visible' || !r.width || !r.height || !e.checkVisibility() || e.closest('#sim-root')) return null;
@@ -28,15 +33,21 @@ def measure(page, i):
     """(top, bottom, left) px of ink cut off the i-th box, (0, 0, 0) when whole."""
     box = page.locator(BOXES).nth(i)
     box.evaluate("(e) => e.scrollIntoView({block: 'center'})")
-    b = box.evaluate("(e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom, e.scrollWidth > e.clientWidth + 1, innerWidth, innerHeight]; }")
-    l, t, r, bt, scrolls, vw, vh = b
-    clip = {"x": max(0, l - M), "y": max(0, t - M), "width": min(vw, r + (0 if scrolls else M)) - max(0, l - M), "height": min(vh, bt + M) - max(0, t - M)}
-    if clip["width"] <= 1 or clip["height"] <= 1: return (0, 0, 0)
-    shot = lambda: Image.open(io.BytesIO(page.screenshot(clip=clip))).convert("RGB")
-    a = shot()
-    box.evaluate("(e) => e.style.setProperty('overflow', 'visible', 'important')")
-    v = shot()
-    box.evaluate("(e) => e.style.removeProperty('overflow')")
+    where = lambda: box.evaluate("(e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom, e.scrollWidth > e.clientWidth + 1, innerWidth, innerHeight]; }")
+    for attempt in range(20):   # until the box holds still: the same place and the same picture before and after
+        page.evaluate(SETTLE)
+        l, t, r, bt, scrolls, vw, vh = here = where()
+        clip = {"x": max(0, l - M), "y": max(0, t - M), "width": min(vw, r + (0 if scrolls else M)) - max(0, l - M), "height": min(vh, bt + M) - max(0, t - M)}
+        if clip["width"] <= 1 or clip["height"] <= 1: return (0, 0, 0)
+        shot = lambda: Image.open(io.BytesIO(page.screenshot(clip=clip))).convert("RGB")
+        a = shot()
+        box.evaluate("(e) => e.style.setProperty('overflow', 'visible', 'important')")
+        v = shot()
+        box.evaluate("(e) => e.style.removeProperty('overflow')")
+        if where() == here and not ImageChops.difference(a, shot()).getbbox(): break
+        page.wait_for_timeout(250)
+    else:
+        raise RuntimeError(f"{page.url}: the {i}. formula box never holds still")
     d = ImageChops.difference(a, v).convert("L").point(lambda p: 255 if p > 40 else 0).getbbox()
     if not d: return (0, 0, 0)
     x0, y0, x1, y1 = d[0] / 2 + clip["x"], d[1] / 2 + clip["y"], d[2] / 2 + clip["x"], d[3] / 2 + clip["y"]
@@ -65,7 +76,7 @@ def main():
                 if n % 50 == 0: print(f"  {width} px: page {n}/{len(pages)}, {count} measured, {len(bad)} cut", flush=True)
                 if not (site / name).is_file() or "katex" not in (site / name).read_text(encoding="utf-8"): continue
                 page.goto(base + name); page.wait_for_load_state("load")
-                page.evaluate(OPEN); page.evaluate("() => document.fonts.ready"); page.wait_for_timeout(150)
+                page.evaluate(OPEN); page.evaluate(SETTLE); page.wait_for_timeout(150)
                 for i, key, tex in page.evaluate(LIST, [BOXES, "--all" in sys.argv]):
                     if key in seen: continue
                     seen.add(key)
