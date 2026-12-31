@@ -7,3 +7,5 @@ Kierros 4 (vain science.md:n Blocking ja koordinaattorin rivit).
 - figures.py (ja lesson.md:n SVG): putkenavaajan etikettiin lisää tilaa alareunaan.
 - review/safety-sentences.md, safety-changes.md: uudet lauseet ja huomio opettajalle.
 Lääkäriin hakeutumisen kriteerit ennallaan (opettaja päättää). Katselmukset ovat vanhentuneet ja ajettava uudelleen. check_lesson.py ke1-1: kaikki ok.
+
+B 1233 (opettajan hyväksymä, koordinaattorin välittämä): lesson.md, Silmä-kohtaan lisätty lääkäriin hakeutumisen lause ja Lähde-riville OVA natriumhydroksidi; safety-sentences.md ja safety-changes.md päivitetty. check_lesson.py ke1-1 ok; arviot näkyvät nyt vanhentuneina.

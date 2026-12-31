@@ -38,3 +38,6 @@
 
 ## Huomio opettajalle
 Etiketin virallinen lauseke sanoo ”usean minuutin ajan”, mutta HUS neuvoo huuhtelemaan syövyttävää ainetta silmästä vähintään 30 min. OVA antaa etikkahapolle 15 min, mikä on lyhyempi kuin HUSin aika syövyttäville aineille. Luku käyttää vain HUSin aikoja. Lääkäriin hakeutumisen kriteereitä ei muutettu (HUS vai OVA: opettaja päättää).
+
+## Opettajan hyväksymä lisäys (B 1233)
+- ”Jos silmään on joutunut syövyttävää ainetta, hakeudu lääkäriin, vaikka oireita ei olisi.” (Silmä) — lesson.md "Jos ainetta joutuu silmään tai iholle" — OVA [https://ova.ttl.fi/natriumhydroksidi, luettu 2026-12-31]; opettajan hyväksymä (B 1233, välittänyt koordinaattori). Lähde koskee natriumhydroksidiliuosta: lääkärin tutkimukseen ilman oireehtoa.

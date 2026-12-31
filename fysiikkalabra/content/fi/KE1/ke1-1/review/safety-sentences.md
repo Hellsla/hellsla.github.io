@@ -49,3 +49,4 @@ Avattu 2026-12-31: ova.ttl.fi (varoitusmerkit-clp, natriumhydroksidi, etikkahapp
 - ”Vaara on oikein. Syttyvääkään nestettä ei kaadeta viemäriin, mutta tärkeintä on pitää aine poissa avotulen läheltä.” — inquiry.json laji-1 palaute — ei lähdettä
 
 Varoitusmerkkien viralliset nimet (taulukko ja kuva) ovat OVA-sivulta [https://ova.ttl.fi/varoitusmerkit-clp, luettu 2026-12-31]. Merkkien vaarakuvaukset ja se, että Vaara on vakavampi kuin Varoitus, sekä CLP:n soveltamisalan poikkeukset (lääkkeet, kosmetiikka, elintarvikkeet) eivät ole tällä sivulla: ei tarkistettu.
+- ”Jos silmään on joutunut syövyttävää ainetta, hakeudu lääkäriin, vaikka oireita ei olisi.” (Silmä) — lesson.md "Jos ainetta joutuu silmään tai iholle" — OVA [https://ova.ttl.fi/natriumhydroksidi, luettu 2026-12-31]; opettajan hyväksymä (B 1233, välittänyt koordinaattori). Lähde koskee natriumhydroksidiliuosta: lääkärin tutkimukseen ilman oireehtoa.

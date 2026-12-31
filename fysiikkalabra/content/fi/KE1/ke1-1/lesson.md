@@ -246,14 +246,14 @@ Koulun kemian laboratoriotöissä käytetään aina vähintään suojalaseja.
 
 ### Jos ainetta joutuu silmään tai iholle
 
-- **Silmä:** aloita huuhtelu mahdollisimman nopeasti ja huuhtele silmiä vedellä noin $15\,\text{min}$. Jos aine on syövyttävä, huuhtele vähintään $30\,\text{min}$. Hakeudu lääkäriin, jos silmään kehittyy huuhtelun jälkeen voimakasta kipua, turvotusta, valonarkuutta tai kyynelvuotoa.
+- **Silmä:** aloita huuhtelu mahdollisimman nopeasti ja huuhtele silmiä vedellä noin $15\,\text{min}$. Jos aine on syövyttävä, huuhtele vähintään $30\,\text{min}$. Hakeudu lääkäriin, jos silmään kehittyy huuhtelun jälkeen voimakasta kipua, turvotusta, valonarkuutta tai kyynelvuotoa. Jos silmään on joutunut syövyttävää ainetta, hakeudu lääkäriin, vaikka oireita ei olisi.
 - **Iho:** riisu saastuneet vaatteet ja huuhtele ihoa vedellä. Jos aine on syövyttävä, huuhtele $30\text{–}60\,\text{min}$. Hakeudu lääkäriin, jos iholla tuntuu voimakasta kipua, siihen kehittyy palovammoja tai se tulehtuu.
 
 Etiketin huuhteluohje on yleinen, ja siinä voi lukea vain ”usean minuutin ajan”. Jos aine on syövyttävä, noudata silti HUSin pidempää aikaa ja huuhtele silmiä vähintään $30\,\text{min}$.
 
 Myrkytystietokeskus neuvoo ympäri vuorokauden numerossa 0800 147 111. Henkeä uhkaavassa tilanteessa soita hätänumeroon 112.
 
-Lähde: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026.
+Lähde: [HUS Myrkytystietokeskus](https://www.hus.fi/potilaalle/sairaalat-ja-toimipisteet/myrkytystietokeskus), päivitetty 21. joulukuuta 2026; [Työterveyslaitos: OVA-ohje, natriumhydroksidi](https://ova.ttl.fi/natriumhydroksidi), päivitetty 15. toukokuuta 2025.
 
 ### Kenen tietoon luotat?
 
