@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "contribution": "The use of chemistry in different occupations, study paths and evaluating a source of career or study information.",
+  "learn": [
+    "describe how chemistry is used in different occupations.",
+    "find the education that leads to a job that interests you.",
+    "evaluate whether a source of career or study information can be trusted."
+  ],
+  "prior": [
+    "Warning labels on products and evaluating information sources (chapter *Chemistry in your own life and the safety of everyday substances*)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "A hamburger bun, a phone battery and a glass of tap water. Behind each of them are people who need to know substances in their work.",
+      "question": "Whose work is behind these, and what do they need knowledge of chemistry for?"
+    },
+    {
+      "id": "pr-lahde",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Review: information sources",
+      "prompt": "You want to know whether the tap water in your home municipality is safe to drink. Which information do you trust most?",
+      "choices": [
+        {
+          "text": "The dated measurement results published by the water utility.",
+          "feedback": "Exactly. The publisher is responsible for the water, the results have been measured and the date tells how recent they are.",
+          "correct": true
+        },
+        {
+          "text": "A video in which someone tastes the water and praises its flavour.",
+          "feedback": "Taste does not tell what is in the water. The maker of the video has no measurement results either."
+        },
+        {
+          "text": "An advertisement by a company that sells water filters.",
+          "feedback": "The seller wants to sell the device, so the advertisement may stress only the bad sides of tap water. Check the measurement results with the water utility."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: eight occupations",
+      "justify": true,
+      "prompt": "Hairdresser, firefighter, doctor, cook, farmer, programmer, dental nurse and environmental inspector: which of them need chemistry in their work?",
+      "reveal": {
+        "after": "theory",
+        "pending": "The feedback opens once you have gone through the Key idea part of the theory."
+      },
+      "choices": [
+        {
+          "text": "Only those whose workplace is a hospital or a laboratory.",
+          "feedback": "The workplace does not decide it. A hairdresser handles hair dyes and a farmer handles detergents, although neither works in a laboratory."
+        },
+        {
+          "text": "Most of them, but in different ways, and for a programmer it depends on the topic of the work.",
+          "feedback": "That is right. The Finnish Institute of Occupational Health describes risks related to substances in many occupations. A programmer needs chemistry mainly when the program is connected with it.",
+          "correct": true
+        },
+        {
+          "text": "All eight in the same way, by calculating amounts of substance.",
+          "feedback": "Chemistry can be needed in many ways: handling products, measuring, manufacturing or protecting yourself. Calculating amounts of substance is not part of everyone's work."
+        }
+      ]
+    },
+    {
+      "id": "kortit",
+      "stage": "tutki",
+      "type": "interpret",
+      "core": true,
+      "title": "Sorting the occupation cards",
+      "text": "Sort the occupations according to how chemistry is used in them. The groups are:\n\n- **handles products** (uses substances, for example detergents)\n- **measures and examines** (takes samples, finds out the composition)\n- **manufactures** (makes something new from substances)\n- **protects themselves** (avoids the harmful effects of substances).",
+      "figure": "ke1-2/kortit",
+      "question": {
+        "type": "explain",
+        "prompt": "Write in each group the occupations that belong to it and justify every placement with one work task. The same occupation can belong to several groups.",
+        "model": "One possible sorting (other justified placements are also fine). The information on risks is from the [page of the Finnish Institute of Occupational Health](https://www.ttl.fi/teemat/tyoterveys/toissa-terveena-ammatinvalinta-allergia-ihottuma-ja-astma/riskialttiit-ammatit) (in Finnish).\n\n- **Hairdresser:** handles hair dyes, perm solutions, bleaching agents and shampoos. Protects themselves with gloves, because the substances can cause sensitisation.\n- **Cook:** prepares food, and substances change when food is prepared. Protects their skin, because washing hands and foodstuffs can cause skin symptoms.\n- **Farmer:** handles the detergents of the milking machine. Protects themselves against wet work that irritates the skin and against hay and grain dust.\n- **Doctor:** may come into contact with irritating and sensitising substances. Washes their hands often, which can strain the skin. Some doctors wear gloves for a large part of the day, and gloves can irritate the skin.\n- **Dental nurse:** measures and examines, because they take samples. Wears protective gloves for a large part of the working day. Takes care of their skin, because long use of gloves and washing hands strain the skin.\n- **Firefighter:** protects themselves against the combustion fumes of fires, which irritate the respiratory tract.\n- **Environmental inspector:** may measure and examine, for example assess the results of samples.\n- **Programmer:** depends on what the program is used for. The maker of a program related to chemistry has to understand chemistry.\n\nThe points on the environmental inspector and the programmer are general estimates, not from the source.",
+        "criteria": [
+          "I placed every occupation in at least one group or justified why it does not belong to any.",
+          "I justified every placement with a work task, not just with the name of the occupation.",
+          "I noticed that the same occupation can belong to several groups."
+        ]
+      }
+    },
+    {
+      "id": "erot",
+      "stage": "tutki",
+      "type": "choice",
+      "title": "Where do the substances come from?",
+      "prompt": "Both a hairdresser and a firefighter protect themselves against substances. What is the essential difference between their situations?",
+      "choices": [
+        {
+          "text": "Only the hairdresser's work involves harmful substances.",
+          "feedback": "The combustion fumes of a fire are harmful too: they irritate the respiratory tract."
+        },
+        {
+          "text": "Only the firefighter needs protective equipment.",
+          "feedback": "The hairdresser also protects themselves, for example with gloves, because hair products can cause sensitisation."
+        },
+        {
+          "text": "The hairdresser uses the substances themselves, the firefighter meets substances that form in a fire.",
+          "feedback": "Exactly. The hairdresser knows what is in the bottles, but you cannot choose the smoke that forms in a fire. Both need knowledge of substances.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "ammatin-kemia",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Investigation 1: The chemistry of an occupation",
+      "prompt": "Choose an occupation that interests you and find out from the page of an educational institution or of the field what chemistry is needed in it. Record the **occupation**, **one work task**, **the knowledge of chemistry needed in the task**, **the education**, **the source** and **the date of the source** (if there is no date, write that).",
+      "model": "Example: occupation laboratory technician. Work task: taking and analysing samples. Knowledge of chemistry: how solutions are prepared and concentration is measured. Education: vocational qualification in laboratory services. Source: Studyinfo (Opintopolku), read on 30 December 2026. Your own answer may be about a completely different occupation.",
+      "criteria": [
+        "I recorded the occupation, a work task and the knowledge of chemistry needed in it.",
+        "I recorded the education that leads to the occupation.",
+        "I recorded the source and its date, or noted that there is no date."
+      ]
+    },
+    {
+      "id": "opintopolku",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Investigation 2: Studyinfo",
+      "prompt": "Find in [Studyinfo](https://opintopolku.fi) (Opintopolku) one education programme for which upper secondary chemistry is useful. Record the **education**, **the educational institution**, **how knowledge of chemistry is taken into account in admission** (or that it is not mentioned), **the source** and **the date you read it**.",
+      "model": "Example: education the bachelor's and master's degree in chemistry, institution the University of Jyväskylä. In the joint application of spring 2027, one way of being admitted is the grade of the matriculation examination test in chemistry, at least E. In addition, success in competitions, certificate-based admission and an entrance examination are used. Source: the admission criteria in Studyinfo, dated 22 October 2026. The requirements can change, so check the information for your own application year.",
+      "criteria": [
+        "I recorded the education and the educational institution.",
+        "I recorded how knowledge of chemistry is taken into account in admission, or noted that it is not mentioned.",
+        "I recorded the source and the date I read it."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your prediction",
+      "prompt": "Compare your prediction with the sorting and the theory. What would you change?",
+      "predictions": [
+        "pred-1"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "mainos",
+      "stage": "sovella",
+      "type": "choice",
+      "title": "An advertisement and admission requirements",
+      "prompt": "The picture shows an invented advertisement. What is the weightiest reason to treat it with caution?",
+      "figure": "ke1-2/mainos",
+      "choices": [
+        {
+          "text": "The seller promises a certain job, and the promise cannot be checked.",
+          "feedback": "Exactly. Nobody can promise everyone a job, and the maker of the advertisement has an interest of their own. Compare with an impartial source, such as Studyinfo.",
+          "correct": true
+        },
+        {
+          "text": "The course in the advertisement costs half the usual price.",
+          "feedback": "A low price does not in itself make information unreliable. An offer that rushes you is indeed a reason to stop, but the problem is the promise."
+        },
+        {
+          "text": "The name of the course mentions chemistry and an occupation.",
+          "feedback": "The topic does not tell anything about reliability. Look at who makes the claim, why, and whether the claim can be checked."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "explain",
+      "title": "A new situation: a swimming pool attendant",
+      "prompt": "A swimming pool attendant takes care of the cleanness of the water in the pools. Write two work tasks in which they need knowledge of chemistry, and say what chemistry each requires. Where would you check that your answer is correct?",
+      "hints": [
+        "Go through the four ways: products, measuring, manufacturing and protecting yourself.",
+        "What is done to the water so that it stays clean, and how does the attendant know that it is clean?",
+        "Who is responsible for swimming pools or trains their attendants, and when was the information updated?"
+      ],
+      "model": "The attendant may, for example, dose chlorine and other water treatment chemicals into the water. Chlorine disinfects the water. The attendant has to know what each substance does in the water, how much of it is needed and how to protect themselves against it.\n\nAnother task is measuring the quality of the water, for example measuring the chlorine concentration and the pH. The attendant has to understand what the result tells about the cleanness of the water and when the treatment has to be changed.\n\nThe information can be checked, for example, in the [decree of the Ministry of Social Affairs and Health 315/2002](https://www.finlex.fi/fi/lainsaadanto/2002/315) on pool water (in Finnish, read on 31 December 2026). It is worth comparing it with another dated source, such as the page of an institution that trains people for the occupation.",
+      "criteria": [
+        "I named two work tasks in which chemistry is used in different ways.",
+        "I said what knowledge of chemistry each task requires.",
+        "I named a source whose publisher is known.",
+        "I mentioned that I would check the date or compare with another source."
+      ]
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Study information",
+      "prompt": "Your friend found a web page that gives the admission requirements for a chemistry programme. The page shows no date. How do you make sure that the requirements apply now?",
+      "choices": [
+        {
+          "text": "I read this year's requirements for that programme in Studyinfo.",
+          "feedback": "Correct. The requirements are specific to the programme and the year, and they can change.",
+          "correct": true
+        },
+        {
+          "text": "I ask how many times the page has been shared on social media.",
+          "feedback": "The number of shares does not tell whether the information is in force."
+        },
+        {
+          "text": "I trust the page if it has a lot of details.",
+          "feedback": "Details can be out of date. Check the date and an official source."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "2. Interpreting a chart",
+      "prompt": "What can you conclude from the chart about the goods exports of the chemical industry in 2025?",
+      "figure": "ke1-2/vienti",
+      "choices": [
+        {
+          "text": "Oil products and basic chemicals together are more than half of the value of the exports.",
+          "feedback": "Correct: $33\\,\\% + 29\\,\\% = 62\\,\\%$.",
+          "correct": true
+        },
+        {
+          "text": "The exports of medicines have the largest value in the whole industry.",
+          "feedback": "The share of medicines is $20\\,\\%$. The shares of oil products and basic chemicals are larger."
+        },
+        {
+          "text": "The chemical industry employs the most people in oil products.",
+          "feedback": "The chart shows how the value of exports is divided, not the number of employees."
+        }
+      ]
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Chemistry and safety",
+      "prompt": "Give an example of an occupation in which knowledge of chemistry is needed for safety. Say what the worker has to know and why.",
+      "model": "For example, a firefighter has to know that the combustion fumes of a fire irritate the respiratory tract, and that is why they always use protective equipment. You can also choose other occupations, such as a hairdresser: hair products can cause skin sensitisation, so gloves are needed.",
+      "criteria": [
+        "I named an occupation and a substance or situation connected with it.",
+        "I explained what harm the substance can cause.",
+        "I said how the worker uses the knowledge to protect themselves."
+      ]
+    }
+  ]
+}

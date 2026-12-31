@@ -1,0 +1,508 @@
+{
+  "level1": [
+    {
+      "id": "ke1-2-L1-01",
+      "level": 1,
+      "text": "In which of the following tasks does a hairdresser have to know the substances used in order to be able to protect their skin?",
+      "answer": "When applying hair dye.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "When applying hair dye.",
+          "feedback": "Correct: hair dyes can cause skin sensitisation, so protective gloves are needed.",
+          "correct": true
+        },
+        {
+          "text": "When booking a customer's appointment.",
+          "feedback": "No substances are handled when a booking is recorded."
+        },
+        {
+          "text": "When choosing the place for a mirror.",
+          "feedback": "The place of a mirror has nothing to do with substances."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-02",
+      "level": 1,
+      "text": "Which of the following is a typical work task of a laboratory technician?",
+      "answer": "Taking and analysing samples.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Taking and analysing samples.",
+          "feedback": "Correct: a laboratory technician prepares solutions, takes samples and analyses them.",
+          "correct": true
+        },
+        {
+          "text": "Deciding on the medication of patients.",
+          "feedback": "A doctor decides on medication."
+        },
+        {
+          "text": "Controlling a factory's production line from the control room.",
+          "feedback": "A process operator controls the production of a factory. A laboratory technician examines samples in a laboratory."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-03",
+      "level": 1,
+      "text": "The picture shows a piece of laboratory equipment. What is it used for?",
+      "answer": "Measuring and transferring a certain volume of liquid.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Measuring and transferring a certain volume of liquid.",
+          "feedback": "Correct: the line shows how much liquid has been drawn into the tube.",
+          "correct": true
+        },
+        {
+          "text": "Weighing a solid substance.",
+          "feedback": "A balance is used for weighing."
+        },
+        {
+          "text": "Separating a solid substance from a liquid.",
+          "feedback": "Filtration with a funnel and filter paper is suitable for this."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-2/t-pipetti",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-04",
+      "level": 1,
+      "text": "To which stage of a battery's life cycle does the situation in the picture belong?",
+      "answer": "Recycling.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Recycling.",
+          "feedback": "Correct: an old phone is collected separately so that materials are recovered.",
+          "correct": true
+        },
+        {
+          "text": "Refining.",
+          "feedback": "In refining, substances are separated from ore and purified. In the picture a phone is taken to collection."
+        },
+        {
+          "text": "Manufacturing.",
+          "feedback": "In manufacturing the battery is assembled in a factory. In the picture an old phone is put into a collection box."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-2/t-vaihe",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-05",
+      "level": 1,
+      "text": "The name of one type of education is missing from the study path map in the picture. It is a practically oriented higher education institution from which you can graduate, for example, as an engineer. Which name belongs in place of the question mark?",
+      "answer": "University of applied sciences.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "University of applied sciences.",
+          "feedback": "Correct: a Bachelor of Engineering (AMK) graduates from a university of applied sciences.",
+          "correct": true
+        },
+        {
+          "text": "General upper secondary school.",
+          "feedback": "General upper secondary school is at upper secondary level, that is, before higher education."
+        },
+        {
+          "text": "Vocational qualification.",
+          "feedback": "A vocational qualification is upper secondary education, not a higher education institution."
+        }
+      ],
+      "kind": [
+        "graph"
+      ],
+      "figure": "ke1-2/t-polku",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-06",
+      "level": 1,
+      "text": "You want to know the current ways of being admitted to a chemistry programme. Which source is the most reliable?",
+      "answer": "This year's admission criteria in Studyinfo.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "This year's admission criteria in Studyinfo.",
+          "feedback": "Correct: it is official and specific to the programme, and the date is shown.",
+          "correct": true
+        },
+        {
+          "text": "A friend's memory of their own application year.",
+          "feedback": "The ways of admission can change in a year, and memory can fail."
+        },
+        {
+          "text": "An anonymous message on a discussion forum.",
+          "feedback": "The writer and the date cannot be checked."
+        },
+        {
+          "text": "An advertisement for a preparatory course.",
+          "feedback": "The advertiser wants to sell the course, and an advertisement does not necessarily tell everything."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-07",
+      "level": 1,
+      "text": "Which of the following is a product of the chemical industry and not a raw material?",
+      "answer": "A plastic pipe.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A plastic pipe.",
+          "feedback": "Correct: it has been made from raw materials, and plastic products belong to the chemical industry.",
+          "correct": true
+        },
+        {
+          "text": "Crude oil.",
+          "feedback": "Crude oil is a raw material that is refined."
+        },
+        {
+          "text": "Ore from a mine.",
+          "feedback": "Ore is a raw material from which substances are separated."
+        },
+        {
+          "text": "Sea water.",
+          "feedback": "Sea water is a raw material obtained from nature, not a product manufactured by industry."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-08",
+      "level": 1,
+      "text": "What does the circular economy mean?",
+      "answer": "Products and materials are kept in use for as long as possible.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Products and materials are kept in use for as long as possible.",
+          "feedback": "Correct: things are repaired, reused and recycled.",
+          "correct": true
+        },
+        {
+          "text": "All waste is burned for energy as quickly as possible.",
+          "feedback": "In burning, the material is lost from use. The circular economy aims to keep materials."
+        },
+        {
+          "text": "Products are replaced every year so that factories have enough work.",
+          "feedback": "This would increase the use of raw materials."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-2-L2-01",
+      "level": 2,
+      "text": "The names of two stages are missing from the life cycle in the picture. Which names belong in places 1 and 2?",
+      "answer": "Stage 1 is refining and stage 2 is recycling.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Stage 1 is refining and stage 2 is recycling.",
+          "feedback": "Correct: after the mine the substances are purified, and after use the battery is recycled.",
+          "correct": true
+        },
+        {
+          "text": "Stage 1 is recycling and stage 2 is refining.",
+          "feedback": "Recycling comes after use. Refining comes after the mine."
+        },
+        {
+          "text": "Stage 1 is use and stage 2 is manufacturing.",
+          "feedback": "Use and manufacturing already have their own places in the diagram."
+        }
+      ],
+      "kind": [
+        "graph",
+        "model"
+      ],
+      "figure": "ke1-2/t-aukot",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-02",
+      "level": 2,
+      "text": "The invented advertisement in the picture looks for an employee for a food laboratory. Which education best matches the tasks in the advertisement, and why?",
+      "answer": "The vocational qualification in laboratory services, because it teaches how to handle samples and solutions.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The vocational qualification in laboratory services, because it teaches how to handle samples and solutions.",
+          "feedback": "Correct: in the job in the advertisement, samples are taken and solutions are prepared, and graduates of this qualification become laboratory technicians.",
+          "correct": true
+        },
+        {
+          "text": "The vocational qualification in process industry, because it teaches how to control a factory's production.",
+          "feedback": "A process operator takes care of a factory's production. The job in the advertisement is in a laboratory: samples, solutions and measurement results."
+        },
+        {
+          "text": "A Bachelor of Engineering (AMK) degree, because only a higher education degree gets you into a laboratory.",
+          "feedback": "Graduates of the vocational qualification in laboratory services become laboratory technicians, so you can get into a laboratory without a higher education degree."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-ilmoitus",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-03",
+      "level": 2,
+      "text": "You want to know on what grounds students are admitted to a programme. Which of the sources in the picture do you trust more here, and why?",
+      "answer": "Source A, because the publisher and the time of updating are shown.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Source A, because the publisher and the time of updating are shown.",
+          "feedback": "Correct: a responsible publisher and up-to-date information matter most.",
+          "correct": true
+        },
+        {
+          "text": "Source B, because it gives a clear and encouraging answer.",
+          "feedback": "An encouraging claim is not evidence. The writer and the date cannot be checked."
+        },
+        {
+          "text": "Both equally well, because they are about the same programme.",
+          "feedback": "The same topic does not make sources equally reliable."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-lahteet",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-04",
+      "level": 2,
+      "core": true,
+      "text": "The goods exports of Finland's chemical industry were $15.8\\,\\text{bn €}$ in total in 2025. Based on the chart, what was the value of the exports of basic chemicals? Give your answer in billions of euros.",
+      "answer": 4.6,
+      "unit": "mrd €",
+      "tolerance": 0.02,
+      "figure": "ke1-2/vienti",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "hints": [
+        "Read the share of basic chemicals as a percentage from the chart.",
+        "A share of the total value is calculated by multiplying the total value by the percentage share."
+      ]
+    },
+    {
+      "id": "ke1-2-L2-05",
+      "level": 2,
+      "text": "A cleaner washes floors and surfaces with a diluted detergent every day. Which precaution suits this work best, and why?",
+      "answer": "Gloves and moisturising the hands, because wet work and detergent can irritate the skin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Gloves and moisturising the hands, because wet work and detergent can irritate the skin.",
+          "feedback": "Correct: daily wet work strains the skin, as it does when washing a milking machine. Gloves and moisturising protect it.",
+          "correct": true
+        },
+        {
+          "text": "Only a respirator, because in washing work only the lungs need protection.",
+          "feedback": "Wet work and detergent touch above all the skin of the hands, so the skin must be protected."
+        },
+        {
+          "text": "No precautions are needed, because a diluted detergent cannot irritate the skin.",
+          "feedback": "Even a diluted detergent and constant water can irritate the skin when the work is done every day."
+        }
+      ],
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-06",
+      "level": 2,
+      "text": "Aino wants to study for a laboratory occupation straight after basic education, without general upper secondary school. Which education meets these conditions?",
+      "answer": "The vocational qualification in laboratory services.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The vocational qualification in laboratory services.",
+          "feedback": "Correct: it is a vocational qualification whose graduates become laboratory technicians.",
+          "correct": true
+        },
+        {
+          "text": "Bachelor of Laboratory Services (AMK).",
+          "feedback": "It is a degree of a university of applied sciences, which you enter after upper secondary education."
+        },
+        {
+          "text": "A master's degree in chemistry at a university.",
+          "feedback": "You apply to a university after upper secondary education."
+        }
+      ],
+      "kind": [
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-07",
+      "level": 2,
+      "text": "Which of the following is an opinion and not information that can be checked in statistics or a document?",
+      "answer": "Chemistry programmes are the most interesting.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Chemistry programmes are the most interesting.",
+          "feedback": "Correct: how interesting something is depends on the person, and it cannot be checked in any one document.",
+          "correct": true
+        },
+        {
+          "text": "The exports of the chemical industry were $15.8\\,\\text{bn €}$ in 2025.",
+          "feedback": "This can be checked in statistics."
+        },
+        {
+          "text": "You can get into the chemistry programme of the University of Jyväskylä through an entrance examination.",
+          "feedback": "This can be checked in the dated admission criteria."
+        },
+        {
+          "text": "The combustion fumes of fires irritate a firefighter's respiratory tract.",
+          "feedback": "This can be checked in an expert source, such as the Finnish Institute of Occupational Health."
+        }
+      ],
+      "kind": [
+        "reasoning",
+        "error"
+      ],
+      "core": true
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-2-L3-01",
+      "level": 3,
+      "text": "A mine that would produce raw materials for batteries is being planned in a locality. Write two arguments for the mine and two against it. Also say what knowledge of chemistry would be needed before the decision. What is your own position?",
+      "answer": "Own position, two arguments on each side and the knowledge of chemistry needed.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-2-L3-02",
+      "level": 3,
+      "text": "The picture shows an invented advertisement. Write which of its claims are problematic and why. What would you like to know before believing them?",
+      "answer": "The chemical-free claim is false, and neither the safety claim nor the recommendation by researchers is justified.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-mainos2"
+    },
+    {
+      "id": "ke1-2-L3-03",
+      "level": 3,
+      "text": "You want to find out how to become a laboratory technician and what the job involves. Plan an information search. Write what information you will look for, from which sources, and how you will check that it is correct.",
+      "answer": "Two independent, dated sources and the questions to be checked.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "model"
+      ]
+    },
+    {
+      "id": "ke1-2-L3-04",
+      "level": 3,
+      "text": "The table shows how large a share of Finland's goods exports consisted of products of the chemical industry. What can you conclude from the table, and what can you not conclude from it? The publisher is the Chemical Industry Federation of Finland, and the statistics are from Finnish Customs.",
+      "answer": "The share grew from 2000 to 2010, and in 2025 it was the same as in 2010. The value or employment cannot be found out.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Share of the chemical industry in Finland's goods exports",
+        "columns": [
+          "Year",
+          "Share"
+        ],
+        "rows": [
+          [
+            "2000",
+            "$10\\,\\%$"
+          ],
+          [
+            "2010",
+            "$20\\,\\%$"
+          ],
+          [
+            "2025",
+            "$20\\,\\%$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-2-L3-05",
+      "level": 3,
+      "text": "Choose one problem of the future, for example the recycling of batteries. Write what skills in chemistry are needed to solve it, and justify your answer.",
+      "answer": "One problem, the skills needed and a justification.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "model"
+      ]
+    }
+  ]
+}

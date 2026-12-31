@@ -1,0 +1,508 @@
+{
+  "level1": [
+    {
+      "id": "ke1-2-L1-01",
+      "level": 1,
+      "text": "Missä näistä tehtävistä kampaajan on tunnettava aineet, joita hän käyttää, jotta hän osaa suojata ihonsa?",
+      "answer": "Hiusvärin levittämisessä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Hiusvärin levittämisessä.",
+          "feedback": "Oikein: hiusvärit voivat herkistää ihon, joten tarvitaan suojakäsineet.",
+          "correct": true
+        },
+        {
+          "text": "Asiakkaan ajanvarausta kirjatessa.",
+          "feedback": "Varauksen kirjaamisessa ei käsitellä aineita."
+        },
+        {
+          "text": "Peilin paikkaa valittaessa.",
+          "feedback": "Peilin paikka ei liity aineisiin."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-02",
+      "level": 1,
+      "text": "Mikä seuraavista on laborantin tyypillinen työtehtävä?",
+      "answer": "Näytteiden ottaminen ja analysointi.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Näytteiden ottaminen ja analysointi.",
+          "feedback": "Oikein: laborantti valmistaa liuoksia, ottaa näytteitä ja analysoi niitä.",
+          "correct": true
+        },
+        {
+          "text": "Potilaiden lääkehoidon päättäminen.",
+          "feedback": "Lääkehoidosta päättää lääkäri."
+        },
+        {
+          "text": "Tehtaan valmistuslinjan ohjaaminen valvomosta.",
+          "feedback": "Tehtaan valmistusta ohjaa prosessinhoitaja. Laborantti tutkii näytteitä laboratoriossa."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-03",
+      "level": 1,
+      "text": "Kuvassa on laboratorioväline. Mihin sitä käytetään?",
+      "answer": "Tietyn nestemäärän mittaamiseen ja siirtämiseen.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Tietyn nestemäärän mittaamiseen ja siirtämiseen.",
+          "feedback": "Oikein: viiva näyttää, paljonko nestettä putkeen on imetty.",
+          "correct": true
+        },
+        {
+          "text": "Kiinteän aineen punnitsemiseen.",
+          "feedback": "Punnitsemiseen käytetään vaakaa."
+        },
+        {
+          "text": "Kiinteän aineen erottamiseen nesteestä.",
+          "feedback": "Tähän sopii suodatus suppilolla ja suodatinpaperilla."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-2/t-pipetti",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-04",
+      "level": 1,
+      "text": "Mihin akun elinkaaren vaiheeseen kuvan tilanne kuuluu?",
+      "answer": "Kierrätykseen.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kierrätykseen.",
+          "feedback": "Oikein: vanha puhelin kerätään erikseen, jotta materiaaleja saadaan takaisin.",
+          "correct": true
+        },
+        {
+          "text": "Jalostukseen.",
+          "feedback": "Jalostuksessa malmista erotetaan ja puhdistetaan aineita. Kuvassa puhelin viedään keräykseen."
+        },
+        {
+          "text": "Valmistukseen.",
+          "feedback": "Valmistuksessa akku kootaan tehtaassa. Kuvassa vanha puhelin pannaan keräyslaatikkoon."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "figure": "ke1-2/t-vaihe",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-05",
+      "level": 1,
+      "text": "Kuvan opintopolkukartasta puuttuu yhden koulutuksen nimi. Se on käytännönläheinen korkeakoulu, josta voi valmistua esimerkiksi insinööriksi. Mikä nimi kuuluu kysymysmerkin kohdalle?",
+      "answer": "Ammattikorkeakoulu.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Ammattikorkeakoulu.",
+          "feedback": "Oikein: insinööri (AMK) valmistuu ammattikorkeakoulusta.",
+          "correct": true
+        },
+        {
+          "text": "Lukio.",
+          "feedback": "Lukio on toisella asteella. Toinen aste tulee peruskoulun jälkeen ja ennen korkeakouluja."
+        },
+        {
+          "text": "Ammatillinen perustutkinto.",
+          "feedback": "Ammatillinen perustutkinto on toisen asteen koulutus, ei korkeakoulu."
+        }
+      ],
+      "kind": [
+        "graph"
+      ],
+      "figure": "ke1-2/t-polku",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-06",
+      "level": 1,
+      "text": "Haluat tietää, millä tavoilla kemian koulutukseen valitaan nyt. Mikä lähde on luotettavin?",
+      "answer": "Opintopolun tämän vuoden valintaperuste.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Opintopolun tämän vuoden valintaperuste.",
+          "feedback": "Oikein: se on virallinen ja koulutuskohtainen, ja päivämäärä näkyy.",
+          "correct": true
+        },
+        {
+          "text": "Kaverin kertoma muisto omasta hakuvuodestaan.",
+          "feedback": "Valintatavat voivat muuttua vuodessa, ja muisti voi pettää."
+        },
+        {
+          "text": "Keskustelupalstan nimetön viesti.",
+          "feedback": "Kirjoittajaa ja päivämäärää ei voi tarkistaa."
+        },
+        {
+          "text": "Valmennuskurssin mainos.",
+          "feedback": "Mainostaja haluaa myydä kurssin. Mainos ei välttämättä kerro kaikkea."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-07",
+      "level": 1,
+      "text": "Mikä seuraavista on kemianteollisuuden tuote eikä raaka-aine?",
+      "answer": "Muoviputki.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Muoviputki.",
+          "feedback": "Oikein: se on valmistettu raaka-aineista, ja muovituotteet kuuluvat kemianteollisuuteen.",
+          "correct": true
+        },
+        {
+          "text": "Raakaöljy.",
+          "feedback": "Raakaöljy on raaka-aine, jota jalostetaan."
+        },
+        {
+          "text": "Kaivoksen malmi.",
+          "feedback": "Malmi on raaka-aine, josta aineita erotetaan."
+        },
+        {
+          "text": "Merivesi.",
+          "feedback": "Merivesi on luonnosta saatava raaka-aine, ei teollisuuden valmistama tuote."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L1-08",
+      "level": 1,
+      "text": "Mitä kiertotalous tarkoittaa?",
+      "answer": "Tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään.",
+          "feedback": "Oikein: korjataan, käytetään uudelleen ja kierrätetään.",
+          "correct": true
+        },
+        {
+          "text": "Kaikki jäte poltetaan energiaksi mahdollisimman nopeasti.",
+          "feedback": "Poltossa materiaali häviää käytöstä. Kiertotalous pyrkii säilyttämään materiaalit."
+        },
+        {
+          "text": "Tuotteet uusitaan joka vuosi, jotta tehtaissa riittää työtä.",
+          "feedback": "Tämä lisäisi raaka-aineiden käyttöä."
+        }
+      ],
+      "kind": [
+        "concept"
+      ],
+      "core": true
+    }
+  ],
+  "level2": [
+    {
+      "id": "ke1-2-L2-01",
+      "level": 2,
+      "text": "Kuvan elinkaaresta puuttuu kahden vaiheen nimi. Mitkä nimet kuuluvat kohtiin 1 ja 2?",
+      "answer": "Vaihe 1 on jalostus ja vaihe 2 kierrätys.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Vaihe 1 on jalostus ja vaihe 2 kierrätys.",
+          "feedback": "Oikein: kaivoksen jälkeen aineet puhdistetaan, ja käytön jälkeen akku kierrätetään.",
+          "correct": true
+        },
+        {
+          "text": "Vaihe 1 on kierrätys ja vaihe 2 jalostus.",
+          "feedback": "Kierrätys tulee käytön jälkeen. Kaivoksen jälkeen tulee jalostus."
+        },
+        {
+          "text": "Vaihe 1 on käyttö ja vaihe 2 valmistus.",
+          "feedback": "Käyttö ja valmistus näkyvät jo kaaviossa omilla paikoillaan."
+        }
+      ],
+      "kind": [
+        "graph",
+        "model"
+      ],
+      "figure": "ke1-2/t-aukot",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-02",
+      "level": 2,
+      "text": "Kuvassa on keksitty ilmoitus, jossa haetaan työntekijää elintarvikelaboratorioon. Mikä koulutus sopii parhaiten ilmoituksen työtehtäviin, ja miksi?",
+      "answer": "Laboratorioalan perustutkinto, koska siinä opitaan näytteiden ja liuosten käsittelyä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Laboratorioalan perustutkinto, koska siinä opitaan näytteiden ja liuosten käsittelyä.",
+          "feedback": "Oikein: ilmoituksen työssä otetaan näytteitä ja valmistetaan liuoksia, ja perustutkinnosta valmistuu laborantti.",
+          "correct": true
+        },
+        {
+          "text": "Prosessiteollisuuden perustutkinto, koska siinä opitaan ohjaamaan tehtaan valmistusta.",
+          "feedback": "Prosessinhoitaja huolehtii tehtaan valmistuksesta. Ilmoituksen työ on laboratoriossa: näytteitä, liuoksia ja mittaustuloksia."
+        },
+        {
+          "text": "Insinöörin (AMK) tutkinto, koska laboratorioon pääsee vain korkeakoulututkinnolla.",
+          "feedback": "Laboratorioalan perustutkinnosta valmistuu laborantti, joten laboratorioon voi päästä ilman korkeakoulututkintoa."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-ilmoitus",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-03",
+      "level": 2,
+      "text": "Haluat tietää, millä perusteella koulutukseen valitaan opiskelijoita. Kumpaan kuvan lähteistä luotat tässä asiassa enemmän, ja miksi?",
+      "answer": "Lähde A, koska julkaisija ja päivitysaika näkyvät.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Lähde A, koska julkaisija ja päivitysaika näkyvät.",
+          "feedback": "Oikein: tärkeintä on, että julkaisija vastaa tiedosta ja tieto on ajan tasalla.",
+          "correct": true
+        },
+        {
+          "text": "Lähde B, koska se antaa selvän ja rohkaisevan vastauksen.",
+          "feedback": "Rohkaiseva väite ei ole näyttö. Kirjoittajaa ja päivämäärää ei voi tarkistaa."
+        },
+        {
+          "text": "Kumpikin yhtä hyvin, koska ne kertovat samasta koulutuksesta.",
+          "feedback": "Sama aihe ei tee lähteitä yhtä luotettaviksi."
+        }
+      ],
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-lahteet",
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-04",
+      "level": 2,
+      "core": true,
+      "text": "Vuonna 2025 Suomen kemianteollisuuden tavaravienti oli yhteensä $15{,}8\\,\\text{mrd €}$. Kuinka suuri oli peruskemian viennin arvo kaavion perusteella? Anna vastaus miljardeina euroina.",
+      "answer": 4.6,
+      "unit": "mrd €",
+      "tolerance": 0.02,
+      "figure": "ke1-2/vienti",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "hints": [
+        "Lue kaaviosta peruskemian osuus prosentteina.",
+        "Osuus kokonaisarvosta lasketaan niin, että kokonaisarvo kerrotaan prosenttiosuudella."
+      ]
+    },
+    {
+      "id": "ke1-2-L2-05",
+      "level": 2,
+      "text": "Siivooja pesee joka päivä lattioita ja pintoja laimennetulla pesuaineella. Laimennettu tarkoittaa, että pesuaineeseen on lisätty vettä. Mikä varotoimi sopii tähän työhön parhaiten, ja miksi?",
+      "answer": "Käsineet ja käsien rasvaus, koska märkä työ ja pesuaine voivat ärsyttää ihoa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Käsineet ja käsien rasvaus, koska märkä työ ja pesuaine voivat ärsyttää ihoa.",
+          "feedback": "Oikein: päivittäinen märkä työ rasittaa ihoa, kuten lypsykoneen pesussakin. Käsineet ja rasvaus suojaavat sitä.",
+          "correct": true
+        },
+        {
+          "text": "Pelkkä hengityksensuojain, koska pesutyössä vain keuhkot tarvitsevat suojaa.",
+          "feedback": "Märkä työ ja pesuaine koskettavat ennen kaikkea käsien ihoa, joten iho on suojattava."
+        },
+        {
+          "text": "Varotoimia ei tarvita, koska laimennettu pesuaine ei voi ärsyttää ihoa.",
+          "feedback": "Laimennettukin pesuaine ja jatkuva vesi voivat ärsyttää ihoa, kun työtä tehdään joka päivä."
+        }
+      ],
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-06",
+      "level": 2,
+      "text": "Aino haluaa opiskella laboratorioammattiin heti peruskoulun jälkeen, ilman lukiota. Mikä koulutus sopii näihin ehtoihin?",
+      "answer": "Laboratorioalan perustutkinto.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Laboratorioalan perustutkinto.",
+          "feedback": "Oikein: se on ammatillinen perustutkinto, josta valmistuu laborantti.",
+          "correct": true
+        },
+        {
+          "text": "Laboratorioanalyytikko (AMK).",
+          "feedback": "Se on ammattikorkeakoulututkinto, johon tullaan toisen asteen koulutuksen jälkeen."
+        },
+        {
+          "text": "Kemian maisterin tutkinto yliopistossa.",
+          "feedback": "Yliopistoon haetaan toisen asteen koulutuksen jälkeen."
+        }
+      ],
+      "kind": [
+        "reasoning"
+      ],
+      "core": true
+    },
+    {
+      "id": "ke1-2-L2-07",
+      "level": 2,
+      "text": "Mikä näistä on mielipide? Mielipidettä ei voi tarkistaa tilastosta tai asiakirjasta, mutta tiedon voi.",
+      "answer": "Kemian koulutukset ovat kiinnostavimpia.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kemian koulutukset ovat kiinnostavimpia.",
+          "feedback": "Oikein: kiinnostavuus riippuu ihmisestä, eikä sitä voi tarkistaa yhdestä asiakirjasta.",
+          "correct": true
+        },
+        {
+          "text": "Kemianteollisuuden vienti oli $15{,}8\\,\\text{mrd €}$ vuonna 2025.",
+          "feedback": "Tämän voi tarkistaa tilastosta."
+        },
+        {
+          "text": "Jyväskylän yliopiston kemian koulutukseen voi päästä pääsykokeella.",
+          "feedback": "Tämän voi tarkistaa päivätystä valintaperusteesta."
+        },
+        {
+          "text": "Tulipalojen savukaasut ärsyttävät pelastajan hengitysteitä.",
+          "feedback": "Tämän voi tarkistaa asiantuntijalähteestä, kuten Työterveyslaitokselta."
+        }
+      ],
+      "kind": [
+        "reasoning",
+        "error"
+      ],
+      "core": true
+    }
+  ],
+  "level3": [
+    {
+      "id": "ke1-2-L3-01",
+      "level": 3,
+      "text": "Paikkakunnalle suunnitellaan kaivosta, josta saataisiin akkujen raaka-aineita. Kirjoita kaksi perustetta kaivoksen puolesta ja kaksi sitä vastaan. Kerro myös, mitä kemian tietoa tarvittaisiin ennen päätöstä. Mikä on oma mielipiteesi eli kantasi?",
+      "answer": "Oma kanta, kaksi perustetta molemmilta puolilta ja tarvittava kemian tieto.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "ke1-2-L3-02",
+      "level": 3,
+      "text": "Kuvassa on keksitty mainos. Kirjoita, mitkä mainoksen väitteet ovat ongelmallisia ja miksi. Mitä haluaisit tietää ennen kuin uskoisit ne?",
+      "answer": "Kemikaaliton-väite on virheellinen, eikä turvallisuusväitettä tai tutkijoiden suositusta perustella.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "error",
+        "reasoning"
+      ],
+      "figure": "ke1-2/t-mainos2"
+    },
+    {
+      "id": "ke1-2-L3-03",
+      "level": 3,
+      "text": "Haluat selvittää, miten laborantiksi pääsee ja mitä työssä tehdään. Suunnittele, miten etsit tietoa. Kirjoita, mitä tietoja haet, mistä lähteistä ja miten tarkistat, että tiedot pitävät paikkansa.",
+      "answer": "Kaksi riippumatonta, päivättyä lähdettä ja tarkistettavat kysymykset.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "experiment",
+        "model"
+      ]
+    },
+    {
+      "id": "ke1-2-L3-04",
+      "level": 3,
+      "text": "Taulukko näyttää, kuinka suuri osa Suomen tavaraviennistä oli kemianteollisuuden tuotteita. Mitä taulukon perusteella voi päätellä? Mitä siitä ei voi päätellä? Julkaisija on Kemianteollisuus ry, ja tilastot ovat Tullilta.",
+      "answer": "Osuus kasvoi vuosina 2000–2010, ja 2025 se oli sama kuin 2010. Arvo tai työllisyys ei selviä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "data": {
+        "caption": "Kemianteollisuuden osuus Suomen tavaraviennistä",
+        "columns": [
+          "Vuosi",
+          "Osuus"
+        ],
+        "rows": [
+          [
+            "2000",
+            "$10\\,\\%$"
+          ],
+          [
+            "2010",
+            "$20\\,\\%$"
+          ],
+          [
+            "2025",
+            "$20\\,\\%$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ke1-2-L3-05",
+      "level": 3,
+      "text": "Valitse yksi tulevaisuuden ongelma, esimerkiksi akkujen kierrätys. Kirjoita, mitä kemian osaamista sen ratkaisemiseen tarvitaan, ja perustele vastauksesi.",
+      "answer": "Yksi ongelma, tarvittavat taidot ja perustelu.",
+      "unit": "",
+      "tolerance": 0.02,
+      "kind": [
+        "reasoning",
+        "model"
+      ]
+    }
+  ]
+}
