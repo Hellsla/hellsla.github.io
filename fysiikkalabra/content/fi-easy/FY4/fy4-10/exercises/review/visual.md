@@ -1,17 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: cefe08ebf4d023d4
+VERDICT: PASS
+CONTENT-HASH: 36bb40faffa0ec28
+SCOPE: delta added-exercise from b3c39d3b61a55dbe base 9922ac031838
 
 ## Blocking
-- [Major] exercises.json fy4-10-L1-09 choice 2 feedback — "Liikemäärät yhteensä pysyvät samana." — number agreement error — "Yhteenlaskettu liikemäärä pysyy samana."
-- [Major] exercises.json fy4-10-L1-09 choice 4 feedback — "Kimmottomassa törmäyksessä (vaunut eivät kimpoa ennalleen) osa liike-energiasta muuttuu muuksi energiaksi." — "kimpoa ennalleen" means nothing; an S2 reader cannot learn the term from it — "Kimmottomassa törmäyksessä (törmäys, jossa liike-energia ei säily) osa liike-energiasta muuttuu muuksi energiaksi."
-- [Major] exercises.json fy4-10-L1-09 text — "Miksi vaunujen liikemäärät yhteensä ovat törmäyksen jälkeen samat kuin ennen sitä?" — not said this way — "Miksi vaunujen yhteenlaskettu liikemäärä on törmäyksen jälkeen sama kuin ennen törmäystä?"
 
 ## Polish
-- [Minor] fy4-10-L1-09 correct option — "joten muutokset kumoavat toisensa" does not say which changes — "joten liikemäärien muutokset kumoavat toisensa".
+- [Minor] fy4-10-L1-09 correct option: "joten muutokset kumoavat toisensa" — "joten liikemäärien muutokset kumoavat toisensa".
 
 ## Checked
-- Own element captures from preview/fi-easy, solution and hint opened, 360 and 1280 px: L1-09 (no figure).
-- No .katex-error, no overflow. Wrong-option feedback judged from the source. Packet captures not opened.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-09 (all three rewritten sentences correct). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

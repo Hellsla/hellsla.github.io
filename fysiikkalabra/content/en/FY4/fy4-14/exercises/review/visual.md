@@ -1,14 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 05b425835ea727c6
+VERDICT: PASS
+CONTENT-HASH: dbdb3edf2be4c84e
 
 ## Blocking
-- [Major] exercises L1-10 question — "Which option shows correctly the forces acting on the rising ball?" — unidiomatic word order in the question itself — write "Which option correctly shows the forces acting on the rising ball?".
 
 ## Polish
-None.
+- [Minor] figures.json, alt texts of fy4-14/laki-alas, -ylos, -heitto — they say "F_v" while the drawings are labelled F_d — write F_d.
 
 ## Checked
-- Own element captures of preview/en/fy4-14.html at 360 and 1280 px, details and solutions open: L1-10 with its four choice figures, L1-05, L1-08 and the changed diagrams of L2-04, L2-08, L3-02, L3-03; other F_v to F_d changes read in the diff only. No .katex-error, no horizontal overflow.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-10 with its four choice figures (question fixed, labels F_d); the other F_v to F_d changes read in the diff. No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
