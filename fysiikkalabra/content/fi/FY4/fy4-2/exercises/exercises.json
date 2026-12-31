@@ -200,7 +200,7 @@
     {
       "id": "fy4-2-L1-12",
       "level": 1,
-      "text": "Opiskelija pudotti pientä teräskuulaa levosta korkeudelta $1{,}20\\,\\text{m}$ ja mittasi putoamisajan valoporteilla kolme kertaa. Mitatut ajat olivat $0{,}497\\,\\text{s}$, $0{,}492\\,\\text{s}$ ja $0{,}493\\,\\text{s}$. Ilmanvastus jätetään huomiotta.\n\nMääritä putoamiskiihtyvyys aikojen keskiarvon avulla.",
+      "text": "Opiskelija päästi pienen teräskuulan putoamaan levosta ylemmän valoportin kohdalta. Alempi valoportti oli $1{,}20\\,\\text{m}$ alempana. Mitatut putoamisajat olivat $0{,}497\\,\\text{s}$, $0{,}492\\,\\text{s}$ ja $0{,}493\\,\\text{s}$. Ilmanvastus jätetään huomiotta.\n\nMääritä putoamiskiihtyvyys aikojen keskiarvon avulla.",
       "answer": 9.83,
       "unit": "m/s²",
       "tolerance": 0.02,

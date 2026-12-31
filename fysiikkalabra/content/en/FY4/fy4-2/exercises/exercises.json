@@ -200,7 +200,7 @@
     {
       "id": "fy4-2-L1-12",
       "level": 1,
-      "text": "A student dropped a small steel ball from rest from a height of $1.20\\,\\text{m}$ and measured the fall time three times with photogates. The measured times were $0.497\\,\\text{s}$, $0.492\\,\\text{s}$ and $0.493\\,\\text{s}$. Air resistance is neglected.\n\nDetermine the acceleration of free fall using the average of the times.",
+      "text": "A student released a small steel ball from rest at the upper photogate. The lower photogate was $1.20\\,\\text{m}$ below it. The measured fall times were $0.497\\,\\text{s}$, $0.492\\,\\text{s}$ and $0.493\\,\\text{s}$. Air resistance is neglected.\n\nDetermine the acceleration of free fall using the average of the times.",
       "answer": 9.83,
       "unit": "m/s²",
       "tolerance": 0.02,
