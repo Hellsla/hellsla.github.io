@@ -356,10 +356,24 @@ with sync_playwright() as pw:
         text = (SITE / f"{ch}.html").read_text()
         missing = [h for h in hrefs if f'id="{h.split("#")[1]}"' not in text]
         expect(f"{ch}: three goals, every link leads to a place on the chapter", page.locator(".oh-goal").count() == 3 and hrefs and not missing, missing)
+    def with_unmeasured_goal(route):   # every fy4 goal has tasks now: the test empties one goal's tasks in the page's data
+        response = route.fetch()
+
+        def empty(m):
+            data = json.loads(m.group(2))
+            data["chapters"]["fy4-7"]["goals"][2]["main"] = []
+            return m.group(1) + json.dumps(data).replace("</", "<\\/") + m.group(3)
+
+        route.fulfill(response=response, body=re.sub(r'(<script[^>]*id="fl-ohjaus"[^>]*>)(.*?)(</script>)', empty, response.text(), count=1, flags=re.S))
+
+    page.route("**/FY4.html*", with_unmeasured_goal)
+    page.reload(); page.wait_for_load_state("load")
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     page.click('.oh-col[data-ch="fy4-7"]')
     page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
     none = page.locator(".oh-goal").nth(2)
     expect("a goal no task measures: theory and example, no task offered", "Kertaa teoria ja esimerkki" in none.inner_text() and none.locator(".oh-go").count() == 0, none.inner_text())
+    page.unroute("**/FY4.html*", with_unmeasured_goal)
     page.set_viewport_size({"width": 390, "height": 800})
     for url in ("fy4-2.html#teoria-t1", "fy4-4.html#teoria-t2"):   # "Lue teoria": the heading is not left under the sticky stage bar
         page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(900)
