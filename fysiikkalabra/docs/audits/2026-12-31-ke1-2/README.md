@@ -9,4 +9,6 @@ Puhelin 390 px (2×) ja kannettava 1280 px, rakennetusta esikatselusivusta (`pre
 Kierros 2 oli samojen kolmen arvioijan **delta-tarkistus** (koordinaattorin päätös 2026-12-31, arvioijien kontekstiraja 600 k): he lukivat korjausten diffin
 ja korjausten jälkeiset kaappaukset (ulkoasu vain muuttuneet kohdat), eivät koko lukua uudelleen, vaikka `reviews.py` ehdotti täyttä katselmusta. Kaikki kuusi
 raporttia ovat PASS (luku `e40f5fa44a5dadfb`, tehtävät `255e7c245f64979a`). L2-02 ja L2-05 arvioitiin kokonaan, koska ne kirjoitettiin uudelleen.
-Turvallisuuslauseet odottavat opettajan hyväksyntää.
+Kierros 3 (koordinaattorin palaute: ihmisfiguurit B 1106 -tyyliin, tekstikorjaukset; raja 680 k) oli samoin delta: kemia ja pedagogiikka lukivat
+tekstin muutokset, ulkoasu muuttuneet kuvat. Kaikki PASS (luku `15ff93dc85f56138`, tehtävät `7fd1c95c9f640b79`).
+Uudet ihmiskuvat: `nyt-uusi-ihmiskuvat.jpg` (NYT/UUSI, opettajalle). Turvallisuuslauseet odottavat opettajan hyväksyntää.
