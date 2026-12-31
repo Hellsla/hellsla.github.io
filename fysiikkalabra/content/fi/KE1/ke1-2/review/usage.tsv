@@ -1,7 +1,8 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
-2026-12-31T02:39Z	ke1-2	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	2652351	38	18919	2067056	566338	208568	17	3400	30		3.6236	transcript	6d5794d2c19b
-2026-12-31T02:39Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	8039434	84	80135	6685078	1274137	279870	39	3719	61		5.3239	transcript	6d8f42c018d7
-2026-12-31T02:39Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	fix	1	1672912	30	16425	1499383	157074	158088	15	432	26		0.8569	transcript	bca519f87115
-2026-12-31T02:39Z	ke1-2	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	3817462	62	25582	3268300	523518	205585	28	3405	89		2.2184	transcript	9ae0055b7e2b
-2026-12-31T02:39Z	ke1-2	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	1545916	34	16708	1145521	383653	147959	15	3392	30		1.3554	transcript	5343e9244dfc
-2026-12-31T02:39Z	ke1-2	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	3	27447857	283	65149	26944739	437686	252711	132	12430	138		7.7917	transcript	54ba583ff697
+2026-12-31T03:05Z	ke1-2	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	3744361	50	22637	2929630	792044	226390	22	4888	35		4.9991	transcript	6d5794d2c19b
+2026-12-31T03:05Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	draft	1	8039434	84	80135	6685078	1274137	279870	39	3719	61		5.3239	transcript	6d8f42c018d7
+2026-12-31T03:05Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	fix	1	1672912	30	16425	1499383	157074	158088	15	432	26		0.8569	transcript	bca519f87115
+2026-12-31T03:05Z	ke1-2	KE1	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	full	1	5741168	82	29530	4966525	745031	221889	37	4944	101		3.1513	transcript	9ae0055b7e2b
+2026-12-31T03:05Z	ke1-2	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	2618322	50	19153	2057069	542050	158718	22	4883	37		1.9582	transcript	5343e9244dfc
+2026-12-31T03:05Z	ke1-2	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	4	33245321	331	72835	32714794	457361	272387	154	13895	155		9.1014	transcript	54ba583ff697
+2026-12-31T03:05Z	ke1-2	KE1	developer	develop	claude-sonnet-5-6	medium	fix	4	1682011	42	12024	1559614	110331	111333	20	295	24		0.7081	transcript	9996cdcafe69
