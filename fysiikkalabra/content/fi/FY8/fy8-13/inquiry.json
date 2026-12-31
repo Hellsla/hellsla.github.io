@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Säteilyannoksen suureet ja säteilyturvallisuus: absorboitunut annos $D = \\tfrac{E}{m}$ grayna, säteilyn ja kudosten painotuskertoimet ja efektiivinen annos sieverteinä, suomalaisen keskimääräinen annos ja radon STUKin luvuin sekä suojautuminen ajalla, etäisyydellä (neliölaki) ja suojalla (puoliintumispaksuus).",
   "learn": [
-    "laskemaan absorboituneen, ekvivalentti- ja efektiivisen annoksen painotuskertoimien avulla.",
+    "laskemaan absorboituneen annoksen sekä painotuskertoimien avulla ekvivalenttiannoksen ja efektiivisen annoksen.",
     "selittämään, mistä suomalaisen säteilyannos tulee ja miksi sen suurin lähde antaa niin suuren annoksen.",
     "laskemaan, miten aika, etäisyys ja suoja pienentävät gammasäteilyn annosta."
   ],
@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Suomalainen saa vuodessa keskimäärin noin $5{,}9\\,\\text{mSv}$ säteilyannoksen. Ydinvoimalaitosten osuus siitä on häviävän pieni. Mistä loput tulevat: sairaaloiden tutkimuksista, avaruudesta, maasta jalkojemme alta vai jostain muualta? Toisaalta ydinvoimalan huoltotyöntekijä työskentelee säteilylähteiden lähellä, ja hänen annoksensa on silti pidettävä alle säädetyn rajan.",
+      "text": "Suomalainen saa vuodessa keskimäärin noin $5{,}9\\,\\text{mSv}$:n säteilyannoksen. Ydinvoimalaitosten osuus siitä on häviävän pieni. Mistä loput tulevat: sairaaloiden tutkimuksista, avaruudesta, maasta jalkojemme alta vai jostain muualta? Toisaalta ydinvoimalan huoltotyöntekijä työskentelee säteilylähteiden lähellä, ja hänen annoksensa on silti pidettävä alle säädetyn rajan.",
       "question": "Mistä suomalaisen säteilyannos tulee, ja miten säteilylähteen lähellä työskentelevä voi pitää oman annoksensa pienenä?"
     },
     {
@@ -99,7 +99,7 @@
       "id": "ennuste-3",
       "stage": "ennusta",
       "type": "choice",
-      "title": "Ennuste 3: suurin annoksen lähde",
+      "title": "Ennuste 3: annoksen suurin lähde",
       "prompt": "Mistä lähteestä suomalainen saa keskimäärin suurimman osan vuotuisesta säteilyannoksestaan?",
       "justify": true,
       "reveal": {
@@ -114,7 +114,7 @@
         },
         {
           "text": "Röntgenkuvauksista ja muista lääketieteellisistä tutkimuksista.",
-          "feedback": "Terveydenhuollon tutkimukset antavat keskimäärin noin $0{,}8\\,\\text{mSv}$ vuodessa. Sisäilman radon antaa noin $4\\,\\text{mSv}$ eli noin viisinkertaisesti."
+          "feedback": "Terveydenhuollon tutkimukset antavat keskimäärin noin $0{,}8\\,\\text{mSv}$ vuodessa. Sisäilman radon antaa noin $4\\,\\text{mSv}$ eli noin viisi kertaa niin paljon."
         },
         {
           "text": "Maaperän ja kallion gammasäteilystä, joka tulee ulkoa kehoon.",
@@ -130,8 +130,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Gammasäteilylähde on lyijyastiassa. Siirrä säteilymittaria, lisää lyijyä lähteen ja mittarin väliin ja juoksuta oleskeluaikaa. Seuraa annosnopeutta $\\dot{H}$ ja kertyvää annosta $H$.",
-      "howto": "*Etäisyys* siirtää mittaria $1{,}0$–$4{,}0\\,\\text{m}$:n päähän lähteestä $0{,}5\\,\\text{m}$:n välein, ja *Lyijyä* asettaa lyijylevyn paksuudeksi $0$–$30\\,\\text{mm}$. *Käynnistä aika* juoksuttaa oleskeluaikaa $0$–$60\\,\\text{min}$, ja *Tauko* pysäyttää sen; aikaa voi myös siirtää liukusäätimellä. Kuvassa lähteestä lentää fotoneja oransseina pisteinä. Lyijyyn absorboituva fotoni välähtää lyijyssä, ja mittarin ikkunaan osuva saa ikkunan välähtämään. Mittarin yläpuolella on sen näyttämä annosnopeus. *Nopeus* muuttaa vain ajan ja fotonien kulun tahtia.",
+      "text": "Gammasäteilylähde on lyijyastiassa. Siirrä säteilymittaria, lisää lyijyä lähteen ja mittarin väliin ja käynnistä oleskeluaika. Seuraa annosnopeutta $\\dot{H}$ ja kertyvää annosta $H$.",
+      "howto": "*Etäisyys* siirtää mittaria $1{,}0$–$4{,}0\\,\\text{m}$:n päähän lähteestä $0{,}5\\,\\text{m}$:n välein, ja *Lyijyä* asettaa lyijylevyn paksuudeksi $0$–$30\\,\\text{mm}$. *Käynnistä aika* kasvattaa oleskeluaikaa välillä $0$–$60\\,\\text{min}$, ja *Tauko* pysäyttää sen; aikaa voi myös siirtää liukusäätimellä. Kuvassa lähteestä lentää fotoneja oransseina pisteinä. Lyijyyn absorboituva fotoni välähtää lyijyssä, ja mittarin ikkunaan osuva saa ikkunan välähtämään. Mittarin yläpuolella on sen näyttämä annosnopeus. *Nopeus* muuttaa vain ajan ja fotonien kulun tahtia.",
       "model": "Lähde on pistemäinen gammasäteilyn mallilähde, jonka annosnopeus on $40{,}0\\,\\mu\\text{Sv/h}$ $1{,}0\\,\\text{m}$:n etäisyydellä ilman suojaa. Lyijyn puoliintumispaksuus on mallissa $d_{1/2} = 6{,}0\\,\\text{mm}$. Malli olettaa, ettei ilma vaimenna säteilyä eikä lyijyssä sironneita fotoneja pääse läpi. Taustasäteily ei ole mukana. Kuvan fotonit havainnollistavat mallia, mutta lukemat on laskettu: ne ovat mallin arvoja eivätkä mittauksia. Kuva on kaksiulotteinen, joten mittariin osuvien fotonien määrä vähenee kuvassa hitaammin kuin todellisuudessa.",
       "calc": "Lähteestä fotonit lähtevät tasaisesti kaikkiin suuntiin. Etäisyydellä $r$ ne jakautuvat pallon pinnalle $4\\pi r^2$, joten mittarin ikkunaan osuu osuus $\\tfrac{A}{4\\pi r^2}$, missä $A$ on ikkunan ala. Siksi annosnopeus on $\\dot{H} = 40{,}0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{1\\,\\text{m}}{r}\\right)^2$ ilman suojaa. Lyijy päästää läpi osuuden $\\left(\\tfrac{1}{2}\\right)^{d/6{,}0\\,\\text{mm}}$, joka näkyy lukemissa prosentteina. Annos on $H = \\dot{H} t$, kun aika muutetaan tunneiksi: $1\\,\\text{min} = \\tfrac{1}{60}\\,\\text{h}$."
     },
@@ -306,7 +306,7 @@
           "feedback": "Kerroit annosnopeuden yksikössä $\\mu\\text{Sv/h}$ minuuttimäärällä $15$. Muuta aika tunneiksi: $15{,}0\\,\\text{min} = 0{,}250\\,\\text{h}$."
         }
       ],
-      "solution": "**Annettu:** annosnopeus $\\dot{H}_1 = 1{,}80\\,\\text{mSv/h}$ etäisyydellä $r_1 = 1{,}00\\,\\text{m}$, työpisteen etäisyys $r_2 = 3{,}00\\,\\text{m}$, lyijyä $d = 12{,}0\\,\\text{mm}$, puoliintumispaksuus $d_{1/2} = 6{,}00\\,\\text{mm}$, työaika $t = 15{,}0\\,\\text{min}$\n\n**Kysytty:** työntekijän annos $H$ mikrosieverteinä\n\n**Periaate:** Lähde on pieni ja ilma vaimentaa gammasäteilyä vähän, joten annosnopeus pienenee etäisyyden neliön mukaan. Lyijy vaimentaa sen jälkeen osuuden, jonka puoliintumispaksuus määrää: jokainen $6{,}00\\,\\text{mm}$ puolittaa annosnopeuden. Annosnopeus pysyy työpisteessä vakiona, joten annos on annosnopeus kertaa aika.\n\n**Kaava:** $\\dot{H}_2 = \\dot{H}_1 \\left(\\tfrac{r_1}{r_2}\\right)^2$, suojan takana $\\dot{H} = \\dot{H}_2 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$ ja $H = \\dot{H} t$, joten $H = \\dot{H}_1 \\left(\\tfrac{r_1}{r_2}\\right)^2 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} t$\n\n**Muunnokset:** $1{,}80\\,\\text{mSv/h} = 1{,}80 \\cdot 1000\\,\\mu\\text{Sv/h} = 1800\\,\\mu\\text{Sv/h}$ ja $t = 15{,}0\\,\\text{min} = 15 \\cdot \\tfrac{1}{60}\\,\\text{h} = 0{,}250\\,\\text{h}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nH &= 1800\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{1{,}00\\,\\text{m}}{3{,}00\\,\\text{m}}\\right)^2 \\\\\n&\\cdot \\left(\\tfrac{1}{2}\\right)^{12{,}0\\,\\text{mm} / 6{,}00\\,\\text{mm}} \\\\\n&\\cdot 0{,}250\\,\\text{h} \\\\\n&= 1800\\,\\mu\\text{Sv/h} \\cdot \\tfrac{1}{9} \\cdot \\tfrac{1}{4} \\cdot 0{,}250\\,\\text{h} \\\\\n&= 50{,}0\\,\\mu\\text{Sv/h} \\cdot 0{,}250\\,\\text{h} \\\\\n&= 12{,}5\\,\\mu\\text{Sv}\n\\end{aligned}\n$$\n\n**Vastaus:** $12{,}5\\,\\mu\\text{Sv}$, kolme merkitsevää numeroa, koska kaikilla lähtöarvoilla ($1{,}80\\,\\text{mSv/h}$, $1{,}00\\,\\text{m}$, $3{,}00\\,\\text{m}$, $12{,}0\\,\\text{mm}$ ja $6{,}00\\,\\text{mm}$) on kolme merkitsevää numeroa.\n\n**Järkevyys:** Etäisyys pienentää annosnopeuden yhdeksäsosaan ja lyijy vielä neljäsosaan, yhteensä $36$-osaan: $1800 : 36 = 50\\,\\mu\\text{Sv/h}$. Neljännestunnissa kertyy neljäsosa tästä. Annos on alle tuhannesosa säteilytyöntekijän vuosirajasta $20\\,\\text{mSv}$, mikä sopii suunniteltuun työhön."
+      "solution": "**Annettu:** annosnopeus $\\dot{H}_1 = 1{,}80\\,\\text{mSv/h}$ etäisyydellä $r_1 = 1{,}00\\,\\text{m}$, työpisteen etäisyys $r_2 = 3{,}00\\,\\text{m}$, lyijyä $d = 12{,}0\\,\\text{mm}$, puoliintumispaksuus $d_{1/2} = 6{,}00\\,\\text{mm}$, työaika $t = 15{,}0\\,\\text{min}$\n\n**Kysytty:** työntekijän annos $H$ mikrosieverteinä\n\n**Periaate:** Lähde on pieni ja ilma vaimentaa gammasäteilyä vähän, joten annosnopeus pienenee etäisyyden neliön mukaan. Lyijy vaimentaa sen jälkeen osuuden, jonka puoliintumispaksuus määrää: jokainen $6{,}00\\,\\text{mm}$ puolittaa annosnopeuden. Annosnopeus pysyy työpisteessä vakiona, joten annos on annosnopeus kertaa aika.\n\n**Kaava:** $\\dot{H}_2 = \\dot{H}_1 \\left(\\tfrac{r_1}{r_2}\\right)^2$, suojan takana $\\dot{H} = \\dot{H}_2 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$ ja $H = \\dot{H} t$, joten $H = \\dot{H}_1 \\left(\\tfrac{r_1}{r_2}\\right)^2 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}} t$\n\n**Muunnokset:** $1{,}80\\,\\text{mSv/h} = 1{,}80 \\cdot 1000\\,\\mu\\text{Sv/h} = 1800\\,\\mu\\text{Sv/h}$ ja $t = 15{,}0\\,\\text{min} = 15 \\cdot \\tfrac{1}{60}\\,\\text{h} = 0{,}250\\,\\text{h}$\n\n**Sijoitus:** $$\n\\begin{aligned}\nH &= 1800\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{1{,}00\\,\\text{m}}{3{,}00\\,\\text{m}}\\right)^2 \\\\\n&\\cdot \\left(\\tfrac{1}{2}\\right)^{12{,}0\\,\\text{mm} / 6{,}00\\,\\text{mm}} \\\\\n&\\cdot 0{,}250\\,\\text{h} \\\\\n&= 1800\\,\\mu\\text{Sv/h} \\cdot \\tfrac{1}{9} \\cdot \\tfrac{1}{4} \\cdot 0{,}250\\,\\text{h} \\\\\n&= 50{,}0\\,\\mu\\text{Sv/h} \\cdot 0{,}250\\,\\text{h} \\\\\n&= 12{,}5\\,\\mu\\text{Sv}\n\\end{aligned}\n$$\n\n**Vastaus:** $12{,}5\\,\\mu\\text{Sv}$, kolme merkitsevää numeroa, koska kaikilla lähtöarvoilla ($1{,}80\\,\\text{mSv/h}$, $1{,}00\\,\\text{m}$, $3{,}00\\,\\text{m}$, $12{,}0\\,\\text{mm}$ ja $6{,}00\\,\\text{mm}$) on kolme merkitsevää numeroa.\n\n**Järkevyys:** Etäisyys pienentää annosnopeuden yhdeksäsosaan ja lyijy vielä neljäsosaan, joten se jaetaan yhteensä luvulla $36$: $1800 : 36 = 50\\,\\mu\\text{Sv/h}$. Neljännestunnissa kertyy neljäsosa tästä. Annos on alle tuhannesosa säteilytyöntekijän vuosirajasta $20\\,\\text{mSv}$, mikä sopii suunniteltuun työhön."
     },
     {
       "id": "harjoitukset",
@@ -322,7 +322,7 @@
       "prompt": "Kaksi samanlaista kudosnäytettä saa saman absorboituneen annoksen $1\\,\\text{mGy}$, toinen gammasäteilystä ja toinen alfasäteilystä. Mitä niiden ekvivalenttiannoksista voi sanoa?",
       "choices": [
         {
-          "text": "Alfasäteilyn saaneen on $20$ kertaa suurempi, koska alfahiukkanen ionisoi tiheämmin.",
+          "text": "Alfasäteilyä saaneen näytteen annos on $20$-kertainen toiseen verrattuna, koska alfahiukkanen ionisoi tiheämmin.",
           "correct": true,
           "feedback": "Oikein. Absorboitunut energia on sama, mutta alfahiukkanen luovuttaa sen tiheänä jälkenä ja vaurioittaa DNA:ta enemmän. Siksi $H_\\text{T} = w_\\text{R} D_\\text{T}$ antaa gammalle $1\\,\\text{mSv}$ ja alfalle $20\\,\\text{mSv}$."
         },
@@ -331,7 +331,7 @@
           "feedback": "Absorboitunut annos on sama, mutta ekvivalenttiannos ottaa huomioon säteilylajin. Alfasäteilyn painotuskerroin on $20$ ja gammasäteilyn $1$, joten alfan ekvivalenttiannos on $20\\,\\text{mSv}$ ja gamman $1\\,\\text{mSv}$."
         },
         {
-          "text": "Gammasäteilyn saaneen on suurempi, koska gammasäteily tunkeutuu koko kudoksen läpi.",
+          "text": "Gammasäteilyä saaneen näytteen annos on suurempi, koska gammasäteily tunkeutuu koko kudoksen läpi.",
           "feedback": "Läpäisykyky kertoo, kuinka syvälle säteily ulottuu, ei sitä, kuinka paljon vahinkoa sama absorboitunut energia tekee. Alfahiukkanen ionisoi tiheämmin, joten sen painotuskerroin on $20$ ja gamman $1$."
         }
       ]
@@ -367,7 +367,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "Radon on jalokaasu, joka ei sitoudu elimistöön, ja suurin osa hengitetystä radonista hengitetään ulos. Selitä, miksi sisäilman radon on silti suomalaisten suurin säteilyannoksen lähde, ja miksi radonpitoisuus on Suomessa usein suurempi talvella kuin kesällä.",
       "model": "Radonin lyhytikäiset hajoamistuotteet, poloniumin, lyijyn ja vismutin isotoopit, ovat kiinteitä aineita, jotka tarttuvat pölyhiukkasiin ja jäävät hengitysteiden pinnalle. Siellä polonium-218 ja polonium-214 lähettävät alfasäteilyä, joka luovuttaa koko energiansa lyhyelle matkalle keuhkojen soluihin. Alfasäteilyn painotuskerroin on $20$, joten pienikin absorboitunut annos antaa suuren ekvivalenttiannoksen, ja keuhkot ovat herkkä kudos ($w_\\text{T} = 0{,}12$). Suomen graniittisessa kallioperässä on paljon uraania, josta radon syntyy, ja harjujen sora päästää maaperän ilmaa läpi. Talvella lämmin sisäilma nousee ylös ja karkaa ulos talon yläosasta, jolloin alaosaan syntyy alipaine, joka imee radonpitoista maaperän ilmaa sisään perustusten raoista. Siksi radonpitoisuus on talvella usein suurempi ja se mitataan lämmityskaudella.",
       "criteria": [

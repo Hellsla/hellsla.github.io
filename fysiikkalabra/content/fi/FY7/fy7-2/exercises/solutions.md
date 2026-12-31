@@ -16,7 +16,7 @@
 **Muunnokset:** $B = 1{,}5\,\text{mT} = 1{,}5 \cdot 0{,}001\,\text{T} = 1{,}5 \cdot 10^{-3}\,\text{T}$; lopuksi $1\,\text{m} = 1000\,\text{mm}$.
 **Sijoitus:** $r = \dfrac{9{,}109 \cdot 10^{-31}\,\text{kg} \cdot 2{,}0 \cdot 10^{6}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}5 \cdot 10^{-3}\,\text{T}} = 7{,}581 \cdot 10^{-3}\,\text{m} = 7{,}581\,\text{mm}$
 **Vastaus:** $7{,}6\,\text{mm}$, kaksi merkitsevää numeroa kuten vauhdissa ja kentässä.
-**Järkevyys:** Elektronin massa on hyvin pieni, joten jo heikko, millitesloissa mitattava kenttä taivuttaa sen pienelle ympyrälle. Protoni kiertäisi samoilla arvoilla noin $1840$ kertaa suurempaa ympyrää, noin $14\,\text{m}$:n säteellä.
+**Järkevyys:** Elektronin massa on hyvin pieni, joten jo heikko, millitesloissa mitattava kenttä taivuttaa sen pienelle ympyrälle. Protoni kiertäisi samoilla arvoilla ympyrää, jonka säde olisi noin $1840$-kertainen eli noin $14\,\text{m}$.
 
 ## fy7-2-L1-03
 **Annettu:** $E = 4{,}0 \cdot 10^{4}\,\text{V/m}$, $B = 0{,}080\,\text{T}$, kentät kohtisuorassa toisiaan vastaan
@@ -104,7 +104,7 @@ $= 3449\,\text{km/s}$
 **Muunnokset:** $d = 2{,}0\,\text{cm} = 2{,}0 \cdot 0{,}01\,\text{m} = 0{,}020\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $E = \dfrac{600\,\text{V}}{0{,}020\,\text{m}} = 3{,}0 \cdot 10^{4}\,\text{V/m}$ ja $v = \dfrac{3{,}0 \cdot 10^{4}\,\text{V/m}}{0{,}15\,\text{T}} = 2{,}0 \cdot 10^{5}\,\text{m/s} = 200\,\text{km/s}$
 **Vastaus:** $2{,}0 \cdot 10^{2}\,\text{km/s}$ eli $200\,\text{km/s}$, kaksi merkitsevää numeroa kuten etäisyydessä $2{,}0\,\text{cm}$ ja kentässä $0{,}15\,\text{T}$.
-**Järkevyys:** Valitsin päästää tällä vauhdilla läpi kaikki ionit massasta ja varauksesta riippumatta. Jos levyt olisivat kaksi kertaa kauempana toisistaan, kenttä ja valittu vauhti puolittuisivat.
+**Järkevyys:** Valitsin päästää tällä vauhdilla läpi kaikki ionit massasta ja varauksesta riippumatta. Jos levyt olisivat kaksi kertaa niin kaukana toisistaan, kenttä ja valittu vauhti puolittuisivat.
 
 ## fy7-2-L2-04
 **Annettu:** Maan magneettikenttä $B = 50\,\mu\text{T}$, protoni $m = 1{,}673 \cdot 10^{-27}\,\text{kg}$, $q = 1{,}602 \cdot 10^{-19}\,\text{C}$, nopeus kohtisuorassa kenttää vastaan; $g = 9{,}81\,\text{m/s}^2$
@@ -114,7 +114,7 @@ $= 3449\,\text{km/s}$
 **Muunnokset:** $B = 50\,\mu\text{T} = 50 \cdot 10^{-6}\,\text{T} = 5{,}0 \cdot 10^{-5}\,\text{T}$; lopuksi $1\,\text{m/s} = 1000\,\text{mm/s}$.
 **Sijoitus:** $v = \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 5{,}0 \cdot 10^{-5}\,\text{T}} = 2{,}049 \cdot 10^{-3}\,\text{m/s} = 2{,}049\,\text{mm/s}$
 **Vastaus:** $2{,}0\,\text{mm/s}$, kaksi merkitsevää numeroa kuten kentässä $50\,\mu\text{T}$.
-**Järkevyys:** Jo etanan vauhdilla liikkuvaan protoniin vaikuttaa heikossakin Maan kentässä yhtä suuri magneettinen voima kuin painovoima. Hiukkasten tavallisilla vauhdeilla, noin $10^{6}\,\text{m/s}$, magneettinen voima on siis noin $10^{8}$–$10^{9}$ kertaa painoa suurempi, ja siksi painovoima jätetään huomiotta.
+**Järkevyys:** Jo etanan vauhdilla liikkuvaan protoniin vaikuttaa heikossakin Maan kentässä yhtä suuri magneettinen voima kuin painovoima. Hiukkasten tavallisilla vauhdeilla, noin $10^{6}\,\text{m/s}$, magneettinen voima on siis noin $10^{8}$–$10^{9}$-kertainen painoon verrattuna, ja siksi painovoima jätetään huomiotta.
 
 ## fy7-2-L2-05
 **Annettu:** $B = 0{,}050\,\text{T}$ paperiin sisään; kaikilla ioneilla $v = 2{,}0 \cdot 10^{5}\,\text{m/s}$ oikealle ja $q = 1{,}602 \cdot 10^{-19}\,\text{C}$; radat: 1 kaartuu ylös, $r_1 = 4{,}1\,\text{cm}$, 2 alas, $r_2 = 4{,}2\,\text{cm}$, 3 ylös, $r_3 = 8{,}4\,\text{cm}$; protonin massa $m_\text{p} = 1{,}673 \cdot 10^{-27}\,\text{kg}$
@@ -128,10 +128,10 @@ c) Samalla vauhdilla ja kentällä $m : q = rB : v$ on verrannollinen säteeseen
 **Kaava:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ \dfrac{m}{q} &= \dfrac{rB}{v} \end{aligned}$$
 **Muunnokset:** $r_1 = 4{,}1\,\text{cm} = 4{,}1 \cdot 0{,}01\,\text{m} = 0{,}041\,\text{m}$; $\tfrac{\text{m} \cdot \text{T}}{\text{m/s}} = \tfrac{\text{kg}}{\text{C}}$.
 **Sijoitus:** a) Radat 1 ja 3: positiivinen varaus; rata 2: negatiivinen varaus. b) $\dfrac{m}{q} = \dfrac{0{,}041\,\text{m} \cdot 0{,}050\,\text{T}}{2{,}0 \cdot 10^{5}\,\text{m/s}} = 1{,}025 \cdot 10^{-8}\,\text{kg/C}$. Protonille $\dfrac{m_\text{p}}{e} = \dfrac{1{,}673 \cdot 10^{-27}\,\text{kg}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 1{,}044 \cdot 10^{-8}\,\text{kg/C}$. c) $\dfrac{m_3 : q_3}{m_1 : q_1} = \dfrac{r_3}{r_1} = \dfrac{8{,}4\,\text{cm}}{4{,}1\,\text{cm}} = 2{,}05$
-**Vastaus:** a) Radat 1 ja 3 ovat positiivisten, rata 2 negatiivisen hiukkasen. b) $1{,}0 \cdot 10^{-8}\,\text{kg/C}$, kaksi merkitsevää numeroa kuten vauhdissa ja kentässä; arvo on protonin arvon mukainen, joten rata 1 voi olla protonin (H$^+$-ioni). c) Noin kaksinkertainen, $2{,}0$ kertaa.
-**Järkevyys:** Radan 1 arvo poikkeaa protonin arvosta alle $2\,\%$, mikä on mittauksen tarkkuuden sisällä. Radan 2 ionilla on lähes sama $m : q$ mutta vastakkainen varaus: se voi olla H$^-$-ioni, jossa protonin ympärillä on kaksi elektronia ja massa on käytännössä protonin massa.
+**Vastaus:** a) Radat 1 ja 3 ovat positiivisten, rata 2 negatiivisen hiukkasen. b) $1{,}0 \cdot 10^{-8}\,\text{kg/C}$, kaksi merkitsevää numeroa kuten vauhdissa ja kentässä; arvo on protonin arvon mukainen, joten rata 1 voi olla protonin (H$^+$-ionin). c) Noin kaksinkertainen, $2{,}0$ kertaa.
+**Järkevyys:** Radan 1 arvo poikkeaa protonin arvosta alle $2\,\%$, mikä mahtuu mittaustarkkuuden rajoihin. Radan 2 ionilla on lähes sama $m : q$ mutta vastakkainen varaus: se voi olla H$^-$-ioni, jossa protonin ympärillä on kaksi elektronia ja massa on käytännössä protonin massa.
 
-Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, esimerkiksi H$_2^+$-ioni, jonka massa on kaksinkertainen ja varaus $e$. Vauhti $2{,}0 \cdot 10^{5}\,\text{m/s}$ vastaa protonille energiaa noin $210\,\text{eV}$, ja ionisuihku kulkee tyhjiökammiossa ilman törmäyksiä.
+Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, joten kyseessä voi olla esimerkiksi H$_2^+$-ioni, jonka massa on kaksinkertainen ja varaus $e$. Vauhti $2{,}0 \cdot 10^{5}\,\text{m/s}$ vastaa protonille energiaa noin $210\,\text{eV}$, ja ionisuihku kulkee tyhjiökammiossa ilman törmäyksiä.
 
 ## fy7-2-L2-06
 **Annettu:** osumakohdat A, B ja C etäisyyksillä $d_\text{A} = 19{,}2\,\text{cm}$, $d_\text{B} = 20{,}1\,\text{cm}$ ja $d_\text{C} = 20{,}7\,\text{cm}$, osumia $N_\text{A} = 7890$, $N_\text{B} = 1000$ ja $N_\text{C} = 1110$; $m_\text{A} = 24{,}0\,\text{u}$; sama varaus, vauhti ja kenttä
@@ -145,9 +145,9 @@ Radan 3 ionin $m : q = 2{,}1 \cdot 10^{-8}\,\text{kg/C}$ on kaksinkertainen, esi
 **Järkevyys:** Massat ovat lähellä kokonaislukuja $25$ ja $26$, kuten isotoopeilla pitääkin. Yhtä massayksikköä vastaa osumakohdan siirtymä $19{,}2\,\text{cm} : 24{,}0 = 0{,}80\,\text{cm}$. Muiden isotooppien osuudet ovat $10{,}0\,\%$ ja $11{,}1\,\%$, ja kaikki yhteensä $$\begin{aligned} &78{,}9\,\% + 10{,}0\,\% + 11{,}1\,\% \\ &= 100\,\% \end{aligned}$$.
 
 ## fy7-2-L2-07
-**Kysytty:** mikä on oppilaan päättelyn virhe, kun hän väittää nopeamman hiukkasen kiertävän kierroksen nopeammin.
-**Periaate:** Kierrosaika on radan pituus jaettuna vauhdilla, $T = 2\pi r : v$. Oppilas pitää kehän pituuden samana, mutta magneettikentässä säde $r = mv : (|q|B)$ kasvaa vauhdin mukana. Sijoittamalla säde saadaan $T = 2\pi m : (|q|B)$, jossa vauhtia ei ole.
-**Mallivastaus:** Oppilas unohtaa, että säde ei pysy samana. Kaksinkertainen vauhti antaa kaksinkertaisen säteen ja siis kaksinkertaisen kehän, ja kaksinkertainen matka kuljetaan kaksinkertaisella vauhdilla yhtä lyhyessä ajassa kuin ennen.
+**Kysytty:** mikä on opiskelijan päättelyn virhe, kun hän väittää nopeamman hiukkasen kiertävän kierroksen nopeammin.
+**Periaate:** Kierrosaika on radan pituus jaettuna vauhdilla, $T = 2\pi r : v$. Opiskelija pitää kehän pituuden samana, mutta magneettikentässä säde $r = mv : (|q|B)$ kasvaa vauhdin mukana. Sijoittamalla säde saadaan $T = 2\pi m : (|q|B)$, jossa vauhtia ei ole.
+**Mallivastaus:** Opiskelija unohtaa, että säde ei pysy samana. Kaksinkertainen vauhti antaa kaksinkertaisen säteen ja siis kaksinkertaisen kehän, ja kaksinkertainen matka kuljetaan kaksinkertaisella vauhdilla yhtä lyhyessä ajassa kuin ennen.
 
 Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneettinen voima ei myöskään kasvata hiukkasen vauhtia, koska se on kohtisuorassa nopeutta vastaan, eikä säde pienene vauhdin kasvaessa. Säde ei myöskään kasva vauhtia jyrkemmin: se on suoraan verrannollinen vauhtiin.
 
@@ -158,8 +158,8 @@ Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneett
 **Kaava:** $$\begin{aligned} qU &= \tfrac{1}{2}mv^2 \\ v &= \sqrt{\dfrac{2qU}{m}} \\ \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \\ &= \dfrac{1}{B}\sqrt{\dfrac{2mU}{q}} \\ \dfrac{r_{14}}{r_{12}} &= \sqrt{\dfrac{m_{14}}{m_{12}}} \\ r_{14} &= r_{12}\sqrt{\dfrac{m_{14}}{m_{12}}} \\ \Delta d &= 2r_{14} - 2r_{12} \\ &= 2\left(r_{14} - r_{12}\right) \end{aligned}$$
 **Muunnokset:** Ei tarvita: massat ovat samassa yksikössä ja supistuvat, ja säde pysyy senttimetreinä.
 **Sijoitus:** $r_{14} = 25{,}0\,\text{cm} \cdot \sqrt{\dfrac{14{,}0\,\text{u}}{12{,}0\,\text{u}}} = 27{,}003\,\text{cm}$ ja $\Delta d = 2 \cdot (27{,}003\,\text{cm} - 25{,}0\,\text{cm}) = 4{,}006\,\text{cm}$
-**Vastaus:** $4{,}0\,\text{cm}$, kaksi merkitsevää numeroa, koska erotuksen $27{,}0\,\text{cm} - 25{,}0\,\text{cm}$ tarkkuus on kymmenesosasenttimetri.
-**Järkevyys:** Hiili-14 on noin $17\,\%$ raskaampi, mutta säde kasvaa vain noin $8\,\%$, koska raskaampi ioni saa samasta jännitteestä pienemmän vauhdin. Neljän senttimetrin ero riittää hyvin siihen, että ionit osuvat eri ilmaisimiin.
+**Vastaus:** $4{,}0\,\text{cm}$, kaksi merkitsevää numeroa, koska erotuksen $27{,}0\,\text{cm} - 25{,}0\,\text{cm}$ tarkkuus on senttimetrin kymmenesosa.
+**Järkevyys:** Hiili-14 on noin $17\,\%$ raskaampi, mutta säde kasvaa vain noin $8\,\%$, koska raskaampi ioni saa samasta jännitteestä pienemmän vauhdin. Neljän senttimetrin ero riittää hyvin siihen, että ionit osuvat ilmaisimella eri kohtiin.
 
 ## fy7-2-L3-02
 **Annettu:** protoni, $m = 1{,}673 \cdot 10^{-27}\,\text{kg}$, $q = 1{,}602 \cdot 10^{-19}\,\text{C}$, $B = 1{,}50\,\text{T}$
@@ -169,7 +169,7 @@ Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneett
 **Muunnokset:** Ei tarvita: suureet ovat SI-yksiköissä, ja $\tfrac{\text{C} \cdot \text{T}}{\text{kg}} = \tfrac{1}{\text{s}}$. Lopuksi $1\,\text{MHz} = 10^{6}\,\text{Hz}$.
 **Sijoitus:** $f = \dfrac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}50\,\text{T}}{2\pi \cdot 1{,}673 \cdot 10^{-27}\,\text{kg}} = 2{,}286 \cdot 10^{7}\,\text{Hz} = 22{,}86\,\text{MHz}$
 **Vastaus:** $22{,}9\,\text{MHz}$, kolme merkitsevää numeroa kuten kentässä $1{,}50\,\text{T}$.
-**Järkevyys:** Nopeampi protoni kiertää suuremman ympyrän, mutta säde kasvaa samassa suhteessa kuin vauhti, joten kierrosaika $T = 1 : f \approx 44\,\text{ns}$ pysyy samana. Siksi syklotronin kiihdytysjännite voi vaihtaa suuntaa vakiotaajuudella. Taajuus on radiotaajuuksien alueella, jollaisia sähkölaitteet tuottavat helposti.
+**Järkevyys:** Nopeampi protoni kiertää suuremman ympyrän, mutta säde kasvaa samassa suhteessa kuin vauhti, joten kierrosaika $T = 1 : f \approx 44\,\text{ns}$ pysyy samana. Siksi syklotronin kiihdytysjännite voi vaihtaa suuntaa vakiotaajuudella. Taajuus on radiotaajuuksien alueella, ja tällaisia taajuuksia sähkölaitteet tuottavat helposti.
 
 ## fy7-2-L3-03
 **Annettu:** protoni $m_\text{p} = 1{,}673 \cdot 10^{-27}\,\text{kg}$, varaus $e$; alfahiukkanen $m_\alpha = 6{,}645 \cdot 10^{-27}\,\text{kg}$, varaus $2e$; sama kiihdytysjännite $U$ levosta ja sama kenttä $B$
@@ -193,9 +193,9 @@ Kierrosaika riippuu vain hiukkasen massasta, varauksesta ja kentästä. Magneett
 **Järkevyys:** Litium-7 ($7\,\text{u}$) antaisi kulmakertoimen $$\begin{aligned} &0{,}118\,\text{cm}^2/\text{V} \cdot 7 : 22{,}8 \\ &= 0{,}036\,\text{cm}^2/\text{V} \end{aligned}$$ ja kalium-39 ($39\,\text{u}$) arvon $0{,}202\,\text{cm}^2/\text{V}$, kumpikin selvästi mittauksesta poikkeava. Natrium-23:lle kaava $r^2 = 2mU : (qB^2)$ antaa jännitteellä $U = 400\,\text{V}$ säteen $r = 6{,}9\,\text{cm}$, mikä sopii mitattuun $6{,}8\,\text{cm}$:n arvoon. Vauhti tällä jännitteellä on noin $6 \cdot 10^{4}\,\text{m/s}$, joten klassinen käsittely pätee.
 
 ## fy7-2-L3-05
-**Annettu:** $B = 1{,}00\,\text{T}$, rakoylityksen kiihdytysjännite $U = 60{,}0\,\text{kV}$, kaksi ylitystä kierroksella, ulosvetosäde $r = 0{,}200\,\text{m}$, $m = 1{,}673 \cdot 10^{-27}\,\text{kg}$, $q = 1{,}602 \cdot 10^{-19}\,\text{C}$, $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$; protoni lähtee käytännössä levosta
-**Kysytty:** a) vauhti ja liike-energia ulosvetohetkellä, b) rakoylitysten ja kierrosten lukumäärä sekä kiihdytysaika $t$ mikrosekunteina, c) vauhdin suhde valon nopeuteen ja klassisen käsittelyn arviointi
-**Periaate:** Magneettikenttä ei muuta vauhtia vaan kaartaa rataa, joten ulosvetosäteestä saadaan vauhti kaavasta $r = mv : (|q|B)$. Kaiken liike-energian antaa sähkökenttä: jokainen rakoylitys antaa energian $qU$. Kierrosaika $T = 2\pi m : (|q|B)$ ei riipu vauhdista eikä säteestä, joten kiihdytysaika on kierrosten lukumäärä kertaa $T$.
+**Annettu:** $B = 1{,}00\,\text{T}$, raon ylityksen kiihdytysjännite $U = 60{,}0\,\text{kV}$, kaksi ylitystä kierroksella, ulosvetosäde $r = 0{,}200\,\text{m}$, $m = 1{,}673 \cdot 10^{-27}\,\text{kg}$, $q = 1{,}602 \cdot 10^{-19}\,\text{C}$, $c = 3{,}00 \cdot 10^{8}\,\text{m/s}$; protoni lähtee käytännössä levosta
+**Kysytty:** a) vauhti ja liike-energia ulosvetohetkellä, b) raon ylitysten ja kierrosten lukumäärä sekä kiihdytysaika $t$ mikrosekunteina, c) vauhdin suhde valon nopeuteen ja klassisen käsittelyn arviointi
+**Periaate:** Magneettikenttä ei muuta vauhtia vaan kaartaa rataa, joten ulosvetosäteestä saadaan vauhti kaavasta $r = mv : (|q|B)$. Kaiken liike-energian antaa sähkökenttä: jokainen raon ylitys antaa energian $qU$. Kierrosaika $T = 2\pi m : (|q|B)$ ei riipu vauhdista eikä säteestä, joten kiihdytysaika on kierrosten lukumäärä kertaa $T$.
 **Kaava:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ v &= \dfrac{|q|Br}{m} \\ E_\text{k} &= \tfrac{1}{2}mv^2 \\ E_\text{k} &= n\,qU \\ n &= \dfrac{E_\text{k}}{qU} \\ T &= \dfrac{2\pi r}{v} \\ &= \dfrac{2\pi m}{|q|B} \\ t &= \dfrac{n}{2}\,T \end{aligned}$$
 **Muunnokset:** $U = 60{,}0\,\text{kV} = 60{,}0 \cdot 1000\,\text{V} = 6{,}00 \cdot 10^{4}\,\text{V}$; lopuksi $1\,\mu\text{s} = 10^{-6}\,\text{s}$.
 **Sijoitus:** a) $$\begin{aligned} &v \\ &= \dfrac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}00\,\text{T} \cdot 0{,}200\,\text{m}}{1{,}673 \cdot 10^{-27}\,\text{kg}} \\ &= 1{,}915 \cdot 10^{7}\,\text{m/s} \end{aligned}$$ ja $$\begin{aligned} E_\text{k} &= \tfrac{1}{2} \cdot 1{,}673 \cdot 10^{-27}\,\text{kg} \\ &\cdot (1{,}915 \cdot 10^{7}\,\text{m/s})^2 \\ &= 3{,}07 \cdot 10^{-13}\,\text{J} \end{aligned}$$.
@@ -233,20 +233,20 @@ $G \approx 8{,}9 \cdot 10^{-30}\,\text{N}$
 Paino on noin $10^{-14}$-osa magneettisesta voimasta, joten voimakuvioon piirretään vain $\overline{F}_\text{m}$. Kuviossa A voima osoittaa kentän suuntaan paperista ulos, vaikka magneettinen voima on kohtisuorassa kenttää vastaan. Kuviossa B voiman suunta on positiivisen varauksen suunta, eli elektronin negatiivinen varaus on unohdettu. Kuviossa D voima on nopeuden suuntainen, vaikka magneettinen voima ei muuta vauhtia vaan kääntää elektronin rataa.
 
 ## fy7-2-L1-09
-**Annettu:** elektroni, $v = 4{,}0 \cdot 10^{6}\,\text{m/s}$ kohtisuorassa kenttää vastaan, $B = 0{,}80\,\text{mT}$, varauksen suuruus $|q| = e = 1{,}602 \cdot 10^{-19}\,\text{C}$; massa MAFY-taulukon taulukosta *Hiukkasten ominaisuuksia*: $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$
+**Annettu:** elektroni, $v = 4{,}0 \cdot 10^{6}\,\text{m/s}$ kohtisuorassa kenttää vastaan, $B = 0{,}80\,\text{mT}$, varauksen suuruus $|q| = e = 1{,}602 \cdot 10^{-19}\,\text{C}$; massa MAFY-taulukosta *Hiukkasten ominaisuuksia*: $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$
 **Kysytty:** ympyräradan säde $r$ senttimetreinä
 **Periaate:** Magneettinen voima on kohtisuorassa nopeutta vastaan, joten elektroni kiertää ympyrärataa ja magneettinen voima on sen keskeisvoima.
 **Kaava:** $$\begin{aligned} \Sigma F &= ma_\text{n} \\ F_\text{m} &= m\dfrac{v^2}{r} \\ |q|vB &= m\dfrac{v^2}{r} \\ r &= \dfrac{mv}{|q|B} \end{aligned}$$
 **Muunnokset:** $B = 0{,}80\,\text{mT} = 0{,}80 \cdot 10^{-3}\,\text{T}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $r = \dfrac{9{,}109 \cdot 10^{-31}\,\text{kg} \cdot 4{,}0 \cdot 10^{6}\,\text{m/s}}{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}80 \cdot 10^{-3}\,\text{T}} = 2{,}843 \cdot 10^{-2}\,\text{m} = 2{,}843\,\text{cm}$
 **Vastaus:** $2{,}8\,\text{cm}$, kaksi merkitsevää numeroa kuten vauhdissa ja kentässä.
-**Järkevyys:** Tehtävän 2-2 elektronisuihkuputkessa säde oli $7{,}6\,\text{mm}$. Nyt vauhti on kaksi kertaa suurempi ja kenttä noin puolet siitä, joten säde on noin $3{,}75$ kertaa suurempi eli noin $28\,\text{mm}$; senttimetrien kokoluokka sopii.
+**Järkevyys:** Tehtävän 2-2 elektronisuihkuputkessa säde oli $7{,}6\,\text{mm}$. Nyt vauhti on kaksinkertainen ja kenttä noin puolet silloisesta kentästä, joten säde on noin $3{,}75$-kertainen eli noin $28\,\text{mm}$; senttimetrien kokoluokka sopii.
 
 ## fy7-2-L2-09
 **Annettu:** kuvaaja $r(v)$, $B = 0{,}20\,\text{T}$, $|q| = 1{,}602 \cdot 10^{-19}\,\text{C}$, $v = 1{,}5 \cdot 10^{6}\,\text{m/s}$, nopeus kohtisuorassa kenttää vastaan
 **Kysytty:** hiukkasen massa $m$ muodossa $\ldots \cdot 10^{-27}\,\text{kg}$
 **Periaate:** Magneettinen voima toimii ympyräradan keskeisvoimana, joten säteestä, vauhdista, varauksesta ja kentästä saadaan massa.
-**Kuvaajan lukeminen:** Vauhdilla $1{,}5 \cdot 10^{6}\,\text{m/s}$ eli vaaka-akselin arvolla $1{,}5$ piste on korkeudella $r = 15{,}7\,\text{cm}$ (kahden numeron $15$ ja $20$ välillä, hieman yli $15$).
+**Kuvaajan lukeminen:** Vauhdilla $1{,}5 \cdot 10^{6}\,\text{m/s}$ eli vaaka-akselin arvolla $1{,}5$ piste on korkeudella $r = 15{,}7\,\text{cm}$ (asteikon lukujen $15$ ja $20$ välissä, hieman yli $15$).
 **Kaava:** $|q|vB = \dfrac{mv^2}{r}$, josta $m = \dfrac{|q|Br}{v}$
 **Muunnokset:** $r = 15{,}7\,\text{cm} = 0{,}157\,\text{m}$.
 **Sijoitus:** $$\begin{aligned} &m \\ &= \dfrac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 0{,}20\,\text{T} \cdot 0{,}157\,\text{m}}{1{,}5 \cdot 10^{6}\,\text{m/s}} \\ &= 3{,}35 \cdot 10^{-27}\,\text{kg} \end{aligned}$$
@@ -258,7 +258,7 @@ Paino on noin $10^{-14}$-osa magneettisesta voimasta, joten voimakuvioon piirret
 
 Tehtävän esimerkkiaineisto (keksitty): R-luku kello 18–1 on $40$, $90$, $260$, $540$, $810$, $620$, $310$ ja $120$, kynnysarvot $200$ ja $400$. Kohdassa b) $v = 4{,}0 \cdot 10^{5}\,\text{m/s}$, $B = 50\,\mu\text{T}$, $m = 1{,}673 \cdot 10^{-27}\,\text{kg}$, $|q| = 1{,}602 \cdot 10^{-19}\,\text{C}$ ja Maan säde $R_\text{M} = 6370\,\text{km}$
 **Kysytty:** a) R-luvun vaihtelu ja suurinta R-lukua vastaava muutosnopeus $\dfrac{\Delta B}{\Delta t}$ yksikössä $\text{nT/s}$; b) revontulten synty ja protonin ympyräradan säde $r$ metreinä; c) mitä R-luvusta voi päätellä; d) miksi häiriö ei takaa revontulten näkymistä
-**Periaate:** Aineisto on reaaliaikainen, joten omat lukusi ovat eri kuin tässä. Ratkaisutapa on sama: lue kaaviosta R-luvun arvot ja kynnysarvot ja kirjaa ajankohta. Tämä ratkaisu käyttää tehtävän esimerkkiaineistoa. Kohdassa b) protoni liikkuu kohtisuorassa kenttää vastaan, joten magneettinen voima $|q|vB$ on kohtisuorassa nopeutta vastaan ja toimii ympyräliikkeen keskeisvoimana. Kenttä oletetaan radan kokoisella alueella homogeeniseksi.
+**Periaate:** Aineisto on reaaliaikainen, joten omat lukusi ovat eri kuin tässä. Ratkaisutapa on sama: lue kaaviosta R-luvun arvot ja kynnysarvot ja kirjaa ajankohta. Tässä ratkaisussa käytetään tehtävän esimerkkiaineistoa. Kohdassa b) protoni liikkuu kohtisuorassa kenttää vastaan, joten magneettinen voima $|q|vB$ on kohtisuorassa nopeutta vastaan ja toimii ympyräliikkeen keskeisvoimana. Kenttä oletetaan radan kokoisella alueella homogeeniseksi.
 **Kohta a):** Esimerkkiaineistossa R-luku on alkuillasta pieni ($40$ ja $90$), eli kenttä on rauhallinen. Kello 20 R-luku ylittää alemman kynnysarvon ($260 > 200$) ja kello 21 ylemmän ($540 > 400$). Kenttä vaihtelee nopeimmin kello 22, jolloin R-luku on $810$.
 
 Sen jälkeen häiriö heikkenee: kello 0 R-luku on enää kynnysarvojen välissä ($310$) ja kello 1 alemman kynnysarvon alla ($120$). Alempi kynnysarvo ylittyy siis viidellä peräkkäisellä tunnilla (kello 20–0) ja ylempi kolmella (kello 21–23).
@@ -281,13 +281,13 @@ Tulkintaohjeen mukaan alempi kynnysarvo vastaa noin $50\,\%$:n todennäköisyytt
 Usea peräkkäinen ylitys on parempi merkki. Esimerkkiaineistossa ylempi kynnysarvo ylittyy kolmella peräkkäisellä tunnilla, joten kello 21–23 revontulet ovat aseman seudulla todennäköisiä, myös kirkkaat. Varmoja ne eivät ole. R-luvusta ei voi päätellä, missä kohdassa taivasta revontulet ovat tai näkeekö niitä. Se ei myöskään ole ennuste, koska se kuvaa jo mitattua vaihtelua. Kynnysarvot ovat asemakohtaisia, joten päätelmä koskee vain tämän aseman seutua.
 **Kohta d):** Väite "voimakas häiriö takaa revontulet" on aineistosta tehty liian pitkälle menevä johtopäätös.
 
-Yhteys häiriön ja revontulten välillä on todellinen, mutta syitä on useita, miksi revontulia ei silti nähdä. 1) Yhteys on tilastollinen: ylempi kynnysarvo vastaa noin $50\,\%$:n todennäköisyyttä kirkkaille revontulille, joten osassa ylityksistä niitä ei ole. 2) Pilvet: aineiston mukaan todennäköisyysarvio ei ota huomioon pilvisyyttä, joka voi estää näkemisen.
+Yhteys häiriön ja revontulten välillä on todellinen, mutta revontulet voivat jäädä näkemättä useasta syystä. 1) Yhteys on tilastollinen: ylempi kynnysarvo vastaa noin $50\,\%$:n todennäköisyyttä kirkkaille revontulille, joten osassa ylityksistä niitä ei ole. 2) Pilvet: aineiston mukaan todennäköisyysarvio ei ota huomioon pilvisyyttä, joka voi estää näkemisen.
 
 Revontulet syntyvät yläilmakehässä pilvien yläpuolella. 3) Valoisuus: revontulet näkyvät vain pimeään aikaan. Päivällä ja kesäyönä taivas on liian valoisa, vaikka häiriö olisi voimakas. 4) Paikka: aineiston mukaan todennäköisyys kasvaa kohti pohjoista, ja Lappi kuuluu revontulivyöhykkeeseen.
 
 Etelässä revontulet voivat jäädä matalalle pohjoiselle taivaalle tai horisontin taa. Häiriö on myös mitattu asemalla, joka voi olla kaukana havaintopaikasta. Ratkaisun oma lisäys: myös kaupungin valot voivat peittää heikot revontulet.
 **Vastaus:** $84\,\text{m}$ on protonin ympyräradan säde, kaksi merkitsevää numeroa kuten vauhdissa $4{,}0 \cdot 10^{5}\,\text{m/s}$ ja kentässä $50\,\mu\text{T}$. Esimerkkiaineiston suurin R-luku $810$ vastaa muutosnopeutta $0{,}60\,\text{nT/s}$. Omalla aineistollasi kohtien a) ja c) luvut ovat eri, ja ne arvioidaan samalla tavalla.
-**Järkevyys:** Arvio pyöreillä luvuilla: $mv \approx 7 \cdot 10^{-22}\,\text{kg} \cdot \text{m/s}$ ja $|q|B \approx 8 \cdot 10^{-24}\,\text{C} \cdot \text{T}$, joten $r \approx 90\,\text{m}$. Suuruusluokka on oikea. Säde on Maan säteestä vain noin sadastuhannesosa: $\tfrac{r}{R_\text{M}} \approx 1{,}3 \cdot 10^{-5}$. Korkeammalla kenttä on heikompi ja säde suurempi, mutta sata kertaa heikommassakin kentässä säde olisi vain noin $8{,}4\,\text{km}$.
+**Järkevyys:** Arvio pyöreillä luvuilla: $mv \approx 7 \cdot 10^{-22}\,\text{kg} \cdot \text{m/s}$ ja $|q|B \approx 8 \cdot 10^{-24}\,\text{C} \cdot \text{T}$, joten $r \approx 90\,\text{m}$. Suuruusluokka on oikea. Säde on Maan säteestä vain noin sadastuhannesosa: $\tfrac{r}{R_\text{M}} \approx 1{,}3 \cdot 10^{-5}$. Korkeammalla kenttä on heikompi ja säde suurempi, mutta vaikka kenttä olisi vain sadasosa tästä, säde olisi vain noin $8{,}4\,\text{km}$.
 
 Muutosnopeudella $0{,}60\,\text{nT/s}$ kenttä muuttuu minuutissa enintään $0{,}60\,\text{nT/s} \cdot 60\,\text{s} = 36\,\text{nT}$. Se on alle $0{,}1\,\%$ Maan kentästä $50\,\mu\text{T} = 50\,000\,\text{nT}$. Häiriö on siis pieni värähtely suuren kentän päällä, ja sen mittaamiseen tarvitaan herkkä magnetometri.
 
@@ -296,7 +296,7 @@ Muutosnopeudella $0{,}60\,\text{nT/s}$ kenttä muuttuu minuutissa enintään $0{
 **Periaate:** Jännite $U$ antaa levosta lähtevälle elektronille liike-energian $eU = \tfrac{1}{2}mv^2$. Magneettikentässä magneettinen voima $evB$ on kohtisuorassa nopeutta vastaan ja toimii keskeisvoimana, joten $evB = m\dfrac{v^2}{r}$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
-**Oletukset.** $U = 300\,\text{V}$, $B = 1{,}0\,\text{mT} = 1{,}0\cdot10^{-3}\,\text{T}$, $m = 9{,}109\cdot10^{-31}\,\text{kg}$ ja $e = 1{,}602\cdot10^{-19}\,\text{C}$ (annettu). Elektroni lähtee levosta, kenttä on homogeeninen ja elektronin nopeus on kohtisuorassa kenttää vastaan. Painovoima ja suhteellisuusteoria ohitetaan, koska vauhti on alle $4\,\%$ valonnopeudesta.
+**Oletukset.** $U = 300\,\text{V}$, $B = 1{,}0\,\text{mT} = 1{,}0\cdot10^{-3}\,\text{T}$, $m = 9{,}109\cdot10^{-31}\,\text{kg}$ ja $e = 1{,}602\cdot10^{-19}\,\text{C}$ (annettu). Elektroni lähtee levosta, kenttä on homogeeninen ja elektronin nopeus on kohtisuorassa kenttää vastaan. Painovoima ja suhteellisuusteoria jätetään huomiotta, koska vauhti on alle $4\,\%$ valon nopeudesta.
 
 **Kaava symbolein.** $v = \sqrt{\dfrac{2eU}{m}}$ ja $r = \dfrac{mv}{eB} = \dfrac{1}{B}\sqrt{\dfrac{2mU}{e}}$.
 
@@ -306,4 +306,4 @@ Muutosnopeudella $0{,}60\,\text{nT/s}$ kenttä muuttuu minuutissa enintään $0{
 
 **Vastaus:** $10^{-1}\,\text{m}$. Perustelu: $eU = \tfrac{1}{2}mv^2$ ja $r = mv : (eB)$, kun $B$ on tesloina.
 
-**Järkevyys:** Kun magneettivuon tiheys on $0{,}95\ldots1{,}05\,\text{mT}$, säde on $5{,}6\cdot10^{-2}\ldots6{,}1\cdot10^{-2}\,\text{m}$, aina sama suuruusluokka $10^{-1}\,\text{m}$. Vauhti on $1{,}0\cdot10^{7}\,\text{m/s}$, noin $3{,}4\,\%$ valonnopeudesta, joten tulos on järkevä. Muutama senttimetri on tyypillinen koko elektronisuihkuputken radalle.
+**Järkevyys:** Kun magneettivuon tiheys on $0{,}95\ldots1{,}05\,\text{mT}$, säde on $5{,}6\cdot10^{-2}\ldots6{,}1\cdot10^{-2}\,\text{m}$, aina sama suuruusluokka $10^{-1}\,\text{m}$. Vauhti on $1{,}0\cdot10^{7}\,\text{m/s}$, noin $3{,}4\,\%$ valon nopeudesta, joten tulos on järkevä. Muutama senttimetri on tyypillinen koko elektronisuihkuputken radalle.

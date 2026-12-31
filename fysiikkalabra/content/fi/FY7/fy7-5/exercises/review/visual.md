@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4b9aaf58505d0439
+CONTENT-HASH: f35506cda998726a
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] exercises.json 5-19 mistake feedback — comma missing before "vaan" — "Puolen kierroksen jälkeen vuo ei ole nolla, vaan sen suunta käämin läpi on kääntynyt."
+- [Minor] exercises/solutions.md:29 (unchanged row; fy7-5-open-exercises-1280-3) — after the wrapped calculation a line starts with ": induktiolaki antaa…" — end the sentence before it: "…$0{,}20\,\tfrac{\text{Wb}}{\text{s}}$. Induktiolaki antaa saman jännitteen."
 
 ## Checked
-- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
-- Feedback stays inside its card, wraps cleanly, no overflow.
-- Delta only; other tasks and solutions not reopened.
+batch delta review of the 121.8 language corrections: captures open-exercises-1280-3, open-exercises-L2-1280-3; changed rows in the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

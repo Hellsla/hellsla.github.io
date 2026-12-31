@@ -37,7 +37,7 @@
   }
  },
  "virheet": {
-  "kulma-suhde": "Suhde $n_2:n_1$ on rajakulman sini, ei kulma. Ota siitä vielä käänteisfunktio $\\arcsin$.",
+  "kulma-suhde": "Suhde $n_2:n_1$ on rajakulman sini, ei kulma. Laske kulma siitä käänteisfunktiolla $\\arcsin$.",
   "kulma-tan": "Rajakulmassa tarvitaan sini: $\\sin\\alpha_\\text{r}=n_2:n_1$. Tangentti kuuluu Brewsterin lakiin.",
   "kerroin-sin": "Tämä on $\\sin\\alpha_\\text{r}$. Taitekerroin on sen käänteisluku, koska $n_1>1$.",
   "kerroin-tan": "Rajakulman kaavassa on sini, ei tangentti."

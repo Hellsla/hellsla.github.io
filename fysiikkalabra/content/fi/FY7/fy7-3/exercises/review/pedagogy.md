@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: fd0faa1b04fcfd74
+CONTENT-HASH: d9dfa8cf63867f4f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: 'tesloina'-kysymyslause ja yhdysmerkit kunnossa.
-- 1,88 mT · 2,5 = 4,7 mT; suuruusluokan rajan viittaus selkeä.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: wire-current stem now says each conductor carries the current; question matches its solution.

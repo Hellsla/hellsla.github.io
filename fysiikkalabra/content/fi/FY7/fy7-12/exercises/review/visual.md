@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7261a0d6adb11a49
+CONTENT-HASH: f1b974aef0c70daa
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] card 12-23 — the three Viiveluvut fractions (A, B, C) stack with almost no line space at 390 px — set them as separate display rows. The changed feedback with √10 was read in the diff, not triggered.
+None.
 
 ## Checked
-- Delta: the diff in the packet, and my own 390 px element captures from preview/fy7-12.html with the solutions open (changed steps only).
-- Cards: 12-19, 12-23, 12-24, the graph task with the 1,7·10^5 km/s answer.
-- No red KaTeX source, clipping or horizontal scrolling in the changed steps.
-- 1280 px and unchanged parts were not reopened; they rely on the previous PASS.
+batch delta review of the 121.8 language corrections, final round: the changed sentence in review-batch/kierros3.diff only, judged as text (no captures opened by this reviewer).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

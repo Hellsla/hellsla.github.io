@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 553c85c7d14c1bea
+CONTENT-HASH: 742a5f682f02f989
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-kiertoaika.png (360 px, solutions open).
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

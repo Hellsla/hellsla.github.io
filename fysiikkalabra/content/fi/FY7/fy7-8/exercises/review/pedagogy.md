@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d0a491d1a2aa9e3e
+CONTENT-HASH: 8ceec53a73598405
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: perustelut merkitseville numeroille ja suoraan verrannollisuudelle selkeytyneet.
-- 2,031·10⁻⁴ kW⁻¹ tarkistettu.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: rewritten tasks ask the same quantities; solution comparisons are correct and clearer.

@@ -20,7 +20,7 @@
 
 **Kysytty:** keuhkojen ekvivalenttiannos $H_\text{T}$ millisieverteinä
 
-**Periaate:** Alfahiukkanen ionisoi tiheästi ja vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa enemmän kuin gammasäteily. Ekvivalenttiannos saadaan kertomalla absorboitunut annos säteilyn painotuskertoimella.
+**Periaate:** Alfahiukkanen ionisoi tiheästi ja vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa niin paljon kuin gammasäteily. Ekvivalenttiannos saadaan kertomalla absorboitunut annos säteilyn painotuskertoimella.
 
 **Kaava:** $H_\text{T} = w_\text{R} D_\text{T}$
 
@@ -137,7 +137,7 @@ $$. Metrin päässä sama annos kertyisi alle tunnissa, joten etäisyys pidentä
 
 **Kysytty:** asukkaan radonista saama vuosiannos $H$ millisieverteinä
 
-**Periaate:** Mitä enemmän radonia ja sen hajoamistuotteita ilmassa on, sitä enemmän alfahajoamisia tapahtuu hengitysteissä. Kun kotona oloaika on sama, annos on oletuksen mukaan suoraan verrannollinen pitoisuuteen, joten annokset suhtautuvat kuten pitoisuudet.
+**Periaate:** Mitä enemmän radonia ja sen hajoamistuotteita ilmassa on, sitä enemmän alfahajoamisia tapahtuu hengitysteissä. Kun kotona oloaika on sama, annos on oletuksen mukaan suoraan verrannollinen pitoisuuteen, joten annosten suhde on sama kuin pitoisuuksien suhde.
 
 **Kaava:** $\dfrac{H}{H_\text{ka}} = \dfrac{c}{c_\text{ka}}$, joten $H = H_\text{ka} \dfrac{c}{c_\text{ka}}$, missä $c$ on pitoisuus ja alaindeksi $\text{ka}$ tarkoittaa keskiarvoa
 
@@ -147,7 +147,7 @@ $$. Metrin päässä sama annos kertyisi alle tunnissa, joten etäisyys pidentä
 
 **Vastaus:** $13\,\text{mSv}$ vuodessa, kaksi merkitsevää numeroa kuten annoksessa $4{,}0\,\text{mSv}$ ja pitoisuudessa $94\,\tfrac{\text{Bq}}{\text{m}^3}$.
 
-**Järkevyys:** Pitoisuus on noin kolminkertainen keskiarvoon verrattuna, joten annos on noin $3 \cdot 4{,}0\,\text{mSv} = 12\,\text{mSv}$. Radonannos on jo viitearvon kodissa yli kaksinkertainen suomalaisen koko keskimääräiseen vuosiannokseen verrattuna.
+**Järkevyys:** Pitoisuus on noin kolminkertainen keskiarvoon verrattuna, joten annos on noin $3 \cdot 4{,}0\,\text{mSv} = 12\,\text{mSv}$. Kun kodin radonpitoisuus on viitearvon suuruinen, jo pelkkä radonannos on yli kaksinkertainen suomalaisen keskimääräiseen kokonaisannokseen verrattuna.
 
 ## fy8-13-L2-04
 **Annettu:** annosnopeus ilman suojaa $\dot{H}_0 = 96\,\mu\text{Sv/h}$, tavoite $\dot{H} = 3{,}0\,\mu\text{Sv/h}$, puoliintumispaksuus $d_{1/2} = 6{,}0\,\text{mm}$
@@ -166,7 +166,7 @@ $$. Metrin päässä sama annos kertyisi alle tunnissa, joten etäisyys pidentä
 
 **Järkevyys:** Viisi puolitusta peräkkäin: $$
 96 \to 48 \to 24 \to 12 \to 6 \to 3
-$$ (yksikkönä $\mu\text{Sv/h}$). Kolmen sentin lyijy on tavallinen gammalähteen suojan paksuus.
+$$ (yksikkönä $\mu\text{Sv/h}$). Kolme senttimetriä lyijyä on tavallinen suoja gammalähteelle.
 
 ## fy8-13-L3-01
 **Annettu:** annosnopeus $\dot{H}_1 = 80\,\mu\text{Sv/h}$ etäisyydellä $r_1 = 1{,}0\,\text{m}$ ilman suojaa, työaika $t = 30\,\text{min}$; A: $r = 2{,}0\,\text{m}$ ilman suojaa; B: $r = 1{,}0\,\text{m}$ ja lyijyä $d = 18\,\text{mm}$, $d_{1/2} = 6{,}0\,\text{mm}$
@@ -207,14 +207,14 @@ $$
 
 **Vastaus:** noin $19\,\text{mSv}$ vuodessa, kaksi merkitsevää numeroa kuten annoksissa $4{,}0\,\text{mSv}$ ja $1{,}9\,\text{mSv}$.
 
-**Järkevyys:** Pitoisuus on noin nelinkertainen keskiarvoon verrattuna, joten radonannos on noin $4 \cdot 4{,}0\,\text{mSv} = 16\,\text{mSv}$ ja hieman enemmän. Kokonaisannos on yli kolminkertainen keskimääräiseen $5{,}9\,\text{mSv}$:iin verrattuna, joten talon radonkorjaus pienentäisi asukkaan annosta enemmän kuin mikään muu toimenpide.
+**Järkevyys:** Pitoisuus on noin nelinkertainen keskiarvoon verrattuna, joten radonannos on hieman yli $4 \cdot 4{,}0\,\text{mSv} = 16\,\text{mSv}$. Kokonaisannos on yli kolminkertainen keskimääräiseen $5{,}9\,\text{mSv}$:iin verrattuna, joten talon radonkorjaus pienentäisi asukkaan annosta enemmän kuin mikään muu toimenpide.
 
 ## fy8-13-L3-03
 **Annettu:** keuhkojen absorboitunut annos alfasäteilystä $D_\text{keuhkot} = 0{,}10\,\text{mGy}$, koko kehon tasainen absorboitunut annos gammasäteilystä $D_\gamma = 0{,}50\,\text{mGy}$; $w_\text{R} = 20$ alfalle ja $1$ gammalle; keuhkojen $w_\text{T} = 0{,}12$
 
 **Kysytty:** efektiivinen annos $H_\text{E}$ molemmista lähteistä yhteensä millisieverteinä
 
-**Periaate:** Alfasäteily säteilyttää vain keuhkot, joten sen efektiivinen annos on keuhkojen ekvivalenttiannos kerrottuna keuhkojen painotuskertoimella. Gammasäteily säteilyttää koko kehon tasaisesti, ja kudosten painotuskertoimien summa on $1$, joten sen efektiivinen annos on sama kuin kehon ekvivalenttiannos. Efektiiviset annokset lasketaan yhteen.
+**Periaate:** Alfasäteily osuu vain keuhkoihin, joten sen efektiivinen annos on keuhkojen ekvivalenttiannos kerrottuna keuhkojen painotuskertoimella. Gammasäteily kohdistuu tasaisesti koko kehoon, ja kudosten painotuskertoimien summa on $1$, joten sen efektiivinen annos on sama kuin kehon ekvivalenttiannos. Efektiiviset annokset lasketaan yhteen.
 
 **Kaava:** $$\begin{aligned} H_\text{T} &= w_{\text{R},\alpha} D_\text{keuhkot} \\
 H_{\text{E},\alpha} &= w_\text{T} H_\text{T} \\
@@ -327,7 +327,7 @@ $$; b) $\text{osuus} = \dfrac{4{,}0\,\text{mSv}}{5{,}9\,\text{mSv}} \cdot 100\,\
 
 **Muunnokset:** Ei tarvita: etäisyydet ovat metreinä ja annosnopeudet yksikössä $\mu\text{Sv/h}$.
 
-**Sijoitus:** a) $k_1 = 410\,\mu\text{Sv/h} \cdot (0{,}50\,\text{m})^2 = 102{,}5\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$, $k_2 = 98{,}0\,\mu\text{Sv/h} \cdot (1{,}00\,\text{m})^2 = 98{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$, $k_3 = 44{,}0\,\mu\text{Sv/h} \cdot (1{,}50\,\text{m})^2 = 99{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$ ja $k_4 = 26{,}0\,\mu\text{Sv/h} \cdot (2{,}00\,\text{m})^2 = 104{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$; b) tulot ovat $98$–$104$ eikä niissä ole suuntaa: ne vaihtelevat noin $\pm 3\,\%$ ympäri keskiarvon, joten mittaus noudattaa neliölakia; c) tulojen summa on $$
+**Sijoitus:** a) $k_1 = 410\,\mu\text{Sv/h} \cdot (0{,}50\,\text{m})^2 = 102{,}5\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$, $k_2 = 98{,}0\,\mu\text{Sv/h} \cdot (1{,}00\,\text{m})^2 = 98{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$, $k_3 = 44{,}0\,\mu\text{Sv/h} \cdot (1{,}50\,\text{m})^2 = 99{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$ ja $k_4 = 26{,}0\,\mu\text{Sv/h} \cdot (2{,}00\,\text{m})^2 = 104{,}0\,\mu\text{Sv} \cdot \text{m}^2/\text{h}$; b) tulot ovat $98$–$104$, eivätkä ne kasva tai pienene järjestelmällisesti: ne vaihtelevat keskiarvon ympärillä noin $\pm 3\,\%$, joten mittaus noudattaa neliölakia; c) tulojen summa on $$
 \begin{aligned}
 &102{,}5 + 98{,}0 + 99{,}0 + 104{,}0 \\
 &= 403{,}5
@@ -336,7 +336,7 @@ $$, joten $k_\text{ka} = \dfrac{403{,}5}{4} = 100{,}875\,\mu\text{Sv} \cdot \tex
 
 **Vastaus:** $11\,\mu\text{Sv/h}$ (tarkemmin $11{,}2\,\mu\text{Sv/h}$), kaksi merkitsevää numeroa kuten etäisyydessä $3{,}0\,\text{m}$.
 
-**Järkevyys:** Neliölain mukaan etäisyydeltä $2{,}00\,\text{m}$ etäisyydelle $3{,}0\,\text{m}$ annosnopeus pienenee tekijällä $\left(\tfrac{2{,}00}{3{,}0}\right)^2 = 0{,}444$, joten $$
+**Järkevyys:** Neliölain mukaan annosnopeus $3{,}0\,\text{m}$:n etäisyydellä saadaan kertomalla $2{,}00\,\text{m}$:n etäisyydellä mitattu arvo luvulla $\left(\tfrac{2{,}00}{3{,}0}\right)^2 = 0{,}444$, joten $$
 \begin{aligned}
 26{,}0\,\mu\text{Sv/h} \cdot 0{,}444 &= 11{,}6\,\mu\text{Sv/h}
 \end{aligned}
@@ -345,9 +345,9 @@ $$ (vain uloimman mittauksen perusteella; keskiarvomenetelmä antaa hieman piene
 ## fy8-13-L2-07
 **Annettu:** maksan massa $m = 1{,}8\,\text{kg}$, absorboitunut energia $E = 0{,}63\,\text{mJ}$, alfasäteilyn painotuskerroin $w_\text{R} = 20$
 
-**Kysytty:** a) oppilaan virhe, b) maksan ekvivalenttiannos $H_\text{T}$ millisieverteinä
+**Kysytty:** a) opiskelijan virhe, b) maksan ekvivalenttiannos $H_\text{T}$ millisieverteinä
 
-**Periaate:** Oppilaan absorboitunut annos $0{,}35\,\text{mGy}$ on oikein, mutta ekvivalenttiannosta varten se pitää kertoa säteilyn painotuskertoimella. Alfasäteily vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa enemmän kuin gammasäteily.
+**Periaate:** Opiskelijan absorboitunut annos $0{,}35\,\text{mGy}$ on oikein, mutta ekvivalenttiannosta varten se pitää kertoa säteilyn painotuskertoimella. Alfasäteily vaurioittaa soluja samalla absorboituneella annoksella $20$ kertaa niin paljon kuin gammasäteily.
 
 **Kaava:** $D = \dfrac{E}{m}$ ja $H_\text{T} = w_\text{R} D$
 
@@ -357,7 +357,7 @@ $$ (vain uloimman mittauksen perusteella; keskiarvomenetelmä antaa hieman piene
 
 **Vastaus:** $7{,}0\,\text{mSv}$, kaksi merkitsevää numeroa kuten energiassa $0{,}63\,\text{mJ}$ ja massassa $1{,}8\,\text{kg}$.
 
-**Mallivastaus kohtaan a):** Gray ja sievert eivät ole sama asia, vaikka molemmat ovat muotoa $\tfrac{\text{J}}{\text{kg}}$. Gray mittaa absorboitunutta energiaa massaa kohti, ja sievert ottaa huomioon säteilylajin. Alfasäteilyn painotuskerroin on $20$, joten oppilaan olisi pitänyt kertoa annos luvulla $20$. Hänen vastauksensa $0{,}35\,\text{mSv}$ on $20$ kertaa liian pieni.
+**Mallivastaus kohtaan a):** Gray ja sievert eivät ole sama asia, vaikka molemmat ovat muotoa $\tfrac{\text{J}}{\text{kg}}$. Gray mittaa absorboitunutta energiaa massaa kohti, ja sievert ottaa huomioon säteilylajin. Alfasäteilyn painotuskerroin on $20$, joten opiskelijan olisi pitänyt kertoa annos luvulla $20$. Oikea arvo on hänen vastaukseensa $0{,}35\,\text{mSv}$ verrattuna $20$-kertainen.
 
 **Järkevyys:** Ekvivalenttiannos $7{,}0\,\text{mSv}$ on $20$-kertainen absorboituneeseen annokseen $0{,}35\,\text{mGy}$ verrattuna, kuten alfasäteilylle kuuluu. Gammasäteilystä sama absorboitunut annos antaisi vain $0{,}35\,\text{mSv}$.
 
@@ -385,7 +385,7 @@ $$, joten $c_\text{ka} = \dfrac{1080\,\tfrac{\text{Bq}}{\text{m}^3}}{4} = 270\,\
 
 Tässä mallissa annos määräytyy vuoden keskipitoisuudesta $270\,\tfrac{\text{Bq}}{\text{m}^3}$, joten talven arvosta $380\,\tfrac{\text{Bq}}{\text{m}^3}$ laskettu annos olisi $\tfrac{380}{270} = 1{,}4$-kertainen eli noin $40\,\%$ liian suuri.
 
-Virallinen mittaus tehdään silti lämmityskaudella, vähintään kahden kuukauden ajan, ja tulosta käytetään vuosikeskiarvon arviona: se on hieman suuri mutta turvallisella puolella. Tässä lämmityskauden (syksy, talvi ja kevät) keskipitoisuus on $$
+Virallinen mittaus tehdään silti lämmityskaudella, vähintään kahden kuukauden ajan, ja tulosta käytetään vuosikeskiarvon arviona. Arvio on hieman liian suuri, joten se ei ainakaan aliarvioi riskiä. Tässä lämmityskauden (syksy, talvi ja kevät) keskipitoisuus on $$
 \begin{aligned}
 (300 + 380 + 260) : 3 &\approx 313\,\tfrac{\text{Bq}}{\text{m}^3}
 \end{aligned}
@@ -426,7 +426,7 @@ $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10{,}61\,\mu\text{Sv/h}} = 2{,}357\,\text{h
 
 **Vastaus:** $2{,}3\,\text{h}$. Tarkka tulos $2{,}357\,\text{h}$ pyöristetään alaspäin, koska annosrajoite $25\,\mu\text{Sv}$ on enimmäisarvo: pyöristys ylös antaisi $2{,}4\,\text{h}$ ja annoksen $25{,}5\,\mu\text{Sv}$, joka ylittäisi rajan. Kohdan b) annosnopeus on noin $11\,\mu\text{Sv/h}$.
 
-**Mallivastaus kohtaan d):** Kaava olettaa, että betoniin osuneet fotonit joko absorboituvat tai pääsevät läpi samalla osuudella. Todellisuudessa osa gammasäteilystä siroaa seinässä ja ympäristössä, ja sironnut säteily voi nostaa annosnopeuden työpisteessä laskettua suuremmaksi. Myös lähteen pistemäisyys ja puoliintumispaksuuden lukeminen taulukosta ovat likimääräisiä. Siksi työaika kannattaa valita laskettua lyhyemmäksi, esimerkiksi puolet siitä, ja seurata annosta annosmittarilla.
+**Mallivastaus kohtaan d):** Kaavassa oletetaan, että jokainen yhtä paksu betonikerros päästää läpi saman osuuden siihen osuneista fotoneista ja absorboi loput. Todellisuudessa osa gammasäteilystä siroaa seinässä ja ympäristössä, ja sironnut säteily voi nostaa annosnopeuden työpisteessä laskettua suuremmaksi. Myös lähteen pistemäisyys ja puoliintumispaksuuden lukeminen taulukosta ovat likimääräisiä. Siksi työaika kannattaa valita laskettua lyhyemmäksi, esimerkiksi puolet siitä, ja seurata annosta annosmittarilla.
 
 **Järkevyys:** Seinän takana $1{,}0\,\text{m}$:n etäisyydellä annosnopeus olisi $240 \cdot \left(\tfrac{1}{2}\right)^{2{,}5} = 42{,}4\,\mu\text{Sv/h}$, joka on taulukon arvojen $60{,}5$ ja $29{,}8\,\mu\text{Sv/h}$ välissä, kuten $10\,\text{cm}$ on paksuuksien $8{,}0\,\text{cm}$ ja $12{,}0\,\text{cm}$ välissä. Etäisyys $2{,}0\,\text{m}$ pienentää sen neljäsosaan eli $10{,}6\,\mu\text{Sv/h}$, ja $$
 \begin{aligned}
@@ -452,16 +452,16 @@ $$\begin{aligned}
 
 Lennoista kertyy vuodessa noin $1{,}9\,\text{mSv}$, joten suuruusluokka on noin $2\,\text{mSv}$. Väärät vaihtoehdot syntyvät tavallisista virheistä: yhden lennon annos on vain $27\,\mu\text{Sv}$ eli noin $0{,}03\,\text{mSv}$, yhden kuukauden annos noin $160\,\mu\text{Sv}$ eli noin $0{,}2\,\text{mSv}$, mikrosievertien jakaminen miljoonalla antaa noin $0{,}002\,\text{mSv}$ ja yksikön muuntamatta jättäminen noin $2000\,\text{mSv}$.
 
-Järkevyys: $2\,\text{mSv}$ on noin kolmasosa suomalaisen keskimääräisestä vuosiannoksesta $5{,}9\,\text{mSv}$, joten paljon lentävän ihmisen annos kasvaa selvästi mutta jää samaan suuruusluokkaan. Annos $2000\,\text{mSv}$ olisi satoja kertoja keskimääräistä suurempi, mikä ei ole mahdollista pelkistä lennoista.
+Järkevyys: $2\,\text{mSv}$ on noin kolmasosa suomalaisen keskimääräisestä vuosiannoksesta $5{,}9\,\text{mSv}$, joten paljon lentävän ihmisen annos kasvaa selvästi mutta jää samaan suuruusluokkaan. Annos $2000\,\text{mSv}$ olisi satoja kertoja niin suuri kuin keskimääräinen vuosiannos, eikä pelkistä lennoista voi kertyä niin paljon.
 
 ## fy8-13-L2-09
-**Annettu:** oma lukema raporteista. Raporttien lukujen mukaan keskimääräinen efektiivinen vuosiannos on $5{,}9\,\text{mSv}$. Esimerkkilukema 16. marraskuuta 2026: sisäilman radon $4\,\text{mSv}$, muu luonnon säteily $1{,}1\,\text{mSv}$ ja lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Kohdassa c) annosnopeus $\dot{H} = 0{,}10\,\mu\text{Sv/h}$ ja aika $t = 8760\,\text{h}$, jonka vuoden tuntimäärä antaa tarkasti.
+**Annettu:** oma lukema raporteista. Raporttien lukujen mukaan keskimääräinen efektiivinen vuosiannos on $5{,}9\,\text{mSv}$. Esimerkkilukema 16. marraskuuta 2026: sisäilman radon $4\,\text{mSv}$, muu luonnon säteily $1{,}1\,\text{mSv}$ ja lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Kohdassa c) annosnopeus $\dot{H} = 0{,}10\,\mu\text{Sv/h}$ ja aika $t = 8760\,\text{h}$ eli vuoden tarkka tuntimäärä.
 
 **Kysytty:** a) keskimääräinen vuosiannos ja kolme suurinta lähdettä, b) radonin osuus prosentteina, c) annosnopeudesta kertyvä vuosiannos $H$ millisieverteinä, d) vertailu ja selitys
 
-**Periaate:** Efektiivisen annoksen osat lasketaan yhteen, joten osuus on lähteen annos jaettuna kokonaisannoksella. Vakioannosnopeudella annos on annosnopeus kertaa aika, $H = \dot{H} t$. Oletus vakiosta annosnopeudesta sopii vain arviolle: mittari ei kerro kaikkea annosta.
+**Periaate:** Efektiivisen annoksen osat lasketaan yhteen, joten osuus on lähteen annos jaettuna kokonaisannoksella. Vakioannosnopeudella annos on annosnopeus kertaa aika, $H = \dot{H} t$. Oletus vakiona pysyvästä annosnopeudesta kelpaa vain arvioon, eikä mittari mittaa koko annosta.
 
-**Mallivastaus a):** Valitset itse, mitkä lähteet kirjaat. Esimerkissä suurin lähde on sisäilman radon $4\,\text{mSv}$, toiseksi suurin muu luonnon säteily (maaperä ja rakennusaineet, ruoka ja kosminen säteily) $1{,}1\,\text{mSv}$ ja kolmas lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Raportin mukaan radonin osuus on noin kaksi kolmasosaa kokonaisannoksesta.
+**Mallivastaus a):** Raportista kirjataan kolme suurinta lähdettä. Suurin lähde on sisäilman radon $4\,\text{mSv}$, toiseksi suurin muu luonnon säteily (maaperä ja rakennusaineet, ruoka ja kosminen säteily) $1{,}1\,\text{mSv}$ ja kolmas lääketieteellinen käyttö $0{,}76\,\text{mSv}$. Raportin mukaan radonin osuus on noin kaksi kolmasosaa kokonaisannoksesta.
 
 **Kaava:** $\text{osuus} = \dfrac{H_\text{radon}}{H_\text{yht}} \cdot 100\,\%$ ja $H = \dot{H} t$
 
@@ -476,9 +476,9 @@ H &= \dot{H} t \\
 \end{aligned}
 $$
 
-**Mallivastaus d):** Annosnopeuden arvio $0{,}88\,\text{mSv}$ on vain noin $15\,\%$ annoksesta $5{,}9\,\text{mSv}$, joten $5{,}9\,\text{mSv} - 0{,}88\,\text{mSv}$ $= 5{,}0\,\text{mSv}$ jää selittämättä. Säteilymittari mittaa ulkoista säteilyä, kuten gammasäteilyä maaperästä ja rakennusaineista sekä kosmista säteilyä. Raportin mukaan nämä ovat keskimäärin $0{,}45\,\text{mSv}$ ja $0{,}33\,\text{mSv}$ eli yhteensä $0{,}78\,\text{mSv}$, mikä on samaa suuruusluokkaa kuin arviomme.
+**Mallivastaus d):** Annosnopeudesta laskettu vuosiannos $0{,}88\,\text{mSv}$ on vain noin $15\,\%$ annoksesta $5{,}9\,\text{mSv}$, joten $5{,}9\,\text{mSv} - 0{,}88\,\text{mSv}$ $= 5{,}0\,\text{mSv}$ jää selittämättä. Säteilymittari mittaa ulkoista säteilyä, kuten gammasäteilyä maaperästä ja rakennusaineista sekä kosmista säteilyä. Raportin mukaan nämä ovat keskimäärin $0{,}45\,\text{mSv}$ ja $0{,}33\,\text{mSv}$ eli yhteensä $0{,}78\,\text{mSv}$, mikä on samaa suuruusluokkaa kuin arviomme.
 
-Suurin osa annoksesta tulee muualta: radonia hengitetään, ja sen alfasäteilyä lähettävät hajoamistuotteet säteilyttävät keuhkoja sisältä käsin, joten ulkoinen annosnopeusmittari ei näe sitä. Lisäksi kehon omat radioaktiiviset aineet, kuten kalium-40, ja lääketieteellinen käyttö antavat annosta. Oma lisänsä tulee siitä, että ihmiset viettävät suuren osan ajasta sisällä, jossa annosnopeus poikkeaa ulkoilman arvosta, ja annosnopeus vaihtelee paikasta toiseen.
+Suurin osa annoksesta tulee muualta: radonia hengitetään, ja sen alfasäteilyä lähettävät hajoamistuotteet säteilyttävät keuhkoja sisältä käsin, joten kehon ulkopuolella oleva annosnopeusmittari ei havaitse tätä säteilyä. Lisäksi kehon omat radioaktiiviset aineet, kuten kalium-40, ja lääketieteellinen käyttö kasvattavat annosta. Oma lisänsä tulee siitä, että ihmiset viettävät suuren osan ajasta sisällä, jossa annosnopeus poikkeaa ulkoilman arvosta, ja annosnopeus vaihtelee paikasta toiseen.
 
 **Vastaus:** $0{,}88\,\text{mSv}$, kaksi merkitsevää numeroa kuten annosnopeudessa $0{,}10\,\mu\text{Sv/h}$. Tunnit $8760\,\text{h}$ ovat tarkka vuoden tuntimäärä. Kohdan b) osuus on $68\,\%$.
 
@@ -571,8 +571,8 @@ E &= Dm \\
 &= 4{,}2\cdot10^{2}\,\text{J}
 \end{aligned}$$
 
-Kerroin 4,2 on yli noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Raja on $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
+Kerroin 4,2 on suurempi kuin raja, joka on noin $3$, joten suuruusluokka on $10^{3}\,\text{J}$. Tarkemmin raja on $\sqrt{10} \approx 3{,}2$ (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*).
 
 **Vastaus:** $10^{3}\,\text{J}$. Perustelu: $E = Dm$ ja $1\,\text{Gy} = 1\,\text{J/kg}$.
 
-**Järkevyys:** Massalla $60\ldots80\,\text{kg}$ energia on $360\ldots480\,\text{J}$, aina sama suuruusluokka $10^{3}\,\text{J}$. Vertailu: $420\,\text{J}$ lämmittäisi $70\,\text{kg}$ vettä vain $\Delta T = 420/(4190 \cdot 70) \approx 0{,}0014\,\text{K}$. Energia on siis pieni, ja vahinko syntyy siitä, että ionisoiva säteily rikkoo molekyylejä, ei lämmittämällä.
+**Järkevyys:** Massalla $60\ldots80\,\text{kg}$ energia on $360\ldots480\,\text{J}$, aina sama suuruusluokka $10^{3}\,\text{J}$. Vertailu: $420\,\text{J}$ lämmittäisi $70\,\text{kg}$ vettä vain $\Delta T = 420/(4190 \cdot 70) \approx 0{,}0014\,\text{K}$. Energia on siis pieni, ja vahinko syntyy siitä, että ionisoiva säteily rikkoo molekyylejä, ei siitä, että se lämmittää kehoa.

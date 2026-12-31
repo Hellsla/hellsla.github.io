@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 286fd74fcd59d3cb
+CONTENT-HASH: 9c2022fcd7d2edb3
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: own 390 px element captures of the current preview page: Pysähdy question with answer open; natural wording, maths renders, no clipping, no KaTeX errors, page width 390 px.
+- batch delta review: changed wording read in the packet diff (agreement, typography); no captures of this translation exist, page not rendered.

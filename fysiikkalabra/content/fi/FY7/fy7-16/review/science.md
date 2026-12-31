@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f67a95da12671f34
+CONTENT-HASH: 8752de31d7dc1eb8
 
 ## Blocking
 None.
@@ -8,7 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: the prompt of `johtopaatos-koko` now asks how the gap must compare with the coil size, so criterion 3 and the model answer match the task; the previous Blocking finding is fixed.
-- The conclusion is physically right and within reach of the student's own tables (experiments 1 and 2).
-- Recomputed with my own Neumann integral: 4.40 / 1.96 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; 0.285 / 0.869 / 1.21 / 1.25 / 1.23 V at R1 = 10 / 20 / 30 / 35 / 40 mm, as in both model answers.
-- `johtopaatos` asks exactly what its two criteria require; each block follows its own experiment.
+batch delta review of the 121.8 language corrections: every changed row read: coil feedback, sim howto, flux and voltage wording, eddy-current paths in the pan, attenuation coefficient against attenuation, criteria. Recomputed: my own mutual-inductance integral gives 0.285, 0.869, 1.25 and 1.23 V; 18 dB → 1.6 %, 16 dB → 2.5 %, half power at 17 km. One correct option in each changed choice.

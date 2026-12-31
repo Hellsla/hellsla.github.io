@@ -11,21 +11,21 @@
 ### Annos mittaa kudokseen jäänyttä energiaa
 Ionisoiva säteily vahingoittaa soluja, koska se luovuttaa energiaansa irrottamalla elektroneja atomeista ja molekyyleistä (luku *Ionisoiva säteily ja elimistö*). Säteilyn haitan arvioinnin lähtökohta on siksi se, kuinka paljon energiaa kudokseen jää. **Absorboitunut annos** $D$ on kudoksen tai muun aineen absorboima säteilyenergia jaettuna sen massalla. Sen yksikkö on gray: $1\,\text{Gy} = 1\,\tfrac{\text{J}}{\text{kg}}$. Massalla jakaminen on tarpeen, koska sama energia pieneen kudosmäärään keskittyneenä vaurioittaa jokaista solua enemmän kuin suureen määrään levinneenä.
 
-Energiat ovat lämmön mittakaavassa pieniä. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta noin $1\,\text{Gy}$:n annos kerralla koko keholle voi jo aiheuttaa säteilysairauden oireita. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
+Säteilyn luovuttamat energiat ovat pieniä verrattuna lämmittämiseen tarvittaviin energioihin. Annos $1\,\text{Gy}$ lämmittäisi vettä vain noin $0{,}0002\,\text{K}$, mutta noin $1\,\text{Gy}$:n annos kerralla koko keholle voi jo aiheuttaa säteilysairauden oireita. Haitta ei siis johdu lämpenemisestä, vaan siitä, että energia tulee suurina paloina, jotka rikkovat yksittäisiä molekyylejä, kuten DNA:ta.
 
 ```pysahdy
 Kaksi kudospalaa absorboi saman säteilyenergian, mutta toisen massa on kaksinkertainen. Kummalla on suurempi absorboitunut annos?
 ---
-Kevyemmällä, kaksinkertainen. Annos on energia jaettuna massalla, joten kevyemmän palan jokainen kilogramma saa kaksinkertaisen energian.
+Kevyemmällä: sen annos on kaksinkertainen. Annos on energia jaettuna massalla, joten kevyemmän palan jokainen kilogramma saa kaksinkertaisen energian.
 ```
 
 ### Sama energia, eri haitta: painotetut annokset
-Alfahiukkanen jättää lyhyelle matkalle tiheän ionisaatiojäljen, kun taas gammafotoni ionisoi harvakseltaan pitkällä matkalla. Siksi sama absorboitunut annos alfasäteilystä vaurioittaa solujen DNA:ta enemmän kuin gammasäteilystä. Myös kudokset ovat eriarvoisia: punainen luuydin ja keuhkot ovat herkempiä säteilyn aiheuttamalle syövälle kuin iho. Säteilysuojelussa nämä erot otetaan huomioon painotuskertoimilla, ja painotetun annoksen yksikkö on sievert $\text{Sv}$. Koko kehon **efektiivisen annoksen** avulla arvioidaan pienten annosten aiheuttamaa pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle, ei kenenkään yksilöllistä riskiä, ja sen avulla voidaan verrata hyvin erilaisia altistuksia, kuten radonia, röntgenkuvausta ja lentomatkaa.
+Alfahiukkanen jättää lyhyelle matkalle tiheän ionisaatiojäljen, kun taas gammafotoni ionisoi harvakseltaan pitkällä matkalla. Siksi sama absorboitunut annos alfasäteilystä vaurioittaa solujen DNA:ta enemmän kuin gammasäteilystä. Myös kudokset ovat eriarvoisia: punainen luuydin ja keuhkot ovat herkempiä säteilyn aiheuttamalle syövälle kuin iho. Säteilysuojelussa nämä erot otetaan huomioon painotuskertoimilla, ja painotetun annoksen yksikkö on sievert $\text{Sv}$. Koko kehon **efektiivisen annoksen** avulla arvioidaan pienten annosten aiheuttamaa pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle, ei kenenkään yksilöllistä riskiä. Sen avulla voidaan myös verrata hyvin erilaisia altistuksia, kuten radonia, röntgenkuvausta ja lentomatkaa.
 
 <figure class="unit-photo"><img src="pics/fy8/radiacode-dosimeter.webp" alt="Musta taskukokoinen säteilymittari vihreällä pohjalla; näytöllä on lukema ja yksikkö CPS."><figcaption>Taskukokoinen säteilymittari, jonka näytöllä on pulssitaajuus $4{,}45$ pulssia sekunnissa. Taustasäteily antaa mittariin pulsseja jatkuvasti, vaikka lähellä ei olisi mitään säteilylähdettä.</figcaption></figure>
 
 ### Mistä suomalaisen säteilyannos tulee
-Säteilyturvakeskuksen (STUK) arvion mukaan suomalainen saa keskimäärin noin $5{,}9\,\text{mSv}$ efektiivisen annoksen vuodessa. Valtaosa tulee luonnosta: noin $5{,}1\,\text{mSv}$ eli noin $85\,\%$. Ydinvoimalaitosten, Tšernobylin laskeuman ja ydinasekokeiden yhteinen osuus on alle $0{,}1\,\text{mSv}$. Taulukossa ja sen alla olevassa pylväskuviossa ovat samat luvut.
+Säteilyturvakeskuksen (STUK) arvion mukaan suomalainen saa keskimäärin noin $5{,}9\,\text{mSv}$:n efektiivisen annoksen vuodessa. Valtaosa tulee luonnosta: noin $5{,}1\,\text{mSv}$ eli noin $85\,\%$. Ydinvoimalaitosten, Tšernobylin laskeuman ja ydinasekokeiden yhteinen osuus on alle $0{,}1\,\text{mSv}$. Taulukossa ja sen alla olevassa pylväskuviossa ovat samat luvut.
 
 | Lähde | Annos vuodessa |
 | --- | --- |
@@ -78,7 +78,7 @@ Radonpitoisuus ilmoitetaan becquereleinä kuutiometrissä: $1\,\tfrac{\text{Bq}}
 <figure class="unit-photo"><img src="pics/fy8/dosimeter-japan.webp" alt="Ulkona metallijalustalla seisova laite, jonka yläosassa on punaiset numeronäytöt ja japaninkielistä tekstiä sekä päällä punainen ja vihreä merkkivalo; taustalla on kivipatsas ja puita."><figcaption>Ulkona oleva säteilyn valvontamittari Japanissa. Suuri näyttö kertoo ohikulkijoille ympäristön annosnopeuden, jotta jokainen voi arvioida, kuinka kauan alueella kannattaa oleskella.</figcaption></figure>
 
 ```pysahdy
-Radon-222:n puoliintumisaika on $3{,}82\,\text{d}$ ja yksi sisäänhengitys on keuhkoissa noin $5\,\text{s}$. Arvioi suuruusluokka osuudelle radonatomeista, jotka hajoavat yhden hengityksen aikana, ja päättele, mistä keuhkojen annos tulee.
+Radon-222:n puoliintumisaika on $3{,}82\,\text{d}$ ja kerralla sisään hengitetty ilma on keuhkoissa noin $5\,\text{s}$. Arvioi, mitä suuruusluokkaa on niiden radonatomien osuus, jotka hajoavat tässä ajassa, ja päättele, mistä keuhkojen annos tulee.
 ---
 $3{,}82\,\text{d} \approx 3{,}3 \cdot 10^{5}\,\text{s}$, joten osuus on suuruusluokkaa $\tfrac{5\,\text{s}}{3{,}3 \cdot 10^{5}\,\text{s}} \approx 10^{-5}$. Lähes kaikki radon hengitetään ulos hajoamatta, joten keuhkojen annos tulee pääosin hengitysteihin jäävistä kiinteistä hajoamistuotteista.
 ```

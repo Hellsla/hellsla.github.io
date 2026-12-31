@@ -15,7 +15,7 @@
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa seuraavan kalvon simulaatioon."},
 
     {"type": "kokeile", "id": "kuumenna", "start": {"Pintalämpötila T": 3000}, "title": "$T = 3000\\,\\text{K}$ ja $6000\\,\\text{K}$: miten väri ja spektrin huippu muuttuvat?", "poster": "fy7-9/curves",
-     "notes": "Säädä liukusäätimellä pintalämpötila $T$. Kokeile $3000\\,\\text{K}$ ja $6000\\,\\text{K}$, alue lyhyet aallonpituudet."},
+     "notes": "Säädä liukusäätimellä pintalämpötila $T$. Kokeile lämpötiloja $3000\\,\\text{K}$ ja $6000\\,\\text{K}$ ja valitse aallonpituusalueeksi lyhyet aallonpituudet."},
 
     {"type": "muistiinpano", "id": "aalto", "title": "Sähkömagneettinen aalto", "cols": "c46", "pen": true,
      "left": [
@@ -28,7 +28,7 @@
 
     {"type": "muistiinpano", "id": "cfl", "title": "Aallonpituus ja taajuus", "cols": "c46", "pen": true,
      "left": [
-       {"p": "Jaksonajassa aalto etenee yhden aallonpituuden.", "f": false},
+       {"p": "Yhden jaksonajan aikana aalto etenee yhden aallonpituuden verran.", "f": false},
        {"math": "c = f\\lambda", "main": true},
        {"p": "$c$ on nopeus, $f$ taajuus ($\\text{Hz}$) ja $\\lambda$ aallonpituus."},
        {"p": "Sama $c$: suurempi taajuus tarkoittaa **lyhyempää** aallonpituutta."}
@@ -63,7 +63,7 @@
      "left": [
        {"p": "Reititin lähettää mikroaaltoja taajuudella $5{,}2\\,\\text{GHz}$. Aaltojen nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.", "f": false},
        {"p": "**a)** Kuinka suuri on aallonpituus?", "f": false},
-       {"p": "**b)** Kuinka kauan signaali kulkee $12\\,\\text{m}$:n matkan?", "f": false}
+       {"p": "**b)** Kuinka kauan signaalin kulku $12\\,\\text{m}$:n matkalla kestää?", "f": false}
      ],
      "right": [{"fig": "kalvo/wlan", "f": false}]},
 

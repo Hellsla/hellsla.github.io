@@ -90,7 +90,7 @@
      "p": "**Emissiospektri:** kuuma ohut atomikaasu. Erillisiä kirkkaita viivoja."
     },
     {
-     "p": "**Absorptiospektri:** jatkuva valo kulkee kaasun läpi, joka on lähdettä viileämpää (se voi silti olla kuumaa). Tummia viivoja."
+     "p": "**Absorptiospektri:** jatkuvan spektrin valo kulkee sellaisen kaasun läpi, joka on lähdettä viileämpää (se voi silti olla kuumaa). Tummia viivoja."
     }
    ],
    "right": [
@@ -167,7 +167,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Atomilla on vain kaksi energiatilaa. Se on alemmalla tilalla, ja siihen osuu fotoni, jonka energia on $2{,}4\\,\\text{eV}$.",
+     "p": "Atomilla on vain kaksi energiatilaa. Se on alemmassa tilassa, ja siihen osuu fotoni, jonka energia on $2{,}4\\,\\text{eV}$.",
      "f": false
     },
     {
@@ -183,7 +183,7 @@
      "f": false
     }
    ],
-   "notes": "Moni ajattelee, että riittävä energia riittää, kuten valosähköisessä ilmiössä. Anna parin perustella ensin."
+   "notes": "Moni ajattelee, että mikä tahansa riittävän suuri energia kelpaa, kuten valosähköisessä ilmiössä. Anna parin perustella ensin."
   },
   {
    "type": "muistiinpano",

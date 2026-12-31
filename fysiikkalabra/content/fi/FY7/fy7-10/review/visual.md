@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 21e75df646b8cc99
+CONTENT-HASH: f61ce4860f950b52
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- batch delta review: sim-390, listed figures, fig-row-1280, recaptioned photo at 390, sim with ilma–ilma at 390/1280; text from the diff.
+- batch delta review of the 121.8 language corrections: diff read; theory 1280 (first capture); slides montage.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

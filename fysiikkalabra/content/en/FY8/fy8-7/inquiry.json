@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: a three-level laser",
-      "intro": "Test prediction 1. The laser medium is three-level and the mirrors are in place; change only the pump power. Record at least the powers $1.0\\,\\text{W}$, $1.5\\,\\text{W}$, $2.0\\,\\text{W}$ and $3.0\\,\\text{W}$. Also follow how $N_2$ changes when the beam appears.",
+      "intro": "Test prediction 1. The laser medium is three-level and the mirrors are in place; change only the pump power. Record the readings at least at the pump powers $1.0\\,\\text{W}$, $1.5\\,\\text{W}$, $2.0\\,\\text{W}$ and $3.0\\,\\text{W}$. Also follow how $N_2$ changes when the beam appears.",
       "initial": {
         "levels": 3,
         "mirrors": 1,
@@ -181,7 +181,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: a two-level medium",
-      "intro": "Test prediction 2. The laser medium is now two-level, and the mirrors are in place. Record at least the powers $1.0\\,\\text{W}$, $2.0\\,\\text{W}$ and $5.0\\,\\text{W}$. What value does the share $N_2$ approach?",
+      "intro": "Test prediction 2. The laser medium is now two-level, and the mirrors are in place. Record the readings at least at the pump powers $1.0\\,\\text{W}$, $2.0\\,\\text{W}$ and $5.0\\,\\text{W}$. What value does the share $N_2$ approach?",
       "initial": {
         "levels": 2,
         "mirrors": 1,
@@ -236,7 +236,7 @@
       "type": "experiment",
       "title": "Experiment 3: without mirrors",
       "optional": true,
-      "intro": "Remove the mirrors and repeat the experiment with the three-level medium. Record at least the powers $2.0\\,\\text{W}$ and $5.0\\,\\text{W}$. Does a population inversion appear? What about a laser beam?",
+      "intro": "Remove the mirrors and repeat the experiment with the three-level medium. Record the readings at least at the pump powers $2.0\\,\\text{W}$ and $5.0\\,\\text{W}$. Does a population inversion appear? What about a laser beam?",
       "initial": {
         "levels": 3,
         "mirrors": 0,

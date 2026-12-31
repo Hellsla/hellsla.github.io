@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: ba349df474c7926d
-
-Round: 2
+CONTENT-HASH: 9b836630bcfaea82
 
 ## Blocking
 
 ## Polish
+- lesson.md L239: "Vapautuuko energiaa vai tarvitaanko sitä, kuinka paljon?" -> "Vapautuuko energiaa vai tarvitaanko sitä, ja kuinka paljon?"
 
 ## Checked
-- batch delta review: symbol $M$ changed to $m$ for neutral atom masses; no $M$ remains in the lesson or task texts, and it matches the Q formulas; figures unchanged since round 1.
+batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.

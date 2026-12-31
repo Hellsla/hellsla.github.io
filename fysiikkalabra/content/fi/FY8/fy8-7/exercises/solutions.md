@@ -93,12 +93,12 @@ $$
 **Muunnokset:** $hf = 2{,}33\,\text{eV} = 2{,}33 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}7327 \cdot 10^{-19}\,\text{J}$; lopuksi $1\,\text{W} = 1000\,\text{mW}$.
 **Sijoitus:** $P = 4{,}0 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 3{,}7327 \cdot 10^{-19}\,\text{J} = 1{,}4931 \cdot 10^{-3}\,\text{W} = 1{,}4931\,\text{mW}$
 **Vastaus:** $1{,}5\,\text{mW}$, kaksi merkitsevää numeroa kuten fotonien määrässä $4{,}0 \cdot 10^{15}$.
-**Järkevyys:** Laserosoittimien teho on tyypillisesti $1$–$5\,\text{mW}$, joten tulos on uskottava. Kuvaajan mukaan $1{,}0\,\text{mW}$:n vihreä laser ($532\,\text{nm}$, $2{,}33\,\text{eV}$) lähettää $2{,}7 \cdot 10^{15}$ fotonia sekunnissa; noin puolitoista kertaa enemmän fotoneja vastaa noin puolitoistakertaista tehoa.
+**Järkevyys:** Laserosoittimien teho on tyypillisesti $1$–$5\,\text{mW}$, joten tulos on uskottava. Kuvaajan mukaan $1{,}0\,\text{mW}$:n vihreä laser ($532\,\text{nm}$, $2{,}33\,\text{eV}$) lähettää $2{,}7 \cdot 10^{15}$ fotonia sekunnissa; noin puolitoistakertainen fotonimäärä vastaa noin puolitoistakertaista tehoa.
 
 ## fy8-7-L2-01
 **Annettu:** pumppausvalon aallonpituus $\lambda_\text{p} = 808\,\text{nm}$, laservalon aallonpituus $\lambda_\text{L} = 1064\,\text{nm}$; yksi pumppausfotoni tuottaa enintään yhden laserfotonin
 **Kysytty:** suurin osuus $\eta$ pumppausfotonin energiasta, joka päätyy laserfotonin energiaksi, prosentteina
-**Periaate:** Kun yksi pumppausfotoni tuottaa yhden laserfotonin, laserfotoniin päätyy sen energia ja loput jää aineeseen sisäenergiaksi. Fotonin energia on $\tfrac{hc}{\lambda}$, joten osuus on fotonien energioiden suhde.
+**Periaate:** Kun yksi pumppausfotoni tuottaa yhden laserfotonin, laserfotoni saa osan pumppausfotonin energiasta ja loppu jää aineeseen sisäenergiaksi. Fotonin energia on $\tfrac{hc}{\lambda}$, joten osuus on fotonien energioiden suhde.
 **Kaava:** $$\begin{aligned} E &= hf \\
 f &= \dfrac{c}{\lambda} \\
 E_\text{p} &= \dfrac{hc}{\lambda_\text{p}} \\
@@ -115,7 +115,7 @@ $$
 
 ## fy8-7-L2-02
 **Annettu:** punaisen laserosoittimen aallonpituus $\lambda_\text{r} = 650\,\text{nm}$, violetin $\lambda_\text{v} = 405\,\text{nm}$, molempien teho $P = 5{,}0\,\text{mW}$
-**Kysytty:** kuinka monta kertaa enemmän fotoneja punainen lähettää sekunnissa, eli suhde $\tfrac{N_\text{r}}{N_\text{v}}$
+**Kysytty:** kuinka moninkertaisen määrän fotoneja punainen lähettää sekunnissa violettiin verrattuna, eli suhde $\tfrac{N_\text{r}}{N_\text{v}}$
 **Periaate:** Teho on fotonien määrä sekunnissa kerrottuna fotonin energialla $\tfrac{hc}{\lambda}$. Samalla teholla fotoneja on sitä enemmän, mitä pienempi yhden fotonin energia on eli mitä pidempi aallonpituus.
 **Kaava:** $$\begin{aligned} P &= \dfrac{N}{t} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
@@ -126,7 +126,7 @@ f &= \dfrac{c}{\lambda} \\
 $$
 **Muunnokset:** Ei tarvita: teho, $h$ ja $c$ supistuvat, ja aallonpituudet ovat samassa yksikössä.
 **Sijoitus:** $\dfrac{N_\text{r}}{N_\text{v}} = \dfrac{650\,\text{nm}}{405\,\text{nm}} = 1{,}6049$
-**Vastaus:** $1{,}60$, eli punainen lähettää noin $1{,}60$-kertaisesti fotoneja; kolme merkitsevää numeroa kuten aallonpituuksissa.
+**Vastaus:** $1{,}60$, eli punainen lähettää noin $1{,}60$-kertaisen määrän fotoneja violettiin verrattuna; kolme merkitsevää numeroa kuten aallonpituuksissa.
 **Järkevyys:** Kuvaajasta $1{,}0\,\text{mW}$:n laserit lähettävät $3{,}27 \cdot 10^{15}$ ja $2{,}04 \cdot 10^{15}$ fotonia sekunnissa, ja $3{,}27 : 2{,}04 \approx 1{,}60$. Suhde on suurempi kuin yksi, koska punaisen fotonin energia ($1{,}91\,\text{eV}$) on pienempi kuin violetin ($3{,}06\,\text{eV}$).
 
 ## fy8-7-L2-03
@@ -152,7 +152,7 @@ E_\text{iso} + \Delta E &= 2{,}0000\,\text{eV} \\
 \end{aligned}
 $$. $\lambda = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}7647 \cdot 10^{-19}\,\text{J}} = 5{,}2766 \cdot 10^{-7}\,\text{m} = 527{,}66\,\text{nm}$
 **Vastaus:** $528\,\text{nm}$, kolme merkitsevää numeroa kuten aallonpituudessa $620\,\text{nm}$.
-**Järkevyys:** Pienempi piste lähettää lyhyempää aallonpituutta, vihreää valoa, kuten kvanttipisteillä kuuluu. Kvanttipisteiden taulukossa $3{,}0\,\text{nm}$:n piste lähettää valoa aallonpituudella $530\,\text{nm}$, joten pienempi piste on tätä kokoluokkaa.
+**Järkevyys:** Pienempi piste lähettää lyhytaaltoisempaa valoa, vihreää, kuten kvanttipisteillä kuuluu. Kvanttipisteiden taulukossa $3{,}0\,\text{nm}$:n piste lähettää valoa aallonpituudella $530\,\text{nm}$, joten pienempi piste on tätä kokoluokkaa.
 
 ## fy8-7-L2-04
 **Annettu:** fotoneja pulssissa $N = 2{,}7 \cdot 10^{17}$, aallonpituus $\lambda = 1064\,\text{nm}$, pulssin kesto $t = 10\,\text{ns}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
@@ -213,7 +213,7 @@ f_\text{valo} &= \dfrac{c}{\lambda} \\
 $$
 **Muunnokset:** $f_\text{q} = 5{,}0\,\text{GHz} = 5{,}0 \cdot 10^{9}\,\text{Hz}$ ja $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $\dfrac{E_\text{valo}}{E_\text{q}} = \dfrac{2{,}998 \cdot 10^{8}\,\text{m/s}}{650 \cdot 10^{-9}\,\text{m} \cdot 5{,}0 \cdot 10^{9}\,\text{Hz}} = \dfrac{2{,}998 \cdot 10^{8}}{3{,}25 \cdot 10^{3}} = 9{,}2246 \cdot 10^{4}$
-**Vastaus:** noin $9{,}2 \cdot 10^{4}$ eli noin $92\,000$ kertaa suurempi, kaksi merkitsevää numeroa kuten taajuudessa $5{,}0\,\text{GHz}$.
+**Vastaus:** noin $9{,}2 \cdot 10^{4}$ eli punaisen valon fotonin energia on noin $92\,000$-kertainen kubitin tilojen energiaeroon verrattuna, kaksi merkitsevää numeroa kuten taajuudessa $5{,}0\,\text{GHz}$.
 **Järkevyys:** Punaisen valon taajuus on noin $4{,}6 \cdot 10^{14}\,\text{Hz}$, ja $\tfrac{4{,}6 \cdot 10^{14}\,\text{Hz}}{5{,}0 \cdot 10^{9}\,\text{Hz}} \approx 9 \cdot 10^{4}$. Kubitin energiaero on vain noin $2 \cdot 10^{-5}\,\text{eV}$, joten pienikin lämpöliike tai häiriö voi muuttaa sen tilaa; siksi kubitit jäähdytetään lähelle absoluuttista nollapistettä. Yksikkö: $\tfrac{\text{m/s}}{\text{m} \cdot \text{Hz}} = 1$.
 
 ## fy8-7-L1-06
@@ -249,7 +249,7 @@ $$ ja $P\lambda = 5{,}0 \cdot 10^{-3}\,\text{W} \cdot 532 \cdot 10^{-9}\,\text{m
 **Periaate:** Saapuva fotoni, jonka energia on $E_2 - E_1$, voi joko absorboitua alemmalla tasolla olevaan atomiin tai saada ylemmällä tasolla olevan atomin lähettämään uuden fotonin. Kumpi tapahtuu useammin, riippuu siitä, kummalla tasolla on enemmän atomeja.
 **Mallivastaus:** Populaatioinversio on tila, jossa ylemmällä lasertasolla on enemmän atomeja kuin alemmalla, $N_2 > N_1$. Silloin stimuloituja emissioita tapahtuu enemmän kuin absorptioita, ja läpi kulkeva valo vahvistuu. Tavallisesti tilanne on päinvastainen: lähes kaikki atomit ovat alemmalla tasolla, joten absorptio voittaa ja valo vaimenee.
 
-Inversio ei tarkoita sitä, että fotonien suunnat olisivat samat tai että taso olisi toisin päin, vaan sitä, miten atomit jakautuvat tasoille. Se saadaan pumppaamalla atomeja ylemmälle tasolle.
+Inversio ei tarkoita sitä, että fotonien suunnat olisivat samat tai että tasot olisivat vaihtaneet paikkaa, vaan sitä, että ylemmällä tasolla on enemmän atomeja kuin alemmalla. Se saadaan pumppaamalla atomeja ylemmälle tasolle.
 
 ## fy8-7-L1-09
 **Kysytty:** mitkä viidestä väitteestä laserista ja kvanttipisteistä A ja B ovat tosia.
@@ -312,7 +312,7 @@ c) $\Delta E = 2{,}5514\,\text{eV} - 2{,}0097\,\text{eV} = 0{,}5417\,\text{eV}$
 
 **Vastaus:** $0{,}54\,\text{eV}$. Aallonpituudet on annettu kolmella merkitsevällä numerolla, ja erotus ilmoitetaan sadasosien tarkkuudella.
 
-**Järkevyys:** Pienin piste lähettää lyhyintä aallonpituutta, $486\,\text{nm}$, ja suurin pisin, $617\,\text{nm}$, kuten kvanttipisteillä kuuluu. Erotus $0{,}54\,\text{eV}$ on noin $27\,\%$ suurimman pisteen energia-aukosta $2{,}01\,\text{eV}$, ja aallonpituus on pienimmällä pisteellä $\tfrac{486}{617} = 79\,\%$ suurimman aallonpituudesta, mikä sopii yhteen.
+**Järkevyys:** Pienimmän pisteen valon aallonpituus on lyhin, $486\,\text{nm}$, ja suurimman pisin, $617\,\text{nm}$, kuten kvanttipisteillä kuuluu. Erotus $0{,}54\,\text{eV}$ on noin $27\,\%$ suurimman pisteen energia-aukosta $2{,}01\,\text{eV}$, ja aallonpituus on pienimmällä pisteellä $\tfrac{486}{617} = 79\,\%$ suurimman aallonpituudesta, mikä sopii yhteen.
 
 ## fy8-7-L2-06
 **Annettu:** diodien aallonpituudet ja tehot (taulukko): A $405\,\text{nm}$, $10\,\text{mW}$; B $520\,\text{nm}$, $6{,}0\,\text{mW}$; C $650\,\text{nm}$, $5{,}0\,\text{mW}$; D $980\,\text{nm}$, $4{,}0\,\text{mW}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
@@ -336,9 +336,9 @@ c) Eniten fotoneja sekunnissa lähettää diodi A ja vähiten diodi B, joten suh
 **Järkevyys:** Suhde on yli yksi, koska A lähettää eniten fotoneja sekunnissa. Tehojen suhde on $\tfrac{10}{6{,}0} = 1{,}67$ ja aallonpituuksien suhde $\tfrac{405}{520} = 0{,}779$, ja $1{,}67 \cdot 0{,}779 = 1{,}3$, kuten pitää. Yksikkö kumoutuu, joten tulos on pelkkä luku.
 
 ## fy8-7-L2-07
-**Kysytty:** mikä oppilaan päättelyssä on virheellistä
+**Kysytty:** mikä opiskelijan päättelyssä on virheellistä
 **Periaate:** Stimuloidussa emissiossa fotonien määrä kasvaa yhdellä, mutta energian säilymislaki on voimassa: uuden fotonin energia on otettava jostain. Se otetaan viritetyn atomin energiasta, joka on saatu pumppauksesta.
-**Mallivastaus:** Oppilas on oikeassa siinä, että fotoneja on tapahtuman jälkeen kaksi. Virhe on päätellä siitä, että energia syntyy tyhjästä. Uuden fotonin energia $E_2 - E_1$ on peräisin atomista, joka putoaa ylemmältä tasolta alemmalle: atomin energia pienenee täsmälleen tämän verran, ja sama energia siirtyy valoon.
+**Mallivastaus:** Opiskelija on oikeassa siinä, että fotoneja on tapahtuman jälkeen kaksi. Virhe on päätellä siitä, että energia syntyy tyhjästä. Uuden fotonin energia $E_2 - E_1$ on peräisin atomista, joka putoaa ylemmältä tasolta alemmalle: atomin energia pienenee täsmälleen tämän verran, ja sama energia siirtyy valoon.
 
 Saapuva fotoni ei anna energiaansa ja jatkaa matkaansa, joten valon energia kasvaa vain atomin menettämän energian verran. Atomit on aiemmin viritetty pumppauksella, joten laserista ulos tuleva energia on enintään pumpatun energian suuruinen. Fotoni ei jakaudu kahtia, peilit eivät ole energian lisääntymisen selitys, ja valon kvanttiluonne sallii fotonien määrän kasvun.
 
@@ -369,7 +369,7 @@ c) Lämpöteho on $20{,}0\,\text{W} - 15{,}0\,\text{W} = 5{,}0\,\text{W}$. Foton
 &- 1{,}8565 \cdot 10^{-19}\,\text{J} \\
 &= 1{,}788 \cdot 10^{-20}\,\text{J}
 \end{aligned}
-$$, joten pakollinen osa on $$
+$$, joten väistämätön osa on $$
 \begin{aligned}
 P_\text{pak} &= 8{,}080 \cdot 10^{19}\,\tfrac{1}{\text{s}} \\
 &\cdot 1{,}788 \cdot 10^{-20}\,\text{J} \\
@@ -379,13 +379,13 @@ $$, eli noin $29\,\%$ lämpötehosta.
 
 d) Energiahyötysuhde on $\tfrac{15{,}0\,\text{W}}{20{,}0\,\text{W}} = 0{,}750 = 75{,}0\,\%$, joten se on pienempi kuin $\eta_\text{q} = 82{,}2\,\%$. Syy on, että jokaisen laserfotonin energia on pienempi kuin pumppausfotonin: energiahyötysuhde on $\eta_\text{q}$ kerrottuna fotonien energioiden suhteella $\tfrac{976}{1070} = 0{,}912$, ja $0{,}8222 \cdot 0{,}912 = 0{,}750$. Pumppausfotonin ja laserfotonin energioiden erotus jää aineeseen sisäenergiaksi, vaikka jokainen pumppausfotoni tuottaisi laserfotonin.
 
-**Vastaus:** $82{,}2\,\%$, kolme merkitsevää numeroa kuten tehossa $20{,}0\,\text{W}$. Lämpöteho $5{,}0\,\text{W}$ ja sen pakollinen osa $1{,}4\,\text{W}$ eivät kuulu vastauslaatikkoon.
-**Järkevyys:** Kvanttihyötysuhde on alle $100\,\%$, koska laserfotoneja ei synny enempää kuin pumppausfotoneja. Energiahyötysuhteen yläraja on $\tfrac{976}{1070} = 91{,}2\,\%$, ja todellinen $75{,}0\,\%$ on sen alla, kuten pitää. Pakollinen lämpö $1{,}44\,\text{W}$ on pienempi kuin koko lämpöteho $5{,}0\,\text{W}$, kuten pitää.
+**Vastaus:** $82{,}2\,\%$, kolme merkitsevää numeroa kuten tehossa $20{,}0\,\text{W}$. Lämpöteho $5{,}0\,\text{W}$ ja sen väistämätön osa $1{,}4\,\text{W}$ eivät kuulu vastauslaatikkoon.
+**Järkevyys:** Kvanttihyötysuhde on alle $100\,\%$, koska laserfotoneja ei synny enempää kuin pumppausfotoneja. Energiahyötysuhteen yläraja on $\tfrac{976}{1070} = 91{,}2\,\%$, ja todellinen $75{,}0\,\%$ on sen alla, kuten pitää. Väistämätön lämpöteho $1{,}44\,\text{W}$ on pienempi kuin koko lämpöteho $5{,}0\,\text{W}$, kuten pitää.
 
 ## fy8-7-L3-05
 **Annettu:** pumppausvalon aallonpituus $\lambda_\text{p} = 808\,\text{nm}$, laservalon aallonpituus $\lambda_\text{L} = 1064\,\text{nm}$ ja lähtötehot pumppaustehon funktiona (taulukko)
 **Kysytty:** laserfotonien määrä lisäpumppausfotonia kohti kynnyksen yläpuolella, $\tfrac{\Delta N_\text{L}}{\Delta N_\text{p}}$
-**Periaate:** Kynnyksen yläpuolella lähtöteho kasvaa suoraan pumppaustehon mukana, joten pisteet asettuvat suoralle. Teho on fotonien määrä kerrottuna fotonin energialla, joten tehojen muutoksesta saadaan fotonien lukumäärien muutos jakamalla kummankin teho oman fotoninsa energialla. Kynnyksen alapuolella valo ei vahvistu enempää kuin sitä häviää peilin läpi ja muualle; inversio on välttämätön ehto, mutta kynnys on vahvistuksen ja häviöiden tasapaino.
+**Periaate:** Kynnyksen yläpuolella lähtöteho kasvaa lineaarisesti pumppaustehon mukana, joten pisteet asettuvat suoralle. Teho on fotonien määrä kerrottuna fotonin energialla, joten tehojen muutoksesta saadaan fotonien lukumäärien muutos jakamalla kummankin teho oman fotoninsa energialla. Kynnyksen alapuolella valo ei vahvistu enempää kuin sitä häviää peilin läpi ja muualle; inversio on välttämätön ehto, mutta kynnys on vahvistuksen ja häviöiden tasapaino.
 **Kuvaajan lukeminen:** Taulukon pisteet $(10;\ 0{,}0)$, $(20;\ 0{,}1)$, $(30;\ 2{,}1)$, $(40;\ 6{,}1)$, $(50;\ 10{,}0)$, $(60;\ 13{,}9)$ ja $(70;\ 18{,}1)$ piirretään koordinaatistoon ($P_\text{p}$ milliwatteina vaaka-akselille, $P_\text{L}$ milliwatteina pystyakselille). Pisteet $P_\text{p} \geq 30\,\text{mW}$ asettuvat suoralle pientä vaihtelua lukuun ottamatta, ja kaksi ensimmäistä pistettä ovat lähellä nollaa. Sovitetun suoran yhtälö on $P_\text{L} = 0{,}398 \cdot P_\text{p} - 9{,}86\,\text{mW}$.
 
 Suora leikkaa vaaka-akselin, kun $P_\text{L} = 0$, eli $P_\text{p} = \tfrac{9{,}86\,\text{mW}}{0{,}398} = 24{,}8\,\text{mW}$. Kynnysteho on siis noin $25\,\text{mW}$. Suoran kulmakerroin on $\tfrac{\Delta P_\text{L}}{\Delta P_\text{p}} = 0{,}398$. Esimerkiksi pisteiden $(30;\ 2{,}1)$ ja $(70;\ 18{,}1)$ kautta kulmakerroin on $\tfrac{16{,}0\,\text{mW}}{40\,\text{mW}} = 0{,}40$.
@@ -446,14 +446,14 @@ $$
 &= 6{,}7455 \cdot 10^{15}\,\tfrac{1}{\text{s}}
 \end{aligned}
 $$
-**Vastaus:** $6{,}7 \cdot 10^{15}$ fotonia sekunnissa, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$. Planckin vakio on MAFY-taulukon (*Luonnonvakiot*) arvo; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 2\,\%$ tarkkuudella.
+**Vastaus:** $6{,}7 \cdot 10^{15}$ fotonia sekunnissa, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{mW}$. Planckin vakio on MAFY-taulukon (*Luonnonvakiot*) arvo; taulukkojen painosten arvot voivat poiketa hieman, ja vastaus hyväksytään noin $\pm 2\,\%$:n tarkkuudella.
 **Järkevyys:** Yhden fotonin energia on $\tfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{670 \cdot 10^{-9}\,\text{m}} \approx 3{,}0 \cdot 10^{-19}\,\text{J}$, ja $6{,}7 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 3{,}0 \cdot 10^{-19}\,\text{J} \approx 2{,}0 \cdot 10^{-3}\,\text{W}$, kuten pitää. Vihreä $532\,\text{nm}$:n osoitin, jonka teho on $5{,}0\,\text{mW}$, lähettää $1{,}3 \cdot 10^{16}\,\tfrac{1}{\text{s}}$; tässä teho on pienempi mutta aallonpituus pidempi, joten luku $6{,}7 \cdot 10^{15}\,\tfrac{1}{\text{s}}$ on uskottava.
 
 ## fy8-7-L2-08
 **Annettu:** kuvasta luettu pisteen aallonpituus $\lambda = 520\,\text{nm}$ ja fotonien määrä sekunnissa $\tfrac{N}{t} = 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
 **Kysytty:** laserin teho $P$ milliwatteina
 **Periaate:** Laserin fotonit ovat samanlaisia, joten teho on fotonien määrä sekunnissa kerrottuna yhden fotonin energialla $\tfrac{hc}{\lambda}$. Sekä aallonpituus että fotonien määrä tulevat kuvasta.
-**Kuvaajan lukeminen:** Vaaka-akselilla on aallonpituus ja ruudukon väli on $100\,\text{nm}$. Piste on viidennen ja kuudennen pystyviivan välissä, viidennen viivan jälkeen $20\,\text{nm}$:n verran, joten $\lambda = 520\,\text{nm}$. Pystyakselilla on fotonien määrä sekunnissa yksikössä $10^{15}\,\tfrac{1}{\text{s}}$ ja ruudukon väli on $0{,}5$. Piste on hieman vaakaviivan $4{,}0$ alapuolella, joten $\tfrac{N}{t} \approx 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$.
+**Kuvaajan lukeminen:** Vaaka-akselilla on aallonpituus ja ruudukon väli on $100\,\text{nm}$. Piste on viidennen ja kuudennen pystyviivan välissä, $20\,\text{nm}$ viidennen viivan oikealla puolella, joten $\lambda = 520\,\text{nm}$. Pystyakselilla on fotonien määrä sekunnissa yksikössä $10^{15}\,\tfrac{1}{\text{s}}$ ja ruudukon väli on $0{,}5$. Piste on hieman vaakaviivan $4{,}0$ alapuolella, joten $\tfrac{N}{t} \approx 3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$.
 **Kaava:** $$\begin{aligned} P &= \dfrac{N}{t} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
 P &= \dfrac{N}{t} \cdot \dfrac{hc}{\lambda}
@@ -484,7 +484,7 @@ P &= \dfrac{N}{t} \cdot \dfrac{hc}{\lambda} \\
 &= 1{,}490\,\text{mW}
 \end{aligned}
 $$
-**Vastaus:** $1{,}5\,\text{mW}$, kaksi merkitsevää numeroa, koska fotonien määrä luetaan kuvasta kahdella numerolla ($3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$). Kuvaajan lukutarkkuus huomioiden vastaus hyväksytään noin $\pm 3\,\%$ tarkkuudella.
+**Vastaus:** $1{,}5\,\text{mW}$, kaksi merkitsevää numeroa, koska fotonien määrä luetaan kuvasta kahdella numerolla ($3{,}9 \cdot 10^{15}\,\tfrac{1}{\text{s}}$). Kuvaajan lukutarkkuus huomioiden vastaus hyväksytään noin $\pm 3\,\%$:n tarkkuudella.
 **Järkevyys:** Yhden fotonin energia on noin $2{,}4\,\text{eV}$, vihreää valoa. Laser, jonka teho olisi $1{,}0\,\text{mW}$, lähettäisi tällä aallonpituudella noin $2{,}6 \cdot 10^{15}$ fotonia sekunnissa, ja kuvan arvo $3{,}9 \cdot 10^{15}$ on noin puolitoistakertainen, joten teho $1{,}5\,\text{mW}$ täsmää.
 
 ## fy8-7-L3-06
@@ -499,7 +499,7 @@ P &= \dfrac{N}{t} \cdot \dfrac{hc}{\lambda} \\
 &= \dfrac{N_\text{X} / t}{N_\text{Y} / t} \cdot \dfrac{\lambda_\text{Y}}{\lambda_\text{X}}
 \end{aligned}
 $$
-**Muunnokset:** Suhteessa aallonpituudet ja fotonimäärät supistuvat samassa yksikössä, joten nanometrejä ja yksikköä $10^{15}\,\tfrac{1}{\text{s}}$ ei tarvitse muuntaa. Vakio $hc$ supistuu.
+**Muunnokset:** Suhteita laskettaessa samat yksiköt supistuvat pois, joten nanometrejä ja yksikköä $10^{15}\,\tfrac{1}{\text{s}}$ ei tarvitse muuntaa. Vakio $hc$ supistuu.
 **Sijoitus:** Ensin fotonimäärien suhde:
 $$
 \begin{aligned}
@@ -521,5 +521,5 @@ $$
 &= 3{,}022
 \end{aligned}
 $$
-**Vastaus:** laserin X teho on noin $3{,}0$ kertaa laserin Y teho, kaksi merkitsevää numeroa, koska luetut arvot ovat kahden numeron tarkkuudella. Kuvaajan lukutarkkuus huomioiden vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Lasketaan tehot erikseen: $P_\text{X} = 6{,}8 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 4{,}41 \cdot 10^{-19}\,\text{J} \approx 3{,}0\,\text{mW}$ ja $P_\text{Y} = 4{,}0 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 2{,}48 \cdot 10^{-19}\,\text{J} \approx 1{,}0\,\text{mW}$, joten suhde on noin $3$. Laser Y lähettää fotoneja vain noin $1{,}7$ kertaa vähemmän, mutta tehoero on kolminkertainen, koska X:n fotonit ovat energisempiä.
+**Vastaus:** laserin X teho on noin $3{,}0$ kertaa laserin Y teho, kaksi merkitsevää numeroa, koska luetut arvot ovat kahden numeron tarkkuudella. Kuvaajan lukutarkkuus huomioiden vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
+**Järkevyys:** Lasketaan tehot erikseen: $P_\text{X} = 6{,}8 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 4{,}41 \cdot 10^{-19}\,\text{J} \approx 3{,}0\,\text{mW}$ ja $P_\text{Y} = 4{,}0 \cdot 10^{15}\,\tfrac{1}{\text{s}} \cdot 2{,}48 \cdot 10^{-19}\,\text{J} \approx 1{,}0\,\text{mW}$, joten suhde on noin $3$. Laserin X fotonimäärä on vain noin $1{,}7$-kertainen laserin Y fotonimäärään verrattuna, mutta teho on kolminkertainen, koska X:n fotonit ovat energisempiä.

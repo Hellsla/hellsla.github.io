@@ -214,7 +214,7 @@
     {
       "id": "fy8-16-L2-06",
       "level": 2,
-      "text": "Vedyn $\\text{H}\\beta$-viiva on laboratoriossa $486{,}1\\,\\text{nm}$ ja erään galaksin spektrissä $505{,}5\\,\\text{nm}$. Galaksin etäisyys halutaan laskea, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$.\n\nOppilaan ratkaisu: ”Punasiirtymä on $z = 0{,}0399$ ja nopeus $v = c\\,z = 1{,}196 \\cdot 10^{4}\\,\\text{km/s}$. Etäisyys on $$\n\\begin{aligned}\nd &= v \\cdot H_0 \\\\\n&= 1{,}196 \\cdot 10^{4} \\cdot 70 \\\\\n&= 8{,}4 \\cdot 10^{5}\\,\\text{Mpc}\n\\end{aligned}\n$$.”\n\na) Etsi oppilaan virhe. Perustele, miksi tulos on mahdoton jo yksiköiden perusteella.\n\nb) Laske galaksin oikea etäisyys megaparsekeina.\n\nAnna b)-kohdan tulos vastauskenttään.",
+      "text": "Vedyn $\\text{H}\\beta$-viiva on laboratoriossa $486{,}1\\,\\text{nm}$ ja erään galaksin spektrissä $505{,}5\\,\\text{nm}$. Galaksin etäisyys halutaan laskea, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$.\n\nOpiskelijan ratkaisu: ”Punasiirtymä on $z = 0{,}0399$ ja nopeus $v = c\\,z = 1{,}196 \\cdot 10^{4}\\,\\text{km/s}$. Etäisyys on $$\n\\begin{aligned}\nd &= v \\cdot H_0 \\\\\n&= 1{,}196 \\cdot 10^{4} \\cdot 70 \\\\\n&= 8{,}4 \\cdot 10^{5}\\,\\text{Mpc}\n\\end{aligned}\n$$.”\n\na) Etsi opiskelijan virhe. Perustele, miksi tulos on mahdoton jo yksiköiden perusteella.\n\nb) Laske galaksin oikea etäisyys megaparsekeina.\n\nAnna b)-kohdan tulos vastauskenttään.",
       "kind": [
         "error"
       ],
@@ -225,7 +225,7 @@
     {
       "id": "fy8-16-L2-07",
       "level": 2,
-      "text": "Oppilas päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä korjaus oppilaan päättelyyn on oikea?",
+      "text": "Opiskelija päättelee: ”Galaksit loittonevat meistä joka suunnassa. Alkuräjähdys oli siis räjähdys Linnunradan kohdalla, ja galaksit lentävät siitä tyhjään avaruuteen.” Mikä korjaus opiskelijan päättelyyn on oikea?",
       "kind": [
         "error",
         "concept"
@@ -244,7 +244,7 @@
         },
         {
           "text": "Galaksit eivät oikeasti loitone, vaan punasiirtymän aiheuttaa se, että valo väsyy ja menettää energiaa matkalla.",
-          "feedback": "Havaintojen tulkinta on, että etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta. Oppilaan alkuperäinen havainto galaksien loittonemisesta ei ole väärä."
+          "feedback": "Havaintojen tulkinta on, että etäisyydet todella kasvavat avaruuden laajetessa. Punasiirtymä syntyy, kun laajeneminen venyttää valon aallonpituutta. Opiskelijan alkuperäinen havainto galaksien loittonemisesta ei ole väärä."
         },
         {
           "text": "Avaruus itse laajenee kaikkialla, joten jokaisesta galaksista katsoen kuva on sama eikä keskipistettä ole.",
@@ -387,7 +387,7 @@
     {
       "id": "fy8-16-L3-05",
       "level": 3,
-      "text": "Esimerkkitilanne: kaukaisen kvasaarin spektrissä vedyn ultraviolettiviiva (Lyman-alfa) näkyy aallonpituudella $486{,}4\\,\\text{nm}$. Viivan aallonpituus laboratoriossa on $121{,}6\\,\\text{nm}$. Valon aallonpituus on venynyt samassa suhteessa kuin avaruus on laajentunut valon matkan aikana.\n\nKosmisen taustasäteilyn lämpötila on kääntäen verrannollinen avaruuden venymiseen: jos avaruus on venynyt $k$-kertaiseksi, lämpötila oli silloin $k$ kertaa nykyinen. Voit tarkistaa säännön luvuista: taustasäteilyn aallonpituudet ovat venyneet noin $1100$-kertaisiksi, ja lämpötila on laskenut arvosta $3000\\,\\text{K}$ arvoon $2{,}725\\,\\text{K}$.\n\na) Laske kvasaarin punasiirtymä $z$.\n\nb) Oppilas laskee nopeuden kaavalla $v = c\\,z$ ja saa kolminkertaisen valon nopeuden. Miksi tulosta ei voi pitää galaksin nopeutena?\n\nc) Kuinka suuri oli taustasäteilyn lämpötila silloin, kun kvasaarin valo lähti matkaan? Nykyinen lämpötila on $2{,}725\\,\\text{K}$.\n\nAnna c)-kohdan tulos kelvineinä vastauskenttään.",
+      "text": "Esimerkkitilanne: kaukaisen kvasaarin spektrissä vedyn ultraviolettiviiva (Lyman-alfa) näkyy aallonpituudella $486{,}4\\,\\text{nm}$. Viivan aallonpituus laboratoriossa on $121{,}6\\,\\text{nm}$. Valon aallonpituus on venynyt samassa suhteessa kuin avaruus on laajentunut valon matkan aikana.\n\nKosmisen taustasäteilyn lämpötila on kääntäen verrannollinen avaruuden venymiseen: jos avaruus on venynyt $k$-kertaiseksi, lämpötila oli silloin $k$ kertaa nykyinen. Voit tarkistaa säännön luvuista: taustasäteilyn aallonpituudet ovat venyneet noin $1100$-kertaisiksi, ja lämpötila on laskenut arvosta $3000\\,\\text{K}$ arvoon $2{,}725\\,\\text{K}$.\n\na) Laske kvasaarin punasiirtymä $z$.\n\nb) Opiskelija laskee nopeuden kaavalla $v = c\\,z$ ja saa kolminkertaisen valon nopeuden. Miksi tulosta ei voi pitää galaksin nopeutena?\n\nc) Kuinka suuri oli taustasäteilyn lämpötila silloin, kun kvasaarin valo lähti matkaan? Nykyinen lämpötila on $2{,}725\\,\\text{K}$.\n\nAnna c)-kohdan tulos kelvineinä vastauskenttään.",
       "kind": [
         "model",
         "reasoning"

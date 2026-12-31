@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 64b3d8b7bad3df71
+CONTENT-HASH: ea176040c16f5b9c
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: sanamuotojen täsmennykset (putoamisaikojen keskiarvot, kulmakerroin likiarvona) selkeyttävät perustelua.
-- Summa 4,806 ja vastauksen 0,10 W merkitsevät numerot johdonmukaisia.
-- Delta only; language checked: fi. Hash unchanged at start and end.
+batch delta review of the 121.8 language corrections: rewritten prompts, feedback and solutions ask and answer the same things.

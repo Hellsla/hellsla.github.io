@@ -11,7 +11,7 @@
 ## fy7-11-L1-02
 **Annettu:** kruunulasin taitekerroin violetille valolle $n = 1{,}530$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
 **Kysytty:** violetin valon nopeus $v$ lasissa kilometreinä sekunnissa
-**Periaate:** Taitekerroin kertoo, kuinka monta kertaa hitaammin valo etenee aineessa kuin tyhjiössä. Violetille valolle käytetään violetin valon taitekerrointa.
+**Periaate:** Taitekerroin kertoo, kuinka moninkertainen valon nopeus tyhjiössä on verrattuna valon nopeuteen aineessa. Violetille valolle käytetään violetin valon taitekerrointa.
 **Kaava:** $n = \dfrac{c}{v}$, josta $v = \dfrac{c}{n}$
 **Muunnokset:** $c = 3{,}00 \cdot 10^8\,\text{m/s} = 3{,}00 \cdot 10^5\,\text{km/s}$, koska $1\,\text{km} = 1000\,\text{m}$.
 **Sijoitus:** $v = \dfrac{3{,}00 \cdot 10^5\,\text{km/s}}{1{,}530} = 196\,078\,\text{km/s}$
@@ -94,7 +94,7 @@
 **Kysytty:** lähtevien säteiden välinen kulma $\Delta\delta = \delta_\text{v} - \delta_\text{p}$ asteina
 **Periaate:** Kumpikin väri taittuu kummassakin pinnassa omalla taitekertoimellaan, koska taitekerroin riippuu aallonpituudesta. Molemmat värit tulevat samasta suunnasta, joten lähtevien säteiden välinen kulma on poikkeamakulmien erotus. Prisman geometriasta $\alpha_2 + \alpha_3 = A$ ja $\delta = \alpha_1 + \alpha_4 - A$.
 **Kaava:** $$\begin{aligned} \sin\alpha_2 &= \frac{\sin\alpha_1}{n} \\ \alpha_3 &= A - \alpha_2 \\ \sin\alpha_4 &= n \sin\alpha_3 \\ \delta &= \alpha_1 + \alpha_4 - A \\ \Delta\delta &= \delta_\text{v} - \delta_\text{p} \\ &= \alpha_{4,\text{v}} - \alpha_{4,\text{p}} \end{aligned}$$
-**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksikköttömiä.
+**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksiköttömiä.
 **Sijoitus:** Punainen: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5143} = 0{,}46695$, $\alpha_2 = 27{,}837^\circ$, $\alpha_3 = 50{,}0^\circ - 27{,}837^\circ = 22{,}163^\circ$, $\sin\alpha_4 = 1{,}5143 \cdot \sin 22{,}163^\circ = 0{,}57127$, $\alpha_4 = 34{,}839^\circ$. Violetti: $\sin\alpha_2 = \dfrac{\sin 45{,}0^\circ}{1{,}5302} = 0{,}46210$, $\alpha_2 = 27{,}523^\circ$, $\alpha_3 = 22{,}477^\circ$, $\sin\alpha_4 = 1{,}5302 \cdot \sin 22{,}477^\circ = 0{,}58502$, $\alpha_4 = 35{,}804^\circ$. $\Delta\delta = 35{,}804^\circ - 34{,}839^\circ = 0{,}966^\circ$ (pyöristämättömistä kulmista)
 **Vastaus:** $0{,}97^\circ$, kaksi merkitsevää numeroa, koska tulos on kahden lähes yhtä suuren kulman erotus.
 **Järkevyys:** Poikkeamakulmat ovat $\delta_\text{p} = 29{,}84^\circ$ ja $\delta_\text{v} = 30{,}80^\circ$, ja violetti poikkeaa enemmän, kuten pitää. Ero on suurempi kuin tasapaksussa lasissa yhden pinnan kohdalla (noin $0{,}3^\circ$), koska prisman toinen pinta kasvattaa sitä.
@@ -117,7 +117,7 @@
 **Muunnokset:** Ei tarvita: kulmat ovat asteina.
 **Sijoitus:** Punainen: $\sin\beta_\text{p} = \dfrac{\sin 59{,}5^\circ}{1{,}3315} = 0{,}64711$, $\beta_\text{p} = 40{,}324^\circ$, $\theta_\text{p} = 4 \cdot 40{,}324^\circ - 2 \cdot 59{,}5^\circ = 42{,}296^\circ$. Violetti: $\sin\beta_\text{v} = \dfrac{\sin 58{,}8^\circ}{1{,}3431} = 0{,}63686$, $\beta_\text{v} = 39{,}558^\circ$, $\theta_\text{v} = 4 \cdot 39{,}558^\circ - 2 \cdot 58{,}8^\circ = 40{,}632^\circ$. $\Delta\theta = 42{,}296^\circ - 40{,}632^\circ = 1{,}664^\circ$
 **Vastaus:** noin $1{,}66^\circ$, eli pyöristettynä $1{,}7^\circ$: tulos on kahden lähes yhtä suuren kulman erotus, joten merkitseviä numeroita häviää.
-**Järkevyys:** Leveys on noin kolme kertaa auringon näennäinen halkaisija $0{,}5^\circ$, mikä sopii kokemukseen: sateenkaari on kapea nauha. Punainen kulma on suurempi, joten punainen on pääsateenkaaren ulkoreunalla.
+**Järkevyys:** Leveys on noin kolme kertaa auringon näennäinen halkaisija $0{,}5^\circ$, mikä sopii kokemukseen: sateenkaari on kapea nauha. Punaisen kulma on suurempi, joten punainen on pääsateenkaaren ulkoreunalla.
 
 ## fy7-11-L1-06
 **Kysytty:** miksi violetti valo taittuu lasissa enemmän kuin punainen
@@ -139,19 +139,19 @@ Väite lasin värjäävästä vaikutuksesta on väärä, koska värit ovat valmi
 ## fy7-11-L1-08
 **Annettu:** punaisen reunan kulma vastapisteestä $\theta = 42{,}3^\circ$, auringon korkeus $h = 30{,}0^\circ$, vastapiste $30{,}0^\circ$ horisontin alapuolella
 **Kysytty:** punaisen reunan huipun korkeus $h_\text{p}$ horisontin yläpuolella asteina
-**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeudesta kuluu osa vastapisteen syvyyteen.
+**Periaate:** Kaari on ympyrä vastapisteen ympärillä. Sen huippu on kulman $\theta$ päässä vastapisteestä suoraan ylöspäin, ja vastapiste on horisontin alapuolella, joten huipun korkeus horisontista saadaan, kun tästä kulmasta vähennetään vastapisteen syvyys.
 **Kaava:** $h_\text{p} = \theta - h$
 **Muunnokset:** Ei tarvita: kaikki kulmat ovat asteina.
 **Sijoitus:** $h_\text{p} = 42{,}3^\circ - 30{,}0^\circ = 12{,}3^\circ$
 **Vastaus:** $12{,}3^\circ$, yhden desimaalin tarkkuudella kuten kulmat $42{,}3^\circ$ ja $30{,}0^\circ$.
-**Järkevyys:** Tulos on positiivinen, koska aurinko on alle $42{,}3^\circ$:n korkeudella, joten kaari näkyy. Jos aurinko olisi $42{,}3^\circ$ korkealla, huippu olisi tasan horisontissa: $42{,}3^\circ - 42{,}3^\circ = 0^\circ$.
+**Järkevyys:** Tulos on positiivinen, koska aurinko on alle $42{,}3^\circ$:n korkeudella, joten kaari näkyy. Jos aurinko olisi $42{,}3^\circ$:n korkeudella, huippu olisi tasan horisontissa: $42{,}3^\circ - 42{,}3^\circ = 0^\circ$.
 
 ## fy7-11-L2-05
 **Annettu:** tulokulma $\alpha_1 = 60{,}0^\circ$, valo tulee ilmasta; taulukosta flinttilasille $n_\text{p} = 1{,}6150$ ja $n_\text{v} = 1{,}6498$, kruunulasille $1{,}5143$ ja $1{,}5302$, akryylilasille $1{,}4892$ ja $1{,}5062$
 **Kysytty:** taitekulmien erotus $\Delta\alpha = \alpha_\text{p} - \alpha_\text{v}$ asteina; ensin flinttilasille
 **Periaate:** Kumpikin väri taittuu taittumislain mukaan omalla taitekertoimellaan, ja tulokulma on kummallekin sama, koska värit tulevat samassa kimpussa. Tehtävässä on yksi lasilevyn pinta, kuten prisman ensimmäinen pinta. Ilman taitekerroin on pyöristettynä $1$, joten $\sin\alpha_1 = n\sin\alpha_2$.
 **Kaava:** $\sin\alpha_2 = \dfrac{\sin\alpha_1}{n}$ ja $\Delta\alpha = \alpha_\text{p} - \alpha_\text{v}$
-**Muunnokset:** Ei tarvita: taitekertoimet ovat yksikköttömiä ja kulmat asteina.
+**Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä ja kulmat asteina.
 **Sijoitus:** Flintti: $\sin\alpha_\text{p} = \dfrac{\sin 60{,}0^\circ}{1{,}6150} = 0{,}53624$, $\alpha_\text{p} = 32{,}428^\circ$ ja $\sin\alpha_\text{v} = \dfrac{\sin 60{,}0^\circ}{1{,}6498} = 0{,}52493$, $\alpha_\text{v} = 31{,}663^\circ$, joten $\Delta\alpha = 32{,}428^\circ - 31{,}663^\circ = 0{,}765^\circ$. Samoin kruunulasille $\Delta\alpha = 34{,}883^\circ - 34{,}469^\circ = 0{,}414^\circ$ ja akryylilasille $\Delta\alpha = 35{,}559^\circ - 35{,}098^\circ = 0{,}461^\circ$
 **Vastaus:** $0{,}76^\circ$ flinttilasissa, kaksi merkitsevää numeroa, koska tulos on kahden lähes yhtä suuren kulman erotus. Kruunulasissa ero on $0{,}41^\circ$ ja akryylilasissa $0{,}46^\circ$.
 **Mallivastaus:** Flinttilasi erottaa värit eniten: sen taitekertoimien ero $1{,}6498 - 1{,}6150 = 0{,}0348$ on suurempi kuin kruunulasin $0{,}0159$ ja akryylilasin $0{,}0170$, ja taitekulmien ero on suunnilleen verrannollinen taitekertoimien eroon. Spektrometrissä halutaan värien erottuvan mahdollisimman paljon, joten flinttilasi on parempi valinta kuin kruunu- tai akryylilasi.
@@ -168,7 +168,7 @@ Väite lasin värjäävästä vaikutuksesta on väärä, koska värit ovat valmi
 **Mallivastaus:** Oikein on, että punainen taittuu vähiten ja kääntyy pisarassa vähiten: kääntymä on punaiselle $$\begin{aligned} &180^\circ + 2 \cdot 59{,}0^\circ - 4 \cdot 40{,}07^\circ \\ &= 137{,}7^\circ \end{aligned}$$ ja violetille $139{,}4^\circ$. Väärin on päätellä siitä, että punainen on sisäreunalla.
 
 Kulma vastapisteestä on $\theta = 180^\circ$ miinus kääntymä, joten pienempi kääntymä antaa suuremman kulman: punaisella $\theta$ on $42{,}3^\circ$ ja violetilla $40{,}6^\circ$. Kaari on ympyrä vastapisteen ympärillä, ja suurempi kulma on kauempana vastapisteestä eli ulompana. Punainen on siis ulkoreunalla ja violetti sisäreunalla.
-**Järkevyys:** Tulokset ovat lähellä sateenkaaren kulmia $42^\circ$ ja $40{,}6^\circ$, ja punainen kulma on suurempi kuin violetti. Taitekulmat ovat pienempiä kuin tulokulma $59{,}0^\circ$, kuten valon tullessa veteen pitää.
+**Järkevyys:** Tulokset ovat lähellä sateenkaaren kulmia $42^\circ$ ja $40{,}6^\circ$, ja punaisen kulma on suurempi kuin violetin. Taitekulmat ovat pienempiä kuin tulokulma $59{,}0^\circ$, kuten valon tullessa veteen pitää.
 
 ## fy7-11-L2-07
 **Annettu:** kuvaaja kruunulasin taitekertoimesta, tyhjiöaallonpituus $\lambda_0 = 600\,\text{nm}$, $c = 3{,}00 \cdot 10^8\,\text{m/s}$, taajuus ei muutu
@@ -201,7 +201,7 @@ Huipun kohdalla laajalta tulokulmien väliltä tulevat säteet lähtevät lähes
 **Kysytty:** suurin huippukulma $A_\text{max}$, poikkeamakulmien erotus $\Delta\delta = \delta_\text{v} - \delta_\text{p}$ asteina ja sen muutos huippukulmalla $60{,}0^\circ$
 **Periaate:** Kumpikin väri taittuu kummassakin pinnassa omalla taitekertoimellaan. Prisman geometriasta $\alpha_2 + \alpha_3 = A$ ja $\delta = \alpha_1 + \alpha_4 - A$. Säde pääsee ulos vain, jos $\sin\alpha_4 = n\sin\alpha_3 \le 1$; rajatapauksessa $\alpha_4 = 90^\circ$, joten $\sin\alpha_3 = 1 : n$.
 **Kaava:** $\sin\alpha_2 = \dfrac{\sin\alpha_1}{n}$, $\alpha_3 = A - \alpha_2$, $\sin\alpha_4 = n\sin\alpha_3$ ja $\delta = \alpha_1 + \alpha_4 - A$; rajatapauksessa $A_\text{max} = \alpha_2 + \alpha_{3,\text{max}}$, missä $\sin\alpha_{3,\text{max}} = \dfrac{1}{n}$
-**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksikköttömiä.
+**Muunnokset:** Ei tarvita: kulmat ovat asteina, ja taitekertoimet ovat yksiköttömiä.
 **Sijoitus:** a) Violetti: $\sin\alpha_2 = \dfrac{\sin 50{,}0^\circ}{1{,}6498} = 0{,}46433$, $\alpha_2 = 27{,}667^\circ$, $\sin\alpha_{3,\text{max}} = \dfrac{1}{1{,}6498} = 0{,}60613$, $\alpha_{3,\text{max}} = 37{,}310^\circ$ ja $A_\text{max} = 27{,}667^\circ + 37{,}310^\circ = 64{,}98^\circ$. Punainen: $\alpha_2 = 28{,}316^\circ$, $\alpha_{3,\text{max}} = 38{,}257^\circ$ ja $A_\text{max} = 66{,}57^\circ$. b) Punainen: $\alpha_3 = 64{,}0^\circ - 28{,}316^\circ = 35{,}684^\circ$, $\sin\alpha_4 = 1{,}6150 \cdot \sin 35{,}684^\circ = 0{,}94206$, $\alpha_4 = 70{,}40^\circ$ ja $\delta_\text{p} = 50{,}0^\circ + 70{,}40^\circ - 64{,}0^\circ = 56{,}40^\circ$. Violetti: $\alpha_3 = 64{,}0^\circ - 27{,}667^\circ = 36{,}333^\circ$, $\sin\alpha_4 = 1{,}6498 \cdot \sin 36{,}333^\circ = 0{,}97748$, $\alpha_4 = 77{,}82^\circ$ ja $\delta_\text{v} = 50{,}0^\circ + 77{,}82^\circ - 64{,}0^\circ = 63{,}82^\circ$. Siis $\Delta\delta = 63{,}82^\circ - 56{,}40^\circ = 7{,}42^\circ$. c) Kun $A = 60{,}0^\circ$, samoin laskien $\delta_\text{p} = 48{,}02^\circ$, $\delta_\text{v} = 51{,}93^\circ$ ja $\Delta\delta = 3{,}91^\circ$
 **Vastaus:** $\Delta\delta = 7{,}4^\circ$ (tarkoilla välituloksilla $7{,}42^\circ$), kaksi merkitsevää numeroa, koska tulos on kahden lähes yhtä suuren kulman erotus. Violetti rajoittaa huippukulmaa: $A_\text{max} = 64{,}98^\circ$ violetille ja $66{,}57^\circ$ punaiselle.
 **Mallivastaus:** Huippukulman kasvattaminen kasvattaa värien eroa: kulmalla $60{,}0^\circ$ ero on $3{,}9^\circ$ ja kulmalla $64{,}0^\circ$ se on $7{,}4^\circ$, eli $3{,}5^\circ$ suurempi. Suurin sallittu huippukulma määräytyy violetin valon mukaan, koska sen taitekerroin on suurin ja $\alpha_{3,\text{max}}$ siksi pienin.

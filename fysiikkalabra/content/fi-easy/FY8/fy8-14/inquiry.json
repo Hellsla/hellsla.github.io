@@ -366,7 +366,7 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "3. Selitä ja siirrä",
+      "title": "3. Selitä ja sovella",
       "prompt": "PET-potilaalle on juuri ruiskutettu fluori-18-merkkiainetta, ja hän odottaa tunnin ennen kuvausta. Vastaa kolmeen kysymykseen. Miksi hoitaja pysyttelee tänä aikana etäällä potilaasta, vaikka röntgenkuvatun potilaan vieressä voi olla heti kuvauksen jälkeen? Mitkä kaksi muuta keinoa pitävät hoitajan annoksen pienenä? Miksi PET-merkkiaineen ruiskusuojan on oltava paksumpi kuin teknetium-$99\\text{m}$:n suojan?",
       "model": "Merkkiaine on potilaan elimistössä. Jokaisessa fluori-18:n hajoamisessa syntyy kaksi $511\\,\\text{keV}$:n fotonia, jotka pääsevät kehosta ulos. Potilas on siis säteilylähde, kunnes merkkiaine on hajonnut tai poistunut. Röntgensäteily sen sijaan syntyy vain, kun putki on päällä, eikä potilaaseen jää mitään radioaktiivista. Hoitaja pienentää annostaan etäisyydellä, koska annosnopeus pienenee etäisyyden neliön mukaan. Hän pienentää annostaan myös ajalla, koska annos on annosnopeus kertaa oleskeluaika. Hän tekee potilaan luona vain välttämättömän ja tekee sen nopeasti. Lisäksi merkkiainetta käsitellään lyijy- tai volframisuojan takaa, ja hoitaja kantaa annosmittaria. Fotonit, joiden energia on $511\\,\\text{keV}$, läpäisevät lyijyä paljon paremmin kuin fotonit, joiden energia on $140\\,\\text{keV}$. Lyijyn puoliintumispaksuus on niille noin $3{,}9\\,\\text{mm}$ eikä $0{,}26\\,\\text{mm}$. Saman vaimennuksen saavuttamiseen tarvitaan siis noin $15$ kertaa paksumpi suoja.",
       "criteria": [

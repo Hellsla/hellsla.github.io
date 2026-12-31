@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 381aff4bf714b0eb
+CONTENT-HASH: 6301fb7e1ab14540
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] situation text (fi, fi-easy): "kohtisuorasti" is less idiomatic; write "kohtisuoraan".
-- [Minor] figure: L, x and θ are unlabelled although the solution uses them.
-- [Minor] toinen "Kaava": formula rows are tight; add row space.
+None.
 
 ## Checked
-- caps/fi-, en-, fi-easy-fy7-r-hila.png (solution open): new sentence renders, no clipping.
-- Delta round 3; hash same at start and end.
+- batch delta review of the 121.8 language corrections: all variants with solutions open at 390 px, rendered from the current Finnish texts (feedback rows as text).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

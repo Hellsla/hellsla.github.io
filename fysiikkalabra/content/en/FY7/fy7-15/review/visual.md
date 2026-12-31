@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5ae2cc26696d5390
+CONTENT-HASH: 4c7c27a37bbdc77b
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] lesson.md:145 — the "Two polarisers" paragraph is about 155 words (limit about 120) — start a new paragraph at "A polarising film can therefore be used".
 
 ## Checked
-- batch delta review: captures sim/figs/option graphs/fig-row; reworded Brewster sentences.
+- batch delta review of the 121.8 language corrections: changed paragraph at 390 px; theory-1280-1 to -4 for figure placement.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

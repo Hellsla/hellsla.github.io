@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 501ea2818c90696b
+CONTENT-HASH: 25d1bcfa0aa86440
 
 ## Blocking
 
 ## Polish
-- content/fi/FY7/fy7-6/inquiry.json:90 — "raon ympärillä olevassa seinässä" is a little vague — "koska seinään mahtuu yhä pienempiä pyörrevirran silmukoita raon viereen".
 
 ## Checked
-- batch delta review: the reworded slit-tube feedback is understandable and consistent with the closed-loop explanation.
+batch delta review of the 121.8 language corrections: two Lenz-law sentences (lesson theory, inquiry feedback); clear.
