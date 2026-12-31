@@ -1,23 +1,17 @@
 /* Learning guidance, step 2 (work queue 115, B 1152): what happened at each chapter exercise, and a mark that says it:
-   solved alone, solved with a hint, the solution looked at, to practise, own solution saved. A pilot: build.py adds this
-   file to the chapters of the goal map (tavoitteet/<course>.json) only, and it does nothing until the trial is switched
-   on in this browser (?ohjaus=1; ?ohjaus=0 switches it off). Under a chapter-end goal rated c or d: a link to a task of it.
+   solved alone, solved with a hint, the solution looked at, to practise, own solution saved. build.py adds this
+   file to the chapters of the goal map (tavoitteet/<course>.json) only (open to students since B 1243). Under a chapter-end goal rated c or d: a link to a task of it.
    "Done" (lesson.js, tehty.js) is not read or changed, and
-   nothing is concluded from work done before the trial.
+   nothing is concluded from work done before it.
    Kept on this device only, nothing sent: ruukkilabra:harjoittelu
      { v: 1, tasks: { <task id>: { c: own|hint|sol|todo|saved, w: wrong answers, last: day,
          d: [[day, c], ...] (the last 8 days), day: { d, h: highest hint, s: answer or solution seen,
          a: answered, r: [right parts], done: all right, x: [choices missed], t: written } } } }
    A day is the student's own calendar day: hints and solutions seen are remembered for it, so a reload changes nothing. */
 (() => {
-  const SWITCH = 'ruukkilabra:ohjaus-kokeilu', KEY = 'ruukkilabra:harjoittelu';
+  const KEY = 'ruukkilabra:harjoittelu';
   const script = document.currentScript;
-  try {
-    const q = new URLSearchParams(location.search).get('ohjaus');
-    if (q === '1') localStorage.setItem(SWITCH, '1');
-    if (q === '0') localStorage.removeItem(SWITCH);
-    if (localStorage.getItem(SWITCH) !== '1') return;
-  } catch (e) { return; }
+  try { localStorage.removeItem('ruukkilabra:ohjaus-kokeilu'); } catch (e) { /* the trial's old switch */ }
   const T = (() => { try { return JSON.parse(script.dataset.t); } catch (e) { return {}; } })();
   const LABEL = { own: 'pr_own', hint: 'pr_hint', sol: 'pr_solution', todo: 'pr_practise', saved: 'pr_saved' };
   const PARTS = 'form.check, fieldset.choice, fieldset.tf, fieldset.order';
