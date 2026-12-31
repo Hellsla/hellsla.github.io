@@ -273,5 +273,137 @@
     "checked": "2026-12-30",
     "width": 1440,
     "height": 960
+  },
+  "ghs-explos.svg": {
+    "title": "GHS-pictogram-explos",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-explos.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-flamme.svg": {
+    "title": "GHS-pictogram-flamme",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-flamme.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-rondflam.svg": {
+    "title": "GHS-pictogram-rondflam",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-rondflam.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-bottle.svg": {
+    "title": "GHS-pictogram-bottle",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-bottle.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 579,
+    "height": 579
+  },
+  "ghs-acid.svg": {
+    "title": "GHS-pictogram-acid",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ghs-skull.svg": {
+    "title": "GHS-pictogram-skull",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-skull.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ghs-exclam.svg": {
+    "title": "GHS-pictogram-exclam",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 5790,
+    "height": 5790
+  },
+  "ghs-silhouette.svg": {
+    "title": "GHS-pictogram-silhouette",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-silhouette.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 919,
+    "height": 919
+  },
+  "ghs-pollu.svg": {
+    "title": "GHS-pictogram-pollu",
+    "creator": "UNECE (GHS), Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-pollu.svg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alkuperäistiedosto; kuviin piirrettäessä värit vaihdettu kuvapaletin punaiseen, mustaan ja valkoiseen",
+    "checked": "2026-12-30",
+    "width": 735,
+    "height": 735
+  },
+  "ke1-1-suojakasine.webp": {
+    "title": "Alix Rodowa in the lab",
+    "creator": "R. Wilson/NIST",
+    "source": "https://www.nist.gov/image/alix-rodowa-lab",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Rajattu käteen ja pulloihin (henkilö rajattu pois), WebP",
+    "checked": "2026-12-31",
+    "width": 1020,
+    "height": 900
+  },
+  "ke1-1-pullon-etiketti.webp": {
+    "title": "SRM 1989 bottle",
+    "creator": "R. Wilson/NIST",
+    "source": "https://www.nist.gov/image/srm-1989-bottle",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Rajattu, WebP",
+    "checked": "2026-12-31",
+    "width": 1500,
+    "height": 1600
+  },
+  "ke1-1-palokoe.webp": {
+    "title": "Fire test (dsc_8064)",
+    "creator": "F. Webber/NIST",
+    "source": "https://www.nist.gov/image/dsc8064editedjpg",
+    "licence": "public domain",
+    "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-31",
+    "width": 1600,
+    "height": 1068
   }
 }

@@ -2,9 +2,21 @@
   "id": "ke1-1",
   "course": "KE1",
   "title": "Kemia omassa elämässä ja arjen aineiden turvallisuus",
-  "goals": [],
+  "goals": [
+    "LOPS KE1: arjen aineiden turvallisuuden arviointi ja kemian merkitys omassa elämässä",
+    "LOPS KE1: osaa käyttää ja soveltaa tietoa aineiden ominaisuuksista ja niiden turvallisuudesta arjen valinnoissa",
+    "LOPS KE1: saa valmiuksia osallistua keskusteluun ja arvioida tietolähteiden luotettavuutta"
+  ],
   "prerequisites": [],
-  "glossary": [],
+  "glossary": [
+    "varoitusmerkki",
+    "huomiosana",
+    "vaaralauseke",
+    "turvalauseke",
+    "käyttöturvallisuustiedote",
+    "LD50-arvo",
+    "ADI-arvo"
+  ],
   "sim": false,
   "solutions": "all",
   "image": false
