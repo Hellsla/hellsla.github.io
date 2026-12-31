@@ -1,20 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 6648687bf3215209
+VERDICT: PASS
+CONTENT-HASH: 6d91546e0c84d121
 
 ## Blocking
-- exercises.json:509 (L3-02, väite 3) — **B**: "Aine P aiheuttaa enemmän pitkäaikaisia haittoja kuin aine R" on merkitty epätodeksi, mutta oma palaute sanoo, ettei kaavio kerro asiasta mitään. Väite voi siis olla tosi; epätosi on vain se, että sen voi päätellä kaaviosta. — Korjaus: "Kaaviosta voi päätellä, että aine P aiheuttaa enemmän pitkäaikaisia haittoja kuin aine R." Palaute ja solutions.md:99 käyvät sellaisinaan.
 
 ## Polish
-- Kuva t-etiketti (lessons/KE1/ke1-1/figures.py:276; L1-07) — "sitruunahappoa 8 %" ja "Ärsyttää silmiä": yleinen luokitusraja silmiä ärsyttävälle aineelle on 10 %. Vaihda pitoisuudeksi esim. 15 %.
-- Kuva t-roiske (figures.py:310; L2-07) — syövyttävän aineen silmähuuhtelussa virallinen ohje sanoo myös keston ("usean minuutin ajan") ja piilolinssien poiston. Lisää vähintään kesto; sanamuoto viranomaislähteestä ja opettajan hyväksyttäväksi.
-- Kuva t-roiske (figures.py:312) — kastunut vaate riisutaan heti ja iho huuhdellaan sen jälkeen; vaihda järjestys, opettajan hyväksyttäväksi.
+- Kuva t-roiske (lessons/KE1/ke1-1/figures.py; L2-07) — syövyttävän aineen ihohuuhtelussa ei sanota kestoa eikä avun hakemista, vaikka silmäohjeessa ne ovat. Esim. "ja huuhtele iho runsaalla vedellä. Hae apua."; sanamuoto viranomaislähteestä ja opettajan hyväksyttäväksi.
 
 ## Checked
-- Laskettu uudelleen: L1-08 450 mg = 0,45 g; L2-01 6,0 · 45 = 270 mg; L2-02 0,12 · 750 g = 90 g. Vastaukset, yksiköt ja kaksi merkitsevää numeroa oikein.
-- L2-04: järjestys 300 < 1500 < 5000 mg/kg eli A, B, C oikein.
-- L3-02: pylväät piirtyvät koodissa arvoihin P 500, Q 2500, R 4000, S 1500; muut väitteet oikein arvioitu.
-- Monivalinnat: yksi oikea vaihtoehto, väärät ovat vääriä; perustelut oikein.
-- Kuvat L1-01, L1-02, L1-07, L2-03, L2-06 ja L2-07 vastaavat tekstejä, numeroita ja palautteita.
-- L3-03: aine, pitoisuus, vaara, suojaus, vahinko ja jäte mukana, opettaja hyväksyy ohjeen.
+- **Round 2**: arvioitu vain muutokset 0c07464efb..e6d19c9414; muuttumattomat osat kierroksen 1 varassa.
+- Kierros 1, B (exercises.json:509, L3-02): korjattu; väite on nyt yksiselitteisesti epätosi.
+- Kierroksen 1 pienet kohdat korjattu: sitruunahappo 15 %, silmähuuhtelun kesto, vaate riisutaan ennen ihon huuhtelua.
+- L2-01 laskettu uudelleen: 6,0 · 45 = 270 mg; 270 / 80 = 3,375, joten 3 lasillista (240 mg); neljä olisi 320 mg. Pyöristys alaspäin perusteltu.
+- L2-07 (iho): oikea vaihtoehto vastaa kuvan ohjetta, muut kolme ovat vääriä.
+- L3-04: yksi oikea valinta ja perustelu; merkin puuttumista ei esitetä todisteena vaarattomuudesta.
+- L1-08: ratkaisu 450 mg = 0,45 g oikein.
 - L2-07:n ensiapuohje vaatii opettajan hyväksynnän.
-- Ei tarkistettu: CLP-asetuksen teksti (verkko esti); raja-arvo ja lausekkeet ovat vakiintunutta tietoa.
+- Ei tarkistettu: CLP-asetuksen teksti (verkko esti kierroksella 1).

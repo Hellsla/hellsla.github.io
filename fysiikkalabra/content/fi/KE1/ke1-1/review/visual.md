@@ -1,27 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: fd301829cd2decbb
+CONTENT-HASH: 5240f575c183789c
+
+Round 2 (changes 0c07464efb..e6d19c9414). All round-1 findings are fixed; one new sentence problem.
 
 ## Blocking
-- [Major] ke1-1/t-kortit, card A (fig-2-390) — the crossed grey disc with bars does not read as a drain or "do not pour"; the sorting task depends on it — draw a bottle pouring liquid into a floor drain or sink, crossed out.
-- [Major] figure suojat, "ilmanvaihto" (fig-5-390) — blue wavy lines in a box read as water — draw an open window with grey air-flow arrows, or a fume hood.
-- [Major] lesson.md, Varoitusmerkit and summary — "ADI ... päivittäinen saanti" drops *hyväksyttävä* (Tiivistelmä), and "Suurin suositeltava määrä" presents ADI as a recommendation; both change the meaning — "ADI on hyväksyttävä päivittäinen saanti kehon massakiloa kohti koko eliniän ajan." / "Suurin hyväksyttävä määrä vuorokaudessa ...".
-- [Major] lesson.md — "Luotettavankin lähteen tieto kannattaa verrata" is ungrammatical — "Luotettavankin lähteen tietoa kannattaa verrata toiseen lähteeseen."
-- [Major] lesson.md — clumsy sentences:
-  - "Kemiaa käytät joka päivä, kun peset tiskit, ..." → "Käytät kemiaa joka päivä, kun tiskaat, ..."
-  - "Sitä, mitä tarvitset, neuvovat etiketti ja ..." → "Etiketti ja käyttöturvallisuustiedote kertovat, mitä varusteita tarvitset."
-  - "Höyryjen varalta ilman pitää vaihtua." → "Jos aineesta haihtuu höyryjä, huolehdi ilmanvaihdosta."
-  - "Siitä löytyvät muun muassa suojautuminen, ensiapu ja jätteen käsittely." → "Siinä on ohjeet muun muassa suojautumiseen, ensiapuun ja jätteen käsittelyyn."
-- [Major] lesson.md and inquiry check-1 — "tuotetta ei ole luokiteltu merkittäväksi vaaraksi": a product is not a "vaara" — "tuotetta ei ole luokiteltu vaaralliseksi".
-- [Major] inquiry koe-pakkaus — "Tuotteet pysyvät paikallaan, tai niitä käsittelee aikuinen." does not tell the student what to do — "Jätä tuotteet paikoilleen. Jos niitä pitää siirtää, pyydä aikuista."
+- [Major] inquiry.json pred-1 (stage-ennusta-390) — the inserted definition leaves "Ne on mitattu samalla eläinlajilla" without a plural antecedent (the sentence before is about one "annos") — the student has to guess what "Ne" means — "Kumpikin arvo on mitattu samalla eläinlajilla."
 
 ## Polish
-- [Minor] inquiry ketju — "selitä ketju omin sanoin" → "selitä omin sanoin".
-- [Minor] inquiry virhe feedback — "yksiköt varoittavat virheestä" → "yksiköt paljastavat virheen".
-- [Minor] inquiry siirto hint — "Mitä suuretta kohti ADI on ilmoitettu?" → "Mitä kohti ADI ilmoitetaan?"
+- none
 
 ## Checked
-- contact-1; fig-1…14-390; theory-1280-1…5; intro-1280
-- example-390-1, stage-herata-390, stage-tutki-390-1…3, open-ennusta-1280, open-tarkista-1280-1
+- Changed figures: fig-2-390 (card A now reads as pouring into a drain), fig-5-390 (ventilation now reads as air flow); cropped bottle photo (webp and theory-1280-3: logo gone, label readable)
+- Changed text: theory-1280-2…4, stage-tutki-390-1…3, stage-ennusta-390, stage-sovella-390-1, -2, open-tarkista-1280-1
+- Lesson diff; unchanged content not re-reviewed
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 3 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
