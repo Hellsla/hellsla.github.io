@@ -117,7 +117,7 @@
      "feedback": "LD50 ei ole turvallinen määrä. Se kuvaa myrkyllisyyttä koe-eläimillä."
     },
     {
-     "text": "Aineesta on myrkkyä $300\\,\\text{mg}$ jokaisessa kilogrammassa.",
+     "text": "Jokaisessa kilogrammassa ainetta on $300\\,\\text{mg}$ myrkkyä.",
      "feedback": "Yksikkö mg/kg tarkoittaa tässä annosta eläimen massaa kohti, ei aineen koostumusta."
     },
     {
@@ -148,7 +148,7 @@
      "feedback": "Se on LD50-arvo."
     },
     {
-     "text": "Määrän, joka elintarvikkeessa on aina vähintään.",
+     "text": "Määrän, joka elintarvikkeessa on vähintään oltava.",
      "feedback": "ADI on saannin yläraja, ei elintarvikkeen sisältövaatimus."
     },
     {
@@ -237,9 +237,9 @@
   {
    "id": "ke1-1-L2-01",
    "level": 2,
-   "text": "Keksityn säilöntäaineen ADI-arvo on $6{,}0\\,\\text{mg/kg}$ vuorokaudessa. Ihmisen massa on $45\\,\\text{kg}$. Kuinka monta milligrammaa säilöntäainetta hän voi arvon mukaan saada enintään vuorokaudessa?",
-   "answer": 270,
-   "unit": "mg",
+   "text": "Keksityn säilöntäaineen ADI-arvo on $6{,}0\\,\\text{mg/kg}$ vuorokaudessa. Yhdessä juomalasillisessa on ainetta $80\\,\\text{mg}$. Kuinka monta kokonaista lasillista ihminen, jonka massa on $45\\,\\text{kg}$, voi arvon mukaan juoda enintään vuorokaudessa?",
+   "answer": 3,
+   "unit": "lasillista",
    "tolerance": 0.02,
    "kind": [
     "data",
@@ -279,7 +279,7 @@
     },
     {
      "text": "Ainetta B",
-     "feedback": "Oikein: aine B on merkitty vakavammaksi.",
+     "feedback": "Oikein: aineen B merkinnät kertovat vakavammasta vaarasta.",
      "correct": true
     },
     {
@@ -414,8 +414,8 @@
   {
    "id": "ke1-1-L2-07",
    "level": 2,
-   "text": "Pesun aikana uunipesuainetta roiskui silmään. Kuvassa on tuotteen etiketti. Mitä teet etiketin mukaan?",
-   "answer": "Huuhtelen silmää heti runsaalla vedellä ja haen apua.",
+   "text": "Uunia pestessä puhdistusainetta roiskui käsivarrelle, ja paidan hiha kastui. Kuvassa on tuotteen etiketti. Mitä teet etiketin mukaan?",
+   "answer": "Otan kastuneen paidan heti pois ja huuhtelen käsivarren vedellä.",
    "unit": "",
    "tolerance": 0.02,
    "kind": [
@@ -426,21 +426,21 @@
    "figure": "ke1-1/t-roiske",
    "choices": [
     {
-     "text": "Huuhtelen silmää heti runsaalla vedellä ja haen apua.",
-     "feedback": "Oikein: etiketti neuvoo juuri näin.",
+     "text": "Otan kastuneen paidan heti pois ja huuhtelen käsivarren vedellä.",
+     "feedback": "Oikein: ihoa koskevan ohjeen mukaan kastunut vaate riisutaan heti ja iho huuhdellaan.",
      "correct": true
     },
     {
-     "text": "Odotan, paraneeko kirvely itsestään.",
-     "feedback": "Etiketin mukaan silmä huuhdellaan heti."
+     "text": "Huuhtelen kastuneen hihan vedellä ja pidän paidan päällä.",
+     "feedback": "Etiketti neuvoo riisumaan kastuneen vaatteen. Muuten aine jää ihoa vasten."
     },
     {
-     "text": "Hieron silmää paperilla kuivaksi.",
-     "feedback": "Etiketti neuvoo huuhtelemaan, ei hieromaan."
+     "text": "Pyyhin käsivarren paperilla ja jatkan siivousta.",
+     "feedback": "Ihoa koskevassa ohjeessa neuvotaan huuhtelemaan vedellä."
     },
     {
-     "text": "Huuhtelen vain käteni ja jatkan siivousta.",
-     "feedback": "Aine on silmässä, joten huuhtelu kohdistetaan silmään."
+     "text": "Huuhtelen silmät vedellä usean minuutin ajan.",
+     "feedback": "Se on silmiä koskeva ohje. Nyt ainetta on iholla."
     }
    ]
   }
@@ -506,7 +506,7 @@
      "feedback": "LD50 kertoo vain välittömästä myrkyllisyydestä tietyllä tavalla annettuna, ei kaikesta käytöstä."
     },
     {
-     "text": "Aine P aiheuttaa enemmän pitkäaikaisia haittoja kuin aine R.",
+     "text": "Kaaviosta voi päätellä, että aine P aiheuttaa enemmän pitkäaikaisia haittoja kuin aine R.",
      "true": false,
      "feedback": "Kaavio ei kerro pitkäaikaisista haitoista mitään."
     },
@@ -533,7 +533,7 @@
   {
    "id": "ke1-1-L3-04",
    "level": 3,
-   "text": "Kaksi keksittyä puhdistusainetta puhdistaa pinnan yhtä hyvin. Aineen A etiketissä on huutomerkki ja sana ”Varoitus”. Aineen B etiketissä on syövyttävyyden merkki ja sana ”Vaara”. Kumman valitset ja miksi?",
+   "text": "Kaksi keksittyä puhdistusainetta puhdistaa pinnan yhtä hyvin. Aineen A pakkauksessa ei ole varoitusmerkkiä, ja siinä lukee ”luonnollinen, siksi turvallinen kaikille”. Aineen B etiketissä on huutomerkki ja sana ”Varoitus”. Kumman valitset ja miksi?",
    "answer": "Aine A",
    "unit": "",
    "tolerance": 0.02,
@@ -544,32 +544,32 @@
    "choices": [
     {
      "text": "Aine A",
-     "feedback": "Oikein: valitaan lievempi vaara, kun tulos on sama.",
+     "feedback": "Oikein: A:ta ei ole merkitty vaaralliseksi. Mainoslause ei silti todista, että se olisi turvallinen kaikille.",
      "correct": true
     },
     {
      "text": "Aine B",
-     "feedback": "Aine B on syövyttävä. Vakavampaa vaaraa ei kannata ottaa, jos hyötyä ei ole."
+     "feedback": "Aineessa B on varoitusmerkki. Vaarallisempaa ainetta ei kannata valita, jos hyötyä ei ole."
     },
     {
      "text": "Kumman tahansa, koska tulos on sama",
-     "feedback": "Tulos on sama, mutta vaarat eivät ole. Valinta vaikuttaa turvallisuuteen."
+     "feedback": "Tulos on sama, mutta merkinnät eivät ole. Valinta vaikuttaa turvallisuuteen."
     }
    ],
    "reason_prompt": "Miksi?",
    "reasons": [
     {
-     "text": "Sama puhdistustulos saadaan lievemmällä vaaralla.",
-     "feedback": "Oikein: turha vaara kannattaa välttää.",
+     "text": "Merkin puuttuminen viittaa lievempään vaaraan, mutta väite ”turvallinen kaikille” jää todistamatta.",
+     "feedback": "Oikein: merkinnät ja mainosväite arvioidaan erikseen.",
      "correct": true
     },
     {
-     "text": "Vahvemman varoituksen aine puhdistaa aina paremmin.",
-     "feedback": "Vaaran vakavuus ei kerro puhdistustehoa, ja tässä tulos on sama."
+     "text": "Sana luonnollinen todistaa, että aine on turvallinen kaikille.",
+     "feedback": "Luonnollinen alkuperä ei takaa turvallisuutta."
     },
     {
-     "text": "Kaikki puhdistusaineet ovat yhtä vaarallisia.",
-     "feedback": "Merkit ja huomiosanat osoittavat, että vaarat eroavat."
+     "text": "Aine, jossa on vakavampi varoitus, puhdistaa aina paremmin.",
+     "feedback": "Vaaran vakavuus ei kerro puhdistustehoa, ja tässä tulos on sama."
     }
    ]
   },

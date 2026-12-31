@@ -1,12 +1,12 @@
 VERDICT: DONE
 
-Uusi luku, vain suomeksi. `check_lesson.py ke1-1`: kaikki ok.
+Kierros 2: kaikki Blocking- ja Major-löydökset sekä kaikki huomiot (Polish) korjattu.
 
-- `lesson.md`, `inquiry.json`, `exit-ticket.json`, `meta.json`: teoria, esimerkki, lajittelu (kortit, choice, explain), kaksi koetta, tarkistukset.
-- `exercises/`: 20 tehtävää (8+7+5), 7 kuvatehtävää, ratkaisut.
-- `figures.py`: 15 kuvaa. `answers.py`, `lesson-answers.py`.
-- `assets/pics/ke1/`: yhdeksän GHS-merkkiä, kolme NIST-valokuvaa, `photos.json`.
-- `glossary.json`, `example-names.json`, `ci_durations.json`: KE1-1-rivit.
-- `review/safety-sentences.md`: opettajalle.
+- `lesson.md`: CLP-merkinnän rajaus, vaara/riski, ADI "hyväksyttävä", kielikorjaukset, järkevyys.
+- `inquiry.json`: "sopivat parhaiten", laji-1-palaute, check-1, koe-ohje, koe 2 valinnainen, LD50 ennusteessa, siirto on kaksivaiheinen (80 mg).
+- `exercises/`: L2-01 uusi (3 lasillista), L3-04 toinen ajatus, L2-07 soveltaa ihoa koskevaa ohjetta, L3-02 väite 3, ratkaisut.
+- `figures.py`: kortti A, ilmanvaihto, etikettien koot, 15 %, silmähuuhtelun kesto ja vaatteiden järjestys, mainoksen väri.
+- `answers.py`, `lesson-answers.py`, `photos.json` (NIST-logo rajattu pois).
+- `review/safety-sentences.md`: päivitetty opettajalle.
 
-Tarkistamatta (verkko estää viranomaissivut): CLP-merkkien suomenkieliset nimet ja vaarakuvaukset, turvallisuuslauseet. Virallisia H- tai P-lausekkeita, hätänumeroa ja Myrkytystietokeskuksen numeroa ei käytetä. LD50- ja ADI-arvot ovat keksittyjä. Kuvia suojalaseista ja hätäsuihkusta ei saatu (Wikimedia 429).
+Uutta kuvaa suojavarusteesta tai vaaramerkillisestä pakkauksesta ei saatu (Commons 429, Openverse estetty). Turvallisuuslauseita ja CLP-rajauksia ei ole tarkistettu viranomaislähteestä.

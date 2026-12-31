@@ -34,8 +34,8 @@ def number(f, x, y, k):
     f.tex(x, y, rf"\text{{{k}}}", "middle", w=30)
 
 
-def words(f, x, y, text, anchor="start", w=200, color=INK):
-    f.tex(x, y, rf"\text{{{text}}}", anchor, color=color, w=w)
+def words(f, x, y, text, anchor="start", w=200, color=INK, size=None):
+    f.tex(x, y, rf"\text{{{text}}}", anchor, color=color, w=w, size=size)
 
 
 # ---------------------------------------------------------------- drawn things
@@ -98,9 +98,9 @@ def window_open(f, x, y, w, h):
     """A window open to fresh air (ventilation)."""
     f.rect(x, y, w, h, "#d0e6fb", INK, 3, 4)
     f.path(f"M{x + w / 2},{y} L{x + w * 0.9},{y + 12} V{y + h - 12} L{x + w / 2},{y + h}", GLASS, INK, 3)
-    for dy in (0.3, 0.55, 0.8):
+    for dy, tip in ((0.25, -14), (0.55, 0), (0.85, 14)):
         yy = y + h * dy
-        f.path(f"M{x + 10},{yy} q14,-10 28,0 t28,0", stroke=WATER, w=4, extra='stroke-linecap="round"')
+        f.arrow(x - 40, yy, x + w * 0.47, yy + tip, MUTED, 5, 16)
 
 
 # ---------------------------------------------------------------- lesson figures
@@ -190,7 +190,7 @@ def suojat():
     words(f, 450, 192, "suojakäsine", "middle", 200)
     labcoat(f, 155, 232, 0.95)
     words(f, 155, 430, "laboratoriotakki", "middle", 240)
-    window_open(f, 370, 240, 160, 150)
+    window_open(f, 400, 240, 160, 150)
     words(f, 450, 430, "ilmanvaihto", "middle", 200)
     return f.svg()
 
@@ -271,16 +271,16 @@ def t_suojaimet():
 def t_etiketti():
     f = Fig("ke11-t-etiketti", 470, "Keksityn puhdistusaineen etiketti, jossa viisi aluetta on numeroitu 1–5: 1 tuotteen nimi, 2 aineen nimi ja pitoisuus, 3 varoitusmerkki ja sana Varoitus, 4 lause Ärsyttää silmiä, 5 lause Käytä suojalaseja.")
     etiketti_draw(f, 90, 14, 480, 442)
-    words(f, 330, 52, "Kirkas-pesu", "middle", 300)
+    words(f, 330, 52, "Kirkas-pesu", "middle", 300, size=28)
     f.line(120, 82, 540, 82, RULE, 2)
-    words(f, 330, 110, r"sisältää sitruunahappoa 8 \%", "middle", 420)
+    words(f, 330, 110, r"sisältää sitruunahappoa 15 \%", "middle", 420, size=28)
     f.line(120, 138, 540, 138, RULE, 2)
     ghs(f, "exclam", 190, 156, 120)
-    words(f, 420, 216, "Varoitus", "middle", 150)
+    words(f, 420, 216, "Varoitus", "middle", 150, size=28)
     f.line(120, 296, 540, 296, RULE, 2)
-    words(f, 330, 330, "Ärsyttää silmiä.", "middle", 300)
+    words(f, 330, 330, "Ärsyttää silmiä.", "middle", 300, size=28)
     f.line(120, 366, 540, 366, RULE, 2)
-    words(f, 330, 408, "Käytä suojalaseja.", "middle", 300)
+    words(f, 330, 408, "Käytä suojalaseja.", "middle", 300, size=28)
     for y, k in ((52, "1"), (110, "2"), (216, "3"), (330, "4"), (408, "5")):
         number(f, 50, y, k)
         f.line(70, y, 110, y, MUTED, 2, "6 5")
@@ -291,25 +291,24 @@ def t_kaksi():
     f = Fig("ke11-t-kaksi", 380, "Kahden keksityn puhdistusaineen etiketit vierekkäin. Aineen A etiketissä on huutomerkki ja sana Varoitus. Aineen B etiketissä on syövyttävyyden merkki ja sana Vaara.")
     for x, name, mark, signal in ((20, "A", "exclam", "Varoitus"), (320, "B", "acid", "Vaara")):
         etiketti_draw(f, x, 20, 260, 340)
-        words(f, x + 130, 58, f"Pesuaine {name}", "middle", 220)
+        words(f, x + 130, 58, f"Aine {name}", "middle", 220, size=30)
         f.line(x + 24, 88, x + 236, 88, RULE, 2)
         ghs(f, mark, x + 55, 108, 150)
-        words(f, x + 130, 292, signal, "middle", 150)
+        words(f, x + 130, 292, signal, "middle", 180, size=30)
         blank_lines(f, x + 60, 324, (140,), 20)
     return f.svg()
 
 
 def t_roiske():
-    f = Fig("ke11-t-roiske", 420, "Keksityn puhdistusaineen etiketti, jossa on syövyttävyyden merkki, sana Vaara ja ohje: Jos ainetta joutuu silmään, huuhtele heti runsaalla vedellä ja hae apua. Jos ainetta joutuu iholle, huuhtele iho vedellä ja riisu kastunut vaate.")
-    etiketti_draw(f, 40, 14, 520, 392)
-    words(f, 300, 50, "Uunipesu", "middle", 300)
-    ghs(f, "acid", 100, 76, 120)
-    words(f, 370, 136, "Vaara", "middle", 150)
-    f.line(70, 216, 530, 216, RULE, 2)
-    words(f, 300, 244, "Jos ainetta joutuu silmään:", "middle", 460)
-    words(f, 300, 276, "huuhtele heti runsaalla vedellä ja hae apua.", "middle", 500)
-    words(f, 300, 326, "Jos ainetta joutuu iholle:", "middle", 460)
-    words(f, 300, 358, "huuhtele vedellä ja riisu kastunut vaate.", "middle", 500)
+    f = Fig("ke11-t-roiske", 510, "Keksityn puhdistusaineen etiketti, jossa on syövyttävyyden merkki, sana Vaara ja ohje: Jos ainetta joutuu silmään, huuhtele heti runsaalla vedellä usean minuutin ajan ja hae apua. Jos ainetta joutuu iholle, riisu kastunut vaate heti ja huuhtele iho vedellä.")
+    etiketti_draw(f, 20, 14, 560, 482)
+    words(f, 300, 52, "Uunipesu", "middle", 300, size=30)
+    ghs(f, "acid", 110, 82, 130)
+    words(f, 390, 147, "Vaara", "middle", 180, size=30)
+    f.line(50, 228, 550, 228, RULE, 2)
+    for y, text in ((258, "Jos ainetta joutuu silmään:"), (292, "huuhtele heti runsaalla vedellä"), (326, "usean minuutin ajan ja hae apua."),
+                    (384, "Jos ainetta joutuu iholle:"), (418, "riisu kastunut vaate heti"), (452, "ja huuhtele iho vedellä.")):
+        words(f, 300, y, text, "middle", 540, size=28)
     return f.svg()
 
 
@@ -324,7 +323,7 @@ def t_mainos():
     ghs(f, "exclam", 445, 186, 80)
     blank_lines(f, 450, 296, (70, 54), 18)
     words(f, 220, 260, "Valmistettu sitruunasta.", "middle", 340)
-    words(f, 220, 380, "Ärsyttää silmiä. Myyjä: Vihreä koti", "middle", 400, MUTED)
+    words(f, 220, 380, "Ärsyttää silmiä. Myyjä: Vihreä koti", "middle", 400, INK)
     return f.svg()
 
 
@@ -349,7 +348,7 @@ def t_pylvaat():
 
 
 def t_kortit():
-    f = Fig("ke11-t-kortit", 500, "Lajittelukortit. Ylärivissä kolme varoitusmerkkiä numeroituina: 1 liekki, 2 syövyttävyyden merkki ja 3 ympäristön merkki. Alarivissä kolme suojauskorttia kirjaimin: A viemäri, jonka päällä on rasti, B suojalasit ja suojakäsine, C palava tulitikku, jonka päällä on rasti.")
+    f = Fig("ke11-t-kortit", 500, "Lajittelukortit. Ylärivissä kolme varoitusmerkkiä numeroituina: 1 liekki, 2 syövyttävyyden merkki ja 3 ympäristön merkki. Alarivissä kolme suojauskorttia kirjaimin: A pullosta kaadetaan nestettä viemäriin, ja kuvan päällä on rasti, B suojalasit ja suojakäsine, C palava tulitikku, jonka päällä on rasti.")
     for i, mark in enumerate(("flamme", "acid", "pollu")):
         x = 16 + 196 * i
         f.rect(x, 16, 176, 190, "none", INK, 3, 14)
@@ -359,11 +358,15 @@ def t_kortit():
         x = 16 + 196 * i
         f.rect(x, 250, 176, 230, "none", INK, 3, 14)
         number(f, x + 28, 278, "ABC"[i])
-    # A: a floor drain
-    f.circle(104, 390, 54, ALUMINIUM, INK, 3)
-    for dx in (-30, -10, 10, 30):
-        f.line(104 + dx, 362, 104 + dx, 418, INK, 6, cap="round")
-    f.path("M44,330 L164,450 M164,330 L44,450", stroke=HOT, w=10, extra='stroke-linecap="round"')
+    # A: a bottle pouring liquid into a floor drain
+    f.add('<g transform="rotate(125 86 345)">')
+    bottle(f, 62, 385, 48, 90, "#e9c98a", "#a97a35")
+    f.add('</g>')
+    f.path("M121,373 Q134,388 132,436", stroke=WATER, w=9, extra='stroke-linecap="round"')
+    f.path("M82,444 a50,18 0 1,0 100,0 a50,18 0 1,0 -100,0 Z", ALUMINIUM, INK, 3)
+    for dx in (-24, 0, 24):
+        f.line(132 + dx, 434, 132 + dx, 454, INK, 5, cap="round")
+    f.path("M44,310 L164,462 M164,310 L44,462", stroke=HOT, w=8, extra='stroke-linecap="round"')
     # B: goggles and a glove
     goggles(f, 300, 336, 0.6)
     glove(f, 300, 420, 0.6)

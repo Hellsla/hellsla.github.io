@@ -390,10 +390,10 @@
     "source": "https://www.nist.gov/image/srm-1989-bottle",
     "licence": "public domain",
     "licence_url": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
-    "edit": "Rajattu, WebP",
+    "edit": "Rajattu niin, että organisaation logo ja yhteystiedot jäivät pois, WebP",
     "checked": "2026-12-31",
     "width": 1500,
-    "height": 1600
+    "height": 1237
   },
   "ke1-1-palokoe.webp": {
     "title": "Fire test (dsc_8064)",

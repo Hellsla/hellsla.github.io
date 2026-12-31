@@ -46,7 +46,7 @@
    "stage": "ennusta",
    "type": "choice",
    "title": "Ennuste: kumpi on myrkyllisempi?",
-   "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). Ne on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi myrkyllisempi?",
+   "prompt": "Aineen A suun kautta mitattu LD50-arvo on $200\\,\\text{mg/kg}$ ja aineen B $3000\\,\\text{mg/kg}$ (keksityt arvot). LD50 on myrkyllisyyskokeesta saatu annos kehon massakiloa kohti. Ne on mitattu samalla eläinlajilla. Kumpi aine on akuutisti eli välittömästi myrkyllisempi?",
    "justify": true,
    "reveal": {
     "after": "theory",
@@ -75,7 +75,7 @@
    "core": true,
    "title": "Lajittelu: merkki, vaara ja suojaus",
    "figure": "ke1-1/t-kortit",
-   "text": "Korteissa on kolme varoitusmerkkiä (1–3) ja kolme tapaa suojautua (A–C). Mieti ensin kunkin merkin kohdalla, millaisesta vaarasta se varoittaa. Valitse sitten siihen sopiva suojauskortti."
+   "text": "Korteissa on kolme varoitusmerkkiä (1–3) ja kolme tapaa torjua vaara (A–C). Mieti ensin kunkin merkin kohdalla, millaisesta vaarasta se varoittaa. Valitse sitten siihen sopiva suojauskortti."
   },
   {
    "id": "laji-1",
@@ -83,7 +83,7 @@
    "type": "choice",
    "core": true,
    "title": "Merkki 1",
-   "prompt": "Mikä vaara ja mikä suojauskortti sopivat merkkiin 1?",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 1?",
    "choices": [
     {
      "text": "Aine syttyy herkästi: kortti C.",
@@ -100,7 +100,7 @@
     },
     {
      "text": "Aine syttyy herkästi: kortti A.",
-     "feedback": "Vaara on oikein, mutta viemäriin kaatamisen kielto ei suojaa tulipalolta."
+     "feedback": "Vaara on oikein. Syttyvääkään nestettä ei kaadeta viemäriin, mutta tärkeintä on pitää aine poissa avotulen läheltä. Sen kertoo kortti C."
     }
    ]
   },
@@ -110,7 +110,7 @@
    "type": "choice",
    "core": true,
    "title": "Merkki 2",
-   "prompt": "Mikä vaara ja mikä suojauskortti sopivat merkkiin 2?",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 2?",
    "choices": [
     {
      "text": "Aine syövyttää ihoa ja silmiä: kortti B.",
@@ -137,7 +137,7 @@
    "type": "choice",
    "core": true,
    "title": "Merkki 3",
-   "prompt": "Mikä vaara ja mikä suojauskortti sopivat merkkiin 3?",
+   "prompt": "Mikä vaara ja mikä suojauskortti sopivat parhaiten merkkiin 3?",
    "choices": [
     {
      "text": "Aine on vaarallinen vesieliöille: kortti A.",
@@ -164,7 +164,7 @@
    "type": "explain",
    "core": true,
    "title": "Johtopäätös",
-   "prompt": "Valitse yksi merkki ja selitä ketju omin sanoin: mitä merkissä näkyy, millaisesta vaarasta se varoittaa ja miten vaaralta suojaudutaan.",
+   "prompt": "Valitse yksi merkki ja selitä omin sanoin: mitä merkissä näkyy, millaisesta vaarasta se varoittaa ja miten vaaralta suojaudutaan.",
    "model": "Esimerkiksi merkki 2: kuvassa neste syövyttää kättä ja pintaa. Se varoittaa syövyttävästä aineesta, joka voi vahingoittaa ihoa ja silmiä. Siksi käytetään suojalaseja ja suojakäsineitä ja toimitaan etiketin ohjeen mukaan.",
    "criteria": [
     "Kerroin, mitä merkissä näkyy.",
@@ -177,7 +177,7 @@
    "stage": "tutki",
    "type": "explain",
    "title": "Koe 1: mitä pakkaus kertoo?",
-   "prompt": "Tee koe kotona tai luokassa. Lue vain suljettujen pakkausten etikettejä. Älä avaa, haista, maista tai sekoita tuotteita. Tuotteet pysyvät paikallaan, tai niitä käsittelee aikuinen. Älä avaa lapsilukittuja pakkauksia.\n\nValitse kolme kotitalouden tuotetta ja kirjaa jokaisesta:\n\n- tuote\n- varoitusmerkit (tai ”ei merkkejä”)\n- huomiosana\n- yksi vaaralauseke\n- suojavaruste, jos etiketti mainitsee sellaisen\n- toimintaohje vahingon varalle\n\nKirjoita lopuksi, mistä löysit vaarat ja suojautumisohjeet ja mitä etiketti ei kertonut.",
+   "prompt": "Tee koe kotona tai luokassa. Lue vain suljettujen pakkausten etikettejä. Älä avaa, haista, maista tai sekoita tuotteita. Jätä tuotteet paikoilleen. Jos niitä pitää siirtää, pyydä aikuista. Älä avaa lapsilukittuja pakkauksia.\n\nValitse kolme kotitalouden tuotetta ja kirjaa jokaisesta:\n\n- tuote\n- varoitusmerkit (tai ”ei merkkejä”)\n- huomiosana\n- yksi vaaralauseke\n- suojavaruste, jos etiketti mainitsee sellaisen\n- toimintaohje vahingon varalle\n\nKirjoita lopuksi, mistä löysit vaarat ja suojautumisohjeet ja mitä etiketti ei kertonut.",
    "model": "Vaarat ja ohjeet löytyvät etiketin varoitusmerkeistä, huomiosanasta sekä vaara- ja turvalausekkeista. Etiketti kertoo, millainen vaara aineeseen ja sen pitoisuuteen liittyy. Se ei kerro, kuinka suuri riski juuri omassa käytössäsi on. Laajemmat tiedot ovat käyttöturvallisuustiedotteessa. Jos tuotteessa ei ole varoitusmerkkiä, se ei todista, että tuote olisi vaaraton.",
    "criteria": [
     "Kirjasin kolmesta tuotteesta merkit, huomiosanan ja vaaralausekkeen tai totesin, ettei niitä ole.",
@@ -196,7 +196,8 @@
     "Kirjasin jokaisesta lähteestä julkaisijan, päiväyksen ja väitteen.",
     "Arvioin, onko väitteelle mainittu lähde.",
     "Perustelin valintani vähintään kahdella arviointikysymyksellä (kuka, milloin, mihin perustuen, miksi)."
-   ]
+   ],
+   "optional": true
   },
   {
    "id": "theory",
@@ -236,7 +237,7 @@
    "choices": [
     {
      "text": "ADI pitää kertoa massalla, ei massaa jakaa ADI-arvolla.",
-     "feedback": "Oikein: $8{,}0\\,\\text{mg/kg} \\cdot 50\\,\\text{kg} = 400\\,\\text{mg}$. Myös yksiköt varoittavat virheestä, sillä jakolaskun tulos ei olisi milligrammoja.",
+     "feedback": "Oikein: $8{,}0\\,\\text{mg/kg} \\cdot 50\\,\\text{kg} = 400\\,\\text{mg}$. Myös yksiköt paljastavat virheen, sillä jakolaskun tulos ei olisi milligrammoja.",
      "correct": true
     },
     {
@@ -258,27 +259,27 @@
    "stage": "sovella",
    "type": "numeric",
    "core": true,
-   "title": "Lisäaineen päiväraja",
-   "prompt": "Keksityn makeutusaineen ADI-arvo on $2{,}5\\,\\text{mg/kg}$ vuorokaudessa. Ihmisen massa on $68\\,\\text{kg}$. Kuinka monta milligrammaa makeutusainetta hän voi arvon mukaan saada enintään vuorokaudessa?",
-   "answer": 170,
+   "title": "Paljonko vielä mahtuu päivärajaan?",
+   "prompt": "Keksityn makeutusaineen ADI-arvo on $2{,}5\\,\\text{mg/kg}$ vuorokaudessa. Ihminen, jonka massa on $68\\,\\text{kg}$, on jo saanut juomista $90\\,\\text{mg}$ tätä ainetta samana päivänä. Kuinka monta milligrammaa hän voi arvon mukaan vielä saada enintään?",
+   "answer": 80,
    "unit": "mg",
    "tolerance": 0.02,
    "hints": [
-    "Mitä suuretta kohti ADI on ilmoitettu?",
-    "Jokaista kehon massakiloa kohti saa $2{,}5\\,\\text{mg}$.",
-    "Kerro ADI ihmisen massalla."
+    "Mitä kohti ADI ilmoitetaan?",
+    "Laske ensin, kuinka paljon ainetta hän voi saada koko vuorokaudessa.",
+    "Vähennä päivärajasta jo saatu määrä."
    ],
    "mistakes": [
     {
-     "value": 27.2,
-     "feedback": "Jaoit massan ADI-arvolla. Koko määrä saadaan kertomalla ADI ihmisen massalla."
+     "value": 170,
+     "feedback": "Tämä on koko vuorokauden päiväraja. Vähennä siitä jo saatu määrä."
     },
     {
-     "value": 0.17,
-     "feedback": "Tämä on määrä grammoina. Tehtävässä kysytään milligrammoja."
+     "value": 260,
+     "feedback": "Lisäsit jo saadun määrän päivärajaan. Se pienentää jäljellä olevaa määrää, joten se vähennetään."
     }
    ],
-   "solution": "**Annettu:** $\\text{ADI} = 2{,}5\\,\\text{mg/kg}$ vuorokaudessa (keksitty arvo) ja $m(\\text{ihminen}) = 68\\,\\text{kg}$\n\n**Kysytty:** makeutusaineen suurin määrä $m(\\text{aine})$, yksikkö mg\n\n**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten koko määrä saadaan kertomalla ADI massalla.\n\n**Kaava:** $m(\\text{aine}) = \\text{ADI} \\cdot m(\\text{ihminen})$\n\n**Muunnokset:** Ei tarvita: kilogrammat supistuvat, ja tulos on milligrammoina.\n\n**Sijoitus:** $\\begin{aligned} m(\\text{aine}) &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &= 2{,}5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &= 170\\,\\text{mg} \\end{aligned}$\n\n**Vastaus:** $170\\,\\text{mg}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.\n\n**Järkevyys:** Jokaista kiloa kohti saa noin $2{,}5\\,\\text{mg}$, ja $70\\,\\text{kg}$:lle tulisi $175\\,\\text{mg}$. Tulos on lähellä tätä."
+   "solution": "**Annettu:** $\\text{ADI} = 2{,}5\\,\\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\\text{ihminen}) = 68\\,\\text{kg}$ ja jo saatu määrä $m(\\text{saatu}) = 90\\,\\text{mg}$\n\n**Kysytty:** vielä sallittu määrä $m(\\text{lisää})$, yksikkö mg\n\n**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten päivän suurin määrä saadaan kertomalla ADI massalla. Jo saatu määrä on osa tätä, joten se vähennetään.\n\n**Kaava:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\end{aligned}$\n\n**Muunnokset:** Ei tarvita: kilogrammat supistuvat, ja kumpikin määrä on milligrammoina.\n\n**Sijoitus:** $\\begin{aligned} &m(\\text{lisää}) \\\\ &= \\text{ADI} \\cdot m(\\text{ihminen}) \\\\ &\\quad - m(\\text{saatu}) \\\\ &= 2{,}5\\,\\text{mg/kg} \\cdot 68\\,\\text{kg} \\\\ &\\quad - 90\\,\\text{mg} \\\\ &= 80\\,\\text{mg} \\end{aligned}$\n\n**Vastaus:** $80\\,\\text{mg}$. Päiväraja $170\\,\\text{mg}$ tunnetaan kymmenien milligrammojen tarkkuudella, joten myös erotus ilmoitetaan niin.\n\n**Järkevyys:** Jo saatu $90\\,\\text{mg}$ ja vielä sallittu $80\\,\\text{mg}$ ovat yhteensä $170\\,\\text{mg}$, eli päivärajan verran."
   },
   {
    "id": "harjoitukset",
@@ -298,8 +299,8 @@
    "prompt": "Puhdistusaineen pakkauksessa ei ole yhtään varoitusmerkkiä. Mitä voit päätellä?",
    "choices": [
     {
-     "text": "Tuotetta ei ole luokiteltu merkittäväksi vaaraksi, mutta väärin käytettynä se voi silti aiheuttaa haittaa.",
-     "feedback": "Oikein. Merkin puuttuminen ei tee tuotteesta täysin vaaratonta.",
+     "text": "Sitä ei yleensä ole luokiteltu vakavasti vaaralliseksi, mutta se voi silti aiheuttaa haittaa.",
+     "feedback": "Oikein. Merkin puuttuminen ei tee tuotteesta täysin vaaratonta, joten etiketin lausekkeet kannattaa lukea.",
      "correct": true
     },
     {
@@ -323,11 +324,11 @@
    "core": true,
    "title": "2. Riittääkö LD50?",
    "prompt": "Miksi pelkkä LD50-arvo ei kerro, onko aine arjessa vaarallinen?",
-   "model": "LD50 kertoo vain välittömästä myrkyllisyydestä koe-eläimillä, kun aine annetaan tietyllä tavalla. Se ei kerro pitkäaikaisista haitoista eikä siitä, kuinka paljon ainetta arjessa todella saa. Vaara riippuu myös pitoisuudesta, määrästä ja käyttötavasta, ja aine voi esimerkiksi syövyttää, vaikka se ei olisi kovin myrkyllistä nieltynä.",
+   "model": "LD50 kertoo vain välittömästä myrkyllisyydestä koe-eläimillä, kun aine annetaan tietyllä tavalla. Se ei kerro pitkäaikaisista haitoista eikä siitä, kuinka paljon ainetta arjessa todella saa. Vaara riippuu myös pitoisuudesta ja riski lisäksi määrästä ja käyttötavasta. Aine voi esimerkiksi syövyttää, vaikka se ei olisi kovin myrkyllistä nieltynä.",
    "criteria": [
     "Kerroin, että LD50 koskee välitöntä myrkyllisyyttä eikä pitkäaikaisia haittoja.",
     "Kerroin, että arvo riippuu lajista ja antotavasta.",
-    "Mainitsin, että pitoisuus, määrä tai käyttötapa vaikuttaa vaaraan."
+    "Mainitsin, että pitoisuus, määrä tai käyttötapa vaikuttaa vaaraan tai riskiin."
    ]
   },
   {

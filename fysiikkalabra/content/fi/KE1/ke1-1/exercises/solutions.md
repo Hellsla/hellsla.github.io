@@ -36,22 +36,24 @@
 ## ke1-1-L1-08
 **Annettu:** $m(\text{aine}) = 450\,\text{mg}$
 **Kysytty:** massa grammoina
-**Periaate:** Yksikkö muunnetaan sijoittamalla yksikön arvo: $1\,\text{mg} = 0{,}001\,\text{g}$.
-**Kaava:** $m(\text{aine}) = 450 \cdot 1\,\text{mg}$
+**Periaate:** Yksikkö muunnetaan sijoittamalla yksikön arvo: yksi milligramma on gramman tuhannesosa.
+**Kaava:** $m(\text{aine}) = 450\,\text{mg}$
 **Muunnokset:** $1\,\text{mg} = 0{,}001\,\text{g}$
-**Sijoitus:** $$\begin{aligned} &m(\text{aine}) = 450 \cdot 1\,\text{mg} \\ &= 450 \cdot 0{,}001\,\text{g} \\ &= 0{,}45\,\text{g} \end{aligned}$$
+**Sijoitus:** $$\begin{aligned} &m(\text{aine}) = 450\,\text{mg} \\ &= 450 \cdot 0{,}001\,\text{g} \\ &= 0{,}45\,\text{g} \end{aligned}$$
 **Vastaus:** $0{,}45\,\text{g}$, kaksi merkitsevää numeroa kuten arvossa $450\,\text{mg}$.
 **Järkevyys:** Gramma on tuhat milligrammaa, joten tulos on alle gramman, noin puoli grammaa.
 
+
 ## ke1-1-L2-01
-**Annettu:** $\text{ADI} = 6{,}0\,\text{mg/kg}$ vuorokaudessa (keksitty arvo) ja $m(\text{ihminen}) = 45\,\text{kg}$
-**Kysytty:** säilöntäaineen suurin määrä, yksikkö mg
-**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten koko määrä saadaan kertomalla ADI massalla.
-**Kaava:** $m(\text{aine}) = \text{ADI} \cdot m(\text{ihminen})$
-**Muunnokset:** Ei tarvita: kilogrammat supistuvat.
-**Sijoitus:** $$\begin{aligned} &m(\text{aine}) = \text{ADI} \cdot m(\text{ihminen}) \\ &= 6{,}0\,\text{mg/kg} \cdot 45\,\text{kg} \\ &= 270\,\text{mg} \end{aligned}$$
-**Vastaus:** $270\,\text{mg}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** $6\,\text{mg}$ kiloa kohti ja noin $45\,\text{kg}$ antaa hieman alle $300\,\text{mg}$.
+**Annettu:** $\text{ADI} = 6{,}0\,\text{mg/kg}$ vuorokaudessa (keksitty arvo), $m(\text{ihminen}) = 45\,\text{kg}$ ja yhdessä lasillisessa $m(\text{lasi}) = 80\,\text{mg}$
+**Kysytty:** kokonaisten lasillisten suurin lukumäärä $N$
+**Periaate:** ADI on ilmoitettu kehon massakiloa kohti, joten päivän suurin määrä saadaan kertomalla ADI massalla. Jokaisessa lasillisessa on yhtä paljon ainetta, joten lukumäärä saadaan jakamalla.
+**Kaava:** $N = \dfrac{\text{ADI} \cdot m(\text{ihminen})}{m(\text{lasi})}$, pyöristettynä alaspäin kokonaisluvuksi.
+**Muunnokset:** Ei tarvita: massat ovat milligrammoina, ja kilogrammat supistuvat.
+**Sijoitus:** $$\begin{aligned} &N = \frac{\text{ADI} \cdot m(\text{ihminen})}{m(\text{lasi})} \\ &= \frac{6{,}0\,\text{mg/kg} \cdot 45\,\text{kg}}{80\,\text{mg}} \\ &= \frac{270\,\text{mg}}{80\,\text{mg}} \\ &= 3{,}375 \end{aligned}$$
+**Vastaus:** $3$ lasillista. Tulos pyöristetään alaspäin, koska neljäs lasillinen ylittäisi päivärajan.
+**Järkevyys:** Kolmessa lasillisessa on $240\,\text{mg}$, mikä on alle rajan $270\,\text{mg}$. Neljässä olisi $320\,\text{mg}$.
+
 
 ## ke1-1-L2-02
 **Annettu:** massaprosentti on $12\,\%$ ja $m(\text{tuote}) = 750\,\text{g}$
@@ -85,13 +87,15 @@
 
 ## ke1-1-L2-07
 **Kysytty:** toiminta roiskeen jälkeen
-**Periaate:** Etiketin turvalauseke kertoo, miten toimitaan vahingossa.
-**Mallivastaus:** Huuhtelen silmää heti runsaalla vedellä ja haen apua, koska etiketti neuvoo näin. Kerron myös aikuiselle tai opettajalle.
+**Periaate:** Etiketin turvalauseke kertoo, miten toimitaan vahingossa. Nyt ainetta on iholla ja vaatteessa, joten valitaan ihoa koskeva ohje.
+**Mallivastaus:** Riisun kastuneen paidan heti ja huuhtelen käsivarren vedellä, koska etiketti neuvoo näin. Kerron myös aikuiselle tai opettajalle.
+
 
 ## ke1-1-L3-01
 **Kysytty:** väitteiden totuusarvot
 **Periaate:** Turvallisuus määräytyy aineen ominaisuuksista, määrästä ja käyttötavasta, ei alkuperästä.
-**Mallivastaus:** Ensimmäinen ja neljäs väite ovat epätosia, koska luonnollinen alkuperä ei takaa turvallisuutta eikä korvaa merkintöjen lukemista. Toinen ja kolmas väite ovat totta.
+**Mallivastaus:** Ensimmäinen ja neljäs väite ovat epätosia, koska luonnollinen alkuperä ei takaa turvallisuutta eikä korvaa merkintöjen lukemista. Toinen väite on totta, koska sama aine voi olla pienenä määränä vaaraton ja suurena haitallinen. Kolmas on totta, koska kaikki aineet, myös vesi, ovat kemikaaleja.
+
 
 ## ke1-1-L3-02
 **Kysytty:** mitä kaaviosta voi päätellä
@@ -105,8 +109,9 @@
 
 ## ke1-1-L3-04
 **Kysytty:** puhdistusaineen valinta
-**Periaate:** Kun hyöty on sama, valitaan vähiten vaarallinen aine.
-**Mallivastaus:** Valitsen aineen A. Se puhdistaa yhtä hyvin, ja sen vaara on lievempi: huutomerkki ja ”Varoitus”, kun aineessa B on syövyttävyys ja ”Vaara”. Silti A:kin käytetään etiketin ohjeen mukaan.
+**Periaate:** Kun hyöty on sama, valitaan vähiten vaarallinen aine. Pakkauksen merkinnät ja mainoslause arvioidaan erikseen.
+**Mallivastaus:** Valitsen aineen A. Se puhdistaa yhtä hyvin, eikä sitä ole merkitty varoitusmerkillä, kun taas aineessa B on huutomerkki ja ”Varoitus”. Väite ”turvallinen kaikille” ei silti ole todistettu, sillä luonnollinen alkuperä ei takaa turvallisuutta. Myös ainetta A on silti käytettävä etiketin ohjeen mukaan.
+
 
 ## ke1-1-L3-05
 **Kysytty:** väitteen tarkistussuunnitelma

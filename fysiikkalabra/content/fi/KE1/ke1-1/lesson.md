@@ -60,11 +60,11 @@
 
 ### Kaikki aine koostuu kemikaaleista
 
-Vesi, ruokasuola, sokeri ja etikka ovat kaikki **kemikaaleja**. Sana kemikaali ei siis tarkoita myrkkyä. Se, onko aine vaarallinen, riippuu aineen ominaisuuksista, pitoisuudesta, määrästä ja käyttötavasta.
+Vesi, ruokasuola, sokeri ja etikka ovat kaikki **kemikaaleja**. Sana kemikaali ei siis tarkoita myrkkyä. Aineen vaara riippuu sen ominaisuuksista ja pitoisuudesta. Riski eli se, kuinka todennäköisesti haittaa syntyy, riippuu lisäksi määrästä ja käyttötavasta.
 
 Myös luonnosta peräisin oleva aine voi olla vaarallinen. Esimerkiksi monet kasvit ja sienet sisältävät myrkyllisiä aineita. Alkuperä ei siksi kerro, onko aine turvallinen.
 
-Kemiaa käytät joka päivä, kun peset tiskit, luet elintarvikkeen ainesosaluetteloa tai valitset puhdistusaineen. Kemian ammatteihin tutustut luvussa *Kemia työelämässä ja jatko-opinnoissa*.
+Käytät kemiaa joka päivä, kun tiskaat, luet elintarvikkeen ainesosaluetteloa tai valitset puhdistusaineen. Kemian ammatteihin tutustut luvussa *Kemia työelämässä ja jatko-opinnoissa*.
 
 ### Varoitusmerkit
 
@@ -151,7 +151,7 @@ Vaarallisten aineiden ja seosten pakkauksissa käytetään yhteisiä merkintöj�
 | pääkallo ja ristikkäiset luut | pienikin määrä voi aiheuttaa vakavan myrkytyksen |
 | huutomerkki | lievempi haitta, esimerkiksi ihon tai silmien ärsytys |
 | terveysvaara | vakava, usein pitkäaikainen terveyshaitta |
-| ympäristö | aine on vaarallinen vesieliöille tai muulle ympäristölle |
+| ympäristö | aine on vaarallinen vesieliöille |
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-1-palokoe.webp" alt="Koehallissa lavastetussa huoneessa nousee suuret oranssit liekit."><figcaption>Herkästi syttyvä aine voi saada tulipalon leviämään nopeasti. Kuvassa on tutkimuslaitoksen palokoe.</figcaption></figure>
 
@@ -159,7 +159,7 @@ Merkin yhteydessä on usein **huomiosana**. Sana *Vaara* kertoo vakavammasta vaa
 
 ### Etiketin lukeminen
 
-Etiketistä näet, mitä tuotteessa on ja millaisia vaaroja siihen liittyy. **Vaaralauseke** kertoo, millaista haittaa tuote voi aiheuttaa. **Turvalauseke** kertoo, miten vaara vältetään tai miten toimitaan vahingon sattuessa.
+Etiketistä näet, mitä vaarallisia aineita tuotteessa on ja millaisia vaaroja siihen liittyy. **Vaaralauseke** kertoo, millaista haittaa tuote voi aiheuttaa. **Turvalauseke** kertoo, miten vaara vältetään tai miten toimitaan vahingon sattuessa.
 
 <svg data-fig="etiketti" viewBox="0 0 600 470" role="img" aria-label="Keksitty viemärinavaajan etiketti, jonka osat on nimetty viivoilla: tuotteen nimi, vaarallinen aine ja sen pitoisuus, varoitusmerkki, huomiosana Vaara, vaaralauseke ja turvalauseke." style="max-width:100%;font-size:24px">
   <rect x="20" y="20" width="340" height="430" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
@@ -198,13 +198,15 @@ Etiketistä näet, mitä tuotteessa on ja millaisia vaaroja siihen liittyy. **Va
 
 <figure class="unit-photo"><img src="pics/ke1/ke1-1-pullon-etiketti.webp" alt="Käsi pitelee pientä pulloa, jonka etiketissä lukee näytteen nimi ja säilytysohje."><figcaption>Tutkimusnäytteen pullon etiketti: näytteen nimi ja säilytysohje. Varoitusmerkkiä siinä ei näy.</figcaption></figure>
 
-Etiketti ei kerro kaikkea. Laajemmat tiedot ovat **käyttöturvallisuustiedotteessa**, jonka valmistaja tai maahantuoja laatii vaarallisesta kemikaalista. Siitä löytyvät muun muassa suojautuminen, ensiapu ja jätteen käsittely.
+Etiketti ei kerro kaikkea. Laajemmat tiedot ovat **käyttöturvallisuustiedotteessa**, jonka valmistaja tai maahantuoja laatii vaarallisesta kemikaalista. Siinä on ohjeet muun muassa suojautumiseen, ensiapuun ja jätteen käsittelyyn.
 
-Jos pakkauksessa ei ole varoitusmerkkiä, tuotetta ei ole luokiteltu merkittäväksi vaaraksi. Se ei silti tarkoita, ettei tuote voisi aiheuttaa haittaa. Esimerkiksi suurena annoksena tai väärin käytettynä tavallinenkin aine voi vahingoittaa.
+Jos pesuaineen tai muun kemikaalin pakkauksessa ei ole varoitusmerkkiä, sitä ei yleensä ole luokiteltu vakavasti vaaralliseksi. Lue silti etiketin lausekkeet. Myös tavallinen aine voi vahingoittaa suurena annoksena tai väärin käytettynä.
+
+Lääkkeillä, kosmetiikalla ja elintarvikkeilla on omat merkintäsääntönsä. Niistä varoitusmerkki voi puuttua, vaikka tuote olisi esimerkiksi herkästi syttyvä.
 
 ### Suojavarusteet
 
-Suojavaruste valitaan vaaran mukaan. Sitä, mitä tarvitset, neuvovat etiketti ja käyttöturvallisuustiedote. Silmiä suojaavat tiiviit suojalasit, käsiä sopivat suojakäsineet ja vaatteita laboratoriotakki. Höyryjen varalta ilman pitää vaihtua.
+Suojavaruste valitaan vaaran mukaan. Etiketti ja käyttöturvallisuustiedote kertovat, mitä varusteita tarvitset. Silmiä suojaavat tiiviit suojalasit, käsiä sopivat suojakäsineet ja vaatteita laboratoriotakki. Jos aineesta haihtuu höyryjä, huolehdi ilmanvaihdosta.
 
 <svg data-fig="suojat" viewBox="0 0 600 460" role="img" aria-label="Suojavarusteita: suojalasit, jotka peittävät silmät myös sivuilta, suojakäsine, laboratoriotakki ja avoin ikkuna, josta ilma vaihtuu." style="max-width:100%;font-size:24px">
   <path d="M63.0,60.0 Q63.0,44.0 85.0,44.0 H225.0 Q247.0,44.0 247.0,60.0 V104.0 Q247.0,130.0 215.0,130.0 H185.0 Q169.0,130.0 155,104.0 Q141.0,130.0 125.0,130.0 H95.0 Q63.0,130.0 63.0,104.0 Z" fill="#d0e6fb" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round"/>
@@ -219,11 +221,14 @@ Suojavaruste valitaan vaaran mukaan. Sitä, mitä tarvitset, neuvovat etiketti j
   <circle cx="164.5" cy="327" r="3.8" fill="#6b7480"/>
   <circle cx="164.5" cy="355.5" r="3.8" fill="#6b7480"/>
   <foreignObject x="35" y="415.5" width="240" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{laboratoriotakki}$</div></foreignObject>
-  <rect x="370" y="240" width="160" height="150" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
-  <path d="M450.0,240 L514.0,252 V378 L450.0,390" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M380,285.0 q14,-10 28,0 t28,0" fill="none" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M380,322.5 q14,-10 28,0 t28,0" fill="none" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M380,360.0 q14,-10 28,0 t28,0" fill="none" stroke="#2f74b5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="400" y="240" width="160" height="150" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="3"/>
+  <path d="M480.0,240 L544.0,252 V378 L480.0,390" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="360" y1="277.5" x2="460.5" y2="265.5" stroke="#6b7480" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M475,263.5 L460,272.5 L458.5,258.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="360" y1="322.5" x2="460" y2="322.5" stroke="#6b7480" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M475,322.5 L459,329.5 L459,315.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="360" y1="367.5" x2="460.5" y2="379.5" stroke="#6b7480" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M475,381.5 L458.5,386.5 L460,372.5 Z" fill="#6b7480" stroke-linejoin="round"/>
   <foreignObject x="350" y="415.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ilmanvaihto}$</div></foreignObject>
 </svg>
 
@@ -267,7 +272,7 @@ Turvallisuustiedon luotettavuutta voi arvioida neljällä kysymyksellä. **Kuka*
   <foreignObject x="410" y="364.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lähteet}$</div></foreignObject>
 </svg>
 
-Viranomaisen ja tutkimuslaitoksen sivu on yleensä luotettavampi kuin mainos tai nimetön kirjoitus. Luotettavankin lähteen tieto kannattaa verrata toiseen lähteeseen.
+Viranomaisen ja tutkimuslaitoksen sivu on yleensä luotettavampi kuin mainos tai nimetön kirjoitus. Luotettavankin lähteen tietoa kannattaa verrata toiseen lähteeseen.
 
 | Lähde | Kuka julkaisee | Mihin se on hyvä |
 | --- | --- | --- |
@@ -284,7 +289,7 @@ Esimerkiksi mainos sanoo: ”Sitruunapesu on täysin turvallinen.” Saman tuott
 
 **LD50** on annos, johon puolet koe-eläimistä kuolee. Se ilmoitetaan milligrammoina eläimen kehon massakiloa kohti, esimerkiksi $\text{mg/kg}$. **Mitä pienempi LD50, sitä pienempi annos riittää vakavaan haittaan, eli sitä akuutisti myrkyllisempi aine on.**
 
-LD50 riippuu eläinlajista ja siitä, miten aine annetaan (suun kautta, iholle vai hengitysteitse). Siksi arvoja voi verrata vain, kun laji ja antotapa ovat samat. LD50 kertoo vain **välittömästä (akuutista) myrkyllisyydestä**. Se ei kerro, mitä pienistä annoksista seuraa vuosien aikana, eikä se ole ihmiselle turvallinen määrä.
+LD50 riippuu eläinlajista ja siitä, miten aine annetaan (suun kautta vai iholle). Siksi arvoja voi verrata vain, kun laji ja antotapa ovat samat. LD50 kertoo vain **välittömästä (akuutista) myrkyllisyydestä**. Se ei kerro, mitä pienistä annoksista seuraa vuosien aikana, eikä se ole ihmiselle turvallinen määrä.
 
 <svg data-fig="ld50" viewBox="0 0 600 300" role="img" aria-label="LD50-asteikko nollasta 5000 milligrammaan kilogrammaa kohti. Vasemmassa päässä aineet ovat akuutisti myrkyllisempiä, oikeassa päässä vähemmän myrkyllisiä. Asteikolle on merkitty keksityt aineet X kohdassa 500 ja Y kohdassa 4000." style="max-width:100%;font-size:24px">
   <line x1="40" y1="170" x2="556" y2="170" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
@@ -320,7 +325,7 @@ LD50 riippuu eläinlajista ja siitä, miten aine annetaan (suun kautta, iholle v
 
 ADI on pitkäaikaisen saannin raja, ei myrkytysraja. Kun raja ylittyy yhden kerran, siitä ei välttämättä seuraa mitään. Jatkuvaa ylittämistä kannattaa kuitenkin välttää.
 
-Koska ADI on ilmoitettu kehon massakiloa kohti, suurempi ihminen voi saada ainetta enemmän kuin pienempi. Suurin suositeltava määrä vuorokaudessa lasketaan kertomalla ADI ihmisen massalla:
+Koska ADI on ilmoitettu kehon massakiloa kohti, suurempi ihminen voi saada ainetta enemmän kuin pienempi. Suurin hyväksyttävä määrä vuorokaudessa lasketaan kertomalla ADI ihmisen massalla:
 
 ```latex
 m(\text{aine}) = \text{ADI} \cdot m(\text{ihminen})
@@ -426,7 +431,7 @@ m(\text{X}) = \text{ADI} \cdot m(\text{ihminen})
 
 <!-- vaihe -->
 
-**Järkevyys.** Jokaista kehon massakiloa kohti saa $4\,\text{mg}$, joten noin $55\,\text{kg}$:n ihmiselle tulee noin $4 \cdot 55\,\text{mg} = 220\,\text{mg}$. Tulos on alle gramman, kuten lisäaineille on tavallista.
+**Järkevyys.** Jokaista kehon massakiloa kohti saa $4\,\text{mg}$, joten noin $55\,\text{kg}$:n ihmiselle tulee noin $4 \cdot 55\,\text{mg} = 220\,\text{mg}$. Toisaalta $50\,\text{kg}$:n ihmiselle tulisi $200\,\text{mg}$ ja $60\,\text{kg}$:n ihmiselle $240\,\text{mg}$. Tulos $220\,\text{mg}$ on näiden välissä.
 
 ## Yleinen virhekäsitys
 
@@ -444,9 +449,9 @@ Suurempi annos ei automaattisesti anna parempaa tulosta, vaan se voi lisätä ha
 
 ## Tiivistelmä
 
-- Kaikki aine koostuu kemikaaleista. Vaara riippuu aineesta, pitoisuudesta, määrästä ja käyttötavasta.
+- Kaikki aine koostuu kemikaaleista. Vaara riippuu aineesta ja sen pitoisuudesta, ja riski lisäksi määrästä ja käyttötavasta.
 - Varoitusmerkki kertoo vaaran laadun, ja huomiosana *Vaara* on vakavampi kuin *Varoitus*.
 - Etiketti ja käyttöturvallisuustiedote kertovat vaarat, suojautumisen ja toiminnan vahingossa.
 - Mitä pienempi LD50, sitä akuutisti myrkyllisempi aine (sama laji ja antotapa).
-- ADI on kehon massakiloa kohti ilmoitettu päivittäinen saanti koko eliniän ajan.
+- ADI on hyväksyttävä päivittäinen saanti kehon massakiloa kohti koko eliniän ajan.
 - Arvioi tiedon julkaisija, päiväys, lähteet ja tarkoitus.
