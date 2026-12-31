@@ -387,3 +387,8 @@ The acceleration $1.5\,\text{m/s}^2$ is clearly smaller than $g$ but not yet zer
 At the start the speed and the air resistance are zero, which is why the initial slope is almost $g$.
 
 The terminal speed $48\,\text{m/s}$ is lower than the about $53\,\text{m/s}$ that the model of the chapter's graph would give for the same mass, because this skydiver falls in a wider position (a larger cross-sectional area, for example a loose suit) than the skydivers of the graph.
+
+## fy4-14-L1-10
+**Find:** the forces acting on the rising ball.
+**Principle:** Air resistance opposes motion relative to the air. A force is always exerted by some other object.
+**Model answer:** Weight and air resistance act on the ball, both downwards. The hand no longer touches the ball, so no force acts upwards.

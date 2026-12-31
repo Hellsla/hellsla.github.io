@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: dc8e1799773cda3e
+VERDICT: FAIL
+CONTENT-HASH: 9422c3c48c82f80a
 
 ## Blocking
-(none)
+- [Major] L1-09 feedback of the "larger force" option — "An equally large force acts on the carts. Only the velocity of the lighter cart changes more." — the singular force "on the carts" and "Only … changes more" are unclear and clumsy — write "The forces on the two carts are equally large. The difference is that the velocity of the lighter cart changes more."
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava) and the two "cannot be assumed to be conserved" sentences: language, meaning against the other languages, typography.
-- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+- Own element captures of preview/en/fy4-10.html at 360 and 1280 px, details and solutions open: L1-09. No .katex-error, no horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+(Finnish score refers to the English editorial quality.)

@@ -123,6 +123,39 @@
         {"value": 8, "feedback": "Yhdistit molempien anturien lukemat. Kysytään vain yhtä voimaa: voimaa, joka kohdistuu kärryyn B."},
         {"value": 0, "feedback": "Kolmannen lain voimat vaikuttavat eri kappaleisiin. Siksi ne eivät kumoa toisiaan. Lue voima, joka kohdistuu kärryyn B hetkellä $0{,}10\\,\\text{s}$."}
       ]
+    },
+    {
+      "id": "fy4-3-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Bussi ajaa suoralla tiellä ja jarruttaa yhtäkkiä. Seisova matkustaja kallistuu eteenpäin.\n\nMikä selittää tämän?",
+      "answer": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti vaikuta voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Yläruumis jatkaa hetken lähes samalla nopeudella, koska siihen ei heti vaikuta voimaa, joka hidastaisi sitä yhtä paljon kuin lattian kitka hidastaa jalkoja.",
+          "feedback": "Oikein. Nopeuden muuttamiseen tarvitaan voima. Lattian kitka hidastaa jalkoja. Yläruumiiseen voima siirtyy vasta lihasten kautta.",
+          "correct": true
+        },
+        {
+          "text": "Jarrutus työntää matkustajaa eteenpäin, koska bussin jarruttaessa matkustajaan syntyy eteenpäin työntävä voima.",
+          "feedback": "Jarrutusvoima osoittaa taaksepäin. Matkustajaan ei synny voimaa, joka työntää eteenpäin."
+        },
+        {
+          "text": "Matkustajaan vaikuttaa liikkeen voima, joka jää jäljelle ja vie häntä eteenpäin, kun bussi jarruttaa.",
+          "feedback": "Liikkeellä ei ole omaa voimaa. Kappale jatkaa liikettään ilman voimaa. Voimaa tarvitaan vain nopeuden muuttamiseen."
+        },
+        {
+          "text": "Matkustajan paino kääntyy jarrutuksessa osoittamaan eteenpäin, joten hän kallistuu bussin etuosaan päin.",
+          "feedback": "Paino osoittaa aina alaspäin. Kallistuminen johtuu vaakasuorasta liikkeestä, ei painon suunnasta."
+        }
+      ],
+      "hints": [
+        "Mikä hidastaa matkustajan jalkoja? Mikä hidastaisi yläruumista?"
+      ]
     }
   ],
   "level2": [

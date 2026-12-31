@@ -157,6 +157,44 @@
           "feedback": "False: the weight of the lighter ball is smaller, so the air resistance cancels it already at a lower speed. The terminal speed of the lighter ball is lower."
         }
       ]
+    },
+    {
+     "id": "fy4-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A ball is thrown straight up. The air is still, and the buoyancy of air is neglected.\n\nWhich option correctly shows the forces acting on the rising ball?",
+     "answer": "Weight downwards and air resistance downwards.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Weight downwards and air resistance downwards.",
+       "figure": "fy4-14/laki-alas",
+       "feedback": "Correct: the ball is rising, so air resistance opposes the motion and points downwards. Weight acts all the time.",
+       "correct": true
+      },
+      {
+       "text": "Weight downwards and air resistance upwards.",
+       "figure": "fy4-14/laki-ylos",
+       "feedback": "Air resistance opposes motion relative to the air. A rising ball moves upwards, so air resistance points downwards."
+      },
+      {
+       "text": "Weight only.",
+       "figure": "fy4-14/laki-paino",
+       "feedback": "A rising ball moves relative to the air, so air resistance also acts on it."
+      },
+      {
+       "text": "Weight and air resistance downwards and the force of the throw upwards.",
+       "figure": "fy4-14/laki-heitto",
+       "feedback": "The hand pushes the ball only while it touches the ball. After that no force acts upwards."
+      }
+     ],
+     "hints": [
+      "In which direction does the ball move, and which objects exert a force on it?"
+     ],
+     "fbd": "select"
     }
   ],
   "level2": [

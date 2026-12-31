@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 634710710df7593c
+CONTENT-HASH: 2116396eb40cf0e0
+SCOPE: delta added-exercise from 1e6c3711feef90b2 base 9521a3754458
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md:105 — ”Pöytään kohdistuu sen painon suuruinen voima alemman kirjan kautta voimaparien ketjuna” on raskas — ”Alempi kirja painaa pöytää myös ylemmän kirjan painon verran.”
-- solutions.md:222 — ”Pöydän paino on Maan voima pöytään” jää irralliseksi — ”Pöydän paino taas on Maan voima pöytään, joten se ei ole pöydän voima lattiaan.”
+- exercises.json:134 — oikea vaihtoehto on selvästi pisin (vihje vastauksesta) ja virke raskas selkokielelle — ”Yläruumis jatkaa hetken samalla nopeudella, koska siihen ei heti vaikuta yhtä suurta jarruttavaa voimaa kuin jalkoihin.” (sama myös answer-kentässä).
 
 ## Checked
-- Voimaketju ja magneettitehtävä: uusi muotoilu erottaa painon ja kosketusvoiman oikein.
-- Mallivastaus erottaa nyt pöydän voiman lattiaan pöydän painosta.
-- Sijoitus 13,0 N vastaa vastausta.
-- exercises.json: opettajan hyväksymä tekstimuutos, ei diffiä arvioitavana.
-- Delta: vain muuttuneet rivit; muu nojaa aiempaan PASS-raporttiin. Kuvakaappauksia ei avattu.
+- L1-10: taso 1, Newtonin I laki, ei toista tehtävää L1-06.
+- Kukin harhautin edustaa eri virhekäsitystä, ja palaute korjaa sen.
+- Ratkaisu selittää periaatteen eikä vain nimeä sitä.
+- Tehtävässä ei ole kuvaa; kaappauksia ei avattu.

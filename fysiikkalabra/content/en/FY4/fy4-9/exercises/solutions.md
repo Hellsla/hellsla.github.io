@@ -325,3 +325,18 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 **Answer:** $10^{4}\,\text{N}$. Reasoning: $v = \sqrt{2gh}$, $p = mv$ and $F = \Delta p : \Delta t$.
 
 **Reasonableness:** With $h = 0.8\ldots1.2\,\text{m}$ and $\Delta t = 0.04\ldots0.06\,\text{s}$ the force is $4.6\cdot10^{3}\ldots8.5\cdot10^{3}\,\text{N}$, always the same order of magnitude. The force is about nine times the weight ($mg \approx 690\,\text{N}$). If you bend your knees and stopping takes $0.5\,\text{s}$, the net force is only $620\,\text{N}$ (the force of the floor is about $1.3\,\text{kN}$).
+
+## fy4-9-L1-10
+**Find:** why a stretching rope pulls the climber with a smaller average force than a rope that barely stretches.
+**Principle:** The impulse principle: $\overline{F}_\text{net}\,\Delta t = \Delta \overline{p}$, where $\overline{F}_\text{net}$ is the average net force on the climber.
+**Model answer:** In both cases the climber's velocity changes from the same value to zero, so the change in momentum is the same. The stretching rope makes stopping take longer, so the average net force upwards is smaller. The net force is the rope force minus the weight, and the weight is the same in both. So the rope force is also smaller with the stretching rope.
+
+## fy4-9-L2-11
+**Given:** $m = 60\,\text{g}$, $v = 4.0\,\text{m/s}$, $\Delta t_1 = 2.0\,\text{ms}$ (hard floor) and $\Delta t_2 = 80\,\text{ms}$ (foam mat)
+**Find:** the ratio of the forces $\dfrac{F_1}{F_2}$
+**Principle:** The egg stops from the same speed in both cases, so the change in momentum is the same. The impulse principle $F\,\Delta t = \Delta p$ gives the average net force.
+**Formula:** $\dfrac{F_1}{F_2} = \dfrac{\Delta p : \Delta t_1}{\Delta p : \Delta t_2}$, so $\dfrac{F_1}{F_2} = \dfrac{\Delta t_2}{\Delta t_1}$
+**Conversions:** The times are in the same unit, so no conversions are needed.
+**Substitution:** $$\begin{aligned} &\dfrac{F_1}{F_2} = \dfrac{80\,\text{ms}}{2.0\,\text{ms}} \\ &= 40 \end{aligned}$$
+**Answer:** $40$, two significant figures like the given times. So on the hard floor the force is about $40$ times larger. The ratio needs neither the mass of the egg nor its speed.
+**Reasonableness:** The forces themselves are about $120\,\text{N}$ and $3.0\,\text{N}$, and $120 : 3.0 = 40$.

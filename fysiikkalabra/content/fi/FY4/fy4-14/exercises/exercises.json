@@ -157,6 +157,44 @@
           "feedback": "Epätosi: kevyemmän pallon paino on pienempi, joten ilmanvastus kumoaa sen jo pienemmällä nopeudella. Kevyemmän pallon rajanopeus on pienempi."
         }
       ]
+    },
+    {
+     "id": "fy4-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pallo heitetään suoraan ylös. Ilma on tyyni, ja ilman noste jätetään huomiotta.\n\nMissä vaihtoehdossa nousevaan palloon vaikuttavat voimat on esitetty oikein?",
+     "answer": "Paino alaspäin ja ilmanvastus alaspäin.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Paino alaspäin ja ilmanvastus alaspäin.",
+       "figure": "fy4-14/laki-alas",
+       "feedback": "Oikein: pallo nousee, joten ilmanvastus vastustaa liikettä ja osoittaa alaspäin. Paino vaikuttaa koko ajan.",
+       "correct": true
+      },
+      {
+       "text": "Paino alaspäin ja ilmanvastus ylöspäin.",
+       "figure": "fy4-14/laki-ylos",
+       "feedback": "Ilmanvastus vastustaa liikettä ilman suhteen. Nouseva pallo liikkuu ylöspäin, joten ilmanvastus osoittaa alaspäin."
+      },
+      {
+       "text": "Vain paino.",
+       "figure": "fy4-14/laki-paino",
+       "feedback": "Nouseva pallo liikkuu ilman suhteen, joten siihen vaikuttaa myös ilmanvastus."
+      },
+      {
+       "text": "Paino ja ilmanvastus alaspäin sekä heiton voima ylöspäin.",
+       "figure": "fy4-14/laki-heitto",
+       "feedback": "Käsi työntää palloa vain niin kauan kuin se koskee palloon. Irtoamisen jälkeen ylöspäin ei vaikuta mikään voima."
+      }
+     ],
+     "hints": [
+      "Mihin suuntaan pallo liikkuu, ja mitkä kappaleet kohdistavat siihen voiman?"
+     ],
+     "fbd": "select"
     }
   ],
   "level2": [

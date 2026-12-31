@@ -19,8 +19,8 @@
   if (!host || !window.flPadStore) return;
   const ps = window.flPadStore;
   const FORMAT = 'ruukkilabra-kaikki', VERSION = 1;
-  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin'];
-  const MODULE_ID = /(?:^|[:/])(fy\d+)-[a-z0-9]/i;
+  const SITE_KEYS = ['ruukkilabra:kortit', 'ruukkilabra:kortit-suunta', 'ruukkilabra:viimeisin', 'ruukkilabra:viimeisin-ke'];
+  const MODULE_ID = /(?:^|[:/])((?:fy|ke)\d+)-[a-z0-9]/i;
   const S = (k, v) => String(T[k] || '').replace(/\{\{(\w+)\}\}/g, (m, n) => (v && n in v ? String(v[n]) : m));
   const fail = (key) => { const e = new Error(S(key)); e.user = true; return e; };
   const sha256 = async (s) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -77,7 +77,7 @@
     if (await sha256(JSON.stringify({ modules: d.modules, progress: d.progress, site: d.site })) !== d.content_sha256) throw fail('palautus_broken');
     const parts = [];
     for (const code of Object.keys(d.modules)) {
-      const st = d.modules[code] && d.modules[code].store, W = /^FY\d+$/.test(code) ? ps.work(code) : null;
+      const st = d.modules[code] && d.modules[code].store, W = /^(?:FY|KE)\d+$/.test(code) ? ps.work(code) : null;
       if (!W || !isObj(st) || !Array.isArray(st.solutions) || !isObj(st.local)) throw fail('palautus_broken');
       const keys = Object.keys(st.local);
       if (st.solutions.some((r) => !W.ownRec(r) || typeof r.html !== 'string') || keys.some((k) => !W.ownKey(k) || typeof st.local[k] !== 'string')) throw fail('palautus_broken');

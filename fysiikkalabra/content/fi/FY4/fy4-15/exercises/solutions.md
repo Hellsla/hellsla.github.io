@@ -294,3 +294,13 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 **Vastaus:** $10^{3}\,\text{W}$. Perustelu: $P = \tfrac{1}{2}\rho A v^3$ ja $50\,\text{km/h} = 13{,}9\,\text{m/s}$.
 
 **Järkevyys:** Nopeuksilla $45\ldots55\,\text{km/h}$ teho on $1{,}3\cdot10^{3}\ldots2{,}3\cdot10^{3}\,\text{W}$, aina sama suuruusluokka. Tuulivoimala ei saa koko tehoa talteen: sen hyötysuhde on tavallisesti noin $0{,}4\ldots0{,}5$. Vertailu: kilowatti on pienen sähkölämmittimen teho.
+
+## fy4-15-L1-10
+**Kysytty:** vesivoimalan energiamuunnosten järjestys.
+**Periaate:** Energia säilyy ja muuntuu muodosta toiseen.
+**Mallivastaus:** Yläaltaan vedellä on potentiaalienergiaa. Kun vesi virtaa alas, potentiaalienergia muuttuu liike-energiaksi, ja virtaava vesi pyörittää turbiinia. Turbiini pyörittää generaattoria, joka tuottaa sähköä. Osa energiasta muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
+
+## fy4-15-L2-12
+**Kysytty:** neljän väitteen totuusarvo.
+**Periaate:** Energia säilyy: voimala vain muuntaa tuulen liike-energiaa.
+**Mallivastaus:** Väite 1 on tosi, koska ilma luovuttaa osan liike-energiastaan roottorille ja hidastuu. Väite 3 on tosi, koska roottori pyörittää generaattoria, joka tuottaa sähköenergiaa. Väite 2 on epätosi, koska kun roottori on sivuttain tuuleen nähden, sen pyyhkäisemän ympyrän läpi virtaa paljon vähemmän ilmaa, ja siksi konehuone käännetään tuulta päin. Väite 4 on epätosi, koska energiaa ei synny tyhjästä.

@@ -123,6 +123,39 @@
         {"value": 8, "feedback": "You combined the readings of both sensors. The question asks for one force only: the one acting on cart B."},
         {"value": 0, "feedback": "The third-law forces act on different objects, so they do not cancel. Read the force acting on cart B at $0.10\\,\\text{s}$."}
       ]
+    },
+    {
+      "id": "fy4-3-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "A bus is driving on a straight road and brakes suddenly. A standing passenger leans forwards.\n\nWhat explains this?",
+      "answer": "The upper body keeps almost the same velocity for a moment, because no force acts on it at once that would slow it as much as the friction of the floor slows the feet.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The upper body keeps almost the same velocity for a moment, because no force acts on it at once that would slow it as much as the friction of the floor slows the feet.",
+          "feedback": "Correct: a force is needed to change velocity. The friction of the floor slows the feet, but the force reaches the upper body only through the muscles.",
+          "correct": true
+        },
+        {
+          "text": "Braking creates a forward force on the passenger, which pushes them.",
+          "feedback": "The braking force points backwards. No forward-pushing force arises on the passenger."
+        },
+        {
+          "text": "A force of motion stays in the passenger and carries them forwards when the bus brakes.",
+          "feedback": "Motion has no force of its own. An object continues to move without a force, and a force is needed only to change the velocity."
+        },
+        {
+          "text": "The passenger's weight turns to point forwards during braking, so the passenger leans towards the front of the bus.",
+          "feedback": "Weight always points downwards. Leaning forwards is due to horizontal motion, not to the direction of the weight."
+        }
+      ],
+      "hints": [
+        "What slows the passenger's feet, and what would slow the upper body?"
+      ]
     }
   ],
   "level2": [

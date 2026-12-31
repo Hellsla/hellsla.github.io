@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: a71d048e2d916a0b
+VERDICT: FAIL
+CONTENT-HASH: e79106594cd6d1d0
 
 ## Blocking
-(none)
+- [Major] exercises.json fy4-14-L1-10 text — "Ilman nostetta ei oteta huomioon." — reads as "without lift it is not taken into account"; ambiguous for an S2 reader — "Ilman aiheuttamaa nostetta ei oteta huomioon."
+- [Major] exercises.json fy4-14-L1-10 choice 2 feedback and solutions.md Periaate — "Ilmanvastus vastustaa liikettä ilman suhteen." — "ilman suhteen" reads as "without a relation" — "Ilmanvastus vastustaa kappaleen liikettä ilmaan nähden." (in the feedback and the Periaate).
 
 ## Polish
-- [Minor] 10-14 — Vastaus says 0,11 N, but Järkevyys uses 0,106 N — write "noin 0,11 N" there.
-- [Minor] 10-17 Periaate — "Pisteet 6,0 s ja 10,0 s" names points by times only — "Hetket 6,0 s ja 10,0 s ovat yhtä kaukana hetkestä 8,0 s, toinen sitä ennen ja toinen sen jälkeen."
+- [Minor] figures fy4-14/laki-* — the ball is said to rise but nothing in the drawing shows motion — add the blue velocity arrow upwards to all four.
 
 ## Checked
-- Delta review. Own element captures of the built preview (stamp matches this hash), all details opened; no .katex-error or overflow reported. Changed figures.json descriptions judged from the diff only.
-- 390 px: 10-4, 10-5, 10-8, 10-10, 10-12 to 10-14, 10-16 to 10-21. 1280 px: 10-21.
-- Air-resistance arrows match the new wording (from the top surface); velocity arrows are present in the two-case diagrams; rounded answers agree in the Vastaus boxes.
+- Delta. Own element captures from preview/fi-easy, solutions and hints opened, 360 and 1280 px: L1-10 with figures laki-alas, -ylos, -paino, -heitto; changed force diagrams of L1-05 and L2-04.
+- Arrows and labels read, no clipping; no .katex-error, no overflow. Wrong-option feedback judged from the diff. Packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 3 · accessibility 5

@@ -53,6 +53,8 @@ SEED = r"""async () => {
   set('ruukkilabra:itsearvio:fy3-4', { v: 1, items: { 'tavoite-1': { level: 'b' } } });
   set('ruukkilabra:kortit', { 'fy3-voima': { tila: 'osasin', osasinPutki: 3, muokattu: '2026-11-20T10:00:00.000Z' } });
   set('ruukkilabra:kortit-suunta', 'kaanteinen');
+  set('ruukkilabra:fy1-rutiinit', { 'fy1-r-sn': { n: 2, ok: 1, viimeiset: [1, 0] } });   // routine practice counters go with their module
+  set('ruukkilabra:ke1-rutiinit', { 'ke1-r-x': { n: 1, ok: 1, viimeiset: [1] } });       // chemistry's own module
   set('ruukkilabra:viimeisin', { pre: '', file: 'fy3-4.html', title: 'x', num: 'FY3 · Luku 4' });
   set('ruukkilabra:readaloud:speed', '1.2');                 // not in the file
   set('ruukkilabra:palautus:FY3', { sha: 'x', id: 'y' });    // not in the file
@@ -105,11 +107,13 @@ with sync_playwright() as pw:
     expect("file name Ruukkilabra_kaikki_<date>_<time>.json", re.fullmatch(r"Ruukkilabra_kaikki_\d{4}-\d\d-\d\d_\d{6}\.json", path.name), path.name)
     d = json.loads(path.read_text())
     expect("format and version", d["format"] == "ruukkilabra-kaikki" and d["version"] == 1 and d["lang"] == "fi" and re.fullmatch(r"[0-9a-f]{64}", d["content_sha256"]))
-    expect("modules FY1, FY3 and FY10 each with their own records", sorted(d["modules"]) == ["FY1", "FY10", "FY3"]
+    expect("modules FY1, FY3 and FY10 each with their own records", sorted(d["modules"]) == ["FY1", "FY10", "FY3", "KE1"]
            and [r["id"] for r in d["modules"]["FY3"]["store"]["solutions"]] == ["fy3-4-L1-02"]
            and [r["id"] for r in d["modules"]["FY10"]["store"]["solutions"]] == ["fy10-sahko-1"]
            and [r["id"] for r in d["modules"]["FY1"]["store"]["solutions"]] == ["fy1-2-L1-01"], list(d["modules"]))
     expect("FY1 and FY10 keys do not mix", all("fy10" not in k for k in d["modules"]["FY1"]["store"]["local"]) and all("fy3" not in k for k in d["modules"]["FY10"]["store"]["local"]))
+    expect("routine practice keys are in their own module's records, physics and chemistry",
+           "ruukkilabra:fy1-rutiinit" in d["modules"]["FY1"]["store"]["local"] and list(d["modules"]["KE1"]["store"]["local"]) == ["ruukkilabra:ke1-rutiinit"], d["modules"]["KE1"])
     expect("the module's local store is what the work file would hold (answers, self-assessment, counter map)",
            "ruukkilabra:vastaukset:fy3-4" in d["modules"]["FY3"]["store"]["local"] and "ruukkilabra:itsearvio:fy3-4" in d["modules"]["FY3"]["store"]["local"]
            and list(json.loads(d["modules"]["FY3"]["store"]["local"]["ruukkilabra:ratkaistu"])) == ["fy3-4-L1-02"])
@@ -127,7 +131,7 @@ with sync_playwright() as pw:
     after = p.evaluate(STATE)
     expect("a fresh browser gets everything back: solutions, answers, self-assessment, cards, last chapter, ticks",
            after["sols"] == before["sols"] and after["done"]["done"] == before["done"]["done"]
-           and all(after["keys"].get(k) == v for k, v in before["keys"].items() if k.startswith(("ruukkilabra:vastaukset", "ruukkilabra:itsearvio", "ruukkilabra:kortit", "ruukkilabra:viimeisin"))),
+           and all(after["keys"].get(k) == v for k, v in before["keys"].items() if k.startswith(("ruukkilabra:vastaukset", "ruukkilabra:itsearvio", "ruukkilabra:kortit", "ruukkilabra:viimeisin", "ruukkilabra:fy1-rutiinit", "ruukkilabra:ke1-rutiinit"))),
            {k: (before["keys"].get(k), after["keys"].get(k)) for k in set(before["keys"]) | set(after["keys"]) if before["keys"].get(k) != after["keys"].get(k)})
     expect("the page said how much came back", "ratkaisua" in msg, msg)
     expect("the read-aloud setting did not travel", "ruukkilabra:readaloud:speed" not in after["keys"])

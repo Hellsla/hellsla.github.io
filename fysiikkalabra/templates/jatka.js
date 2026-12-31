@@ -29,7 +29,9 @@
     const done = v && Array.isArray(v.done) ? v.done.length : 0, of = v && v.of > 0 ? v.of : 0;
     return { done, of, finished: of > 0 && done >= of, started: done > 0 };   // opened but nothing done: not started
   };
-  const last = (() => { const v = read('ruukkilabra:viimeisin'); return v && typeof v.file === 'string' && /^[\w.-]+\.html$/.test(v.file) && (v.pre || '') === PRE ? v : null; })();
+  // physics and chemistry each have their own record of the chapter opened last and clear only their own (121.10)
+  const LAST = T.last || 'ruukkilabra:viimeisin', CHEM = !!T.last;
+  const last = (() => { const v = read(LAST); return v && typeof v.file === 'string' && /^[\w.-]+\.html$/.test(v.file) && (v.pre || '') === PRE && /^ke\d/.test(v.file) === CHEM ? v : null; })();
   // A title is text with its formulas as $TeX$. A record written before 2026-11-13 holds KaTeX's whole text, the formula
   // three times ("Q=cmΔTQ = cm\Delta TQ=cmΔT"): read as P + X + TeX + X it is mended to P + $TeX$ (never rewritten).
   const mend = (t) => {
@@ -68,11 +70,11 @@
       keys.forEach((k) => {
         if (!k || !k.startsWith('ruukkilabra:' + PRE)) return;
         const rest = k.slice(('ruukkilabra:' + PRE).length);
-        if (!/^[\w.-]+$/.test(rest) || /^(en|fi-easy|fr|sv)$/.test(rest)) return;   // a page's own record, never a key with ':'
+        if (!/^[\w.-]+$/.test(rest) || /^(en|fi-easy|fr|sv)$/.test(rest) || /^ke\d/.test(rest) !== CHEM) return;   // a page's own record, never a key with ':'
         const v = read(k);
         if (v && typeof v === 'object' && Array.isArray(v.done)) localStorage.removeItem(k);
       });
-      if (last) localStorage.removeItem('ruukkilabra:viimeisin');
+      if (last) localStorage.removeItem(LAST);
     } catch (e) { /* no storage */ }
     location.reload();
   };

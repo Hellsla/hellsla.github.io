@@ -61,4 +61,8 @@ ref = 70 * 25 / 2; lo = 70 * 22 / 2; hi = 70 * 28 / 2   # 875 m; 770...980 m
 assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
 # the wrong choices: a read as a distance (2,8 m: 10^0), v read as a distance (70 m), v instead of a in s = a t^2 / 2 (2,2e4 m)
 assert [decade(x) for x in (70 / 25, 70, 0.5 * 70 * 25 ** 2)] == [0, 2, 4]
+# Added exercises (work queue 115): L1-11 and L1-12, L2-09
+a["fy4-2-L1-11"] = "Negatiivinen, nolla, positiivinen"                          # lift going down, up positive: speeds up, steady, slows
+a["fy4-2-L1-12"] = 2 * 1.20 / ((0.497 + 0.492 + 0.493) / 3) ** 2                # h = ½ g t², mean time 0,494 s: g = 9,835 m/s²
+a["fy4-2-L2-09"] = (-2.0 - (-6.0)) / 4.0                                        # a = (v2 − v1)/Δt = +1,0 m/s² (east positive)
 print(json.dumps(a))

@@ -314,3 +314,8 @@ Kokonaisliikemäärä ei voi muuttua, kun radan suunnassa ei vaikuta ulkoista vo
 Liike-energia on skalaarisuure, joka ei ole koskaan negatiivinen, eikä mikään laki vaadi sen säilymistä. Kun törmäys ei ole kimmoisa, sisäiset voimat tekevät työtä, joka muuttaa kappaleiden muotoa pysyvästi ja lämmittää niitä: liike-energiaa muuttuu sisäenergiaksi ja ääneksi. Kokonaisenergia säilyy, mekaaninen energia ei.
 
 Tarkistus ja rajoitukset: täysin kimmottomassa törmäyksessä säilymislaki antaa $v' = \dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$ eli $-0{,}125\,\text{m/s}$, mikä sopii simulaation näyttämään arvoon $-0{,}13\,\text{m/s}$. Simulaatio on malli: pallot ovat ideaalisia, kitkaa ei ole ja arvot näytetään pyöristettyinä. Oikeassa kokeessa kitka ja mittausepävarmuus aiheuttaisivat pieniä poikkeamia.
+
+## fy4-10-L1-09
+**Kysytty:** miksi vaunujen kokonaisliikemäärä säilyy törmäyksessä.
+**Periaate:** Newtonin kolmas laki ja impulssiperiaate $\overline{F}\,\Delta t = \Delta \overline{p}$.
+**Mallivastaus:** Törmäyksen aikana vaunu 1 työntää vaunua 2 voimalla $\overline{F}$ ja vaunu 2 vaunua 1 voimalla $-\overline{F}$ täsmälleen yhtä kauan. Impulssit ovat siksi yhtä suuret ja vastakkaiset, joten vaunujen liikemäärien muutokset ovat yhtä suuret ja vastakkaiset. Vaakasuuntaisia ulkoisia voimia ei ole, joten liikemäärien summa ei muutu.
