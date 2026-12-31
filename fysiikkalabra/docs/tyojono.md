@@ -146,6 +146,7 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 
 ## 115. Henkilökohtainen oppimisen ohjaus, pilotti FY4 luvut 1–3 (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`)
 Varattu: claude/115-ohjaus-fy4 (opettaja 2026-12-31 "Tee tuo valmiiksi fy4 osalta": ohjaus laajennetaan lukuihin fy4-4 … fy4-17).
+Lisätehtävät varattu: claude/115-fy4-tehtavat
 Luonnos ja viisi suositusta hyväksytty (B 1152); suunnitelma `docs/audits/2026-12-29-oppimisen-ohjaus/suunnitelma.md`. Rakennetaan kuutena pienenä jaettuna PR:nä yksi kerrallaan: 1 tavoitekartta ja tarkistin (varattu), 2 merkintöjen keruu, 3 varmuuskopio, QR ja tietosuoja, 4 matriisi ja tulokset, 5 kertaus ja "Tänään sinulle", 6 dokumentit. Valmis pilotti opettajalle ennen julkaisua. Lisätehtävät tavoitteisiin fy4-2-t1, fy4-2-t3 ja fy4-3-t1 pilotin jälkeen. Liittyy riveihin 25, 82.4 ja 86.11–86.12.
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
