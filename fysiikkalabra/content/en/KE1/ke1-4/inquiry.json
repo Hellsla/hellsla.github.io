@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "contribution": "Using the periodic table as an aid to reasoning: from position to shells, outer electrons and properties, and the limits of the model.",
+  "learn": [
+    "read the information about an element from the periodic table.",
+    "work out the number of outer electrons from the group number.",
+    "predict the properties of an element from its position."
+  ],
+  "prior": [
+    "Protons, electrons and the shell model (chapter *Atomic structure and the electron shell model*)",
+    "Elements have their own symbols, for example $\\ce{Na}$ (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "In a grocery shop similar goods are next to each other on the shelves, so you can guess where a new product will be. Elements, too, are arranged in a table in a particular way.",
+      "question": "On what basis are the elements arranged, and what can you work out from their position?"
+    },
+    {
+      "id": "pr-kuori",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Recap: the shell model",
+      "prompt": "Every element in the table has an atomic number. The atomic number of sodium is $11$. How are the electrons of a neutral sodium atom arranged in the shells?",
+      "choices": [
+        {
+          "text": "$2$, $8$, $1$",
+          "feedback": "That is right: the shells fill from the innermost one, and one electron is left for the outermost shell.",
+          "correct": true
+        },
+        {
+          "text": "$2$, $9$",
+          "feedback": "The L shell can hold at most eight electrons."
+        },
+        {
+          "text": "$1$, $8$, $2$",
+          "feedback": "The K shell fills first, and it holds two electrons."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: potassium and water",
+      "prompt": "Potassium is in the same group as sodium, and sodium reacts vigorously with water. How do you think potassium behaves with water?",
+      "justify": true,
+      "reveal": {
+        "after": "theory"
+      },
+      "choices": [
+        {
+          "text": "It reacts even more violently than sodium.",
+          "feedback": "In the observations of Experiment 4, potassium reacted more violently than sodium, and the hydrogen caught fire. The reactivity of the alkali metals increases down the group.",
+          "correct": true
+        },
+        {
+          "text": "It reacts just as vigorously as sodium.",
+          "feedback": "Elements in the same group resemble each other, but reactivity changes within the group. Compare the observations on sodium and potassium in Experiment 4."
+        },
+        {
+          "text": "It does not react with water at all.",
+          "feedback": "Elements in the same group have similar properties, and according to the observations of Experiment 4, potassium also reacts with water."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: outer electrons in a group",
+      "prompt": "Lithium, sodium and potassium are in the same group. How many outer electrons do they have?",
+      "reveal": {
+        "after": "exp-1",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "Each of them has one.",
+          "feedback": "Look at your table: all three have one outer electron, although the period changes.",
+          "correct": true
+        },
+        {
+          "text": "There are more outer electrons the further down the element is.",
+          "feedback": "Look at your table: the number of shells increases going down, but the number of outer electrons stays the same."
+        },
+        {
+          "text": "They have different numbers because their atomic numbers are different.",
+          "feedback": "Look at your table: the atomic number changes, but there is always one electron in the outermost shell."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Choose an element and look at its position in the table and its shell model.",
+      "howto": "Choose an element with the slider or click its square. From the menu you can highlight a group or a period, or colour the metals, non-metals and semimetals.",
+      "model": "The table shows the main-group elements $1$–$20$. The shell model is not to scale, and the shells are not orbits of electrons. The atomic masses are averages of the natural mixture of isotopes.",
+      "calc": "The period is the number of shells. The outer electrons are in the outermost shell. Electrons fill the shells in the order K, L, M, N."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 1: what do the members of a group have in common?",
+      "intro": "How many outer electrons do elements in the same group have? Press *Set up*: sodium is selected. Record the period, the group and the outer electrons. Then choose lithium (atomic number $3$) and potassium ($19$) and record the readings for each. What stays the same and what changes?",
+      "initial": {
+        "z": 11,
+        "k": "r"
+      },
+      "locked": [
+        "k"
+      ],
+      "vary": "z",
+      "vary_decimals": 0,
+      "names": {
+        "z": "atomic number",
+        "k": "highlight"
+      },
+      "values": {
+        "k": {
+          "r": "group"
+        }
+      },
+      "measure": [
+        {
+          "key": "jakso",
+          "label": "period",
+          "decimals": 0
+        },
+        {
+          "key": "ryhma",
+          "label": "group",
+          "decimals": 0
+        },
+        {
+          "key": "ulko",
+          "label": "outer electrons",
+          "decimals": 0
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 2: walk across a period",
+      "intro": "How does the number of outer electrons change in period $3$? Press *Set up*: sodium is selected. Record the readings. Then choose atomic numbers $12$, $13$, $17$ and $18$ and record the readings for each. What is the connection between the group number and the outer electrons?",
+      "initial": {
+        "z": 11,
+        "k": "j"
+      },
+      "locked": [
+        "k"
+      ],
+      "vary": "z",
+      "vary_decimals": 0,
+      "names": {
+        "z": "atomic number",
+        "k": "highlight"
+      },
+      "values": {
+        "k": {
+          "j": "period"
+        }
+      },
+      "measure": [
+        {
+          "key": "ryhma",
+          "label": "group",
+          "decimals": 0
+        },
+        {
+          "key": "ulko",
+          "label": "outer electrons",
+          "decimals": 0
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "title": "Conclusion",
+      "prompt": "How is the number of outer electrons connected to the group number? Write two or three sentences based on your tables.",
+      "model": "Elements in the same group have the same number of outer electrons: lithium, sodium and potassium have one. Within a period the number of outer electrons increases towards the right. In groups $1$ and $2$ the number equals the group number. In groups $13$–$18$ it is the group number minus ten; helium has two. The readings are values from the model of the simulation.",
+      "criteria": [
+        "I said that elements in the same group have the same number of outer electrons.",
+        "I gave the rule for groups $1$ and $2$ and for groups $13$–$18$.",
+        "I justified the conclusion with the readings in my tables."
+      ]
+    },
+    {
+      "id": "johtavuus",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Experiment 3: does it conduct electricity?",
+      "prompt": "Can you tell a metal and a non-metal apart by their electrical conductivity? Do the experiment in pairs in class. The circuit has a battery, a resistor, an LED and a test point for the sample, and the LED is connected the right way round.\n\n1. Touch the sample with the two leads: aluminium, copper, iron, zinc, sulfur, graphite and silicon.\n2. For each, record the substance, its position in the periodic table, its appearance and whether the LED lights up. You can find the positions of iron, copper and zinc in the periodic table of the MAFY table book.\n3. Decide whether conductivity alone is enough for classification.\n\nIf you do not do the experiment, use the table in the theory section.\n\n*Safety:* Use only a battery (at most $9\\,\\text{V}$), not mains electricity. Do not grind the samples into powder, and keep the pieces of silicon and sulfur whole. Wear safety goggles and wash your hands after the experiment. Return the samples to the teacher. If a sample crumbles, do not touch it, but tell the teacher.",
+      "model": "The metals (aluminium, copper, iron and zinc) conduct electricity. Sulfur is a non-metal and does not conduct. Graphite conducts although it is carbon, that is, a non-metal. Silicon is a semimetal and a semiconductor, so the LED may glow only faintly or stay dark. Conductivity alone is not enough for classification, and an oxidised surface or a poor contact can mislead.",
+      "criteria": [
+        "I recorded the samples and whether the LED lights up.",
+        "I explained why graphite is an exception.",
+        "I stated that one property is not enough for classification."
+      ]
+    },
+    {
+      "id": "alkali",
+      "stage": "tutki",
+      "type": "explain",
+      "core": true,
+      "title": "Experiment 4: alkali metals and water",
+      "prompt": "How do lithium, sodium and potassium react with water? You must not try this yourself. The table lists observations of the reactions in cold water. If the teacher shows a video, compare it with the table.\n\n| Metal | What is seen? |\n|---|---|\n| lithium | bubbles steadily |\n| sodium | reacts more violently than lithium, and the hydrogen may catch fire |\n| potassium | reacts violently, and the hydrogen catches fire and the flame is violet |\n\nIn every reaction hydrogen gas is released and a basic solution is formed.\n\nSource: Wikipedia, articles Alkali metal and Potassium (accessed 30 December 2026).\n\n1. Put the metals in order of how violently they react and compare the order with their position in the group.\n2. Write down what is formed in the reaction.\n3. Predict how rubidium would behave, and justify the prediction with its position.",
+      "model": "Lithium reacts the most calmly, sodium more violently and potassium the most violently, so the violence of the reaction increases down the group. In every reaction hydrogen gas and a basic solution are formed. Rubidium is below potassium, so it would react even more violently.",
+      "criteria": [
+        "I compared how violently they react with the positions of the metals in the group.",
+        "I said what is formed in the reaction.",
+        "I predicted rubidium from its position."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your predictions",
+      "prompt": "Compare your predictions with the readings of the simulation and with the theory. How would you now answer the opening question?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the error",
+      "prompt": "A student reasons like this: ”Chlorine is in group $17$, so it has $17$ outer electrons.” What is wrong with the reasoning?",
+      "choices": [
+        {
+          "text": "In groups $13$–$18$ the number of outer electrons is the group number minus ten, so chlorine has seven.",
+          "feedback": "Correct: the shell model of chlorine is $2$, $8$, $7$.",
+          "correct": true
+        },
+        {
+          "text": "The group number tells the period, so chlorine is in period $17$.",
+          "feedback": "A period is a horizontal row and a group a vertical column. Chlorine is in period $3$."
+        },
+        {
+          "text": "There are $17$ outer electrons, because only the elements of group $18$ have $8$.",
+          "feedback": "Only some of the $17$ electrons of chlorine are in the outermost shell."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "An ion from a new element",
+      "prompt": "Barium $\\ce{Ba}$ is in group $2$, and its atomic number is $56$. How many electrons does the typical ion of barium have?",
+      "answer": 54,
+      "unit": "",
+      "tolerance": 0.002,
+      "hints": [
+        "What does group $2$ tell you about the outer electrons?",
+        "An atom in group $2$ typically gives up two electrons.",
+        "A neutral atom has $56$ electrons. Subtract the ones given up."
+      ],
+      "mistakes": [
+        {
+          "value": 56,
+          "feedback": "This is the number of electrons in a neutral atom. An ion has fewer."
+        },
+        {
+          "value": 58,
+          "feedback": "An atom in group $2$ gives up electrons, it does not gain them."
+        },
+        {
+          "value": 55,
+          "feedback": "In group $2$ there are two outer electrons, not one."
+        }
+      ],
+      "solution": "**Given:** $\\ce{Ba}$, atomic number $Z = 56$ and group $2$\n\n**Asked:** number of electrons in the ion $N_\\mathrm{e}$\n\n**Principle:** An atom in group $2$ has two outer electrons, and it typically gives them up. An ion with a charge of $+2$ is formed. The symbol $q$ is the charge of the ion in elementary charges.\n\n**Formula:** $$\\begin{aligned} q &= Z - N_\\mathrm{e} \\\\ N_\\mathrm{e} &= Z - q \\end{aligned}$$\n\n**Conversions:** None needed: numbers of particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{e} &= Z - q \\\\ &= 56 - 2 \\\\ &= 54 \\end{aligned}$$\n\n**Answer:** The barium ion has $54$ electrons.\n\n**Sense check:** The ion has two fewer electrons than protons, so the charge is $+2$."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Concept",
+      "prompt": "What do elements in the same group have in common?",
+      "choices": [
+        {
+          "text": "They have the same number of outer electrons.",
+          "feedback": "Correct: that is why their chemical properties resemble each other.",
+          "correct": true
+        },
+        {
+          "text": "They have the same number of electron shells.",
+          "feedback": "The number of shells is the same for elements in the same period, not the same group."
+        },
+        {
+          "text": "They have the same atomic mass.",
+          "feedback": "Atomic mass increases going down a group."
+        },
+        {
+          "text": "They have the same atomic number.",
+          "feedback": "Every element has its own atomic number."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. Outer electrons",
+      "prompt": "Lead $\\ce{Pb}$ is in group $14$. How many outer electrons does its atom have?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 14,
+          "feedback": "$14$ is the group number. Subtract ten from it."
+        },
+        {
+          "value": 8,
+          "feedback": "Eight outer electrons are found in the noble gases of group $18$ (helium has two)."
+        }
+      ],
+      "solution": "**Given:** lead is in group $G = 14$\n\n**Asked:** number of outer electrons $N_\\mathrm{u}$\n\n**Principle:** In groups $13$–$18$ the number of outer electrons is the group number minus ten.\n\n**Formula:** $N_\\mathrm{u} = G - 10$\n\n**Conversions:** None needed: numbers of particles are counted.\n\n**Substitution:** $$\\begin{aligned} N_\\mathrm{u} &= G - 10 \\\\ &= 14 - 10 \\\\ &= 4 \\end{aligned}$$\n\n**Answer:** The atom has $4$ outer electrons.\n\n**Sense check:** Silicon is above lead in the same group, and it has four outer electrons."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. Prediction from position",
+      "prompt": "Caesium $\\ce{Cs}$ is in group $1$, period $6$. What can you predict about its properties and reactivity compared with sodium?",
+      "model": "Caesium is an alkali metal with one outer electron. It is a metal, reacts with water forming hydrogen and a basic solution, and typically forms an ion with a charge of $+1$. Because it is lower in the group than sodium, it is more reactive than sodium.",
+      "criteria": [
+        "I mentioned that it is a metal with one outer electron.",
+        "I predicted the reaction with water or the charge of the ion.",
+        "I compared the reactivity with sodium and justified it with the position."
+      ]
+    }
+  ]
+}

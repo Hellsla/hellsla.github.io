@@ -587,6 +587,18 @@
   "bytes": 8532,
   "settled": true
  },
+ "ke1-4": {
+  "hash": "4b6e34238eaee3f0",
+  "title": "Jaksollinen järjestelmä kemiallisen päättelyn apuna",
+  "bytes": 11362,
+  "settled": true
+ },
+ "ke1-5": {
+  "hash": "5bd4789d1868dd8d",
+  "title": "Puhtaat aineet ja seokset",
+  "bytes": 5826,
+  "settled": true
+ },
  "ke1-7": {
   "hash": "9b02af8c01424ac7",
   "title": "Ainemäärä ja moolimassa",

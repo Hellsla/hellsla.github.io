@@ -24,9 +24,9 @@
 **Model answer:** The nucleus has $13$ protons, so the atomic number is $13$. According to the information in the task, that is the atomic number of aluminium. There are $2 + 8 + 3 = 13$ electrons, so the atom is neutral.
 
 ## ke1-3-L1-04
-**Asked:** the shell model of a sodium atom
+**Asked:** the shell model of a sulfur atom
 **Principle:** Electrons fill the shells in the order K, L, M, and the K shell holds two and the L shell eight electrons.
-**Model answer:** A neutral sodium atom has $11$ electrons. Of these, $2$ are in the K shell, $8$ in the L shell and $1$ in the M shell.
+**Model answer:** A neutral sulfur atom has $16$ electrons. Of these, $2$ are in the K shell, $8$ in the L shell and $6$ in the M shell.
 
 ## ke1-3-L1-05
 **Given:** from the picture: $2$, $8$ and $5$ electrons in the shells
@@ -106,12 +106,12 @@
 ## ke1-3-L3-03
 **Asked:** why the atomic mass of boron is not a whole number and what fraction of the atoms are boron-11
 **Principle:** The atomic mass is the weighted average of the element's natural isotopes, and the atomic mass of an isotope is close to its mass number.
-**Model answer:** Natural boron contains both boron-10 and boron-11 atoms, so the atomic mass is the weighted average of these masses and not a whole number. The gap between the numbers $10$ and $11$ is $1$, and $10.81$ is $0.81$ units from $10$. So about $0.81$, or about four fifths, of the atoms are boron-11. The result makes sense, because the atomic mass is closer to $11$.
+**Model answer:** Natural boron contains both boron-10 and boron-11 atoms, so the atomic mass is the weighted average of these masses and not a whole number. Let $x$ be the fraction of boron-11. Then $10(1 - x) + 11x = 10.81$, so $10 + x = 10.81$ and $x = 0.81$. The gap between the numbers $10$ and $11$ is $1$, and $10.81$ is $0.81$ units from $10$. So about $0.81$, or about four fifths, of the atoms are boron-11. The result makes sense, because the atomic mass is closer to $11$.
 
 ## ke1-3-L3-04
 **Asked:** the elements in sample X
 **Principle:** Each element has its own line spectrum, and the spectrum of a mixture shows the lines of all the substances.
-**Model answer:** X has lines at $410$, $434$, $486$ and $656\,\text{nm}$ like hydrogen, and at $589\,\text{nm}$ like sodium. No helium lines appear. The yellow line does not come from helium, because the helium lines $447$, $502$ and $668\,\text{nm}$ are missing.
+**Model answer:** X has lines at $410$, $434$, $486$ and $656\,\text{nm}$ like hydrogen, and at $589\,\text{nm}$ like sodium. The yellow line does not come from helium, because the other helium lines $447$, $502$ and $668\,\text{nm}$ are missing.
 
 ## ke1-3-L3-05
 **Asked:** the metals in the samples and the cause of the lines
