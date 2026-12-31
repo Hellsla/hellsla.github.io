@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bacb6b0a95d84512
+CONTENT-HASH: c205df9c74bc5d8b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: "samanpainoinen" keeps the comparison at equal weight, so the answer (larger drag at the same speed, smaller terminal speed) still holds; the summary keeps its conditions for F_v = G (negligible buoyancy, no other forces), and the reference "ks. luku *Noste*" names an existing FY4 chapter (fy4-17); no number, choice or feedback changed; the figures were marked as approved by the teacher in the packet and were not re-judged.
+- delta review, B 1200: recomputed with my own integration of the model (0.26, 0.10 and 30 kg/m, opening in 3.0 s): peak air resistance at 80 kg is 5.0 weights belly down and 8.6 head first (up to 9.1 at 100 kg), so "much stronger" agrees with the lesson's five and nine times; the simulation does allow the head-first opening. Turning belly down raises k, so the drag exceeds the weight and the skydiver slows down. The approved Finnish wording is right as it stands.

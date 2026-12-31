@@ -1,6 +1,6 @@
 # Vesi- ja tuulivoima energian muuntajina
 
-> **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa suuremman tehon kuin Tainionkoskella? Ja miksi tuulivoimalan teho kasvaa paljon enemmän kuin tuulen nopeus?
+> **Miksi** sama Vuoksen vesi antaa Imatralla kolme kertaa niin suuren tehon kuin Tainionkoskella? Ja miksi tuulivoimalan teho kasvaa paljon enemmän kuin tuulen nopeus?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: jokilaakso kesäpäivänä. Keskellä joen poikki on rakennettu vesivoimalaitos: padon takana yläpuolinen vesi on korkealla, ja voimalan alapuolelta purkautuva vesi kuohuu valkoisena alempana. Taustalla harjanteella pyörii neljä tuulivoimalaa, ja taivaalla näkyy tuulen viivoja. Voimalasta lähtee sähkölinja pylväineen." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-15-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -24,7 +24,7 @@ Vesi- ja tuulivoimala eivät tuota energiaa tyhjästä. Ne muuntavat veden tai i
 </svg>
 
 ### Teho kertoo energiaa sekunnissa
-Voimalaa kuvataan teholla: kuinka paljon energiaa se muuntaa sekunnissa. Kun yksi kuutiometri vettä eli $1000\,\text{kg}$ putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on kymmeniä megawatteja tai jopa yli sata megawattia. Teho kasvaa siis kahdesta syystä: kun sekunnissa putoavaa vettä on enemmän ja kun se putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi, joten virtaama on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa suurempi, ja niin on sen tehokin.
+Voimalaa kuvataan teholla: kuinka paljon energiaa se muuntaa sekunnissa. Kun yksi kuutiometri vettä eli $1000\,\text{kg}$ putoaa Imatran putouskorkeuden $24\,\text{m}$, sen potentiaalienergiaa vapautuu $mgh \approx 235\,\text{kJ}$. Jos turbiinien läpi virtaa sekunnissa satoja kuutiometrejä, teho on kymmeniä megawatteja tai jopa yli sata megawattia. Teho kasvaa siis kahdesta syystä: kun sekunnissa putoavaa vettä on enemmän ja kun se putoaa korkeammalta. Vuoksen vesi virtaa ensin Tainionkosken ja sitten Imatran voimalaitoksen läpi, joten virtaama on molemmissa sama. Imatran putouskorkeus on noin kolme kertaa niin suuri kuin Tainionkosken, ja niin on sen tehokin.
 
 ```pysahdy
 Kaksi voimalaa saa saman virtaaman, mutta toisen putouskorkeus on kaksinkertainen. Kumman teho on suurempi ja kuinka paljon?
@@ -66,7 +66,7 @@ P = \eta \rho Q g h
 missä $P$ on voimalan sähköteho ($\text{W}$), $\eta$ hyötysuhde, $\rho$ veden tiheys ($1000\,\text{kg/m}^3$), $Q$ virtaama ($\text{m}^3\text{/s}$), $g$ putoamiskiihtyvyys ($9{,}81\,\text{m/s}^2$) ja $h$ putouskorkeus ($\text{m}$). Kaavassa oletetaan, että veden liike-energia on ylä- ja alavedessä pieni, joten muuntuva energia on potentiaalienergian muutos.
 
 ### Tuulivoimala
-Tarkastellaan ensin häiriötöntä tuulta eli tuulta, jota roottori ei ole vielä hidastanut. Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilman, joka täyttää lieriön, jonka pituus on $vt$. Tämän ilman massa on $m = \rho A v t$, ja sen liike-energia on $\tfrac{1}{2}mv^2 = \tfrac{1}{2}\rho A v^3 t$. Häiriöttömän tuulen tehovirta pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$.
+Tarkastellaan ensin häiriötöntä tuulta eli tuulta, jota roottori ei ole vielä hidastanut. Ajassa $t$ häiriötön tuuli, jonka nopeus on $v$, kuljettaisi roottorin pyyhkäisypinta-alan $A = \pi r^2$ läpi ilmamäärän, joka täyttää lieriön, jonka pituus on $vt$. Tämän ilman massa on $m = \rho A v t$, ja sen liike-energia on $\tfrac{1}{2}mv^2 = \tfrac{1}{2}\rho A v^3 t$. Häiriöttömän tuulen teho pyyhkäisypinta-alan läpi on siis $P_\text{tuuli} = \tfrac{1}{2}\rho A v^3$.
 
 Todellisuudessa roottori hidastaa ilmaa jo ennen lapoja, joten roottorin kohdalla ilma virtaa hitaammin kuin $v$, eikä sen massavirta ole $\rho A v$. Siksi $P_\text{tuuli}$ on vertailuteho: se kertoo, kuinka paljon energiaa sekunnissa samankokoisen alueen läpi kulkisi ilman voimalaa. Voimalan hyötysuhde $\eta$ määritellään osuudeksi tästä vertailutehosta, $\eta = P : P_\text{tuuli}$.
 
@@ -86,7 +86,7 @@ P = \frac{1}{2}\eta \rho A v^3
 missä $P$ on sähköteho ($\text{W}$), $\eta$ voimalan hyötysuhde eli sähkötehon osuus häiriöttömän tuulen vertailutehosta, $\rho$ ilman tiheys (noin $1{,}25\,\text{kg/m}^3$), $A$ roottorin pyyhkäisemä pinta-ala ($\text{m}^2$) ja $v$ häiriöttömän tuulen nopeus ($\text{m/s}$).
 
 ### Miksi nopeus on kolmannessa potenssissa?
-Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa enemmän liike-energiaa. Vertailuteho kasvaa siis $2 \cdot 4 = 2^3 = 8$ -kertaiseksi. Sähköteho kasvaa samassa suhteessa vain mallissa, jossa hyötysuhde pysyy likimain vakiona. Todellisen voimalan tehokäyrässä teho kasvaa tuulen nopeudesta $5\,\text{m/s}$ nopeuteen $10\,\text{m/s}$ noin $8{,}9$-kertaiseksi, koska hyötysuhde on suuremmalla nopeudella vähän parempi.
+Kun tuulen nopeus kaksinkertaistuu, pyyhkäisypinta-alan läpi kulkee sekunnissa kaksi kertaa niin paljon ilmaa, ja jokaisella ilmakilogrammalla on neljä kertaa niin paljon liike-energiaa. Vertailuteho kasvaa siis $2 \cdot 4 = 2^3 = 8$ -kertaiseksi. Sähköteho kasvaa samassa suhteessa vain mallissa, jossa hyötysuhde pysyy likimain vakiona. Todellisen voimalan tehokäyrässä teho kasvaa tuulen nopeudesta $5\,\text{m/s}$ nopeuteen $10\,\text{m/s}$ noin $8{,}9$-kertaiseksi, koska hyötysuhde on suuremmalla nopeudella vähän parempi.
 
 Todellisella voimalalla on lisäksi kolme tuulen nopeuden aluetta, joita kuutiollinen malli ei kuvaa. Käynnistysnopeutta heikommassa tuulessa, tällä voimalalla noin $3\text{–}4\,\text{m/s}$, voimala ei tuota sähköä. Noin $13\,\text{m/s}$:n tuulesta alkaen teho pysyy $1650\,\text{kW}$:ssa. Se on voimalan nimellisteho, jota generaattori ei voi ylittää, joten lapoja käännetään päästämään osa tuulesta ohi. Silloin kaava vakiohyötysuhteella ei enää kuvaa voimalaa. Pysäytysnopeutta voimakkaammassa myrskytuulessa voimala pysäytetään rakenteiden suojaamiseksi, ja sen teho putoaa nollaan.
 
@@ -218,10 +218,10 @@ P &= \tfrac{1}{2}\eta\rho A v^3 \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Tehokäyrän voimala, jonka roottorin halkaisija on $82\,\text{m}$, antaa tuulen nopeudella $9\,\text{m/s}$ tehon $1017\,\text{kW}$. Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa suurempi, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. Tulos $2{,}3\,\text{MW}$ on samaa suuruusluokkaa. Häiriöttömän tuulen vertailuteho on $5{,}2\,\text{MW}$, ja sähköksi saadaan alle puolet, kuten pitääkin.
+**Järkevyys.** Tehokäyrän voimala, jonka roottorin halkaisija on $82\,\text{m}$, antaa tuulen nopeudella $9\,\text{m/s}$ tehon $1017\,\text{kW}$. Isomman roottorin pinta-ala on $(120 : 82)^2 \approx 2{,}14$ kertaa niin suuri, joten tehon pitäisi olla noin $2{,}14 \cdot 1{,}02\,\text{MW} \approx 2{,}2\,\text{MW}$. Tulos $2{,}3\,\text{MW}$ on samaa suuruusluokkaa. Häiriöttömän tuulen vertailuteho on $5{,}2\,\text{MW}$, ja sähköksi saadaan alle puolet, kuten pitääkin.
 
 ## Yleinen virhekäsitys
-Usein ajatellaan, että voimala tuottaa energiaa. Voimala muuntaa energiaa: vesivoimalan sähkö on peräisin veden potentiaalienergiasta ja tuulivoimalan sähkö tuulen liike-energiasta, ja osa energiasta muuttuu aina muuksi kuin sähköksi. Toinen virhe on olettaa, että kaksinkertainen tuuli antaa kaksinkertaisen tehon. Teho kasvaa nopeuden kolmannessa potenssissa, kunnes voimala saavuttaa nimellistehonsa. Kolmas virhe on sekoittaa teho ja energia: teho ilmoitetaan watteina, ja energia saadaan, kun teho kerrotaan ajalla. Voimala, jonka teho on $3\,\text{MW}$, tuottaa tunnissa $3\,\text{MWh}$ energiaa.
+Usein ajatellaan, että voimala tuottaa energiaa. Voimala muuntaa energiaa: vesivoimalan sähkö on peräisin veden potentiaalienergiasta ja tuulivoimalan sähkö tuulen liike-energiasta, ja osa energiasta muuttuu aina muuksi kuin sähköksi. Toinen virhe on olettaa, että kaksinkertainen tuulen nopeus antaa kaksinkertaisen tehon. Teho kasvaa nopeuden kolmannessa potenssissa, kunnes voimala saavuttaa nimellistehonsa. Kolmas virhe on sekoittaa teho ja energia: teho ilmoitetaan watteina, ja energia saadaan, kun teho kerrotaan ajalla. Voimala, jonka teho on $3\,\text{MW}$, tuottaa tunnissa $3\,\text{MWh}$ energiaa.
 
 ## Tiivistelmä
 - Vesi- ja tuulivoimala muuntavat mekaanista energiaa sähköksi: vesivoimala veden potentiaalienergiaa, tuulivoimala ilman liike-energiaa.

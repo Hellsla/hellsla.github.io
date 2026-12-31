@@ -11,7 +11,7 @@
 ## fy4-15-L1-02
 **Annettu:** veden massa $m = 1000\,\text{kg}$, korkeusero $h = 24{,}0\,\text{m}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** potentiaalienergian pieneneminen $E_\text{p}$ yksikössä $\text{kJ}$
-**Periaate:** Painovoiman potentiaalienergia on verrannollinen korkeuteen valitusta nollatasosta. Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee pudotessaan alaveteen.
+**Periaate:** Painovoiman potentiaalienergia on verrannollinen korkeuteen valitusta nollatasosta. Kun nollatasoksi valitaan alaveden pinta, yläaltaan veden potentiaalienergia on $mgh$, ja juuri sen verran se pienenee, kun vesi putoaa alaveteen.
 **Kaava:** $E_\text{p} = mgh$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten energia saadaan jouleina; lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{p} = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 24{,}0\,\text{m} = 235\,440\,\text{J} \approx 235\,\text{kJ}$
@@ -90,22 +90,22 @@
 
 ## fy4-15-L3-01
 **Annettu:** tuulen nopeus ennen $v_1 = 6{,}0\,\text{m/s}$ ja jälkeen $v_2 = 9{,}0\,\text{m/s}$; roottori ja hyötysuhde ovat samat, eikä voimala saavuta nimellistehoaan
-**Kysytty:** kuinka monta kertaa suurempi sähköteho $P_2$ on kuin $P_1$, suhdeluku $x$
-**Periaate:** Sähköteho on osuus $\eta$ häiriöttömän tuulen sekunnissa pyyhkäisypinta-alan läpi kuljettaman ilman liike-energiasta. Kun tuuli on nopeampi, ilmaa virtaa sekunnissa enemmän suhteessa $v$ ja jokaisella kilogrammalla on liike-energiaa enemmän suhteessa $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina.
+**Kysytty:** kuinka moninkertainen sähköteho $P_2$ on tehoon $P_1$ verrattuna, suhdeluku $x$
+**Periaate:** Sähköteho on osuus $\eta$ sen ilman liike-energiasta, jonka häiriötön tuuli kuljettaa sekunnissa pyyhkäisypinta-alan läpi. Kun tuuli on nopeampi, sekunnissa virtaavan ilman massa on verrannollinen nopeuteen $v$ ja kilogramman liike-energia sen neliöön $v^2$, joten teho on verrannollinen kuutioon $v^3$, kun $\eta$, $\rho$ ja $A$ pysyvät samoina.
 **Kaava:** $m = \rho A v t$, $E_\text{k} = \tfrac{1}{2}mv^2$, $P_{\text{tuuli}} = \dfrac{E_\text{k}}{t} = \dfrac{\tfrac{1}{2}\rho A v t\, v^2}{t} = \tfrac{1}{2}\rho A v^3$ ja $\eta = \dfrac{P}{P_{\text{tuuli}}}$, joten $P = \eta P_{\text{tuuli}} = \tfrac{1}{2}\eta\rho A v^3$, joten $x = \dfrac{P_2}{P_1} = \dfrac{\tfrac{1}{2}\eta\rho A v_2^3}{\tfrac{1}{2}\eta\rho A v_1^3} = \left(\dfrac{v_2}{v_1}\right)^3$
 **Muunnokset:** Kumpikin nopeus on samassa yksikössä, joten yksikkö supistuu eikä muunnoksia tarvita.
 **Sijoitus:** $x = \left(\dfrac{9{,}0\,\text{m/s}}{6{,}0\,\text{m/s}}\right)^3 = 1{,}5^3 = 3{,}375$
-**Vastaus:** noin $3{,}4$ kertaa suurempi, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$.
-**Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa enemmän ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa enemmän liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. Kerroin on suurempi kuin nopeuksien suhde $1{,}5$, kuten kolmannesta potenssista seuraa.
+**Vastaus:** noin $3{,}4$-kertainen, kaksi merkitsevää numeroa kuten tuulen nopeuksissa $6{,}0\,\text{m/s}$ ja $9{,}0\,\text{m/s}$.
+**Järkevyys:** Ilmaa virtaa $1{,}5$ kertaa niin paljon ja jokaisella kilogrammalla on $1{,}5^2 = 2{,}25$ kertaa niin paljon liike-energiaa: $1{,}5 \cdot 2{,}25 \approx 3{,}4$. Kerroin on suurempi kuin nopeuksien suhde $1{,}5$, kuten kolmannesta potenssista seuraa.
 
 ## fy4-15-L3-02
 **Annettu:** vanhan roottorin halkaisija $d_1 = 82\,\text{m}$, uuden $d_2 = 162\,\text{m}$; tuulen nopeus, ilman tiheys ja hyötysuhde ovat samat, eikä kumpikaan saavuta nimellistehoaan
-**Kysytty:** kuinka monta kertaa suurempi uuden voimalan sähköteho $P_2$ on kuin vanhan $P_1$, suhdeluku $x$
+**Kysytty:** kuinka moninkertainen uuden voimalan sähköteho $P_2$ on vanhan tehoon $P_1$ verrattuna, suhdeluku $x$
 **Periaate:** Samalla tuulen nopeudella häiriötön tuuli kuljettaa jokaisen roottorin pyyhkäisypinta-alan läpi sekunnissa ilmalieriön, jonka massa on verrannollinen roottorin pinta-alaan $A = \pi r^2$. Jokaisella ilmakilogrammalla on sama liike-energia, joten teho on verrannollinen pinta-alaan ja siten halkaisijan neliöön.
 **Kaava:** $m = \rho A v t$, $E_\text{k} = \tfrac{1}{2}mv^2$, $P_{\text{tuuli}} = \dfrac{E_\text{k}}{t} = \dfrac{\tfrac{1}{2}\rho A v t\, v^2}{t} = \tfrac{1}{2}\rho A v^3$ ja $\eta = \dfrac{P}{P_{\text{tuuli}}}$, joten $P = \eta P_{\text{tuuli}} = \tfrac{1}{2}\eta\rho A v^3$, $A = \pi\left(\tfrac{d}{2}\right)^2$, joten $x = \dfrac{P_2}{P_1} = \dfrac{A_2}{A_1} = \left(\dfrac{d_2}{d_1}\right)^2$
 **Muunnokset:** Halkaisijat ovat samassa yksikössä, joten yksikkö supistuu eikä muunnoksia tarvita.
 **Sijoitus:** $x = \left(\dfrac{162\,\text{m}}{82\,\text{m}}\right)^2 = 1{,}9756^2 = 3{,}903$
-**Vastaus:** noin $3{,}9$ kertaa suurempi, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$.
+**Vastaus:** noin $3{,}9$-kertainen, kaksi merkitsevää numeroa kuten halkaisijassa $82\,\text{m}$.
 **Järkevyys:** Halkaisija on noin kaksinkertainen, joten pinta-ala on noin $2^2 = 4$ -kertainen, ja tulos on vähän alle neljän. Siksi uusissa voimaloissa on yhä pidemmät lavat: pinta-ala kasvaa halkaisijan neliössä.
 
 ## fy4-15-L3-03
@@ -122,7 +122,7 @@
 ## fy4-15-L1-06
 **Kysytty:** mikä selittää, miksi kaksinkertaisen putouskorkeuden voimalan teho on kaksinkertainen, kun virtaama ja hyötysuhde ovat samat
 **Periaate:** Turbiinin läpi putoava vesi menettää potentiaalienergiaa $mgh$, joka on suoraan verrannollinen putouskorkeuteen $h$. Koska sekunnissa turbiinin läpi kulkeva massa $\rho Q$ on sama, veden tuoma teho $\rho Q g h$ on verrannollinen putouskorkeuteen, ja samalla hyötysuhteella sähköteho on sitä myös.
-**Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa enemmän potentiaalienergiaa. Massa sekunnissa ja hyötysuhde pysyvät samoina, joten teho kaksinkertaistuu, kun putouskorkeus kaksinkertaistuu. Muut selitykset eivät päde: virtaama on tehtävän mukaan sama, veden massa ei kasva pudotessa, eikä hyötysuhde muutu.
+**Mallivastaus:** Jokainen turbiinin läpi virtaava vesikilogramma menettää pudotessaan kaksi kertaa niin paljon potentiaalienergiaa. Massa sekunnissa ja hyötysuhde pysyvät samoina, joten teho kaksinkertaistuu, kun putouskorkeus kaksinkertaistuu. Muut selitykset eivät päde: virtaama on tehtävän mukaan sama, veden massa ei kasva pudotessa, eikä hyötysuhde muutu.
 
 ## fy4-15-L1-07
 **Annettu:** virtaama $Q = 35{,}0\,\text{m}^3\text{/s}$, putouskorkeus $h = 8{,}50\,\text{m}$; veden tiheys $\rho = 1000\,\text{kg/m}^3$, $g = 9{,}81\,\text{m/s}^2$
@@ -169,16 +169,16 @@ $$\begin{aligned}E &= 26{,}12\,\text{MW} \cdot 720\,\text{h} \\ &= 18\,804\,\tex
 **Järkevyys:** Keskivirtaama on $348 : 6 = 58\,\text{m}^3\text{/s}$, ja sillä teho olisi $0{,}85 \cdot 1000 \cdot 58 \cdot 9{,}81 \cdot 9{,}0\,\text{W} \approx 4{,}35\,\text{MW}$. Kuuden kuukauden ($4320\,\text{h}$) aikana energia olisi $$\begin{aligned} &4{,}35\,\text{MW} \cdot 4320\,\text{h} \\ &\approx 18{,}8\,\text{GWh} \end{aligned}$$, sama tulos.
 
 ## fy4-15-L2-07
-**Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; oppilaan tulos $4{,}9\,\text{kW}$
-**Kysytty:** oppilaan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$
-**Periaate:** Häiriötön tuuli kuljettaa pyyhkäisypinta-alan läpi sekunnissa ilmaa, jonka massa on verrannollinen nopeuteen $v$, ja jokaisen ilmakilogramman liike-energia on verrannollinen nopeuden neliöön $v^2$. Tuulen teho on siksi verrannollinen nopeuden kolmanteen potenssiin $v^3$. Oppilas käytti nopeutta ensimmäisessä potenssissa.
+**Annettu:** halkaisija $d = 60\,\text{m}$, tuulen nopeus $v = 7{,}0\,\text{m/s}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, hyötysuhde $\eta = 0{,}40$; opiskelijan tulos $4{,}9\,\text{kW}$
+**Kysytty:** opiskelijan virhe ja oikea sähköteho $P$ yksikössä $\text{kW}$
+**Periaate:** Häiriötön tuuli kuljettaa pyyhkäisypinta-alan läpi sekunnissa ilmaa, jonka massa on verrannollinen nopeuteen $v$, ja jokaisen ilmakilogramman liike-energia on verrannollinen nopeuden neliöön $v^2$. Tuulen teho on siksi verrannollinen nopeuden kolmanteen potenssiin $v^3$. Opiskelija käytti nopeutta ensimmäisessä potenssissa.
 **Kaava:** $m = \rho A v t$, $E_\text{k} = \tfrac{1}{2}mv^2$, $P_{\text{tuuli}} = \dfrac{E_\text{k}}{t} = \dfrac{\tfrac{1}{2}\rho A v t\, v^2}{t} = \tfrac{1}{2}\rho A v^3$ ja $\eta = \dfrac{P}{P_{\text{tuuli}}}$, joten $P = \eta P_{\text{tuuli}} = \tfrac{1}{2}\eta\rho A v^3$, $A = \pi r^2$
-**Muunnokset:** Säde on $r = 60\,\text{m} : 2 = 30\,\text{m}$. Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten oppilaalla. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
+**Muunnokset:** Säde on $r = 60\,\text{m} : 2 = 30\,\text{m}$. Pinta-ala on $A = \pi \cdot (30\,\text{m})^2 = 2827\,\text{m}^2$, kuten opiskelijalla. Lopuksi $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** Oikea teho on
 $$\begin{aligned}P &= 0{,}5 \cdot 0{,}40 \cdot 1{,}25\,\tfrac{\text{kg}}{\text{m}^3} \\ &\quad \cdot 2827\,\text{m}^2 \cdot \left(7{,}0\,\tfrac{\text{m}}{\text{s}}\right)^3 \\ &= 242\,452\,\text{W}\end{aligned}$$
 **Vastaus:** $240\,\text{kW}$ eli $2{,}4 \cdot 10^{2}\,\text{kW}$, kaksi merkitsevää numeroa kuten tuulen nopeudessa $7{,}0\,\text{m/s}$ ja hyötysuhteessa $0{,}40$.
-**Mallivastaus virheestä:** Oppilaan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. Virheen huomaa yksiköistä: $\tfrac{\text{kg}}{\text{m}^3} \cdot \text{m}^2 \cdot \tfrac{\text{m}}{\text{s}}$ on $\tfrac{\text{kg}}{\text{s}}$, ei watti $\tfrac{\text{kg} \cdot \text{m}^2}{\text{s}^3}$: tulosta puuttuu tekijä $v^2$ eli yksikkö $\tfrac{\text{m}^2}{\text{s}^2}$. Oikea teho on $7{,}0^2 = 49$ kertaa oppilaan tulos.
-**Järkevyys:** Oppilaan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. Tuulen teho on $240 : 0{,}40 = 600\,\text{kW}$, ja sähköksi muuttuu sen $40\,\%$, kuten pitääkin.
+**Mallivastaus virheestä:** Opiskelijan kaavassa tuulen nopeus on ensimmäisessä potenssissa, vaikka sen pitää olla kolmannessa potenssissa. Virheen huomaa yksiköistä: $\tfrac{\text{kg}}{\text{m}^3} \cdot \text{m}^2 \cdot \tfrac{\text{m}}{\text{s}}$ on $\tfrac{\text{kg}}{\text{s}}$, ei watti $\tfrac{\text{kg} \cdot \text{m}^2}{\text{s}^3}$: tulosta puuttuu tekijä $v^2$ eli yksikkö $\tfrac{\text{m}^2}{\text{s}^2}$. Oikea teho on $7{,}0^2 = 49$ kertaa opiskelijan tulos.
+**Järkevyys:** Opiskelijan tulos $4948\,\text{W}$ kerrottuna luvulla $49$ on $242\,452\,\text{W}$, sama kuin oikea tulos. Tuulen teho on $240 : 0{,}40 = 600\,\text{kW}$, ja sähköksi muuttuu sen $40\,\%$, kuten pitääkin.
 
 ## fy4-15-L3-04
 **Annettu:** taulukko: nopeudet $v = 4$–$9\,\text{m/s}$ ja tehot $P = 80$–$905\,\text{kW}$ (esimerkkiaineisto), halkaisija $d = 80\,\text{m}$, ilman tiheys $\rho = 1{,}25\,\text{kg/m}^3$, nimellisteho $2{,}0\,\text{MW}$
@@ -192,7 +192,7 @@ $$\begin{aligned}\eta &= \frac{2 \cdot 1252}{1{,}25 \cdot 5027} \\ &= 0{,}3986\e
 **Vastaus:** $40\,\%$, kaksi merkitsevää numeroa, koska taulukon tehot ovat kahden tai kolmen merkitsevän numeron tarkkuudella.
 **Mallivastaus kohtiin a ja c:** Nopeus kasvaa nopeudesta $4\,\text{m/s}$ nopeuteen $9\,\text{m/s}$ eli $2{,}25$-kertaiseksi, jolloin $v^3$ kasvaa yli $11$-kertaiseksi, ja teho kasvaa saman verran: $905 : 80 \approx 11{,}3$. Suhde $P/v^3$ pysyy välillä $1{,}24$–$1{,}27$, eli se vaihtelee vain noin $\pm 2\,\%$ koko nopeusalueella.
 
-Pisteiden satunnaishajonta selittää pienen vaihtelun, eikä suhde kasva tai pienene nopeuden mukana, joten malli $P = k v^3$ sopii aineistoon. Tuplaus tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$.
+Pisteiden satunnaishajonta selittää pienen vaihtelun, eikä suhde kasva tai pienene nopeuden mukana, joten malli $P = k v^3$ sopii aineistoon. Myös nopeuden kaksinkertaistuminen tukee tulosta: nopeudesta $4\,\text{m/s}$ nopeuteen $8\,\text{m/s}$ teho kasvaa $650 : 80 \approx 8{,}1$-kertaiseksi, ja $2^3 = 8$.
 
 Mallin ennuste nopeudella $13\,\text{m/s}$ on $$\begin{aligned} &1{,}252 \cdot 13^3\,\text{kW} \\ &\approx 2750\,\text{kW} \\ &= 2{,}8\,\text{MW} \end{aligned}$$, mikä on suurempi kuin nimellisteho $2{,}0\,\text{MW}$.
 

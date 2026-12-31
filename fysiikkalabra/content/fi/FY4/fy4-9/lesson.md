@@ -143,7 +143,7 @@ Liikemäärä muuttuu arvosta $mv$ arvoon $-mv$, eli muutos on $-2mv$. Se on kak
 ```
 
 ### Vastaus alun kysymykseen
-Hyppääjä osuu alustaan samalla nopeudella, oli alusta kova tai pehmeä, ja pysähtyy kummassakin tapauksessa. Hänen liikemääränsä muutos on siis sama, joten myös häneen kohdistuvan kokonaisvoiman impulssi on sama. Alustan voima on tätä kokonaisvoimaa painon verran suurempi, mutta sen keskiarvokin pienenee, kun pysähtymisaika pitenee. Paksu patja painuu kasaan kymmenien senttimetrien matkalta, joten pysähtyminen kestää monta kertaa kauemmin kuin kovalla maalla, jossa keho pysähtyy muutamassa senttimetrissä. Koska impulssi on voima kertaa aika, pidempi pysähtymisaika tarkoittaa pienempää keskimääräistä kokonaisvoimaa ja siksi myös pienempää alustan keskimääräistä voimaa. Pienempi voima rasittaa kehoa vähemmän, joten loukkaantumisen riski pienenee. Samasta syystä alastulossa koukistetaan polvia, nyrkkeilyhanskat ovat pehmustettuja ja pyöräilykypärän sisällä on kasaan painuvaa vaahtomuovia.
+Hyppääjä osuu alustaan samalla nopeudella, oli alusta kova tai pehmeä, ja pysähtyy kummassakin tapauksessa. Hänen liikemääränsä muutos on siis sama, joten myös häneen kohdistuvan kokonaisvoiman impulssi on sama. Alustan voima on tätä kokonaisvoimaa painon verran suurempi, mutta sen keskiarvokin pienenee, kun pysähtymisaika pitenee. Paksu patja painuu kasaan kymmenien senttimetrien matkalta, joten pysähtyminen kestää monta kertaa niin kauan kuin kovalla maalla, jossa keho pysähtyy muutamassa senttimetrissä. Koska impulssi on voima kertaa aika, pidempi pysähtymisaika tarkoittaa pienempää keskimääräistä kokonaisvoimaa ja siksi myös pienempää alustan keskimääräistä voimaa. Pienempi voima rasittaa kehoa vähemmän, joten loukkaantumisen riski pienenee. Samasta syystä alastulossa koukistetaan polvia, nyrkkeilyhanskat ovat pehmustettuja ja pyöräilykypärän sisällä on kasaan painuvaa vaahtomuovia.
 
 <figure class="unit-photo"><img src="pics/fy4/punching-bag.webp" alt="Nyrkkeilijä lyö hanskalla keltamustaa nyrkkeilysäkkiä salilla."><figcaption>Nyrkkeilijä lyö raskasta nyrkkeilysäkkiä.</figcaption></figure>
 
@@ -171,7 +171,7 @@ Vasemmalla on kokonaisvoiman impulssi ja oikealla liikemäärän muutos. Tämä 
 ```kaavat
 impulssi-liikemääräperiaate :: \overline{I} = \Delta\overline{p}
 ```
-missä $\Delta\overline{p} = \overline{p} - \overline{p}_0$ on liikemäärän muutos ($\text{kg}\cdot\text{m/s}$) ja $\overline{I}$ kappaleeseen vaikuttavan kokonaisvoiman impulssi ($\text{N}\cdot\text{s}$). Sanoin: kappaleen liikemäärä muuttuu yhtä paljon kuin kokonaisvoima antaa sille impulssia. Kun esimerkiksi $2{,}0\,\text{kg}$:n kärryä työnnetään liikkeen suuntaan $4{,}0\,\text{N}$:n kokonaisvoimalla $0{,}50\,\text{s}$, impulssi on $2{,}0\,\text{N}\cdot\text{s}$, ja kärryn nopeus kasvaa $1{,}0\,\text{m/s}$.
+missä $\Delta\overline{p} = \overline{p} - \overline{p}_0$ on liikemäärän muutos ($\text{kg}\cdot\text{m/s}$) ja $\overline{I}$ kappaleeseen vaikuttavan kokonaisvoiman impulssi ($\text{N}\cdot\text{s}$). Sanoin: kappaleen liikemäärän muutos on yhtä suuri kuin kokonaisvoiman sille antama impulssi. Kun esimerkiksi $2{,}0\,\text{kg}$:n kärryä työnnetään liikkeen suuntaan $4{,}0\,\text{N}$:n kokonaisvoimalla $0{,}50\,\text{s}$, impulssi on $2{,}0\,\text{N}\cdot\text{s}$, ja kärryn nopeus kasvaa $1{,}0\,\text{m/s}$.
 
 ### Etumerkit yhdessä ulottuvuudessa
 Ennen laskemista valitaan positiivinen suunta. Nopeudet, liikemäärät ja voimat, jotka osoittavat vastakkaiseen suuntaan, saavat miinusmerkin. Kun pallo kimpoaa seinästä suoraan takaisin samalla vauhdilla ja positiivinen suunta on kohti seinää, $p_0 = mv$ ja $p = -mv$, joten $\Delta p = -mv - mv = -2mv$. Muutos osoittaa poispäin seinästä, samaan suuntaan kuin seinän palloon kohdistama voima.
@@ -259,7 +259,7 @@ F_\text{ka} = \frac{m(v - v_0)}{\Delta t}
 
 <!-- vaihe -->
 
-**Järkevyys.** Pallon paino on $0{,}058\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 0{,}57\,\text{N}$, noin $1500$ kertaa pienempi kuin mailan voima, joten painon jättäminen huomiotta oli perusteltua. Jos etumerkki unohtuisi ja nopeudet vähennettäisiin suoraan, $35\,\text{m/s} - 25\,\text{m/s}$, voimaksi tulisi vain $145\,\text{N}$, vaikka mailan täytyy ensin pysäyttää pallo ja sitten kiihdyttää se vastakkaiseen suuntaan.
+**Järkevyys.** Pallon paino on $0{,}058\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \approx 0{,}57\,\text{N}$, ja mailan voima on noin $1500$ kertaa niin suuri, joten painon jättäminen huomiotta oli perusteltua. Jos etumerkki unohtuisi ja nopeudet vähennettäisiin suoraan, $35\,\text{m/s} - 25\,\text{m/s}$, voimaksi tulisi vain $145\,\text{N}$, vaikka mailan täytyy ensin pysäyttää pallo ja sitten kiihdyttää se vastakkaiseen suuntaan.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että pehmeä patja tai turvatyyny pienentää törmäyksen impulssia tai "imee liikemäärän". Liikemäärän muutos on kuitenkin sama, pysähtyipä kappale kovaan tai pehmeään alustaan, joten myös kokonaisvoiman impulssi on sama. Pehmeä alusta pidentää pysähtymisaikaa, ja siksi samaan impulssiin riittää pienempi keskimääräinen kokonaisvoima. Pienempi keskiarvo ei yksin takaa pienempää huippuvoimaa.

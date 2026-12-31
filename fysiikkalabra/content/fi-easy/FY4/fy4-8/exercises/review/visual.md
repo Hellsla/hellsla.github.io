@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e9fc4cfc39295755
+CONTENT-HASH: e85f82d755aab942
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, order-of-magnitude task (fy4-8-L1-10), added sentence "Rajana on noin $3$ … ks. FY1:n luku …" — the chapter name runs into the sentence unmarked, unlike chapter references elsewhere in the set — write it in italics: *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*.
+- [Minor] For the coordinator: the fi-easy FY4 exercises still say "oppilas" throughout, while fi says "opiskelija"; decide whether B 1192 covers fi-easy.
 
 ## Checked
-- Own 390 px element captures from the built preview, solutions open: 12-22 (fy4-8-L3-02: new speed, 33,1 m, rounding reason), 12-19 (fy4-8-L2-09: bar graph and "Oranssi palkki"), end of fy4-8-L1-10 (added sentence).
-- Bar colours match the text and labels; no KaTeX errors, nothing clipped, page width 390 px.
-- 1280 px not re-opened.
+- batch delta review: rows 708-709 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-8-fi-easy-ex row 709 (mont7.png), fy4-8-fi-easy-ex row 708 (mont7.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

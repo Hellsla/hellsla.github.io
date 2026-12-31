@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 56c6bc0151ad768e
+CONTENT-HASH: 82a630e6a1dfb5f3
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json, activity "virhe", two changed feedbacks: "mikä vuorovaikutus aiheuttaa sen kärryyn" reads as if an interaction causes the arrow. Clearer: "Tarkista jokaisen nuolen kohdalla, mikä vuorovaikutus aiheuttaa kyseisen voiman kärryyn."
-- [Minor] virhekuvio (fig-9-390): the name $\overline{G}_1$ still touches its arrowhead. Move the label slightly to the right.
+- [Minor] figures.json / lesson.md alt text still ends "Oppilas seisoo pöydän vieressä." (the fi original now says opiskelija): "Opiskelija seisoo pöydän vieressä."
 
 ## Checked
-- Delta: the three changed feedbacks of "Etsi virhe", each opened at 390 px (also the correct one); the kitkavoima one also at 1280 px. Own captures, since the standard set shows the task unanswered.
-- contact-3, stage-sovella-390-3, fig-9-390: feedback stays inside the task card, no clipping, maths renders.
+- batch delta review: rows 718-719 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-13-fi-easy row 718 (mont8.png), fy4-13-fi-easy row 719 (mont8.png).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 5

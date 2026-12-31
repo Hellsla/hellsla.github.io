@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a48cb260a2d80516
+CONTENT-HASH: 57d9b3485796dd56
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 14-19 (L2-10) Tarkempi lasku — unmarked chapter name after "ks. FY1:n luku" — italicise it.
+(none)
 
 ## Checked
-- Delta: own 390 px captures from preview/ of 14-21 (L3-02), 14-14 (L2-05), 14-16 (L2-07), 14-19 (L2-10), solutions open; 14-16 partly also at 1280 px.
-- $57\,\text{km/h}$ answer and rounding reason, $v_\text{ka}$ used consistently, shortened precision sentence and estimate render; no .katex-error, no overflow.
+- batch delta review: rows 287-302 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-9-fi-ex row 297 (mont3.png), fy4-9-fi-ex row 300 (mont3.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

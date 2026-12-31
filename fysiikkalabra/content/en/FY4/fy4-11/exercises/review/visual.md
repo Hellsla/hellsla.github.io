@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bf0abe455eb624aa
+CONTENT-HASH: 1f21f127c8a5da2f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises/solutions.md, braking-distance Answer — the text after the boxed result opens with a bracket, "(calculated value $31.5\,\text{m}$), because …", which reads as a fragment — "The calculated value $31.5\,\text{m}$ is rounded to $30\,\text{m}$, because …".
+(none)
 
 ## Checked
-- Delta only. Own 390 px element captures from preview/en/fy4-11.html, details opened: the new speed-at-the-obstacle sentences and the whole braking-distance solution (answer $s \approx 30\,\text{m}$, reasonableness).
-- 390 and 1280 px: page scroll width equals the viewport, no .katex-error. The 1280 px crops and contact sheets were not opened. The changed 52 km/h in the long Answer paragraph judged from the diff.
+- delta review, B 1220: item 40 (exercises.json fy4-11-L3-02 task): language, meaning against the other languages, typography.
+- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png, m7.png): renders fully, no raw LaTeX, KaTeX error or overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

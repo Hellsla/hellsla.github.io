@@ -109,7 +109,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 1: puskurin kovuus",
-   "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee $1{,}0\\,\\text{kg}$:n kärryn, alkunopeuden $2{,}0\\,\\text{m/s}$ ja muovautuvan puskurin, johon kärry pysähtyy. Muuta vain puskurin kovuutta: kova, keskikova ja pehmeä. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun kärry on pysähtynyt.",
+   "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: kärryn massa on $1{,}0\\,\\text{kg}$, alkunopeus on $2{,}0\\,\\text{m/s}$ ja puskuri on muovautuva, joten kärry pysähtyy siihen. Muuta vain puskurin kovuutta: kova, keskikova ja pehmeä. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun kärry on pysähtynyt.",
    "initial": {
     "m": "1",
     "v1": 2,
@@ -188,7 +188,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 2: pysähtyminen ja kimpoaminen",
-   "intro": "Testaa toinen ennuste. Alkutila valitsee $1{,}0\\,\\text{kg}$:n kärryn, alkunopeuden $2{,}0\\,\\text{m/s}$ ja keskikovan puskurin. Muuta vain törmäyksen tyyppiä: ensin kärry pysähtyy, sitten se kimpoaa. Kirjaa mittaus kummastakin, kun kärry on pysähtynyt tai palannut lähtöpaikkaansa. Vertaa sarakkeita $I$ ja $\\Delta p$.",
+   "intro": "Testaa toinen ennuste. Paina *Alkutila*: kärryn massa on $1{,}0\\,\\text{kg}$, alkunopeus on $2{,}0\\,\\text{m/s}$ ja puskuri on keskikova. Muuta vain törmäyksen tyyppiä: ensin kärry pysähtyy, sitten se kimpoaa. Kirjaa mittaus kummastakin, kun kärry on pysähtynyt tai palannut lähtöpaikkaansa. Vertaa sarakkeita $I$ ja $\\Delta p$.",
    "initial": {
     "m": "1",
     "v1": 2,
@@ -268,7 +268,7 @@
    "type": "experiment",
    "title": "Koe 3: kärryn massa",
    "optional": true,
-   "intro": "Tutki vielä massan vaikutusta. Alkutila valitsee alkunopeuden $2{,}0\\,\\text{m/s}$, keskikovan puskurin ja pysähtyvän kärryn. Muuta vain kärryn massaa. Miten impulssi riippuu massasta, kun nopeus pysyy samana?",
+   "intro": "Tutki vielä massan vaikutusta. Paina *Alkutila*: alkunopeus on $2{,}0\\,\\text{m/s}$, puskuri on keskikova ja kärry pysähtyy siihen. Muuta vain kärryn massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun kärry on pysähtynyt. Miten impulssi riippuu massasta, kun nopeus pysyy samana?",
    "initial": {
     "v1": 2,
     "puskuri": "keski",
@@ -334,12 +334,12 @@
    ],
    "prompt": "Selitä simulaation lukemien avulla, mikä ratkaisee, kuinka suuren impulssin puskuri antaa kärrylle, ja mikä ratkaisee puskurin suurimman voiman. Käytä taulukoiden lukuja.",
    "criteria": [
-    "Vastaus kertoo, että impulssi oli joka ajossa yhtä suuri kuin kärryn liikemäärän muutos, ja käyttää omaa simulaation lukemien riviä.",
-    "Vastaus kertoo, että puskurin kovuus ei muuttanut impulssia, koska liikemäärän muutos oli sama.",
-    "Vastaus kertoo, että pehmeä puskuri pidensi törmäysaikaa ja pienensi suurinta voimaa.",
-    "Vastaus kertoo, että kimpoaminen kaksinkertaisti liikemäärän muutoksen ja siksi myös impulssin."
+    "Kerroin, että impulssi oli joka ajossa yhtä suuri kuin kärryn liikemäärän muutos, ja käytin omaa simulaation lukemien riviä.",
+    "Kerroin, että puskurin kovuus ei muuttanut impulssia, koska liikemäärän muutos oli sama.",
+    "Kerroin, että pehmeä puskuri pidensi törmäysaikaa ja pienensi suurinta voimaa.",
+    "Kerroin, että kimpoaminen kaksinkertaisti liikemäärän muutoksen ja siksi myös impulssin."
    ],
-   "model": "Kokeessa 1 kärry pysähtyi joka kerta, joten sen liikemäärä muuttui arvosta $2{,}0\\,\\text{kg}\\cdot\\text{m/s}$ nollaan. Mallin arvoissa impulssi oli joka puskurilla $-2{,}00\\,\\text{N}\\cdot\\text{s}$, yhtä suuri kuin liikemäärän muutos. Puskurin kovuus ratkaisi vain sen, miten impulssi jakautui: kova puskuri pysäytti kärryn $0{,}0393\\,\\text{s}$:ssa suurimmalla voimalla $80{,}0\\,\\text{N}$, pehmeä $0{,}157\\,\\text{s}$:ssa suurimmalla voimalla $20{,}0\\,\\text{N}$. Neljä kertaa pidempi aika antoi neljäsosan voimasta. Kokeessa 2 kimpoava kärry sai impulssin $-4{,}00\\,\\text{N}\\cdot\\text{s}$, koska sen liikemäärä muuttui arvosta $+2{,}0$ arvoon $-2{,}0\\,\\text{kg}\\cdot\\text{m/s}$. Impulssin ratkaisee siis liikemäärän muutos, ja suurimman voiman ratkaisee lisäksi se, kuinka kauan törmäys kestää."
+   "model": "Kokeessa 1 kärry pysähtyi joka kerta, joten sen liikemäärä muuttui arvosta $2{,}0\\,\\text{kg}\\cdot\\text{m/s}$ nollaan. Mallin arvoissa impulssi oli joka puskurilla $-2{,}00\\,\\text{N}\\cdot\\text{s}$, yhtä suuri kuin liikemäärän muutos. Puskurin kovuus ratkaisi vain sen, miten impulssi jakautui: kova puskuri pysäytti kärryn $0{,}0393\\,\\text{s}$:ssa suurimmalla voimalla $80{,}0\\,\\text{N}$, pehmeä $0{,}157\\,\\text{s}$:ssa suurimmalla voimalla $20{,}0\\,\\text{N}$. Nelinkertainen aika antoi neljäsosan voimasta. Kokeessa 2 kimpoava kärry sai impulssin $-4{,}00\\,\\text{N}\\cdot\\text{s}$, koska sen liikemäärä muuttui arvosta $+2{,}0$ arvoon $-2{,}0\\,\\text{kg}\\cdot\\text{m/s}$. Impulssin ratkaisee siis liikemäärän muutos, ja suurimman voiman ratkaisee lisäksi se, kuinka kauan törmäys kestää."
   },
   {
    "id": "theory",
@@ -418,7 +418,7 @@
     },
     {
      "value": 800.0,
-     "feedback": "Tarkista aika: $0{,}050\\,\\text{s}$ eikä $0{,}0050\\,\\text{s}$. Kymmenen kertaa lyhyempi aika antaisi kymmenkertaisen voiman."
+     "feedback": "Tarkista aika: $0{,}050\\,\\text{s}$ eikä $0{,}0050\\,\\text{s}$. Kymmenesosa ajasta antaisi kymmenkertaisen voiman."
     }
    ],
    "solution": "**Annettu:** pallon massa $m = 0{,}16\\,\\text{kg}$, alkunopeus $v_0 = 25\\,\\text{m/s}$, loppunopeus $v = 0$, pysähtymisaika $\\Delta t = 0{,}050\\,\\text{s}$; tarkastellaan vaakasuuntaista liikettä\n\n**Kysytty:** räpylän keskimääräinen vaakasuora voima $F_\\text{ka}$ yksikössä $\\text{N}$\n\n**Periaate:** Räpylä pysäyttää pallon, joten pallon liikemäärä muuttuu arvosta $mv_0$ nollaan. Vaakasuunnassa palloon vaikuttaa vain räpylän voima, sillä paino on pystysuuntainen eikä muuta vaakasuuntaista liikemäärää. Siksi räpylän voiman impulssi on impulssiperiaatteen mukaan yhtä suuri kuin pallon liikemäärän muutos.\n\n**Kaava:** $F_\\text{ka}\\,\\Delta t = |\\Delta p| = mv_0$, joten $F_\\text{ka} = \\dfrac{mv_0}{\\Delta t}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita; $1\\,\\tfrac{\\text{kg}\\cdot\\text{m/s}}{\\text{s}} = 1\\,\\text{N}$.\n\n**Sijoitus:** $F_\\text{ka} = \\dfrac{0{,}16\\,\\text{kg} \\cdot 25\\,\\text{m/s}}{0{,}050\\,\\text{s}} = \\dfrac{4{,}0\\,\\text{kg}\\cdot\\text{m/s}}{0{,}050\\,\\text{s}} = 80\\,\\text{N}$\n\n**Vastaus:** $80\\,\\text{N}$, kaksi merkitsevää numeroa kuten massassa $0{,}16\\,\\text{kg}$, nopeudessa $25\\,\\text{m/s}$ ja ajassa $0{,}050\\,\\text{s}$.\n\n**Järkevyys:** Voima vastaa noin $8\\,\\text{kg}$:n kappaleen painoa, mikä tuntuu kädessä mutta ei satuta. Jos sieppari pitäisi kätensä jäykkänä ja pallo pysähtyisi $0{,}010\\,\\text{s}$:ssa, voima olisi $400\\,\\text{N}$, viisinkertainen. Siksi kättä vedetään taaksepäin: pidempi pysähtymisaika pienentää voimaa."
@@ -489,12 +489,12 @@
    "title": "3. Selitä",
    "prompt": "Selitä liikemäärän ja impulssin avulla, miksi korkeushyppääjä ei loukkaannu pudotessaan paksulle patjalle, vaikka sama pudotus kovalle maalle voisi olla vaarallinen.",
    "criteria": [
-    "Vastaus kertoo, että hyppääjä osuu kumpaankin alustaan samalla nopeudella ja pysähtyy, joten liikemäärän muutos on sama.",
-    "Vastaus kertoo, että impulssiperiaatteen mukaan hyppääjään kohdistuvan kokonaisvoiman impulssi on silloin sama.",
-    "Vastaus kertoo, että patja painuu kasaan ja pidentää pysähtymisaikaa.",
-    "Vastaus päättelee impulssista $I = F\\,\\Delta t$, että pidempi aika tarkoittaa pienempää keskimääräistä voimaa, eikä väitä patjan pienentävän impulssia."
+    "Kerroin, että hyppääjä osuu kumpaankin alustaan samalla nopeudella ja pysähtyy, joten liikemäärän muutos on sama.",
+    "Kerroin, että impulssiperiaatteen mukaan hyppääjään kohdistuvan kokonaisvoiman impulssi on silloin sama.",
+    "Kerroin, että patja painuu kasaan ja pidentää pysähtymisaikaa.",
+    "Päättelin impulssista $I = F\\,\\Delta t$, että pidempi aika tarkoittaa pienempää keskimääräistä voimaa, enkä väittänyt patjan pienentävän impulssia."
    ],
-   "model": "Hyppääjä putoaa samalta korkeudelta, joten oletetaan, että hän osuu patjaan ja kovaan maahan samalla nopeudella. Kummassakin hän pysähtyy, joten hänen liikemääränsä muuttuu yhtä paljon, arvosta $mv$ nollaan. Impulssiperiaatteen mukaan häneen kohdistuvan kokonaisvoiman impulssi on silloin sama. Alustan voima on kokonaisvoimaa painon verran suurempi, mutta sekin pienenee, kun pysähtymisaika pitenee. Impulssi on voima kertaa aika. Kova maa pysäyttää kehon muutaman senttimetrin matkalla hyvin lyhyessä ajassa, joten voiman on oltava suuri. Paksu patja painuu kasaan kymmenien senttimetrien matkalta, ja pysähtyminen kestää monta kertaa kauemmin. Sama impulssi syntyy silloin monta kertaa pienemmällä keskimääräisellä kokonaisvoimalla, ja myös alustan voima pienenee. Pienempi voima rasittaa kehoa vähemmän, joten loukkaantumisen riski pienenee. Patja ei siis pienennä impulssia tai liikemäärän muutosta, vaan se jakaa saman impulssin pidemmälle ajalle."
+   "model": "Hyppääjä putoaa samalta korkeudelta, joten oletetaan, että hän osuu patjaan ja kovaan maahan samalla nopeudella. Kummassakin hän pysähtyy, joten hänen liikemääränsä muuttuu yhtä paljon, arvosta $mv$ nollaan. Impulssiperiaatteen mukaan häneen kohdistuvan kokonaisvoiman impulssi on silloin sama. Alustan voima on kokonaisvoimaa painon verran suurempi, mutta sekin pienenee, kun pysähtymisaika pitenee. Impulssi on voima kertaa aika. Kova maa pysäyttää kehon muutaman senttimetrin matkalla hyvin lyhyessä ajassa, joten voiman on oltava suuri. Paksu patja painuu kasaan kymmenien senttimetrien matkalta, ja pysähtyminen kestää paljon kauemmin. Sama impulssi syntyy silloin monta kertaa pienemmällä keskimääräisellä kokonaisvoimalla, ja myös alustan voima pienenee. Pienempi voima rasittaa kehoa vähemmän, joten loukkaantumisen riski pienenee. Patja ei siis pienennä impulssia tai liikemäärän muutosta, vaan se jakaa saman impulssin pidemmälle ajalle."
   },
   {
    "id": "lahtolippu",

@@ -4,7 +4,7 @@
    "id": "fy4-16-L1-01",
    "level": 1,
    "core": true,
-   "text": "Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy $0{,}80\\,\\text{m/s}^2$. Hississä seisoo ihminen, jonka massa on $70{,}0\\,\\text{kg}$. Piirrä ihmisen voimakuvio. Kuinka suuri on lattian tukivoima ihmiseen?",
+   "text": "Hissi lähtee pohjakerroksesta ylöspäin ja kiihtyy kiihtyvyydellä $0{,}80\\,\\text{m/s}^2$. Hississä seisoo ihminen, jonka massa on $70{,}0\\,\\text{kg}$. Piirrä ihmisen voimakuvio. Kuinka suuri on lattian tukivoima ihmiseen?",
    "answer": 742.7,
    "unit": "N",
    "tolerance": 0.02,
@@ -50,7 +50,7 @@
    "id": "fy4-16-L1-06",
    "level": 1,
    "core": true,
-   "text": "Ihminen seisoo kylpyhuonevaa'alla hississä, joka liikkuu ylöspäin ja hidastaa vauhtiaan pysähtyäkseen ylimpään kerrokseen. Vaaka mittaa tukivoimaa. Miten vaa'an lukema on verrattuna lukemaan, kun hissi on paikallaan?",
+   "text": "Ihminen seisoo kylpyhuonevaa'alla hississä, joka liikkuu ylöspäin ja hidastaa vauhtiaan pysähtyäkseen ylimpään kerrokseen. Vaaka mittaa tukivoimaa. Onko vaa'an lukema silloin suurempi, pienempi vai yhtä suuri kuin hissin ollessa paikallaan?",
    "kind": [
     "concept"
    ],
@@ -99,7 +99,7 @@
     },
     {
      "text": "Mekaaninen energia säilyy, koska paino ja ilmanvastus ovat yhtä suuret ja kumoavat toisensa",
-     "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka sen suuruus on painon suuruinen."
+     "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä, vaikka ilmanvastus on painon suuruinen."
     },
     {
      "text": "Mekaaninen energia kasvaa, koska paino tekee positiivista työtä koko ajan",
@@ -110,7 +110,7 @@
   {
    "id": "fy4-16-L1-08",
    "level": 1,
-   "text": "Oppilas laskee pulkan liukukitkavoiman suoralla rinteellä. Pulkan massa lapsineen on $20{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $30{,}0\\,{}^\\circ$ ja liukukitkakerroin $0{,}200$. Pulkka liukuu rinnettä alas.\n\nOppilaan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\\begin{aligned} &F_\\mu = \\mu mg \\\\ &= 0{,}200 \\cdot 20{,}0\\,\\text{kg} \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 39{,}2\\,\\text{N} \\end{aligned}$$.”\n\nPiirrä pulkan voimakuvio ja etsi oppilaan ratkaisun virhe. Kuinka suuri liukukitkavoima on oikeasti? Vastauslaatikkoon tulee oikea liukukitkavoima.",
+   "text": "Opiskelija laskee pulkan liukukitkavoiman suoralla rinteellä. Pulkan massa lapsineen on $20{,}0\\,\\text{kg}$, rinteen kaltevuuskulma $30{,}0\\,{}^\\circ$ ja liukukitkakerroin $0{,}200$. Pulkka liukuu rinnettä alas.\n\nOpiskelijan ratkaisu: ”Tukivoima on yhtä suuri kuin paino, $N = mg$, joten kitkavoima on $$\\begin{aligned} &F_\\mu = \\mu mg \\\\ &= 0{,}200 \\cdot 20{,}0\\,\\text{kg} \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 39{,}2\\,\\text{N} \\end{aligned}$$.”\n\nPiirrä pulkan voimakuvio ja etsi opiskelijan ratkaisun virhe. Kuinka suuri liukukitkavoima on oikeasti? Vastauslaatikkoon tulee oikea liukukitkavoima.",
    "kind": [
     "error"
    ],
@@ -211,7 +211,7 @@
   {
    "id": "fy4-16-L2-06",
    "level": 2,
-   "text": "Pulkka liukuu vaakasuoralla lumella ilman, että sitä työnnetään. Pulkan paikka $x$ mitattiin videolta sekunnin välein hetkestä, jolloin se ohittaa merkityn pisteen. Taulukko on esimerkkiaineisto, ja ilmanvastus jätetään huomiotta.\n\nTasaisesti hidastuvassa liikkeessä aikavälin keskinopeus on yhtä suuri kuin nopeus välin keskellä. Laske pulkan keskinopeus ensimmäisellä ja viimeisellä sekunnilla, päättele niistä pulkan hidastuvuus ja laske pulkan ja lumen välinen liukukitkakerroin.",
+   "text": "Pulkka liukuu vaakasuoralla lumella, ilman että sitä työnnetään. Pulkan paikka $x$ mitattiin videolta sekunnin välein hetkestä, jolloin se ohittaa merkityn pisteen. Taulukko on esimerkkiaineisto, ja ilmanvastus jätetään huomiotta.\n\nTasaisesti hidastuvassa liikkeessä aikavälin keskinopeus on yhtä suuri kuin nopeus välin keskellä. Laske pulkan keskinopeus ensimmäisellä ja viimeisellä sekunnilla, päättele niistä pulkan hidastuvuus ja laske pulkan ja lumen välinen liukukitkakerroin.",
    "kind": [
     "data",
     "graph"
@@ -257,7 +257,7 @@
   {
    "id": "fy4-16-L2-07",
    "level": 2,
-   "text": "Oppilas määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. Hän asettaa laudan kaltevaksi, tönäisee laatikon liikkeelle ja säätää kaltevuutta, kunnes tönäisty laatikko jatkaa liukumista tasaisella nopeudella. Sitten hän mittaa laudan kaltevuuskulman. Hän toistaa mittauksen viisi kertaa. Taulukko on esimerkkiaineisto.\n\na) Laske kulman keskiarvo $\\alpha_{\\text{ka}}$ ja sen avulla liukukitkakerroin.\n\nb) Arvioi liukukitkakertoimen vaihteluväli laskemalla kerroin kulmien pienimmästä ja suurimmasta arvosta. Kuinka suuri on kertoimen vaihtelu keskiarvon ympärillä?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
+   "text": "Opiskelija määrittää puisen laatikon ja laudan välisen liukukitkakertoimen. Hän asettaa laudan kaltevaksi, tönäisee laatikon liikkeelle ja säätää kaltevuutta, kunnes tönäisty laatikko jatkaa liukumista tasaisella nopeudella. Sitten hän mittaa laudan kaltevuuskulman. Hän toistaa mittauksen viisi kertaa. Taulukko on esimerkkiaineisto.\n\na) Laske kulman keskiarvo $\\alpha_{\\text{ka}}$ ja sen avulla liukukitkakerroin.\n\nb) Arvioi liukukitkakertoimen vaihteluväli laskemalla kerroin kulmien pienimmästä ja suurimmasta arvosta. Kuinka suuri on kertoimen vaihtelu keskiarvon ympärillä?\n\nVastauslaatikkoon tulee kohdan a) tulos.",
    "kind": [
     "experiment",
     "data"
@@ -303,8 +303,8 @@
     "data",
     "reasoning"
    ],
-   "text": "Oppilaat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. Pulkka lähti levosta korkeudelta $h$ kentän yläpuolelta, ja pulkan ja kuorman massaa $m$ vaihdeltiin. Joka laskusta mitattiin vaakasuora matka $x$ lähtökohdasta pysähtymiskohtaan.\n\nMatkan lukeman epävarmuus on $\\Delta x = 1{,}0\\,\\text{m}$ jokaiselle lukemalle. Massan ja korkeuden epävarmuudet ovat niin pienet, että ne jätetään huomiotta.\n\nMitä seuraavista päätelmistä aineisto tukee pelkän taulukon perusteella?",
-   "answer": "Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistus pidensi matkaa yli $19\\,\\text{m}$.",
+   "text": "Opiskelijat laskivat pulkalla samaa suoraa rinnettä, joka jatkuu tasaisena lumikenttänä. Pulkka lähti levosta korkeudelta $h$ kentän yläpuolelta, ja pulkan ja kuorman massaa $m$ vaihdeltiin. Joka laskusta mitattiin vaakasuora matka $x$ lähtökohdasta pysähtymiskohtaan.\n\nJokaisen matkalukeman epävarmuus on $\\Delta x = 1{,}0\\,\\text{m}$. Massan ja korkeuden epävarmuudet ovat niin pienet, että ne jätetään huomiotta.\n\nMitä seuraavista päätelmistä aineisto tukee pelkän taulukon perusteella?",
+   "answer": "Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\\,\\text{m}$.",
    "unit": "",
    "tolerance": 0.02,
    "data": {
@@ -343,7 +343,7 @@
      "feedback": "Epävarmuus jäi huomiotta. Ero $0{,}7\\,\\text{m}$ on pienempi kuin $2\\Delta x = 2{,}0\\,\\text{m}$, joten välit $18{,}6$–$20{,}6\\,\\text{m}$ ja $19{,}3$–$21{,}3\\,\\text{m}$ menevät päällekkäin. Korkeudelta $4{,}00\\,\\text{m}$ raskaampi pulkka kulki jopa lyhyemmän matkan."
     },
     {
-     "text": "Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistus pidensi matkaa yli $19\\,\\text{m}$.",
+     "text": "Lähtökorkeus vaikuttaa matkaan, koska korkeuden kaksinkertaistaminen pidensi matkaa yli $19\\,\\text{m}$.",
      "correct": true,
      "feedback": "Oikein: kevyemmällä pulkalla matka kasvoi $20{,}6\\,\\text{m}$ ja raskaammalla $19{,}2\\,\\text{m}$. Erot ovat paljon suurempia kuin $2\\Delta x = 2{,}0\\,\\text{m}$, joten epävarmuusvälit eivät mene päällekkäin ja kasvu on todennäköisesti todellista."
     },
@@ -412,7 +412,7 @@
   {
    "id": "fy4-16-L3-04",
    "level": 3,
-   "text": "Kunta suunnittelee pulkkamäkeä. Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jonka päässä on aita $25{,}0\\,\\text{m}$:n päässä rinteen juuresta. Mäen tiedot ovat taulukossa, joka on esimerkkiaineisto.\n\nTurvallisuuden vuoksi pulkan on pysähdyttävä vähintään $5{,}0\\,\\text{m}$ ennen aitaa, kun se lähtee levosta rinteen huipulta. Ilmanvastus ja kitkan kasvu rinteen juuren mutkassa jätetään huomiotta, ja kitkakerroin on kummallakin osalla vakio.\n\na) Piirrä pulkan voimakuvio rinteessä ja tasaisella.\n\nb) Kuinka pitkä rinne saa enintään olla?\n\nc) Kuinka suuri on pulkan nopeus rinteen juurella tällä pituudella, ja miksi tulos ei riipu lapsen massasta?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Kunta suunnittelee pulkkamäkeä. Pulkka laskee suoraa rinnettä alas ja jatkaa vaakasuoralle kentälle, jolla on aita $25{,}0\\,\\text{m}$:n päässä rinteen juuresta. Mäen tiedot ovat taulukossa, joka on esimerkkiaineisto.\n\nTurvallisuuden vuoksi pulkan on pysähdyttävä vähintään $5{,}0\\,\\text{m}$ ennen aitaa, kun se lähtee levosta rinteen huipulta. Ilmanvastus ja kitkan kasvu rinteen juuren mutkassa jätetään huomiotta, ja kitkakerroin on kummallakin osalla vakio.\n\na) Piirrä pulkan voimakuvio rinteessä ja tasaisella.\n\nb) Kuinka pitkä rinne saa enintään olla?\n\nc) Kuinka suuri on pulkan nopeus rinteen juurella tällä pituudella, ja miksi tulos ei riipu lapsen massasta?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "model",
     "data"
@@ -445,7 +445,7 @@
   {
    "id": "fy4-16-L3-05",
    "level": 3,
-   "text": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Taulukossa on hänen nopeutensa alaspäin varjon avautumisen jälkeen. Aineisto on esimerkkiaineisto, ja hyppääjä liikkuu koko ajan alaspäin.\n\na) Laske hyppääjän putoama matka välillä $0$–$3{,}0\\,\\text{s}$ summaamalla jokaisen aikavälin keskinopeus kertaa aikaväli. Käytä keskinopeutena välin päätepisteiden nopeuksien keskiarvoa.\n\nb) Kuinka suuri on ilmanvastus keskimäärin tällä matkalla? Käytä energiaperiaatetta ja oleta, että ilmanvastus on matkan yli keskiarvonsa suuruinen.\n\nc) Onko ilmanvastus välillä $3{,}0$–$4{,}0\\,\\text{s}$ painoa suurempi, pienempi vai yhtä suuri? Perustele taulukon avulla.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+   "text": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Taulukossa on hänen nopeutensa alaspäin varjon avautumisen jälkeen. Aineisto on esimerkkiaineisto, ja hyppääjä liikkuu koko ajan alaspäin.\n\na) Laske hyppääjän putoama matka välillä $0$–$3{,}0\\,\\text{s}$: kerro jokaisen aikavälin keskinopeus aikavälin pituudella ja laske tulot yhteen. Käytä keskinopeutena välin päätepisteiden nopeuksien keskiarvoa.\n\nb) Kuinka suuri on ilmanvastus keskimäärin tällä matkalla? Käytä energiaperiaatetta ja oleta, että ilmanvastus on koko matkan ajan keskiarvonsa suuruinen.\n\nc) Onko ilmanvastus välillä $3{,}0$–$4{,}0\\,\\text{s}$ painoa suurempi, pienempi vai yhtä suuri? Perustele taulukon avulla.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
    "kind": [
     "data",
     "model"

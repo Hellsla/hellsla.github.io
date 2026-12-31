@@ -211,7 +211,7 @@ komponentit G
 ## fy4-6-L3-03
 **Annettu:** Maassa $\alpha = 30^\circ$ ja $a_\text{Maa} = 2{,}0\,\text{m/s}^2$ alas rinnettä, Kuussa sama rinne ja pinta, $g = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$; ilmanvastusta ei ole
 **Kysytty:** kiihtyvyys Kuussa $a_\text{Kuu}$ yksikössä $\text{m/s}^2$
-**Periaate:** Laatikko liukuu, joten siihen vaikuttaa liukukitka $\mu N$ rinnettä ylös. Kitkakerrointa ei anneta, mutta se on pinnan ominaisuus ja sama Maassa ja Kuussa. Maan kiihtyvyydestä saadaan $\mu$, ja Kuussa sama laki antaa uuden kiihtyvyyden. Kohtisuorassa suunnassa laatikko ei kiihdy.
+**Periaate:** Laatikko liukuu, joten siihen vaikuttaa liukukitka $\mu N$ rinnettä ylös. Kitkakerrointa ei anneta, mutta se on pinnan ominaisuus ja sama Maassa ja Kuussa. Laatikon kiihtyvyydestä Maassa saadaan $\mu$, ja Kuussa sama laki antaa uuden kiihtyvyyden. Kohtisuorassa suunnassa laatikko ei kiihdy.
 **Voimakuvio:** Laatikko suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja liukukitka $\overline{F}_\mu$ rinnettä ylös.
 ```voimakuvio
 pinta -30
@@ -225,8 +225,8 @@ komponentit G
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$, joten $a = g(\sin\alpha - \mu\cos\alpha)$. Maassa tästä saadaan $\mu = \tan\alpha - \dfrac{a_\text{Maa}}{g\cos\alpha}$. Kuussa sama laki antaa $a_\text{Kuu} = g_\text{Kuu}(\sin\alpha - \mu\cos\alpha)$. Koska sulkulauseke on sama molemmissa paikoissa, $a_\text{Kuu} = a_\text{Maa}\cdot\dfrac{g_\text{Kuu}}{g}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita, ja massa supistuu.
 **Sijoitus:** $\mu = \tan 30^\circ - \dfrac{2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 30^\circ} = 0{,}577 - 0{,}235 = 0{,}342$, ja $$\begin{aligned} &a_\text{Kuu} \\ &= 1{,}62\,\text{m/s}^2\cdot(\sin 30^\circ \\ &- 0{,}342\cdot\cos 30^\circ) \\ &= 0{,}330\,\text{m/s}^2 \end{aligned}$$. Suoraan suhteesta: $2{,}0\,\text{m/s}^2\cdot\dfrac{1{,}62}{9{,}81} = 0{,}330\,\text{m/s}^2$
-**Vastaus:** $0{,}33\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten Maan kiihtyvyydessä $2{,}0\,\text{m/s}^2$.
-**Järkevyys:** Sekä paino että kitka ovat Kuussa noin kuudesosan Maan arvosta, joten myös kiihtyvyys on noin kuudesosa. Laatikko liukuu Kuussakin, koska ehto $\tan\alpha > \mu$ ei riipu putoamiskiihtyvyydestä.
+**Vastaus:** $0{,}33\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten laatikon kiihtyvyydessä Maassa, $2{,}0\,\text{m/s}^2$.
+**Järkevyys:** Sekä paino että kitka ovat Kuussa noin kuudesosa Maan arvosta, joten myös kiihtyvyys on noin kuudesosa. Laatikko liukuu Kuussakin, koska ehto $\tan\alpha > \mu$ ei riipu putoamiskiihtyvyydestä.
 
 ## fy4-6-L1-06
 **Kysytty:** lattian laatikkoon kohdistaman kitkavoiman suuruus, kun laatikko pysyy paikallaan
@@ -291,7 +291,7 @@ Väite, jonka mukaan tukivoima ja paino ovat aina vastakkaiset ja yhtä suuret, 
 **Kaava:** Rajakulmalla $\Sigma\overline{F} = \overline{0}$. $x$: $mg\sin\alpha_0 = \mu_0 N$ ja $y$: $N = mg\cos\alpha_0$, joten $mg\sin\alpha_0 = \mu_0 mg\cos\alpha_0$. Massa supistuu ja $\mu_0 = \dfrac{\sin\alpha_0}{\cos\alpha_0} = \tan\alpha_0$, missä $\alpha_0$ on mittausten keskiarvo
 **Muunnokset:** Kulmat ovat asteina, joten muunnoksia ei tarvita. Laskimen on oltava asteiden tilassa.
 **Sijoitus:** Kulmien summa on $$\begin{aligned} &24^\circ + 26^\circ \\ &+ 25^\circ + 27^\circ + 25^\circ \\ &= 127^\circ \end{aligned}$$, joten keskiarvo on $\alpha_{0,\text{ka}} = 127^\circ : 5 = 25{,}4^\circ$ ja $\mu_0 = \tan 25{,}4^\circ = 0{,}4748$
-**Vastaus:** $0{,}47$, kaksi merkitsevää numeroa kuten kulmien keskiarvon tarkkuus antaa.
+**Vastaus:** $0{,}47$, kaksi merkitsevää numeroa, koska kulmat on luettu asteen tarkkuudella.
 **Järkevyys:** Yksittäisistä kulmista saadaan $\tan 24^\circ = 0{,}45$ ja $\tan 27^\circ = 0{,}51$, joten keskiarvo $0{,}47$ on niiden välissä. Kokeessa ei tarvita palikan massaa, koska se supistuu. Tulos on puun ja puun väliselle lepokitkakertoimelle tavallista suuruusluokkaa.
 
 ## fy4-6-L3-04
@@ -326,9 +326,9 @@ s_c &= \frac{493{,}8\,\text{m}^2/\text{s}^2}{2 \cdot 3{,}365\,\text{m/s}^2} = 73
 **Järkevyys:** Märällä tiellä matka on $55{,}9 : 33{,}6 = 1{,}66$-kertainen kuivaan verrattuna, ja sama suhde saadaan kitkakertoimista $0{,}75 : 0{,}45 = 1{,}67$. Alamäessä matka on pidempi kuin vaakasuoralla märällä tiellä, $73\,\text{m} > 56\,\text{m}$, koska painon komponentti rinnettä alas pienentää hidastuvuutta. Hidastuvuus $3{,}365\,\text{m/s}^2$ on silti positiivinen, koska $\mu = 0{,}45 > \tan 6{,}0^\circ = 0{,}11$.
 
 ## fy4-6-L3-05
-**Annettu:** $m = 20\,\text{kg}$, $\alpha = 30^\circ$, $\mu = 0{,}35$, laatikko lähtee levosta, $t = 3{,}0\,\text{s}$; oppilaan ratkaisussa $N = mg$ ja tulos $1{,}5\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** oppilaan virhe, oikea kiihtyvyys $a$ ja matka $s$ ajassa $3{,}0\,\text{s}$ yksikössä $\text{m}$
-**Periaate:** Oppilas käytti tukivoimana koko painoa, $N = mg$. Rinteellä pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima, ja laatikko ei kiihdy siinä suunnassa, joten $N = mg\cos\alpha$, painoa pienempi. Oppilaan kitka $\mu mg$ on siksi liian suuri ja kiihtyvyys liian pieni. Oikea kiihtyvyys saadaan Newtonin toisesta laista rinteen suuntaan, ja matka tasaisesti kiihtyvän liikkeen yhtälöstä lähtönopeudella nolla.
+**Annettu:** $m = 20\,\text{kg}$, $\alpha = 30^\circ$, $\mu = 0{,}35$, laatikko lähtee levosta, $t = 3{,}0\,\text{s}$; opiskelijan ratkaisussa $N = mg$ ja tulos $1{,}5\,\text{m/s}^2$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** opiskelijan virhe, oikea kiihtyvyys $a$ ja matka $s$ ajassa $3{,}0\,\text{s}$ yksikössä $\text{m}$
+**Periaate:** Opiskelija käytti tukivoimana koko painoa, $N = mg$. Rinteellä pintaa vastaan kohtisuorassa vaikuttavat vain paino ja tukivoima, ja laatikko ei kiihdy siinä suunnassa, joten $N = mg\cos\alpha$, painoa pienempi. Opiskelijan kitka $\mu mg$ on siksi liian suuri ja kiihtyvyys liian pieni. Oikea kiihtyvyys saadaan Newtonin toisesta laista rinteen suuntaan, ja matka tasaisesti kiihtyvän liikkeen yhtälöstä lähtönopeudella nolla.
 **Voimakuvio:** Laatikko suorakulmiona rinteen suuntaisesti, $x$ rinnettä alas ja $y$ kohtisuoraan pinnasta ulos. Paino $\overline{G}$ suoraan alas ja sen komponentit katkoviivoin, tukivoima $\overline{N}$ kohtisuoraan pinnasta ulos ja painoa lyhyempi, liukukitka $\overline{F}_\mu$ rinnettä ylös. Kiihtyvyys piirretään erikseen rinnettä alas.
 ```voimakuvio
 pinta -30
@@ -348,8 +348,8 @@ s &= \tfrac{1}{2} \cdot 1{,}931\,\text{m/s}^2 \cdot (3{,}0\,\text{s})^2 \\
 &= 8{,}69\,\text{m}
 \end{aligned}
 ```
-**Vastaus:** oppilaan virhe on $N = mg$ rinteellä, oikea tukivoima on $N = mg\cos\alpha \approx 170\,\text{N}$ ja oikea kiihtyvyys $a \approx 1{,}9\,\text{m/s}^2$. Laatikko liukuu ajassa $3{,}0\,\text{s}$ matkan $8{,}7\,\text{m}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}35$ ja ajassa $3{,}0\,\text{s}$.
-**Järkevyys:** Oppilaan kiihtyvyys $1{,}5\,\text{m/s}^2$ on liian pieni, koska hän laski kitkan $\mu mg = 69\,\text{N}$ liian suureksi; oikea kitka on $\mu mg\cos\alpha = 59\,\text{N}$. Ilman kitkaa kiihtyvyys olisi $g\sin 30^\circ \approx 4{,}9\,\text{m/s}^2$, joten kitka pienentää sitä. Liukuessaan laatikko kiihtyy alas, koska $\tan 30^\circ = 0{,}58 > \mu = 0{,}35$; tehtävän mukaan se lähtee liikkeelle, joten $\mu_0 < \tan 30^\circ$.
+**Vastaus:** opiskelijan virhe on $N = mg$ rinteellä, oikea tukivoima on $N = mg\cos\alpha \approx 170\,\text{N}$ ja oikea kiihtyvyys $a \approx 1{,}9\,\text{m/s}^2$. Laatikko liukuu ajassa $3{,}0\,\text{s}$ matkan $8{,}7\,\text{m}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}35$ ja ajassa $3{,}0\,\text{s}$.
+**Järkevyys:** Opiskelijan kiihtyvyys $1{,}5\,\text{m/s}^2$ on liian pieni, koska hän laski kitkan $\mu mg = 69\,\text{N}$ liian suureksi; oikea kitka on $\mu mg\cos\alpha = 59\,\text{N}$. Ilman kitkaa kiihtyvyys olisi $g\sin 30^\circ \approx 4{,}9\,\text{m/s}^2$, joten kitka pienentää sitä. Liukuessaan laatikko kiihtyy alas, koska $\tan 30^\circ = 0{,}58 > \mu = 0{,}35$; tehtävän mukaan se lähtee liikkeelle, joten $\mu_0 < \tan 30^\circ$.
 
 ## fy4-6-L2-08
 **Annettu:** esimerkkiarvot: A: $m_\text{A} = 20\,\text{kg}$, liukuu, $\mu = 0{,}30$; B: $m_\text{B} = 40\,\text{kg}$, levossa, työntö $F = 30\,\text{N}$, $\mu_0 = 0{,}50$; C: $m_\text{C} = 10\,\text{kg}$, liukuu, $\mu = 0{,}45$; D: $m_\text{D} = 25\,\text{kg}$, levossa rinteellä, $\alpha = 30^\circ$, $\mu_0 = 0{,}70$; $g = 9{,}81\,\text{m/s}^2$
@@ -402,7 +402,7 @@ akselit 0
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, ja tasaisella nopeudella $\overline{a} = \overline{0}$. $y$: $N - mg = 0$, joten $N = mg$. $x$: $F - F_\mu = 0$, ja $F_\mu = \mu N$, joten $F = \mu m g$
 **Muunnokset:** Massa on kilogrammoina ja kitkakerroin on yksikötön, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 0{,}014 \cdot 45\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}014 \cdot 441{,}5\,\text{N} = 6{,}18\,\text{N}$
-**Vastaus:** $6{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}014$. Kerroin $0{,}014$ on MAFY-taulukosta (*Kitkakertoimia*, teräs–jää, liukukitkakerroin); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $6{,}2\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}014$. Arvo $0{,}014$ löytyy MAFY-taulukosta *Kitkakertoimia* (teräs–jää, liukukitkakerroin); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Kelkan paino on noin $441\,\text{N}$, ja vetovoima on siitä vain noin $1{,}4\,\%$. Se sopii hyvin liukkaaseen teräs–jää-pariin. Jos kitkakerroin olisi puun ja lattian tapaan noin $0{,}3$, vetovoima olisi noin $130\,\text{N}$.
 
 ## fy4-6-L1-10

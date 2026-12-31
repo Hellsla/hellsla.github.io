@@ -334,7 +334,7 @@
   {
    "id": "fy4-11-L3-02",
    "level": 3,
-   "text": "Auto törmää nopeudella $50{,}0\\,\\text{km/h}$. Matkustajan massa on $70{,}0\\,\\text{kg}$, ja hänellä on turvavyö. Ennen kuin matkustaja pysähtyy, hän liikkuu yhteensä $0{,}600\\,\\text{m}$. Tähän matkaan kuuluu sekä auton liike että hänen liikkeensä auton suhteen. Oletetaan, että hänen hidastuvuutensa on vakio. Kuinka suuri on keskimääräinen voima, joka kohdistuu matkustajaan?",
+   "text": "Auto törmää nopeudella $50{,}0\\,\\text{km/h}$. Matkustajan massa on $70{,}0\\,\\text{kg}$, ja hänellä on turvavyö. Törmäyksen alusta pysähtymiseen matkustaja liikkuu tien suhteen yhteensä $0{,}600\\,\\text{m}$. Oletetaan, että hänen hidastuvuutensa on vakio. Kuinka suuri on keskimääräinen voima, joka kohdistuu matkustajaan?",
    "answer": 11252.572016460907,
    "unit": "N",
    "tolerance": 0.02

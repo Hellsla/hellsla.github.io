@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f0c8a7fe5de68749
+CONTENT-HASH: 69db65bc4dbef36a
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta review of part 1 i (question, options, solution) and the intro only; the rest is unchanged since the previous PASS.
-- Own 390 px element screenshots from the built preview page (the fi full-page captures were not opened; parts were rendered directly). Maths, units and layout are clean, with no horizontal overflow.
+- batch delta review: rows 624-641, 721 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops koe-fi row 640 (mont6.png), koe-fi row 625 (mont6.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

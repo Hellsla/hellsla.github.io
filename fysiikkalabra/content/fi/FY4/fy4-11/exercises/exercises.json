@@ -334,7 +334,7 @@
   {
    "id": "fy4-11-L3-02",
    "level": 3,
-   "text": "Auto törmää nopeudella $50{,}0\\,\\text{km/h}$. Vyöhön kiinnitetty $70{,}0\\,\\text{kg}$:n matkustaja liikkuu auton suhteen ja auton mukana yhteensä $0{,}600\\,\\text{m}$ ennen kuin hän pysähtyy. Oletetaan, että hänen hidastuvuutensa on vakio. Kuinka suuri on matkustajaan kohdistuva keskimääräinen voima?",
+   "text": "Auto törmää nopeudella $50{,}0\\,\\text{km/h}$. Törmäyksen alusta pysähtymiseen vyöhön kiinnitetty $70{,}0\\,\\text{kg}$:n matkustaja liikkuu tien suhteen yhteensä $0{,}600\\,\\text{m}$. Oletetaan, että hänen hidastuvuutensa on vakio. Kuinka suuri on matkustajaan kohdistuva keskimääräinen voima?",
    "answer": 11252.572016460907,
    "unit": "N",
    "tolerance": 0.02

@@ -153,7 +153,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: meeting head-on",
-      "intro": "Test prediction 1. The initial state chooses case 1, in which the bodies move toward each other. Record the readings at at least three different moments, for example $t = 0$, $t = 5.0\\,\\text{s}$ and $t = 10\\,\\text{s}$, and find the moment when the bodies are at the same place.",
+      "intro": "Test prediction 1. Press *Set up*: case 1 appears, in which the bodies move toward each other. Record the readings at at least three different moments, for example $t = 0$, $t = 5.0\\,\\text{s}$ and $t = 10\\,\\text{s}$, and find the moment when the bodies are at the same place.",
       "initial": {
         "tapaus": "1",
         "t": 0
@@ -213,7 +213,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the car starts from rest",
-      "intro": "Test predictions 2 and 3. The initial state chooses case 3: the car starts from rest and the cyclist is $16\\,\\text{m}$ ahead. Record the readings at at least three different moments, for example $t = 0$, $t = 3.0\\,\\text{s}$, $t = 8.0\\,\\text{s}$ and $t = 12\\,\\text{s}$. Find the moment when the bodies are at the same place, and see what happens to the lead.",
+      "intro": "Test predictions 2 and 3. Press *Set up*: case 3 appears. The car starts from rest and the cyclist is $16\\,\\text{m}$ ahead. Record the readings at at least three different moments, for example $t = 0$, $t = 3.0\\,\\text{s}$, $t = 8.0\\,\\text{s}$ and $t = 12\\,\\text{s}$. Find the moment when the bodies are at the same place, and see what happens to the lead.",
       "initial": {
         "tapaus": "3",
         "t": 0

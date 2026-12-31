@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 002fdc9947e627c2
+CONTENT-HASH: d4b828dca329dc86
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim-t25-390 — kun kiihtyvyys on pieni, $\overline{a}$-nuolesta näkyy vain kärki — piirrä pienimmillään niin pitkä, että varsi erottuu, tai jätä nuoli pois.
-- [Minor] inquiry.json kriteeri — "omia simulaation lukemia" on kömpelö — "lukemia omista simulaatioajoistaan".
+- [Minor] inquiry.json, "Mallin oletukset": with the added sentences the box is one long block; a paragraph break before the sentences on opening the parachute head first would help, if the box allows one.
 
 ## Checked
-- batch delta review: sim-390, sim-t25/t50/t100-390, own capture of the chute opening at 390 px (arrows uncut and clear), figs 1–9, 11–14, 36–39 at 390, fig-row-1280; changed text judged in the diff.
+- delta review, B 1200: the two added sentences read against lesson.md (noin viisinkertainen / yhdeksänkertainen) and the other two languages: same facts and same safety meaning, clear and natural.
+- Opened from the rebuilt page, box open, at 390 and 1280 px (scratchpad/kv/r4m390.png, r4m1280.png): renders fully, no overflow or raw LaTeX.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

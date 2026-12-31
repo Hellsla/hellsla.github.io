@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: alkunopeus ja nousukorkeus",
-      "intro": "Testaa ennuste 1. Alkutila asettaa massaksi $m = 1{,}0\\,\\text{kg}$ ja valitsee loivan rampin ilman kitkaa. Nämä asetukset ovat lukossa. Aseta alkunopeudeksi $v_0 = 1{,}0\\,\\text{m/s}$ ja paina *Käynnistä*. Odota, kunnes kärry on palannut rampin juurelle. Kirjaa mittaus. Toista nopeuksilla $2{,}0\\,\\text{m/s}$ ja $3{,}0\\,\\text{m/s}$.",
+      "intro": "Testaa ennuste 1. Paina *Alkutila*: massa on $m = 1{,}0\\,\\text{kg}$. Ramppi on loiva, eikä siinä ole kitkaa. Nämä asetukset ovat lukossa. Aseta alkunopeudeksi $v_0 = 1{,}0\\,\\text{m/s}$ ja paina *Käynnistä*. Odota, kunnes kärry on palannut rampin juurelle. Kirjaa mittaus. Toista nopeuksilla $2{,}0\\,\\text{m/s}$ ja $3{,}0\\,\\text{m/s}$.",
       "initial": {
         "v0": 1,
         "m": "1",
@@ -194,7 +194,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: loiva ja jyrkkä ramppi",
-      "intro": "Testaa ennuste 2. Alkutila asettaa $v_0 = 3{,}0\\,\\text{m/s}$, $m = 1{,}0\\,\\text{kg}$ ja kitkattoman rampin. Nämä asetukset ovat lukossa. Aja kärry loivalle rampille. Kirjaa mittaus, kun kärry on palannut rampin juurelle. Vaihda sitten jyrkkä ramppi, aja ja kirjaa uudelleen.",
+      "intro": "Testaa ennuste 2. Paina *Alkutila*: $v_0 = 3{,}0\\,\\text{m/s}$ ja $m = 1{,}0\\,\\text{kg}$. Rampissa ei ole kitkaa. Nämä asetukset ovat lukossa. Aja kärry loivalle rampille. Kirjaa mittaus, kun kärry on palannut rampin juurelle. Vaihda sitten jyrkkä ramppi, aja ja kirjaa uudelleen.",
       "initial": {
         "v0": 3,
         "m": "1",
@@ -267,7 +267,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 3: kitka",
-      "intro": "Alkutila asettaa $v_0 = 3{,}0\\,\\text{m/s}$, $m = 1{,}0\\,\\text{kg}$ ja loivan rampin. Nämä asetukset ovat lukossa. Aja ensin ilman kitkaa. Kirjaa mittaus, kun kärry on palannut. Valitse sitten pieni kitka, aja uudelleen ja kirjaa mittaus. Katso ajon aikana myös harmaata pylvästä.",
+      "intro": "Paina *Alkutila*: $v_0 = 3{,}0\\,\\text{m/s}$ ja $m = 1{,}0\\,\\text{kg}$. Ramppi on loiva. Nämä asetukset ovat lukossa. Aja ensin ilman kitkaa. Kirjaa mittaus, kun kärry on palannut. Valitse sitten pieni kitka, aja uudelleen ja kirjaa mittaus. Katso ajon aikana myös harmaata pylvästä.",
       "initial": {
         "v0": 3,
         "m": "1",
@@ -344,7 +344,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 4: massa",
-      "intro": "Alkutila asettaa $v_0 = 3{,}0\\,\\text{m/s}$ ja loivan rampin ilman kitkaa. Nämä asetukset ovat lukossa. Aja kärry kolmella massalla: $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $2{,}0\\,\\text{kg}$. Kirjaa mittaus jokaisen ajon jälkeen. Miten massa vaikuttaa nousukorkeuteen ja liike-energiaan?",
+      "intro": "Paina *Alkutila*: $v_0 = 3{,}0\\,\\text{m/s}$. Ramppi on loiva, eikä siinä ole kitkaa. Nämä asetukset ovat lukossa. Aja kärry kolmella massalla: $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $2{,}0\\,\\text{kg}$. Kirjaa mittaus jokaisen ajon jälkeen. Miten massa vaikuttaa nousukorkeuteen ja liike-energiaan?",
       "initial": {
         "v0": 3,
         "m": "0.5",
@@ -500,7 +500,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Jousipyssyn jousi jännitetään ja pallo ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
+      "prompt": "Lelupyssyn jousi jännitetään, ja jousi ampuu pallon liikkeelle. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
       "choices": [
         {
           "text": "Jousivoimaan, koska jousi palauttaa siihen siirretyn energian liikkeeksi.",

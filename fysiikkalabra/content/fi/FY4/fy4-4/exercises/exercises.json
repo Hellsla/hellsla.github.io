@@ -66,12 +66,12 @@
         },
         {
           "text": "Kokonaisvoima osoittaa alas, koska nopeus pienenee ja kiihtyvyys osoittaa alaspäin.",
-          "feedback": "Oikein: Newtonin toisen lain mukaan $\\Sigma\\overline{F} = m\\overline{a}$, joten kokonaisvoima osoittaa kiihtyvyyden suuntaan. Hidastuessaan hissi saa kiihtyvyyden alas, vaikka se liikkuu yhä ylöspäin. Köyden voima on tällöin painoa pienempi.",
+          "feedback": "Oikein: Newtonin toisen lain mukaan $\\Sigma\\overline{F} = m\\overline{a}$, joten kokonaisvoima osoittaa kiihtyvyyden suuntaan. Kun hissi hidastuu, sen kiihtyvyys osoittaa alas, vaikka se liikkuu yhä ylöspäin. Köyden voima on tällöin painoa pienempi.",
           "correct": true
         },
         {
           "text": "Kokonaisvoima osoittaa ylös, koska köyden voima on aina painoa suurempi hissin noustessa.",
-          "feedback": "Köyden voima on painoa suurempi vain nousua aloittaessa. Tasaisessa nousussa voimat ovat yhtä suuret, ja hidastuessa köyden voima on painoa pienempi. Kokonaisvoima seuraa kiihtyvyyttä, ei liikkeen suuntaa."
+          "feedback": "Köyden voima on painoa suurempi vain nousun alkaessa. Tasaisessa nousussa voimat ovat yhtä suuret, ja hidastuessa köyden voima on painoa pienempi. Kokonaisvoima seuraa kiihtyvyyttä, ei liikkeen suuntaa."
         }
       ]
     },
@@ -169,7 +169,7 @@
         "graph",
         "experiment"
       ],
-      "text": "Ilmatyynyradalla kärryä veti vaakasuora vakiovoima, jonka suuruutta muutettiin. Kärryn massa pysyi samana, ja kitka oli niin pieni, että se voidaan jättää huomiotta. Kullakin voimalla $F$ mitattiin kärryn kiihtyvyys $a$. Taulukko on esimerkkiaineisto.\n\nPiirrä mittauspisteistä $(F, a)$-kuvaaja ja sovita pisteisiin suora origon kautta. Määritä suoran kulmakerroin ja sen avulla kärryn massa. Vastauslaatikkoon kärryn massa.",
+      "text": "Ilmatyynyradalla kärryä veti vaakasuora vakiovoima, jonka suuruutta muutettiin. Kärryn massa pysyi samana, ja kitka oli niin pieni, että se voidaan jättää huomiotta. Kullakin voimalla $F$ mitattiin kärryn kiihtyvyys $a$. Taulukko on esimerkkiaineisto.\n\nPiirrä mittauspisteistä $(F, a)$-kuvaaja ja sovita pisteisiin suora origon kautta. Määritä suoran kulmakerroin ja sen avulla kärryn massa. Kirjoita vastauslaatikkoon kärryn massa.",
       "answer": 0.5,
       "unit": "kg",
       "tolerance": 0.04,
@@ -211,7 +211,7 @@
         "graph",
         "experiment"
       ],
-      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia, ja kullakin massalla mitattiin kiihtyvyys $a$. Kitka oli pieni ja jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaukset ovat vertailukelpoisia? Vastauslaatikkoon vetävän voiman suuruus.",
+      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia, ja kullakin massalla mitattiin kiihtyvyys $a$. Kitka oli pieni ja jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaukset olisivat vertailukelpoisia? Kirjoita vastauslaatikkoon vetävän voiman suuruus.",
       "answer": 1.2,
       "unit": "N",
       "tolerance": 0.04,
@@ -251,7 +251,7 @@
       "kind": [
         "error"
       ],
-      "text": "Nosturi laskee betonielementin, jonka massa on $820\\,\\text{kg}$, laiturille. Elementti liikkuu alaspäin ja hidastuu tasaisesti, ja sen kiihtyvyyden suuruus on $1{,}20\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta.\n\nOpiskelija laski köyden jännitysvoiman näin: ”Elementti liikkuu alaspäin, joten kiihtyvyys osoittaa alas. Siis $mg - T = ma$, josta $$\\begin{aligned} &T = m(g - a) \\\\ &= 820\\,\\text{kg}\\cdot(9{,}81\\,\\text{m/s}^2 \\\\ &- 1{,}20\\,\\text{m/s}^2) \\\\ &= 7{,}06\\,\\text{kN} \\end{aligned}$$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske oikea köyden jännitysvoima. Vastauslaatikkoon köyden jännitysvoiman suuruus.",
+      "text": "Nosturi laskee betonielementin, jonka massa on $820\\,\\text{kg}$, laiturille. Elementti liikkuu alaspäin ja hidastuu tasaisesti, ja sen kiihtyvyyden suuruus on $1{,}20\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta.\n\nOpiskelija laski köyden jännitysvoiman näin: ”Elementti liikkuu alaspäin, joten kiihtyvyys osoittaa alas. Siis $mg - T = ma$, josta $$\\begin{aligned} &T = m(g - a) \\\\ &= 820\\,\\text{kg}\\cdot(9{,}81\\,\\text{m/s}^2 \\\\ &- 1{,}20\\,\\text{m/s}^2) \\\\ &= 7{,}06\\,\\text{kN} \\end{aligned}$$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske oikea köyden jännitysvoima. Kirjoita vastauslaatikkoon köyden jännitysvoiman suuruus.",
       "answer": 9028.2,
       "unit": "N",
       "tolerance": 0.02,
@@ -260,7 +260,7 @@
     {
       "id": "fy4-4-L2-08",
       "level": 2,
-      "text": "Ostoskärryä, jonka massa tavaroineen on $18\\,\\text{kg}$, työnnetään vaakasuoralla lattialla vaakasuoraan $45\\,\\text{N}$:n voimalla. Lattian kitkavoima kärryyn on $9{,}0\\,\\text{N}$, ja ilmanvastus jätetään huomiotta. Oppilas laskee kärryn kiihtyvyyden.\n\nRivi 1: positiivinen suunta on työntövoiman suunta, joten $\\Sigma F = F - F_\\mu$.\n\nRivi 2: $\\Sigma F = 45\\,\\text{N} + 9{,}0\\,\\text{N}$, eli $\\Sigma F = 54\\,\\text{N}$.\n\nRivi 3: $G = mg = 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2$, eli $G \\approx 177\\,\\text{N}$.\n\nRivi 4: $a = \\dfrac{\\Sigma F}{m}$, eli $a = \\dfrac{54\\,\\text{N}}{18\\,\\text{kg}} = 3{,}0\\,\\text{m/s}^2$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
+      "text": "Ostoskärryä, jonka massa tavaroineen on $18\\,\\text{kg}$, työnnetään vaakasuoralla lattialla vaakasuoraan $45\\,\\text{N}$:n voimalla. Lattian kitkavoima kärryyn on $9{,}0\\,\\text{N}$, ja ilmanvastus jätetään huomiotta. Opiskelija laskee kärryn kiihtyvyyden.\n\nRivi 1: positiivinen suunta on työntövoiman suunta, joten $\\Sigma F = F - F_\\mu$.\n\nRivi 2: $\\Sigma F = 45\\,\\text{N} + 9{,}0\\,\\text{N}$, eli $\\Sigma F = 54\\,\\text{N}$.\n\nRivi 3: $G = mg = 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2$, eli $G \\approx 177\\,\\text{N}$.\n\nRivi 4: $a = \\dfrac{\\Sigma F}{m}$, eli $a = \\dfrac{54\\,\\text{N}}{18\\,\\text{kg}} = 3{,}0\\,\\text{m/s}^2$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
       "kind": [
         "error",
         "reasoning"
@@ -271,7 +271,7 @@
       "choices": [
         {
           "text": "Rivi 1: kokonaisvoiman lauseke",
-          "feedback": "Rivi 1 on oikein: kitka vastustaa liikettä, joten se osoittaa työntövoimaa vastaan ja saa miinusmerkin. Jos rivin luulee virheelliseksi, ajattelee, että kaikki kappaleeseen vaikuttavat voimat lasketaan yhteen samanmerkkisinä."
+          "feedback": "Rivi 1 on oikein: kitka vastustaa liikettä, joten se osoittaa työntövoimaa vastaan ja saa miinusmerkin. Rivi voi näyttää virheelliseltä, jos ajattelee, että kaikki kappaleeseen vaikuttavat voimat lasketaan yhteen samanmerkkisinä."
         },
         {
           "text": "Rivi 2: kokonaisvoiman laskeminen",
@@ -318,7 +318,7 @@
       "choices": [
         {
           "text": "$10^{2}\\,\\text{N}$",
-          "feedback": "Tämä syntyy, kun tonnit jäävät kiloiksi: $400\\,\\text{kg} \\cdot 0{,}37\\,\\text{m/s}^2 \\approx 150\\,\\text{N}$. Yksi tonni on $1000\\,\\text{kg}$, joten $400\\,\\text{t} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
+          "feedback": "Tähän päädytään, kun tonnit luetaan kilogrammoiksi: $400\\,\\text{kg} \\cdot 0{,}37\\,\\text{m/s}^2 \\approx 150\\,\\text{N}$. Yksi tonni on $1000\\,\\text{kg}$, joten $400\\,\\text{t} = 4{,}0\\cdot10^{5}\\,\\text{kg}$."
         },
         {
           "text": "$10^{4}\\,\\text{N}$",
@@ -343,7 +343,7 @@
         },
         {
           "text": "Lasketaan $a = 80 : 60$ suoraan, koska luvut ovat samassa tehtävässä ja yksiköt hoituvat itsestään.",
-          "feedback": "Yksiköt eivät hoidu itsestään: $80\\,\\text{km/h}$ on $22{,}2\\,\\text{m/s}$. Luvun $80$ jakaminen luvulla $60$ antaisi $1{,}3$ ja voimaksi $5{,}3\\cdot10^{5}\\,\\text{N}$, $3{,}6$ kertaa liikaa. Oikea kiihtyvyys on $0{,}37\\,\\text{m/s}^2$."
+          "feedback": "Yksiköt eivät hoidu itsestään: $80\\,\\text{km/h}$ on $22{,}2\\,\\text{m/s}$. Luvun $80$ jakaminen luvulla $60$ antaisi $1{,}3$ ja voimaksi $5{,}3\\cdot10^{5}\\,\\text{N}$, joka on $3{,}6$-kertainen oikeaan arvoon verrattuna. Oikea kiihtyvyys on $0{,}37\\,\\text{m/s}^2$."
         },
         {
           "text": "Voima on massa kertaa nopeus, $F = mv$.",
@@ -351,7 +351,7 @@
         },
         {
           "text": "Kokonaisvoima on yhtä suuri kuin junan paino, $F = mg$.",
-          "feedback": "Paino $mg \\approx 3{,}9\\cdot10^{6}\\,\\text{N}$ on pystysuora voima, ja kiskojen tukivoima kumoaa sen. Vaakasuora kokonaisvoima antaa kiihtyvyyden: $ma \\approx 1{,}5\\cdot10^{5}\\,\\text{N}$, noin $26$ kertaa pienempi kuin paino."
+          "feedback": "Paino $mg \\approx 3{,}9\\cdot10^{6}\\,\\text{N}$ on pystysuora voima, ja kiskojen tukivoima kumoaa sen. Vaakasuora kokonaisvoima antaa kiihtyvyyden: $ma \\approx 1{,}5\\cdot10^{5}\\,\\text{N}$, ja paino on noin $26$ kertaa niin suuri."
         }
       ]
     }
@@ -369,7 +369,7 @@
     {
       "id": "fy4-4-L3-02",
       "level": 3,
-      "text": "Tyhjä puutavara-auto, jonka massa on $10\\,\\text{t}$, kiihtyy levosta nopeuteen $36\\,\\text{km/h}$ tasaisesti $8{,}0\\,\\text{s}$:ssa. Täyteen lastattuna sen massa on $25\\,\\text{t}$. Oletetaan, että kokonaisvoima on kiihdytyksen aikana sama kuin tyhjällä autolla. Kuinka kauan lastatulta autolta kestää kiihtyä levosta nopeuteen $36\\,\\text{km/h}$?",
+      "text": "Tyhjä puutavara-auto, jonka massa on $10\\,\\text{t}$, kiihtyy levosta nopeuteen $36\\,\\text{km/h}$ tasaisesti $8{,}0\\,\\text{s}$:ssa. Täyteen lastattuna sen massa on $25\\,\\text{t}$. Oletetaan, että kokonaisvoima on kiihdytyksen aikana sama kuin tyhjällä autolla. Kuinka kauan lastatulta autolta kuluu kiihdytykseen levosta nopeuteen $36\\,\\text{km/h}$?",
       "answer": 20,
       "unit": "s",
       "tolerance": 0.02
@@ -392,7 +392,7 @@
         "experiment",
         "model"
       ],
-      "text": "Opiskelijat tutkivat, miten pöytää pitkin vedetyn kärryn kiihtyvyys $a$ riippuu vaakasuorasta vetovoimasta $F$. Kärryn massa pysyi samana. Liikkuvaan kärryyn vaikuttaa alustan vakiosuuruinen kitkavoima. Taulukko on esimerkkiaineisto.\n\na) Piirrä mittauspisteistä $(F, a)$-kuvaaja ja sovita pisteisiin suora. Perustele, miksi suora ei kulje origon kautta.\n\nb) Määritä suoran kulmakertoimesta kärryn massa.\n\nc) Määritä kitkavoiman suuruus suoran ja $F$-akselin leikkauskohdasta. Vastauslaatikkoon kitkavoiman suuruus.",
+      "text": "Opiskelijat tutkivat, miten pöytää pitkin vedetyn kärryn kiihtyvyys $a$ riippuu vaakasuorasta vetovoimasta $F$. Kärryn massa pysyi samana. Liikkuvaan kärryyn vaikuttaa alustan vakiosuuruinen kitkavoima. Taulukko on esimerkkiaineisto.\n\na) Piirrä mittauspisteistä $(F, a)$-kuvaaja ja sovita pisteisiin suora. Perustele, miksi suora ei kulje origon kautta.\n\nb) Määritä suoran kulmakertoimesta kärryn massa.\n\nc) Määritä kitkavoiman suuruus suoran ja $F$-akselin leikkauskohdasta. Kirjoita vastauslaatikkoon kitkavoiman suuruus.",
       "answer": 1.18,
       "unit": "N",
       "tolerance": 0.05,
@@ -434,7 +434,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Hississä seisoo henkilö, jonka massa on $70\\,\\text{kg}$. Hissi lähtee levosta ylöspäin ja liikkuu kolmessa vaiheessa. Vaiheiden 1 ja 2 kiihtyvyydet on mitattu kiihtyvyysanturilla (esimerkkiaineisto), ja positiivinen suunta on ylös.\n\nVaiheessa 3 hissi hidastuu tasaisesti ja pysähtyy hetkellä $t = 13{,}0\\,\\text{s}$.\n\na) Laske hissin suurin nopeus.\n\nb) Laske hissin kiihtyvyys vaiheessa 3.\n\nc) Piirrä henkilön voimakuvio vaiheessa 3 ja laske lattian tukivoima henkilöön. Vertaa sitä henkilön painoon ja perustele, miksi tukivoima eroaa painosta. Vastauslaatikkoon c)-kohdan tukivoima.",
+      "text": "Hississä seisoo henkilö, jonka massa on $70\\,\\text{kg}$. Hissi lähtee levosta ylöspäin ja liikkuu kolmessa vaiheessa. Vaiheiden 1 ja 2 kiihtyvyydet on mitattu kiihtyvyysanturilla (esimerkkiaineisto), ja positiivinen suunta on ylös.\n\nVaiheessa 3 hissi hidastuu tasaisesti ja pysähtyy hetkellä $t = 13{,}0\\,\\text{s}$.\n\na) Laske hissin suurin nopeus.\n\nb) Laske hissin kiihtyvyys vaiheessa 3.\n\nc) Piirrä henkilön voimakuvio vaiheessa 3 ja laske lattian tukivoima henkilöön. Vertaa sitä henkilön painoon ja perustele, miksi tukivoima eroaa painosta. Kirjoita vastauslaatikkoon c)-kohdan tukivoima.",
       "answer": 634.2,
       "unit": "N",
       "tolerance": 0.02,

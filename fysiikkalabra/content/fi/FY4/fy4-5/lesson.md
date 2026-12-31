@@ -22,7 +22,7 @@ Jotta kaikki voimat tulevat mukaan eikä mitään ylimääräistä eksy laskuun,
   <foreignObject x="329" y="167.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
 </svg>
 
-Kuvan laatikkoa vedetään narulla vinosti ylöspäin. Narun voima osoittaa sekä eteenpäin että ylöspäin. Ylöspäin osoittava osa kannattelee laatikkoa, joten lattian ei tarvitse tukea sitä yhtä paljon kuin paikallaan seistessä. Siksi tukivoima $N$ on pienempi kuin paino $G$. Nopeutta ei piirretä voimakuvioon, koska nopeus ei ole voima.
+Kuvan laatikkoa vedetään narulla vinosti ylöspäin. Narun voima osoittaa sekä eteenpäin että ylöspäin. Ylöspäin osoittava osa kannattelee laatikkoa, joten lattian ei tarvitse tukea sitä yhtä paljon kuin silloin, kun laatikko vain seisoo paikallaan. Siksi tukivoima $N$ on pienempi kuin paino $G$. Nopeutta ei piirretä voimakuvioon, koska nopeus ei ole voima.
 
 ```pysahdy
 Jääkiekko liukuu jäällä tasaisesti oikealle. Piirrätkö sen voimakuvioon voiman liikkeen suuntaan?
@@ -31,21 +31,21 @@ Et. Nopeus ei ole voima, eikä mikään toinen kappale työnnä kiekkoa eteenpä
 ```
 
 ## Voimakuvion piirtäminen
-Voimakuvio piirretään aina samoilla kahdeksalla vaiheella. Ne kannattaa käydä läpi joka kerta, myös silloin, kun tilanne näyttää helpolta.
+Voimakuvio piirretään aina samoissa kahdeksassa vaiheessa. Ne kannattaa käydä läpi joka kerta, myös silloin, kun tilanne näyttää helpolta.
 
 1. **Valitse kappale.** Päätä, minkä kappaleen voimat piirrät. Voimakuvioon tulevat vain voimat, jotka vaikuttavat **tähän kappaleeseen**. Voimat, joilla kappale itse vaikuttaa muihin, eivät kuulu siihen.
 2. **Etsi vuorovaikutukset.** Luettele kaikki, mikä vaikuttaa kappaleeseen: Maa (paino), jokainen pinta, jota kappale koskettaa (tukivoima ja kitka), jokainen naru (jännitysvoima), työntö tai veto sekä ilma tai vesi (vastus ja noste). Jokaisella voimalla on aiheuttaja kappaleen ulkopuolella. Pelkkä liike ei aiheuta voimaa.
 3. **Piirrä kappale ja voimat.** Piirrä kappale pelkistettynä suorakulmiona. Piirrä kullekin voimalle yksi nuoli, joka lähtee voiman vaikutuskohdasta. Työntävän voiman nuoli voi myös päättyä vaikutuskohtaan.
     - Paino $\overline{G}$ osoittaa suoraan alas.
     - Tukivoima $\overline{N}$ on kohtisuorassa kosketuspintaa vastaan ja työntää kappaletta poispäin pinnasta. Se ei aina osoita ylös: katto työntää alas ja seinä sivulle.
-    - Kitkavoima $\overline{F}_\mu$ on kosketuspinnan suuntainen. Sen suunta tulee siitä, mihin suuntaan kappale liukuu tai pyrkii liukumaan pinnan suhteen. Se ei aina ole nopeutta vastaan. Kitkan nuoli alkaa kosketuspinnan kulmasta kappaleen ulkopuolelle tai päättyy siihen. Sitä ei piirretä kappaleen sivua pitkin sivun keskeltä.
+    - Kitkavoima $\overline{F}_\mu$ on kosketuspinnan suuntainen. Sen suunta tulee siitä, mihin suuntaan kappale liukuu tai pyrkii liukumaan pinnan suhteen. Se ei aina ole nopeutta vastaan. Kitkan nuoli lähtee kosketuspinnan kulmasta kappaleesta poispäin tai päättyy kulmaan. Sitä ei piirretä alkamaan sivun keskeltä eikä kulkemaan kappaleen sivua pitkin.
     - Jännitysvoima $\overline{T}$ vaikuttaa narun suuntaisesti ja vetää kappaletta narua kohti.
     - Ilmanvastus piirretään vain, kun tilanne ja sen oletukset sitä vaativat.
 4. **Nimeä voimat.** Anna jokaiselle voimalle oma tunnus. Kaksi samanlaista voimaa erotetaan indekseillä, esimerkiksi $\overline{T}_1$ ja $\overline{T}_2$.
 5. **Mieti suuruudet.** Levossa ja tasaisessa liikkeessä kokonaisvoima on nolla, joten nuolet kumoavat toisensa. Kiihtyvässä liikkeessä kokonaisvoima osoittaa kiihtyvyyden suuntaan, joka ei aina ole nopeuden suunta. Älä keksi tarkkoja pituuksia, jos tiedot eivät niitä määrää.
 6. **Vain voimat.** Nopeus, kiihtyvyys ja siirtymä eivät ole voimia. Jos niitä tarvitaan, ne piirretään kappaleen viereen ohuina nuolina, nimettyinä tunnuksilla $\overline{v}$ ja $\overline{a}$, ja eri värein: tässä kurssissa voimat ovat punaisia, nopeus sininen ja kiihtyvyys oranssi. Kokonaisvoima ei ole yksi voima lisää.
 7. **Komponentit eivät ole uusia voimia.** Kun voima jaetaan komponentteihin, komponentit yhdessä korvaavat voiman laskussa. Ne piirretään katkoviivalla, jotta niitä ei sekoiteta voimiin.
-8. **Liikeyhtälö.** Vasta nyt valitaan akselit ja kirjoitetaan Newtonin toinen laki komponenteittain kuvion voimista ja etumerkeistä.
+8. **Liikeyhtälö.** Vasta nyt valitaan akselit ja kirjoitetaan Newtonin toinen laki komponenteittain kuvion voimien ja niiden suuntien perusteella.
 
 <svg data-fig="suunnat" viewBox="0 0 600 620" role="img" aria-label="Neljä tilannetta. Kussakin on vasemmalla pieni tilannekuva ja oikealla kappaleen voimakuvio, jossa kappale on suorakulmio eikä pintoja piirretä. Vasemmalla ylhäällä laatikko lepää vaakasuoralla lattialla: paino G keskipisteestä alas ja yhtä pitkä tukivoima N alapinnasta ylös. Oikealla ylhäällä laatikko on paikallaan kaltevalla rinteellä: voimakuviossa suorakulmio on kallellaan kuten rinteellä, paino G suoraan alas, tukivoima N kohtisuoraan alapintaa vastaan ja kitkavoima alapinnan ylemmästä kulmasta rinteen suuntaisesti ylös. Vasemmalla alhaalla lamppu roikkuu johdon varassa: paino G alas ja johdon jännitysvoima T yläpinnasta ylös. Oikealla alhaalla heliumilmapallo painuu kattoa vasten ja on paikallaan: noste keskipisteestä ylös, paino keskipisteestä alas ja katon tukivoima N, joka painaa yläpintaa alaspäin, pois katon pinnasta. Nosteen nuoli on yhtä pitkä kuin painon ja tukivoiman nuolet yhteensä." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-5-suunnat.webp" x="0" y="0" width="600" height="620" preserveAspectRatio="none"/>
@@ -75,7 +75,7 @@ Ei osoita. Tukivoima on kohtisuorassa rinnettä vastaan. Laatikon pitää paikal
 
 Voimakuviossa kappale on aina pelkistetty suorakulmio, ja jokainen voima lähtee vaikutuskohdastaan: paino painopisteestä (mallisuorakulmiossa sen keskipisteestä), tukivoima ja kitka kosketuspinnasta ja jännitysvoima narun kiinnityskohdasta. Työntävän voiman nuoli voi myös päättyä kohtaan, johon työntö kohdistuu. Tilannekuvassa kappaleet piirretään sellaisina kuin ne näyttävät, mutta voimakuvioon piirretään vain suorakulmio ja voimat.
 
-Ylioppilaskokeiden arviointiohjeissa voimakuviolle on annettu tehtäväkohtaiset pisteet. Esimerkiksi kevään 2025 heliumpallotehtävässä puuttuva, ylimääräinen tai väärään suuntaan piirretty voima vei kaikki voimakuvion pisteet, ja nopeuden tai kiihtyvyyden piirtäminen pallon voimaksi samoin. Syksyn 2025 kokeessa puuttuvasta nimestä vähennettiin piste. Tarkka pisteytys vaihtelee tehtävästä toiseen, mutta joka kokeessa vaaditaan samaa: kaikki voimat, ei keksittyjä voimia, oikeat suunnat ja yksiselitteiset nimet.
+Ylioppilaskokeiden arviointiohjeissa voimakuviolle on annettu tehtäväkohtaiset pisteet. Esimerkiksi kevään 2025 heliumpallotehtävässä puuttuva, ylimääräinen tai väärään suuntaan piirretty voima vei kaikki voimakuvion pisteet, ja samoin kävi, jos nopeus tai kiihtyvyys oli piirretty pallon voimaksi. Syksyn 2025 kokeessa puuttuvasta nimestä vähennettiin piste. Tarkka pisteytys vaihtelee tehtävästä toiseen, mutta joka kokeessa vaaditaan samaa: kaikki voimat, ei keksittyjä voimia, oikeat suunnat ja yksiselitteiset nimet.
 
 ## Kaava: Liikeyhtälö komponenteittain
 Newtonin toinen laki koskee kokonaisvoimaa:
