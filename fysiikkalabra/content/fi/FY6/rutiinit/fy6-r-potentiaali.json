@@ -7,7 +7,7 @@
    "kysymys": "Mikä on kohdan $B$ potentiaali?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytty: $V_B$.",
-    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja jännitteet yhdessä ovat lähteen jännite.",
+    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja vastusten jännitteiden summa on lähteen jännite.",
     "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $V_B=R_2I$.",
     "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
     "**Sijoitus.** $V_B=R_2I=\\dfrac{ {{r2}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
@@ -21,7 +21,7 @@
    "kysymys": "Kuinka suuri jännite on vastuksen $R_1$ päiden välillä?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $V_F=0$. Kysytty: $U_1$.",
-    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja jännitteet yhdessä ovat lähteen jännite.",
+    "**Periaate.** Sarjapiirissä kummankin vastuksen läpi kulkee sama virta, ja vastusten jännitteiden summa on lähteen jännite.",
     "**Kaava.** $I=\\dfrac{U}{R_1+R_2}$ ja $U_1=R_1I$.",
     "**Muunnos.** Yksikkömuunnoksia ei tarvita.",
     "**Sijoitus.** $U_1=R_1I=\\dfrac{ {{r1}}\\,\\Omega\\cdot {{U}}\\,\\text{V} }{ {{r1}}\\,\\Omega+{{r2}}\\,\\Omega }$",
@@ -33,6 +33,6 @@
  },
  "virheet": {
   "potentiaali-toinen": "Laskit vastuksen $R_1$ jännitteen. Kohdan $B$ ja nollakohdan $F$ välissä on $R_2$.",
-  "jannite-toinen": "Laskit vastuksen $R_2$ jännitteen. Kysytään vastusta $R_1$."
+  "jannite-toinen": "Laskit vastuksen $R_2$ jännitteen. Kysytään vastuksen $R_1$ jännitettä."
  }
 }

@@ -12,11 +12,11 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{lähtö}={{e}}\\,\\text{MWh}$ ja kuva. Kysytty: perille tuleva energia $E_\\text{perille}$.",
     "**Periaate.** Energia säilyy: lähtevä energia jakautuu perille tulevaan energiaan ja siirtohäviöön. Kuva antaa niiden osuudet lähtevästä energiasta.",
-    "**Kaava.** Perille tulevan osuus on $\\eta$: $E_\\text{perille}=\\eta E_\\text{lähtö}$",
+    "**Kaava.** Perille tulevan energian osuus on $\\eta$: $E_\\text{perille}=\\eta E_\\text{lähtö}$",
     "**Muunnokset.** Kuvasta $\\eta={{p}}\\,\\%$.",
     "**Sijoitus.** $E_\\text{perille}={{p}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
     "**Vastaus.** Annetuissa arvoissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa: $E_\\text{perille}\\approx{{a}}\\,\\text{MWh}$",
-    "**Järkevyys.** Suurin osa tulee perille, joten vastauksen pitää olla hieman pienempi kuin ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on."
+    "**Järkevyys.** Suurin osa tulee perille, joten vastauksen pitää olla hieman pienempi kuin ${{e}}\\,\\text{MWh}$. Tulos ${{a}}\\,\\text{MWh}$ täyttää tämän ehdon."
    ]
   },
   "havio": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** Kuvasta $h={{h}}\\,\\%$. Kuvan osuuksia käytetään tarkkoina.",
     "**Sijoitus.** $E_\\text{häviö}={{h}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
     "**Vastaus.** Lähtevässä energiassa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa: $E_\\text{häviö}\\approx{{a}}\\,\\text{MWh}$",
-    "**Järkevyys.** Häviöosuus on pieni, joten häviön pitää olla paljon pienempi kuin lähtevä energia ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on."
+    "**Järkevyys.** Häviöosuus on pieni, joten häviön pitää olla paljon pienempi kuin lähtevä energia ${{e}}\\,\\text{MWh}$. Tulos ${{a}}\\,\\text{MWh}$ täyttää tämän ehdon."
    ]
   },
   "lahetys": {
@@ -46,7 +46,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: perille tuleva energia ${{d}}\\,\\text{MWh}$ ja kuva. Kysytty: verkkoon syötetty energia $E_\\text{lähtö}$.",
     "**Periaate.** Energia säilyy: lähtevä energia jakautuu perille tulevaan energiaan ja siirtohäviöön. Kuva antaa niiden osuudet lähtevästä energiasta.",
-    "**Kaava.** Perille tulevan osuus on $\\eta$. Silloin $E_\\text{perille}=\\eta E_\\text{lähtö}\\ \\Rightarrow\\ E_\\text{lähtö}=\\dfrac{E_\\text{perille}}{\\eta}$",
+    "**Kaava.** Perille tulevan energian osuus on $\\eta$. Silloin $E_\\text{perille}=\\eta E_\\text{lähtö}\\ \\Rightarrow\\ E_\\text{lähtö}=\\dfrac{E_\\text{perille}}{\\eta}$",
     "**Muunnokset.** Kuvasta $\\eta={{p}}\\,\\%$.",
     "**Sijoitus.** $E_\\text{lähtö}=\\dfrac{ {{d}}\\,\\text{MWh} }{ {{p}}\\,\\% }$",
     "**Vastaus.** Annetuissa arvoissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa: $E_\\text{lähtö}\\approx{{a}}\\,\\text{MWh}$",
@@ -55,10 +55,10 @@
   }
  },
  "virheet": {
-  "perille-haviot": "Laskit häviön. Perille tulee häviön verran vähemmän kuin lähtee, joten käytä perille tulevan osuutta.",
+  "perille-haviot": "Laskit häviön. Perille tulee häviön verran vähemmän kuin lähtee, joten käytä perille tulevan energian osuutta.",
   "perille-jaettu": "Jaoit osuudella. Perille tulee osa lähtevästä energiasta, joten lähtevä energia kerrotaan osuudella.",
   "havio-perille": "Laskit perille tulevan energian. Kysytään häviötä, eli käytä häviöiden osuutta.",
   "lahetys-kerrottu": "Kerroit perille tulevan energian osuudella. Verkkoon pitää syöttää enemmän kuin perille tulee, joten jaa osuudella.",
-  "lahetys-havio-osuus": "Jaoit häviöiden osuudella. Perille tuleva energia on perille tulevan osuus lähtevästä, joten jaa sillä osuudella."
+  "lahetys-havio-osuus": "Jaoit häviöiden osuudella. Jaa perille tulevan energian osuudella, sillä perille tuleva energia on tämä osuus lähtevästä energiasta."
  }
 }

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 08e1571b353a1cbd
+CONTENT-HASH: ae77020bdd1d2035
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-16 L2-05, L2-07, L2-09, L3-03.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the FY6 language pass: the charging-cable power question. No captures; judged from diff and text. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

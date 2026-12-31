@@ -66,7 +66,7 @@ Tuuli on uusiutuva mutta sääriippuvainen, joten uusiutuva ei tarkoita aina saa
 
 ## fy2-6-L1-07
 **Kysytty:** mitä säätövoimalla tarkoitetaan
-**Periaate:** Sähköverkossa tuotannon ja tuonnin on joka hetki katettava kulutus. Säätövoima on tuotantoa, jonka tehoa voi nostaa ja laskea tarpeen mukaan. Perusvoima tuottaa tasaisesti, ja sääriippuvaisen tuotannon teho vaihtelee ilman, että sitä voi päättää.
+**Periaate:** Sähköverkossa tuotannon ja tuonnin on joka hetki katettava kulutus. Säätövoima on tuotantoa, jonka tehoa voi nostaa ja laskea tarpeen mukaan. Perusvoima tuottaa sähköä tasaisesti, ja sääriippuvaisen tuotannon teho vaihtelee sään mukaan, eikä sitä voi nostaa tarpeen mukaan.
 **Mallivastaus:** Säätövoimaa on voimalaitos, jonka tehoa voi muuttaa nopeasti kulutuksen mukaan, kuten vesivoimala.
 
 Tasaisesti koko vuoden tuottava ydinvoimala on perusvoimaa, ei säätövoimaa.
@@ -84,7 +84,7 @@ Tuulivoimalan teho vaihtelee sään mukaan, mutta sitä ei voi säätää tarpee
 **Järkevyys:** Nimellisteholla koko vuoden voimala tuottaisi $4{,}0\,\text{MW} \cdot 8760\,\text{h} = 35\,040\,\text{MWh} \approx 35\,\text{GWh}$, ja $11 : 35 \approx 0{,}31$. Aika $2750\,\text{h}$ on noin $31\,\%$ vuoden $8760$ tunnista, mikä sopii tuulivoimalle, joka ei tuota nimellisteholla koko ajan.
 
 ## fy2-6-L2-09
-**Kysytty:** noin kuinka monen omakotitalon vuosikulutuksen tuulivoimala tuottaa vuodessa, suuruusluokka
+**Kysytty:** kuinka monen omakotitalon vuosikulutuksen tuulivoimala suunnilleen tuottaa vuodessa
 **Periaate:** Voimala tuottaa energian $E = P_\text{ka}\, t$, ja tuulivoimalan keskiteho on annettu osuus nimellistehosta. Talojen määrä saadaan jakamalla voimalan vuosienergia yhden talon vuosikulutuksella, kun molemmat ovat samassa yksikössä.
 **Mallivastaus:** Keskiteho on
 $P_\text{ka} = 0{,}33 \cdot 3{,}0\,\text{MW}$,
@@ -103,9 +103,9 @@ Arvio pyöreillä luvuilla: keskiteho on noin $1\,\text{MW}$, joten vuosienergia
 \end{aligned}
 $$, ja $9 \cdot 10^{6} : 5000 \approx 2000$.
 
-Muut vaihtoehdot: $2$ taloa syntyy, kun megawattitunnit ja kilowattitunnit jaetaan keskenään muuntamatta (tuhat kertaa liian pieni). $200$ taloa syntyy, kun osuus $33\,\%$ luetaan väärin kymmenesosaksi.
+Muut vaihtoehdot: tulos $2$ taloa saadaan, kun megawattitunnit jaetaan kilowattitunneilla ilman yksikkömuunnosta. Tulos on vain tuhannesosa oikeasta. Tulos $200$ taloa saadaan, kun osuuden $33\,\%$ sijasta käytetään sen kymmenesosaa.
 
-$5000$ taloa syntyy, kun käytetään keskitehon sijaan nimellistehoa: $3{,}0\,\text{MW} \cdot 8760\,\text{h} : 5000\,\text{kWh}$, mikä on noin $5300$.
+Tulos $5000$ taloa saadaan, kun käytetään keskitehon sijaan nimellistehoa: $3{,}0\,\text{MW} \cdot 8760\,\text{h} : 5000\,\text{kWh}$, mikä on noin $5300$.
 
 Se on väärin, koska tuuli ei puhalla koko ajan, joten energia lasketaan keskiteholla.
 
@@ -146,7 +146,7 @@ $$. Lukumäärä on tuhansia, koska yksi tuulivoimala tuottaa vuodessa vain noin
 **Kysytty:** kotitalouksien lukumäärä miljoonina
 **Periaate:** Ensin lasketaan laitoksen vuosienergia kaavalla $E = P t$, koska teho on vakio. Sitten energia jaetaan yhden kotitalouden kulutuksella.
 **Kaava:** $E = P t$ ja $E = N E_\text{koti}$, joten $N = \dfrac{E}{E_\text{koti}} = \dfrac{P t}{E_\text{koti}}$
-**Muunnokset:** $1{,}6\,\text{GW} = 1{,}6 \cdot 10^{6}\,\text{kW}$, jolloin tulo kilowatin ja tunnin kanssa on kilowattitunteina.
+**Muunnokset:** $1{,}6\,\text{GW} = 1{,}6 \cdot 10^{6}\,\text{kW}$. Kun teho on kilowatteina ja aika tunteina, energia saadaan kilowattitunteina.
 **Sijoitus:** $$
 \begin{aligned}
 N &= 1{,}6 \cdot 10^{6}\,\text{kW} \cdot 8760\,\text{h} \\
@@ -157,7 +157,7 @@ N &= 1{,}6 \cdot 10^{6}\,\text{kW} \cdot 8760\,\text{h} \\
 \end{aligned}
 $$
 **Vastaus:** $2{,}8$ miljoonaa kotitaloutta, kaksi merkitsevää numeroa kuten tehossa $1{,}6\,\text{GW}$.
-**Järkevyys:** Tulos on samaa suuruusluokkaa kuin Suomen kotitalouksien lukumäärä (noin $2{,}86$ miljoonaa vuonna 2024, Tilastokeskus). Yksi laitos ei silti kata maan sähköä, koska teollisuus ja palvelut käyttävät suuren osan siitä.
+**Järkevyys:** Tulos on samaa suuruusluokkaa kuin Suomen kotitalouksien lukumäärä (noin $2{,}86$ miljoonaa vuonna 2024, Tilastokeskus). Yksi laitos ei silti kata koko maan sähkönkulutusta, koska teollisuus ja palvelut käyttävät suuren osan sähköstä.
 
 ## fy2-6-L2-05
 **Annettu:** tuulivoima $E_1 = 1{,}5\,\text{TWh}$ ja $E_2 = 20{,}0\,\text{TWh}$; muut taulukon energiat ensimmäisenä ja toisena vuonna
@@ -233,7 +233,7 @@ o_\text{C} &= 4{,}0\,\text{MW} : 12\,\text{MW} = 0{,}33
 
 ## fy2-6-L2-07
 **Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja aurinkosähkö $45\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}2\,\text{TWh}$ vuodessa
-**Kysytty:** elinkaaren päästöistä vuoden sähköntuotannolle kuuluva säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan aurinkosähköllä; paras valinta
+**Kysytty:** kuinka monta miljoonaa tonnia hiilidioksidiekvivalenttia vuoden sähköntuotannon elinkaaripäästöt pienenevät, kun kivihiili korvataan aurinkosähköllä; paras valinta
 **Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja aurinkosähkön päästöjen erotus, koska energia on molemmissa sama.
 **Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{aurinko} = k_\text{hiili} E - k_\text{aurinko} E = (k_\text{hiili} - k_\text{aurinko})\, E$
 **Muunnokset:** $2{,}2\,\text{TWh} = 2{,}2 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}705 \cdot 10^{12}\,\text{g} = 1{,}705 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}705 \cdot 10^{6}\,\text{t}$.
@@ -279,7 +279,7 @@ $$
 **Kaava:** $E = P_\text{ka}\, t$ ja $P_\text{ka} = o\, P_\text{nim}$, joten $E = o\, P_\text{nim}\, t$ ja $\dfrac{E_\text{ydin}}{E_\text{tuuli}} = \dfrac{o_\text{ydin} P_\text{nim}\, t}{o_\text{tuuli} P_\text{nim}\, t} = \dfrac{o_\text{ydin}}{o_\text{tuuli}}$
 **Muunnokset:** Ei tarvita: nimellisteho ja aika supistuvat pois.
 **Sijoitus:** $\dfrac{E_\text{ydin}}{E_\text{tuuli}} = \dfrac{0{,}90}{0{,}33} = 2{,}727$
-**Vastaus:** $2{,}7$ kertaa, kaksi merkitsevää numeroa kuten osuuksissa $0{,}90$ ja $0{,}33$.
+**Vastaus:** $2{,}7$-kertainen energia tuulipuistoon verrattuna, kaksi merkitsevää numeroa kuten osuuksissa $0{,}90$ ja $0{,}33$.
 **Järkevyys:** Tarkistus vuosienergioilla: ydinvoima $$
 \begin{aligned}
 &0{,}90 \cdot 600\,\text{MW} \cdot 8760\,\text{h} \\
@@ -300,7 +300,7 @@ $$, ja $4{,}73 : 1{,}73 \approx 2{,}7$. Sama nimellisteho ei siis tarkoita samaa
 **Muunnokset:** $o_\text{O} = 90\,\% = 0{,}90$ ja $o_\text{a} = 11\,\% = 0{,}11$. Lopuksi megawatit gigawateiksi: $13\,091\,\text{MW} = 13{,}091 \cdot 1000\,\text{MW} = 13{,}1\,\text{GW}$.
 **Sijoitus:** $P_\text{a} = 0{,}90 \cdot 1600\,\text{MW} : 0{,}11 = 1440\,\text{MW} : 0{,}11 = 13\,091\,\text{MW} = 13{,}1\,\text{GW}$
 **Vastaus:** $13\,\text{GW}$, kaksi merkitsevää numeroa kuten osuuksissa $11\,\%$ ja $90\,\%$.
-**Järkevyys:** Arvio: $90 : 11 \approx 8$, joten nimellistehoa tarvitaan noin kahdeksan kertaa enemmän, $8 \cdot 1{,}6\,\text{GW} \approx 13\,\text{GW}$.
+**Järkevyys:** Arvio: $90 : 11 \approx 8$, joten nimellistehoa tarvitaan noin kahdeksan kertaa niin paljon kuin Olkiluoto 3:ssa, $8 \cdot 1{,}6\,\text{GW} \approx 13\,\text{GW}$.
 
 Tammikuun iltana aurinko on laskenut, joten puisto ei tuota lainkaan, vaikka sen vuosienergia olisi sama kuin Olkiluoto 3:n. Silloin Olkiluoto 3:n tilalle tarvittaisiin säädettävää tuotantoa, kuten vesivoimaa ja polttoainevoimaloita, tai tuontisähköä ja energiavarastoja.
 
@@ -336,7 +336,7 @@ P_\text{la} &= 8{,}7 - 3{,}5 - 4{,}2 = 1{,}0 \\
 P_\text{su} &= 8{,}4 - 3{,}5 - 5{,}4 = -0{,}5
 \end{aligned}
 ```
-**Vastaus:** a) $490\,\text{GWh}$ ja $32\,\%$ nimellistehosta. b) Suurin tarve on torstaina, $6{,}7\,\text{GW}$, yhden desimaalin tarkkuudella kuten taulukon tehot. c) Muun järjestelmän tehon on vaihdeltava suuresti: tarve oli $6{,}7\,\text{GW}$ torstaina ja vain $1{,}0\,\text{GW}$ lauantaina, eli arkipäivien ja lauantain välillä vaihtelu on $5{,}7\,\text{GW}$, ja sunnuntai mukaan lukien ($-0{,}5\,\text{GW}$) peräti $7{,}2\,\text{GW}$ muutamassa päivässä. Keskiviikosta torstaihin tuuli tuotti vain noin $0{,}4$–$0{,}6\,\text{GW}$, vaikka nimellisteho on $9{,}0\,\text{GW}$, joten nimellisteho ei takaa tuotantoa. Tarvitaan säädettävää tuotantoa (esimerkiksi vesivoimaa), tuontia tai energiavarastoja heikon tuulen päiviksi. Sunnuntaina tuotanto ylittää kulutuksen $0{,}5\,\text{GW}$:lla, joten ylimääräinen sähkö on vietävä, varastoitava tai tuotantoa on vähennettävä.
+**Vastaus:** a) $490\,\text{GWh}$ ja $32\,\%$ nimellistehosta. b) Suurin tarve on torstaina, $6{,}7\,\text{GW}$, yhden desimaalin tarkkuudella kuten taulukon tehot. c) Muun järjestelmän tehon on vaihdeltava suuresti: tarve oli $6{,}7\,\text{GW}$ torstaina ja vain $1{,}0\,\text{GW}$ lauantaina, eli arkipäivien ja lauantain välillä vaihtelu on $5{,}7\,\text{GW}$, ja sunnuntai mukaan lukien ($-0{,}5\,\text{GW}$) peräti $7{,}2\,\text{GW}$ muutamassa päivässä. Keskiviikkona ja torstaina tuulivoima tuotti vain noin $0{,}4$–$0{,}6\,\text{GW}$, vaikka nimellisteho on $9{,}0\,\text{GW}$, joten nimellisteho ei takaa tuotantoa. Tarvitaan säädettävää tuotantoa (esimerkiksi vesivoimaa), tuontia tai energiavarastoja heikon tuulen päiviksi. Sunnuntaina tuotanto ylittää kulutuksen $0{,}5\,\text{GW}$:lla, joten ylimääräinen sähkö on vietävä ulkomaille tai varastoitava, tai tuotantoa on vähennettävä.
 **Järkevyys:** Päiväkohtaisten kulutustehojen summa $$
 \begin{aligned}
 &9{,}5 + 9{,}8 + 10{,}2 + 10{,}6 \\
@@ -366,15 +366,15 @@ Muiden päiväkohtaisten tehojen summa $$
 \end{aligned}
 $$ kertaa $24\,\text{h}$ on $538\,\text{GWh}$, joten laskut täsmäävät.
 
-Tuulivoima kattaa viikon kulutuksesta vain $490 : 1615 = 0{,}30$ eli $30\,\%$ vaikka sen nimellisteho on lähes yhtä suuri kuin kulutus.
+Tuulivoima kattaa viikon kulutuksesta vain $490 : 1615 = 0{,}30$ eli $30\,\%$, vaikka sen nimellisteho on lähes yhtä suuri kuin kulutus.
 
 ## fy2-6-L3-05
 **Annettu:** tuulipuisto $P_\text{nim} = 100\,\text{MW}$, keskiteho $33\,\%$, $K = 120$ milj. euroa, käyttöikä $25\,\text{a}$, $12\,\text{g/kWh}$; ydinvoimala $1200\,\text{MW}$, $90\,\%$, $K = 6000$ milj. euroa, $60\,\text{a}$, $12\,\text{g/kWh}$; vuosi $8760\,\text{h}$
-**Kysytty:** a) vuosienergiat; b) rakennuskustannus tuotettua megawattituntia kohti, tuulipuisto laatikkoon; c) elinkaaren päästöistä vuoden tuotannolle kuuluva päästö hiilidioksidiekvivalentteina; d) perusteltu vertailu
-**Periaate:** Vuosienergia on keskiteho kerrottuna vuoden pituudella, ja keskiteho on osuus nimellistehosta. Energia koko käyttöiältä on vuosienergia kerrottuna käyttöiällä.
+**Kysytty:** a) vuosienergiat; b) rakennuskustannus tuotettua megawattituntia kohti, tuulipuisto laatikkoon; c) vuosituotannon elinkaaripäästöt hiilidioksidiekvivalentteina; d) perusteltu vertailu
+**Periaate:** Vuosienergia on keskiteho kerrottuna vuoden pituudella, ja keskiteho on osuus nimellistehosta. Koko käyttöiän aikana tuotettu energia on vuosienergia kerrottuna käyttöiällä.
 
 Kustannus energiaa kohti on rakennuskustannus jaettuna käyttöiän energialla. Päästö on päästökerroin kerrottuna energialla.
-**Kaava:** $E = P_\text{ka}\, t$ ja $P_\text{ka} = o\, P_\text{nim}$, joten $E_\text{v} = o\, P_\text{nim}\, t$. Energia käyttöiältä on $E_\text{kok} = E_\text{v} \cdot a$, kustannus energiaa kohti $k = \dfrac{K}{E_\text{kok}}$ ja päästö $m = \text{päästökerroin} \cdot E$
+**Kaava:** $E = P_\text{ka}\, t$ ja $P_\text{ka} = o\, P_\text{nim}$, joten $E_\text{v} = o\, P_\text{nim}\, t$. Käyttöiän aikana tuotettu energia on $E_\text{kok} = E_\text{v} \cdot a$, kustannus energiaa kohti $k = \dfrac{K}{E_\text{kok}}$ ja päästö $m = \text{päästökerroin} \cdot E$
 **Muunnokset:** $$
 \begin{aligned}
 &120\,\text{milj. euroa} \\
@@ -405,14 +405,14 @@ c) Tuulipuisto: $289\,080\,000\,\text{kWh} \cdot 12\,\text{g/kWh} = 3{,}469 \cdo
 
 Vuosienergiat ovat $2{,}9 \cdot 10^{5}\,\text{MWh}$ ja $9{,}5 \cdot 10^{6}\,\text{MWh}$, ja vuoden tuotannolle kuuluvat elinkaaripäästöt noin $3500\,\text{t}$ ja $114\,000\,\text{t}$. Päästöt energiaa kohti ovat samat ($12\,\text{g/kWh}$), joten ydinvoimalan suuret vuosipäästöt johtuvat vain suuresta tuotannosta.
 
-Rakennuskustannus energiaa kohti on tässä aineistossa ydinvoimalla pienempi, koska se tuottaa suuremmalla osuudella nimellistehosta ja kauemmin.
+Rakennuskustannus energiaa kohti on tässä aineistossa ydinvoimalla pienempi, koska ydinvoimalan keskiteho on suurempi osa nimellistehosta ja käyttöikä on pidempi.
 
-Ydinvoima on tasaista perusvoimaa, mutta ei säädettävissä nopeasti, ja siihen liittyy ydinjäte. Tuulivoima on sääriippuvaista, joten se tarvitsee säätövoimaa tai varastoja rinnalleen.
+Ydinvoima on tasaista perusvoimaa, mutta sen tehoa ei voi säätää nopeasti, ja siitä syntyy ydinjätettä. Tuulivoima on sääriippuvaista, joten se tarvitsee säätövoimaa tai varastoja rinnalleen.
 
 Perusteltu suositus on yhdistelmä: päästöjen perusteella kumpikin kelpaa, ja kustannuksen perusteella ydinvoima on edullisempi, mutta sääriippuvainen tuulivoima sopii täydentämään sitä, kun säätövoimaa on riittävästi.
 
 Suositus on kuitenkin vain tämän esimerkkiaineiston ja pelkän rakennuskustannuksen varassa.
-**Järkevyys:** Ydinvoimala tuottaa vuodessa $9\,460\,800 : 289\,080 \approx 33$ kertaa enemmän kuin tuulipuisto, ja päästöt ovat $113\,500 : 3469 \approx 33$ kertaa suuremmat, mikä vastaa tuotannon suhdetta, koska päästökerroin on kummallakin sama $12\,\text{g/kWh}$. Täydellä teholla koko vuoden tuulipuisto tuottaisi $$
+**Järkevyys:** Ydinvoimala tuottaa vuodessa $9\,460\,800 : 289\,080 \approx 33$ kertaa niin paljon energiaa kuin tuulipuisto, ja myös päästöt ovat $113\,500 : 3469 \approx 33$-kertaiset. Suhteet ovat samat, koska päästökerroin on kummallakin sama, $12\,\text{g/kWh}$. Täydellä teholla koko vuoden tuulipuisto tuottaisi $$
 \begin{aligned}
 &100\,\text{MW} \cdot 8760\,\text{h} \\
 &= 876\,000\,\text{MWh}
@@ -426,7 +426,7 @@ $$, ja $289\,080 : 876\,000 = 0{,}33$.
 **Kaava:** $E = Pt$ ja $E = Hm \Rightarrow m = \dfrac{Pt}{H}$
 **Muunnokset:** $2{,}0\,\text{MW} = 2{,}0\,\tfrac{\text{MJ}}{\text{s}}$ ja $1\,\text{h} = 3600\,\text{s}$, joten $E = 2{,}0\,\tfrac{\text{MJ}}{\text{s}} \cdot 3600\,\text{s} = 7200\,\text{MJ}$.
 **Sijoitus:** $m = \dfrac{7200\,\text{MJ}}{10\,\tfrac{\text{MJ}}{\text{kg}}} = 720\,\text{kg}$
-**Vastaus:** $m \approx 720\,\text{kg}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{MW}$. Lämpöarvo $10\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $m \approx 720\,\text{kg}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{MW}$. Lämpöarvo $10\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja); eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Turpeen lämpöarvo on pieni, joten sitä palaa paljon: noin $0{,}7$ tonnia tunnissa, eli noin $12\,\text{kg}$ minuutissa. Se sopii pienen $2\,\text{MW}$:n laitoksen kokoluokkaan.
 
 ## fy2-6-L2-08

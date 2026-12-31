@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 886c8851b6d032de
+CONTENT-HASH: 7156af554eb90bfb
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: the intermediate value 0,3548 agrees with 1,10 : 3,10 and still rounds to the answer 35 %.
-- Diff and previous report only; no captures opened.
+Batch delta review of the FY6 language pass: the energy-share question and solution sentences; answer values unchanged. The rest stands on the previous PASS.

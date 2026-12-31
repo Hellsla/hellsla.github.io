@@ -143,7 +143,7 @@
       "unit": "kJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Yksikkömuunnoksia*."
+        "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
     },
     {
@@ -270,7 +270,7 @@
       "id": "fy2-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Oppilas laskee aamupalan, lounaan ja välipalan energian yhteen: aamupala $0{,}85\\,\\text{MJ}$, lounas $1200\\,\\text{kJ}$ ja välipala $450\\,\\text{kJ}$. Hän kirjoittaa: ”$0{,}85 + 1200 + 450 = 1650{,}85\\,\\text{kJ}$.” Etsi virhe ja laske oikea yhteenlaskettu energia megajouleina. Selitä, miksi oppilaan tulos ei voi olla oikein.",
+      "text": "Opiskelija laskee aamupalan, lounaan ja välipalan energian yhteen: aamupala $0{,}85\\,\\text{MJ}$, lounas $1200\\,\\text{kJ}$ ja välipala $450\\,\\text{kJ}$. Hän kirjoittaa: ”$0{,}85 + 1200 + 450 = 1650{,}85\\,\\text{kJ}$.” Etsi virhe ja laske oikea yhteenlaskettu energia megajouleina. Selitä, miksi opiskelijan tulos ei voi olla oikein.",
       "kind": [
         "error"
       ],
@@ -278,7 +278,7 @@
       "unit": "MJ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.65085, "feedback": "Sama virhe kuin oppilaalla. Muuta ensin samaan yksikköön."}
+        {"value": 1.65085, "feedback": "Sama virhe kuin opiskelijalla. Muuta ensin samaan yksikköön."}
       ]
     },
     {
@@ -360,7 +360,7 @@
     {
       "id": "fy2-2-L3-04",
       "level": 3,
-      "text": "Taulukossa on neljän kohteen vuotuinen energia. Jokainen energia on ilmoitettu oman alansa yksiköllä.\n\nMuunna energiat gigajouleiksi. Käytä muunnoksia $1\\,\\text{MWh} = 3{,}6\\,\\text{GJ}$, $1\\,\\text{toe} = 42\\,\\text{GJ}$ ja $1\\,\\text{PJ} = 1\\,000\\,000\\,\\text{GJ}$. Järjestä kohteet pienimmästä suurimpaan. Kuinka monta kertaa suurempi suurin energia on kuin pienin? Perustele, miksi taulukon luvut ($18$, $12$, $1200$ ja $3{,}2$) antavat harhaanjohtavan kuvan energioiden suuruudesta.",
+      "text": "Taulukossa on neljän kohteen vuotuinen energia. Jokainen energia on ilmoitettu oman alansa yksiköllä.\n\nMuunna energiat gigajouleiksi. Käytä muunnoksia $1\\,\\text{MWh} = 3{,}6\\,\\text{GJ}$, $1\\,\\text{toe} = 42\\,\\text{GJ}$ ja $1\\,\\text{PJ} = 1\\,000\\,000\\,\\text{GJ}$. Järjestä kohteet pienimmästä suurimpaan. Kuinka moninkertainen suurin energia on pienimpään verrattuna? Perustele, miksi taulukon luvut ($18$, $12$, $1200$ ja $3{,}2$) antavat harhaanjohtavan kuvan energioiden suuruudesta.",
       "kind": [
         "data",
         "reasoning"

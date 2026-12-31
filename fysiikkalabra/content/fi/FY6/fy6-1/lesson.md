@@ -36,7 +36,7 @@
 Kaikki aine koostuu atomeista, joissa on positiivisesti varattuja protoneja ja negatiivisesti varattuja elektroneja. Varaukset vaikuttavat toisiinsa **sähköisellä vuorovaikutuksella**: samanmerkkiset varaukset hylkivät toisiaan ja erimerkkiset vetävät toisiaan puoleensa. Tavallisessa kappaleessa protoneja ja elektroneja on yhtä paljon, joten kappale on sähköisesti neutraali. Kun varauksia saadaan liikkumaan samaan suuntaan, syntyy **sähkövirta**. Sähkövirta on siis varauksen liikettä, ja sen avulla sähköinen vuorovaikutus siirtää energiaa paristosta lamppuun.
 
 ### Johteet ja eristeet
-Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen, on **eriste**: muovi, kumi, lasi ja kuiva puu. Jokaisen molekyylin varaukset voivat kuitenkin siirtyä hieman: molekyyli polarisoituu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
+Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yksittäiseen atomiin, vaan ne liikkuvat vapaasti metalli-ionien välissä. Näitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen, on **eriste**. Eristeitä ovat esimerkiksi muovi, kumi, lasi ja kuiva puu. Jokaisen molekyylin varaukset voivat kuitenkin siirtyä hieman: molekyyli polarisoituu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
 
 ```pysahdy
 Sähkömies käyttää jännitetyöhön tehtyjä, ehjiä eristäviä käsineitä. Miksi niiden kumi suojaa sähkövirralta?
@@ -70,9 +70,9 @@ Virran suunnaksi on sovittu suunta, johon positiivinen varaus liikkuisi: ulkoise
 </svg>
 
 ### Kytkentäkaavio
-Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on oma piirrosmerkkinsä. Paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa. Lamppu on ympyrä, jonka sisällä on risti, ja vastus on suorakulmio. Mittarit piirretään ympyröinä, joiden sisällä on mittarin kirjain: ampeerimittari $\text{A}$ ja volttimittari $\text{V}$. Johtimet piirretään suorina vaakasuorina ja pystysuorina viivoina. Kahden johtimen liitoskohta merkitään pisteellä.
+Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on oma piirrosmerkkinsä. Paristossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa. Lamppu on ympyrä, jonka sisällä on risti, ja vastus on suorakulmio. Mittarit piirretään ympyröinä, joiden sisällä on mittarin kirjain: virtamittari eli ampeerimittari $\text{A}$ ja jännitemittari eli volttimittari $\text{V}$. Johtimet piirretään suorina vaakasuorina ja pystysuorina viivoina. Kahden johtimen liitoskohta merkitään pisteellä.
 
-<svg data-fig="symbolit" viewBox="0 0 600 390" role="img" aria-label="Kytkentäkaavion piirrosmerkit kahdessa sarakkeessa. Vasemmalla ylhäältä alas: paristo, jossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä jonka sisällä on V." style="max-width:100%;font-size:24px">
+<svg data-fig="symbolit" viewBox="0 0 600 390" role="img" aria-label="Kytkentäkaavion piirrosmerkit kahdessa sarakkeessa. Vasemmalla ylhäältä alas: paristo, jossa pitkä ohut viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; virtamittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja jännitemittari, ympyrä jonka sisällä on V." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-symbolit.webp" x="0" y="1.2" width="600" height="398.8" preserveAspectRatio="none"/>
   <foreignObject x="31" y="15.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
   <foreignObject x="71" y="15.5" width="22" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
@@ -80,16 +80,16 @@ Virtapiiri piirretään **kytkentäkaaviona**, jossa jokaisella komponentilla on
   <foreignObject x="120" y="125.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lamppu}$</div></foreignObject>
   <foreignObject x="120" y="203.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vastus}$</div></foreignObject>
   <foreignObject x="49" y="281.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
-  <foreignObject x="120" y="281.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ampeerimittari}$</div></foreignObject>
+  <foreignObject x="120" y="281.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{virtamittari}$</div></foreignObject>
   <foreignObject x="416" y="47.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{avoin kytkin}$</div></foreignObject>
   <foreignObject x="416" y="125.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suljettu kytkin}$</div></foreignObject>
   <foreignObject x="416" y="203.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{johdin}$</div></foreignObject>
   <foreignObject x="416" y="281.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{liitoskohta}$</div></foreignObject>
   <foreignObject x="347" y="341.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
-  <foreignObject x="416" y="341.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{volttimittari}$</div></foreignObject>
+  <foreignObject x="416" y="341.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jännitemittari}$</div></foreignObject>
 </svg>
 
-Kaavio näyttää, mitkä komponentit on kytketty toisiinsa, ei sitä, miltä laitteet näyttävät tai kuinka pitkiä johdot ovat. Samasta virtapiiristä voi siksi piirtää monta oikean näköistä kaaviota. Tärkeää on, että virta kulkee kaaviossa samojen komponenttien kautta samassa järjestyksessä kuin todellisessa piirissä. Virran suunta merkitään johtimen viereen nuolella plusnavasta miinusnapaan.
+Kaavio näyttää, mitkä komponentit on kytketty toisiinsa, ei sitä, miltä laitteet näyttävät tai kuinka pitkiä johdot ovat. Samasta virtapiiristä voi siksi piirtää monta erinäköistä kaaviota, jotka kaikki ovat oikein. Tärkeää on, että virta kulkee kaaviossa samojen komponenttien kautta samassa järjestyksessä kuin todellisessa piirissä. Virran suunta merkitään johtimen viereen nuolella plusnavasta miinusnapaan.
 
 <svg data-fig="kaavio" viewBox="0 0 600 320" role="img" aria-label="Kuvan 2 virtapiiri kytkentäkaaviona. Suorakulmion muotoinen silmukka. Alareunassa vasemmalla kaksi paristokennoa peräkkäin, pitkä viiva eli plusnapa oikealla. Alareunassa oikealla suljettu kytkin, yläreunan keskellä lamppu, ympyrä jossa on risti. Violetti nuoli oikean reunan vieressä osoittaa ylöspäin ja on merkitty I: virta kulkee plusnavasta kytkimen ja lampun kautta miinusnapaan." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-1-kaavio.webp" x="10.8" y="9.6" width="576.9" height="319.7" preserveAspectRatio="none"/>
@@ -148,7 +148,7 @@ missä $U$ on jännite ($\text{V}$), $E$ siirtynyt energia ($\text{J}$) ja $Q$ v
 </svg>
 
 ```pysahdy
-Kaksi paristoa, $1{,}5\,\text{V}$ ja $3{,}0\,\text{V}$, siirtävät kumpikin saman varauksen lamppuun. Kumpi siirtää enemmän energiaa ja kuinka monta kertaa enemmän?
+Kaksi paristoa, $1{,}5\,\text{V}$ ja $3{,}0\,\text{V}$, siirtävät kumpikin saman varauksen lamppuun. Kumpi siirtää enemmän energiaa, ja kuinka moninkertaisen energian se siirtää toiseen verrattuna?
 ---
 Kaavasta $U = E : Q$ saadaan $E = UQ$. Kun $Q$ on sama, energia on verrannollinen jännitteeseen, joten $3{,}0\,\text{V}$:n paristo siirtää kaksinkertaisen energian.
 ```
@@ -214,7 +214,7 @@ Q &= I t \\
 
 <!-- vaihe -->
 
-**Järkevyys.** Joka sekunti lampun läpi kulkee neljäsosa coulombia, ja $720\,\text{s}$:ssa neljäsosa luvusta $720$ on $180$. Elektroneina varaus on $$180\,\text{C} : (1{,}602 \cdot 10^{-19}\,\text{C}) \approx 1{,}1 \cdot 10^{21}$$ elektronia, valtava määrä, mutta johdossa niitä on vielä paljon enemmän.
+**Järkevyys.** Joka sekunti lampun läpi kulkee neljäsosa coulombia, ja $720\,\text{s}$:ssa neljäsosa luvusta $720$ on $180$. Elektronien lukumäärä on $$180\,\text{C} : (1{,}602 \cdot 10^{-19}\,\text{C}) \approx 1{,}1 \cdot 10^{21}$$. Se on valtava määrä, mutta johdossa elektroneja on vielä paljon enemmän.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että lamppu kuluttaa sähkövirtaa, joten lampun jälkeen johdossa kulkisi vähemmän virtaa kuin ennen lamppua. Näin ei ole: sama varaus, joka tulee lamppuun, lähtee siitä ja palaa paristoon, joten virta on yhtä suuri lampun molemmin puolin. Lamppu muuttaa varauksen kuljettamaa sähköistä energiaa valoksi ja hehkulangan sisäenergiaksi. Toinen virhekäsitys on, että elektronit lähtevät paristosta ja kulkevat lamppuun asti ennen kuin lamppu syttyy. Johto on kuitenkin valmiiksi täynnä vapaita elektroneja, ja ne alkavat liikkua kaikkialla piirissä lähes samanaikaisesti.

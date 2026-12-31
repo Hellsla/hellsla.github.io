@@ -81,7 +81,7 @@ Pisteitä ei yhdistetä murtoviivaksi, koska jokaisessa mittauksessa on pieni vi
 
 ### c)
 **Kysytty:** paikan todellinen tarkkuus ja nopeuden perusteltu tarkkuus
-**Periaate:** Näytön numerot eivät kerro mittauksen tarkkuutta. Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta. Pallon reunan paikka voi heittää kuvapisteen tai kaksi.
+**Periaate:** Näytön numerot eivät kerro mittauksen tarkkuutta. Videolla paikan epävarmuutta voi arvioida kuvapisteen koosta. Pallon reunan paikka voi poiketa todellisesta kuvapisteen tai kaksi.
 **Mallivastaus:** Yksi kuvapiste vastaa $2{,}5\,\text{mm}$:ä. Siksi pallon paikka tunnetaan noin $\Delta s \approx 3\,\text{mm}$:n tarkkuudella. Sovellus laskee pallon keskipisteen sen reunan kuvapisteistä. Se voi antaa paikan kuvapisteen osina, mutta liikkuvan pallon reuna on hieman sumea.
 
 Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuvapisteet muunnetaan millimetreiksi. Se ei kerro mitään mittauksen tarkkuudesta: jo millimetrien numero on epävarma.

@@ -76,7 +76,7 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja aallonpituus metreinä.
 **Sijoitus:** $f = \dfrac{340\,\text{m/s}}{0{,}850\,\text{m}} = 400\,\text{Hz}$ ja $\lambda_\text{v} = \dfrac{1480\,\text{m/s}}{400\,\text{Hz}} = 3{,}70\,\text{m}$
 **Vastaus:** $3{,}70\,\text{m}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Laatikkoon kelpaa $3{,}70$ tai $3{,}7$, koska ne ovat sama luku.
-**Järkevyys:** Ääni kulkee vedessä $\tfrac{1480}{340} \approx 4{,}4$ kertaa nopeammin kuin ilmassa, ja samalla taajuudella aallonpituus kasvaa samassa suhteessa: $0{,}850\,\text{m} \cdot 4{,}35 \approx 3{,}7\,\text{m}$.
+**Järkevyys:** Äänen nopeus on vedessä $\tfrac{1480}{340} \approx 4{,}4$-kertainen ilmaan verrattuna, ja samalla taajuudella aallonpituus kasvaa samassa suhteessa: $0{,}850\,\text{m} \cdot 4{,}35 \approx 3{,}7\,\text{m}$.
 
 ## fy5-14-L2-03
 **Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, kuljettajan nopeus $v_\text{H} = 180\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
@@ -111,7 +111,7 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 ## fy5-14-L3-02
 **Annettu:** viritysääni $f_0 = 440\,\text{Hz}$, huojuntataajuus ennen kiristämistä $f_\text{H} = 4\,\text{Hz}$ ja kiristämisen jälkeen $6\,\text{Hz}$
 **Kysytty:** kielen taajuus $f$ ennen kiristämistä
-**Periaate:** Huojuntataajuus on taajuuksien erotuksen itseisarvo, joten pelkästä huojunnasta kielen taajuus voi olla joko $440\,\text{Hz} - 4\,\text{Hz}$ tai $440\,\text{Hz} + 4\,\text{Hz}$. Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa siksi kielen taajuutta. Koska huojunta nopeutui heti eikä ensin hidastunut, erotus kasvoi koko ajan, eli nouseva taajuus loittoni viritysäänestä: kieli oli jo valmiiksi viritysääntä korkeammalla.
+**Periaate:** Huojuntataajuus on taajuuksien erotuksen itseisarvo, joten pelkästä huojunnasta kielen taajuus voi olla joko $440\,\text{Hz} - 4\,\text{Hz}$ tai $440\,\text{Hz} + 4\,\text{Hz}$. Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa siksi kielen taajuutta. Koska huojunta nopeutui heti eikä ensin hidastunut, erotus kasvoi koko ajan, eli nouseva taajuus loittoni viritysäänestä: kielen taajuus oli jo valmiiksi viritysäänen taajuutta suurempi.
 
 Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $440\,\text{Hz}$:ä ja huojunta olisi ensin hidastunut.
 
@@ -131,12 +131,12 @@ Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $
 Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuuksia, joten klarinetin ilmapatsas värähtelee kuin putki, jonka toinen pää on suljettu: suukappaleen pää, jossa ruoko on, toimii suljettuna päänä, jossa on ilman liikkeen solmu, ja kellon pää avoimena päänä, jossa on kupu. Puuttuvat yläsävelet antavat klarinetille sen tumman sointivärin.
 
 ## fy5-14-L1-06
-**Kysytty:** mikä korkeammasta äänestä on pakostakin totta
+**Kysytty:** mikä pitää varmasti paikkansa korkeammasta äänestä
 **Periaate:** Äänenkorkeuden määrää taajuus: mitä enemmän paineen värähdyksiä sekunnissa, sitä korkeammalta ääni kuulostaa. Voimakkuus riippuu amplitudista, ja äänen nopeus ilmassa on kaikille taajuuksille sama.
 **Mallivastaus:** Korkeamman äänen taajuus on suurempi, joten ilman paine vaihtelee useammin sekunnissa. Amplitudin ei tarvitse olla suurempi, koska äänet kuulostavat yhtä voimakkailta. Aallonpituus ei ole pidempi vaan lyhyempi, koska $\lambda = \tfrac{v}{f}$ ja nopeus $v$ on sama. Jaksonaika on myös lyhyempi, koska $T = \tfrac{1}{f}$.
 
 ## fy5-14-L1-07
-**Kysytty:** mitä kuulija kuulee sireenin äänenkorkeudelle auton lähestyessä
+**Kysytty:** millaisena kuulija kuulee sireenin äänenkorkeuden auton lähestyessä
 **Periaate:** Lähestyvän lähteen edessä aaltorintamat ovat tiheässä, koska lähde liikkuu rintamien perässä. Aallonpituus on silloin lyhyempi ja kuultu taajuus $f = \tfrac{v}{\lambda}$ suurempi kuin lähteen oma taajuus. Kuultu taajuus riippuu lähteen nopeudesta, ei etäisyydestä.
 **Mallivastaus:** Kuulija kuulee sireenin äänen vakiotaajuisena ja sireenin omaa taajuutta korkeampana koko lähestymisen ajan, koska auton nopeus on vakio ja aaltorintamat ovat sen edessä tiheässä. Etäisyyden pienentyessä kasvaa vain äänen voimakkuus. Ohitushetkellä kuultu taajuus laskee äkillisesti sireenin omaa taajuutta matalammaksi. Lähteen liike ei hidasta ääntä: äänen nopeus ilmassa on sama.
 
@@ -170,7 +170,7 @@ Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuu
 **Muunnokset:** Ei tarvita: kaikki taajuudet ovat hertseinä.
 **Sijoitus:** $f_1 = \dfrac{1309\,\text{Hz}}{5} = 261{,}8\,\text{Hz}$
 **Vastaus:** $262\,\text{Hz}$, kokonaisina hertseinä kuten taulukon taajuudet. Viulu kuulostaa kirkkaammalta, koska sen yläsävelet ovat voimakkaita: jo kolmannen piikin voimakkuus on $0{,}80$, kun huilulla se on vain $0{,}08$. Huilun ääni on lähes puhdas perussävel, ja sen sointi on pehmeä.
-**Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C:n kohdalla, joka sopii molemmille soittimille.
+**Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ vastaa keski-C:tä, jonka kumpikin soitin pystyy soittamaan.
 
 ## fy5-14-L2-07
 **Annettu:** junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $588\,\text{Hz}$
@@ -206,16 +206,16 @@ $\begin{aligned} v_\text{v} &= \dfrac{1540\,\text{m/s} \cdot 2470\,\text{Hz}}{8\
 ## fy5-14-L3-05
 **Annettu:** kielen pituus $L = 0{,}650\,\text{m}$, spektrien piikit taajuuksilla $196\,\text{Hz}$, $392\,\text{Hz}$, $588\,\text{Hz}$, $784\,\text{Hz}$, $980\,\text{Hz}$ ja $1176\,\text{Hz}$ sekä niiden suhteelliset amplitudit taulukossa
 **Kysytty:** perustaajuus $f_1$, puuttuvat harmoniset, aallon nopeus kielessä $v$ ja sointivärin ero
-**Periaate:** Molemmista päistä kiinnitetyn kielen ominaistaajuudet ovat $f_n = n f_1$, ja perustaajuudella kielessä on yksi kupu, jolloin $L = \tfrac{\lambda_1}{2}$ ja $v = \lambda_1 f_1$. Parillisilla harmonisilla on kielen keskellä solmu, eikä näpäytys solmussa viritä niitä.
+**Periaate:** Molemmista päistä kiinnitetyn kielen ominaistaajuudet ovat $f_n = n f_1$, ja perustaajuudella kielessä on yksi kupu, jolloin $L = \tfrac{\lambda_1}{2}$ ja $v = \lambda_1 f_1$. Parillisilla harmonisilla on kielen keskellä solmu, eivätkä ne synny, kun kieltä näpätään solmukohdasta.
 **Aineiston käsittely:** Alin piikki on $196\,\text{Hz}$, ja muut ovat sen monikertoja: $\dfrac{392}{196} = 2$, $\dfrac{588}{196} = 3$, $\dfrac{784}{196} = 4$, $\dfrac{980}{196} = 5$ ja $\dfrac{1176}{196} = 6$. Keskeltä näpätyssä spektrissä parillisten harmonisten ($n = 2$, $4$, $6$) amplitudit ovat enintään $0{,}02$.
 **Kaava:** $$\begin{aligned} L &= \dfrac{\lambda_1}{2} \\ \lambda_1 &= 2L \\ v &= \lambda_1 f_1 \\ v &= 2 L f_1 \end{aligned}$$
 **Muunnokset:** Ei tarvita: pituus on metreinä ja taajuus hertseinä.
 **Sijoitus:**
 $\begin{aligned} v &= 2 \cdot 0{,}650\,\text{m} \cdot 196\,\text{Hz} \\ &= 254{,}8\,\text{m/s} \end{aligned}$
-**Vastaus:** a) $196\,\text{Hz}$; keskeltä näpäytettäessä puuttuvat parilliset harmoniset $392\,\text{Hz}$, $784\,\text{Hz}$ ja $1176\,\text{Hz}$. b) $255\,\text{m/s}$, kolme merkitsevää numeroa kuten pituudessa ja taajuudessa. c) Parillisilla harmonisilla on kielen keskellä solmu, eikä solmukohta lähde värähtelemään, joten ne puuttuvat. Parittomilla keskellä on kupu, joten ne syntyvät. Keskeltä näpätty ääni on lähes puhdas perussävel ja pehmeä.
+**Vastaus:** a) $196\,\text{Hz}$; keskeltä näpättäessä puuttuvat parilliset harmoniset $392\,\text{Hz}$, $784\,\text{Hz}$ ja $1176\,\text{Hz}$. b) $255\,\text{m/s}$, kolme merkitsevää numeroa kuten pituudessa ja taajuudessa. c) Parillisilla harmonisilla on kielen keskellä solmu, eivätkä ne synny, kun kieltä näpätään solmukohdasta. Parittomilla keskellä on kupu, joten ne syntyvät. Keskeltä näpätty ääni on lähes puhdas perussävel ja pehmeä.
 
-Sillan lähellä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on $0{,}30$ ja kuudennen $0{,}09$. Runsaat yläsävelet tekevät äänestä kirkkaan. Korkeus on sama, koska perustaajuus on molemmissa $196\,\text{Hz}$.
-**Järkevyys:** Aallonpituus on $\lambda_1 = 2 \cdot 0{,}650\,\text{m} = 1{,}30\,\text{m}$, ja $1{,}30\,\text{m} \cdot 196\,\text{Hz} \approx 255\,\text{m/s}$, kitaran kielelle tavallinen luokka. Taajuus $196\,\text{Hz}$ on sävel G3 eli kitaran kolmas kieli. Keskeltä näpäytettäessä parittomien amplitudit laskevat noin kuten $\tfrac{1}{n^2}$: $\tfrac{1}{9} = 0{,}11$ ja $\tfrac{1}{25} = 0{,}04$, kuten taulukossa.
+Tallan läheltä näpättäessä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on $0{,}30$ ja kuudennen $0{,}09$. Runsaat yläsävelet tekevät äänestä kirkkaan. Korkeus on sama, koska perustaajuus on molemmissa $196\,\text{Hz}$.
+**Järkevyys:** Aallonpituus on $\lambda_1 = 2 \cdot 0{,}650\,\text{m} = 1{,}30\,\text{m}$, ja $1{,}30\,\text{m} \cdot 196\,\text{Hz} \approx 255\,\text{m/s}$, mikä on kitaran kielelle tavallinen nopeus. Taajuus $196\,\text{Hz}$ on sävel G3 eli kitaran kolmas kieli. Keskeltä näpättäessä parittomien amplitudit pienenevät suunnilleen suhteessa $\tfrac{1}{n^2}$: $\tfrac{1}{9} = 0{,}11$ ja $\tfrac{1}{25} = 0{,}04$, kuten taulukossa.
 
 ## fy5-14-L1-10
 **Annettu:** kuvan spektrissä on viisi piikkiä; piikkien taajuudet luetaan kuvasta
@@ -231,7 +231,7 @@ Sillan lähellä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on
 ## fy5-14-L2-08
 **Annettu:** kahden yhtä aikaa soivan ääniraudan yhteinen ääni kuvassa; toinen äänirauta $523\,\text{Hz}$; vaha laskee tuntemattoman ääniraudan taajuutta ja huojunta nopeutuu
 **Kysytty:** tuntemattoman ääniraudan taajuus $f_x$ ennen vahan lisäämistä
-**Periaate:** Huojuntataajuus on taajuuksien erotus, $f_\text{H} = |f_x - 523\,\text{Hz}|$, ja se on huojuntajakson käänteisluku. Erotus ei kerro, kumpi taajuus on suurempi, joten puoli päätellään vahasta: se laskee $f_x$:ää. Jos erotus kasvaa, $f_x$ on jo alempana kuin $523\,\text{Hz}$. Jos erotus pienenee, $f_x$ on ylempänä.
+**Periaate:** Huojuntataajuus on taajuuksien erotus, $f_\text{H} = |f_x - 523\,\text{Hz}|$, ja se on huojuntajakson käänteisluku. Erotus ei kerro, kumpi taajuus on suurempi, joten se päätellään vahan vaikutuksesta: vaha pienentää taajuutta $f_x$. Jos erotus kasvaa, $f_x$ on jo alempana kuin $523\,\text{Hz}$. Jos erotus pienenee, $f_x$ on ylempänä.
 **Kuvaajan lukeminen:** Äänen voimakkuus on suurimmillaan hetkillä $0$, $0{,}25\,\text{s}$, $0{,}50\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}00\,\text{s}$. Huojuntajakso on $T_\text{H} = 0{,}25\,\text{s}$.
 **Mallivastaus:** Huojuntataajuus on $f_\text{H} = \dfrac{1}{0{,}25\,\text{s}} = 4\,\text{Hz}$, joten $f_x = 523\,\text{Hz} \pm 4\,\text{Hz}$ eli $519\,\text{Hz}$ tai $527\,\text{Hz}$. Vaha laski taajuutta $f_x$ ja huojunta nopeutui eli erotus kasvoi. Se on mahdollista vain, jos $f_x$ oli alle $523\,\text{Hz}$. Vastaus on $519\,\text{Hz}$. Tarkistus: jos $f_x$ olisi ollut $527\,\text{Hz}$, vaha olisi tuonut sen lähemmäs $523\,\text{Hz}$:ää ja huojunta olisi hidastunut.
 
@@ -290,7 +290,7 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastoll
 
 ## fy5-14-L1-11
 **Kysytty:** äänen aallonpituuden $\lambda$ suuruusluokka.
-**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden, joten aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arvioimiseen riittää, että taajuus ja nopeus ovat oikeaa kymmenpotenssia.
+**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden, joten aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arvioimiseen riittää, että taajuuden ja nopeuden kymmenpotenssit ovat oikein.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Taajuus $f = 2{,}0\,\text{kHz} = 2000\,\text{Hz}$ ja äänen nopeus ilmassa $v = 343{,}4\,\text{m/s}$ (molemmat annettu; MAFY, $20\,{}^\circ\text{C}$). Kylmemmässä ilmassa nopeus on pienempi, esimerkiksi $331\,\text{m/s}$ lämpötilassa $0\,{}^\circ\text{C}$.
@@ -303,8 +303,8 @@ Koehenkilöitä on niin paljon, että ero erottuu satunnaisvaihtelusta tilastoll
 
 **Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
 
- Kerroin $1{,}7$ on alle noin $3$ (raja on $\sqrt{10} \approx 3{,}2$, luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$.
+ Kerroin $1{,}7$ on pienempi kuin raja, joka on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$.
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 
-**Järkevyys:** Nopeudella $331\ldots343{,}4\,\text{m/s}$ aallonpituus on $0{,}166\ldots0{,}172\,\text{m}$, aina sama suuruusluokka. Luku on järkevä: ääni, jonka aallonpituus on noin $17\,\text{cm}$, on korkea, mutta kuuluva piippaus, ja kuuloalueen korkeimman äänen ($20\,\text{kHz}$) aallonpituus on vielä kymmenesosa tästä.
+**Järkevyys:** Nopeudella $331\ldots343{,}4\,\text{m/s}$ aallonpituus on $0{,}166\ldots0{,}172\,\text{m}$, aina sama suuruusluokka. Luku on järkevä: ääni, jonka aallonpituus on noin $17\,\text{cm}$, on korkea, mutta kuuluva piippaus, ja kuuloalueen korkeimman äänen ($20\,\text{kHz}$) aallonpituus on vain kymmenesosa tästä.

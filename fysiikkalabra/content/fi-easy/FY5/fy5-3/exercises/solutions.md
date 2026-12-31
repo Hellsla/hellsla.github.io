@@ -203,9 +203,9 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\tex
 **Järkevyys:** Geostationaarisen satelliitin kierrosaika $1436\,\text{min} = 23{,}9\,\text{h}$ on lähes vuorokausi. Näin pitääkin olla, kun satelliitti pysyy paikallaan taivaalla Maan pyörimisen mukana. Kehä on $$\begin{aligned} &2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Tarkistus: $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2{,}649 \cdot 10^{8}\,\text{m} \end{aligned}$$. Kauempana kehä on pidempi, mutta kierrosaika kasvaa vielä enemmän. Matalan radan kierros on noin $15$ kertaa lyhyempi kuin geostationaarisen. Kehä on vain noin $6$ kertaa lyhyempi.
 
 ## fy5-3-L2-07
-**Annettu:** renkaan halkaisija $d = 64\,\text{cm}$, pyörimistaajuus $f = 8{,}0\,\tfrac{1}{\text{s}}$; oppilaan tulos $32\,\text{m/s}$
-**Kysytty:** oppilaan virhe ja renkaan reunan oikea ratanopeus $v$ yksikössä $\text{m/s}$
-**Periaate:** Kaavassa $v = 2\pi r f$ tarvitaan radan säde $r$. Renkaan reunan rata on ympyrä. Sen säde on puolet halkaisijasta, $r = \tfrac{d}{2}$. Oppilas sijoitti kaavaan halkaisijan säteen paikalle.
+**Annettu:** renkaan halkaisija $d = 64\,\text{cm}$, pyörimistaajuus $f = 8{,}0\,\tfrac{1}{\text{s}}$; opiskelijan tulos $32\,\text{m/s}$
+**Kysytty:** opiskelijan virhe ja renkaan reunan oikea ratanopeus $v$ yksikössä $\text{m/s}$
+**Periaate:** Kaavassa $v = 2\pi r f$ tarvitaan radan säde $r$. Renkaan reunan rata on ympyrä. Sen säde on puolet halkaisijasta, $r = \tfrac{d}{2}$. Opiskelija sijoitti kaavaan halkaisijan säteen paikalle.
 **Kaava:** $$\begin{aligned} v &= \dfrac{2\pi r}{T} \\ T &= \dfrac{1}{f} \\ v &= 2\pi r f \\ r &= \dfrac{d}{2} \end{aligned}$$
 **Muunnokset:** $d = 64\,\text{cm} = 0{,}64\,\text{m}$, joten $r = \dfrac{0{,}64\,\text{m}}{2} = 0{,}32\,\text{m}$
 **Sijoitus:** Sijoitetaan kaavaan $v = 2\pi r f$:
@@ -215,8 +215,8 @@ v &= 2\pi \cdot 0{,}32\,\text{m} \cdot 8{,}0\,\tfrac{1}{\text{s}} \\
 &= 16{,}08\,\text{m/s}
 \end{aligned}
 ```
-**Vastaus:** a) Oppilas käytti halkaisijaa $0{,}64\,\text{m}$ säteenä. Siksi kehän pituus ja ratanopeus tulivat kaksinkertaisiksi. b) Oikea ratanopeus on $16\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, kuten halkaisijassa $64\,\text{cm}$ ja pyörimistaajuudessa $8{,}0\,\tfrac{1}{\text{s}}$.
-**Järkevyys:** Renkaan kehä on $\pi d = \pi \cdot 0{,}64\,\text{m} = 2{,}01\,\text{m}$. Kierroksia on $8{,}0$ sekunnissa, joten reuna kulkee sekunnissa $8{,}0 \cdot 2{,}01\,\text{m} = 16{,}1\,\text{m}$. Se on noin $58\,\text{km/h}$, tavallisen autoilun vauhtia. Oppilaan tulos $32\,\text{m/s}$ olisi noin $116\,\text{km/h}$. Se ei sovi tämän kokoiselle renkaalle ja tälle pyörimistaajuudelle.
+**Vastaus:** a) Opiskelija käytti halkaisijaa $0{,}64\,\text{m}$ säteenä. Siksi kehän pituus ja ratanopeus tulivat kaksinkertaisiksi. b) Oikea ratanopeus on $16\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, kuten halkaisijassa $64\,\text{cm}$ ja pyörimistaajuudessa $8{,}0\,\tfrac{1}{\text{s}}$.
+**Järkevyys:** Renkaan kehä on $\pi d = \pi \cdot 0{,}64\,\text{m} = 2{,}01\,\text{m}$. Kierroksia on $8{,}0$ sekunnissa, joten reuna kulkee sekunnissa $8{,}0 \cdot 2{,}01\,\text{m} = 16{,}1\,\text{m}$. Se on noin $58\,\text{km/h}$, tavallisen autoilun vauhtia. Opiskelijan tulos $32\,\text{m/s}$ olisi noin $116\,\text{km/h}$. Se ei sovi tämän kokoiselle renkaalle ja tälle pyörimistaajuudelle.
 
 ## fy5-3-L3-04
 **Annettu:** leveysasteet $\varphi_{\text{Kourou}} = 5{,}2\,{}^\circ$, $\varphi_{\text{Canaveral}} = 28{,}5\,{}^\circ$ ja $\varphi_{\text{Plesetsk}} = 62{,}7\,{}^\circ$; Maan säde $R = 6371\,\text{km}$, kierrosaika $T = 86\,164\,\text{s}$, matalan radan vauhti $7{,}7\,\text{km/s}$
@@ -297,7 +297,7 @@ Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,
 **Kaava:** $v = \dfrac{2\pi r}{T}$
 **Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
 **Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
-**Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
 ## fy5-3-L2-08

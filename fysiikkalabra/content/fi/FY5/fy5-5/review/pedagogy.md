@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3910ebc7bc7fab05
+CONTENT-HASH: 670b0390a54632c2
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta review: one added exit-ticket item (jumper pulls the Earth).
-- The item tests Newton's third law against unequal accelerations, a real misconception; data are sufficient.
-- Model answer names the third law, gives 0.69 kN and 1.2e-22 m/s^2 and explains the difference by mass.
+- Batch delta review: Finnish howto: tiny force or acceleration still has a visible arrow but its length is then not to scale; clearer than "drawn as the shortest arrow", tells the student how to read it without giving a result.

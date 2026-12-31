@@ -300,7 +300,7 @@ $$, ja $4{,}73 : 1{,}73 \approx 2{,}7$. Sama nimellisteho ei siis tarkoita samaa
 **Muunnokset:** $o_\text{O} = 90\,\% = 0{,}90$ ja $o_\text{a} = 11\,\% = 0{,}11$. Lopuksi megawatit gigawateiksi: $13\,091\,\text{MW} = 13{,}091 \cdot 1000\,\text{MW} = 13{,}1\,\text{GW}$.
 **Sijoitus:** $P_\text{a} = 0{,}90 \cdot 1600\,\text{MW} : 0{,}11 = 1440\,\text{MW} : 0{,}11 = 13\,091\,\text{MW} = 13{,}1\,\text{GW}$
 **Vastaus:** $13\,\text{GW}$, kaksi merkitsevää numeroa kuten osuuksissa $11\,\%$ ja $90\,\%$.
-**Järkevyys:** Arvio: $90 : 11 \approx 8$, joten nimellistehoa tarvitaan noin kahdeksan kertaa enemmän, $8 \cdot 1{,}6\,\text{GW} \approx 13\,\text{GW}$.
+**Järkevyys:** Arvio: $90 : 11 \approx 8$, joten nimellistehoa tarvitaan noin kahdeksan kertaa niin paljon kuin Olkiluoto 3:ssa, $8 \cdot 1{,}6\,\text{GW} \approx 13\,\text{GW}$.
 
 Tammikuun iltana aurinko on laskenut. Silloin puisto ei tuota lainkaan, vaikka sen vuosienergia olisi sama kuin Olkiluoto 3:n. Olkiluoto 3:n tilalle tarvittaisiin silloin säädettävää tuotantoa, kuten vesivoimaa ja polttoainevoimaloita. Toinen vaihtoehto on tuontisähkö ja energiavarastot.
 
@@ -371,7 +371,7 @@ Tuulivoima kattaa viikon kulutuksesta vain $490 : 1615 = 0{,}30$ eli $30\,\%$, v
 ## fy2-6-L3-05
 **Annettu:** tuulipuisto $P_\text{nim} = 100\,\text{MW}$, keskiteho $33\,\%$, $K = 120$ milj. euroa, käyttöikä $25\,\text{a}$, $12\,\text{g/kWh}$; ydinvoimala $1200\,\text{MW}$, $90\,\%$, $K = 6000$ milj. euroa, $60\,\text{a}$, $12\,\text{g/kWh}$; vuosi $8760\,\text{h}$
 **Kysytty:** a) vuosienergiat; b) rakennuskustannus tuotettua megawattituntia kohti, tuulipuisto laatikkoon; c) elinkaaren päästöistä yhden vuoden tuotannolle kuuluva päästö hiilidioksidiekvivalentteina; d) perusteltu vertailu
-**Periaate:** Vuosienergia on keskiteho kerrottuna vuoden pituudella. Keskiteho on osuus nimellistehosta. Energia koko käyttöiältä on vuosienergia kerrottuna käyttöiällä.
+**Periaate:** Vuosienergia on keskiteho kerrottuna vuoden pituudella. Keskiteho on osuus nimellistehosta. Koko käyttöiän aikana tuotettu energia on vuosienergia kerrottuna käyttöiällä.
 
 Kustannus energiaa kohti on rakennuskustannus jaettuna käyttöiän energialla. Päästö on päästökerroin kerrottuna energialla.
 **Kaava:** $E = P_\text{ka}\, t$ ja $P_\text{ka} = o\, P_\text{nim}$, joten $E_\text{v} = o\, P_\text{nim}\, t$. Energia käyttöiältä on $E_\text{kok} = E_\text{v} \cdot a$, kustannus energiaa kohti $k = \dfrac{K}{E_\text{kok}}$ ja päästö $m = \text{päästökerroin} \cdot E$

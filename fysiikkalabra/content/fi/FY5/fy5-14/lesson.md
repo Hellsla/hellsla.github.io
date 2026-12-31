@@ -257,7 +257,7 @@ Kahden peräkkäisen tihentymän etäisyys on aallonpituus $\lambda$. Kuten kaik
 | teräs | noin 5900 |
 
 ### Äänen nopeuden määrittäminen
-Äänen nopeus määritetään mittaamalla, kuinka kauan ääni kulkee tunnetun matkan. Kaikumenetelmässä lyödään kaksi puukapulaa yhteen etäisyydellä $d$ seinästä ja mitataan aika $t$, jonka kuluttua kaiku palaa. Ääni kulkee seinään ja takaisin eli matkan $2d$, joten $v = \tfrac{2d}{t}$. Tarkemmin nopeus saadaan kahdella mikrofonilla, jotka ovat etäisyydellä $d$ toisistaan samalla suoralla äänilähteen kanssa. Mittausohjelma tallentaa molempien mikrofonien signaalit, ja äänen saapumisaikojen ero $\Delta t$ luetaan kuvaajasta, jolloin $v = \tfrac{d}{\Delta t}$. Kolmas tapa on resonanssiputki, jossa aallonpituus saadaan seisovan aallon pituudesta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*).
+Äänen nopeus määritetään mittaamalla, kuinka kauan äänellä kestää kulkea tunnettu matka. Kaikumenetelmässä lyödään kaksi puukapulaa yhteen etäisyydellä $d$ seinästä ja mitataan aika $t$, jonka kuluttua kaiku palaa. Ääni kulkee seinään ja takaisin eli matkan $2d$, joten $v = \tfrac{2d}{t}$. Tarkemmin nopeus saadaan kahdella mikrofonilla, jotka ovat etäisyydellä $d$ toisistaan samalla suoralla äänilähteen kanssa. Mittausohjelma tallentaa molempien mikrofonien signaalit, ja äänen saapumisaikojen ero $\Delta t$ luetaan kuvaajasta, jolloin $v = \tfrac{d}{\Delta t}$. Kolmas tapa on resonanssiputki, jossa aallonpituus saadaan seisovan aallon pituudesta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*).
 
 ### Äänenkorkeus ja kuuloalue
 Äänenkorkeus määräytyy taajuudesta: mitä suurempi taajuus, sitä korkeampi ääni. Kun taajuus kaksinkertaistuu, ääni nousee oktaavin. Esimerkiksi viritysääni a on $440\,\text{Hz}$ ja oktaavia ylempi a $880\,\text{Hz}$. Nuori ihminen kuulee taajuuksia noin $20\,\text{Hz}$:stä noin $20\,\text{kHz}$:iin, ja ylin kuultava taajuus laskee iän myötä. Kuuloalueen äänten aallonpituudet ovat ilmassa noin $17\,\text{m}$:stä $1{,}7\,\text{cm}$:iin. Kuuloaluetta matalampi ääni on infraääntä ja korkeampi ultraääntä. Ne ovat samanlaisia pitkittäisiä aaltoja kuin kuultava ääni, mutta ihmisen korva ei aisti niitä.
@@ -309,7 +309,7 @@ Kahden peräkkäisen tihentymän etäisyys on aallonpituus $\lambda$. Kuten kaik
   <foreignObject x="377" y="19.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ultraäänikuvaus}$</div></foreignObject>
 </svg>
 
-Infraääntä syntyy esimerkiksi maanjäristyksissä, ukkosessa ja tulivuorenpurkauksissa, ja norsut viestivät osin infraäänellä. Infraääni vaimenee ilmassa vähän, joten se voi kulkea satoja kilometrejä. Lepakot ja delfiinit käyttävät ultraääntä kaikuluotaukseen: lyhyt aallonpituus heijastuu pienistäkin kohteista, kuten hyönteisistä. Tekniikassa ultraääntä käytetään esimerkiksi pesulaitteissa, materiaalien vikojen etsimisessä ja veneiden kaikuluotaimissa. Lääketieteen ultraäänikuvaukseen palataan myöhemmin tällä kurssilla, ja äänen voimakkuutta ja desibelejä käsitellään luvussa *Intensiteetti ja desibeliasteikko*.
+Infraääntä syntyy esimerkiksi maanjäristyksissä, ukkosessa ja tulivuorenpurkauksissa, ja norsut viestivät osin infraäänellä. Infraääni vaimenee ilmassa vähän, joten se voi kulkea satoja kilometrejä. Lepakot ja delfiinit käyttävät ultraääntä kaikuluotaukseen: lyhytaaltoinen ääni heijastuu pienistäkin kohteista, kuten hyönteisistä. Tekniikassa ultraääntä käytetään esimerkiksi pesulaitteissa, materiaalien vikojen etsimisessä ja veneiden kaikuluotaimissa. Lääketieteen ultraäänikuvaukseen palataan myöhemmin tällä kurssilla, ja äänen voimakkuutta ja desibelejä käsitellään luvussa *Intensiteetti ja desibeliasteikko*.
 
 ### Sointiväri ja harmoninen sarja
 Huilu, viulu ja laulaja voivat tuottaa saman sävelen, ja silti ne kuulostavat erilaisilta. Ero on äänen sointivärissä. Soittimen kieli tai ilmapatsas värähtelee yhtä aikaa monella ominaistaajuudellaan (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Alin niistä on perustaajuus $f_1$, ja sitä suuremmat ovat yläsäveliä. Kielessä ja molemmista päistä avoimessa putkessa yläsävelet ovat perustaajuuden kokonaislukukertoja, ja nämä taajuudet muodostavat harmonisen sarjan
@@ -386,7 +386,7 @@ Mikrofoni mittaa ilmanpaineen vaihtelua ajan funktiona. Mittausohjelma laskee t�
 ## Kaava: Huojunta ja Dopplerin ilmiö
 
 ### Huojunta
-Kun kaksi ääntä, joiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän, soi yhtä aikaa, niiden painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan, välillä vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen, jonka korkeus vastaa taajuuksien keskiarvoa ja jonka voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen, ja joka kerta aallot palaavat samaan vaiheeseen. Voimakkaita hetkiä on siis sekunnissa
+Kun kaksi ääntä, joiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän, soi yhtä aikaa, niiden painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan, välillä vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen, jonka korkeus vastaa taajuuksien keskiarvoa ja jonka voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen, ja jokaisen ylimääräisen värähdyksen kohdalla aallot ovat taas samassa vaiheessa. Voimakkaita hetkiä on siis sekunnissa
 ```kaavat
 huojunta :: f_\text{H} = |f_1 - f_2|
 ```
@@ -447,7 +447,7 @@ Lähde liikkuu eteenpäin edellisen rintaman perässä, joten edessä rintamat j
 
 ### Dopplerin ilmiö, kun kuulija liikkuu
 Kun lähde on paikallaan ja kuulija liikkuu, aallonpituus ei muutu. Kuulija kuitenkin kohtaa aaltorintamia useammin, kun hän kulkee niitä vastaan, koska rintamat lähestyvät häntä nopeudella $v + v_\text{H}$. Loitotessa ne saavuttavat hänet nopeudella $v - v_\text{H}$. Kuultu taajuus on rintamien kohtaamistiheys, joten se on lähestyttäessä suurempi ja loitottaessa pienempi kuin $f_0$.
-Dopplerin ilmiöllä mitataan nopeuksia: ultraäänilaite mittaa veren virtausnopeutta.
+Dopplerin ilmiön avulla mitataan nopeuksia: esimerkiksi ultraäänilaite mittaa veren virtausnopeutta.
 
 ## Lisätiedoksi: Dopplerin ilmiön laskukaavat
 Kuullun taajuuden voi laskea aaltorintamien väleistä. Kun lähde liikkuu, aallonpituus on lähteen edessä $(v - v_\text{L}) T_0$ ja lähteen takana $(v + v_\text{L}) T_0$. Paikallaan oleva kuulija kuulee taajuuden $f = \tfrac{v}{\lambda}$, joten
@@ -494,11 +494,11 @@ Kysytään kielen taajuutta $f_\text{kieli}$ ennen kiristämistä.
 
 <!-- vaihe -->
 
-**Tulos.** Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa taajuutta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Huojunta hidastui, joten ero pieneni, eli kieli oli ääniraudan alapuolella: $437\,\text{Hz}$.
+**Tulos.** Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa taajuutta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Huojunta hidastui, joten ero pieneni, eli kielen taajuus oli pienempi kuin ääniraudan: $437\,\text{Hz}$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Jos kieli olisi ollut $443\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut.
+**Järkevyys.** Jos kielen taajuus olisi ollut $443\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut.
 
 ## Syventävä esimerkki
 Juna ajaa suoraa rataa tasaisella nopeudella $108\,\text{km/h}$ ja soittaa äänimerkkiä, jonka taajuus on $311\,\text{Hz}$. Matkustaja seisoo laiturilla aivan radan vieressä, joten juna tulee suoraan häntä kohti ja loittonee suoraan hänestä poispäin. Minkä taajuuden matkustaja kuulee junan lähestyessä ja minkä sen loitotessa, ja kuinka paljon taajuus laskee ohitushetkellä? Ilma on tyyntä, ja äänen nopeus on $340\,\text{m/s}$.

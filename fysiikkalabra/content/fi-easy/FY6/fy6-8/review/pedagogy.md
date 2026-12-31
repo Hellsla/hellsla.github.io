@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 99d9e77ec02fd073
+CONTENT-HASH: 058312b0b357744c
 
 ## Blocking
 None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: read the diff; the added "Kerro myös" sentence is clear and matches the model answer and the existing criterion; viewed the listed captures as one montage; simulation not operated.
+Batch delta review of the FY6 language pass: short-circuit energy sentences (lesson, exit ticket) and the glow sentence. The rest stands on the previous PASS.

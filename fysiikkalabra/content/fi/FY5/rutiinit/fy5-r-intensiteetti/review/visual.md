@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5d661115ad21c85d
+CONTENT-HASH: 68dda1f779106b9c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] all languages, last sentence of a section ending in a formula ('4πr²', '1000 mW') — the full stop is missing — end the paragraph with a period where it does not break the layout.
-- [Minor] answer row at 360 px — the check button wraps under the field; acceptable.
+- none
 
 ## Checked
-- Delta review; 360 px captures with solution open (shots2): fi, en, fi-easy. Old Blocking fixed: a single fraction, no touching rows. The removed cone picture leaves no dangling reference.
+- Batch delta review: changed question ':n' suffix, seen rendered. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

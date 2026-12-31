@@ -34,7 +34,7 @@ Teho on $P = UI$. Siis $P = 24\,\text{V} \cdot 2{,}0\,\text{A}$, joten $P = 48\,
 ### Joulen laki: miksi vastus lämpenee
 Vastuksessa jännite panee vapaat elektronit liikkeelle, mutta ne törmäilevät jatkuvasti metallin ioneihin (luku *Resistanssi ja Ohmin laki*). Törmäyksissä elektronien saama energia siirtyy ionien värähtelyyn: sähköenergia muuttuu vastuksen sisäenergiaksi, ja vastus lämpenee. Lämpimästä vastuksesta energiaa siirtyy lämpönä ympäristöön.
 
-Kun tehon kaavaan sijoitetaan Ohmin laki $U = RI$, vastuksen tehoksi tulee $P = RI \cdot I = RI^2$. Tämä on **Joulen laki**: vastuksessa sisäenergiaksi muuttuva teho on verrannollinen resistanssiin ja virran neliöön. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, lämpenemisen teho nelinkertaistuu.
+Kun tehon kaavaan sijoitetaan Ohmin laki $U = RI$, vastuksen tehoksi tulee $P = RI \cdot I = RI^2$. Tämä on **Joulen laki**: teho, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, on verrannollinen resistanssiin ja virran neliöön. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, lämpenemisen teho nelinkertaistuu.
 
 ```pysahdy
 Vastuksen resistanssi pysyy samana, mutta sen läpi kulkeva virta kolminkertaistuu. Miten vastuksen teho muuttuu?
@@ -86,7 +86,7 @@ Kuvassa samat vastukset $4\,\Omega$ ja $8\,\Omega$ on kytketty $12\,\text{V}$:n 
 <figure class="unit-photo"><img src="pics/fy6/toaster-glowing.webp" alt="Leivänpaahdin ylhäältä: leipäviipaleen alla ja vieressä hehkuvat oranssit vastuslangat."><figcaption>Toimivan leivänpaahtimen vastuslangat hehkuvat oransseina. Lankojen resistanssi on suuri, joten niihin tulee lähes koko paahtimen teho, kun taas saman virran kuljettava johto pysyy viileänä.</figcaption></figure>
 
 ### Paahdin ja sen johto
-Paahtimen vastuslanka ja johto ovat sarjassa, joten niiden läpi kulkee sama virta. Vastuslangan resistanssi on kymmeniä ohmeja, johdon kuparijohtimien vain sadasosia ohmista. Paahtimessa, jonka teho on $230\,\text{V}$:n jännitteellä $900\,\text{W}$, vastuslangan resistanssi on noin $59\,\Omega$ ja virta noin $3{,}9\,\text{A}$. Jos johdon resistanssi on $0{,}050\,\Omega$, johto saa tehon $0{,}050\,\Omega \cdot (3{,}9\,\text{A})^2 \approx 0{,}8\,\text{W}$, joka jakautuu koko johdon pituudelle. Joulen lain mukaan johtoon tuleva teho on siksi yli tuhat kertaa pienempi kuin vastuslankaan tuleva: resistanssien suhde on $59\,\Omega : 0{,}050\,\Omega \approx 1200$. Vastuslanka sen sijaan hehkuu.
+Paahtimen vastuslanka ja johto ovat sarjassa, joten niiden läpi kulkee sama virta. Vastuslangan resistanssi on kymmeniä ohmeja, johdon kuparijohtimien vain sadasosia ohmista. Paahtimessa, jonka teho on $230\,\text{V}$:n jännitteellä $900\,\text{W}$, vastuslangan resistanssi on noin $59\,\Omega$ ja virta noin $3{,}9\,\text{A}$. Jos johdon resistanssi on $0{,}050\,\Omega$, johto saa tehon $0{,}050\,\Omega \cdot (3{,}9\,\text{A})^2 \approx 0{,}8\,\text{W}$, joka jakautuu koko johdon pituudelle. Joulen lain mukaan johtoon tuleva teho on siksi alle tuhannesosa vastuslankaan tulevasta tehosta: resistanssien suhde on $59\,\Omega : 0{,}050\,\Omega \approx 1200$. Vastuslanka sen sijaan hehkuu.
 
 ### Vastuksen lämpeneminen tasaantuu
 Kun virta kytketään, vastus lämpenee aluksi nopeasti, koska lähes koko sähköteho kasvattaa sen sisäenergiaa. Mitä lämpimämpi vastus on ympäristöönsä verrattuna, sitä enemmän lämpöä siitä siirtyy ympäristöön sekunnissa, joten lämpeneminen hidastuu. Lämpötila tasaantuu, kun vastuksesta siirtyy ympäristöön lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa. Siksi vastukselle ilmoitetaan suurin sallittu teho, esimerkiksi $0{,}25\,\text{W}$: suuremmalla teholla tasaantumislämpötila nousisi niin korkeaksi, että vastus vaurioituisi.
@@ -234,12 +234,12 @@ Kysytään tehoja $P_1$ ja $P_2$ sekä energiaa $E$.
 **Järkevyys.** Akusta lähtevä virta on $12\,\text{V} : 15\,\Omega + 12\,\text{V} : 30\,\Omega = 0{,}80\,\text{A} + 0{,}40\,\text{A} = 1{,}2\,\text{A}$, joten akun teho on $12\,\text{V} \cdot 1{,}2\,\text{A} = 14{,}4\,\text{W}$ eli sama kuin vastusten tehot yhteensä. Rinnankytkennässä puolet pienempi resistanssi saa kaksinkertaisen tehon, kuten pitääkin.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että suuremman resistanssin vastus lämpenee aina enemmän, tai päinvastoin, että pienempi resistanssi lämpenee aina enemmän, koska sen läpi kulkee suurempi virta. Kumpikaan ei pidä aina paikkaansa: se riippuu kytkennästä. Sarjaankytkennässä virta on sama, ja suurempi resistanssi saa suuremman tehon $RI^2$. Rinnankytkennässä jännite on sama, ja pienempi resistanssi saa suuremman tehon $U^2 : R$.
+Moni ajattelee, että suuremman resistanssin vastus lämpenee aina enemmän, tai päinvastoin, että pienemmän resistanssin vastus lämpenee aina enemmän, koska sen läpi kulkee suurempi virta. Kumpikaan ei pidä aina paikkaansa, sillä lämpeneminen riippuu kytkennästä. Sarjaankytkennässä virta on sama, ja suurempi resistanssi saa suuremman tehon $RI^2$. Rinnankytkennässä jännite on sama, ja pienempi resistanssi saa suuremman tehon $U^2 : R$.
 
-Toinen yleinen virhe on laskea sarjaan kytketyn vastuksen teho lähteen jännitteellä. Jos $12\,\text{V}$:n lähteeseen on kytketty sarjaan $4\,\Omega$ ja $8\,\Omega$, vastuksen $8\,\Omega$ teho ei ole $(12\,\text{V})^2 : 8\,\Omega = 18\,\text{W}$, sillä vastuksen yli on vain osa lähteen jännitteestä, $8{,}0\,\text{V}$. Kaavaan $U^2 : R$ sijoitetaan aina juuri sen komponentin jännite, jonka teho lasketaan.
+Toinen yleinen virhe on laskea sarjaan kytketyn vastuksen teho lähteen jännitteellä. Jos $12\,\text{V}$:n lähteeseen on kytketty sarjaan $4\,\Omega$:n ja $8\,\Omega$:n vastukset, vastuksen $8\,\Omega$ teho ei ole $(12\,\text{V})^2 : 8\,\Omega = 18\,\text{W}$, sillä vastuksen yli on vain osa lähteen jännitteestä, $8{,}0\,\text{V}$. Kaavaan $U^2 : R$ sijoitetaan aina juuri sen komponentin jännite, jonka teho lasketaan.
 
 ## Tiivistelmä
 - Sähköteho $P = UI$ kertoo, kuinka monta joulea sähköenergiaa komponentissa muuttuu sekunnissa. Yksikkö $1\,\text{W} = 1\,\text{V} \cdot 1\,\text{A}$.
-- Joulen laki: vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2 = U^2 : R$. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, teho nelinkertaistuu.
+- Joulen laki: teho, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, on $P = RI^2 = U^2 : R$. Kun virta samassa vastuksessa kaksinkertaistuu ja resistanssi pysyy samana, teho nelinkertaistuu.
 - Sarjaankytkennässä suurempi resistanssi saa suuremman tehon, rinnankytkennässä pienempi. Komponenttien tehot ovat yhteensä lähteen teho.
 - Vakioteholla energia on $E = Pt$. Vastus lämpenee, kunnes siitä siirtyy ympäristöön lämpöä yhtä nopeasti kuin siihen tulee sähköenergiaa.

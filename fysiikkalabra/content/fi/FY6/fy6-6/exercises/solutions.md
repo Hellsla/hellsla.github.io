@@ -10,8 +10,8 @@
 
 ## fy6-6-L1-02
 **Annettu:** resistanssi $R = 47\,\Omega$, virta $I = 0{,}20\,\text{A}$
-**Kysytty:** vastuksessa sisäenergiaksi muuttuva teho $P$ watteina
-**Periaate:** Joulen laki: vastuksessa sisäenergiaksi muuttuva teho on resistanssi kertaa virran neliö. Virta tunnetaan, joten tämä muoto sopii suoraan.
+**Kysytty:** teho $P$, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, watteina
+**Periaate:** Joulen laki: teho, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, on resistanssi kertaa virran neliö. Virta tunnetaan, joten tämä muoto sopii suoraan.
 **Kaava:** $P = RI^2$
 **Muunnokset:** Ei tarvita: $\Omega \cdot \text{A}^2 = \text{V} \cdot \text{A} = \text{W}$.
 **Sijoitus:** $P = 47\,\Omega \cdot (0{,}20\,\text{A})^2 = 47\,\Omega \cdot 0{,}040\,\text{A}^2 = 1{,}88\,\text{W}$
@@ -26,7 +26,7 @@
 **Muunnokset:** Tulos watteina muunnetaan: $1\,\text{kW} = 1000\,\text{W}$.
 **Sijoitus:** $P = \dfrac{(230\,\text{V})^2}{26{,}5\,\Omega} = \dfrac{52\,900\,\text{V}^2}{26{,}5\,\Omega} = 1996\,\text{W} = 1{,}996\,\text{kW}$
 **Vastaus:** $2{,}00\,\text{kW}$, kolme merkitsevää numeroa kuten resistanssissa ja verkkojännitteessä $230\,\text{V}$ (sen oletetaan olevan kolmen numeron tarkkuudella).
-**Järkevyys:** Kodin vedenkeittimen teho on tyypillisesti $2\,\text{kW}$:n luokkaa. Virta on $230\,\text{V} : 26{,}5\,\Omega \approx 8{,}7\,\text{A}$, mikä mahtuu tavallisen pistorasian virtarajaan.
+**Järkevyys:** Kodin vedenkeittimen teho on tyypillisesti $2\,\text{kW}$:n luokkaa. Virta on $230\,\text{V} : 26{,}5\,\Omega \approx 8{,}7\,\text{A}$, mikä on pienempi kuin tavallisen pistorasian virtaraja.
 
 ## fy6-6-L1-04
 **Annettu:** teho $P = 9{,}0\,\text{W}$, aika $t = 2{,}0\,\text{h}$
@@ -42,7 +42,7 @@
 **Annettu:** kuvaajan pisteet: teho $P$ virran $I$ funktiona
 **Kysytty:** vastuksen resistanssi $R$ ohmeina
 **Periaate:** Joulen lain mukaan vastuksen teho on $P = RI^2$. Kun yhden pisteen virta ja teho tunnetaan, resistanssi saadaan ratkaistua.
-**Kuvaajan lukeminen:** Luetaan piste, jossa virta on suurin ja tarkin luettava: kun $I = 2{,}0\,\text{A}$, piste on ruudukkoviivalla $P = 20\,\text{W}$. Myös piste $(1{,}0\,\text{A};\ 5{,}0\,\text{W})$ on ruudukkoviivalla ja antaa saman tuloksen.
+**Kuvaajan lukeminen:** Luetaan piste, jossa virta on suurin, koska sen arvot voi lukea tarkimmin: kun $I = 2{,}0\,\text{A}$, piste on ruudukkoviivalla $P = 20\,\text{W}$. Myös piste $(1{,}0\,\text{A};\ 5{,}0\,\text{W})$ on ruudukkoviivalla ja antaa saman tuloksen.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= RI^2 \\ R &= \dfrac{P}{I^2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\text{W} : \text{A}^2 = \text{V} : \text{A} = \Omega$.
 **Sijoitus:** $R = \dfrac{20\,\text{W}}{(2{,}0\,\text{A})^2} = \dfrac{20\,\text{W}}{4{,}0\,\text{A}^2} = 5{,}0\,\Omega$
@@ -87,7 +87,7 @@
 **Muunnokset:** $t = 5{,}0\,\text{min} = 5{,}0 \cdot 60\,\text{s} = 300\,\text{s}$
 **Sijoitus:** $\Delta T = \dfrac{200\,\text{W} \cdot 300\,\text{s}}{4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}80\,\text{kg}} = \dfrac{60\,000\,\text{J}}{3352\,\tfrac{\text{J}}{\text{K}}} = 17{,}9\,\text{K}$
 **Vastaus:** $18\,\text{K}$, kaksi merkitsevää numeroa kuten massassa ja ajassa.
-**Järkevyys:** Yhden asteen lämmittämiseen $0{,}80\,\text{kg}$ vettä tarvitaan noin $3{,}4\,\text{kJ}$, ja kuumennin antaa $60\,\text{kJ}$, joten nousu on noin $60 : 3{,}4 \approx 18$ astetta. Todellisuudessa osa energiasta siirtyy ympäristöön, joten nousu jää hieman pienemmäksi.
+**Järkevyys:** Kun $0{,}80\,\text{kg}$ vettä lämpenee yhden asteen, energiaa tarvitaan noin $3{,}4\,\text{kJ}$, ja kuumennin antaa $60\,\text{kJ}$, joten nousu on noin $60 : 3{,}4 \approx 18$ astetta. Todellisuudessa osa energiasta siirtyy ympäristöön, joten nousu jää hieman pienemmäksi.
 
 ## fy6-6-L3-01
 **Annettu:** lamput $230\,\text{V}$, $40\,\text{W}$ ja $230\,\text{V}$, $100\,\text{W}$ sarjassa $230\,\text{V}$:n jännitteessä; resistanssit pysyvät nimellisjännitteen arvoissa
@@ -147,13 +147,13 @@
 ## fy6-6-L2-05
 **Annettu:** ilman lämpötila $22{,}0\,{}^\circ\text{C}$ ja taulukon mittaukset $(U;\ I;\ T)$: $(3{,}0\,\text{V};\ 0{,}064\,\text{A};\ 24{,}4\,{}^\circ\text{C})$, $(6{,}0\,\text{V};\ 0{,}127\,\text{A};\ 31{,}0\,{}^\circ\text{C})$, $(9{,}0\,\text{V};\ 0{,}192\,\text{A};\ 42{,}6\,{}^\circ\text{C})$, $(12{,}0\,\text{V};\ 0{,}254\,\text{A};\ 58{,}9\,{}^\circ\text{C})$ ja $(15{,}0\,\text{V};\ 0{,}320\,\text{A};\ 80{,}2\,{}^\circ\text{C})$
 **Kysytty:** sovitetun suoran kulmakerroin $k$ eli lämpötilan nousu yhtä wattia kohti yksikössä K/W
-**Periaate:** Vastuksen sähköteho on $P = UI$. Lämpötila vakiintuu, kun ympäristöön siirtyvä teho on yhtä suuri kuin vastukseen tuleva sähköteho: vastus lämpenee, kunnes ympäristöön siirtyvä teho riittää viemään pois kaiken tulevan tehon. Jos ympäristöön siirtyvä teho on likimain verrannollinen lämpötilaeroon, kuten pienillä lämpötilaeroilla, vakiintunut nousu $\Delta T = T - 22{,}0\,{}^\circ\text{C}$ on verrannollinen tehoon. Kun $P = 0$, on $\Delta T = 0$, joten suora kulkee origon kautta.
+**Periaate:** Vastuksen sähköteho on $P = UI$. Lämpötila vakiintuu, kun ympäristöön siirtyvä teho on yhtä suuri kuin vastukseen tuleva sähköteho. Siihen asti vastus lämpenee. Jos ympäristöön siirtyvä teho on likimain verrannollinen lämpötilaeroon, kuten pienillä lämpötilaeroilla, vakiintunut nousu $\Delta T = T - 22{,}0\,{}^\circ\text{C}$ on verrannollinen tehoon. Kun $P = 0$, on $\Delta T = 0$, joten suora kulkee origon kautta.
 **Kuvaajan lukeminen:** Tehot ovat $P = UI$: $0{,}192\,\text{W}$, $0{,}762\,\text{W}$, $1{,}73\,\text{W}$, $3{,}05\,\text{W}$ ja $4{,}80\,\text{W}$. Lämpötilan nousut ovat $2{,}4\,\text{K}$, $9{,}0\,\text{K}$, $20{,}6\,\text{K}$, $36{,}9\,\text{K}$ ja $58{,}2\,\text{K}$. Pisteet $(P;\ \Delta T)$ asettuvat suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee origon ja pisteen $(4{,}80\,\text{W};\ 58\,\text{K})$ kautta.
 **Kaava:** $$\begin{aligned} \Delta T &= kP \\ k &= \dfrac{\Delta T}{P} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lämpötilan muutos $1\,{}^\circ\text{C} = 1\,\text{K}$.
 **Sijoitus:** $k = \dfrac{58\,\text{K}}{4{,}80\,\text{W}} = 12{,}1\,\tfrac{\text{K}}{\text{W}}$
 **Vastaus:** $12{,}1\,\text{K/W}$, pyöristettynä $12\,\text{K/W}$. Silmämääräinen sovitus antaa kulmakertoimeksi kaksi merkitsevää numeroa, joten noin $11{,}5\text{–}12{,}7\,\text{K/W}$ on hyvä vastaus.
-**Järkevyys:** Suora ennustaa tehoa $3{,}05\,\text{W}$ vastaavaksi nousuksi $12{,}1\,\tfrac{\text{K}}{\text{W}} \cdot 3{,}05\,\text{W} = 36{,}9\,\text{K}$, joka on taulukon neljännen mittauksen nousu. Suurimmalla tehollaan vastuksen lämpötila on $22{,}0 + 58{,}2 = 80{,}2\,{}^\circ\text{C}$, mikä on uskottava kuumalle vastukselle.
+**Järkevyys:** Suora ennustaa tehoa $3{,}05\,\text{W}$ vastaavaksi nousuksi $12{,}1\,\tfrac{\text{K}}{\text{W}} \cdot 3{,}05\,\text{W} = 36{,}9\,\text{K}$, joka on taulukon neljännen mittauksen nousu. Suurimmalla teholla vastuksen lämpötila on $22{,}0 + 58{,}2 = 80{,}2\,{}^\circ\text{C}$, mikä on uskottava kuumalle vastukselle.
 
 ## fy6-6-L2-06
 **Annettu:** taulukon mittaukset $(U;\ I)$ jännitteillä $0{,}5\,\text{V}$ … $6{,}0\,\text{V}$, erityisesti $(3{,}0\,\text{V};\ 0{,}254\,\text{A})$ ja $(6{,}0\,\text{V};\ 0{,}346\,\text{A})$
@@ -183,8 +183,8 @@ Siksi teho kasvaa vain $2{,}7$-kertaiseksi eikä $4$-kertaiseksi, kuten vakiores
 
 ## fy6-6-L3-04
 **Annettu:** jännite $U = 230\,\text{V}$; teho vain vastuksella $R_1$: $1100\,\text{W}$, sarjassa $420\,\text{W}$, rinnan $1780\,\text{W}$; sallitut tehot $1{,}4\,\text{kW}$ ($R_1$) ja $0{,}75\,\text{kW}$ ($R_2$); uusi jännite $U' = 1{,}10 \cdot 230\,\text{V}$
-**Kysytty:** vastusten resistanssit ja sen vastuksen teho jännitteellä $U'$, joka ylittää sallitun tehonsa
-**Periaate:** Vastuksen teho on $P = U^2 : R$, kun resistanssi on vakio. Vastus $R_1$ yksin ja sarjakytkentä antavat resistanssit: sarjassa kokonaisresistanssi on $R_1 + R_2 = U^2 : P_\text{s}$. Kohtaan a) rinnankytkennän rivi $1780\,\text{W}$ ei ole tarpeen vaan toimii tarkistuksena: rinnan vastusten tehot lasketaan yhteen, joten $R_2$:n teho on $1780\,\text{W} - 1100\,\text{W}$. Rinnan kummankin vastuksen yli on koko verkkojännite $U'$, joten kummankin teho on $U'^2 : R$.
+**Kysytty:** vastusten resistanssit ja ylikuormittuvan vastuksen teho jännitteellä $U'$
+**Periaate:** Vastuksen teho on $P = U^2 : R$, kun resistanssi on vakio. Resistanssit saadaan vastuksen $R_1$ tehosta yksin kytkettynä ja sarjaankytkennän tehosta: sarjassa kokonaisresistanssi on $R_1 + R_2 = U^2 : P_\text{s}$. Kohdassa a) rinnankytkennän riviä $1780\,\text{W}$ ei tarvita, mutta sitä voi käyttää tarkistukseen: rinnan vastusten tehot lasketaan yhteen, joten $R_2$:n teho on $1780\,\text{W} - 1100\,\text{W}$. Rinnan kummankin vastuksen yli on koko verkkojännite $U'$, joten kummankin teho on $U'^2 : R$.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_1 &= \dfrac{U^2}{P_1} \\ R_1 + R_2 &= \dfrac{U^2}{P_\text{s}} \\ R_2 &= \dfrac{U^2}{P_\text{s}} - R_1 \\ P' &= \dfrac{U'^2}{R} \end{aligned}$$
 **Muunnokset:** $U' = 1{,}10 \cdot 230\,\text{V} = 253\,\text{V}$ ja $1{,}4\,\text{kW} = 1400\,\text{W}$, $0{,}75\,\text{kW} = 750\,\text{W}$
 **Sijoitus:** $R_1 = \dfrac{(230\,\text{V})^2}{1100\,\text{W}} = 48{,}09\,\Omega$ ja $R_2 = \dfrac{(230\,\text{V})^2}{420\,\text{W}} - 48{,}09\,\Omega = 125{,}95\,\Omega - 48{,}09\,\Omega = 77{,}86\,\Omega$. Jännitteellä $253\,\text{V}$: $P_1' = \dfrac{(253\,\text{V})^2}{48{,}09\,\Omega} = 1331\,\text{W}$ ja $P_2' = \dfrac{(253\,\text{V})^2}{77{,}86\,\Omega} = 822\,\text{W}$
@@ -194,14 +194,14 @@ Kohdan a) resistanssit ovat $R_1 = 48{,}1\,\Omega$ ja $R_2 = 77{,}9\,\Omega$.
 
 Ylikuormittuva vastus on siis $R_2$.
 
-Pyöristetyssä tuloksessa on kaksi merkitsevää numeroa kuten sarjakytkennän tehossa $420\,\text{W}$. Se ylittää sallitun tehon $750\,\text{W}$, kun taas vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$.
+Pyöristetyssä tuloksessa on kaksi merkitsevää numeroa kuten sarjaankytkennän tehossa $420\,\text{W}$. Laskettu teho ylittää sallitun tehon $750\,\text{W}$, kun taas vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$.
 
-Vastuksessa $R_1$ muuttuu enemmän energiaa, mutta teho kasvaa kummassakin yhtä paljon ($1{,}10^2 = 1{,}21$-kertaiseksi), ja vastus $R_2$ on rajallaan jo valmiiksi: sen teho on $679\,\text{W} : 750\,\text{W} = 91\,\%$ sallitusta, vastuksen $R_1$ vain $79\,\%$.
+Vastuksessa $R_1$ muuttuu enemmän energiaa, mutta teho kasvaa kummassakin yhtä paljon ($1{,}10^2 = 1{,}21$-kertaiseksi), ja vastuksen $R_2$ teho on jo valmiiksi lähellä sallittua: se on $679\,\text{W} : 750\,\text{W} = 91\,\%$ sallitusta, vastuksen $R_1$ vain $79\,\%$.
 **Järkevyys:** Rinnankytkennän mittaus täsmää: $R_2$:n teho jännitteellä $230\,\text{V}$ on $$(230\,\text{V})^2 : 77{,}86\,\Omega = 679\,\text{W}$$, joten $1100\,\text{W} + 679\,\text{W} = 1779\,\text{W} \approx 1780\,\text{W}$. Tehon kasvukerroin tarkistuu: $679\,\text{W} \cdot 1{,}21 = 822\,\text{W}$ ja $1100\,\text{W} \cdot 1{,}21 = 1331\,\text{W}$.
 
 ## fy6-6-L3-05
 **Annettu:** lämmittimen nimellisarvot $P_\text{n} = 2{,}0\,\text{kW}$ ja $U_\text{n} = 230\,\text{V}$; pistorasian jännite $U = 230\,\text{V}$; jatkojohdon resistanssi: ohut $R_\text{o} = 2{,}4\,\Omega$, paksu $R_\text{p} = 0{,}71\,\Omega$; lämmitin ja johto sarjassa
-**Kysytty:** ohuessa johdossa sisäenergiaksi muuttuva teho $P_\text{o}$ sekä paksussa johdossa muuttuva teho $P_\text{p}$ watteina
+**Kysytty:** tehot watteina, joilla sähköenergiaa muuttuu sisäenergiaksi: ohuen johdon teho $P_\text{o}$ ja paksun johdon teho $P_\text{p}$
 **Periaate:** Lämmittimen resistanssi saadaan nimellisarvoista kaavasta $P = U^2 : R$. Jatkojohdon resistanssi on sarjassa lämmittimen kanssa, joten kokonaisresistanssi on lämmittimen ja johdon resistanssien summa ja virta on sama molemmissa. Johdon teho on Joulen lain mukaan $P = RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{L} &= \dfrac{U_\text{n}^2}{P_\text{n}} \\ U &= U_\text{L} + U_\text{j} \\ U &= (R_\text{L} + R_\text{j})I \\ I &= \dfrac{U}{R_\text{L} + R_\text{j}} \\ P_\text{j} &= R_\text{j} I^2 \end{aligned}$$
 **Muunnokset:** $P_\text{n} = 2{,}0\,\text{kW} = 2000\,\text{W}$

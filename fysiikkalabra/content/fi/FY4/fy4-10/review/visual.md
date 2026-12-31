@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c3e28031198f3bb4
+CONTENT-HASH: d28fe646fc59ecc5
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: sim-390, sim-t50/t100-390, sim-1280 (energiavärit ja selite yhtenevät), fig-1…5, 10…12, fig-row, theory-1280-2…3, stage-herata.
+- batch delta review: rows 348-361 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-10-fi row 359 (mont3.png), fy4-10-fi row 358 (mont3.png), fy4-10-kalvot row 356 (mont8.png), fy4-10-kalvot row 355 (mont8.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3defce1bb6335497
+CONTENT-HASH: 8f90c88b8c177331
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only, judged from the diff and the files it touches.
-- L1 text "the other end of the rope": removes the clash between tied and free end.
-- L2-06 option and solution now agree and the five observations are distinct; rule in c) still follows.
-- L2 echo and fit additions explain the precision and the two-point method; L3-04 depths, rounding and slope consistent, chain rows wrap.
+- Batch delta review: English L3-05 text ("does not bend behind the mountain"): uses the same verb as part c's diffraction question, instruction and answer field unchanged in meaning, no answer disclosed beyond what the task already asked.

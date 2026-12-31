@@ -11,7 +11,7 @@
 ### Suure, lukuarvo ja yksikkö
 Fysiikka kuvaa maailmaa ominaisuuksilla, joita voi mitata. Näitä ominaisuuksia sanotaan **suureiksi**. Pituus, massa, aika ja nopeus ovat suureita. Suureen arvon saa vertaamalla sitä sovittuun mittaan eli **yksikköön**. Arvo kirjoitetaan lukuarvon ja yksikön tulona eli lukuarvo kerrottuna yksiköllä, esimerkiksi kynän pituus $l = 12{,}0\,\text{cm}$. Lukuarvo ilman yksikköä ei kerro mitään. Luku 12 voisi tarkoittaa senttimetrejä, tunteja tai kilogrammoja. Suureen symboli kirjoitetaan kursiivilla ($l$, $m$, $t$). Yksikkö kirjoitetaan pystykirjaimilla ($\text{m}$, $\text{kg}$, $\text{s}$).
 
-<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Viivaimella mitataan kynän pituus. Kynän kärki on nollakohdassa ja toinen pää 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\,\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, $12{,}0$ on lukuarvo ja $\text{cm}$ on yksikkö. Viivain ja kynä on piirretty mittakaavassa. Vaakasuunnassa 1 cm on noin 39 yksikköä." style="max-width:100%;font-size:24px">
+<svg data-fig="quantity" data-style="house" viewBox="0 0 600 322" role="img" aria-label="Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Viivaimella mitataan kynän pituus. Kynän kärki on nollakohdassa ja toinen pää 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\,\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, $12{,}0$ on lukuarvo ja $\text{cm}$ on yksikkö. Viivain ja kynä on piirretty mittakaavassa." style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-2-quantity.webp" x="0" y="0" width="600" height="332.5" preserveAspectRatio="none"/>
   <foreignObject x="50.2" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="127.6" y="101.5" width="34" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
@@ -56,7 +56,7 @@ Tällä kurssilla tarvitset eniten kolmea ensimmäistä. Muut perussuureet tulev
 ### Etuliitteet ja kymmenpotenssit
 Metri sopii huoneen mittaamiseen. Se ei sovi atomille eikä Neptunukselle. Siksi yksikön eteen liitetään **etuliite**. Etuliite on kymmenpotenssin lyhenne: $1\,\text{km} = 10^{3}\,\text{m}$ ja $1\,\text{mm} = 10^{-3}\,\text{m}$. Näin syntyy **kerrannaisyksikkö** eli isompi tai pienempi yksikkö. Yleisimmät etuliitteet etenevät tuhannen kertoimen portain. Poikkeuksia ovat esimerkiksi senti $10^{-2}$ ja desi $10^{-1}$. Suuret ja pienet luvut kirjoitetaan kymmenpotenssimuodossa $a\cdot10^{n}$. Siinä $1 \le a < 10$ ja $n$ on kokonaisluku. Esimerkiksi Maan ja Auringon etäisyys on $1{,}5\cdot10^{11}\,\text{m} = 1{,}5\cdot10^{8}\,\text{km}$.
 
-<svg data-fig="prefixes" data-style="house" viewBox="0 0 600 290" role="img" aria-label="Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kertoimet nano $10^{-9}$, mikro $10^{-6}$, milli $10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Nuolten välillä kerroin kasvaa joka askeleella tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin." style="max-width:100%;font-size:24px">
+<svg data-fig="prefixes" data-style="house" viewBox="0 0 600 290" role="img" aria-label="Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kertoimet nano $10^{-9}$, mikro $10^{-6}$, milli $10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Jokaisen nuolen kohdalla kerroin kasvaa tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin." style="max-width:100%;font-size:24px">
   <rect x="22" y="54" width="52" height="58" rx="8" fill="#d0e6fb" stroke="#727e8a" stroke-width="1.75"/>
   <foreignObject x="24" y="65" width="48" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px">$\text{n}$</div></foreignObject>
   <foreignObject x="13" y="131.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10^{-9}$</div></foreignObject>
@@ -118,7 +118,7 @@ Metri sopii huoneen mittaamiseen. Se ei sovi atomille eikä Neptunukselle. Siksi
   <foreignObject x="517" y="169.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tera}$</div></foreignObject>
   <foreignObject x="522" y="217.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{Tm}$</div></foreignObject>
   <line x1="12" y1="208" x2="588" y2="208" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
-  <foreignObject x="20" y="253.5" width="560" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{yksi askel oikealle = tuhat kertaa suurempi}$</div></foreignObject>
+  <foreignObject x="20" y="253.5" width="560" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{yksi askel oikealle = tuhat kertaa niin suuri}$</div></foreignObject>
 </svg>
 
 Kun siirryt pienempään yksikköön, lukuarvo kasvaa: $4{,}2\,\text{km} = 4{,}2\cdot10^{3}\,\text{m} = 4200\,\text{m}$. Kun siirryt suurempaan yksikköön, lukuarvo pienenee. Suure pysyy samana. Vain sen kirjoitustapa muuttuu.
@@ -159,7 +159,7 @@ Kun vaihdat yksikköä, suure ei muutu. Vain sen kirjoitustapa muuttuu. Muunnos 
 
 Toiseen suuntaan $1\,\text{m} = 0{,}001\,\text{km}$, joten $350\,\text{m} = 350\cdot0{,}001\,\text{km} = 0{,}35\,\text{km}$. Tarkista tulos aina päättelemällä. Pienemmässä yksikössä lukuarvo on suurempi, koska pieniä yksiköitä tarvitaan enemmän. Pinta-alan yksikkö on kahden pituuden tulo, joten $$\begin{aligned} 1\,\text{km}^2 &= 1000\,\text{m}\cdot1000\,\text{m} \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
 
-Kun sivu on $1000$ kertaa pidempi, pinta-ala on $1000 \cdot 1000$ kertaa suurempi.
+Kun sivu on $1000$ kertaa niin pitkä, pinta-ala on $1000 \cdot 1000$ kertaa niin suuri.
 
 <svg data-fig="km2" viewBox="0 0 600 600" role="img" aria-label="Kaavakuva: neliön sivu on 1 km eli 1000 m. Neliö on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000. Ruutuja on siis 1000 · 1000 = 1 000 000 = 10^6, eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama." style="max-width:100%;font-size:24px">
   <rect x="120" y="80" width="400" height="400" fill="#eef5f9"/>
@@ -220,7 +220,7 @@ Tässä $t$ on valon kulkuaika, $s$ valon kulkema matka ja $$\begin{aligned} c &
   <foreignObject x="35" y="341.5" width="530" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{valon kulkuaika } t = 499\,\text{s} = 8{,}32\,\text{min}$</div></foreignObject>
 </svg>
 
-### Yksikkö kertoo kaavan oikeellisuuden
+### Yksikkö kertoo, voiko kaava olla oikein
 Yksiköt kerrotaan ja jaetaan samalla tavalla kuin luvut. Siksi yksiköistä näkee, voiko kaava olla oikein. Kaavassa $s = ct$ oikean puolen yksikkö on $\text{m/s}\cdot\text{s} = \text{m}$. Se on pituuden yksikkö, ja vasemmalla puolella on matka $s$. Yksiköt täsmäävät. Jos ajan laskisi kaavalla $t = cs$, yksiköksi tulisi $\text{m/s}\cdot\text{m} = \text{m}^2/\text{s}$. Se ei ole ajan yksikkö, joten kaava on väärä.
 
 Yksikkötarkastelu ei todista kaavaa oikeaksi, koska kerroin, esimerkiksi $2$ tai $\pi$, ei näy yksiköistä. Se paljastaa kuitenkin monta virhettä ennen laskemista.

@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6a539ceb756cfc2e
+CONTENT-HASH: 096d5d2710cf15f8
 
 ## Blocking
-- none
 
 ## Polish
-- content/fi-easy/FY2/fy2-5/inquiry.json:12 — sama luku on tässä "Teho" ja viimeisessä kohdassa "Teho: P = ΔE/Δt" — käytä molemmissa samaa muotoa.
+- "Kuinka monta kertaa niin paljon?" olisi selkeämpi kuin "kuinka moninkertainen määrä".
 
 ## Checked
-- Jaetut kohdat (joule; 1 kWh = 3,6 MJ) ovat lyhyempiä ja selkeämpiä, molemmissa on lukuviittaus, eikä sisältöä puutu.
-- Myöhempi kWh-vihje vastaa uutta kohtaa.
+compact delta review: items 11 and 11k, new question and criterion match the model answer (about 2.5 times).

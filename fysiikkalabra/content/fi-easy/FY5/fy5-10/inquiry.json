@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: kulkeeko kohta $P$ aallon mukana?",
-      "intro": "Testaa ennuste 1. Taajuus ja jännitys pysyvät vakioina. Paina *Käynnistä*. Anna aallon edetä ainakin kolme sekuntia. Silloin se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan. Kirjaa mittaus. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa taas.",
+      "intro": "Testaa ennuste 1. Taajuus ja jännitys pysyvät vakioina. Paina *Käynnistä*. Anna aallon edetä ainakin kolme sekuntia. Silloin se on ohittanut kohdan $P$ ja kulkenut kuvan oikeaan reunaan. Kirjaa aallon etenemä matka ja kohdan $P$ suurin poikkeama. Vaihda sitten aallon lajiksi pitkittäinen, käynnistä uudelleen ja kirjaa samat lukemat.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",

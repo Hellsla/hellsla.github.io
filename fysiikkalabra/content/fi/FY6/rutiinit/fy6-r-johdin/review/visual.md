@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9c505c0559ea65ef
+CONTENT-HASH: 1866c339d7b48f5d
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- [Minor] content/fi, fi-easy captures, resistanssi Sijoitus: at 360 px the product wraps after "·", leaving the fraction on an indented second line; write it as one fraction.
-- [Minor] content/fi Järkevyys: "lyhyt, paksu ja hyvää johdetta" reads stiffly; write "Lyhyen, paksun ja hyvin johtavan johtimen resistanssi on pieni."
+- [Minor] resistanssi Sijoitus — product wraps after the dot at 360 px (earlier finding) — write it as one fraction.
 
 ## Checked
-- Added µΩ·m conversion sentence renders without clipping.
-- Opened the fi, en and fi-easy 360 px card captures (solution open) of fy6-r-johdin; diff since ab16879b.
-- Rendered FY6-rutiinit pages (three languages; 360, 768, 1280 px, all details opened): no horizontal overflow, broken images or KaTeX errors (scripted, not viewed).
+Batch delta review of the FY6 language pass: 'tuloksen yksikkö on pituuden yksikkö'. No captures; judged from diff and text. The rest stands on the previous PASS.

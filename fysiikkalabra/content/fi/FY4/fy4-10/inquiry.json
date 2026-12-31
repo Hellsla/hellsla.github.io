@@ -155,7 +155,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 1: täysin kimmoton törmäys",
-   "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee tarranauhat, vaunun 1 massaksi $0{,}40\\,\\text{kg}$ ja nopeudeksi $0{,}60\\,\\text{m/s}$ ja jättää vaunun 2 levolle. Ennen törmäystä kokonaisliikemäärä on silloin $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja liike-energia $0{,}072\\,\\text{J}$ (lukemat *Ennen*). Muuta vain vaunun 2 massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunut ovat tarttuneet yhteen.",
+   "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: valittuina ovat tarranauhat, vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on paikallaan. Ennen törmäystä kokonaisliikemäärä on silloin $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja liike-energia $0{,}072\\,\\text{J}$ (lukemat *Ennen*). Muuta vain vaunun 2 massaa. Paina joka kerta *Käynnistä* ja kirjaa mittaus, kun vaunut ovat tarttuneet yhteen.",
    "initial": {
     "tyyppi": "tarra",
     "m1": "0.4",
@@ -236,7 +236,7 @@
    "stage": "tutki",
    "type": "experiment",
    "title": "Koe 2: kimmoisa törmäys",
-   "intro": "Testaa toinen ennuste. Alkutila valitsee jousipuskurin, vaunun 1 massaksi $0{,}40\\,\\text{kg}$ ja nopeudeksi $0{,}60\\,\\text{m/s}$ ja jättää vaunun 2 levolle. Muuta vain vaunun 2 massaa, esimerkiksi arvoihin $0{,}20$, $0{,}40$ ja $0{,}60\\,\\text{kg}$. Kirjaa mittaus, kun törmäys on ohi.",
+   "intro": "Testaa toinen ennuste. Paina *Alkutila*: valittuna on jousipuskuri, vaunun 1 massa on $0{,}40\\,\\text{kg}$ ja nopeus $0{,}60\\,\\text{m/s}$, ja vaunu 2 on paikallaan. Muuta vain vaunun 2 massaa, esimerkiksi arvoihin $0{,}20$, $0{,}40$ ja $0{,}60\\,\\text{kg}$. Kirjaa mittaus, kun törmäys on ohi.",
    "initial": {
     "tyyppi": "kimmoisa",
     "m1": "0.4",
@@ -322,7 +322,7 @@
    "type": "experiment",
    "title": "Koe 3: räjähdys",
    "optional": true,
-   "intro": "Testaa kolmas ennuste. Alkutila valitsee räjähdyksen ja vaunun 1 massaksi $0{,}40\\,\\text{kg}$. Vaunut ovat aluksi levossa. Muuta vain vaunun 2 massaa ja kirjaa mittaus, kun vaunut ovat irronneet toisistaan.",
+   "intro": "Testaa kolmas ennuste. Paina *Alkutila*: valittuna on räjähdys, ja vaunun 1 massa on $0{,}40\\,\\text{kg}$. Vaunut ovat aluksi levossa. Muuta vain vaunun 2 massaa ja kirjaa mittaus, kun vaunut ovat irronneet toisistaan.",
    "initial": {
     "tyyppi": "rajahdys",
     "m1": "0.4",
@@ -382,10 +382,10 @@
    ],
    "prompt": "Selitä simulaation lukemien avulla, mikä säilyy kaikissa törmäyksissä ja mikä vain kimmoisassa. Selitä sitten Newtonin kolmannen lain avulla, miksi vaunun 1 menettämä liikemäärä on yhtä suuri kuin vaunun 2 saama liikemäärä.",
    "criteria": [
-    "Vastaus kertoo simulaation lukemien avulla, että kokonaisliikemäärä oli sama ennen ja jälkeen kummassakin kokeessa.",
-    "Vastaus kertoo, että liike-energia säilyi kimmoisassa törmäyksessä mutta pieneni täysin kimmottomassa, ja sanoo, mihin energia meni.",
-    "Vastaus perustelee säilymisen sillä, että puskurit työntävät vaunuja yhtä suurilla vastakkaissuuntaisilla voimilla yhtä kauan, joten impulssit ja liikemäärien muutokset ovat yhtä suuret ja vastakkaissuuntaiset.",
-    "Vastaus mainitsee ehdon: ulkoiset voimat eivät muuta liikemäärää, koska paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta."
+    "Kerroin simulaation lukemien avulla, että kokonaisliikemäärä oli sama ennen ja jälkeen kummassakin kokeessa.",
+    "Kerroin, että liike-energia säilyi kimmoisassa törmäyksessä mutta pieneni täysin kimmottomassa, ja sanoin, mihin energia meni.",
+    "Perustelin säilymisen sillä, että puskurit työntävät vaunuja yhtä suurilla vastakkaissuuntaisilla voimilla yhtä kauan, joten impulssit ja liikemäärien muutokset ovat yhtä suuret ja vastakkaissuuntaiset.",
+    "Mainitsin ehdon: ulkoiset voimat eivät muuta liikemäärää, koska paino ja tukivoima kumoavat toisensa ja kitka jätetään huomiotta."
    ],
    "model": "Kokeessa 1 vaunut tarttuivat yhteen. Mallin arvoissa kokonaisliikemäärä oli $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ sekä ennen että jälkeen kaikilla vaunun 2 massoilla, mutta liike-energia pieneni, esimerkiksi $0{,}072\\,\\text{J}$:sta $0{,}036\\,\\text{J}$:iin, kun vaunut olivat samanmassaiset. Tarranauha muutti osan liike-energiasta sisäenergiaksi. Kokeessa 2 törmäys oli kimmoisa: mallin arvoissa sekä kokonaisliikemäärä $0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ että liike-energia $0{,}072\\,\\text{J}$ säilyivät joka rivillä. Liikemäärä säilyy, koska puskurit työntävät vaunuja Newtonin kolmannen lain mukaan yhtä suurilla vastakkaissuuntaisilla voimilla $\\overline{F}$ ja $-\\overline{F}$ saman ajan $\\Delta t$. Vaunun 2 liikemäärä kasvaa impulssin $\\overline{F}\\,\\Delta t$ verran ja vaunun 1 liikemäärä muuttuu saman verran vastakkaiseen suuntaan. Tämä pätee, koska ulkoiset voimat eivät muuta liikemäärää: paino ja radan tukivoima kumoavat toisensa, ja kitka on jätetty huomiotta."
   },
@@ -470,7 +470,7 @@
      "feedback": "Massojen suhde on väärin päin: tuloksen mukaan raskas vene liikkuisi nopeammin kuin poika. Veneen nopeus on $\\dfrac{50\\,\\text{kg} \\cdot 2{,}4\\,\\text{m/s}}{120\\,\\text{kg}}$."
     }
    ],
-   "solution": "**Annettu:** pojan massa $m_\\text{p} = 50\\,\\text{kg}$, veneen massa $m_\\text{v} = 120\\,\\text{kg}$, pojan nopeus hypyn jälkeen laituriin nähden $v_\\text{p}' = 2{,}4\\,\\text{m/s}$; alussa molemmat levossa\n\n**Kysytty:** veneen nopeus $v_\\text{v}'$ yksikössä $\\text{m/s}$\n\n**Periaate:** Valitaan systeemiksi poika ja vene ja positiiviseksi suunnaksi pojan hypyn suunta. Ponnistuksessa poika ja vene työntävät toisiaan yhtä suurilla vastakkaissuuntaisilla voimilla, jotka ovat sisäisiä voimia. Vaakasuunnassa ei vaikuta muita voimia kuin veden vastus, joka jätetään lyhyen ponnistuksen ajalta huomiotta, joten vaakasuuntainen kokonaisliikemäärä säilyy. Alussa se on nolla, joten tilanne on räjähdys.\n\n**Kaava:** $0 = m_\\text{p} v_\\text{p}' + m_\\text{v} v_\\text{v}'$, joten $v_\\text{v}' = -\\dfrac{m_\\text{p} v_\\text{p}'}{m_\\text{v}}$\n\n**Muunnokset:** Massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $v_\\text{v}' = -\\dfrac{50 \\cdot 2{,}4}{120} \\cdot \\dfrac{\\text{kg}\\cdot\\text{m/s}}{\\text{kg}} = -1{,}0\\,\\text{m/s}$\n\n**Vastaus:** $1{,}0\\,\\text{m/s}$ poispäin laiturista, kaksi merkitsevää numeroa kuten nopeudessa $2{,}4\\,\\text{m/s}$. Miinusmerkki kertoo, että vene liikkuu vastakkaiseen suuntaan kuin poika.\n\n**Järkevyys:** Vene on $2{,}4$ kertaa niin raskas kuin poika, joten sen nopeus on $2{,}4$ kertaa pienempi: $2{,}4\\,\\text{m/s} : 2{,}4 = 1{,}0\\,\\text{m/s}$."
+   "solution": "**Annettu:** pojan massa $m_\\text{p} = 50\\,\\text{kg}$, veneen massa $m_\\text{v} = 120\\,\\text{kg}$, pojan nopeus hypyn jälkeen laituriin nähden $v_\\text{p}' = 2{,}4\\,\\text{m/s}$; alussa molemmat levossa\n\n**Kysytty:** veneen nopeus $v_\\text{v}'$ yksikössä $\\text{m/s}$\n\n**Periaate:** Valitaan systeemiksi poika ja vene ja positiiviseksi suunnaksi pojan hypyn suunta. Ponnistuksessa poika ja vene työntävät toisiaan yhtä suurilla vastakkaissuuntaisilla voimilla, jotka ovat sisäisiä voimia. Vaakasuunnassa ei vaikuta muita voimia kuin veden vastus, joka jätetään lyhyen ponnistuksen ajalta huomiotta, joten vaakasuuntainen kokonaisliikemäärä säilyy. Alussa se on nolla, joten tilanne on räjähdys.\n\n**Kaava:** $0 = m_\\text{p} v_\\text{p}' + m_\\text{v} v_\\text{v}'$, joten $v_\\text{v}' = -\\dfrac{m_\\text{p} v_\\text{p}'}{m_\\text{v}}$\n\n**Muunnokset:** Massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $v_\\text{v}' = -\\dfrac{50 \\cdot 2{,}4}{120} \\cdot \\dfrac{\\text{kg}\\cdot\\text{m/s}}{\\text{kg}} = -1{,}0\\,\\text{m/s}$\n\n**Vastaus:** $1{,}0\\,\\text{m/s}$ poispäin laiturista, kaksi merkitsevää numeroa kuten nopeudessa $2{,}4\\,\\text{m/s}$. Miinusmerkki kertoo, että vene liikkuu vastakkaiseen suuntaan kuin poika.\n\n**Järkevyys:** Vene on $2{,}4$ kertaa niin raskas kuin poika, joten sen nopeus saadaan jakamalla pojan nopeus luvulla $2{,}4$: $2{,}4\\,\\text{m/s} : 2{,}4 = 1{,}0\\,\\text{m/s}$."
   },
   {
    "id": "tehtavat",
@@ -533,10 +533,10 @@
    "title": "3. Selitä",
    "prompt": "Selitä liikemäärän ja liike-energian avulla, miksi biljardin lyöntipallo pysähtyy, kun se osuu suoraan levossa olevaan samanlaiseen palloon. Mitä tapahtuisi, jos pallot olisivat savea ja jäisivät kiinni toisiinsa?",
    "criteria": [
-    "Vastaus kertoo, että liikemäärä säilyy, koska pallot työntävät toisiaan yhtä suurilla vastakkaissuuntaisilla voimilla ja pöydän kitkan impulssi on törmäyksen aikana merkityksettömän pieni.",
-    "Vastaus kertoo, että biljardipallojen törmäys on lähes kimmoisa, joten myös liike-energia säilyy.",
-    "Vastaus perustelee, että samanmassaisilla palloilla kumpikin ehto täyttyy vain, kun pallot vaihtavat nopeuksia.",
-    "Vastaus kertoo, että savipallot jatkaisivat yhdessä puolella alkunopeudesta ja puolet liike-energiasta muuttuisi sisäenergiaksi."
+    "Kerroin, että liikemäärä säilyy, koska pallot työntävät toisiaan yhtä suurilla vastakkaissuuntaisilla voimilla ja pöydän kitkan impulssi on törmäyksen aikana merkityksettömän pieni.",
+    "Kerroin, että biljardipallojen törmäys on lähes kimmoisa, joten myös liike-energia säilyy.",
+    "Perustelin, että samanmassaisilla palloilla kumpikin ehto täyttyy vain, kun pallot vaihtavat nopeuksia.",
+    "Kerroin, että savipallot jatkaisivat yhdessä puolella alkunopeudesta ja puolet liike-energiasta muuttuisi sisäenergiaksi."
    ],
    "model": "Törmäyksessä pallot työntävät toisiaan yhtä suurilla vastakkaissuuntaisilla voimilla saman ajan, joten niiden liikemäärien muutokset ovat yhtä suuret ja vastakkaissuuntaiset. Pöydän kitkan impulssi on lyhyen törmäyksen aikana merkityksettömän pieni, joten kokonaisliikemäärä säilyy. Samanmassaisilla palloilla tämä tarkoittaa, että nopeuksien summa säilyy: $v_1' + v_2' = v$. Biljardipallot ovat kovia, ja niiden törmäys on lähes kimmoisa, joten myös liike-energia säilyy: $v_1'^2 + v_2'^2 = v^2$. Molemmat ehdot täyttyvät vain, jos toinen pallo on törmäyksen jälkeen levossa. Lyöntipallo ei voi kulkea toisen läpi, joten lyöntipallo pysähtyy ja toinen jatkaa nopeudella $v$. Jos pallot olisivat savea ja jäisivät kiinni toisiinsa, liikemäärä säilyisi edelleen, mutta sama liikemäärä jakautuisi kaksinkertaiselle massalle: pallot jatkaisivat yhdessä nopeudella $\\tfrac12 v$. Liike-energiaa olisi silloin enää puolet, ja toinen puoli muuttuisi saven sisäenergiaksi."
   },

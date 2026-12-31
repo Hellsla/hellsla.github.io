@@ -92,11 +92,11 @@
         },
         {
           "text": "Laite toimii pienellä suojajännitteellä, joten siinä ei ole vaarallista jännitettä lainkaan.",
-          "feedback": "Tämä kuvaa luokkaa III, jossa laite toimii pienellä suojajännitteellä. Luokan II laite kytketään verkkojännitteeseen $230\\,\\text{V}$, ja sen suoja on eristyksessä."
+          "feedback": "Tämä kuvaa luokkaa III, jossa laite toimii pienellä suojajännitteellä. Luokan II laite kytketään verkkojännitteeseen $230\\,\\text{V}$, ja sen suojaus perustuu eristykseen."
         },
         {
-          "text": "Laitteen kuori on tiivis ja vesitiivis, joten sitä voi käyttää turvallisesti suihkussa.",
-          "feedback": "Suojausluokka kertoo suojauksesta sähköiskua vastaan, ei kosteudenkestosta. Märkätilaan sopivuus määräytyy muiden merkintöjen mukaan, eikä luokan II hiustenkuivaajaa saa silti käyttää suihkussa."
+          "text": "Laitteen kuori on vesitiivis, joten sitä voi käyttää turvallisesti suihkussa.",
+          "feedback": "Suojausluokka kertoo suojauksesta sähköiskua vastaan, ei kosteudenkestosta. Märkätilaan sopivuus määräytyy muiden merkintöjen mukaan, eikä luokan II hiustenkuivaajaa saa käyttää suihkussa."
         },
         {
           "text": "Laitteessa on kaksinkertainen eristys, joten kuori ei tule jännitteiseksi yhden vian takia.",
@@ -169,7 +169,7 @@
     {
       "id": "fy6-15-L2-03",
       "level": 2,
-      "text": "Voimajohdon johtimen ja maadoitetun pylvään välinen jännite on suurimmillaan $90\\,\\text{kV}$. Ilman läpilyöntilujuus on $3{,}0\\,\\text{MV/m}$. Kuinka pitkä ilmaväli johtimen ja pylvään välillä vähintään tarvitaan, jottei ilma lyö läpi, kun kenttää välissä pidetään tasaisena? Laske laskennallinen alaraja. Vastaa senttimetreinä.",
+      "text": "Voimajohdon johtimen ja maadoitetun pylvään välinen jännite on suurimmillaan $90\\,\\text{kV}$. Ilman läpilyöntilujuus on $3{,}0\\,\\text{MV/m}$. Kuinka pitkä ilmaväli johtimen ja pylvään välillä vähintään tarvitaan, jottei ilma lyö läpi, kun kenttää välissä pidetään tasaisena? Laske ilmavälin alaraja tällä mallilla. Vastaa senttimetreinä.",
       "answer": 3.0,
       "unit": "cm",
       "tolerance": 0.02
@@ -185,7 +185,7 @@
     {
       "id": "fy6-15-L2-05",
       "level": 2,
-      "text": "Taulukossa on neljän tilanteen virtatien resistanssi $R$, kun ihminen koskettaa jännitteistä osaa ja kosketusjännite on $230\\,\\text{V}$ (esimerkkiaineisto).\n\nVirran vaikutukset (IEC 60479-1:n tyyppiset suuntaa antavat arvot): tuntokynnys $0{,}5\\,\\text{mA}$, irrottamiskynnys $10\\,\\text{mA}$, hengitys vaikeutuu $30\\,\\text{mA}$ ja kammiovärinän vaara yli $50\\,\\text{mA}$.\n\na) Laske kehon läpi kulkeva virta jokaisessa tilanteessa ja kerro, mikä virran vaikutus on kyseessä.\n\nb) Kuinka moninkertainen virta on kylpyammeessa verrattuna kuivaan ihoon ja kumikenkiin?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Taulukossa on neljän tilanteen virtatien resistanssi $R$, kun ihminen koskettaa jännitteistä osaa ja kosketusjännite on $230\\,\\text{V}$ (esimerkkiaineisto).\n\nVirran vaikutukset (IEC 60479-1:n tyyppiset suuntaa antavat arvot): tuntokynnys $0{,}5\\,\\text{mA}$, irrottamiskynnys $10\\,\\text{mA}$, hengitys vaikeutuu $30\\,\\text{mA}$ ja kammiovärinän vaara yli $50\\,\\text{mA}$.\n\na) Laske kehon läpi kulkeva virta jokaisessa tilanteessa ja kerro, miten virta vaikuttaa ihmiseen.\n\nb) Kuinka moninkertainen virta on kylpyammeessa verrattuna tilanteeseen, jossa iho on kuiva ja jalassa on kumikengät?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
@@ -275,7 +275,7 @@
     {
       "id": "fy6-15-L2-08",
       "level": 2,
-      "text": "Kuvaajassa on keittiön pistorasiaryhmään kytkettyjen laitteiden yhteisteho ajan funktiona $30\\,\\text{min}$:n ajan (esimerkkiaineisto). Ryhmä on suojattu $16\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri on silloin ryhmäjohdon virta, ja ylittääkö se sulakkeen nimellisvirran? Vastaa virta ampeereina.",
+      "text": "Kuvaajassa on keittiön pistorasiaryhmään kytkettyjen laitteiden yhteisteho ajan funktiona $30\\,\\text{min}$:n ajan (esimerkkiaineisto). Ryhmä on suojattu $16\\,\\text{A}$:n sulakkeella, ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri on silloin ryhmäjohdon virta, ja ylittääkö se sulakkeen nimellisvirran? Anna virta ampeereina.",
       "figure": "fy6-15/ex-kuorma",
       "answer": 17.3913,
       "unit": "A",
@@ -314,13 +314,13 @@
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 153.3, "feedback": "Virta kulkee muunkin kuin kehon läpi. Mitä virtatiellä on sen kanssa sarjassa?"}
+        {"value": 153.3, "feedback": "Virta kulkee muunkin kuin kehon läpi. Mitkä muut resistanssit ovat kehon kanssa sarjassa?"}
       ]
     },
     {
       "id": "fy6-15-L3-03",
       "level": 3,
-      "text": "Kuvaajassa on maan potentiaali maahan pudonneen johtimen ympärillä laskennallisessa mallissa. Ihminen seisoo jalat $1{,}0\\,\\text{m}$:n päässä toisistaan suoraan kosketuskohdasta poispäin: lähempi jalka on $2{,}0\\,\\text{m}$:n ja kauempi $3{,}0\\,\\text{m}$:n etäisyydellä. Virtatien resistanssi jalasta toiseen kenkineen on $4{,}0\\,\\text{k}\\Omega$.\n\nLue tarvittavat arvot kuvaajasta. Kuinka suuri virta kulkee jalasta toiseen? Vastaa milliampeereina.",
+      "text": "Kuvaajassa on maan potentiaali maahan pudonneen johtimen ympärillä laskennallisessa mallissa. Ihmisen jalat ovat $1{,}0\\,\\text{m}$:n päässä toisistaan, ja ne ovat samalla suoralla kosketuskohdan kanssa: lähempi jalka on $2{,}0\\,\\text{m}$:n ja kauempi $3{,}0\\,\\text{m}$:n etäisyydellä. Virtatien resistanssi jalasta toiseen kenkineen on $4{,}0\\,\\text{k}\\Omega$.\n\nLue tarvittavat arvot kuvaajasta. Kuinka suuri virta kulkee jalasta toiseen? Vastaa milliampeereina.",
       "figure": "fy6-15/ex-askel",
       "answer": 50.0,
       "unit": "mA",
@@ -329,7 +329,7 @@
     {
       "id": "fy6-15-L3-04",
       "level": 3,
-      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla sen jälkeen, kun lämpötila oli vakiintunut (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa kehittyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon, ja sovita pisteisiin origon kautta kulkeva suora. Määritä sen kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja tulee vastaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Jatkojohto lämpenee, kun siinä kulkee virta. Johdon johtimien yhteenlaskettu resistanssi on $0{,}40\\,\\Omega$. Johdon kuoren lämpötilan nousu $\\Delta T$ ympäristöön nähden mitattiin eri virroilla sen jälkeen, kun lämpötila oli vakiintunut (esimerkkiaineisto). Oleta, että lämpötilan nousu riippuu johdossa kehittyvästä lämpötehosta samalla tavalla kaikilla virroilla.\n\na) Laske lämpöteho $P = RI^2$ jokaiselle virralle ja piirrä pisteet $(P,\\, \\Delta T)$. Perustele kuvaajasta, että lämpötilan nousu on suoraan verrannollinen lämpötehoon, ja sovita pisteisiin origon kautta kulkeva suora. Määritä sen kulmakerroin $k$ yksikössä $\\text{K/W}$.\n\nb) Johdon eriste kestää enintään $50\\,\\text{K}$:n lämpötilan nousun. Laske virta, jolla tämä raja saavutetaan. Vastaa ampeereina.\n\nc) Päättele laskemalla, riittääkö $16\\,\\text{A}$:n sulake suojaamaan johtoa ylikuumenemiselta. Entä $25\\,\\text{A}$:n sulake?\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "kind": [
         "data",
         "graph",
@@ -367,7 +367,7 @@
     {
       "id": "fy6-15-L3-05",
       "level": 3,
-      "text": "Pyykinkoneen suojamaadoitusjohdin on katkennut, joten koneen runko ei ole maadoitettu. Lämmitysvastuksen eristys on alkanut heikentyä: jos vaihejohdin vuotaa eristyksen läpi runkoon, vuotopolun resistanssi $R_\\text{e}$ on sarjassa runkoa koskettavan ihmisen kanssa. Eristysresistanssi mitattiin kahden viikon välein (esimerkkiaineisto).\n\nOletetaan, että märällä lattialla seisova ihminen koskettaa runkoa ja hänen virtatiensä resistanssi on $R_\\text{k} = 1{,}5\\,\\text{k}\\Omega$. Jännite on $230\\,\\text{V}$, ja vikavirtasuoja laukeaa, kun maahan kulkeva virta ylittää $30\\,\\text{mA}$.\n\na) Laske ihmisen läpi kulkeva virta jokaisena mittausviikkona.\n\nb) Missä mittauksessa vikavirtasuoja laukeaa? Perustele aineistosta, miksi vikavirtasuoja ei silti yksin tee tilanteesta turvallista aiemmilla viikoilla.\n\nc) Laske suurin eristysresistanssi $R_\\text{e}$, jolla vikavirtasuoja vielä laukeaa. Vastaa kiloohmeina.\n\nKirjoita vastauslaatikkoon kohdan c) tulos.",
+      "text": "Pyykinkoneen suojamaadoitusjohdin on katkennut, joten koneen runko ei ole maadoitettu. Lämmitysvastuksen eristys on alkanut heikentyä: jos vaihejohtimesta vuotaa virtaa eristyksen läpi runkoon, vuotopolun resistanssi $R_\\text{e}$ on sarjassa runkoa koskettavan ihmisen kanssa. Eristysresistanssi mitattiin kahden viikon välein (esimerkkiaineisto).\n\nOletetaan, että märällä lattialla seisova ihminen koskettaa runkoa ja hänen virtatiensä resistanssi on $R_\\text{k} = 1{,}5\\,\\text{k}\\Omega$. Jännite on $230\\,\\text{V}$, ja vikavirtasuoja laukeaa, kun maahan kulkeva virta ylittää $30\\,\\text{mA}$.\n\na) Laske ihmisen läpi kulkeva virta jokaisena mittausviikkona.\n\nb) Missä mittauksessa vikavirtasuoja laukeaa? Perustele aineistosta, miksi vikavirtasuoja ei silti yksin tee tilanteesta turvallista aiemmilla viikoilla.\n\nc) Laske suurin eristysresistanssi $R_\\text{e}$, jolla vikavirtasuoja vielä laukeaa. Vastaa kilo-ohmeina.\n\nKirjoita vastauslaatikkoon kohdan c) tulos.",
       "kind": [
         "data",
         "model",
@@ -377,7 +377,7 @@
       "unit": "kΩ",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.667, "feedback": "Tämä on koko virtatien resistanssi. Mikä osa siitä kuuluu muille osille?"}
+        {"value": 7.667, "feedback": "Tämä on koko virtatien resistanssi. Kuinka suuri osa siitä on ihmisen virtatien resistanssia?"}
       ],
       "data": {
         "caption": "Lämmitysvastuksen eristysresistanssi $R_\\text{e}$",

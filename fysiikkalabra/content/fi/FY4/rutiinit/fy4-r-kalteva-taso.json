@@ -24,7 +24,7 @@
    "kysymys": "Kuinka suuri on tukivoima?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: tukivoima $N$.",
-    "**Periaate.** Kappale ei liiku eikä kiihdy rinnettä vastaan kohtisuorassa suunnassa. Siksi tukivoima on yhtä suuri kuin painon tätä suuntaa vastaava komponentti $G_y$.",
+    "**Periaate.** Kappale ei liiku eikä kiihdy rinnettä vastaan kohtisuorassa suunnassa. Siksi tukivoima on yhtä suuri kuin painon rinnettä vastaan kohtisuora komponentti $G_y$.",
     "**Kaava.** $N=G_y=mg\\cos\\alpha$",
     "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kulma asteina.",
     "**Sijoitus.** $N={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\cos {{alpha}}^\\circ$",
@@ -40,10 +40,10 @@
   }
  },
  "virheet": {
-  "kt-vaihdettu": "Käytit kosinia. Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\\alpha$ vastakkainen sivu: käytä siniä.",
+  "kt-vaihdettu": "Käytit kosinia. Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\\alpha$ vastainen kateetti: käytä siniä.",
   "kt-massa": "Sijoitit massan painon paikalle. Komponentti lasketaan painosta $G=mg$, joka on newtoneina.",
   "kt-paino": "Tämä on koko paino. Rinteen suuntainen komponentti on vain osa siitä: kerro paino kulman $\\alpha$ sinillä.",
-  "kn-vaihdettu": "Käytit siniä. Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\\alpha$ viereinen sivu: käytä kosinia.",
+  "kn-vaihdettu": "Käytit siniä. Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\\alpha$ viereinen kateetti: käytä kosinia.",
   "kn-paino": "Tämä on koko paino. Rinteellä tukivoima on vain painon rinnettä vastaan kohtisuoran komponentin suuruinen.",
   "kn-massa": "Sijoitit massan painon paikalle. Komponentti lasketaan painosta $G=mg$."
  }

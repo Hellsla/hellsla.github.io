@@ -486,7 +486,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "2. Difference of orders of magnitude",
-      "prompt": "The order of magnitude of the size of object $\\text{A}$ is $10^{3}\\,\\text{m}$ and that of object $\\text{B}$ is $10^{8}\\,\\text{m}$. How many times larger is $\\text{B}$, to the accuracy of an order of magnitude?",
+      "prompt": "The order of magnitude of the size of object $\\text{A}$ is $10^{3}\\,\\text{m}$ and that of object $\\text{B}$ is $10^{8}\\,\\text{m}$. How many times larger is $\\text{B}$ than $\\text{A}$, to the accuracy of an order of magnitude?",
       "choices": [
         {
           "text": "About $5$ times larger",

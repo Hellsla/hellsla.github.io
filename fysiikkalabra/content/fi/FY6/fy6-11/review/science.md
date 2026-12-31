@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 62813165e6f4dcd5
+CONTENT-HASH: 8126f0151e00dff6
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and the model answer's last sentence, which also gives the model's range. Recomputed 5,0·10⁴ N/C, 100 µN and 200 µN, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: read all 19 changed rows of this item in their context. Centimetres left in d make E a hundredth, millimetres a thousandth, so the corrected factors 100 and 1000 go the right way; double distance halves E at constant voltage; field uniform far from the plate ends; the electron's weight is negligible. Criteria against the model answers.
+- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.

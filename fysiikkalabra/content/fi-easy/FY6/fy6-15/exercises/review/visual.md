@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9a387afbfec9e82c
+CONTENT-HASH: a00437dfcca8e240
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- own 390 px captures of the current preview, solutions, answers and option feedback open: fy6-15 L1-08, L2-08, L2-09.
-- no horizontal overflow, no KaTeX error on these.
+Batch delta review of the B 1220 content corrections (fi-easy): the shoe safety sentence in the solution (row 92). Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

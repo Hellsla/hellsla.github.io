@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3035d9302f5fa8c1
+CONTENT-HASH: ff9c78b7f11f09d1
 
 ## Blocking
-- Ei.
+None.
 
 ## Polish
-- fi aika-kerto: "Ajassa varaus jaetaan virralla" on kömpelö; esim. "Ajan saat jakamalla varauksen virralla".
-- aika: Sijoitus-vaihe ei näytä jakoa 60:lla eikä sekunteja yhtälönä, vaan sanallisena.
+None.
 
 ## Checked
-Luettu: pohja, fi/fi-easy/en-tekstit, paketin OTOS-rivit ja 360 px:n kaappaukset (ratkaisu auki, kolme kieltä). Yksi taito (Q = It molempiin suuntiin), palvelee fy6-1:tä; min/s-ansa sopiva; virhepalautteet nimeävät virheen antamatta vastausta; ei vihjettä ennen yritystä; vaihtelu pinnallista.
+Batch delta review of the FY6 language pass: the minutes feedback; clear, same question. The rest stands on the previous PASS.

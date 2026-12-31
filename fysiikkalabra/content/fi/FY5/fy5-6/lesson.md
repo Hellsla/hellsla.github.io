@@ -141,12 +141,12 @@ Rata on yhden kierroksen matka, joten $2\pi r = vT$. Siis $vT = 3{,}0 \cdot 10^{
 ```
 
 ### Geostationaarinen rata
-Geostationaarinen satelliitti kiertää päiväntasaajan yläpuolella samaan suuntaan kuin Maa pyörii, ja sen kiertoaika on sama kuin Maan pyörähdysaika, $23\,\text{h}\;56\,\text{min}$. Siksi se näyttää pysyvän taivaalla paikallaan, ja lautasantennin voi suunnata siihen kerran. Koska kiertoaika määrää radan säteen, kaikki geostationaariset satelliitit kiertävät samalla korkeudella, noin $35\,800\,\text{km}$:n korkeudella.
+Geostationaarinen satelliitti kiertää päiväntasaajan yläpuolella samaan suuntaan kuin Maa pyörii, ja sen kiertoaika on sama kuin Maan pyörähdysaika, $23\,\text{h}\;56\,\text{min}$. Siksi se näyttää pysyvän taivaalla paikallaan, ja riittää, että lautasantenni suunnataan siihen kerran. Koska kiertoaika määrää radan säteen, kaikki geostationaariset satelliitit kiertävät samalla korkeudella, noin $35\,800\,\text{km}$:n korkeudella.
 
 ## Painottomuus
 Avaruusasemalla astronautit leijuvat, ja vaaka näyttäisi nollaa. Syy ei ole painovoiman puuttuminen. ISS:n korkeudella $420\,\text{km}$ gravitaatiovoiman antama kiihtyvyys on $\tfrac{\gamma M}{r^2} \approx 8{,}6\,\text{m/s}^2$, noin $88\,\%$ maanpinnan arvosta. Astronauttiin, jonka massa on $70\,\text{kg}$, vaikuttaa siis noin $605\,\text{N}$:n paino eli Maan gravitaatiovoima $F$, kun maanpinnalla se olisi $687\,\text{N}$.
 
-Asema ja astronautti ovat vapaassa pudotuksessa: kumpaankin vaikuttaa vain gravitaatio, ja kumpikin saa saman kiihtyvyyden kohti Maata. Koska ne putoavat samalla tavalla, lattia ei paina astronauttia eikä vaaka joudu tukemaan häntä, joten tukivoima on nolla. **Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: kappaleeseen vaikuttaa vain gravitaatio, ja se putoaa samalla kiihtyvyydellä kuin ympäristönsä. Tukivoima on nolla, vaikka paino vaikuttaa koko ajan.**
+Asema ja astronautti ovat vapaassa pudotuksessa: kumpaankin vaikuttaa vain gravitaatio, ja kumpikin saa saman kiihtyvyyden kohti Maata. Koska ne putoavat samalla tavalla, lattia ei paina astronauttia eikä vaaka joudu tukemaan häntä, joten tukivoima on nolla. **Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: kappaleeseen vaikuttaa vain gravitaatio, ja se putoaa samalla kiihtyvyydellä kuin ympäristönsä. Tukivoima on nolla, vaikka paino vaikuttaa koko ajan.**
 
 <svg data-fig="paino" viewBox="0 0 600 380" role="img" aria-label="Kaksi voimakuviota samassa mittakaavassa. Vasemmalla astronautti seisoo vaa&#x27;alla Maan pinnalla, ja hänet on piirretty suorakulmiona: gravitaatiovoima F (paino) osoittaa keskipisteestä alas ja vaa&#x27;an tukivoima N alapinnasta ylös, yhtä pitkinä, joten kiihtyvyys on nolla. Oikealla sama astronautti avaruusasemalla: ainoa voima on noin 12 prosenttia lyhyempi gravitaatiovoima F, tukivoimaa ei ole, ja oranssi kiihtyvyysnuoli a osoittaa alas kohti Maata kappaleen vieressä. Asema putoaa samalla kiihtyvyydellä, joten lattia ei paina astronauttia." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-6-paino.webp" x="1.2" y="1.2" width="597" height="386.8" preserveAspectRatio="none"/>
@@ -162,14 +162,14 @@ Asema ja astronautti ovat vapaassa pudotuksessa: kumpaankin vaikuttaa vain gravi
 
 <figure class="unit-photo"><img src="pics/fy5/iss-from-soyuz.webp" alt="Kansainvälinen avaruusasema aurinkopaneeleineen mustaa avaruutta vasten. Alla näkyy Maan pilvinen pinta."><figcaption>Kansainvälinen avaruusasema ISS kuvattuna Sojuz-aluksesta lokakuussa 2018. Asema on koko ajan vapaassa pudotuksessa kohti Maata, mutta sen ratanopeus on niin suuri, että se ei osu Maahan.</figcaption></figure>
 
-Saman tilan voi kokea hetken maan päälläkin: hypyn aikana, vapaasti putoavassa hississä tai lentokoneessa, joka lentää moottorit säädettyinä heittoliikkeen rataa. Painottomuutta ei selitä mikään gravitaation kumoava "keskipakoisvoima". Jos jokin voima kumoaisi gravitaation, kokonaisvoima olisi nolla, ja asema jatkaisi suoraan eteenpäin eikä kiertäisi Maata.
+Saman tilan voi kokea hetken maan päälläkin: hypyn aikana, vapaasti putoavassa hississä tai lentokoneessa, joka lentää heittoliikkeen rataa moottorien teho sopivasti säädettynä. Painottomuutta ei selitä mikään gravitaation kumoava "keskipakoisvoima". Jos jokin voima kumoaisi gravitaation, kokonaisvoima olisi nolla, ja asema jatkaisi suoraan eteenpäin eikä kiertäisi Maata.
 
 ## Milloin ympyrämalli pätee
 Tasaisen ympyräliikkeen malli on yksinkertaistus. Se kuvaa satelliitin liikettä hyvin, kun
 
 - keskuskappale on paljon massiivisempi kuin satelliitti, joten sitä voidaan pitää paikallaan pysyvänä,
 - muiden kappaleiden gravitaatio ja ilmanvastus ovat niin pieniä, että vain keskuskappaleen gravitaatio vaikuttaa,
-- satelliitin nopeus on juuri sen radan säteen ympyräradan nopeus, jolloin etäisyys keskipisteestä pysyy vakiona.
+- satelliitin nopeus on juuri se, jonka ympyrärata tällä etäisyydellä vaatii, jolloin etäisyys keskipisteestä pysyy vakiona.
 
 Todellisessa satelliitin liikkeessä on aina pieniä poikkeamia mallista. Matalalla radalla ohut yläilmakehä jarruttaa liikettä, Kuun ja Auringon gravitaatio vetää satelliittia, eikä Maan massa jakaudu täsmälleen pallosymmetrisesti, koska Maa on navoiltaan hieman litistynyt. Yläilmakehän jarrutuksen vuoksi esimerkiksi ISS:n rataa nostetaan ajoittain rakettimoottoreilla.
 
@@ -277,11 +277,11 @@ T &= \frac{2\pi r}{v}
 ## Yleinen virhekäsitys
 "Avaruudessa ei ole painovoimaa, siksi astronautit leijuvat." Väite on väärä. ISS:n korkeudella gravitaatio on lähes yhtä voimakas kuin maanpinnalla, ja juuri se pitää aseman radallaan. Ilman gravitaatiota asema lentäisi suoraan pois. Astronautit leijuvat, koska he ja asema putoavat vapaasti samalla kiihtyvyydellä.
 
-Toinen virhe on sijoittaa kaavaan $v = \sqrt{\tfrac{\gamma M}{r}}$ korkeus $h$ eikä etäisyyttä Maan keskipisteestä $r = R + h$. ISS:lle se antaisi nopeudeksi noin $31\,\text{km/s}$, nelinkertaisen todelliseen verrattuna. Kolmas virhe on luulla, että raskaan satelliitin täytyy kiertää nopeammin: suurempi massa saa suuremman gravitaatiovoiman, mutta se tarvitsee myös suuremman voiman kääntyäkseen, joten massa supistuu pois.
+Toinen virhe on sijoittaa kaavaan $v = \sqrt{\tfrac{\gamma M}{r}}$ korkeus $h$ eikä etäisyyttä Maan keskipisteestä $r = R + h$. ISS:lle se antaisi nopeudeksi noin $31\,\text{km/s}$, nelinkertaisen todelliseen verrattuna. Kolmas virhe on luulla, että raskaan satelliitin täytyy kiertää nopeammin: raskaampaan satelliittiin vaikuttaa suurempi gravitaatiovoima, mutta se tarvitsee myös suuremman voiman kääntyäkseen, joten massa supistuu pois.
 
 ## Tiivistelmä
 - Satelliittiin vaikuttaa vain keskuskappaleen gravitaatiovoima. Se on kokonaisvoima, joka antaa ympyräradalla normaalikiihtyvyyden: $\gamma \tfrac{Mm}{r^2} = \tfrac{mv^2}{r}$.
 - Ympyräradan ratanopeus on $v = \sqrt{\tfrac{\gamma M}{r}}$ ja kiertoaika $T = \tfrac{2\pi r}{v}$. Satelliitin massa ei vaikuta, ja kauempana kiertävä satelliitti on hitaampi ja sen kiertoaika on pidempi.
 - Radan säde mitataan keskuskappaleen keskipisteestä: $r = R + h$.
-- Painottomuus on tuettomuutta ja yhteistä vapaata putoamista: gravitaatio vaikuttaa, mutta tukivoima on nolla.
+- Painottomuus tarkoittaa, että kappaletta ei tue mikään ja se putoaa vapaasti yhdessä ympäristönsä kanssa: gravitaatio vaikuttaa, mutta tukivoima on nolla.
 - Ympyrämalli pätee, kun keskuskappale on paljon satelliittia massiivisempi, muut voimat ovat pieniä ja rata on lähes ympyrä.

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ed886b7674323be8
+CONTENT-HASH: 1c60b5673611e5c3
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: the opened model answer (docs/audits/2026-12-30-117-5-kokeet-fy5-fy6, puhelin390 and kannettava1280 -mallivastaus) opened; new table readable, nothing clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson figure description, kalvot); theory-1280-1.

@@ -95,8 +95,8 @@ Eri tuotantotapoja vertaillaan samoilla kysymyksillä:
 
 - **Hinta:** kuinka paljon sähkön tuottaminen maksaa.
 - **Teho:** kuinka suuri yksi voimala on.
-- **Kuljetettavuus:** voiko energialähteen tuoda voimalaan, kuten polttoaineen. Tai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on.
-- **Varastoitavuus:** polttoaineen ja vesialtaan voi varastoida. Tuulta ja auringonsäteilyä ei voi.
+- **Kuljetettavuus:** voiko energialähteen, kuten polttoaineen, tuoda voimalaan? Vai pitääkö voimala rakentaa sinne, missä tuuli tai virtaava vesi on?
+- **Varastoitavuus:** polttoainetta voi varastoida ja vettä voi kerätä altaaseen. Tuulta ja auringonsäteilyä ei voi varastoida.
 - **Turvallisuus:** onnettomuuden vaikutus ja riski.
 - **Ympäristö:** päästöt, maankäyttö, luonto ja jätteet.
 
@@ -149,7 +149,7 @@ E = P \cdot t
 missä $E$ on tuotettu energia, $P$ voimalan teho ja $t$ aika. Jos teho on kilowatteina ja aika tunteina, energia on kilowattitunteina. Tavallisessa $365$ vuorokauden vuodessa on $t = 8760\,\text{h}$. Karkausvuodessa eli vuodessa, jossa on $366$ vuorokautta, on $8784\,\text{h}$. Tämän luvun esimerkkilaskuissa käytetään tavallisen vuoden pituutta, jos muuta ei kerrota. Suuret energiat ilmoitetaan usein gigawattitunteina ja teravattitunteina: $1\,\text{GWh} = 10^{6}\,\text{kWh}$ ja $1\,\text{TWh} = 10^{9}\,\text{kWh}$.
 
 ```pysahdy
-Voimala tuottaa vakioteholla $2{,}0\,\text{MW}$ ajan $3\,\text{h}$. Kuinka paljon energiaa se tuottaa?
+Voimala toimii $3\,\text{h}$ vakioteholla $2{,}0\,\text{MW}$. Kuinka paljon energiaa se tuottaa?
 ---
 Energia on teho kertaa aika: $E = P \cdot t$.
 Siis $E = 2{,}0\,\text{MW} \cdot 3\,\text{h} = 6{,}0\,\text{MWh}$.
@@ -206,9 +206,9 @@ Tuuli vaihtelee, joten voimala ei tuota nimellisteholla koko ajan. Osuus on $1{,
 ```
 
 ### Suuruusluokat
-Yhden voimalan teho voi olla tuhat kertaa suurempi kuin toisen. Siksi suuruusluokkia vertaillaan kymmenen potensseilla. Katso kuvan vaaka-akselia. Kun siirryt pystyviivalta seuraavalle, teho kasvaa kymmenkertaiseksi. Pisteiden välimatka kertoo siis, montako kertaa teho kasvaa kymmenkertaiseksi.
+Yhden voimalan teho voi olla tuhatkertainen toisen voimalan tehoon verrattuna. Siksi suuruusluokkia vertaillaan kymmenen potensseilla. Katso kuvan vaaka-akselia. Kun siirryt pystyviivalta seuraavalle, teho kasvaa kymmenkertaiseksi. Pisteiden välimatka kertoo siis, montako kertaa teho kasvaa kymmenkertaiseksi.
 
-<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="Kuvassa on voimalaitosten tehoja yhdellä vaakasuoralla akselilla. Akseli on logaritminen: jokainen väli on kymmenkertainen edelliseen. Omakotitalon aurinkopaneelit ovat noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viivan päässä oman pisteensä yläpuolella. Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla." style="max-width:100%;font-size:24px">
+<svg data-fig="unit-power" viewBox="0 0 600 368" role="img" aria-label="Kuvassa on voimalaitosten tehoja yhdellä vaakasuoralla akselilla. Akseli on logaritminen: jokainen väli on kymmenkertainen edelliseen. Omakotitalon aurinkopaneelit ovat noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viivan päässä oman pisteensä yläpuolella. Olkiluoto 3:n teho on noin 320-kertainen tuulivoimalaan verrattuna, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla." style="max-width:100%;font-size:24px">
   <line x1="44" y1="24" x2="44" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="122" y1="24" x2="122" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="200" y1="24" x2="200" y2="292" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -274,7 +274,7 @@ Tuulivoimalan nimellisteho on $5{,}0\,\text{MW}$. Se tuottaa vuoden aikana sähk
 
 **Tunnetut ja kysytty.** Energia $E = 14\,\text{GWh}$, aika $t = 8760\,\text{h}$ ja nimellisteho $P_\text{nim} = 5{,}0\,\text{MW}$.
 
-Kysytään keskiteho $P_\text{ka}$ ja sen osuus nimellistehosta.
+Kysytään keskitehoa $P_\text{ka}$ ja sen osuutta nimellistehosta.
 
 <!-- vaihe -->
 
@@ -328,4 +328,4 @@ Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatella
 - Voimaloita kuvataan ominaisuuksilla, jotka eivät sulje toisiaan pois: sääriippuvainen (tuuli, aurinko), hyvin säädettävä (vesi, polttoaine) ja yleensä tasaisesti ajettava perusvoima (ydinvoima).
 - Vakioteholla tuotettu energia on $E = P \cdot t$. Jos teho vaihtelee, $P$ on keskiteho. Keskiteho on vuosienergia jaettuna vuoden tuntimäärällä $8760\,\text{h}$.
 - Voimaloita vertaillaan hinnan, tehon, kuljetettavuuden, varastoitavuuden, turvallisuuden ja ympäristövaikutusten mukaan.
-- Suuruusluokat vertaillaan kymmenen potensseilla. Olkiluoto 3:n nimellisteho on yli kolmesataa kertaa tuulivoimalan nimellisteho.
+- Suuruusluokkia vertaillaan kymmenen potensseilla. Olkiluoto 3:n nimellisteho on yli kolmesataa kertaa tuulivoimalan nimellisteho.

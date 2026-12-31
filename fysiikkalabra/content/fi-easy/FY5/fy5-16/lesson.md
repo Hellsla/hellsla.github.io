@@ -325,7 +325,7 @@ Kysytään kuulonsuojainten vähimmäisvaimennusta $\Delta L$.
 ## Tiivistelmä
 
 - Melu on ei-toivottua tai haitallista ääntä. Kuulolle haitallinen annos riippuu sekä tasosta että ajasta.
-- Työmelun toiminta-arvot $80\,\text{dB(A)}$ ja $85\,\text{dB(A)}$ käynnistävät työnantajan velvollisuuksia. Ne eivät ole turvallisuusrajoja. Raja-arvoa $87\,\text{dB(A)}$ ei saa ylittää, kun kuulonsuojaimet otetaan huomioon.
+- Työmelun toiminta-arvot $80\,\text{dB(A)}$ ja $85\,\text{dB(A)}$ käynnistävät työnantajan velvollisuuksia. Ne eivät ole turvallisuusrajoja. Raja-arvoa $87\,\text{dB(A)}$ ei saa ylittää, kun kuulonsuojainten vaimennus otetaan huomioon.
 - Ylempää toiminta-arvoa vastaa $8\,\text{h}$ tasolla $85\,\text{dB(A)}$. Jokainen $3\,\text{dB}$:n nousu puolittaa vertailuajan, jossa sama energia-annos kertyy: $t_\text{v} = t_0 / 2^{\,n}$.
 - Melua torjutaan lähteessä, kulkutiellä (etäisyys, este, vaimentavat pinnat) ja korvalla (kuulonsuojaimet koko altistuksen ajan).
 - Kovat pinnat heijastavat ja pehmeät vaimentavat ääntä. Jälkikaiunta-aika on aika, jossa taso laskee $60\,\text{dB}$.

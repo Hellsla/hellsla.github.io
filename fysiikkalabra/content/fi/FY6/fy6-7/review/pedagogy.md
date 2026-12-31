@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2149115c77e4dcb7
+CONTENT-HASH: ef9412e1b65a026a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: rounded sauna and kettle savings (470, 120 kWh) agree across options, feedback, solution and model answer; the thermostat assumption is clear and placed with the sauna example; the bill answer to the cent with its reason reads well; approved figures not re-judged.
+Batch delta review of the FY6 language pass: the changed feedback, task text, hint, model and criteria in context; clear, same questions. The rest stands on the previous PASS.

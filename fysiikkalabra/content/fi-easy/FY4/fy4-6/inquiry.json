@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lankun kallistaminen",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan. Laatikko liukuu, kun kuvaajan piste muuttuu renkaaksi ja kitkavoima pienenee. Painamalla *Käynnistä* näet liukumisen. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen kulma, jolla se liukuu.",
+      "intro": "Testaa ensimmäinen ennuste. Paina *Alkutila*: pintapari on puu puulla ja massa on $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan. Laatikko liukuu, kun kuvaajan piste muuttuu renkaaksi ja kitkavoima pienenee. Painamalla *Käynnistä* näet liukumisen. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen kulma, jolla se liukuu.",
       "initial": {
         "pinta": "puu",
         "m": "2",
@@ -192,7 +192,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: massa muuttuu",
-      "intro": "Testaa toinen ennuste. Alkutila valitsee puu puulla -pinnat ja kulman $35^\\circ$, jolla laatikko liukuu. Muuta vain massaa. Kirjaa mittaus kaikilla kolmella massalla. Voit katsoa liukumisen painamalla *Käynnistä*.",
+      "intro": "Testaa toinen ennuste. Paina *Alkutila*: pintapari on puu puulla ja kulma on $35^\\circ$. Tällä kulmalla laatikko liukuu. Muuta vain massaa. Kirjaa mittaus kaikilla kolmella massalla. Voit katsoa liukumisen painamalla *Käynnistä*.",
       "initial": {
         "pinta": "puu",
         "alpha": 35,

@@ -43,7 +43,7 @@
      "f": false
     },
     {
-     "p": "**B:** $N < G$. Naru kantaa painosta vain pystykomponenttinsa verran, ei puolta (D)."
+     "p": "**B:** $N < G$. Naru kannattelee painosta vain jännitysvoiman pystykomponentin verran, ei puolta (D)."
     }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista sitten simulaatiolla."
@@ -140,7 +140,7 @@
      "fig": "kalvo/puck-fbd"
     }
    ],
-   "notes": "Kitka jätetään tässä huomiotta. Anna oppilaiden piirtää voimakuvio ennen paljastusta."
+   "notes": "Kitka jätetään tässä huomiotta. Anna opiskelijoiden piirtää voimakuvio ennen paljastusta."
   },
   {
    "type": "muistiinpano",
@@ -191,7 +191,7 @@
      "fig": "kalvo/push-fbd", "crop": "135 30 300 350"
     }
    ],
-   "notes": "Vertaa vetoon: sama voiman suuruus, eri suunta. Kysy ennen voimakuviota, mitkä voimat tulevat."
+   "notes": "Vertaa vetoon: sama voiman suuruus, eri suunta. Kysy ennen voimakuviota, mitkä voimat siihen piirretään."
   },
   {
    "type": "ennusta",
@@ -372,7 +372,7 @@
      "f": "s"
     }
    ],
-   "notes": "Oppilaat päättelevät ensin N:n ja G:n järjestyksen kaikissa kolmessa. Kysy vielä: entä kiihtyvässä hississä?"
+   "notes": "Opiskelijat päättelevät ensin N:n ja G:n järjestyksen kaikissa kolmessa. Kysy vielä: entä kiihtyvässä hississä?"
   }
  ]
 }

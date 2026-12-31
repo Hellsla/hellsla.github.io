@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fdfdbca2ba0b956b
+CONTENT-HASH: c324aa57ae0323fe
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the two-figure reason for the 38 % resistance increase (uncertainty of a difference) is understandable and the conclusion is unchanged.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review of the FY6 language pass: the changed task texts, the distractor reason, solutions in context; values and keys unchanged. The rest stands on the previous PASS.

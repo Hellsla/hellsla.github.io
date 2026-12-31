@@ -19,7 +19,7 @@
   }
  },
  "virheet": {
-  "ei-neliota": "Säde korotetaan toiseen: $g=\\gamma M/R^2$.",
+  "ei-neliota": "Säde korotetaan toiseen potenssiin: $g=\\gamma M/R^2$.",
   "nurin": "Massa kasvattaa ja säde pienentää putoamiskiihtyvyyttä. Tarkista, kumpi on osoittajassa."
  }
 }

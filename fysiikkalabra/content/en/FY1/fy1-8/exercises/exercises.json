@@ -35,7 +35,7 @@
     {
       "id": "fy1-8-L1-04",
       "level": 1,
-      "text": "The length of a table is measured five times with a ruler: $24.1\\,\\text{cm}$, $24.4\\,\\text{cm}$, $24.0\\,\\text{cm}$, $24.3\\,\\text{cm}$ and $24.2\\,\\text{cm}$. The uncertainty is estimated as half of the range of the measurements. How large is the uncertainty?",
+      "text": "The length of a book is measured five times with a ruler: $24.1\\,\\text{cm}$, $24.4\\,\\text{cm}$, $24.0\\,\\text{cm}$, $24.3\\,\\text{cm}$ and $24.2\\,\\text{cm}$. The uncertainty is estimated as half of the range of the measurements. How large is the uncertainty?",
       "answer": 0.2,
       "unit": "cm",
       "tolerance": 0.02,

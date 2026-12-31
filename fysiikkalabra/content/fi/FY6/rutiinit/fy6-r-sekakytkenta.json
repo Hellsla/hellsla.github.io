@@ -12,7 +12,7 @@
     "**Muunnos.** Muunnoksia ei tarvita, kaikki ovat ohmeina.",
     "**Sijoitus.** $R_{23}=\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, ja $R={{r1}}\\,\\Omega+R_{23}$",
     "**Vastaus.** $R={{a}}\\,\\Omega$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
-    "**Järkevyys.** Kokonaisresistanssi on suurempi kuin $R_1$. Rinnankytkentä on pienempi kuin kumpikaan haara."
+    "**Järkevyys.** Kokonaisresistanssi on suurempi kuin $R_1$. Rinnankytkennän resistanssi on pienempi kuin kummankaan haaran resistanssi."
    ],
    "kuva_alt": "Kytkentäkaavio: jännitelähde, vastus R1 ja sen jälkeen rinnan vastukset R2 ja R3."
   },
@@ -32,9 +32,9 @@
   }
  },
  "virheet": {
-  "resistanssi-sarjassa": "Kaikki laskettiin sarjaan. $R_2$ ja $R_3$ ovat rinnan.",
+  "resistanssi-sarjassa": "Laskit niin kuin kaikki vastukset olisivat sarjassa. $R_2$ ja $R_3$ ovat rinnan.",
   "resistanssi-kaanteis": "Laskit käänteisluvut yhteen mutta et kääntänyt tulosta. $R_{23}$ on summan $1:R_2+1:R_3$ käänteisluku.",
-  "virta-sarjassa": "Kaikki vastukset laskettiin sarjaan. $R_2$ ja $R_3$ ovat rinnan.",
+  "virta-sarjassa": "Laskit niin kuin kaikki vastukset olisivat sarjassa. $R_2$ ja $R_3$ ovat rinnan.",
   "virta-vain-r1": "Päävirta kulkee koko kytkennän läpi. Käytä kokonaisresistanssia."
  }
 }

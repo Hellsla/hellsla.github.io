@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f62679d49eff8d0
+CONTENT-HASH: 3e8f61fc820fb88c
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: suuruusluokan rajan $\sqrt{10}$ selitys on selkeä ja viittaa luvun nimeen; ei kuvakaappauksia.
+- Batch delta review: easy Finnish wrong-answer feedback: "inversely proportional to the square of the distance" is the correct term, names the relation to check and does not give the distance.

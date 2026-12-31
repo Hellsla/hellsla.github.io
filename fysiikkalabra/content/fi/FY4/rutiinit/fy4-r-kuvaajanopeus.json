@@ -3,7 +3,7 @@
  "nimi": "Nopeus (t, x)-kuvaajasta",
  "variantit": {
   "paikka": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Missä kärry A on hetkellä $t={{t}}\\,\\text{s}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja hetki $t={{t}}\\,\\text{s}$. Kysytty: kärryn A paikka $x$ tällä hetkellä.",
@@ -17,7 +17,7 @@
    "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa. Kärry A lähtee hetkellä 0 s paikasta 0 m ja on hetkellä 10 s paikassa 60 m. Kärry B lähtee paikasta 40 m ja on hetkellä 10 s paikassa 20 m."
   },
   "hetki": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Millä hetkellä kärry B on paikassa $x={{x}}\\,\\text{m}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja paikka $x={{x}}\\,\\text{m}$. Kysytty: hetki $t$, jolloin kärry B on tässä paikassa.",
@@ -31,7 +31,7 @@
    "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa. Kärry A lähtee hetkellä 0 s paikasta 0 m ja on hetkellä 10 s paikassa 60 m. Kärry B lähtee paikasta 40 m ja on hetkellä 10 s paikassa 20 m."
   },
   "paikka2": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Missä kärry A on hetkellä $t={{t}}\\,\\text{s}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja hetki $t={{t}}\\,\\text{s}$. Kysytty: kärryn A paikka $x$ tällä hetkellä.",
@@ -45,7 +45,7 @@
    "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa. Kärry A lähtee hetkellä 0 s paikasta 10 m ja on hetkellä 10 s paikassa 50 m. Kärry B lähtee paikasta 70 m ja on hetkellä 10 s paikassa 40 m."
   },
   "hetki2": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Millä hetkellä kärry B on paikassa $x={{x}}\\,\\text{m}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja paikka $x={{x}}\\,\\text{m}$. Kysytty: hetki $t$, jolloin kärry B on tässä paikassa.",
@@ -59,7 +59,7 @@
    "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa. Kärry A lähtee hetkellä 0 s paikasta 10 m ja on hetkellä 10 s paikassa 50 m. Kärry B lähtee paikasta 70 m ja on hetkellä 10 s paikassa 40 m."
   },
   "paikka3": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry A jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Missä kärry A on hetkellä $t={{t}}\\,\\text{s}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja hetki $t={{t}}\\,\\text{s}$. Kysytty: kärryn A paikka $x$ tällä hetkellä.",
@@ -73,7 +73,7 @@
    "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa. Kärry A lähtee hetkellä 0 s paikasta 20 m ja on hetkellä 10 s paikassa 100 m. Kärry B lähtee paikasta 100 m ja on hetkellä 10 s paikassa 30 m."
   },
   "hetki3": {
-   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Kärry B jatkaa samalla nopeudella myös kuvaajan viimeisen hetken jälkeen.",
    "kysymys": "Millä hetkellä kärry B on paikassa $x={{x}}\\,\\text{m}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: kuvaaja ja paikka $x={{x}}\\,\\text{m}$. Kysytty: hetki $t$, jolloin kärry B on tässä paikassa.",

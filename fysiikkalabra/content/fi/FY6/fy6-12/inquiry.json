@@ -55,17 +55,17 @@
       "prompt": "Protoni lähtee levosta positiiviselta levyltä ja kulkee negatiiviselle levylle. Levyjen välinen jännite pidetään samana, $500\\,\\text{V}$, mutta levyjen väli kaksinkertaistetaan. Miten käy protonin liike-energialle sen saapuessa negatiiviselle levylle?",
       "choices": [
         {
-          "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksi kertaa pidemmän matkan.",
+          "text": "Liike-energia kaksinkertaistuu, koska protoni kiihtyy kaksinkertaisen matkan.",
           "feedback": "Mallissa käy toisin: liike-energia on $500\\,\\text{eV}$ kaikilla levyjen väleillä. Kun jännite pysyy samana, suurempi väli tekee kentästä heikomman, $E = U : d$. Voima puolittuu ja matka kaksinkertaistuu, joten työ $qEd = qU$ pysyy samana."
         },
         {
           "text": "Liike-energia puolittuu, koska kenttä heikkenee puoleen.",
-          "feedback": "Kenttä heikkenee puoleen, mutta mallin arvot näyttävät, että liike-energia on silti $500\\,\\text{eV}$. Heikompi voima vaikuttaa kaksi kertaa pidemmän matkan, joten työ $qEd$ on sama. Ratkaisevaa on potentiaaliero $U$, ei pelkkä kenttä."
+          "feedback": "Kenttä heikkenee puoleen, mutta mallin arvot näyttävät, että liike-energia on silti $500\\,\\text{eV}$. Heikompi voima vaikuttaa kaksinkertaisen matkan, joten työ $qEd$ on sama. Ratkaisevaa on potentiaaliero $U$, ei pelkkä kenttä."
         },
         {
           "text": "Liike-energia pysyy samana, koska energia riippuu vain potentiaalierosta.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$ levyjen välistä riippumatta, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
+          "feedback": "Mallissa käy juuri näin: liike-energia on $500\\,\\text{eV}$, olipa levyjen väli mikä tahansa, vaikka kenttä ja kiihdytysaika muuttuvat. Kenttä tekee työn $qEd = qU$, joka riippuu vain varauksesta ja potentiaalierosta."
         }
       ]
     },
@@ -79,7 +79,7 @@
         "after": "koe-2",
         "min": 2
       },
-      "prompt": "Levyjen välinen jännite on $500\\,\\text{V}$. Protoni lähtee levosta positiiviselta levyltä ja elektroni levosta negatiiviselta levyltä, ja kumpikin kulkee toiselle levylle. Miten niiden liike-energiat vertautuvat perillä?",
+      "prompt": "Levyjen välinen jännite on $500\\,\\text{V}$. Protoni lähtee levosta positiiviselta levyltä ja elektroni levosta negatiiviselta levyltä, ja kumpikin kulkee toiselle levylle. Kummalla on perillä suurempi liike-energia, vai ovatko liike-energiat yhtä suuret?",
       "choices": [
         {
           "text": "Protonin liike-energia on suurempi, koska sen massa on paljon suurempi.",
@@ -92,7 +92,7 @@
         {
           "text": "Liike-energiat ovat yhtä suuret, koska varausten suuruudet ovat samat ja potentiaaliero on sama.",
           "correct": true,
-          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektroni on perillä noin $43$ kertaa nopeampi, koska sen massa on paljon pienempi."
+          "feedback": "Mallissa käy juuri näin: kumpikin saa $500\\,\\text{eV}$, vaikka elektroni kulkee kohti suurempaa ja protoni kohti pienempää potentiaalia. Nopeudet eroavat paljon: elektronin nopeus on perillä noin $43$-kertainen protonin nopeuteen verrattuna, koska sen massa on paljon pienempi."
         },
         {
           "text": "Elektroni ei saa liike-energiaa, koska negatiivinen varaus liikkuisi vain kohti pienempää potentiaalia.",
@@ -106,15 +106,15 @@
       "type": "sim",
       "text": "Valitse hiukkanen, jännite ja levyjen väli ja päästä hiukkanen irti. Seuraa voimaa, nopeutta ja energiapylväitä, kun hiukkanen kulkee levystä toiseen.",
       "howto": "*Päästä irti* vapauttaa hiukkasen levosta: protoni ja alfahiukkanen lähtevät positiiviselta levyltä, elektroni negatiiviselta. *Alusta* palauttaa hiukkasen lähtölevylle, ja liukusäätimen tai hiukkasen vaihto tekee saman. Harmaat katkoviivat ovat tasapotentiaalipintoja potentiaaleineen; vihreät nuolet ovat sähkökentän $\\overline{E}$ kenttäviivoja; negatiivinen levy on nollakohta. Punainen nuoli on hiukkaseen vaikuttava voima ja sininen sen nopeus. Punaisen nuolen pituus ei ole mittakaavassa: nuoli näyttää vain voiman suunnan. Sininen nuoli pitenee nopeuden kasvaessa; eri ajojen nuolia ei voi verrata keskenään. Harmaat pisteet näyttävät hiukkasen paikan yhtä pitkin aikavälein: kasvava väli kertoo kiihtyvästä liikkeestä. Pylväät näyttävät potentiaalienergian $E_\\text{p}$ ja liike-energian $E_\\text{k}$ elektronivoltteina. Elektronin liike näytetään $40$ kertaa hitaampana kuin protonin ja alfahiukkasen; vertaa todellisia aikoja lukemista. *Nopeus* muuttaa vain esityksen tahtia.",
-      "model": "Levyjen välissä kenttä on homogeeninen ja levyjen ulkopuolella nolla. Hiukkanen lähtee levosta, ja siihen vaikuttaa vain sähköinen voima: painovoima jätetään pois, koska se on mallin kentissä vähintään miljardeja kertoja pienempi. Levyt ovat tyhjiössä, eikä hiukkanen säteile energiaa. Nopeudet jäävät alle $7\\,\\%$ valon nopeudesta, joten liike-energia on $\\tfrac{1}{2}mv^2$. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
-      "calc": "Kentänvoimakkuus on $E = U : d$ ja voima $F = |q|E$, joten kiihtyvyys on vakio $a = F : m$. Ohjelma laskee liikkeen lyhyin aika-askelin vakiokiihtyvyyden kaavoilla, kunnes hiukkanen osuu toiseen levyyn, ja laskee liike-energian nopeudesta:\n\n$$E_\\text{k} = \\frac{1}{2}mv^2$$\n\nPotentiaali on $V = Ex$, kun $x$ on etäisyys negatiivisesta levystä, ja potentiaalienergia $E_\\text{p} = qV$, missä elektronille $q = -e$. Energiat muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Ohjelma ei käytä kaavaa $E_\\text{k} = |q|U$; se seuraa voimasta ja matkasta."
+      "model": "Levyjen välissä kenttä on homogeeninen ja levyjen ulkopuolella nolla. Hiukkanen lähtee levosta, ja siihen vaikuttaa vain sähköinen voima: painovoima jätetään pois, koska se on mallin kentissä alle miljardisosa sähköisestä voimasta. Levyt ovat tyhjiössä, eikä hiukkanen säteile energiaa. Nopeudet jäävät alle $7\\,\\%$ valon nopeudesta, joten liike-energia on $\\tfrac{1}{2}mv^2$. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+      "calc": "Sähkökentän voimakkuus on $E = U : d$ ja voima $F = |q|E$, joten kiihtyvyys on vakio $a = F : m$. Ohjelma laskee liikkeen lyhyin aika-askelin vakiokiihtyvyyden kaavoilla, kunnes hiukkanen osuu toiseen levyyn, ja laskee liike-energian nopeudesta:\n\n$$E_\\text{k} = \\frac{1}{2}mv^2$$\n\nPotentiaali on $V = Ex$, kun $x$ on etäisyys negatiivisesta levystä, ja potentiaalienergia $E_\\text{p} = qV$, missä elektronille $q = -e$. Energiat muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Ohjelma ei käytä kaavaa $E_\\text{k} = |q|U$; se seuraa voimasta ja matkasta."
     },
     {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: muuta levyjen väliä",
-      "intro": "Testaa ennuste 1. Hiukkanen on protoni ja jännite $500\\,\\text{V}$; muuta vain levyjen väliä. Päästä protoni irti ja kirjaa lukemat, kun se on perillä, ainakin kahdella välillä, esimerkiksi $2{,}5\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $10{,}0\\,\\text{cm}$. Mitkä lukemat muuttuvat ja mikä ei?",
+      "intro": "Testaa ennuste 1. Hiukkanen on protoni ja jännite $500\\,\\text{V}$; muuta vain levyjen väliä. Tee koe ainakin kahdella levyjen välisellä etäisyydellä, esimerkiksi $2{,}5\\,\\text{cm}$, $5{,}0\\,\\text{cm}$ ja $10{,}0\\,\\text{cm}$. Päästä protoni joka kerta irti ja kirjaa lukemat, kun se on perillä. Mitkä lukemat muuttuvat ja mikä ei?",
       "initial": {
         "U": 500,
         "d": 5,
@@ -163,7 +163,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vaihda hiukkasta",
-      "intro": "Testaa ennuste 2. Jännite on $500\\,\\text{V}$ ja levyjen väli $5{,}0\\,\\text{cm}$; vaihda vain hiukkasta. Päästä hiukkanen irti ja kirjaa lukemat, kun se on perillä, ainakin protonille ja elektronille, mieluiten myös alfahiukkaselle, jonka varaus on $+2e$. Kumpi lukema ratkaisee energian, varaus vai massa?",
+      "intro": "Testaa ennuste 2. Jännite on $500\\,\\text{V}$ ja levyjen väli $5{,}0\\,\\text{cm}$; vaihda vain hiukkasta. Päästä hiukkanen irti ja kirjaa lukemat, kun se on perillä, ainakin protonille ja elektronille, mieluiten myös alfahiukkaselle, jonka varaus on $+2e$. Kumpi ratkaisee hiukkasen saaman liike-energian, varaus vai massa?",
       "initial": {
         "U": 500,
         "d": 5,
@@ -218,11 +218,11 @@
       "prompt": "Kirjoita taulukoidesi perusteella: miten levyjen väli vaikuttaa kenttään, kiihdytysaikaan ja liike-energiaan, kun jännite pysyy samana? Miten protonin, elektronin ja alfahiukkasen liike-energiat ja nopeudet eroavat, ja mistä erot johtuvat? Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "model": "Kun levyjen väli kasvaa jännitteen pysyessä $500\\,\\text{V}$:ssa, kenttä heikkenee, esimerkiksi $20\\,000\\,\\text{V/m}$:stä $5000\\,\\text{V/m}$:iin, ja kiihdytys kestää kauemmin, mutta protonin liike-energia on perillä aina $500\\,\\text{eV}$. Heikompi voima vaikuttaa pidemmän matkan, joten työ $qEd = qU$ pysyy samana. Protoni ja elektroni saavat saman $500\\,\\text{eV}$, koska varausten suuruus on sama, mutta elektroni on perillä noin $13\\,000\\,\\text{km/s}$:n ja protoni noin $310\\,\\text{km/s}$:n nopeudella, koska elektronin massa on paljon pienempi. Alfahiukkanen saa $1000\\,\\text{eV}$, koska sen varaus on kaksinkertainen. Energian ratkaisevat varaus ja potentiaaliero, nopeuden lisäksi massa. Arvot ovat mallin laskemia.",
       "criteria": [
-        "Vastaus kertoo, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelee sen taulukon luvuilla.",
-        "Vastaus kertoo, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
-        "Vastaus kertoo, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
-        "Vastaus kertoo, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
-        "Vastaus kertoo, että luvut ovat mallin arvoja eivätkä mittauksia."
+        "Kerroin, että liike-energia pysyy samana, kun vain levyjen väli muuttuu, ja perustelin sen taulukon luvuilla.",
+        "Kerroin, että suurempi väli heikentää kenttää ja pidentää kiihdytysaikaa.",
+        "Kerroin, että protoni ja elektroni saavat saman energian mutta elektronin nopeus on paljon suurempi pienemmän massan vuoksi.",
+        "Kerroin, että kaksinkertainen varaus antaa kaksinkertaisen energian.",
+        "Kerroin, että luvut ovat mallin arvoja eivätkä mittauksia."
       ]
     },
     {
@@ -267,8 +267,8 @@
           "feedback": "Oikein. Elektroni siirtyy suurempaan potentiaaliin, mutta sen varaus on negatiivinen, joten potentiaalienergia pienenee. Juuri siksi elektroni lähtee itsestään liikkeelle kohti positiivista levyä ja saa liike-energian $4{,}8 \\cdot 10^{-17}\\,\\text{J} = 300\\,\\text{eV}$."
         },
         {
-          "text": "Jännite pitää jakaa levyjen välillä, koska potentiaalienergia riippuu kentänvoimakkuudesta.",
-          "feedback": "Potentiaalienergian muutos on $q\\Delta V$, eikä se riipu levyjen välistä. Levyjen väli tarvittaisiin kentänvoimakkuuteen $E = U : d$, mutta sitä ei tässä kysytä. Virhe on varauksen etumerkissä."
+          "text": "Jännite pitää jakaa levyjen etäisyydellä, koska potentiaalienergia riippuu sähkökentän voimakkuudesta.",
+          "feedback": "Potentiaalienergian muutos on $q\\Delta V$, eikä se riipu levyjen välistä. Levyjen väli tarvittaisiin sähkökentän voimakkuuteen $E = U : d$, mutta sitä ei tässä kysytä. Virhe on varauksen etumerkissä."
         },
         {
           "text": "Lasku on oikein: elektroni siirtyy suurempaan potentiaaliin, joten sen potentiaalienergia kasvaa.",
@@ -281,7 +281,7 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Satelliitin ionimoottori kiihdyttää ksenonioneja ja työntää satelliittia sen reaktiovoimalla. Jokaisen ionin varaus on $+e$ ja massa $2{,}18 \\cdot 10^{-25}\\,\\text{kg}$. Ionit lähtevät lähes levosta ja kiihdytetään $1{,}2\\,\\text{kV}$:n potentiaalieron läpi. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suuri on ionien nopeus? Vastaa kilometreinä sekunnissa.",
+      "prompt": "Satelliitin ionimoottori kiihdyttää ksenonioneja, ja ionien reaktiovoima työntää satelliittia eteenpäin. Jokaisen ionin varaus on $+e$ ja massa $2{,}18 \\cdot 10^{-25}\\,\\text{kg}$. Ionit lähtevät lähes levosta, ja ne kiihdytetään $1{,}2\\,\\text{kV}$:n potentiaalierolla. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suuri on ionien nopeus? Vastaa kilometreinä sekunnissa.",
       "answer": 42.0,
       "unit": "km/s",
       "tolerance": 0.02,
@@ -293,7 +293,7 @@
       "mistakes": [
         {
           "value": 1.33,
-          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten nopeus on $\\sqrt{1000} \\approx 32$ kertaa suurempi."
+          "feedback": "Käytit jännitteenä $1{,}2\\,\\text{V}$. Jännite on $1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$, joten oikea nopeus on $\\sqrt{1000} \\approx 32$-kertainen laskemaasi verrattuna."
         },
         {
           "value": 29.7,
@@ -304,7 +304,7 @@
           "feedback": "Nopeus on oikein metreinä sekunnissa. Tehtävässä kysytään kilometreinä sekunnissa: jaa luvulla $1000$."
         }
       ],
-      "solution": "**Annettu:** ionin varaus $q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, massa $m = 2{,}18 \\cdot 10^{-25}\\,\\text{kg}$, potentiaaliero $U = 1{,}2\\,\\text{kV}$, alkunopeus lähes nolla\n\n**Kysytty:** ionien nopeus $v$ kilometreinä sekunnissa\n\n**Periaate:** Kiihdytyksessä vain sähköinen voima tekee ioniin työtä, joten ionin potentiaalienergia pienenee määrän $eU$ ja liike-energia kasvaa saman verran. Ioni lähtee lähes levosta, joten koko liike-energia tulee kentän työstä.\n\n**Kaava:** $\\tfrac{1}{2}mv^2 = eU$, josta $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Muunnokset:** $U = 1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ ja lopuksi $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Sijoitus:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2{,}18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4{,}20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42{,}0\\,\\text{km/s} \\end{aligned}$$\n\n**Vastaus:** $42\\,\\text{km/s}$, kaksi merkitsevää numeroa kuten jännitteessä $1{,}2\\,\\text{kV}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : (2 \\cdot 10^{-25}\\,\\text{kg})} \\approx 4{,}5 \\cdot 10^{4}\\,\\text{m/s}$. Ksenonioni on noin $240\\,000$ kertaa elektronia raskaampi, joten se on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa, mutta silti noin kymmenen kertaa nopeampi kuin raketin palokaasut."
+      "solution": "**Annettu:** ionin varaus $q = e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, massa $m = 2{,}18 \\cdot 10^{-25}\\,\\text{kg}$, potentiaaliero $U = 1{,}2\\,\\text{kV}$, alkunopeus lähes nolla\n\n**Kysytty:** ionien nopeus $v$ kilometreinä sekunnissa\n\n**Periaate:** Kiihdytyksessä vain sähköinen voima tekee ioniin työtä, joten ionin potentiaalienergia pienenee määrän $eU$ ja liike-energia kasvaa saman verran. Ioni lähtee lähes levosta, joten koko liike-energia tulee kentän työstä.\n\n**Kaava:** $\\tfrac{1}{2}mv^2 = eU$, josta $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Muunnokset:** $U = 1{,}2\\,\\text{kV} = 1{,}2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ ja lopuksi $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Sijoitus:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2{,}18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4{,}20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42{,}0\\,\\text{km/s} \\end{aligned}$$\n\n**Vastaus:** $42\\,\\text{km/s}$, kaksi merkitsevää numeroa kuten jännitteessä $1{,}2\\,\\text{kV}$.\n\n**Järkevyys:** Pyöristetyillä luvuilla $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : (2 \\cdot 10^{-25}\\,\\text{kg})} \\approx 4{,}5 \\cdot 10^{4}\\,\\text{m/s}$. Ksenonionin massa on noin $240\\,000$-kertainen elektronin massaan verrattuna. Siksi ioni on paljon hitaampi kuin esimerkin revontulielektroni, vaikka energiat ovat samaa suuruusluokkaa. Ionin nopeus on silti noin kymmenkertainen raketin palokaasujen nopeuteen verrattuna."
     },
     {
       "id": "harjoitukset",
@@ -358,7 +358,7 @@
           "feedback": "Tulos on jouleina. Elektronivoltteina energia on $4{,}8 \\cdot 10^{-17}\\,\\text{J} : 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 300\\,\\text{eV}$: protoni saa yhden elektronivoltin jokaista volttia kohti."
         }
       ],
-      "solution": "**Annettu:** kentänvoimakkuus $E = 1{,}5 \\cdot 10^{4}\\,\\text{V/m}$, matka kentän suuntaan $s = 2{,}0\\,\\text{cm}$, protonin varaus $e$, alkunopeus nolla\n\n**Kysytty:** liike-energia $E_\\text{k}$ elektronivoltteina\n\n**Periaate:** Vain sähköinen voima tekee työtä, joten protonin liike-energia kasvaa yhtä paljon kuin sen potentiaalienergia pienenee. Homogeenisessa kentässä potentiaali pienenee kentän suuntaan tasaisesti, joten potentiaaliero on kentänvoimakkuus kertaa matka.\n\n**Kaava:** $U = Es$ ja $E_\\text{k} = eU$, joten $E_\\text{k} = eEs$\n\n**Muunnokset:** $s = 2{,}0\\,\\text{cm} = 2{,}0 \\cdot 0{,}01\\,\\text{m} = 0{,}020\\,\\text{m}$\n\n**Sijoitus:** $$\\begin{aligned} U &= 1{,}5 \\cdot 10^{4}\\,\\text{V/m} \\cdot 0{,}020\\,\\text{m} \\\\ &= 300\\,\\text{V} \\end{aligned}$$ ja $E_\\text{k} = e \\cdot 300\\,\\text{V} = 300\\,\\text{eV}$\n\n**Vastaus:** $3{,}0 \\cdot 10^{2}\\,\\text{eV}$ eli $300\\,\\text{eV}$, kaksi merkitsevää numeroa kuten kentänvoimakkuudessa ja matkassa.\n\n**Järkevyys:** Jouleina energia on $300 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} \\approx 4{,}8 \\cdot 10^{-17}\\,\\text{J}$, mikä on sama kuin voima kertaa matka: $$\\begin{aligned} &1{,}602 \\cdot 10^{-19}\\,\\text{C} \\\\ &\\cdot 1{,}5 \\cdot 10^{4}\\,\\text{V/m} \\cdot 0{,}020\\,\\text{m} \\end{aligned}$$. Energia on positiivinen, koska positiivinen varaus kiihtyy kentän suuntaan."
+      "solution": "**Annettu:** sähkökentän voimakkuus $E = 1{,}5 \\cdot 10^{4}\\,\\text{V/m}$, matka kentän suuntaan $s = 2{,}0\\,\\text{cm}$, protonin varaus $e$, alkunopeus nolla\n\n**Kysytty:** liike-energia $E_\\text{k}$ elektronivoltteina\n\n**Periaate:** Vain sähköinen voima tekee työtä, joten protonin liike-energia kasvaa yhtä paljon kuin sen potentiaalienergia pienenee. Homogeenisessa kentässä potentiaali pienenee kentän suuntaan tasaisesti, joten potentiaaliero on sähkökentän voimakkuus kertaa matka.\n\n**Kaava:** $U = Es$ ja $E_\\text{k} = eU$, joten $E_\\text{k} = eEs$\n\n**Muunnokset:** $s = 2{,}0\\,\\text{cm} = 2{,}0 \\cdot 0{,}01\\,\\text{m} = 0{,}020\\,\\text{m}$\n\n**Sijoitus:** $$\\begin{aligned} U &= 1{,}5 \\cdot 10^{4}\\,\\text{V/m} \\cdot 0{,}020\\,\\text{m} \\\\ &= 300\\,\\text{V} \\end{aligned}$$ ja $E_\\text{k} = e \\cdot 300\\,\\text{V} = 300\\,\\text{eV}$\n\n**Vastaus:** $3{,}0 \\cdot 10^{2}\\,\\text{eV}$ eli $300\\,\\text{eV}$, kaksi merkitsevää numeroa kuten sähkökentän voimakkuudessa ja matkassa.\n\n**Järkevyys:** Jouleina energia on $300 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} \\approx 4{,}8 \\cdot 10^{-17}\\,\\text{J}$, mikä on sama kuin voima kertaa matka: $$\\begin{aligned} &1{,}602 \\cdot 10^{-19}\\,\\text{C} \\\\ &\\cdot 1{,}5 \\cdot 10^{4}\\,\\text{V/m} \\cdot 0{,}020\\,\\text{m} \\end{aligned}$$. Energia on positiivinen, koska positiivinen varaus kiihtyy kentän suuntaan."
     },
     {
       "id": "tarkistus-3",
@@ -369,10 +369,10 @@
       "prompt": "Selitä, mikä ero on potentiaalilla ja potentiaalienergialla. Miksi kohdan potentiaali ei riipu siitä, mikä varaus kohtaan tuodaan, vaikka potentiaalienergia riippuu?",
       "model": "Potentiaalienergia on varauksen energiaa, joka riippuu sen paikasta kentässä: kenttä tekee työtä, kun varaus siirtyy, ja työ on potentiaalienergian väheneminen. Kaksinkertaiseen varaukseen vaikuttaa kaksinkertainen voima, joten samassa kohdassa sen potentiaalienergia on kaksinkertainen, ja negatiivisen varauksen potentiaalienergialla on vastakkainen etumerkki. Kun potentiaalienergia jaetaan varauksella, saadaan suure, joka on sama kaikille varauksille: kohdan potentiaali $V = E_\\text{p} : q$. Se on kentän ominaisuus, ja sen yksikkö on $1\\,\\text{J/C} = 1\\,\\text{V}$. Esimerkiksi $150\\,\\text{V}$:n kohdassa protonin potentiaalienergia on $+150\\,\\text{eV}$ ja elektronin $-150\\,\\text{eV}$.",
       "criteria": [
-        "Vastaus kertoo, että potentiaalienergia on varauksen energiaa ja riippuu varauksen suuruudesta ja etumerkistä.",
-        "Vastaus kertoo, että potentiaali on potentiaalienergia varausyksikköä kohti ja siksi kentän kohdan ominaisuus.",
-        "Vastaus perustelee riippumattomuuden sillä, että voima ja potentiaalienergia ovat verrannollisia varaukseen.",
-        "Vastaus antaa esimerkin, jossa samassa kohdassa eri varauksilla on eri potentiaalienergia."
+        "Kerroin, että potentiaalienergia on varauksen energiaa ja riippuu varauksen suuruudesta ja etumerkistä.",
+        "Kerroin, että potentiaali on potentiaalienergia varausyksikköä kohti ja siksi kentän kohdan ominaisuus.",
+        "Kerroin, että potentiaali ei riipu varauksesta, koska voima ja potentiaalienergia ovat verrannollisia varaukseen.",
+        "Annoin esimerkin, jossa eri varauksilla on samassa kohdassa eri potentiaalienergia."
       ]
     },
     {

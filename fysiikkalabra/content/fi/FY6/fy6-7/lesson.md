@@ -77,12 +77,12 @@ Yksi kilowattitunti on $3{,}6\,\text{MJ}$. Siis $E = 10{,}8\,\text{MJ} : 3{,}6\,
 ```
 
 ### Laitteen virta verkossa
-Kodin pistorasioissa on jännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tässä kurssissa niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Laitteen nimellistehosta saadaan siis virta $I = P : U$. Vedenkeitin ottaa virran $2000\,\text{W} : 230\,\text{V} \approx 8{,}7\,\text{A}$, kun taas puhelimen laturi vain murto-osan ampeerista. Suuritehoiset laitteet ottavat suuren virran, ja siksi kodin virtapiirien sulakkeet rajoittavat, kuinka monta tällaista laitetta samassa piirissä voi olla päällä yhtä aikaa (luku *Sähköturvallisuus kotona ja työssä*).
+Kodin pistorasioissa on jännite $230\,\text{V}$. Se on vaihtojännitettä. Lämmittävissä laitteissa, kuten vedenkeittimessä ja kiukaassa, teho lasketaan tällä arvolla samoin kuin tasajännitteellä: $P = UI$. Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tällä kurssilla niidenkin teho ja virta arvioidaan kaavalla $P = UI$. Laitteen nimellistehosta saadaan siis virta $I = P : U$. Vedenkeitin ottaa virran $2000\,\text{W} : 230\,\text{V} \approx 8{,}7\,\text{A}$, kun taas puhelimen laturi vain murto-osan ampeerista. Suuritehoiset laitteet ottavat suuren virran, ja siksi kodin virtapiirien sulakkeet rajoittavat, kuinka monta tällaista laitetta samassa piirissä voi olla päällä yhtä aikaa (luku *Sähköturvallisuus kotona ja työssä*).
 
 ### Mihin kodin sähköenergia kuluu
 Eniten energiaa käyttävät laitteet, joissa sekä teho että käyttöaika ovat suuria: sähkölämmitys, lämminvesivaraaja ja sähkökiuas. Niiden vastuksissa sähköenergia muuttuu vastuksen sisäenergiaksi, joka siirtyy lämpönä veteen, ilmaan tai kiviin. Kuuden kilowatin kiuas käyttää puolentoista tunnin saunomiskerralla $9{,}0\,\text{kWh}$, saman verran kuin $100\,\text{W}$:n televisio $90$ tunnissa. Tässä kiukaan oletetaan toimivan koko ajan nimellistehollaan; todellisuudessa termostaatti katkoo sitä, joten energiaa kuluu vähemmän.
 
-Pienitehoinen laite voi silti kerätä huomattavan kulutuksen, jos se on päällä koko ajan. Jääkaappi käy vuorokauden ympäri, ja valmiustilassa oleva laite käyttää yhden watin teholla vuodessa noin $9\,\text{kWh}$. Säästää voi siis kahdella tavalla: pienentämällä tehoa, kuten vaihtamalla lamput LED-lamppuihin, tai lyhentämällä käyttöaikaa, kuten saunomalla harvemmin tai laskemalla huonelämpötilaa. Vaikutus on suurin niissä laitteissa, joiden energia on suurin.
+Pienitehoinen laite voi silti kerätä huomattavan kulutuksen, jos se on päällä koko ajan. Jääkaappi käy vuorokauden ympäri, ja valmiustilassa oleva laite käyttää yhden watin teholla vuodessa noin $9\,\text{kWh}$. Säästää voi siis kahdella tavalla: pienentämällä tehoa, kuten vaihtamalla lamput LED-lamppuihin, tai lyhentämällä käyttöaikaa, kuten saunomalla harvemmin tai laskemalla huonelämpötilaa. Vaikutus on suurin niissä laitteissa, jotka käyttävät eniten energiaa.
 
 ## Kaava: Sähköenergia
 Kun laitteen teho pysyy vakiona, sen käyttämä sähköenergia on
@@ -113,7 +113,7 @@ Laitteen jännite on $230\,\text{V}$ ja virta $0{,}50\,\text{A}$. Kuinka paljon 
 Teho on $P = UI = 230\,\text{V} \cdot 0{,}50\,\text{A}$, joten $P = 115\,\text{W} = 0{,}115\,\text{kW}$. Siis $E = Pt = 0{,}115\,\text{kW} \cdot 2{,}0\,\text{h}$, joten $E = 0{,}23\,\text{kWh}$.
 ```
 
-Sähkölaskussa maksetaan sekä sähköenergiasta että sen siirrosta sähköverkossa kilowattitunteja kohti, ja lisäksi kuukausittaisia perusmaksuja:
+Sähkölaskussa maksetaan sekä sähköenergiasta että sen siirrosta sähköverkossa kilowattituntia kohti, ja lisäksi kuukausittaisia perusmaksuja:
 ```latex
 K = aE + K_\text{perus}
 ```
@@ -174,8 +174,8 @@ Moni ajattelee, että suuritehoinen laite on aina sähkölaskun suurin erä. Teh
 Toinen yleinen virhe on lukea kilowattitunti "kilowattia tunnissa". Kilowattitunti on energian yksikkö, kilowatti kertaa tunti, eikä se kerro, kuinka nopeasti mikään muuttuu. Kolmas virhe on sekoittaa yksiköitä: $2000\,\text{W} \cdot 15\,\text{min}$ ei ole $30\,000\,\text{kWh}$, vaan $2{,}0\,\text{kW} \cdot 0{,}25\,\text{h} = 0{,}50\,\text{kWh}$.
 
 ## Tiivistelmä
-- Vakioteholla toimivan laitteen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään, energia kuinka paljon.
+- Vakioteholla toimivan laitteen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään, ja energia kertoo, kuinka paljon sitä käytetään.
 - Kilowattitunti on energian yksikkö: $$\begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned}$$. Kilowateilla ja tunneilla laskettu energia saadaan suoraan kilowattitunteina.
 - Lämmittävän laitteen virta $230\,\text{V}$:n verkossa on $I = P : U$; suuritehoinen laite ottaa suuren virran.
 - Sähkölasku on energian ja siirron hinta kertaa kulutettu energia lisättynä perusmaksuilla. Energia on mittarin lukemien erotus.
-- Eniten säästää pienentämällä niiden laitteiden tehoa tai käyttöaikaa, joiden energia on suurin: lämmitys, lämmin vesi ja sauna.
+- Eniten säästää pienentämällä niiden laitteiden tehoa tai käyttöaikaa, jotka käyttävät eniten energiaa: lämmityksen, lämminvesivaraajan ja kiukaan.

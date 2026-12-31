@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4be2dddcd2b8418e
+CONTENT-HASH: 76d1d3f5035ab342
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] theory, sentence before the cable/joint figure — "kohdistuu eli osuu" glosses one hard word with a second unclear one — write "Kuvassa näkyy, mihin kohtaan lämpenemisteho menee kummassakin tapauksessa."
+None.
 
 ## Checked
-- batch delta review: fig-1..5-390, fig-row-1280, own 390 px captures of the changed charging, load-management, figure-lead, summary and prior-knowledge text.
+Batch delta review of the B 1220 content corrections (fi-easy): the sentence on energy use of charger and electronics (row 67). Read in context. The rest stands on the previous PASS.

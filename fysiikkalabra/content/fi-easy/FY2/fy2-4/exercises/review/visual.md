@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d5089f8c695dbfb2
+CONTENT-HASH: 27f79bfaacc9139a
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta. Own 390 px crops of the built fi-easy preview, solutions opened: electric-car task text, both significant-figure answers, lamp comparison note, boiler answer.
-- The 9 kJ substitution and check lines judged from the diff. No page overflow, no KaTeX errors.
+compact delta review: 2 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -106,7 +106,7 @@
 **Kaava:** $$\begin{aligned} R_\text{sarja} &= R_1 + R_1 = 2R_1 \\ \dfrac{1}{R_\text{rinnan}} &= \dfrac{2}{R_1} \\ R_\text{rinnan} &= \dfrac{R_1}{2} \\ I &= \dfrac{U}{R} \\ \dfrac{I_\text{rinnan}}{I_\text{sarja}} &= \dfrac{R_\text{sarja}}{R_\text{rinnan}} \\ &= \dfrac{2R_1}{R_1 / 2} = 4 \end{aligned}$$
 **Muunnokset:** Ei tarvita: jännite ja resistanssi supistuvat suhteesta pois.
 **Sijoitus:** Lukuarvoilla $I_\text{sarja} = \dfrac{230\,\text{V}}{92\,\Omega} = 2{,}5\,\text{A}$ ja $I_\text{rinnan} = \dfrac{230\,\text{V}}{23\,\Omega} = 10\,\text{A}$, joten $\dfrac{I_\text{rinnan}}{I_\text{sarja}} = \dfrac{10\,\text{A}}{2{,}5\,\text{A}} = 4{,}0$
-**Vastaus:** $4$ kertaa. Suhde on tarkka, koska se ei riipu resistanssin eikä jännitteen arvosta, kun vastukset ovat yhtä suuret.
+**Vastaus:** Virta on $4$-kertainen. Suhde on tarkka, koska se ei riipu resistanssin eikä jännitteen arvosta, kun vastukset ovat yhtä suuret.
 **Järkevyys:** Rinnankytkennässä kummankin vastuksen yli on koko $230\,\text{V}$, sarjaankytkennässä vain puolet. Siksi kummankin vastuksen virta on kaksinkertainen, ja haaroja on kaksi: yhteensä nelinkertainen virta. Suurempi virta vastaa suurempaa lämmitystehoa, kuten lämmittimen asennot lupaavat.
 
 ## fy6-4-L3-03
@@ -116,7 +116,7 @@
 **Kaava:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{r}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{r} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{r} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{r} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{r} R_\text{s}}}{2} \end{aligned}$$
 **Muunnokset:** Ei tarvita, molemmat resistanssit ovat ohmeina.
 **Sijoitus:** $R_\text{r} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ ja $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{r} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, jonka neliöjuuri on $50\,\Omega$. Siis $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, joten $R_1 = 150\,\Omega$ tai $R_1 = 100\,\Omega$
-**Vastaus:** $150\,\Omega$; toinen vastus on $100\,\Omega$. Kaksi merkitsevää numeroa kuten arvossa $60\,\Omega$; data otetaan tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja tulos herkkä datan viimeiselle numerolle.
+**Vastaus:** $150\,\Omega$; toinen vastus on $100\,\Omega$. Kaksi merkitsevää numeroa kuten arvossa $60\,\Omega$; annettuja arvoja pidetään tarkkoina, sillä juuren alla oleva ero $62\,500 - 60\,000$ on pieni ja jo pieni muutos annetuissa arvoissa näkyisi tuloksessa selvästi.
 **Järkevyys:** Tarkistus: $150\,\Omega + 100\,\Omega = 250\,\Omega$ ja $\dfrac{150\,\Omega \cdot 100\,\Omega}{250\,\Omega} = 60\,\Omega$. Rinnankytkennän tulos on pienempi kuin pienempi vastus $100\,\Omega$, kuten pitää.
 
 ## fy6-4-L1-06
@@ -166,13 +166,13 @@
 **Kaava:** $$\begin{aligned} U &= RI \Rightarrow R = \dfrac{U}{I} \\ \dfrac{U}{R} &= \dfrac{U}{R_1} + \dfrac{U}{R_x} \\ \dfrac{1}{R} &= \dfrac{1}{R_1} + \dfrac{1}{R_x} \\ \dfrac{1}{R_x} &= \dfrac{1}{R} - \dfrac{1}{R_1} \end{aligned}$$
 **Muunnokset:** $83\,\text{mA} = 83 \cdot 0{,}001\,\text{A} = 0{,}083\,\text{A}$, ja vastaavasti muut virrat.
 **Sijoitus:** a) Suhteet $U : I$ ovat $24{,}1\,\Omega$, $24{,}1\,\Omega$, $24{,}3\,\Omega$, $24{,}0\,\Omega$ ja $24{,}2\,\Omega$. Niiden summa on $120{,}7\,\Omega$, joten keskiarvo on $R_\text{ka} = \dfrac{120{,}7\,\Omega}{5} = 24{,}14\,\Omega$. b) $\dfrac{1}{R_x} = \dfrac{1}{24{,}14\,\Omega} - \dfrac{1}{60\,\Omega} = 0{,}02476\,\dfrac{1}{\Omega}$, joten $R_x = 40{,}4\,\Omega$.
-**Vastaus:** $40\,\Omega$, kaksi merkitsevää numeroa kuten jännitteessä $2{,}0\,\text{V}$ ja virrassa $83\,\text{mA}$; laskennassa pidetään yksi numero enemmän, $40{,}4\,\Omega$. Suhteet vaihtelevat vain välillä $24{,}0\,\Omega$ ja $24{,}3\,\Omega$, joten kokonaisresistanssi $24{,}1\,\Omega$ on luotettava.
+**Vastaus:** $40\,\Omega$, kaksi merkitsevää numeroa kuten jännitteessä $2{,}0\,\text{V}$ ja virrassa $83\,\text{mA}$; laskennassa pidetään yksi numero enemmän, $40{,}4\,\Omega$. Suhteet vaihtelevat vain välillä $24{,}0\,\Omega$–$24{,}3\,\Omega$, joten kokonaisresistanssi $24{,}1\,\Omega$ on luotettava.
 **Järkevyys:** Kokonaisresistanssi $24{,}1\,\Omega$ on pienempi kuin kumpikaan haara, $60\,\Omega$ ja $40{,}4\,\Omega$, kuten rinnankytkennässä pitää. Tarkistus: $\dfrac{60\,\Omega \cdot 40{,}4\,\Omega}{100{,}4\,\Omega} = 24{,}1\,\Omega$. Jos pisteet piirrettäisiin $(I;\ U)$-koordinaatistoon, ne asettuisivat origon kautta kulkevalle suoralle, jonka kulmakerroin on kokonaisresistanssi.
 
 ## fy6-4-L3-04
 **Annettu:** $R_1 = 70\,\Omega$ sarjassa rinnakkaisten $R_2 = 110\,\Omega$ ja $R_3 = 110\,\Omega$ kanssa; mitattu kokonaisresistanssi $180\,\Omega$; paristo $U = 9{,}0\,\text{V}$; virtamittarien lukemat: pariston virta $49{,}8\,\text{mA}$, $R_2$:n virta $49{,}7\,\text{mA}$ ja $R_3$:n virta $0{,}0\,\text{mA}$
-**Kysytty:** a) oikein kytketyn levyn kokonaisresistanssi, b) vikaa selittävä kytkentä ja c) vastuksen $R_3$ virta $I_3$ korjatussa piirissä milliampeereina
-**Periaate:** Oikein kytketty levy on sekakytkentä: rinnakkaiset $R_2$ ja $R_3$ korvataan yhdellä vastuksella $R_{23}$, joka on sarjassa vastuksen $R_1$ kanssa. Mitattua $180\,\Omega$ verrataan oikean kytkennän arvoon ja vian ehdokkaan arvoon. Virtamittarit kertovat, missä haarassa virtaa ei kulje. Korjatussa piirissä rinnakkaisosan jännite saadaan Ohmin laista ja jaetaan vastuksen $R_3$ resistanssilla.
+**Kysytty:** a) oikein kytketyn levyn kokonaisresistanssi, b) kytkentävirhe, joka selittää mitatun arvon ja c) vastuksen $R_3$ virta $I_3$ korjatussa piirissä milliampeereina
+**Periaate:** Oikein kytketty levy on sekakytkentä: rinnakkaiset $R_2$ ja $R_3$ korvataan yhdellä vastuksella $R_{23}$, joka on sarjassa vastuksen $R_1$ kanssa. Mitattua $180\,\Omega$ verrataan oikean kytkennän arvoon ja arvoon, joka saadaan, kun toinen haara on irti. Virtamittarit kertovat, missä haarassa virtaa ei kulje. Korjatussa piirissä rinnakkaisosan jännite saadaan Ohmin laista ja jaetaan vastuksen $R_3$ resistanssilla.
 **Kaava:** $$\begin{aligned} \dfrac{U_{23}}{R_{23}} &= \dfrac{U_{23}}{R_2} + \dfrac{U_{23}}{R_3} \\ R_{23} &= \dfrac{R_2 R_3}{R_2 + R_3} \\ U &= R_1 I + R_{23} I \\ R &= R_1 + R_{23} \\ I &= \dfrac{U}{R} \\ U_{23} &= R_{23} I \\ I_3 &= \dfrac{U_{23}}{R_3} = \dfrac{R_{23} U}{R_3 R} \end{aligned}$$
 **Muunnokset:** Ei tarvita laskun aikana. Lopuksi $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** a) $R_{23} = \dfrac{110\,\Omega \cdot 110\,\Omega}{220\,\Omega} = 55\,\Omega$ ja $R = 70\,\Omega + 55\,\Omega = 125\,\Omega$. b) Jos toinen haara on irti, jäljellä on vain yksi $110\,\Omega$:n vastus, ja $R = 70\,\Omega + 110\,\Omega = 180\,\Omega$, mikä vastaa mittausta. Virta $R_3$:n johdossa on $0{,}0\,\text{mA}$ ja $R_2$:n virta on yhtä suuri kuin pariston virta, joten irti on $R_3$. c) Korjatussa piirissä $I = \dfrac{9{,}0\,\text{V}}{125\,\Omega} = 0{,}072\,\text{A}$, $U_{23} = 55\,\Omega \cdot 0{,}072\,\text{A} = 3{,}96\,\text{V}$ ja $I_3 = \dfrac{3{,}96\,\text{V}}{110\,\Omega} = 0{,}036\,\text{A} = 36\,\text{mA}$
@@ -182,7 +182,7 @@
 ## fy6-4-L3-05
 **Annettu:** tavoite $R_\text{tav} = 470\,\Omega$; varaston vastukset $100\,\Omega$, $390\,\Omega$, $560\,\Omega$, $1200\,\Omega$, $1500\,\Omega$, $2700\,\Omega$ ja $5600\,\Omega$, yksi kutakin
 **Kysytty:** parhaan kahden vastuksen kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\,\Omega$ prosentteina
-**Periaate:** Sarjaankytkennän tulos on suurempi kuin kumpikaan vastuksista ja rinnankytkennän pienempi kuin kumpikaan. Tämä rajaa ehdokkaat ennen laskemista. Sarjaan sopivat vain pienet vastukset, rinnan vain suuret. Ehdokkaiden kokonaisresistanssit lasketaan ja poikkeama $\dfrac{|R - R_\text{tav}|}{R_\text{tav}}$ vertaillaan.
+**Periaate:** Sarjaankytkennän tulos on suurempi kuin kumpikaan vastuksista ja rinnankytkennän pienempi kuin kumpikaan. Tämä rajaa ehdokkaat ennen laskemista. Sarjaan sopivat vain pienet vastukset, rinnan vain suuret. Ehdokkaiden kokonaisresistanssit lasketaan ja niiden poikkeamia $\dfrac{|R - R_\text{tav}|}{R_\text{tav}}$ vertaillaan.
 **Kaava:** $$\begin{aligned} R_\text{sarja} &= R_a + R_b \\ \dfrac{1}{R_\text{rinnan}} &= \dfrac{1}{R_a} + \dfrac{1}{R_b} \\ R_\text{rinnan} &= \dfrac{R_a R_b}{R_a + R_b} \\ p &= \dfrac{|R - R_\text{tav}|}{R_\text{tav}} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** $1{,}2\,\text{k}\Omega = 1200\,\Omega$, $1{,}5\,\text{k}\Omega = 1500\,\Omega$, $2{,}7\,\text{k}\Omega = 2700\,\Omega$ ja $5{,}6\,\text{k}\Omega = 5600\,\Omega$.
 **Sijoitus:** Sarjaankytkentä: tavoitetta $470\,\Omega$ pienempiä vastuksia ovat vain $100\,\Omega$ ja $390\,\Omega$, ja niiden summa on $490\,\Omega$ (poikkeama $4{,}3\,\%$).
@@ -193,10 +193,10 @@ Rinnankytkentä: tulos on pienempi kuin pienempi vastus, joten pienemmän vastuk
 
 Parit, joissa on $560\,\Omega$, antavat $382\,\Omega$, $408\,\Omega$, $\dfrac{560 \cdot 2700}{3260}\,\Omega = 463{,}8\,\Omega$ ja $509\,\Omega$.
 
-Muissa pareissa on pienempi vastus vähintään $1200\,\Omega$, joten tulos on vähintään $\dfrac{1200 \cdot 1500}{2700}\,\Omega \approx 667\,\Omega$.
+Muissa pareissa pienempi vastus on vähintään $1200\,\Omega$, joten tulos on vähintään $\dfrac{1200 \cdot 1500}{2700}\,\Omega \approx 667\,\Omega$.
 
 Paras on siis $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa: $R = 463{,}8\,\Omega$, ja $p = \dfrac{470 - 463{,}8}{470} \cdot 100\,\% = 1{,}32\,\%$
-**Vastaus:** $1{,}3\,\%$, kaksi merkitsevää numeroa. Kytkentä on $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa, kokonaisresistanssi $464\,\Omega$. Paras sarjaankytkentä ($100\,\Omega + 390\,\Omega$) poikkeaa $4{,}3\,\%$, joten rinnankytkentä on yli kolme kertaa tarkempi.
+**Vastaus:** $1{,}3\,\%$, kaksi merkitsevää numeroa. Kytkentä on $560\,\Omega$ rinnan $2700\,\Omega$:n kanssa, kokonaisresistanssi $464\,\Omega$. Paras sarjaankytkentä ($100\,\Omega + 390\,\Omega$) poikkeaa $4{,}3\,\%$, eli yli kolme kertaa niin paljon.
 **Järkevyys:** Tulos $463{,}8\,\Omega$ on pienempi kuin $560\,\Omega$, kuten rinnankytkennässä pitää, ja lähellä tavoitetta.
 
 ## fy6-4-L2-08
@@ -216,7 +216,7 @@ Kytkennässä C on kolme yhtä suurta haaraa:
 
 $\dfrac{1}{R_\text{C}} = \dfrac{3}{330\,\Omega}$, eli $R_\text{C} = 110\,\Omega$
 
-Kytkennässä D kaksi $330\,\Omega$:n vastusta rinnan on puolet yhdestä, $165\,\Omega$, ja sen kanssa sarjassa on $100\,\Omega$:
+Kytkennässä D kahden rinnan kytketyn $330\,\Omega$:n vastuksen kokonaisresistanssi on puolet yhden vastuksen resistanssista eli $165\,\Omega$, ja niiden kanssa sarjassa on $100\,\Omega$:n vastus:
 
 $R_\text{D} = 100\,\Omega + 165\,\Omega = 265\,\Omega$
 

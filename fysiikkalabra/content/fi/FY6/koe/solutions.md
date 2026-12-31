@@ -71,7 +71,7 @@ Kuvaaja päättyy siihen, mihin mittaukset päättyvät; oikosulkuvirta saadaan 
 
 Myös Coulombin laki $F = k\tfrac{\lvert q_1 q_2 \rvert}{r^2}$ antaa molemmille saman arvon, koska siinä on varausten tulo.
 
-Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys pienentää kumpaakin voimaa $2^2 = 4$ kertaa eli neljäsosaan.
+Voima on kääntäen verrannollinen etäisyyden neliöön, joten kun etäisyys kaksinkertaistuu, kumpikin voima jaetaan luvulla $2^2 = 4$ eli pienenee neljäsosaan.
 
 Puolittuminen syntyisi, jos voima olisi kääntäen verrannollinen etäisyyteen eikä sen neliöön.
 
@@ -216,7 +216,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Muunnokset:** $300\,\text{mA} = 0{,}300\,\text{A}$
 **Sijoitus:** $R = \dfrac{5{,}4\,\text{V}}{0{,}300\,\text{A}} = 18\,\Omega$
 **Vastaus:** Vastuksen resistanssi on noin $18\,\Omega$.
-**Järkevyys:** Suurimmalla mittauksella $6{,}0\,\text{V} : 0{,}334\,\text{A} \approx 18\,\Omega$, ja origon kautta kulkeva pienimmän neliösumman suora antaa saman arvon.
+**Järkevyys:** Suurimman virran mittauksessa $6{,}0\,\text{V} : 0{,}334\,\text{A} \approx 18\,\Omega$, ja origon kautta kulkeva pienimmän neliösumman suora antaa saman arvon.
 
 ### c)
 **Annettu:** $U = 1{,}0\,\text{V}$, $I_\text{L} = 112\,\text{mA}$ ja $U = 6{,}0\,\text{V}$, $I_\text{L} = 300\,\text{mA}$
@@ -264,11 +264,11 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 ### b)
 **Annettu:** $U_R = 2{,}98\,\text{V}$, resoluutio $0{,}01\,\text{V}$, virheraja $\pm(0{,}5\,\% + 2\ \text{numeroa})$, $R = 220\,\Omega \pm 5\,\%$
 **Kysytty:** LEDin virta $I$ ja sen epävarmuus $\Delta I$ sekä kumpi epävarmuus vaikuttaa enemmän
-**Periaate:** LEDin virta on sama kuin vastuksen virta, joka saadaan Ohmin laista. Mittarin virheraja, prosenttiosuus lukemasta lisättynä numeroiden osuudella, ja vastuksen toleranssi käytetään mittausten epävarmuuksina. Kun suure lasketaan jakamalla, suhteelliset epävarmuudet lasketaan yhteen.
+**Periaate:** LEDin virta on sama kuin vastuksen virta, joka saadaan Ohmin laista. Epävarmuuksina käytetään mittarin virherajaa (prosenttiosuus lukemasta ja siihen lisätty numeroiden osuus) ja vastuksen toleranssia. Kun suure lasketaan jakamalla, suhteelliset epävarmuudet lasketaan yhteen.
 **Kaava:** $$\begin{aligned} U_R &= RI \\ I &= \dfrac{U_R}{R} \\ \Delta U &= p \cdot U_R + n \cdot r \\ \dfrac{\Delta I}{I} &= \dfrac{\Delta U}{U_R} + \dfrac{\Delta R}{R} \end{aligned}$$
 **Muunnokset:** $0{,}5\,\% = 0{,}005$
 **Sijoitus:** $I = \dfrac{2{,}98\,\text{V}}{220\,\Omega} \approx 0{,}01355\,\text{A}$. Mittarin virheraja on $\Delta U = 0{,}005 \cdot 2{,}98\,\text{V} + 2 \cdot 0{,}01\,\text{V} \approx 0{,}035\,\text{V}$, eli $\tfrac{0{,}035}{2{,}98} \approx 1{,}2\,\%$. Yhteensä $\tfrac{\Delta I}{I} \approx 1{,}2\,\% + 5\,\% \approx 6{,}2\,\%$, joten $\Delta I \approx 0{,}062 \cdot 13{,}55\,\text{mA} \approx 0{,}8\,\text{mA}$.
-**Vastaus:** LEDin virta on $I = (13{,}5 \pm 0{,}8)\,\text{mA}$. Vastuksen toleranssi $5\,\%$ vaikuttaa tulokseen noin nelinkertaisesti mittarin virherajaan nähden.
+**Vastaus:** LEDin virta on $I = (13{,}5 \pm 0{,}8)\,\text{mA}$. Vastuksen toleranssi $5\,\%$ vaikuttaa tulokseen noin neljä kertaa niin paljon kuin mittarin virheraja.
 **Järkevyys:** Tulos sopii a-kohdan arvioon $13{,}6\,\text{mA}$. LEDin jännite on $5{,}0\,\text{V} - 2{,}98\,\text{V} \approx 2{,}0\,\text{V}$, kuten valmistaja ilmoittaa.
 
 ### c)
@@ -304,7 +304,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 
 ### Hyväksytään myös
 - Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin mittauksen epävarmuudelle suuruuden…* (b).
-- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
+- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehonkulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
 
 ## fy6-k4
 
@@ -326,7 +326,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v = \sqrt{\dfrac{2 \cdot 1{,}602 \cdot 10^{-19} \cdot 1100}{2{,}18 \cdot 10^{-25}}}\,\text{m/s} \approx 4{,}0 \cdot 10^{4}\,\text{m/s}$
 **Vastaus:** Ionit lähtevät moottorista noin $4{,}0 \cdot 10^{4}\,\text{m/s}$:n eli $40\,\text{km/s}$:n nopeudella. Hilojen etäisyys ei vaikuta tulokseen: jos etäisyys kasvaa, kenttä $E = \tfrac{U}{d}$ ja voima pienenevät samassa suhteessa kuin kiihdytysmatka kasvaa, joten työ $Fd = eEd = eU$ pysyy samana.
-**Järkevyys:** Ionin liike-energia on $eU = 1100\,\text{eV} \approx 1{,}8 \cdot 10^{-16}\,\text{J}$. Nopeus on monta kertaa suurempi kuin kemiallisen rakettimoottorin suihkun nopeus, muutama kilometri sekunnissa, mutta paljon pienempi kuin valon nopeus.
+**Järkevyys:** Ionin liike-energia on $eU = 1100\,\text{eV} \approx 1{,}8 \cdot 10^{-16}\,\text{J}$. Nopeus on moninkertainen kemiallisen rakettimoottorin suihkun nopeuteen (muutama kilometri sekunnissa) verrattuna, mutta paljon pienempi kuin valon nopeus.
 
 ### c)
 **Annettu:** $I = 1{,}76\,\text{A}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, $m = 2{,}18 \cdot 10^{-25}\,\text{kg}$
@@ -340,7 +340,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 
 ### d)
 **Annettu:** $U = 1100\,\text{V}$, $I = 1{,}76\,\text{A}$, $N \approx 1{,}10 \cdot 10^{19}\,\text{1/s}$ (c-kohta), ionin liike-energia $1{,}76 \cdot 10^{-16}\,\text{J}$ (b-kohta)
-**Kysytty:** kiihdyttämiseen tarvittava teho $P$ ja vertailu ionien liike-energiaan sekunnissa
+**Kysytty:** kiihdyttämiseen tarvittava teho $P$ ja sen vertailu ionien sekunnissa saamaan liike-energiaan
 **Periaate:** Sähköteho on jännite kertaa virta. Jokainen ioni saa liike-energian $eU$, joten sekunnissa ionit saavat energian $N \cdot eU$, ja koska $N = \tfrac{I}{e}$, tämä on $UI$.
 **Kaava:** $$\begin{aligned} P &= UI \\ \dfrac{E_\text{k}}{t} &= N \cdot \tfrac{1}{2}mv^2 \\ \tfrac{1}{2}mv^2 &= eU \\ \dfrac{E_\text{k}}{t} &= NeU = UI \end{aligned}$$
 **Muunnokset:** Ei tarvita.
@@ -362,7 +362,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 ### a)
 **Annettu:** $C = 0{,}47\,\text{F}$, $U = 4{,}5\,\text{V}$
 **Kysytty:** kondensaattorin varaus $Q$ ja energia $W$
-**Periaate:** Varaus on kapasitanssi kertaa jännite. Kondensaattorin energia on puolet varauksen ja jännitteen tulosta, koska latauksessa varaukset siirtyivät keskimäärin puolen loppujännitteen yli.
+**Periaate:** Varaus on kapasitanssi kertaa jännite. Kondensaattorin energia on puolet varauksen ja jännitteen tulosta, koska latauksessa varaukset siirtyivät keskimäärin sellaisen jännitteen yli, joka on puolet loppujännitteestä.
 **Kaava:** $Q = CU$ ja $W = \tfrac{1}{2}CU^2$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $Q = 0{,}47\,\text{F} \cdot 4{,}5\,\text{V} \approx 2{,}1\,\text{C}$ ja $W = \tfrac{1}{2} \cdot 0{,}47\,\text{F} \cdot (4{,}5\,\text{V})^2 \approx 4{,}8\,\text{J}$
@@ -396,7 +396,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 **Kaava:** $$\begin{aligned} W_\text{käyt} &= \tfrac{1}{2}C\left(U_1^2 - U_2^2\right) \\ t &= \dfrac{W_\text{käyt}}{P} \\ &= \dfrac{C\left(U_1^2 - U_2^2\right)}{2P} \end{aligned}$$
 **Muunnokset:** $15\,\text{mW} = 0{,}015\,\text{W}$
 **Sijoitus:** Vaihtoehto 1: $\tfrac{1}{2} \cdot 0{,}47 \cdot (5{,}5^2 - 2{,}0^2)\,\text{J} \approx 6{,}2\,\text{J}$, joten $t_1 = \dfrac{6{,}17\,\text{J}}{0{,}015\,\text{W}} \approx 410\,\text{s}$. Vaihtoehto 2: $\tfrac{1}{2} \cdot 1{,}0 \cdot (4{,}5^2 - 2{,}0^2)\,\text{J} \approx 8{,}1\,\text{J}$, joten $t_2 = \dfrac{8{,}13\,\text{J}}{0{,}015\,\text{W}} \approx 540\,\text{s}$.
-**Vastaus:** Vaihtoehdossa 1 valo palaa noin $410\,\text{s}$ ja vaihtoehdossa 2 noin $540\,\text{s}$. Jo $1\,\text{V}$:n jännitteen nosto pidentää paloaikaa noin $1{,}6$-kertaiseksi, koska energia kasvaa jännitteen neliön mukana. Vaihtoehto 2 on kuitenkin parempi: se antaa pidemmän ajan, eikä kondensaattoria tarvitse ladata suurimpaan sallittuun jännitteeseensä. Dynamon jännite vaihtelee ajonopeuden mukana, ja jos kondensaattori ladataan aivan rajalle, pienikin ylitys voi vaurioittaa sitä.
+**Vastaus:** Vaihtoehdossa 1 valo palaa noin $410\,\text{s}$ ja vaihtoehdossa 2 noin $540\,\text{s}$. Jo jännitteen nostaminen $1\,\text{V}$:lla pidentää paloaikaa noin $1{,}6$-kertaiseksi, koska energia kasvaa jännitteen neliön mukana. Vaihtoehto 2 on kuitenkin parempi: se antaa pidemmän ajan, eikä kondensaattoria tarvitse ladata sen suurimpaan sallittuun jännitteeseen. Dynamon jännite vaihtelee ajonopeuden mukana, ja jos kondensaattori ladataan aivan rajalle, pienikin ylitys voi vaurioittaa sitä.
 **Järkevyys:** Vaihtoehdon 2 paloaika on $\tfrac{1{,}0}{0{,}47} \approx 2{,}1$ kertaa b-kohdan aika, koska energia on verrannollinen kapasitanssiin: $2{,}1 \cdot 255\,\text{s} \approx 540\,\text{s}$.
 
 ### Yleisiä virheitä
@@ -539,7 +539,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 
 ### Yleisiä virheitä
 - Vaa'an lukema grammoina tulkitaan suoraan voimaksi ilman kerrointa $g$ ja muuntamista kilogrammoiksi.
-- Senttimetrejä ei muunneta metreiksi, jolloin varaus on sata kertaa liian suuri.
+- Senttimetrejä ei muunneta metreiksi, jolloin varaukseksi saadaan satakertainen arvo.
 - Pisteisiin $(r, F)$ sovitetaan suora, tai lyhimmän etäisyyden pisteet pakotetaan samalle suoralle.
 - Kulmakertoimesta lasketaan $q$ unohtamalla neliöjuuri.
 
@@ -570,12 +570,12 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Muunnokset:** $95\,\% = 0{,}95$ ja $90\,\% = 0{,}90$
 **Sijoitus:** $W_\text{talo} = 1{,}2\,\text{kW} \cdot 6{,}0\,\text{h} = 7{,}2\,\text{kWh}$ ja $W_\text{akusto} = \dfrac{7{,}2\,\text{kWh}}{0{,}95} \approx 7{,}6\,\text{kWh}$. Käytettävissä on $0{,}90 \cdot 10{,}24\,\text{kWh} \approx 9{,}2\,\text{kWh}$.
 **Vastaus:** Akustosta tarvitaan illan aikana noin $7{,}6\,\text{kWh}$. Täyteen ladattu akusto riittää, ja varaa jää noin $1{,}6\,\text{kWh}$.
-**Järkevyys:** Ilta käyttää noin kolme neljäsosaa akuston energiasta, joten akusto on mitoitettu juuri tällaiseen kulutukseen; pilvisen päivän jälkeen akusto ei välttämättä ole täynnä.
+**Järkevyys:** Illan aikana kuluu noin kolme neljäsosaa akuston energiasta, joten akusto on mitoitettu juuri tällaiseen kulutukseen; pilvisen päivän jälkeen akusto ei välttämättä ole täynnä.
 
 ### c)
 **Annettu:** $P = 5{,}0\,\text{kW}$, $U = 51{,}2\,\text{V}$, $16$ kennoa, joiden kunkin sisäinen resistanssi on $0{,}50\,\text{m}\Omega$, kaapelin resistanssi $4{,}0\,\text{m}\Omega$
-**Kysytty:** akuston virta $I$ ja sisäenergiaksi muuttuva teho $P_\text{h}$
-**Periaate:** Teho on jännite kertaa virta. Kennojen sisäiset resistanssit ovat sarjassa keskenään ja kaapelin kanssa, joten resistanssit lasketaan yhteen. Joulen lain mukaan resistanssissa sisäenergiaksi muuttuva teho on $RI^2$, ja tämä energia siirtyy lämpönä ympäristöön.
+**Kysytty:** akuston virta $I$ ja teho $P_\text{h}$, jolla sähköenergiaa muuttuu sisäenergiaksi
+**Periaate:** Teho on jännite kertaa virta. Kennojen sisäiset resistanssit ovat sarjassa keskenään ja kaapelin kanssa, joten resistanssit lasketaan yhteen. Joulen lain mukaan teho, jolla sähköenergiaa muuttuu resistanssissa sisäenergiaksi, on $RI^2$, ja tämä energia siirtyy lämpönä ympäristöön.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{s} &= 16\,R_1 \\ R &= R_\text{s} + R_\text{k} \\ P_\text{h} &= RI^2 \end{aligned}$$
 **Muunnokset:** $5{,}0\,\text{kW} = 5000\,\text{W}$; $R_\text{s} = 16 \cdot 0{,}50\,\text{m}\Omega = 8{,}0\,\text{m}\Omega$, joten $R_\text{s} + R_\text{k} = 12\,\text{m}\Omega = 0{,}012\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{51{,}2\,\text{V}} \approx 97{,}7\,\text{A}$ ja $P_\text{h} = 0{,}012\,\Omega \cdot (97{,}7\,\text{A})^2 \approx 114\,\text{W}$
@@ -611,7 +611,7 @@ Siksi akuston paljaita johtavia osia ei käsitellä ilman asianmukaisia suojauks
 ### e)
 **Annettu:** $12{,}8\,\text{V}$:n akusto: neljä rinnakkaista ryhmää, kussakin neljä kennoa sarjassa; $P = 5{,}0\,\text{kW}$, $R_\text{k} = 4{,}0\,\text{m}\Omega$, $R_1 = 0{,}50\,\text{m}\Omega$
 **Kysytty:** virta $I$, kaapelin lämpöteho $P_\text{k}$ ja akuston lämpöteho $P_\text{s}$ sekä kytkentöjen vertailu
-**Periaate:** Ryhmässä on neljä kennoa sarjassa, joten ryhmän resistanssi on $4R_1$. Neljä samanlaista ryhmää rinnan jakaa virran tasan, joten akuston resistanssi on ryhmän resistanssi jaettuna neljällä. Lämpöteho on $RI^2$.
+**Periaate:** Ryhmässä on neljä kennoa sarjassa, joten ryhmän resistanssi on $4R_1$. Virta jakautuu tasan neljän samanlaisen rinnakkaisen ryhmän kesken, joten akuston resistanssi on ryhmän resistanssi jaettuna neljällä. Lämpöteho on $RI^2$.
 **Kaava:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ R_\text{ryhmä} &= 4R_1 \\ \dfrac{1}{R_\text{s}} &= 4 \cdot \dfrac{1}{R_\text{ryhmä}} \\ R_\text{s} &= \dfrac{4R_1}{4} = R_1 \\ P_\text{k} &= R_\text{k} I^2 \\ P_\text{s} &= R_\text{s} I^2 \end{aligned}$$
 **Muunnokset:** $4{,}0\,\text{m}\Omega = 0{,}0040\,\Omega$ ja $0{,}50\,\text{m}\Omega = 0{,}00050\,\Omega$
 **Sijoitus:** $I = \dfrac{5000\,\text{W}}{12{,}8\,\text{V}} \approx 391\,\text{A}$, $P_\text{k} = 0{,}0040\,\Omega \cdot (391\,\text{A})^2 \approx 610\,\text{W}$ ja $P_\text{s} = 0{,}00050\,\Omega \cdot (391\,\text{A})^2 \approx 76\,\text{W}$
@@ -625,17 +625,17 @@ Häviöt ovat yhteensä noin $14\,\%$ siirrettävästä tehosta, kun $51{,}2\,\t
 
 Akusto, jonka jännite on $51{,}2\,\text{V}$, on siis parempi: samalla teholla virta on pienempi, häviöt ovat pienemmät ja kaapeli voi olla ohuempi.
 
-Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännitteen kosketus voi ajaa kehon läpi vaarallisen virran, joten suurjänniteakusto tarvitsee paremman eristyksen ja suojauksen.
+Jännitteen nostamista rajoittaa turvallisuus: yli $120\,\text{V}$:n tasajännitteen koskettaminen voi aiheuttaa kehon läpi vaarallisen virran, joten suurjänniteakusto tarvitsee paremman eristyksen ja suojauksen.
 **Järkevyys:** Nimellisjännitteen käyttö aliarvioi virran: resistansseissa jännite pienenee jo noin $1{,}8\,\text{V}$ eli $14\,\%$.
 
 Kun ratkaistaan $P = (E - RI)\,I$, missä $R = 4{,}5\,\text{m}\Omega$, virraksi saadaan noin $470\,\text{A}$ ja kaapelin lämpötehoksi noin $870\,\text{W}$, joten johtopäätös vain vahvistuu.
 
-Saman kaapelin häviöiden pitäminen ennallaan vaatisi $16$ kertaa pienemmän resistanssin eli $16$ kertaa suuremman poikkipinta-alan, mikä ei ole käytännöllistä.
+Jos kaapelin häviöt haluttaisiin pitää ennallaan, sen resistanssin pitäisi olla nykyinen resistanssi jaettuna luvulla $16$ eli poikkipinta-alan $16$-kertainen, mikä ei ole käytännöllistä.
 
 Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 
 ### Yleisiä virheitä
-- Sarjaan kytkettyjen kennojen kapasiteetit lasketaan yhteen, jolloin energia on $16$ kertaa liian suuri.
+- Sarjaan kytkettyjen kennojen kapasiteetit lasketaan yhteen, jolloin energiaksi saadaan $16$-kertainen arvo.
 - Vaihtosuuntaajan hyötysuhteella kerrotaan eikä jaeta.
 - Sisäisiksi resistansseiksi otetaan vain yhden kennon resistanssi.
 - Milliohmeja ei muunneta ohmeiksi.

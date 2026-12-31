@@ -99,7 +99,7 @@
     {
       "id": "fy4-5-L1-08",
       "level": 1,
-      "text": "Laatikko on vaakasuoralla lattialla. Sitä vedetään narulla vinosti ylöspäin, mutta laatikko pysyy liikkumatta lattialla. Miten lattian tukivoima $N$ suhtautuu laatikon painoon $G$?",
+      "text": "Laatikko on vaakasuoralla lattialla. Sitä vedetään narulla vinosti ylöspäin, mutta laatikko pysyy liikkumatta lattialla. Onko lattian tukivoima $N$ yhtä suuri kuin laatikon paino $G$ vai sitä suurempi tai pienempi?",
       "kind": [
         "concept"
       ],
@@ -142,7 +142,7 @@
         {
           "text": "Voimakuvio A",
           "figure": "fy4-5/pick-pitka",
-          "feedback": "Tässä työntövoima on kaksi kertaa niin suuri kuin kitkavoima. Ajatus, että liike tarvitsee eteenpäin osoittavan kokonaisvoiman, ei pidä: nopeus on vakio, joten kokonaisvoima on nolla ja $F = F_\\mu$."
+          "feedback": "Tässä työntövoima on kaksi kertaa niin suuri kuin kitkavoima. Ajatus, että liike tarvitsee eteenpäin osoittavan kokonaisvoiman, ei pidä paikkaansa: nopeus on vakio, joten kokonaisvoima on nolla ja $F = F_\\mu$."
         },
         {
           "text": "Voimakuvio B",
@@ -290,7 +290,7 @@
     {
       "id": "fy4-5-L2-08",
       "level": 2,
-      "text": "Ylhäältä katsottuna kitkattomalla jäällä lepää kappale, jonka massa on $2{,}5\\,\\text{kg}$. Kappaleeseen vaikuttaa kuvassa kaksi vaakasuoraa voimaa. Yksi ruutu vastaa $2{,}0\\,\\text{N}$:n voimaa. Kuinka suuri on kappaleen kiihtyvyys?",
+      "text": "Kitkattomalla jäällä on kappale, jonka massa on $2{,}5\\,\\text{kg}$. Kuvassa kappale on piirretty ylhäältä katsottuna, ja siihen vaikuttaa kaksi vaakasuoraa voimaa. Yksi ruutu vastaa $2{,}0\\,\\text{N}$:n voimaa. Kuinka suuri on kappaleen kiihtyvyys?",
       "answer": 4.0,
       "unit": "m/s²",
       "tolerance": 0.02,
@@ -319,7 +319,7 @@
     {
       "id": "fy4-5-L3-02",
       "level": 3,
-      "text": "Curlingkivi, jonka massa on $19\\,\\text{kg}$, irtoaa heittäjän kädestä nopeudella $2{,}0\\,\\text{m/s}$ ja liukuu suoraan, kunnes se pysähtyy $20\\,\\text{s}$ kuluttua. Oletetaan, että kivi hidastuu tasaisesti ja ilmanvastus on merkityksettömän pieni. Kuinka suuri on jään kitkavoima kiveen liu'un aikana?",
+      "text": "Curlingkivi, jonka massa on $19\\,\\text{kg}$, irtoaa heittäjän kädestä nopeudella $2{,}0\\,\\text{m/s}$ ja liukuu suoraan, kunnes se pysähtyy $20\\,\\text{s}$:n kuluttua. Oletetaan, että kivi hidastuu tasaisesti ja ilmanvastus on merkityksettömän pieni. Kuinka suuri on jään kitkavoima kiveen liu'un aikana?",
       "answer": 1.9,
       "unit": "N",
       "tolerance": 0.02,
@@ -384,7 +384,7 @@
     {
       "id": "fy4-5-L3-05",
       "level": 3,
-      "text": "Nosturi nostaa levosta kuorman, jonka massa on $80\\,\\text{kg}$, suoraan ylös ja pysäyttää sen ylhäällä. Nosto kestää $8{,}0\\,\\text{s}$ ja siinä on kolme vaihetta: kuorma kiihtyy hetkien $0{,}0\\,\\text{s}$ ja $2{,}0\\,\\text{s}$ välillä, liikkuu tasaisella nopeudella hetkien $2{,}0\\,\\text{s}$ ja $6{,}0\\,\\text{s}$ välillä ja hidastuu pysähtymiseen hetkien $6{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{s}$ välillä. Kunkin vaiheen kiihtyvyys on likimain vakio. Voima-anturi mittaa köyden voiman kuormaan, ja taulukossa on esimerkkiaineisto lukemista. Köyden massa ja ilmanvastus jätetään huomiotta.\n\na) Piirrä kuorman voimakuvio ensimmäisessä vaiheessa ja kirjoita liikeyhtälö.\n\nb) Laske kuorman kiihtyvyys kussakin vaiheessa käyttäen vaiheen lukemien keskiarvoa.\n\nc) Selitä, miksi köyden voima on kolmannessa vaiheessa painoa pienempi, vaikka kuorma liikkuu ylöspäin.\n\nd) Kuinka korkealle kuorma nostetaan?\n\nVastauslaatikkoon tulee kohdan d) nostokorkeus.",
+      "text": "Nosturi nostaa levosta kuorman, jonka massa on $80\\,\\text{kg}$, suoraan ylös ja pysäyttää sen ylhäällä. Nosto kestää $8{,}0\\,\\text{s}$, ja siinä on kolme vaihetta: kuorma kiihtyy hetkien $0{,}0\\,\\text{s}$ ja $2{,}0\\,\\text{s}$ välillä, liikkuu tasaisella nopeudella hetkien $2{,}0\\,\\text{s}$ ja $6{,}0\\,\\text{s}$ välillä ja hidastuu pysähtymiseen hetkien $6{,}0\\,\\text{s}$ ja $8{,}0\\,\\text{s}$ välillä. Kunkin vaiheen kiihtyvyys on likimain vakio. Voima-anturi mittaa köyden voiman kuormaan, ja taulukossa on esimerkkiaineisto lukemista. Köyden massa ja ilmanvastus jätetään huomiotta.\n\na) Piirrä kuorman voimakuvio ensimmäisessä vaiheessa ja kirjoita liikeyhtälö.\n\nb) Laske kuorman kiihtyvyys kussakin vaiheessa käyttäen vaiheen lukemien keskiarvoa.\n\nc) Selitä, miksi köyden voima on kolmannessa vaiheessa painoa pienempi, vaikka kuorma liikkuu ylöspäin.\n\nd) Kuinka korkealle kuorma nostetaan?\n\nVastauslaatikkoon tulee kohdan d) nostokorkeus.",
       "kind": [
         "data",
         "model",

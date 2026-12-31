@@ -202,7 +202,7 @@ def apple():
 
 def light_gates():
     """Task illustration (fy1-6-L2-07): two light gates one under the other on a stand; a 5,0 cm body falls through them."""
-    f = Fig("fy16-gates", 400, "Kaavakuva: telineessä on kaksi valoporttia pystysuunnassa toistensa alapuolella. Kummassakin portissa valo kulkee "
+    f = Fig("fy16-gates", 400, "Kaavakuva: telineessä on kaksi valoporttia allekkain. Kummassakin portissa valo kulkee "
             "lähettimestä vastaanottimeen. Ylhäällä pidikkeessä on 5,0 cm pitkä kappale, joka pudotetaan levosta porttien läpi. Portit on "
             "kytketty kelloon, joka mittaa valon katkeamisajan kummassakin portissa.")
     base_y, px = 372, 150

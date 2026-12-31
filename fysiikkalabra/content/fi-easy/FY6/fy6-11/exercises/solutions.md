@@ -52,7 +52,7 @@
 ## fy6-11-L1-09
 **Annettu:** levyjen etäisyys $d = 2{,}5\,\text{mm}$. Ilman läpilyöntikestävyys MAFY-taulukosta (Eristeiden läpilyöntikestävyyksiä, ilma) on $E = 3{,}0\,\text{kV/mm}$.
 **Kysytty:** suurin jännite $U$ kilovoltteina
-**Periaate:** Levyjen välinen kenttä on homogeeninen, joten $E = U : d$. Ilmaan syntyy kipinä, kun kentän voimakkuus on yhtä suuri kuin läpilyöntikestävyys. Jännite on suurin mahdollinen, kun $E$ on yhtä suuri kuin läpilyöntikestävyys.
+**Periaate:** Levyjen välinen kenttä on homogeeninen, joten $E = U : d$. Ilmaan syntyy kipinä, kun kentän voimakkuus on yhtä suuri kuin läpilyöntilujuus. Jännite on suurin mahdollinen, kun $E$ on yhtä suuri kuin läpilyöntilujuus.
 **Kaava:** $E = \dfrac{U}{d}$, joten $U = Ed$
 **Muunnokset:** Yksiköitä ei tarvitse muuttaa, koska $\text{kV/mm} \cdot \text{mm} = \text{kV}$.
 **Sijoitus:** $U = 3{,}0\,\dfrac{\text{kV}}{\text{mm}} \cdot 2{,}5\,\text{mm} = 7{,}5\,\text{kV}$
@@ -61,10 +61,10 @@
 
 ## fy6-11-L1-10
 **Kysytty:** kipinään tarvittavan jännitteen $U$ suuruusluokka.
-**Periaate:** Kipinä syntyy, kun kenttä ilmassa kasvaa läpilyöntikestävyyden suuruiseksi. Raossa kenttä on melkein homogeeninen, joten $E = U : d$. Suuruusluokkaa arvioidessa riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
+**Periaate:** Kipinä syntyy, kun kenttä ilmassa kasvaa läpilyöntilujuuden suuruiseksi. Raossa kenttä on melkein homogeeninen, joten $E = U : d$. Suuruusluokkaa arvioidessa riittää, että kenttä ja matka ovat oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
-**Oletukset.** Matka on $d \approx 5\,\text{mm}$ (annettu). Järkevä väli on $4\ldots6\,\text{mm}$. Ilman läpilyöntikestävyys on $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
+**Oletukset.** Matka on $d \approx 5\,\text{mm}$ (annettu). Järkevä väli on $4\ldots6\,\text{mm}$. Ilman läpilyöntilujuus on $E = 3{,}0\,\text{kV/mm}$ (MAFY, annettu tehtävässä).
 
 **Kaava symbolein.** $E = \dfrac{U}{d}$, joten $U = Ed$.
 
@@ -226,7 +226,7 @@ Kuviossa D paino puuttuu, vaikka se on noin puolet sähköisestä voimasta. Elek
 ## fy6-11-L3-04
 **Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 8{,}0\,\text{mm}$, positiivinen levy ylempänä, $g = 9{,}81\,\text{m/s}^2$; pisaroiden massat $3{,}8$; $4{,}6$; $3{,}2$; $5{,}1$ ja $4{,}2 \cdot 10^{-15}\,\text{kg}$ sekä leijumisjännitteet $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ ja $683\,\text{V}$
 **Kysytty:** a) pisaroiden varaukset ja merkki, b) alkeisvarausten lukumäärät ja alkeisvarauksen arvio, c) vertaus kirjallisuusarvoon, d) ilmanpuhdistimen toiminta; vastauslaatikkoon alkeisvarauksen arvio coulombeina
-**Periaate:** Leijuva pisara on levossa. Siksi sähköinen voima $qE$ ja paino $mg$ ovat yhtä suuret. Levyjen välinen kenttä on homogeeninen, $E = U : d$. Siis $qU : d = mg$. Kaikki varaukset ovat saman askeleen kokonaislukukertoja. Pienimmän varauksen oletetaan olevan yksi askel, jos muiden suhteet siihen ovat kokonaislukuja.
+**Periaate:** Leijuva pisara on levossa. Siksi sähköinen voima $qE$ ja paino $mg$ ovat yhtä suuret. Levyjen välinen kenttä on homogeeninen, $E = U : d$. Siis $qU : d = mg$. Kaikki varaukset ovat alkeisvarauksen kokonaislukukertoja. Pienimmän varauksen oletetaan olevan yksi alkeisvaraus, jos muiden varausten suhteet siihen ovat kokonaislukuja.
 **Kaava:** $$\begin{aligned} F &= G \\ qE &= mg \\ E &= \dfrac{U}{d} \\ q &= \dfrac{mgd}{U} \end{aligned}$$
 
 $e \approx \dfrac{S}{N}$, missä $S$ on suhteiden $q : n$ summa ja $N = 5$ pisaroiden lukumäärä
@@ -234,7 +234,7 @@ $e \approx \dfrac{S}{N}$, missä $S$ on suhteiden $q : n$ summa ja $N = 5$ pisar
 **Sijoitus:** a) Pisaralle 1 paino on $mg = 3{,}8 \cdot 10^{-15}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}73 \cdot 10^{-14}\,\text{N}$ ja $mgd = 3{,}73 \cdot 10^{-14}\,\text{N} \cdot 8{,}0 \cdot 10^{-3}\,\text{m} = 2{,}98 \cdot 10^{-16}\,\text{J}$. Siis $q_1 = 2{,}98 \cdot 10^{-16}\,\text{J} : 931\,\text{V} = 3{,}20 \cdot 10^{-19}\,\text{C}$. Samoin pisaroille 2–5 saadaan $4{,}84 \cdot 10^{-19}\,\text{C}$, $1{,}59 \cdot 10^{-19}\,\text{C}$, $6{,}38 \cdot 10^{-19}\,\text{C}$ ja $4{,}83 \cdot 10^{-19}\,\text{C}$. Sähköisen voiman täytyy osoittaa ylös kohti positiivista levyä. Siksi pisarat ovat negatiivisia.
 
 b) Pienin varaus on pisaralla 3, $1{,}59 \cdot 10^{-19}\,\text{C}$. Muiden suhde siihen on $2{,}0$; $3{,}0$; $4{,}0$ ja $3{,}0$. Alkeisvarausten lukumäärät ovat siis pisaroilla 1–5 järjestyksessä $n = 2$; $3$; $1$; $4$ ja $3$. Suhteet ovat kokonaislukuja, joten pisaran 3 varaus on yksi alkeisvaraus ($n = 1$). Kohdan c kirjallisuusarvo tukee valintaa. Suhteet $q : n$ ovat $1{,}60$; $1{,}61$; $1{,}59$; $1{,}60$ ja $1{,}61$, kaikki yksikössä $10^{-19}\,\text{C}$. Suhteiden summa on $8{,}01 \cdot 10^{-19}\,\text{C}$, joten $e \approx 8{,}01 \cdot 10^{-19}\,\text{C} : 5 = 1{,}60 \cdot 10^{-19}\,\text{C}$.
-**Vastaus:** c) Alkeisvarauksen arvio on $1{,}60 \cdot 10^{-19}\,\text{C}$. Se poikkeaa kirjallisuusarvosta $1{,}602 \cdot 10^{-19}\,\text{C}$ alle $1\,\%$, mittaustarkkuuden rajoissa. Pisaroiden varaukset ovat eri suuria, mutta ne ovat tarkasti samojen askelten monikertoja. Jos varaus voisi olla mikä tahansa, suhteet $q : n$ eivät olisi lähes vakioita. Siksi aineisto tukee sitä, että varaus esiintyy vain alkeisvarauksen monikertoina.
+**Vastaus:** c) Alkeisvarauksen arvio on $1{,}60 \cdot 10^{-19}\,\text{C}$. Se poikkeaa kirjallisuusarvosta $1{,}602 \cdot 10^{-19}\,\text{C}$ alle $1\,\%$, mittaustarkkuuden rajoissa. Pisaroiden varaukset ovat erisuuruisia, mutta mittaustarkkuuden rajoissa ne ovat saman varauksen monikertoja. Jos varaus voisi olla mikä tahansa, suhteet $q : n$ eivät olisi lähes vakioita. Siksi aineisto tukee sitä, että varaus esiintyy vain alkeisvarauksen monikertoina.
 
 d) Hiukkaset on varattu. Siksi levyjen kentässä niihin kohdistuu voima $F = qE$ kohti vastakkaismerkkistä levyä. Ne liikkuvat sinne ja tarttuvat siihen. Kun jännite kasvaa, kenttä $E = U : d$ kasvaa. Silloin voima ja kiihtyvyys kasvavat samassa suhteessa kuin jännite. Hiukkaset pääsevät levylle nopeammin. Myös raskaammat ja vähemmän varautuneet hiukkaset kerääntyvät.
 **Järkevyys:** Tarkistus pisaralle 3: $$\begin{aligned} &1{,}59 \cdot 10^{-19}\,\text{C} \cdot 1580\,\text{V} \\ &: 0{,}0080\,\text{m} \\ &= 3{,}14 \cdot 10^{-14}\,\text{N} \end{aligned}$$ ja paino $3{,}2 \cdot 10^{-15}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}14 \cdot 10^{-14}\,\text{N}$. Suhteiden $q : n$ hajonta on $1{,}61 - 1{,}59 = 0{,}02$ yksikössä $10^{-19}\,\text{C}$ eli noin $1{,}3\,\%$ arvosta $1{,}60 \cdot 10^{-19}\,\text{C}$. Se sopii aineiston mittaustarkkuuteen.

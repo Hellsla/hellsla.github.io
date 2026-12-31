@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3cd9198977ef04bf
+CONTENT-HASH: b84a0036296583f2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md:258 — "pienenee 256. osaan" is hard to parse for S2 readers — "häviöteho on lopuksi vain 1/256 alkuperäisestä".
+- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (carried): "häviöteho pienenee $256$. osaan" is hard for S2 readers → "häviöteho on lopuksi vain $\tfrac{1}{256}$ alkuperäisestä".
 
 ## Checked
-- Delta: own 390 px captures of the fi-easy build, cards L2-06 and L2-11 with solutions open.
-- Re-broken chains and new sentences read well; no overflow or KaTeX errors.
+- Delta: changed text from the diff.
+- contact-6 and contact-7 of the lesson's review/shots (L2 and L3, solutions open, reduced size): Fingrid caption 10:48 and L3-05 fit; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

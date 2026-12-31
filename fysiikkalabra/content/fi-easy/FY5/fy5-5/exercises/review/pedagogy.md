@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7328ac36a5a3bfb7
+CONTENT-HASH: 7f3c7341c00b3cb3
 
 ## Blocking
-none
+- none
 
 ## Polish
-none
+- none
 
 ## Checked
-- Delta only.
-- L3-05 states the approximation for g before the parts; question and answer box are unchanged.
-- The rejected second root beyond the Moon is explained.
-- "Taulukon lukeminen" matches the source material.
-- The Moon estimate and the √10 rule are consistent with the answer.
+- Batch delta review: graph wording 'F suureen 1/r^2 funktiona' in task and solutions, consistent.

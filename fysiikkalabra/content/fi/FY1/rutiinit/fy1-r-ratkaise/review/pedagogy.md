@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f5028637d0bb907f
+CONTENT-HASH: c004f49672c9e705
 
 ## Blocking
 None.
 
 ## Polish
-None. (Delta; aiemmat raportit korvattu.)
+None.
 
 ## Checked
-- Muutokset (git diff b9b0c503): vain fi-easy; fi, en ja rutiinit/FY1-pohja ennallaan.
-- "Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten" (neljä varianttia): korjaa aiemman virheellisen "ratkaise ... symbolit"; selvä, ja sama ohje kuin fi:n "ensin symbolein, vasta sitten luvut" ja en:n "first in symbols, then with numbers".
-- "Tarkista kertolaskulla" (tilavuusvariantti): selkeämpi kuin "Kerro takaisin", vastaa muiden varianttien "Tarkista:"-riviä.
-- Ratkaisun askeleet, kaavat ja vastaukset eivät muuttuneet; mitään ei paljastu ennen opiskelijan vastausta.
-- Hash alussa ja lopussa f5028637d0bb907f.
+- Delta of the FY1 language edit only: git diff origin/main HEAD of this folder, each changed sentence read in the diff and in context where its meaning depends on it.
+- Meaning, numbers, answers and points are unchanged; nothing new is disclosed before the student acts.
+- Not checked: unchanged text, figures, captures, phone layout, physics (science review).
+- The Periaate step of the four variants: "Ratkaise ensin symboleilla ja sijoita luvut vasta sitten" says what to do, in natural Finnish.

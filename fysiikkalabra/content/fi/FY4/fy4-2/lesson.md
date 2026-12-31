@@ -11,7 +11,7 @@
 ### Kiihtyvyys kertoo, miten nopeus muuttuu
 Luvussa *Paikka, nopeus ja tasainen liike kuvaajina* nopeus pysyi vakiona. Useimmissa liikkeissä se kuitenkin muuttuu: auto lähtee liikennevaloista, pyöräilijä jarruttaa ja pudotettu kivi putoaa yhä nopeammin. **Kiihtyvyys** $a$ kertoo, kuinka paljon nopeus muuttuu aikayksikössä. Sen yksikkö on $\tfrac{\text{m/s}}{\text{s}} = \text{m/s}^2$. Kiihtyvyys $2{,}0\,\text{m/s}^2$ tarkoittaa, että nopeus kasvaa joka sekunti $2{,}0\,\text{m/s}$.
 
-Kiihtyvyys on vektorisuure $\overline{a}$ kuten nopeus $\overline{v}$, ja suoraviivaisessa liikkeessä sen suunta ilmoitetaan etumerkillä. Kun kiihtyvyys ja nopeus ovat samansuuntaiset, vauhti kasvaa. Kun ne ovat vastakkaissuuntaiset, vauhti pienenee. Negatiivinen kiihtyvyys ei siis aina tarkoita hidastumista: jos kappale liikkuu negatiiviseen suuntaan ja $a < 0$, sen vauhti kasvaa. Kiihtyvyys voi olla olemassa silloinkin, kun nopeus on hetken nolla.
+Kiihtyvyys on vektorisuure $\overline{a}$ kuten nopeus $\overline{v}$, ja suoraviivaisessa liikkeessä sen suunta ilmoitetaan etumerkillä. Kun kiihtyvyys ja nopeus ovat samansuuntaiset, vauhti kasvaa. Kun ne ovat vastakkaissuuntaiset, vauhti pienenee. Negatiivinen kiihtyvyys ei siis aina tarkoita hidastumista: jos kappale liikkuu negatiiviseen suuntaan ja $a < 0$, sen vauhti kasvaa. Kiihtyvyys voi poiketa nollasta silloinkin, kun nopeus on hetken nolla.
 
 <svg data-fig="strobe" viewBox="0 0 600 368" role="img" aria-label="Kaavakuva kahdesta kärrystä, jotka on kuvattu yhden sekunnin välein, välit mittakaavassa. Ylhäällä kärry lähtee levosta ja kiihtyy: välit kasvavat, sininen nopeusnuoli pitenee joka sekunti yhtä paljon ja oranssi kiihtyvyysnuoli osoittaa liikkeen suuntaan ja pysyy samanpituisena. Alhaalla kärry hidastuu: välit lyhenevät, nopeusnuoli lyhenee ja kiihtyvyysnuoli osoittaa liikettä vastaan; viimeisessä kuvassa kärry on hetken paikallaan, mutta kiihtyvyysnuoli on yhä sama." style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-2-strobe.webp" x="-1.3" y="0" width="603" height="379.4" preserveAspectRatio="none"/>
@@ -186,7 +186,7 @@ t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Kaikki suureet ovat SI-yksiköissä (m, m/s, m/s²), joten muunnoksia ei tarvita. Juuren alla $\text{m}^2/\text{s}^2$, joten juuri on yksikössä $\text{m/s}$ ja aika sekunteina.
+**Yksikkömuunnokset.** Kaikki suureet ovat SI-yksiköissä (m, m/s, m/s²), joten muunnoksia ei tarvita. Juuren alla olevan lausekkeen yksikkö on $\text{m}^2/\text{s}^2$, joten juuren yksikkö on $\text{m/s}$ ja aika saadaan sekunteina.
 
 <!-- vaihe -->
 
@@ -300,6 +300,6 @@ Toinen virhe on pitää negatiivista kiihtyvyyttä aina hidastumisena: vauhti pi
 ## Tiivistelmä
 - Keskikiihtyvyys $a_\text{k} = \tfrac{\Delta v}{\Delta t}$ kertoo nopeuden muutoksen aikayksikössä, yksikkö $\text{m/s}^2$. Kun kiihtyvyys on vakio, $a = a_\text{k}$. Kiihtyvyys on vektorisuure, ja suoralla etumerkki kertoo suunnan.
 - Vauhti kasvaa, kun kiihtyvyys ja nopeus ovat samansuuntaiset, ja pienenee, kun ne ovat vastakkaissuuntaiset.
-- Tasaisesti kiihtyvässä liikkeessä $(t,v)$-kuvaaja on suora, jonka kulmakerroin on kiihtyvyys ja jonka ja aika-akselin väliin jäävä etumerkillinen pinta-ala on siirtymä; aika-akselin alapuolinen osa ($v < 0$) lasketaan negatiivisena.
+- Tasaisesti kiihtyvässä liikkeessä $(t,v)$-kuvaaja on suora, ja sen kulmakerroin on kiihtyvyys. Suoran ja aika-akselin väliin jäävä etumerkillinen pinta-ala on siirtymä; aika-akselin alapuolinen osa ($v < 0$) lasketaan negatiivisena.
 - $v = v_0 + a\,t$ ja $x = x_0 + v_0\,t + \tfrac{1}{2}\,a\,t^2$. $(t,x)$-kuvaaja on käyrä, ja hetkellinen nopeus on sen tangentin kulmakerroin.
 - Vapaassa pudotuksessa kiihtyvyys on $g = 9{,}81\,\text{m/s}^2$ alaspäin. Sen voi määrittää sovittamalla mittauspisteisiin toisen asteen polynomin: $a = 2A$.

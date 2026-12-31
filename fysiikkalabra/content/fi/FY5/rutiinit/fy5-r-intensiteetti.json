@@ -6,7 +6,7 @@
    "tilanne": {
     "*": "Pistemäisen äänilähteen teho on ${{P}}\\,\\text{W}$. Ääni leviää tasaisesti joka suuntaan."
    },
-   "kysymys": "Mikä on äänen intensiteetti ${{r}}\\,\\text{m}$ päässä lähteestä?",
+   "kysymys": "Mikä on äänen intensiteetti ${{r}}\\,\\text{m}$:n päässä lähteestä?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $r={{r}}\\,\\text{m}$. Kysytty: intensiteetti $I$",
     "**Periaate.** Teho jakautuu pallon pinnalle, jonka säde on $r$. Pallon pinta-ala on $4\\pi r^2$",
@@ -20,6 +20,6 @@
  },
  "virheet": {
   "ympyra": "Ääni leviää pallon pinnalle, jonka ala on $4\\pi r^2$, ei ympyrän ala $\\pi r^2$.",
-  "ei-neliota": "Pallon pinta-alassa säde korotetaan toiseen."
+  "ei-neliota": "Pallon pinta-alassa säde korotetaan toiseen potenssiin."
  }
 }

@@ -54,7 +54,7 @@ Lamppu muuntaa $60\,\text{J}$ energiaa viidessä sekunnissa. Mikä on lampun teh
 Teho on energia jaettuna ajalla: $P = 60\,\text{J} : 5\,\text{s} = 12\,\text{W}$.
 ```
 
-Jos laite muuntaa energiaa tasaisesti, energia ajan funktiona on suora, joka lähtee origosta. Suoran jyrkkyys on teho. Mitä suurempi teho, sitä jyrkemmin energia kasvaa. Kuvassa vedenkeittimen suoralla energia kasvaa $40\,\text{kJ}$ aikavälillä $20\,\text{s}$. Sijoitetaan $1\,\text{kJ} = 1000\,\text{J}$: $40\,\text{kJ} = 40 \cdot 1000\,\text{J} = 40\,000\,\text{J}$, joten $P = 40\,000\,\text{J} : 20\,\text{s} = 2000\,\text{W}$.
+Jos laite muuntaa energiaa tasaisesti, energian kuvaaja ajan funktiona on suora, joka lähtee origosta. Suoran jyrkkyys on teho. Mitä suurempi teho, sitä jyrkemmin energia kasvaa. Kuvassa vedenkeittimen suoralla energia kasvaa $40\,\text{kJ}$ aikavälillä $20\,\text{s}$. Sijoitetaan $1\,\text{kJ} = 1000\,\text{J}$: $40\,\text{kJ} = 40 \cdot 1000\,\text{J} = 40\,000\,\text{J}$, joten $P = 40\,000\,\text{J} : 20\,\text{s} = 2000\,\text{W}$.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja: energia ajan funktiona kolmelle laitteelle. Laitteet muuntavat energiaa tasaisesti. Vedenkeittimen suora (2000 W) nousee jyrkimmin. Tosterin suora (1000 W) nousee puolet loivemmin. Television suora (80 W) on lähes vaakasuora. Suoran kulmakerroin on teho. Vedenkeittimen suoralla 40 kJ kuluu 20 sekunnissa. Asteikot ovat tasavälisiä, ja kuvaaja on mittakaavassa." style="max-width:100%;font-size:24px">
   <line x1="212.5" y1="290" x2="212.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -192,19 +192,19 @@ Taulukossa on kotitalouslaitteiden tyypillisiä tehoja. Ne on pyöristetty valmi
 | vedenkeitin | $2000\,\text{W}$ |
 | sähkökiuas | $8\,\text{kW}$ |
 
-Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilan teho on tyypillisesti alle wattista muutamaan wattiin laitetta kohti. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
+Moni laite käyttää energiaa myös silloin, kun se näyttää olevan pois päältä. Valmiustilassa yhden laitteen teho on tyypillisesti alle watista muutamaan wattiin. Se on pieni, mutta valmiustila kestää kaikki $8760\,\text{h}$ vuodessa.
 
 Sähkölaskun yksi osa riippuu kulutuksesta. Se on kulutettu energia kertaa yksikköhinta. Laskussa on yleensä myös perusmaksuja. Ne eivät riipu kulutuksesta. Joissakin sopimuksissa on myös tehomaksu. Se riippuu suurimmasta käytetystä tehosta. Tässä luvussa käytetään pyöreää esimerkkihintaa $20\,\text{snt/kWh}$ eli $0{,}20\,\text{€/kWh}$. Hinta on samaa suuruusluokkaa kuin kotitalouden sähkön kokonaishinta vuonna 2025. Tilastokeskuksen mukaan kokonaishinta oli noin $18\,\text{snt/kWh}$, kun energia, siirto ja verot lasketaan yhteen. Esimerkkihinta on pyöristetty ylöspäin. Todellinen hinta vaihtelee sopimuksen ja vuodenajan mukaan.
 
 ## Esimerkki
-Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
+Television teho on $80\,\text{W}$, ja se on päällä $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$:n ajan. Mitä television katsominen maksaa kuukaudessa, kun sähkön hinta on $20\,\text{snt/kWh}$?
 
 <!-- vaihe -->
 
 **Tunnetut ja kysytty.**
 
 - Teho $P = 80\,\text{W}$,
-- käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$ ajan ja
+- käyttöaika $4{,}0\,\text{h}$ vuorokaudessa $30\,\text{vrk}$:n ajan ja
 - hinta $20\,\text{snt/kWh}$.
 
 Kysytään kuukauden sähkön hintaa.

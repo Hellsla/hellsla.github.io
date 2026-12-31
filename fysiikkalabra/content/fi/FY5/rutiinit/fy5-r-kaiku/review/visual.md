@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e4c9d3270fcb101
+CONTENT-HASH: 5c670719b2f84925
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] all languages, last sentence of a section ending in a formula ('2d', 't') — the full stop is missing — end the paragraph with a period where it does not break the layout.
+- none
 
 ## Checked
-- Delta review; 360 px captures with solution open (shots2): all 11 captures (ultrasound, sonar, bat). Old Blocking fixed: wordless picture on all pages, 2d = vt and d = vt/2 separate; the question now names the bone surface.
+- Batch delta review: ':n kuluttua' wording, seen rendered. Supplied capture (solution closed) and my own 360 px render with the solution open: no overflow or KaTeX error.

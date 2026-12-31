@@ -54,7 +54,7 @@ def hero():
 def plants():
     f = Fig("fy26-pl", 376, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
             "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
-            "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
+            "Uraanin ydinenergialla tuotetaan höyryä reaktorissa ja polttoaineen kemiallisella energialla kattilassa, ja höyry pyörittää "
             "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, paksu viiva laitteen ja generaattorin välissä on pyörivä akseli, tummat nuolet ovat sähköä, ja jokaisesta laitoksesta "
             "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
     rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),
@@ -117,7 +117,7 @@ def unit_power():
     f = Fig("fy26-up", 368, "Yksittäisten voimalaitosten tehot yhdellä vaakasuoralla logaritmisella akselilla, jossa jokainen väli on "
             "kymmenkertainen edelliseen: omakotitalon aurinkopaneelit noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin "
             "100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viiteviivan päässä oman pisteensä yläpuolella. Pisteen "
-            "paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi, vaikka sen piste "
+            "paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3:n teho on noin 320-kertainen tuulivoimalaan verrattuna, vaikka sen piste "
             "on vain kaksi ja puoli väliä oikeammalla.")
     x0, per, ya = 44, 78, 292           # one decade = 78 units, the axis starts at 10^3 W
     X = lambda p: x0 + (math.log10(p) - 3) * per

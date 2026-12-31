@@ -4,7 +4,7 @@
     "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$, ja $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$, joten tuotanto kattaa $2800$ kotitalouden vuorokauden tarpeen."
   },
   {
-    "q": "Taskulampun paristo luovuttaa $12\\,\\text{kJ}$, josta $3\\,\\text{kJ}$ muuttuu valoksi. Mihin loput $9\\,\\text{kJ}$ muuttuvat ja miksi energiaa ei ole kadonnut?",
-    "a": "Loput $9\\,\\text{kJ}$ muuttuvat lämpöenergiaksi. Energiaa ei ole kadonnut, koska valon energia ja lämpöenergia yhteensä on $3\\,\\text{kJ} + 9\\,\\text{kJ} = 12\\,\\text{kJ}$, eli sama kuin alussa."
+    "q": "Taskulampun paristo luovuttaa $12\\,\\text{kJ}$, josta $3\\,\\text{kJ}$ muuttuu valoksi. Mihin muotoon loput $9\\,\\text{kJ}$ muuttuvat, ja miksi energiaa ei ole kadonnut?",
+    "a": "Loput $9\\,\\text{kJ}$ muuttuvat lämpöenergiaksi. Energiaa ei ole kadonnut, koska valon energia ja lämpöenergia ovat yhteensä $3\\,\\text{kJ} + 9\\,\\text{kJ} = 12\\,\\text{kJ}$ eli yhtä paljon kuin alussa."
   }
 ]

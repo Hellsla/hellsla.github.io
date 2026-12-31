@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7c4ff21e02eda4ba
+CONTENT-HASH: 735129497f3e250c
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: 'maapallo', '20 ms:n kuluttua' ja tarkemmat välitulokset (L4 nopeudet) ovat johdonmukaisia; ei kuvakaappauksia.
+- Batch delta review: Judged solutions.md L224 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction.

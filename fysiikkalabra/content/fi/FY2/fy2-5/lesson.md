@@ -59,17 +59,17 @@ Eri polttoaineet sisältävät massaansa nähden eri määrän kemiallista energ
 <figure class="unit-photo"><img src="pics/fy2/fireplace-wood-burning.webp" alt="Takassa palaa halkoja kirkkain liekein, ja niiden alla hehkuu hiillos."><figcaption>Puun palaessa sen kemiallinen energia vapautuu lämpönä ja valona.</figcaption></figure>
 
 ```pysahdy
-Takassa tarvitaan puusta $43\,\text{MJ}$ energiaa. Puun lämpöarvo on $15\,\text{MJ/kg}$. Onko puuta poltettava enemmän vai vähemmän kuin $1{,}0\,\text{kg}$?
+Takassa poltettavasta puusta halutaan saada energiaa $43\,\text{MJ}$. Puun lämpöarvo on $15\,\text{MJ/kg}$. Onko puuta poltettava enemmän vai vähemmän kuin $1{,}0\,\text{kg}$?
 ---
 Enemmän: yhdestä kilogrammasta vapautuu vain $15\,\text{MJ}$, joten tarvitaan noin $2{,}9\,\text{kg}$.
 ```
 
-Koska lämpöarvo on energia massayksikköä kohti, vapautuva energia on suoraan verrannollinen palaneen polttoaineen massaan: kaksi kertaa enemmän polttoainetta vapauttaa kaksi kertaa enemmän energiaa. Tästä saadaan laki, jolla vapautuva energia lasketaan.
+Koska lämpöarvo on energia massayksikköä kohti, vapautuva energia on suoraan verrannollinen palaneen polttoaineen massaan: kun massa kaksinkertaistuu, myös vapautuva energia kaksinkertaistuu. Tästä saadaan laki, jolla vapautuva energia lasketaan.
 
 <figure class="unit-photo"><img src="pics/fy2/garzweiler-excavator.webp" alt="Valtava teräsristikkoinen kaivinkone laajalla, hiekanvärisellä avolouhoksella pilvisenä päivänä."><figcaption>Kauhapyöräkaivinkone Garzweilerin avolouhoksella Saksassa. Kaivoksesta louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni.</figcaption></figure>
 
 ## Kaava: Lämpöarvo ja vapautuva energia
-Polttoaineesta palaessaan vapautuva energia on
+Polttoaineen palaessa vapautuva energia on
 ```kaavat
 palamisessa vapautuva lämpö :: E = Hm
 ```
@@ -145,7 +145,7 @@ Massa kilogrammoina on $0{,}250\,\text{kg}$, koska lämpöarvo on energiaa kilog
 Märkä puu antaa kilogrammaa kohti vähemmän energiaa kuin kuiva, koska osa sen massasta on vettä, joka ei pala, ja lisäksi osa vapautuvasta energiasta kuluu tämän veden höyrystämiseen. Siksi taulukon polttopuu on ilmakuivaa (kosteus $20\text{–}25\,\%$) ja turve jyrsinturvetta, jonka kosteus on $40\text{–}50\,\%$. Kuivemmasta puusta saa enemmän: MAFY-taulukossa kuivan puun lämpöarvo on $16{,}2\,\text{MJ/kg}$. Täysin kuivan puun lämpöarvo on vielä suurempi, noin $19\,\text{MJ/kg}$.
 
 ```pysahdy
-Kaksi polttopuukiloa on yhtä suuria, mutta toinen on kuivaa ja toinen märkää. Kummasta vapautuu enemmän energiaa ja miksi?
+Poltetaan kilogramma kuivaa puuta ja kilogramma märkää puuta. Kummasta vapautuu enemmän energiaa ja miksi?
 ---
 Kuivasta. Märässä puussa osa massasta on vettä, joka ei pala, ja osa energiasta kuluu veden höyrystämiseen.
 ```
@@ -225,7 +225,7 @@ Vastaus on annettu kahdella merkitsevällä numerolla, koska sekä massa $6{,}0\
 
 **Järkevyys.** Yksi kilogramma puuta antaa $15\,\text{MJ}$ eli noin $4\,\text{kWh}$, joten kuusi kilogrammaa antaa noin kuusi kertaa niin paljon: $6 \cdot 4\,\text{kWh} = 24\,\text{kWh}$, mikä sopii tulokseen.
 
-Energia vastaa yhden kilowatin ($1\,\text{kW}$) lämmitintä, joka on päällä $25\,\text{h}$.
+Yhtä paljon energiaa kuluu, kun yhden kilowatin ($1\,\text{kW}$) lämmitin on päällä $25\,\text{h}$.
 
 Takasta ei kuitenkaan saada koko määrää huoneen lämmöksi, koska osa lämmöstä poistuu savukaasujen mukana (luku *Hyötysuhde*).
 

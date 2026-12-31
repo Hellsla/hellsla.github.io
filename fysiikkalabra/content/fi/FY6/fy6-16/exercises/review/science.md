@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 141cd0bff0b4f5c6
+CONTENT-HASH: d5969d1e90538cf3
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Judged: the diff in the context of its tasks; unchanged solutions were not read again.
-- Charging at night: 22.00–7.00 is 9,0 h; 40 000 : 5589 = 7,16 A → at least 7,2 A, rounded up.
-- House and charger: 17,25 − 6,8 = 10,45 kW → at most 10,4 kW, rounded down; the peak 6,8 kW is now in the answer.
-- Falling power: 0,5 h · (6,2 + 39,5) kW = 22,85 kWh ≈ 23 kWh; the rounding reason is right.
-- L2-09: 17 kWh · 0,16 €/kWh = 2,72 € ≈ 2,7 €.
-- L3-05: only the grammar of b) changed; 25 − 17,39 = 7,6 A stands.
-- One script compared every numeric key with answers.py (agree within 1 %, no key changed by this diff).
+- Batch delta review of the FY6 language pass, second round: rows 24, 30, 43-45: 36 kWh : 0.92 : 7.4 kW = 5.3 h; 1.6^2 = 2.56 because power is proportional to the current squared; long-lasting large current heats the joints.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

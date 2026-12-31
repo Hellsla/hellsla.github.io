@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ab4bc64898dc7337
+CONTENT-HASH: ff6a97e5480f9c94
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] exercises.json fy6-10-L2-05 (untouched line) — the display formula for $k$ is followed by a line that starts with a lone period (". Vastaa nanocoulombeina.") — drop the period after the closing $$ or end the sentence with inline maths.
+None.
 
 ## Checked
-- Delta. Own 390 px captures of the current preview (fi), hints and solutions open: tasks L1-03, L2-05, L2-09, L2-10, L3-04; no KaTeX errors or horizontal overflow seen. Changed wording also read in the diff.
+Batch delta review of the B 1220 content corrections (fi): the sentence on the rounded constant (row 60). Read in context. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

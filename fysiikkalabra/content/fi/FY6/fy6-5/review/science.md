@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ea552bdda2603ec
+CONTENT-HASH: a92ebdfec847aabd
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new. The criterion on model values and the model answer's last sentence (no resistance in wires or source) agree with it. The model answer's currents 0,30 / 0,20 / 0,10 A recomputed from its potentials and resistances, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: rows 6, 17-20, 23, criteria 8.0-8.4 and 17.0-17.3: potentials U, U - U1 and 0 at A, B/C, D/E/F; drops 3.0 V + 6.0 V = 9.0 V; the high-voltage warning (arc without contact) unchanged in meaning.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The rest stands on the previous PASS and was not read again.

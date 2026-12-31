@@ -119,7 +119,7 @@
       "unit": "MJ",
       "tolerance": 0.04,
       "hints": [
-        "Arvo löytyy MAFY-taulukon taulukosta *Polttoaineiden LHV-lämpöarvoja*."
+        "Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*."
       ]
     },
     {
@@ -145,7 +145,7 @@
         },
         {
           "text": "$10^{4}\\,\\text{MJ}$",
-          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $500\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$ (kymmenen kertaa liian suuri, yli kolmen öljytynnyrin verran, tynnyri on $159\\,\\textsf{l}$), jolloin $m = 375\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{4}\\,\\text{MJ}$. Henkilöauton tankki on paljon pienempi."
+          "feedback": "Virhe: tankin tilavuudeksi on otettu noin $500\\,\\textsf{l}$ eikä $50\\,\\textsf{l}$, jolloin $m = 375\\,\\text{kg}$ ja $E \\approx 1{,}6 \\cdot 10^{4}\\,\\text{MJ}$. Tilavuus on kymmenkertainen oikeaan verrattuna, yli kolme öljytynnyrillistä (yksi tynnyri on $159\\,\\textsf{l}$). Henkilöauton tankki on paljon pienempi."
         },
         {
           "text": "$10^{6}\\,\\text{MJ}$",
@@ -252,7 +252,7 @@
     {
       "id": "fy2-5-L2-06",
       "level": 2,
-      "text": "Oppilas laski tehtävän: ”Voimalaitos polttaa $3{,}0\\,\\text{t}$ kivihiiltä, jonka lämpöarvo on $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Energia on $E = Hm = 26 \\cdot 3{,}0\\,\\text{MJ} = 78\\,\\text{MJ}$.” Missä oppilaan virhe on?",
+      "text": "Opiskelija laski tehtävän: ”Voimalaitos polttaa $3{,}0\\,\\text{t}$ kivihiiltä, jonka lämpöarvo on $26\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Energia on $E = Hm = 26 \\cdot 3{,}0\\,\\text{MJ} = 78\\,\\text{MJ}$.” Missä opiskelijan virhe on?",
       "kind": [
         "error",
         "concept"
@@ -283,7 +283,7 @@
     {
       "id": "fy2-5-L2-07",
       "level": 2,
-      "text": "Esimerkkimittauksessa pellettipoltin ja sen pelletit seisoivat vaa'alla, ja poltin paloi koko ajan tasaisesti. Vaa'an lukema $m$ merkittiin $10\\,\\text{min}$ välein.\n\nPiirrä massan kuvaaja ajan funktiona ja määritä sen kulmakertoimesta, kuinka monta kilogrammaa pellettejä palaa minuutissa. Pellettien lämpöarvo on $17\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka suuri teho palamisessa vapautuu? Anna vastaus kilowatteina.",
+      "text": "Esimerkkimittauksessa pellettipoltin ja sen pelletit olivat vaa'alla, ja pelletit paloivat koko ajan tasaisesti. Vaa'an lukema $m$ merkittiin $10\\,\\text{min}$:n välein.\n\nPiirrä massan kuvaaja ajan funktiona ja määritä sen kulmakertoimesta, kuinka monta kilogrammaa pellettejä palaa minuutissa. Pellettien lämpöarvo on $17\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka suurella teholla palamisessa vapautuu energiaa? Anna vastaus kilowatteina.",
       "kind": [
         "data",
         "graph",

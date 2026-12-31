@@ -40,7 +40,7 @@
 
 With wet hands the resistance can be a tenth or less, and then the current is ten times as large.
 
-The result holds only with undamaged, dry shoes and a dry floor, when the person does not touch anything earthed at the same time, such as a tap; otherwise the current bypasses the shoes. Shoes must not be regarded as protection.
+The result holds only with undamaged, dry shoes and a dry floor, when the person does not touch anything earthed at the same time, such as a tap. If they touch such a thing, the current bypasses the shoes. Shoes must not be regarded as protection.
 
 ## fy6-15-L1-05
 **Given:** resistance of the conductors $R = 0.20\,\Omega$, current $I = 16\,\text{A}$
@@ -184,7 +184,7 @@ The kettle alone ($8.7\,\text{A}$) fits in the circuit, but no other device fits
 ## fy6-15-L2-07
 **Given:** fuse $16\,\text{A}$, touch voltage $U = 230\,\text{V}$, resistance of the current path $R = 2.00\,\text{k}\Omega$
 **Find:** a) the error in the student's claim and the device that cuts off a small current; b) the current $I$ through the body in milliamperes
-**Principle:** A fuse protects the cable from overheating, and its rated current is of the order of ten amperes. The current through a person is tens or hundreds of milliamperes, that is, hundreds of times smaller, so the fuse does not notice it at all.
+**Principle:** A fuse protects the cable from overheating, and its rated current is of the order of ten amperes. The current through a person is tens or hundreds of milliamperes, that is, at most a few hundredths of it, so the fuse does not notice it at all.
 
 The small current flowing through a person is cut off by the residual current device, which trips at a fault current of about $30\,\text{mA}$. The current through the body is obtained from Ohm's law.
 **Formula:** $U = RI$, so $I = \dfrac{U}{R}$

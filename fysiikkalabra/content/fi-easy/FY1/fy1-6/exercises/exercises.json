@@ -320,7 +320,7 @@
     {
       "id": "fy1-6-L2-07",
       "level": 2,
-      "text": "Oppilaat mittaavat putoamiskiihtyvyyden kahdella valoportilla. Portit ovat pystysuunnassa toistensa alapuolella. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja ajasta $\\Delta t_\\text{valo}$, jonka valo on katkennut.\n\nPudotushetkeä ei tunneta tarkasti. Kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Silloin kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
+      "text": "Opiskelijat mittaavat putoamiskiihtyvyyden kahdella valoportilla. Portit ovat allekkain. Levosta pudotetun $5{,}0\\,\\text{cm}$ pitkän kappaleen nopeus saadaan kummassakin portissa kappaleen pituudesta ja ajasta $\\Delta t_\\text{valo}$, jonka valo on katkennut.\n\nPudotushetkeä ei tunneta tarkasti. Kello mittaa hetket $t$, jolloin valon katkos on ajallisesti puolivälissä. Silloin kappaleen nopeus on yhtä suuri kuin sen keskinopeus katkoksen aikana.\n\nLaske putoamiskiihtyvyys taulukon mittauksista. Selitä, miksi $g$ saadaan kahden portin nopeuksista, vaikka pudotushetki ei ole tiedossa.",
       "figure": "fy1-6/light-gates",
       "kind": [
         "data",
@@ -367,7 +367,7 @@
       "choices": [
         {
           "text": "$4{,}9\\,\\text{m/s}$",
-          "feedback": "Tässä oletetaan, että nopeus on verrannollinen massaan eli että neljä kertaa kevyempi pallo on neljä kertaa hitaampi. Vapaassa pudotuksessa nopeus $v = g\\,t$ ei riipu massasta."
+          "feedback": "Tässä oletetaan, että nopeus on verrannollinen massaan eli että kevyemmän pallon nopeus on neljäsosa raskaamman pallon nopeudesta, koska sen massakin on neljäsosa. Vapaassa pudotuksessa nopeus $v = g\\,t$ ei riipu massasta."
         },
         {
           "text": "$9{,}8\\,\\text{m/s}$",
@@ -380,7 +380,7 @@
         },
         {
           "text": "$78\\,\\text{m/s}$",
-          "feedback": "Tässä oletetaan, että kevyt pallo kiihtyy neljä kertaa enemmän, koska se on neljä kertaa kevyempi. Massa ei vaikuta putoamiskiihtyvyyteen. Siksi nopeus on sama kuin raskaammalla pallolla."
+          "feedback": "Tässä oletetaan, että kevyemmän pallon kiihtyvyys on nelinkertainen, koska sen massa on neljäsosa raskaamman pallon massasta. Massa ei vaikuta putoamiskiihtyvyyteen. Siksi nopeus on sama kuin raskaammalla pallolla."
         }
       ],
       "reason_prompt": "Mikä perustelu selittää vastauksesi?",
@@ -495,13 +495,13 @@
       },
       "mistakes": [
         {"value": 37.9135, "feedback": "Tämä on paperin osuus mallista. Kysytään, kuinka paljon pienempi nopeus on."},
-        {"value": 163.758, "feedback": "Vertasit väärään lukuun. Mihin arvoon ”pienempi kuin” vertaa?"}
+        {"value": 163.758, "feedback": "Vertasit väärään lukuun. Kysytään, kuinka monta prosenttia pienempi paperin nopeus on kuin mallin nopeus. Mihin arvoon erotusta silloin verrataan?"}
       ]
     },
     {
       "id": "fy1-6-L3-05",
       "level": 3,
-      "text": "Oppilas pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta oppilas ei tiennyt, kuinka kauan.\n\nOppilas laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen. Perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
+      "text": "Opiskelija pudotti kappaleen levosta ja mittasi sen nopeuden kolmella kellon lukemalla $t$. Kello oli käynnissä jo ennen pudotusta, mutta opiskelija ei tiennyt, kuinka kauan.\n\nOpiskelija laski jokaisesta rivistä osamäärän $\\dfrac{v}{t}$ ja sai arvot $7{,}5\\,\\text{m/s}^2$, $8{,}9\\,\\text{m/s}^2$ ja $9{,}2\\,\\text{m/s}^2$. Putoamiskiihtyvyys on kuitenkin vakio.\n\nSelitä, miksi osamäärät eroavat toisistaan ja miksi ne ovat liian pieniä. Laske $g$ toisella tavalla niin, että kellon nollakohta ei vaikuta tulokseen. Perustele menetelmä. Kuinka monta sekuntia ennen pudotusta kello oli käynnistetty?",
       "kind": [
         "data",
         "reasoning",

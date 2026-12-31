@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 89c9d8bbb0044e8c
+CONTENT-HASH: a94c01fa9dde6c3b
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: "häviö on alle kymmenesosa siitä" agrees with 3,24 kJ against 43 kJ and is concrete for the reader.
-- Diff and previous report only; no captures opened.
+Batch delta review of the B 1220 content corrections: changed paragraphs read in context (L3-04 b-kohdan hyötysuhteen määritelmä ja sen ratkaisu (rivi 59)); task, solution and criteria agree. The rest stands on the previous PASS.

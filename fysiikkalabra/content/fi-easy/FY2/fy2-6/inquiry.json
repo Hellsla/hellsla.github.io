@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Oppilas oppii vertailemaan energiantuotantotapoja suuruusluokkien avulla. Hän tarkastelee yhden voimalan tehoa, vuosienergiaa $E = P \\cdot t$ ja Suomen sähköntuotannon jakaumaa. Hän oppii erottamaan sääriippuvaisen, säädettävän ja tasaisen tuotannon.",
+  "contribution": "Opiskelija oppii vertailemaan energiantuotantotapoja suuruusluokkien avulla. Hän tarkastelee yhden voimalan tehoa, vuosienergiaa $E = P \\cdot t$ ja Suomen sähköntuotannon jakaumaa. Hän oppii erottamaan sääriippuvaisen, säädettävän ja tasaisen tuotannon.",
   "learn": [
     "laskemaan voimalan vuosienergian tai keskitehon kaavalla $E = P \\cdot t$.",
     "luokittelemaan voimaloita sääriippuvuuden, säädettävyyden ja tasaisen käytön perusteella ja perustelemaan luokittelun.",
@@ -230,11 +230,11 @@
         },
         {
           "text": "Teho olisi pitänyt ilmoittaa megawatteina gigawattien sijaan, ja kaava on muuten oikein.",
-          "feedback": "Yksikkö ei korjaa tulosta. Oikein laskettuna teho olisi $1{,}6\\,\\text{MW}$. Kertolasku antaa väärän suureen eikä tehoa. Syy on se, että energia kerrottiin ajalla eikä jaettu ajalla."
+          "feedback": "Yksikkö ei korjaa tulosta. Oikein laskettuna teho olisi $1{,}6\\,\\text{MW}$. Kertolaskun tulos ei ole teho lainkaan. Energia pitää jakaa ajalla, ei kertoa."
         },
         {
           "text": "Laskussa ei ole virhettä, koska voimala on iso.",
-          "feedback": "Yksittäisen tuulivoimalan keskiteho on megawattien luokkaa. Tulos $123\\,000\\,\\text{GW}$ olisi kymmeniä kertoja koko maailman voimaloiden keskiteho."
+          "feedback": "Yksittäisen tuulivoimalan keskiteho on megawattien luokkaa. Tulos $123\\,000\\,\\text{GW}$ olisi kymmeniä kertoja niin suuri kuin koko maailman voimaloiden yhteenlaskettu keskiteho."
         }
       ],
       "optional": true
@@ -256,7 +256,7 @@
       "mistakes": [
         {
           "value": 14016,
-          "feedback": "Tulos on oikea gigawattitunteina. Teravattitunti on tuhat kertaa gigawattituntia suurempi: $14\\,016\\,\\text{GWh} = 14{,}016 \\cdot 1000\\,\\text{GWh} = 14{,}0\\,\\text{TWh}$."
+          "feedback": "Tulos on oikea gigawattitunteina. Yksi teravattitunti on tuhat gigawattituntia: $14\\,016\\,\\text{GWh} = 14{,}016 \\cdot 1000\\,\\text{GWh} = 14{,}0\\,\\text{TWh}$."
         },
         {
           "value": 0.00018,
@@ -368,7 +368,7 @@
       "mistakes": [
         {
           "value": 8760,
-          "feedback": "Tulos on oikea megawattitunteina. Gigawattitunti on tuhat kertaa megawattituntia suurempi: $8760\\,\\text{MWh} = 8{,}76 \\cdot 1000\\,\\text{MWh} = 8{,}76\\,\\text{GWh}$."
+          "feedback": "Tulos on oikea megawattitunteina. Yksi gigawattitunti on tuhat megawattituntia: $8760\\,\\text{MWh} = 8{,}76 \\cdot 1000\\,\\text{MWh} = 8{,}76\\,\\text{GWh}$."
         }
       ],
       "solution": "**Annettu:** keskiteho $P = 1{,}0\\,\\text{MW}$, aika $t = 8760\\,\\text{h}$\n\n**Kysytty:** vuosienergia $E$ gigawattitunteina\n\n**Periaate:** Keskiteho on teho, jolla voimala tuottaisi saman energian tasaisesti, joten $E = P t$.\n\n**Kaava:** $E = P t$\n\n**Muunnokset:** $1{,}0\\,\\text{MW} = 1{,}0 \\cdot 1000\\,\\text{kW} = 1000\\,\\text{kW}$ ja lopuksi $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$.\n\n**Sijoitus:** $E = 1000\\,\\text{kW} \\cdot 8760\\,\\text{h} = 8\\,760\\,000\\,\\text{kWh} = 8{,}76 \\cdot 10^{6}\\,\\text{kWh} = 8{,}76\\,\\text{GWh}$\n\n**Vastaus:** $8{,}8\\,\\text{GWh}$, kaksi merkitsevää numeroa kuten keskitehossa $1{,}0\\,\\text{MW}$.\n\n**Järkevyys:** Arvio: $1\\,\\text{MW} \\cdot 9000\\,\\text{h} = 9000\\,\\text{MWh} = 9 \\cdot 1000\\,\\text{MWh} = 9\\,\\text{GWh}$. Yhden tuulivoimalan vuosienergia on gigawattitunteja eikä teravattitunteja. Tulos sopii yhden tuulivoimalan kokoon."
@@ -380,10 +380,10 @@
       "title": "5. Selitä ja vertaile",
       "prompt": "Vertaile ydinvoimaa ja tuulivoimaa vähintään kolmella kriteerillä (esimerkiksi teho, säädettävyys, varastoitavuus, ympäristö). Kumpi sopii perusvoimaksi? Perustele.",
       "criteria": [
-        "Vertailen vähintään kolmea kriteeriä.",
-        "Sanon, että ydinvoima käy tasaisesti ja tuulivoima vaihtelee sään mukaan.",
-        "Perustelen perusvoiman valinnan sillä, että tuotanto on ennustettavaa.",
-        "Mainitsen ainakin yhden ympäristövaikutuksen kummastakin."
+        "Vertailin vähintään kolmea kriteeriä.",
+        "Sanoin, että ydinvoima käy tasaisesti ja tuulivoima vaihtelee sään mukaan.",
+        "Perustelin perusvoiman valinnan sillä, että tuotanto on ennustettavaa.",
+        "Mainitsin ainakin yhden ympäristövaikutuksen kummastakin."
       ],
       "model": "Ydinvoimalan yksikköteho on suuri (Olkiluoto 3 noin $1600\\,\\text{MW}$). Se käy tasaisesti lähes nimellisteholla, joten sen vuosituotanto on suuri. Tuulivoimala on pienempi (noin $5\\,\\text{MW}$). Sen teho vaihtelee tuulen mukaan, joten keskiteho on vain osa nimellistehosta. Kumpikaan ei sovi tuotannon nopeaan lisäämiseen. Ydinvoimalaa ajetaan yleensä tasaisella teholla. Tuulivoimalasta ei saa enempää kuin tuuli antaa. Ydinvoima sopii perusvoimaksi, koska sen tuotanto on tasaista ja ennustettavaa. Tuulivoima ei tuota hiilidioksidia käytössä. Ydinvoima synnyttää radioaktiivista jätettä, joka on varastoitava turvallisesti."
     },

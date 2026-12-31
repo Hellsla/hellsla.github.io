@@ -302,7 +302,7 @@
           "feedback": "Tulos syntyy, kun lämpöarvo $25\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ luetaan tuhat kertaa pienemmäksi, kilojouleina eikä megajouleina. Miljoona tonnia vuorokaudessa olisi järjetön määrä: sitä kuljettaisi noin $20\\,000$ junavaunua päivässä, kun vaunuun mahtuu $50\\,\\text{t}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Hiilen massa on $m = \\tfrac{P_\\text{s}t}{\\eta H}$. Hyötysuhde ja lämpöarvo vaihtelevat vähän, joten tulos pysyy samassa kymmenpotenssissa.",

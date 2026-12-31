@@ -13,7 +13,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: kiihtyvyys $a$.",
     "**Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan Newtonin II lain mukainen liikeyhtälö $\\Sigma F=ma$.",
-    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Laskemalla yhtälöt yhteen $T$ supistuu pois: $m_2g=(m_1+m_2)a$, joten $a=\\dfrac{m_2g}{m_1+m_2}$.",
+    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Kun yhtälöt lasketaan yhteen, $T$ kumoutuu: $m_2g=(m_1+m_2)a$, joten $a=\\dfrac{m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina.",
     "**Sijoitus.** $a=\\dfrac{ {{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
     "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
@@ -31,7 +31,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: langan jännitysvoima $T$.",
     "**Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
-    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteenlaskettuina $a=\\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
+    "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Kun yhtälöt lasketaan yhteen, saadaan $a=\\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina.",
     "**Sijoitus.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
     "**Vastaus.** $T={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",

@@ -47,7 +47,7 @@ def bracket(f, x0, x1, y, up=True, color=INK, w=2.5):
 def quantity():
     f = Fig("fy12-q", 322, "Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Kynän pituutta mitataan viivaimella: kynän kärki on nollakohdassa "
             "ja päätyreuna 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\\,\\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, "
-            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa, vaakasuunnassa 1 cm on noin 39 yksikköä.")
+            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa.")
     f.defs_add(f'<linearGradient id="fy12-wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SAND_LIGHT}"/><stop offset="1" stop-color="{SAND}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy12-pencil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
     # pencil, 12,0 cm long: tip at the 0 mark, eraser end at 12 cm (40 units per cm)
@@ -83,8 +83,8 @@ def quantity():
 
 def prefixes():
     f = Fig("fy12-p", 290, "Etuliitteet ovat kymmenpotenssien lyhenteitä. Kahdeksan laatikkoa kuvaa kerrointa nano $10^{-9}$, mikro $10^{-6}$, milli "
-            "$10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Nuolten välillä kerroin "
-            "kasvaa joka askeleella tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin.")
+            "$10^{-3}$, ei etuliitettä $10^{0}$, kilo $10^{3}$, mega $10^{6}$, giga $10^{9}$ ja tera $10^{12}$. Jokaisen nuolen kohdalla kerroin "
+            "kasvaa tuhatkertaiseksi. Alimmalla rivillä etuliite on yhdistetty metriin.")
     cols = [(r"\text{n}", -9, "nano", r"\text{nm}"), (r"\text{µ}", -6, "mikro", r"\text{µm}"), (r"\text{m}", -3, "milli", r"\text{mm}"), ("1", 0, "", r"\text{m}"),
             (r"\text{k}", 3, "kilo", r"\text{km}"), (r"\text{M}", 6, "mega", r"\text{Mm}"), (r"\text{G}", 9, "giga", r"\text{Gm}"), (r"\text{T}", 12, "tera", r"\text{Tm}")]
     xs = [48 + 72 * i for i in range(8)]
@@ -100,7 +100,7 @@ def prefixes():
             f.arrow(x + 28, 83, xs[i + 1] - 28, 83, INK, 2.5, 9)
             f.tex((x + xs[i + 1]) / 2, 28, r"\cdot 10^{3}", "middle", MUTED, w=70)
     f.line(12, 208, 588, 208, RULE_LIGHT, 1.5)
-    f.tex(300, 268, r"\text{yksi askel oikealle = tuhat kertaa suurempi}", "middle", w=560)
+    f.tex(300, 268, r"\text{yksi askel oikealle = tuhatkertainen kerroin}", "middle", w=560)
     return f.svg()
 
 

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 99d9e77ec02fd073
+CONTENT-HASH: 058312b0b357744c
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: the prompt's new last sentence agrees with the last criterion and the model answer's last sentence (source voltage and internal resistance constant in the model). 1,561, 1,333, 2,286 and 1,455 V recomputed with 1,60 V and 0,20 Ω, right. Simulation not rerun.
+- Batch delta review of the FY6 language pass: energy is converted, not power; three rows on the short circuit and the glow with R_s I²: 9,0 V : 1,8 Ω = 5,0 A, and all energy from the source ends in battery and wire.
+- The rest stands on the previous PASS and was not read again.

@@ -4,7 +4,7 @@
  "variantit": {
   "nopeus": {
    "tilanne": {
-    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$ korkeudella. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakion ja Maan massan tulo on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
+    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$:n korkeudella. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakion ja Maan massan tulo on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
    },
    "kysymys": "Mikä on satelliitin ratanopeus?",
    "ratkaisu": [
@@ -20,7 +20,7 @@
   },
   "kiertoaika": {
    "tilanne": {
-    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$ korkeudella. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakion ja Maan massan tulo on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
+    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$:n korkeudella. Maan säde on ${{R}}\\,\\text{km}$. Gravitaatiovakion ja Maan massan tulo on $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
    },
    "kysymys": "Kuinka kauan yksi kierros kestää?",
    "ratkaisu": [

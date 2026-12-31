@@ -110,7 +110,7 @@
      "f": false
     },
     {
-     "p": "**Oikea on C:** lampun teho on $180$ kertaa pienempi, joten aikaa tarvitaan $180$-kertaisesti: $15\\,\\text{h}$."
+     "p": "**Oikea on C:** kuivaimen teho on $180$-kertainen lampun tehoon verrattuna, joten lamppu tarvitsee $180$-kertaisen ajan: $15\\,\\text{h}$."
     }
    ],
    "right": [
@@ -159,7 +159,7 @@
    "title": "Energia ja aika tehosta",
    "left": [
     {
-     "p": "Kun teho on tasaista:",
+     "p": "Kun teho on tasainen:",
      "f": false
     },
     {
@@ -230,13 +230,13 @@
    ],
    "right": [
     {
-     "p": "Valmiustilassa laite ottaa alle watista muutamaan wattiin."
+     "p": "Valmiustilassa laitteen teho on alle watista muutamaan wattiin."
     },
     {
      "p": "Vuodessa on $8760\\,\\text{h}$."
     }
    ],
-   "notes": "Oikea teho lukee arvokilvessä. Jääkaapin teho on kompressorin käydessä.",
+   "notes": "Oikea teho lukee arvokilvessä. Jääkaapin teho on ilmoitettu kompressorin käydessä.",
    "cols": "c64"
   },
   {
@@ -247,7 +247,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Television teho on $80\\,\\text{W}$, ja se on päällä $4{,}0\\,\\text{h}$ vuorokaudessa $30\\,\\text{vrk}$ ajan.",
+     "p": "Television teho on $80\\,\\text{W}$, ja se on päällä $4{,}0\\,\\text{h}$ vuorokaudessa $30\\,\\text{vrk}$:n ajan.",
      "f": false
     },
     {
@@ -312,7 +312,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Kahvinkeittimen teho on $900\\,\\text{W}$, ja sitä käytetään $8{,}0\\,\\text{min}$ vuorokaudessa $30\\,\\text{vrk}$ ajan. Sähkön hinta on $20\\,\\text{snt/kWh}$.",
+     "p": "Kahvinkeittimen teho on $900\\,\\text{W}$, ja sitä käytetään $8{,}0\\,\\text{min}$ vuorokaudessa $30\\,\\text{vrk}$:n ajan. Sähkön hinta on $20\\,\\text{snt/kWh}$.",
      "f": false
     },
     {

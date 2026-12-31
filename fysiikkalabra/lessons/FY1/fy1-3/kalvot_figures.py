@@ -164,8 +164,8 @@ def shifted():
     return f.svg()
 
 
-TARGET_LINES = {"toistettava ja oikea": ("toistettava", "ja oikea"), "toistettava, ei oikea": ("toistettava,", "ei oikea"),
-                "oikea, ei toistettava": ("oikea,", "ei toistettava"), "ei kumpaakaan": ("ei kumpaakaan",)}
+TARGET_LINES = {"toistettava ja oikea": ("molemmat", "hyvät"), "toistettava, ei oikea": ("oikeellisuus", "huono"),
+                "oikea, ei toistettava": ("toistettavuus", "huono"), "ei kumpaakaan": ("molemmat", "huonot")}
 
 
 def targets():

@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Energialle tulee yksikkö joule ja etuliitteet kJ, MJ, GJ ja TJ. Energian säilyminen ja muuntuminen näytetään ketjuina, joissa osa energiasta muuttuu joka vaiheessa lämpöenergiaksi. Arjen ja yhteiskunnan energioita verrataan suuruusluokittain tikapuilla.",
   "learn": [
-    "selittämään energiaketjun ja sen, mihin energia lopulta muuttuu.",
+    "selittämään energiaketjun vaiheet ja sen, mihin muotoon energia lopulta muuttuu.",
     "ilmoittamaan energian jouleina ja etuliitteillä kJ, MJ, GJ ja TJ.",
     "vertailemaan arjen ja yhteiskunnan energioita suuruusluokittain."
   ],
@@ -59,7 +59,7 @@
           "feedback": "Taulukkoarvot kumoavat tämän: päivän ruoka on noin $10\\,\\text{MJ}$ ja litra bensiiniä noin $32\\,\\text{MJ}$. Jaksaminen ei kerro energian määrästä. Keho nimittäin muuttaa suuren osan ruoan energiasta lämpöenergiaksi."
         },
         {
-          "text": "Litra bensiiniä, noin kolminkertaisesti.",
+          "text": "Litra bensiiniä, noin kolme kertaa niin paljon.",
           "feedback": "Arvot tukevat tätä: litra bensiiniä on noin $32\\,\\text{MJ}$ ja päivän ruoka noin $10\\,\\text{MJ}$. Suhde on siis $32\\,\\text{MJ} : 10\\,\\text{MJ} \\approx 3{,}2$. Pieni määrä polttoainetta sisältää paljon energiaa.",
           "correct": true
         },
@@ -204,7 +204,7 @@
       "model": "Litra bensiiniä oli noin $32\\,\\text{MJ}$ ja päivän ruoka noin $10\\,\\text{MJ}$. Bensiinissä on siis noin $32\\,\\text{MJ} : 10\\,\\text{MJ} \\approx 3$ kertaa enemmän energiaa. Tunnin auringonsäteily Maahan ja ihmiskunnan vuoden energiankäyttö olivat taulukossa kumpikin noin $620\\,\\text{EJ}$ eli $6{,}2 \\cdot 10^{20}\\,\\text{J}$. Ne ovat siis samaa suuruusluokkaa. Energiaketjussa energia säilyy. Energia muuttuu kuitenkin joka vaiheessa toiseen muotoon, ja monissa todellisissa muunnoksissa osa päätyy lämpöenergiaksi, joka hajaantuu ympäristöön. Arvot ovat pyöristettyjä suuruusluokkia, osin arvioita.",
       "criteria": [
         "Vertasin bensiiniä ja ruokaa luvuilla ja sanoin, kuinka moninkertainen ero on.",
-        "Sanoin, että Auringon tunti ja ihmiskunnan vuosi ovat samaa suuruusluokkaa.",
+        "Sanoin, että Auringosta tunnissa tuleva energia ja ihmiskunnan vuoden energiankäyttö ovat samaa suuruusluokkaa.",
         "Kerroin, että ketjun energia säilyy mutta päätyy suurelta osin lämpöenergiaksi.",
         "Mainitsin, että arvot ovat pyöristettyjä suuruusluokkia."
       ]
@@ -323,7 +323,7 @@
       "prompt": "Suklaalevyn pakkauksessa lukee energia $2{,}2\\,\\text{MJ}$. Omenan energia on $300\\,\\text{kJ}$. Kumpi sisältää enemmän energiaa? Kuinka moninkertaisesti?",
       "choices": [
         {
-          "text": "Suklaalevy, noin $7$ kertaa enemmän kuin omena.",
+          "text": "Suklaalevy, noin $7$ kertaa niin paljon kuin omena.",
           "correct": true,
           "feedback": "Oikein. Lukuja voi verrata vasta samassa yksikössä. $$\n\\begin{aligned}\n2{,}2\\,\\text{MJ} &= 2{,}2 \\cdot 1000\\,\\text{kJ} \\\\\n&= 2200\\,\\text{kJ}\n\\end{aligned}\n$$. Sitten $2200\\,\\text{kJ} : 300\\,\\text{kJ} \\approx 7{,}3$."
         },
@@ -332,11 +332,11 @@
           "feedback": "Luvut eivät ole samassa yksikössä. Megajoule on tuhat kilojoulea. Kun $2{,}2\\,\\text{MJ}$ muutetaan kilojouleiksi, saadaan $2200\\,\\text{kJ}$. Se on enemmän kuin omenan $300\\,\\text{kJ}$."
         },
         {
-          "text": "Suklaalevy, noin $1000$ kertaa enemmän kuin omena.",
+          "text": "Suklaalevy, noin $1000$ kertaa niin paljon kuin omena.",
           "feedback": "Tuhat on etuliitteiden mega ja kilo suhde. Myös lukuarvot $2{,}2$ ja $300$ pitää ottaa huomioon. Samassa yksikössä $2200\\,\\text{kJ} : 300\\,\\text{kJ} \\approx 7{,}3$."
         },
         {
-          "text": "Suklaalevy, noin $7000$ kertaa enemmän kuin omena.",
+          "text": "Suklaalevy, noin $7000$ kertaa niin paljon kuin omena.",
           "feedback": "Muunsit megajoulet kilojouleiksi kertoimella miljoona. Megajoulessa on miljoona joulea, mutta vain tuhat kilojoulea. Siis $2{,}2\\,\\text{MJ} = 2200\\,\\text{kJ}$ ja $2200\\,\\text{kJ} : 300\\,\\text{kJ} \\approx 7{,}3$."
         }
       ]
@@ -346,9 +346,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Vertailu",
-      "prompt": "Salamanisku vapauttaa keskimäärin noin $1{,}0\\,\\text{GJ}$ energiaa. Päivän ruoan energia on $10\\,\\text{MJ}$. Montako päivän ruokaa salaman energia vastaa?",
+      "prompt": "Salamanisku vapauttaa keskimäärin noin $1{,}0\\,\\text{GJ}$ energiaa. Päivän ruoan energia on $10\\,\\text{MJ}$. Kuinka monen päivän ruokaa salaman energia vastaa?",
       "answer": 100,
-      "unit": "kpl",
+      "unit": "vrk",
       "tolerance": 0.02,
       "hints": [
         "Kummankin energian on oltava samassa yksikössä, jotta voit verrata niitä.",
@@ -371,14 +371,14 @@
       "id": "tarkistus-3",
       "stage": "tarkista",
       "type": "explain",
-      "title": "4. Selitä ja siirrä",
+      "title": "4. Selitä ja sovella",
       "optional": true,
       "prompt": "Selitä, miksi sanotaan, ettei energiaa voi kuluttaa loppuun, vaikka bensiinitankki tyhjenee. Käytä esimerkkinä auton ajamista. Käytä sanoja energiaketju ja lämpöenergia.",
       "criteria": [
-        "Sanon, että energia ei katoa vaan muuttaa muotoa.",
-        "Kuvaan ketjun: kemiallinen energia, liike-energia, lämpöenergia.",
-        "Sanon, että lopulta suuri osa on lämpöenergiaa, joka siirtyy lämpönä ympäristöön ja hajaantuu.",
-        "Selitän, miksi hajaantunut lämpöenergia ei ole enää helposti hyödynnettävissä."
+        "Sanoin, että energia ei katoa vaan muuttaa muotoa.",
+        "Kuvasin ketjun: kemiallinen energia, liike-energia, lämpöenergia.",
+        "Sanoin, että lopulta suuri osa on lämpöenergiaa, joka siirtyy lämpönä ympäristöön ja hajaantuu.",
+        "Selitin, miksi hajaantunut lämpöenergia ei ole enää helposti hyödynnettävissä."
       ],
       "model": "Auton moottorissa bensiinin kemiallinen energia muuttuu liikkeeksi ja lämpöenergiaksi. Ajaessa ilmanvastus, renkaat ja jarrut muuttavat liikkeen energian lämpöenergiaksi. Lämpöenergia hajaantuu ilmaan ja tiehen. Energiaa ei siis katoa: ketjun alussa ja lopussa sitä on yhtä paljon. Tankki tyhjenee, koska energia on muuttunut muotoon, jota ei enää helposti saa kerättyä takaisin käyttöön. Siksi energiaa tarvitaan jatkuvasti uutta, esimerkiksi polttoaineesta tai Auringosta."
     },

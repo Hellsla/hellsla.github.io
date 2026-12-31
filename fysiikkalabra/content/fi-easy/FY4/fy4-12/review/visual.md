@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 761f17606231282d
+CONTENT-HASH: a2fd1b2cbf9b0926
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure 9 (fig-9-390, pre-existing): the x_B line crosses the label "lähtö" — move the label clear of the line.
+(none)
 
 ## Checked
-- batch delta review: sim-390, all figures at 390 px, fig-row-1280, own 390 px crop of the revised feedback with its option graph.
+- batch delta review: rows 716-717 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
+- Opened: 390 px crops fy4-12-fi-easy row 717 (mont7.png), fy4-12-fi-easy row 716 (mont7.png).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

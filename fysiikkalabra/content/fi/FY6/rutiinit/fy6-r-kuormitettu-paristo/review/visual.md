@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ff06f3794cb5f44c
+CONTENT-HASH: cab2dad68950b703
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] rutiini-paristo.png — the source symbol has no + sign, unlike rutiini-potentiaali.png — add it.
-- [Minor] fi napajannite Vastaus (source text) — two sentences start "Lähtöarvo…" — "Sisäinen resistanssi on lähtöarvoista epätarkin, joten vastauksessa on {{sn}} merkitsevää numeroa." (same in the other languages).
+- [Minor] rutiini-paristo.png — source symbol has no + sign (earlier finding) — add it.
 
 ## Checked
-- Opened at 360 px with the solution open: fi-fy6-r-kuormitettu-paristo.png, en-fy6-r-kuormitettu-paristo.png, fi-easy-fy6-r-kuormitettu-paristo.png.
-- Opened the picture assets/pics/fy6/rutiini-paristo.png.
-- Variants shown in the captures: virta; other variants judged from the text files only.
-- Not captured: widths above 360 px.
+Batch delta review of the FY6 language pass: the one changed Finnish sentence of this template, read in context; nothing rendered. The rest stands on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 5

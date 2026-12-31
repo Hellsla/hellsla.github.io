@@ -320,7 +320,7 @@
           "feedback": "Tämä tulee, kun luku $13{,}6$ sijoitetaan kaavaan sellaisenaan: $v = 5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus. Elektronivoltti pitää muuttaa jouleiksi: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2E_\\text{k}/m}$. Elektronivoltit muutetaan ensin jouleiksi.",

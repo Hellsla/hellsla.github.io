@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9ccf4df9c6df9bf4
+CONTENT-HASH: e19cbfda72d7dd15
 
 ## Blocking
 - none
@@ -8,7 +8,4 @@ CONTENT-HASH: 9ccf4df9c6df9bf4
 - none
 
 ## Checked
-- Delta review: fy5-7-theory-1280-1 to -3: the new cosine sentence (part 2) and the changed "unless stated otherwise" sentence (part 3); both render cleanly, layout intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Batch delta review: all changed segments (inquiry, lesson, kalvot); theory-1280-1.

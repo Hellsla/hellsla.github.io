@@ -328,7 +328,7 @@
           "feedback": "Tämä syntyy, jos nopeus $50$ sijoitetaan kaavaan kilometreinä tunnissa: $0{,}5 \\cdot 1{,}29 \\cdot 50^3 \\approx 8{,}1\\cdot10^{4}\\,\\text{W}$. Nopeus on muunnettava, $50\\,\\text{km/h} = 13{,}9\\,\\text{m/s}$. Kolmas potenssi kasvattaa virheen $3{,}6^3 \\approx 47$-kertaiseksi."
         }
       ],
-      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reason_prompt": "Miten päättelit vastauksesi?",
       "reasons": [
         {
           "text": "Nopeus muunnetaan metreiksi sekunnissa, ja teho lasketaan kaavalla $P = \\tfrac{1}{2}\\rho A v^3$.",

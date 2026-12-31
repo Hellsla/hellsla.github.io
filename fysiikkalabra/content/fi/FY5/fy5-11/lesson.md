@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Aaltorintama ja säde
-Aaltoa on helpointa kuvata ylhäältä katsottuna. **Aaltorintama** on viiva, joka yhdistää aallon samassa vaiheessa olevat kohdat, esimerkiksi yhden aallonharjan. Kahden peräkkäisen harjan välinen etäisyys on aallonpituus $\lambda$ (luku *Aaltojen synty ja eteneminen*). **Säde** on nuoli, joka näyttää aallon etenemissuunnan, ja se on aina kohtisuorassa aaltorintamaa vastaan. Suoran rintaman aalto on tasoaalto, ja pistemäisestä lähteestä, kuten veteen pudonneesta kivestä, lähtee ympyräaalto, jonka säteet osoittavat lähteestä poispäin joka suuntaan.
+Aaltoa on helpointa kuvata ylhäältä katsottuna. **Aaltorintama** on viiva, joka yhdistää aallon samassa vaiheessa olevat kohdat, esimerkiksi yhden aallonharjan. Kahden peräkkäisen harjan välinen etäisyys on aallonpituus $\lambda$ (luku *Aaltojen synty ja eteneminen*). **Säde** on nuoli, joka näyttää aallon etenemissuunnan, ja se on aina kohtisuorassa aaltorintamaa vastaan. Aalto, jonka rintama on suora, on tasoaalto. Pistemäisestä lähteestä, kuten veteen pudonneesta kivestä, lähtee ympyräaalto, jonka säteet osoittavat lähteestä poispäin joka suuntaan.
 
 <svg data-fig="rintamat" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva kahdesta aallosta ylhäältä katsottuna. Vasemmalla tasoaalto: aaltorintamat ovat yhdensuuntaisia suoria, joiden väli on aallonpituus lambda, ja säteet ovat niitä vastaan kohtisuoria nuolia. Oikealla pistemäisestä lähteestä lähtevä ympyräaalto: aaltorintamat ovat samankeskisiä ympyröitä ja säteet lähtevät lähteestä joka suuntaan, kohtisuoraan rintamia vastaan." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-11-rintamat.webp" x="0" y="0" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -47,7 +47,7 @@ Kun aalto saapuu väliaineen rajalle, se heijastuu eli osa siitä tai koko aalto
 Hollantilainen Christiaan Huygens esitti 1600-luvulla periaatteen, jolla aallon etenemistä voi päätellä piirtämällä. **Huygensin periaatteen** mukaan aaltorintaman jokainen piste toimii uuden pienen ympyräaallon, alkeisaallon, lähteenä. Alkeisaallot etenevät samalla nopeudella kuin alkuperäinen aalto, ja hetken kuluttua uusi aaltorintama on viiva, joka sivuaa kaikkia alkeisaaltoja. Avoimessa vedessä alkeisaaltojen sivuaja on taas suora, joten tasoaalto jatkaa suoraan. Kun osa rintamasta pysähtyy esteeseen tai kimpoaa seinästä, jäljelle jääneet alkeisaallot kertovat, mihin aalto etenee.
 
 ```pysahdy
-Aalto etenee nopeudella $0{,}30\,\text{m/s}$. Kuinka suuren ympyrän säteen alkeisaalto on piirtänyt $2{,}0\,\text{s}$ kuluttua?
+Aalto etenee nopeudella $0{,}30\,\text{m/s}$. Kuinka suuri on ympyränmuotoisen alkeisaallon säde $2{,}0\,\text{s}$:n kuluttua?
 ---
 Alkeisaalto etenee samalla nopeudella kuin alkuperäinen aalto, joten säde on $0{,}30\,\text{m/s} \cdot 2{,}0\,\text{s} = 0{,}60\,\text{m}$. Uusi rintama sivuaa kaikkia näitä ympyröitä.
 ```
@@ -63,7 +63,7 @@ Kun aalto kulkee raosta tai esteen ohi, se taipuu myös esteen taakse, alueelle,
 
 <figure class="unit-photo"><img src="pics/fy5/ripple-model-single-slit.webp" alt="Laskettu kuva vedenpinnasta ylhäältä katsottuna. Vasemmalla on pystysuoria vaaleita ja tummia juovia. Keskellä on pystysuora este, jossa on kapea rako. Esteen oikealla puolella raosta lähtee puoliympyrän muotoisia renkaita, jotka heikkenevät sivuille päin."><figcaption>Laskettu mallikuva aaltoaltaasta ylhäältä katsottuna: vaaleat juovat ovat aallonharjoja ja tummat aallonpohjia. Vasemmalta tuleva tasoaalto kulkee raosta, joka on aallonpituuden levyinen, ja raon takana aalto leviää laajalle, mutta heikkenee sivuille päin ja häviää lähes kokonaan esteen suunnassa. Todellisuudessa aalto on raon takana paljon heikompi kuin ennen rakoa, joten sitä on kuvassa vahvistettu. Aalto heikkenee, kun se etenee ja kääntyy sivuille. Esteestä heijastuvaa aaltoa ei ole piirretty.</figcaption></figure>
 
-Sama pätee esteeseen. Laituripaalun kaltainen este, joka on aallonpituutta kapeampi, ei juuri jätä taakseen varjoa, koska aalto taipuu sen ympäri. Aallonpituutta paljon leveämmän esteen taakse jää suojaisa alue. Diffraktio on siis voimakasta silloin, kun raon tai esteen leveys on aallonpituuden suuruusluokkaa tai pienempi. Ääni taipuu ovesta käytävään, koska puheen matalien äänten aallonpituus on noin metrin suuruusluokkaa, oviaukon levyinen.
+Sama pätee esteeseen. Laituripaalun kaltainen este, joka on aallonpituutta kapeampi, ei juuri jätä taakseen varjoa, koska aalto taipuu sen ympäri. Aallonpituutta paljon leveämmän esteen taakse jää suojaisa alue. Diffraktio on siis voimakasta silloin, kun raon tai esteen leveys on aallonpituuden suuruusluokkaa tai pienempi. Ääni taipuu ovesta käytävään, koska puheen matalien äänten aallonpituus on metrin suuruusluokkaa eli suunnilleen yhtä suuri kuin oviaukon leveys.
 
 ```pysahdy
 Meren aaltojen aallonpituus on $20\,\text{m}$, ja laituripaalun leveys on $0{,}50\,\text{m}$. Jääkö paalun taakse selvä tyven alue?
@@ -114,7 +114,7 @@ Kysytään tulokulmaa $\alpha$, heijastuskulmaa $\beta$ ja heijastuneen säteen 
 
 <!-- vaihe -->
 
-**Periaate.** Säde on kohtisuorassa aaltorintamaa vastaan ja normaali kohtisuorassa seinää vastaan. Kun kumpaakin suoraa käännetään $90^\circ$, niiden välinen kulma ei muutu, joten säteen ja normaalin välinen kulma on sama kuin rintaman ja seinän välinen kulma. Heijastuslain mukaan heijastuskulma on yhtä suuri kuin tulokulma, kun molemmat mitataan normaalista.
+**Periaate.** Säde on kohtisuorassa aaltorintamaa vastaan ja normaali kohtisuorassa seinää vastaan. Kun rintamaa ja seinää kuvaavia suoria käännetään $90^\circ$, niiden välinen kulma ei muutu, joten säteen ja normaalin välinen kulma on sama kuin rintaman ja seinän välinen kulma. Heijastuslain mukaan heijastuskulma on yhtä suuri kuin tulokulma, kun molemmat mitataan normaalista.
 
 <!-- vaihe -->
 

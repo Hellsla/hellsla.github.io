@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b30cc43b6542c92f
+CONTENT-HASH: 020df1993d3b3145
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff, plus fy6-2-sim-390, fig-1–9-390, fig-row-1280 (current captures; fig and row captures viewed together on one sheet).
+Batch delta review of the FY6 language pass: virhetoleranssi and short-circuit sentences in the lesson, the three slide rows and the two inquiry texts. The rest stands on the previous PASS.

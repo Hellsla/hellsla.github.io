@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 44857a99301f6990
+CONTENT-HASH: 8431665d6879e504
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: sentence splits, one reworded model-answer criterion, the attenuation sentence and the order-of-magnitude note.
-- Criterion on hearing the fan remains observable.
-- The cited chapter name matches the FY1 chapter.
-- No value, task or figure data changed.
+- Batch delta review: Finnish wrong-answer feedback: "inversely proportional to the square of the distance" is the correct term, names the relation to check and does not give the distance.

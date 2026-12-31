@@ -6,7 +6,7 @@
 **Muunnokset:** Mikrometrin paikalle kirjoitetaan sen arvo millimetreinä, $10^{-3}\,\text{mm}$.
 **Sijoitus:** $l = 82\,\mu\text{m} = 82\cdot 10^{-3}\,\text{mm} = 0{,}082\,\text{mm}$
 **Vastaus:** $0{,}082\,\text{mm}$, kaksi merkitsevää numeroa kuten lähtöarvossa $82\,\mu\text{m}$ (johtava nolla ei ole merkitsevä).
-**Järkevyys:** Millimetri on tuhat kertaa suurempi yksikkö kuin mikrometri. Siksi lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, ja se sopii kokemukseen.
+**Järkevyys:** Millimetri on tuhat mikrometriä. Siksi lukuarvon on pienennyttävä tuhannesosaan: 82:sta 0,082:een. Hius on hieman alle kymmenesosamillimetrin paksuinen, ja se sopii kokemukseen.
 
 ## fy1-2-L1-02
 **Annettu:** Maan ja Kuun etäisyys $s = 3{,}844\cdot10^{5}\,\text{km}$; $1\,\text{Mm} = 10^{6}\,\text{m}$
@@ -138,13 +138,13 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Järkevyys:** Omenan massa on tavallisesti noin $150\,\text{g}$ eli noin $0{,}15\,\text{kg}$, ja arvot ovat lähellä toisiaan. Keskiarvo $154{,}9\,\text{g}$ on lukujen $147{,}9$ ja $160{,}8$ välissä, kuten keskiarvon pitää.
 
 ## fy1-2-L2-07
-**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja tyhjän ämpärin tilavuus $V = 12\,\textsf{l}$; oppilaan tulos $t = qV = 2{,}4$ sekuntia
-**Kysytty:** oppilaan virhe ja oikea täyttöaika $t$ minuutteina
+**Annettu:** virtaama $q = 0{,}20\,\textsf{l}/\text{s}$ ja tyhjän ämpärin tilavuus $V = 12\,\textsf{l}$; opiskelijan tulos $t = qV = 2{,}4$ sekuntia
+**Kysytty:** opiskelijan virhe ja oikea täyttöaika $t$ minuutteina
 **Periaate:** Kun lasketaan aikaa, tuloksen yksikön on oltava aikayksikkö. Virtaama kertoo, montako litraa tulee sekunnissa. Kaavan on siksi oltava $V = qt$.
 **Kaava:** $$\begin{aligned} V &= qt \\ t &= \dfrac{V}{q} \end{aligned}$$
-**Muunnokset:** Yksikkö tarkistetaan sijoittamalla. Oppilaan kaavassa $\textsf{l}/\text{s}\cdot\textsf{l} = \textsf{l}^2/\text{s}$, mikä ei ole aikayksikkö, joten kaava on väärä. Sekunnit muunnetaan lopuksi minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
+**Muunnokset:** Yksikkö tarkistetaan sijoittamalla. Opiskelijan kaavassa $\textsf{l}/\text{s}\cdot\textsf{l} = \textsf{l}^2/\text{s}$, mikä ei ole aikayksikkö, joten kaava on väärä. Sekunnit muunnetaan lopuksi minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $t = \dfrac{12\,\textsf{l}}{0{,}20\,\textsf{l}/\text{s}} = 60\,\text{s} = \dfrac{60}{60}\,\text{min} = 1{,}0\,\text{min}$
-**Vastaus:** $1{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten virtaamassa $0{,}20\,\textsf{l}/\text{s}$ ja tilavuudessa $12\,\textsf{l}$. Oppilaan $2{,}4$ ei ole sekunteja vaan yksikössä $\textsf{l}^2/\text{s}$.
+**Vastaus:** $1{,}0\,\text{min}$, kaksi merkitsevää numeroa kuten virtaamassa $0{,}20\,\textsf{l}/\text{s}$ ja tilavuudessa $12\,\textsf{l}$. Opiskelijan $2{,}4$ ei ole sekunteja vaan yksikössä $\textsf{l}^2/\text{s}$.
 **Järkevyys:** Joka sekunti tulee viidesosa litraa, joten litra täyttyy viidessä sekunnissa. $12\,\textsf{l}$ täyttyy kahtatoista kertaa pidemmässä ajassa, $60\,\text{s}$. Täyttöaika on siis minuutin luokkaa, kuten ämpärin täyttämisestä tietää.
 
 ## fy1-2-L3-01
@@ -161,9 +161,9 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 
 **Itsearviointi b):** Vastauksessani
 
-- vertaan matkoja samassa yksikössä ($\text{AU}$)
-- saan osuudeksi noin $0{,}225\,\%$
-- totean, että väite on väärä, ja selitän, että suuri lukuarvo johtuu pienestä yksiköstä.
+- vertasin matkoja samassa yksikössä ($\text{AU}$)
+- sain osuudeksi noin $0{,}225\,\%$
+- totesin, että väite on väärä, ja selitin, että suuri lukuarvo johtuu pienestä yksiköstä.
 
 
 ## fy1-2-L3-02
@@ -180,9 +180,9 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 
 **Itsearviointi b):** Vastauksessani
 
-- lasken vierityksen keston tuloksesta $674{,}4$ ja saan noin $11\,\text{min}$
-- totean, että väite alle minuutista on väärä
-- perustelen, että yhdelle näytölle ei saa mahtumaan sekä Kuun kokoa että Neptunuksen etäisyyttä.
+- laskin vierityksen keston tuloksesta $674{,}4$ ja sain noin $11\,\text{min}$
+- totesin, että väite alle minuutista on väärä
+- perustelin, että yhdelle näytölle ei saa mahtumaan sekä Kuun kokoa että Neptunuksen etäisyyttä.
 
 
 ## fy1-2-L3-03
@@ -242,9 +242,9 @@ Luonnonvakio on sama kaikkialla ja aina. Se ei voi kulua, likaantua, vahingoittu
 
 **Itsearviointi a):** Vastauksessani
 
-- kerron, että vanha kilogramma oli yhden esineen massa ja uusi määritelmä perustuu Planckin vakioon
-- selitän, että kopioiden massat erkanivat eikä kukaan tiennyt, mikä kappale muuttui
-- perustelen, että luonnonvakio on sama kaikkialla ja aina eikä voi kulua tai kadota.
+- kerroin, että vanha kilogramma oli yhden esineen massa ja uusi määritelmä perustuu Planckin vakioon
+- selitin, että kopioiden massat erkanivat eikä kukaan tiennyt, mikä kappale muuttui
+- perustelin, että luonnonvakio on sama kaikkialla ja aina eikä voi kulua tai kadota.
 
 **Kaava:** $$\begin{aligned} \varepsilon &= \dfrac{\Delta m}{m} \cdot 100\,\% \end{aligned}$$
 
@@ -265,7 +265,7 @@ $$\begin{aligned}
 &= 2{,}5\cdot10^{-6}\,\%
 \end{aligned}$$
 
-**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa suurempi kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
+**Mallivastaus b):** Yhden milligramman muutos on $0{,}0001\,\%$ eli miljoonasosa massasta. Se on $40$ kertaa niin suuri kuin vertailukappaleiden havaittu ero $25\,\mu\text{g}$, joka on vain $2{,}5\cdot10^{-6}\,\%$. Arkimittauksissa näin pienet erot eivät näy, mutta tarkimmissa mittauksissa ne ovat merkittäviä, ja ne ovat sitä suurempia, mitä kauemmin kappaleet muuttuvat.
 
 **Vastaus:** Yhden milligramman muutos on $0{,}0001\,\%$ eli $10^{-4}\,\%$ massasta. Tulos on yhden merkitsevän numeron tarkkuudella, koska muutos $1\,\text{mg}$ on annettu yhdellä numerolla.
 
@@ -273,9 +273,9 @@ $$\begin{aligned}
 
 **Itsearviointi b):** Vastauksessani
 
-- muunnan massat samaan yksikköön ennen jakolaskua: $1\,\text{mg} = 10^{-6}\,\text{kg}$
-- saan muutokseksi $0{,}0001\,\%$
-- vertaan sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totean muutoksen $40$-kertaiseksi.
+- muunsin massat samaan yksikköön ennen jakolaskua: $1\,\text{mg} = 10^{-6}\,\text{kg}$
+- sain muutokseksi $0{,}0001\,\%$
+- vertasin sitä havaittuun eroon $2{,}5\cdot10^{-6}\,\%$ ja totesin muutoksen $40$-kertaiseksi.
 
 ## fy1-2-L2-09
 **Kysytty:** matkan $s$ suuruusluokka, jonka valo kulkee yhden prosessorin kellojakson aikana.

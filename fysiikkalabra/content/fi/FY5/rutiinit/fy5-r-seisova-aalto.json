@@ -52,7 +52,7 @@
   }
  },
  "virheet": {
-  "perustaajuus": "Laskit perustaajuuden. Laske kuvasta, kuinka monta puolta aallonpituutta kielessä on.",
+  "perustaajuus": "Laskit perustaajuuden. Laske kuvasta, kuinka monta puolikasta aallonpituutta kielessä on.",
   "lambda": "Yksi kupu on puoli aallonpituutta, ei kokonainen."
  }
 }

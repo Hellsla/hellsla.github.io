@@ -3,7 +3,7 @@
   "contribution": "Kurssin ensimmäinen luku antaa energian peruskäsitteet: seitsemän energialajia, joulen ja energian säilymislain eristetyssä systeemissä. Simulaatiossa kokonaisenergian vakiona pysyminen näkyy jouleina, kun kitka muuttaa mekaanisen energian lämpöenergiaksi.",
   "learn": [
     "nimeämään energialajit ja tunnistamaan, missä muodossa energiaa on.",
-    "laskemaan tuntemattoman energian säilymislain $E_\\text{alussa} = E_\\text{lopussa}$ avulla.",
+    "laskemaan tuntemattoman energian, kun eristetyn systeemin energia säilyy: $E_\\text{alussa} = E_\\text{lopussa}$.",
     "selittämään, miksi energian kuluminen on muuttumista eikä häviämistä."
   ],
   "prior": [
@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu nousee selvästi matalammalle kuin mistä pallo pudotettiin, seuraava pomppu on matalampi ja seuraava vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
+      "text": "Pomppiva pallo pudotetaan lattialle. Ensimmäinen pomppu jää selvästi pudotuskorkeutta matalammaksi, toinen on sitä matalampi ja kolmas vielä matalampi. Lopulta pallo makaa lattialla paikallaan. Alussa pallolla oli korkealla paljon energiaa, mutta lopussa se ei ole korkealla eikä liiku.",
       "question": "Minne pallon energia meni?"
     },
     {
@@ -126,7 +126,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: half-pipe ilman kitkaa",
-      "intro": "Testaa ennuste 1. Alkutila valitsee half-pipen ilman kitkaa ja alkukorkeuden $2{,}0\\,\\text{m}$ ja asettaa kellon nollaan. Siirrä *Hetki $t$* -liukusäädintä ja kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 1{,}0\\,\\text{s}$, $t = 2{,}0\\,\\text{s}$ ja $t = 3{,}0\\,\\text{s}$. Hetkellä $t = 1{,}0\\,\\text{s}$ skeittari on lähellä pohjaa. Energiat ovat jouleina, ja sarake $E$ on kolmen energian summa. Katso, mitä se kertoo.",
+      "intro": "Testaa ennuste 1. Alkutila valitsee half-pipen ilman kitkaa ja alkukorkeuden $2{,}0\\,\\text{m}$ ja asettaa kellon nollaan. Siirrä *Hetki $t$* -liukusäädintä ja kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 1{,}0\\,\\text{s}$, $t = 2{,}0\\,\\text{s}$ ja $t = 3{,}0\\,\\text{s}$. Hetkellä $t = 1{,}0\\,\\text{s}$ skeittari on lähellä pohjaa. Energiat ovat jouleina, ja sarake $E$ on kolmen energian summa. Vertaa summaa eri hetkillä.",
       "initial": {
         "kitka": 0,
         "h0": 2.0,
@@ -172,7 +172,7 @@
       "min": 3,
       "question": {
         "type": "choice",
-        "prompt": "Mitä taulukko osoittaa half-pipessä ilman kitkaa?",
+        "prompt": "Mitä taulukko osoittaa skeittarin energioista, kun half-pipessä ei ole kitkaa?",
         "choices": [
           {
             "text": "Kun $E_\\text{p}$ pienenee, $E_\\text{k}$ kasvaa yhtä paljon, ja päinvastoin, joten summa pysyy samana.",
@@ -181,7 +181,7 @@
           },
           {
             "text": "Kokonaisenergia kasvaa, koska skeittari saa koko ajan lisää vauhtia.",
-            "feedback": "Sarake $E$ on joka rivillä sama. Vauhti kasvaa, koska potentiaalienergiaa muuttuu liike-energiaksi, ei koska energiaa tulisi lisää."
+            "feedback": "Sarake $E$ on joka rivillä sama. Vauhti kasvaa siksi, että potentiaalienergiaa muuttuu liike-energiaksi, eikä siksi, että energiaa tulisi lisää."
           },
           {
             "text": "Liike-energia on joka kohdassa yhtä suuri kuin potentiaalienergia.",
@@ -200,7 +200,7 @@
       "type": "experiment",
       "core": true,
       "title": "Koe 2: kitka mukana",
-      "intro": "Testaa ennuste 2. Alkutila valitsee pienen kitkan ja alkukorkeuden $2{,}0\\,\\text{m}$ ja asettaa kellon nollaan. Siirrä *Hetki $t$* -liukusäädintä ja kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 16{,}0\\,\\text{s}$. Energiat ovat jouleina, ja sarake $E$ on kolmen energian summa. Vertaa mekaanista energiaa $E_\\text{p} + E_\\text{k}$ ja lämpöenergiaa riveillä.",
+      "intro": "Testaa ennuste 2. Alkutila valitsee pienen kitkan ja alkukorkeuden $2{,}0\\,\\text{m}$ ja asettaa kellon nollaan. Siirrä *Hetki $t$* -liukusäädintä ja kirjaa energiat vähintään kolmella hetkellä, esimerkiksi $t = 0\\,\\text{s}$, $t = 8{,}0\\,\\text{s}$ ja $t = 16{,}0\\,\\text{s}$. Energiat ovat jouleina, ja sarake $E$ on kolmen energian summa. Vertaa eri riveiltä, miten mekaaninen energia $E_\\text{p} + E_\\text{k}$ ja lämpöenergia muuttuvat.",
       "initial": {
         "kitka": 1,
         "h0": 2.0,
@@ -255,7 +255,7 @@
           },
           {
             "text": "Mekaaninen energia pysyy samana, mutta kokonaisenergia pienenee.",
-            "feedback": "Sarakkeista nähdään päinvastoin: mekaaninen energia $E_\\text{p} + E_\\text{k}$ pienenee, mutta sarake $E$ pysyy samana."
+            "feedback": "Sarakkeista nähdään päinvastainen tulos: mekaaninen energia $E_\\text{p} + E_\\text{k}$ pienenee, mutta sarake $E$ pysyy samana."
           },
           {
             "text": "Sekä mekaaninen energia että kokonaisenergia pienenevät, koska kitka kuluttaa energiaa.",
@@ -274,7 +274,7 @@
       "type": "explain",
       "optional": true,
       "title": "Kuinka suuri osa energiasta ehtii muuttua?",
-      "prompt": "Valitse *pieni kitka*. Tutki, vaikuttaako alkukorkeus siihen, kuinka suuri osa alkuenergiasta on muuttunut lämpöenergiaksi kahdeksassa sekunnissa. Päätä itse, mitkä alkukorkeudet valitset (vähintään kolme), laske osuus $E_\\text{lämpö} : E$ prosentteina ja selitä tulos sen avulla, mitä *Mallin oletukset* kertoo kitkasta.",
+      "prompt": "Valitse *pieni kitka*. Tutki, vaikuttaako alkukorkeus siihen, kuinka suuri osa alkuenergiasta on muuttunut lämpöenergiaksi kahdeksassa sekunnissa. Päätä itse, mitkä alkukorkeudet valitset (vähintään kolme), laske osuus $E_\\text{lämpö} : E$ prosentteina ja selitä tulos sen avulla, mitä kohdassa *Mallin oletukset* kerrotaan kitkasta.",
       "model": "Pidin kitkan ja ajan $t = 8{,}0\\,\\text{s}$ samoina ja muutin vain alkukorkeutta. Kun $h_0 = 1{,}0\\,\\text{m}$, lämpöenergiaa oli $337\\,\\text{J}$ ja kokonaisenergiaa $491\\,\\text{J}$, joten osuus oli noin $69\\,\\%$. Kun $h_0 = 2{,}0\\,\\text{m}$, luvut olivat $512\\,\\text{J}$ ja $981\\,\\text{J}$ eli noin $52\\,\\%$. Kun $h_0 = 3{,}0\\,\\text{m}$, luvut olivat $613\\,\\text{J}$ ja $1472\\,\\text{J}$ eli noin $42\\,\\%$. Korkeammalta lähtevä skeittari tuottaa enemmän lämpöenergiaa, mutta sen osuus alkuenergiasta on pienempi. Mallissa kitka muuttaa jokaisella metrillä yhtä paljon energiaa lämpöenergiaksi, joten lämpöenergia kertoo kuljetun matkan. Kun alkuenergia kolminkertaistuu, matka kasvaa samassa ajassa vain noin $1{,}8$-kertaiseksi ($613 : 337$). Luvut ovat mallin arvoja, eivät mittauksia.",
       "criteria": [
         "Muutin vain alkukorkeutta ja pidin kitkan ja ajan samoina.",
@@ -296,7 +296,7 @@
         "unit": "J",
         "tolerance": 0.02,
         "hints": [
-          "Mitä mekaaniselle energialle ja lämpöenergialle tapahtuu pompun aikana? Mihin energia mekaanisesta energiasta menee?",
+          "Mitä mekaaniselle energialle ja lämpöenergialle tapahtuu pompun aikana? Mihin muotoon mekaaninen energia muuttuu?",
           "Energia säilyy, joten mekaanisen energian pieneneminen on yhtä suuri kuin lämpöenergian kasvu: $E_\\text{lämpö} = E_\\text{alussa} - E_\\text{mek}$, missä $E_\\text{mek}$ on pallon mekaaninen energia lopussa.",
           "Lue taulukosta alkuarvo ($0$ pomppua) ja loppuarvo ($3$ pomppua) ja vähennä: $0{,}60\\,\\text{J} - 0{,}31\\,\\text{J}$."
         ],
@@ -326,12 +326,12 @@
         "exp-2"
       ],
       "title": "Johtopäätös kokeista",
-      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Mitä kitka muutti? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
+      "prompt": "Kirjoita kokeidesi perusteella johtopäätös: Mitä tapahtui potentiaalienergialle ja liike-energialle? Miten energiat muuttuivat, kun kitka oli mukana? Mitä kokonaisenergialle tapahtui? Käytä taulukkojesi lukuja. Mainitse myös, ovatko luvut mallin arvoja vai mittaustuloksia.",
       "criteria": [
-        "Sanon, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
-        "Sanon, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
-        "Sanon, että kokonaisenergia, jossa lämpöenergia on mukana, pysyy samana, ja että energia muuttuu muotoa mutta ei katoa.",
-        "Käytän taulukkojen lukuja ja sanon, että ne ovat simulaation mallin arvoja eivätkä mittauksia."
+        "Sanoin, että ilman kitkaa potentiaalienergia ja liike-energia muuttuvat toisikseen ja niiden summa pysyy samana.",
+        "Sanoin, että kitkan kanssa mekaaninen energia pienenee ja lämpöenergia kasvaa saman verran.",
+        "Sanoin, että kokonaisenergia, jossa lämpöenergia on mukana, pysyy samana, ja että energia muuttaa muotoa mutta ei katoa.",
+        "Käytin taulukkojen lukuja ja sanoin, että ne ovat simulaation mallin arvoja eivätkä mittauksia."
       ],
       "model": "Simulaation mallin arvojen mukaan kokonaisenergia pysyi kitkattomassa half-pipessä koko ajan samana, $981\\,\\text{J}$. Hetkellä $1{,}0\\,\\text{s}$ oli $E_\\text{p} = 63\\,\\text{J}$ ja $E_\\text{k} = 918\\,\\text{J}$, hetkellä $2{,}0\\,\\text{s}$ vastaavasti $862\\,\\text{J}$ ja $119\\,\\text{J}$ ja hetkellä $3{,}0\\,\\text{s}$ $424\\,\\text{J}$ ja $557\\,\\text{J}$. Kun potentiaalienergia pieneni, liike-energia kasvoi saman verran. Pienen kitkan kanssa mekaaninen energia $E_\\text{p} + E_\\text{k}$ pieneni: se oli $981\\,\\text{J}$ hetkellä $0\\,\\text{s}$, $469\\,\\text{J}$ hetkellä $8{,}0\\,\\text{s}$ ja $143\\,\\text{J}$ hetkellä $16{,}0\\,\\text{s}$. Lämpöenergia kasvoi samalla nollasta $512\\,\\text{J}$:iin ja $838\\,\\text{J}$:iin, joten kokonaisenergia pysyi $981\\,\\text{J}$:na. Energia ei siis kadonnut vaan muuttui kitkassa lämpöenergiaksi. Luvut ovat mallin arvoja, eivät mittauksia."
     },
@@ -382,7 +382,7 @@
         },
         {
           "text": "Virhettä ei ole, koska levossa olevalla kappaleella ei ole lainkaan energiaa.",
-          "feedback": "Levossa olevalla kappaleella ei ole liike-energiaa, mutta sillä on muita energialajeja, ja kokonaisenergia säilyy. Jarrutuksessa energia siirtyy lämpöenergiaksi."
+          "feedback": "Levossa olevalla kappaleella ei ole liike-energiaa, mutta sillä on muuta energiaa, ja kokonaisenergia säilyy. Jarrutuksessa liike-energia muuttuu lämpöenergiaksi."
         },
         {
           "text": "Liike-energia muuttuu jarrutuksessa jarrupalojen kemialliseksi energiaksi.",
@@ -400,7 +400,7 @@
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
-        "Mihin energialajeihin lihasten kemiallinen energia muuttuu? Nimeä ne kaikki.",
+        "Mihin muotoihin lihasten kemiallinen energia muuttuu? Nimeä ne kaikki.",
         "Kirjoita energian säilymislaki sanoin: kemiallinen energia on potentiaalienergian kasvu plus lämpöenergia. Ratkaise siitä lämpöenergia.",
         "Molemmat energiat ovat kilojouleina, joten voit vähentää suoraan: kemiallinen energia miinus potentiaalienergian kasvu."
       ],
@@ -418,7 +418,7 @@
           "feedback": "Tämä on koko kemiallinen energia. Osa siitä muuttui potentiaalienergiaksi, joten vähennä $85\\,\\text{kJ}$."
         }
       ],
-      "solution": "**Annettu:** kemiallinen energia $E_\\text{kem} = 420\\,\\text{kJ}$, potentiaalienergian kasvu $E_\\text{p} = 85\\,\\text{kJ}$, liike-energian muutos $0\\,\\text{kJ}$\n\n**Kysytty:** lämpöenergiaksi muuttuva energia $E_\\text{lämpö}$ yksikössä $\\text{kJ}$\n\n**Periaate:** Pyöräilijä, pyörä ja ympäristö muodostavat eristetyn systeemin, joten energia säilyy: $E_\\text{alussa} = E_\\text{lopussa}$. Vauhti ei muutu, joten liike-energia ei muutu. Kemiallinen energia muuttuu potentiaalienergiaksi ja lämpöenergiaksi.\n\n**Kaava:** $E_\\text{kem} = E_\\text{p} + E_\\text{lämpö}$, joten $E_\\text{lämpö} = E_\\text{kem} - E_\\text{p}$\n\n**Muunnokset:** Molemmat energiat ovat kilojouleina, ja vastaus kysytään kilojouleina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $E_\\text{lämpö} = 420\\,\\text{kJ} - 85\\,\\text{kJ} = 335\\,\\text{kJ}$\n\n**Vastaus:** $335\\,\\text{kJ}$, kokonaisina kilojouleina, koska molemmat energiat on annettu kilojoulen tarkkuudella.\n\n**Järkevyys:** Potentiaalienergiaksi päätyy $85\\,\\text{kJ}$ ja lämpöenergiaksi $335\\,\\text{kJ}$, ja ne ovat yhteensä $420\\,\\text{kJ}$ eli yhtä paljon kuin lihasten kemiallinen energia. Lämpöenergiaksi muuttuu noin nelinkertainen määrä hyötyyn verrattuna, ja ihmisen lihakset ovat tunnetusti tehottomia: pyöräilijä hikoilee."
+      "solution": "**Annettu:** kemiallinen energia $E_\\text{kem} = 420\\,\\text{kJ}$, potentiaalienergian kasvu $E_\\text{p} = 85\\,\\text{kJ}$, liike-energian muutos $0\\,\\text{kJ}$\n\n**Kysytty:** lämpöenergiaksi muuttuva energia $E_\\text{lämpö}$ yksikössä $\\text{kJ}$\n\n**Periaate:** Pyöräilijä, pyörä ja ympäristö muodostavat eristetyn systeemin, joten energia säilyy: $E_\\text{alussa} = E_\\text{lopussa}$. Vauhti ei muutu, joten liike-energia ei muutu. Kemiallinen energia muuttuu potentiaalienergiaksi ja lämpöenergiaksi.\n\n**Kaava:** $E_\\text{kem} = E_\\text{p} + E_\\text{lämpö}$, joten $E_\\text{lämpö} = E_\\text{kem} - E_\\text{p}$\n\n**Muunnokset:** Molemmat energiat ovat kilojouleina, ja vastaus kysytään kilojouleina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $E_\\text{lämpö} = 420\\,\\text{kJ} - 85\\,\\text{kJ} = 335\\,\\text{kJ}$\n\n**Vastaus:** $335\\,\\text{kJ}$, kokonaisina kilojouleina, koska molemmat energiat on annettu kilojoulen tarkkuudella.\n\n**Järkevyys:** Potentiaalienergiaksi päätyy $85\\,\\text{kJ}$ ja lämpöenergiaksi $335\\,\\text{kJ}$, ja ne ovat yhteensä $420\\,\\text{kJ}$ eli yhtä paljon kuin lihasten kemiallinen energia. Lämpöenergiaksi muuttuu noin neljä kertaa niin paljon energiaa kuin potentiaalienergiaksi. Tulos on uskottava, sillä suurin osa lihasten kemiallisesta energiasta muuttuu yleensä lämpöenergiaksi, ja pyöräilijä hikoilee."
     },
     {
       "id": "tehtavat",
@@ -448,7 +448,7 @@
         },
         {
           "text": "Sähköenergiana.",
-          "feedback": "Sähköenergia on voimalan lopputulos, ei lähtökohta: generaattori tuottaa sitä vasta lopussa. Polttoaineen energia on atomiytimiin sitoutunutta ydinenergiaa."
+          "feedback": "Sähköenergia on voimalan energiaketjun viimeinen vaihe, ei lähtökohta: generaattori tuottaa sitä vasta lopussa. Polttoaineen energia on atomiytimiin sitoutunutta ydinenergiaa."
         }
       ]
     },
@@ -484,7 +484,7 @@
       "unit": "J",
       "tolerance": 0.02,
       "hints": [
-        "Mihin lampun sähköenergia muuttuu? Mikä tieto sinulla on valosta?",
+        "Mihin muotoihin lampun sähköenergia muuttuu? Mikä tieto sinulla on valosta?",
         "Energian säilymislaki: $E_\\text{sähkö} = E_\\text{valo} + E_\\text{lämpö}$. Ratkaise siitä $E_\\text{lämpö}$. Katso lopuksi, missä yksikössä vastaus kysytään.",
         "Muunna ensin jouleiksi: $2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J}$ ja $0{,}12\\,\\text{kJ} = 0{,}12 \\cdot 1000\\,\\text{J}$."
       ],
@@ -502,21 +502,21 @@
           "feedback": "Laskit sähköenergian ja valon yhteen. Sähköenergia jakautuu kahteen osaan, joten vähennä valo sähköenergiasta."
         }
       ],
-      "solution": "**Annettu:** sähköenergia $E_\\text{sähkö} = 2{,}5\\,\\text{kJ}$, näkyvä valo $E_\\text{valo} = 0{,}12\\,\\text{kJ}$\n\n**Kysytty:** lämpöenergiaksi muuttuva energia $E_\\text{lämpö}$ yksikössä $\\text{J}$\n\n**Periaate:** Lamppu muuttaa sähköenergian näkyväksi valoksi ja lämpöenergiaksi; lämpöenergia lämmittää lampun ja ympäristön, ja osa siitä lähtee lampusta lämpösäteilynä. Energiaa ei synny eikä katoa, joten $E_\\text{alussa} = E_\\text{lopussa}$.\n\n**Kaava:** $E_\\text{sähkö} = E_\\text{valo} + E_\\text{lämpö}$, joten $E_\\text{lämpö} = E_\\text{sähkö} - E_\\text{valo}$\n\n**Muunnokset:** Etuliite kilo tarkoittaa tuhatta, joten $2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J} = 2500\\,\\text{J}$ ja $0{,}12\\,\\text{kJ} = 0{,}12 \\cdot 1000\\,\\text{J} = 120\\,\\text{J}$.\n\n**Sijoitus:** $E_\\text{lämpö} = 2500\\,\\text{J} - 120\\,\\text{J} = 2380\\,\\text{J}$\n\n**Vastaus:** $2{,}4 \\cdot 10^{3}\\,\\text{J}$, kaksi merkitsevää numeroa, koska sähköenergia $2{,}5\\,\\text{kJ}$ on annettu sadan joulen tarkkuudella ja rajoittaa erotusta.\n\n**Järkevyys:** Näkyväksi valoksi muuttuu vain $120\\,\\text{J} : 2500\\,\\text{J} \\approx 0{,}05$ eli noin viisi prosenttia, mikä on hehkulampulle tavallista, ja loput on lämpöenergiaa. Takaisinlasku: $2380\\,\\text{J} + 120\\,\\text{J} = 2500\\,\\text{J}$."
+      "solution": "**Annettu:** sähköenergia $E_\\text{sähkö} = 2{,}5\\,\\text{kJ}$, näkyvä valo $E_\\text{valo} = 0{,}12\\,\\text{kJ}$\n\n**Kysytty:** lämpöenergiaksi muuttuva energia $E_\\text{lämpö}$ yksikössä $\\text{J}$\n\n**Periaate:** Lamppu muuttaa sähköenergian näkyväksi valoksi ja lämpöenergiaksi; lämpöenergia lämmittää lampun ja ympäristön, ja osa siitä lähtee lampusta lämpösäteilynä. Energiaa ei synny eikä katoa, joten $E_\\text{alussa} = E_\\text{lopussa}$.\n\n**Kaava:** $E_\\text{sähkö} = E_\\text{valo} + E_\\text{lämpö}$, joten $E_\\text{lämpö} = E_\\text{sähkö} - E_\\text{valo}$\n\n**Muunnokset:** Etuliite kilo tarkoittaa tuhatta, joten $2{,}5\\,\\text{kJ} = 2{,}5 \\cdot 1000\\,\\text{J} = 2500\\,\\text{J}$ ja $0{,}12\\,\\text{kJ} = 0{,}12 \\cdot 1000\\,\\text{J} = 120\\,\\text{J}$.\n\n**Sijoitus:** $E_\\text{lämpö} = 2500\\,\\text{J} - 120\\,\\text{J} = 2380\\,\\text{J}$\n\n**Vastaus:** $2{,}4 \\cdot 10^{3}\\,\\text{J}$, kaksi merkitsevää numeroa, koska sähköenergia $2{,}5\\,\\text{kJ}$ on annettu sadan joulen tarkkuudella ja se rajoittaa erotuksen tarkkuutta.\n\n**Järkevyys:** Näkyväksi valoksi muuttuu vain $120\\,\\text{J} : 2500\\,\\text{J} \\approx 0{,}05$ eli noin viisi prosenttia, mikä on hehkulampulle tavallista, ja loput on lämpöenergiaa. Takaisinlasku: $2380\\,\\text{J} + 120\\,\\text{J} = 2500\\,\\text{J}$."
     },
     {
       "id": "check-3",
       "stage": "tarkista",
       "type": "explain",
       "title": "4. Selitä",
-      "prompt": "Selitä omin sanoin, miksi pomppiva pallo pysähtyy lopulta, vaikka energia ei katoa. Kerro, mitä energialajeja tapahtumassa on ja mitä energian säilymislaki sanoo.",
+      "prompt": "Selitä omin sanoin, miksi pomppiva pallo pysähtyy lopulta, vaikka energia ei katoa. Kerro, mitkä energialajit liittyvät tapahtumaan ja mitä energian säilymislaki sanoo.",
       "criteria": [
-        "Sanon, että pallon alussa oleva potentiaalienergia muuttuu liike-energiaksi ja pompuissa osa muuttuu lämpöenergiaksi.",
-        "Sanon, että pysähtyneen pallon mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt palloon, lattiaan ja ilmaan.",
-        "Sanon, että eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, eli kokonaisenergia pysyy samana.",
-        "Sanon, että kun energiaa sanotaan kuluvan, se tarkoittaa muuttumista muotoon, jota on vaikea hyödyntää."
+        "Sanoin, että pallon potentiaalienergia muuttuu putoamisessa liike-energiaksi ja että jokaisessa pompussa osa mekaanisesta energiasta muuttuu lämpöenergiaksi.",
+        "Sanoin, että pysähtyneen pallon mekaaninen energia on muuttunut lämpöenergiaksi, joka on levinnyt palloon, lattiaan ja ilmaan.",
+        "Sanoin, että eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, eli kokonaisenergia pysyy samana.",
+        "Sanoin, että kun energiaa sanotaan kuluvan, se tarkoittaa muuttumista muotoon, jota on vaikea hyödyntää."
       ],
-      "model": "Kun pallo on pudotettu, sillä on korkealla potentiaalienergiaa. Putoamisen aikana potentiaalienergia muuttuu liike-energiaksi, ja törmäyksessä lattiaan osa liike-energiasta muuttuu lämpöenergiaksi, jolloin pallo ja lattia lämpenevät hieman. Siksi seuraava pomppu on aina matalampi. Lopulta pallon mekaaninen energia on kokonaan muuttunut lämpöenergiaksi, jolloin pallo on levossa. Energia ei kuitenkaan ole kadonnut: pallon, lattian ja ilman muodostamassa eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, joten kokonaisenergia on sama kuin alussa. Energian kuluminen tarkoittaa tässä sitä, että hyödyllinen mekaaninen energia on muuttunut ympäristöön levinneeksi lämpöenergiaksi."
+      "model": "Ennen pudotusta pallo on korkealla, ja sillä on potentiaalienergiaa. Putoamisen aikana potentiaalienergia muuttuu liike-energiaksi, ja törmäyksessä lattiaan osa liike-energiasta muuttuu lämpöenergiaksi, jolloin pallo ja lattia lämpenevät hieman. Siksi seuraava pomppu on aina matalampi. Lopulta pallon mekaaninen energia on kokonaan muuttunut lämpöenergiaksi, jolloin pallo on levossa. Energia ei kuitenkaan ole kadonnut: pallon, lattian ja ilman muodostamassa eristetyssä systeemissä $E_\\text{alussa} = E_\\text{lopussa}$, joten kokonaisenergia on sama kuin alussa. Energian kuluminen tarkoittaa tässä sitä, että hyödyllinen mekaaninen energia on muuttunut ympäristöön levinneeksi lämpöenergiaksi."
     },
     {
       "id": "lahtolippu",

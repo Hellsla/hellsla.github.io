@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a1404d2fcbb53940
+CONTENT-HASH: aad1bcf7e839f4e2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: order-of-magnitude feedback and check now agree with the 15 kV result; the membrane principle reads well.
-- Delta section and previous report only; unchanged tasks not re-read, no captures opened.
+Batch delta review: the changed line read in context (palautteen termi läpilyöntilujuus); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.

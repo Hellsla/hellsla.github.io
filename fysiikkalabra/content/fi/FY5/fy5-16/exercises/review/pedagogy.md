@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 68cb76a6abceeabe
+CONTENT-HASH: 9795b933565723f0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: the daily-dose task's tolerance 0,05 accepts the two-figure 130 % that the solution's "noin 1,3-kertainen" suggests.
-- The listed wrong answer 100 % stays outside the accepted range.
-- The changed tolerance, its task entry and solution read; other tasks not re-read, no captures.
+- Batch delta review: Finnish answer b of fy5-16-L3-05: the new reason is natural and clearer than "kuten kestossa", consistent with the data (112 dB, 8 dB) and with the whole-decibel reasoning used in the neighbouring solutions; rounding 1,59 h to 1,6 h is unchanged.

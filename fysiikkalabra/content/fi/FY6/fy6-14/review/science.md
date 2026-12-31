@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5cad4b43d9bfb016
+CONTENT-HASH: a8e3b033edae5c7f
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: only the last sentence of the conclusion's prompt is new; it agrees with the criterion on model values and the model answer's end. The model answer's maximum is consistent: 5,0 V · 184 mA = 0,92 W and 5,0 V : 184 mA = 27 Ω. Simulation not rerun.
+- Batch delta review of the FY6 language pass, second round: Part A row +36: UI is the rate at which radiant energy becomes electrical energy, and it depends on the operating point.
+- A script compared the text before and after this round: no number, id, choice order or check value changed.
+- The other rows of this item were judged in the first round of the batch; the rest stands on the previous PASS and was not read again.
