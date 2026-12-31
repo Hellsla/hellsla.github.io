@@ -6085,7 +6085,8 @@
     "term": "liuos",
     "definition": "Homogeeninen seos, jossa aineet ovat liuenneet liuottimeen.",
     "lessons": [
-      "ke1-5"
+      "ke1-5",
+      "ke1-8"
     ],
     "see_also": [
       "liuotin",
@@ -6097,7 +6098,8 @@
     "term": "liuotin",
     "definition": "Liuoksen aine, johon muut aineet liukenevat; yleensä se aine, jota on eniten.",
     "lessons": [
-      "ke1-5"
+      "ke1-5",
+      "ke1-8"
     ],
     "see_also": [
       "liuos",
@@ -6109,7 +6111,8 @@
     "term": "liuennut aine",
     "definition": "Liuoksen aine, joka on liuennut liuottimeen.",
     "lessons": [
-      "ke1-5"
+      "ke1-5",
+      "ke1-8"
     ],
     "see_also": [
       "liuos",
@@ -6149,6 +6152,158 @@
     ],
     "see_also": [
       "puhdas aine"
+    ],
+    "locked": false
+  },
+  {
+    "term": "pitoisuus",
+    "definition": "Kertoo, kuinka paljon liuennutta ainetta on suhteessa liuoksen määrään. Pitoisuus ei riipu näytteen koosta.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "massaprosentti",
+      "konsentraatio"
+    ],
+    "locked": false
+  },
+  {
+    "term": "massaprosentti",
+    "definition": "Liuenneen aineen massa jaettuna koko liuoksen massalla, prosentteina.",
+    "lessons": [
+      "ke1-6",
+      "ke1-8"
+    ],
+    "see_also": [
+      "pitoisuus",
+      "konsentraatio"
+    ],
+    "locked": false
+  },
+  {
+    "term": "konsentraatio",
+    "definition": "Liuenneen aineen ainemäärä liuoksen tilavuutta kohti, c = n/V. Yksikkö on mol/l. Tilavuus on liuoksen, ei liuottimen.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [
+      "pitoisuus",
+      "ainemäärä"
+    ],
+    "locked": false
+  },
+  {
+    "term": "erotusmenetelmä",
+    "definition": "Menetelmä, jolla seoksen osat erotetaan toisistaan niiden ominaisuuserojen avulla ilman, että aineet muuttuvat toisiksi.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "suodatus",
+      "tislaus",
+      "kromatografia"
+    ],
+    "locked": false
+  },
+  {
+    "term": "suodatus",
+    "definition": "Erotusmenetelmä, jossa neste ja siihen liuenneet aineet kulkevat suodattimen läpi ja liukenematon kiinteä aine jää suodattimelle.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "suodos",
+      "sakka"
+    ],
+    "locked": false
+  },
+  {
+    "term": "suodos",
+    "definition": "Suodattimen läpi valunut neste liuenneine aineineen.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "suodatus",
+      "sakka"
+    ],
+    "locked": false
+  },
+  {
+    "term": "sakka",
+    "definition": "Liukenematon kiinteä aine, joka jää suodattimelle tai laskeutuu astian pohjalle.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "suodatus",
+      "dekantointi"
+    ],
+    "locked": false
+  },
+  {
+    "term": "dekantointi",
+    "definition": "Kirkkaan nesteen kaataminen varovasti pois pohjalle laskeutuneen sakan päältä.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "sakka"
+    ],
+    "locked": false
+  },
+  {
+    "term": "tislaus",
+    "definition": "Erotusmenetelmä, jossa liuos keitetään ja höyry tiivistetään jäähdyttimessä takaisin nesteeksi.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "haihdutus"
+    ],
+    "locked": false
+  },
+  {
+    "term": "haihdutus",
+    "definition": "Liuottimen höyrystäminen niin, että liuennut kiinteä aine jää jäljelle.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "tislaus"
+    ],
+    "locked": false
+  },
+  {
+    "term": "uutto",
+    "definition": "Erotusmenetelmä, jossa liuotin ottaa seoksesta mukaansa siihen liukenevia aineita.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "erotusmenetelmä"
+    ],
+    "locked": false
+  },
+  {
+    "term": "kromatografia",
+    "definition": "Erotusmenetelmä, jossa aineet kulkevat liuottimen mukana eri matkat sen mukaan, kuinka ne liikkuvat liuottimessa ja tarttuvat alustaan.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "erotusmenetelmä"
+    ],
+    "locked": false
+  },
+  {
+    "term": "käänteisosmoosi",
+    "definition": "Erotusmenetelmä, jossa vesi puristetaan paineella puoliläpäisevän kalvon läpi, joka pidättää suurimman osan liuenneista ioneista.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [
+      "erotusmenetelmä"
     ],
     "locked": false
   }

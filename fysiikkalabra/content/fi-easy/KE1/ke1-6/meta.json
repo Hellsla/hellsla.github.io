@@ -1,0 +1,51 @@
+{
+  "id": "ke1-6",
+  "course": "KE1",
+  "title": "Erotusmenetelmät",
+  "goals": [
+    "LOPS KE1: puhtaat aineet, seokset ja erotusmenetelmät",
+    "LOPS KE1: osaa tutkia kokeellisesti seoksen koostumusta ja pitoisuutta sekä ottaa huomioon työturvallisuusnäkökohdat",
+    "Täsmennys: menetelmän valinta ominaisuuseron perusteella, massaprosentti punnituksista, kromatogrammin tulkinta"
+  ],
+  "prerequisites": [
+    "ke1-5"
+  ],
+  "glossary": [
+    "erotusmenetelmä",
+    "suodatus",
+    "suodos",
+    "sakka",
+    "dekantointi",
+    "tislaus",
+    "haihdutus",
+    "uutto",
+    "kromatografia",
+    "massaprosentti",
+    "käänteisosmoosi"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false,
+  "key_concepts": [
+    {
+      "term": "erotusmenetelmä",
+      "explain": "Erotusmenetelmä on tapa erottaa seoksen aineet toisistaan."
+    },
+    {
+      "term": "suodatus",
+      "explain": "Suodatuksessa neste menee suodattimen läpi, ja kiinteä aine, joka ei liukene, jää suodattimelle."
+    },
+    {
+      "term": "tislaus",
+      "explain": "Tislauksessa liuos keitetään, ja höyry muutetaan jäähdyttimessä takaisin nesteeksi."
+    },
+    {
+      "term": "kromatografia",
+      "explain": "Kromatografiassa aineet kulkevat liuottimen mukana eripituisen matkan."
+    },
+    {
+      "term": "massaprosentti",
+      "explain": "Massaprosentti kertoo, kuinka suuri osa seoksen massasta on yhtä ainetta."
+    }
+  ]
+}

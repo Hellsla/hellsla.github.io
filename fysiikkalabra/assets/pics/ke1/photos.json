@@ -185,5 +185,93 @@
     "checked": "2026-12-30",
     "width": 985,
     "height": 1260
+  },
+  "ke1-8-kupariliuos-laimennossarja.webp": {
+    "title": "Spectrophotometry1",
+    "creator": "Alina.Popova.26",
+    "source": "https://commons.wikimedia.org/wiki/File:Spectrophotometry1.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu yläreunasta, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 1270
+  },
+  "ke1-8-mittapullo-kuparisulfaatti.webp": {
+    "title": "Solution of CuSO4 in a volumetric flask",
+    "creator": "Alessandro e Damiano",
+    "source": "https://commons.wikimedia.org/wiki/File:Solution_of_CuSO4_in_a_volumetric_flask.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "edit": "Rajattu ylä- ja alareunasta, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 960,
+    "height": 1428
+  },
+  "ke1-8-kuollutmeri-haihdutusaltaat.webp": {
+    "title": "Dead Sea Salt Evaporation Ponds (STS-102)",
+    "creator": "NASA (STS-102)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dead-Sea---Salt-Evaporation-Ponds.jpg",
+    "licence": "public domain",
+    "licence_url": "",
+    "edit": "Alareunan pilviä rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 1347
+  },
+  "ke1-6-suola-altaat-avaruudesta.webp": {
+    "title": "Evaporation ponds in Botswana, photographed from the International Space Station (ISS014-E-15732)",
+    "creator": "NASA",
+    "source": "https://images.nasa.gov/details/iss014e15732",
+    "licence": "public domain",
+    "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "edit": "Alareunan tunnusrivi rajattu pois, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 931
+  },
+  "ke1-6-suola-altaat-rannikolla.webp": {
+    "title": "Aerial image of the salt evaporation ponds in Margherita di Savoia (view from the west)",
+    "creator": "Carsten Steger",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_salt_evaporation_ponds_in_Margherita_di_Savoia_(view_from_the_west).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 864
+  },
+  "ke1-6-tislauslaitteisto.webp": {
+    "title": "Distillation Apparatus",
+    "creator": "Baminnick",
+    "source": "https://commons.wikimedia.org/wiki/File:Distillation_Apparatus.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "edit": "Rajattu vasemmasta reunasta, valmistajien nimet sumennettu, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1431,
+    "height": 1440
+  },
+  "ke1-6-kromatogrammi-varit.webp": {
+    "title": "Paper chromatography in progress",
+    "creator": "Amitchell125",
+    "source": "https://commons.wikimedia.org/wiki/File:Paper_chromatography_in_progress.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Rajattu reunoista, pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1205,
+    "height": 1440
+  },
+  "ke1-6-puhdistamon-altaat.webp": {
+    "title": "Marlborough East Wastewater Treatment Plant Aerial",
+    "creator": "Nick Allen",
+    "source": "https://commons.wikimedia.org/wiki/File:Marlborough_East_Wastewater_Treatment_Plant_Aerial.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "edit": "Pienennetty, WebP",
+    "checked": "2026-12-30",
+    "width": 1440,
+    "height": 960
   }
 }

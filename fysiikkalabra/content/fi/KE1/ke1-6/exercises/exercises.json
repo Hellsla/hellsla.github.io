@@ -1,0 +1,523 @@
+{
+ "level1": [
+  {
+   "id": "ke1-6-L1-01",
+   "level": 1,
+   "text": "Mihin aineiden ominaisuuseroon suodatus perustuu?",
+   "answer": "hiukkaskoko",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "hiukkaskoko",
+     "feedback": "Oikein: paperin huokosten läpi menevät vain riittävän pienet osat.",
+     "correct": true
+    },
+    {
+     "text": "tiheys",
+     "feedback": "Tiheyteen perustuvat laskeutus ja sentrifugointi."
+    },
+    {
+     "text": "kiehumispiste",
+     "feedback": "Kiehumispisteeseen perustuvat haihdutus ja tislaus."
+    },
+    {
+     "text": "magneettisuus",
+     "feedback": "Magneettisuuteen perustuu magneettierotus."
+    }
+   ],
+   "core": true,
+   "kind": [
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-6-L1-02",
+   "level": 1,
+   "text": "Mikä kuvan laboratorioväline on?",
+   "answer": "erotussuppilo",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-suppilo",
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "choices": [
+    {
+     "text": "erotussuppilo",
+     "feedback": "Oikein: hanasta nestekerrokset lasketaan ulos yksi kerrallaan.",
+     "correct": true
+    },
+    {
+     "text": "suppilo",
+     "feedback": "Tavallisessa suppilossa ei ole hanaa. Tällä välineellä erotetaan kaksi nestekerrosta."
+    },
+    {
+     "text": "sentrifugiputki",
+     "feedback": "Sentrifugiputkessa ei ole hanaa. Siinä kiinteä aine painuu pohjalle pyörityksessä."
+    },
+    {
+     "text": "jäähdytin",
+     "feedback": "Jäähdytin on tislauslaitteiston osa, jossa höyry tiivistyy."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L1-03",
+   "level": 1,
+   "text": "Mikä erotusmenetelmä kuvassa on käytössä?",
+   "answer": "dekantointi",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-dekantointi",
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "choices": [
+    {
+     "text": "dekantointi",
+     "feedback": "Oikein: neste kaadetaan sakan päältä.",
+     "correct": true
+    },
+    {
+     "text": "suodatus",
+     "feedback": "Suodatuksessa neste kulkee suodatinpaperin läpi. Kuvassa ei ole paperia."
+    },
+    {
+     "text": "tislaus",
+     "feedback": "Tislauksessa neste höyrystetään ja tiivistetään. Kuvassa ei ole lämmitystä."
+    },
+    {
+     "text": "uutto",
+     "feedback": "Uutossa liuotin ottaa aineita seoksesta. Kuvassa vain kaadetaan neste pois."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L1-04",
+   "level": 1,
+   "text": "Kuvassa suodatetaan seosta. Kumpi numero osoittaa suodosta?",
+   "answer": "Numero $2$",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-suodos",
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "choices": [
+    {
+     "text": "Numero $2$",
+     "feedback": "Oikein: läpi valunut neste on suodos.",
+     "correct": true
+    },
+    {
+     "text": "Numero $1$",
+     "feedback": "Numero $1$ on paperille jäänyt aine eli sakka."
+    },
+    {
+     "text": "Kumpikaan",
+     "feedback": "Toinen numeroista osoittaa nestettä, joka on valunut suodattimen läpi."
+    },
+    {
+     "text": "Molemmat",
+     "feedback": "Vain läpi valunutta nestettä sanotaan suodokseksi."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L1-05",
+   "level": 1,
+   "text": "Suolavedestä halutaan talteen puhdas vesi. Mikä menetelmä sopii?",
+   "answer": "tislaus",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "choices": [
+    {
+     "text": "tislaus",
+     "feedback": "Oikein: höyry tiivistetään takaisin vedeksi.",
+     "correct": true
+    },
+    {
+     "text": "haihdutus",
+     "feedback": "Haihdutuksessa saadaan talteen suola, mutta vesi häviää ilmaan."
+    },
+    {
+     "text": "suodatus",
+     "feedback": "Liuennut suola menee suodatinpaperin läpi veden mukana."
+    },
+    {
+     "text": "laskeutus",
+     "feedback": "Liuennut suola ei laskeudu pohjalle."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L1-06",
+   "level": 1,
+   "text": "Kuvassa on erään näytteen kromatogrammi. Kuinka monta eri väriainetta näytteessä on sen perusteella vähintään?",
+   "answer": 3,
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-kolme",
+   "core": true,
+   "kind": [
+    "concept"
+   ],
+   "hints": [
+    "Jokainen erillinen täplä on eri väriaine."
+   ]
+  },
+  {
+   "id": "ke1-6-L1-07",
+   "level": 1,
+   "text": "Seoksen aineet erotetaan suodattamalla ja haihduttamalla. Mitä aineille tapahtuu erottamisessa?",
+   "answer": "Aineet eivät muutu toisiksi aineiksi.",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": false,
+   "kind": [
+    "concept"
+   ],
+   "choices": [
+    {
+     "text": "Aineet eivät muutu toisiksi aineiksi.",
+     "feedback": "Oikein: erottaminen on fysikaalista.",
+     "correct": true
+    },
+    {
+     "text": "Aineista muodostuu uusia yhdisteitä.",
+     "feedback": "Uusia aineita syntyy kemiallisessa reaktiossa, ei erottamisessa."
+    },
+    {
+     "text": "Liuennut aine häviää, kun vesi haihtuu.",
+     "feedback": "Liuennut kiinteä aine jää astiaan, kun vesi haihtuu."
+    },
+    {
+     "text": "Kiinteät aineet muuttuvat ensin liuoksiksi ja sitten uusiksi aineiksi.",
+     "feedback": "Liuennut suola on yhä suolaa, ja se saadaan takaisin haihduttamalla."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L1-08",
+   "level": 1,
+   "text": "Hiekan ja suolan seosta punnittiin $5{,}00\\,\\text{g}$. Erottamisen jälkeen kuivaa hiekkaa saatiin $1{,}85\\,\\text{g}$. Mikä on hiekan massaprosentti seoksessa?",
+   "answer": 37.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "data"
+   ]
+  }
+ ],
+ "level2": [
+  {
+   "id": "ke1-6-L2-01",
+   "level": 2,
+   "text": "Kuvassa on kromatogrammi ja senttimetriviivain. Mikä on vihreän täplän $R_\\mathrm{f}$-arvo?",
+   "answer": 0.375,
+   "unit": "",
+   "tolerance": 0.03,
+   "figure": "ke1-6/t-rf",
+   "core": true,
+   "kind": [
+    "data"
+   ],
+   "hints": [
+    "Lue kummankin matkan lukema viivaimelta. Molemmat mitataan lähtöviivasta."
+   ]
+  },
+  {
+   "id": "ke1-6-L2-02",
+   "level": 2,
+   "text": "Hiekan ja suolan seosta punnittiin $8{,}00\\,\\text{g}$. Suola liuotettiin veteen ja hiekka suodatettiin, huuhdeltiin ja kuivattiin. Kuiva hiekka punnittiin astiassa: astia ja hiekka yhteensä $50{,}50\\,\\text{g}$, tyhjä astia $45{,}30\\,\\text{g}$. Mikä on hiekan massaprosentti seoksessa?",
+   "answer": 65.0,
+   "unit": "%",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "data"
+   ],
+   "hints": [
+    "Laske ensin hiekan massa punnitusten erotuksena."
+   ]
+  },
+  {
+   "id": "ke1-6-L2-03",
+   "level": 2,
+   "text": "Seoksessa on soraa eli pieniä kiviä, hiekkaa ja ruokasuolaa. Haluat saada kaikki kolme talteen. Mikä suunnitelma toimii?",
+   "answer": "Siivilöi sora, liuota suola veteen, suodata hiekka ja haihduta vesi.",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "experiment",
+    "reasoning"
+   ],
+   "choices": [
+    {
+     "text": "Siivilöi sora, liuota suola veteen, suodata hiekka ja haihduta vesi.",
+     "feedback": "Oikein: jokaisessa vaiheessa käytetään eri ominaisuuseroa.",
+     "correct": true
+    },
+    {
+     "text": "Liuota suola veteen, haihduta vesi ja siivilöi lopuksi sora.",
+     "feedback": "Kun vesi haihdutetaan ensin, suola ja hiekka jäävät taas sekaisin."
+    },
+    {
+     "text": "Suodata kuiva seos ja haihduta sen jälkeen hiekka.",
+     "feedback": "Suodatus vaatii nestettä, eikä hiekka haihdu."
+    },
+    {
+     "text": "Käytä magneettia soraan ja hiekkaan ja suodata suola.",
+     "feedback": "Sora ja hiekka eivät ole magneettisia, eikä kiinteää suolaa voi suodattaa ilman nestettä."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L2-04",
+   "level": 2,
+   "text": "Kuvan tislauslaitteistossa on yksi virhe. Mikä se on?",
+   "answer": "Lämpömittarin säiliö on nesteessä eikä sivuputken korkeudella.",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-tislausvirhe",
+   "core": true,
+   "kind": [
+    "error",
+    "experiment"
+   ],
+   "choices": [
+    {
+     "text": "Lämpömittarin säiliö on nesteessä eikä sivuputken korkeudella.",
+     "feedback": "Oikein: mittarin kuuluu mitata höyryn lämpötilaa.",
+     "correct": true
+    },
+    {
+     "text": "Jäähdytysvesi tulee jäähdyttimeen alapäästä.",
+     "feedback": "Näin kuuluukin: silloin vaippa täyttyy vedellä kokonaan."
+    },
+    {
+     "text": "Vastaanotin on avoin.",
+     "feedback": "Näin kuuluukin: laitteisto ei saa olla umpinainen."
+    },
+    {
+     "text": "Jäähdytin on vinossa.",
+     "feedback": "Vino asento on oikea, koska tiivistynyt neste valuu vastaanottimeen."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L2-05",
+   "level": 2,
+   "text": "Opiskelija määrittää seoksen hiekan massaprosenttia. Hän punnitsee suodatetun hiekan, joka on vielä kosteaa. Miten tämä vaikuttaa tulokseen?",
+   "answer": "Hiekan massaprosentti saadaan liian suureksi.",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "error",
+    "experiment"
+   ],
+   "choices": [
+    {
+     "text": "Hiekan massaprosentti saadaan liian suureksi.",
+     "feedback": "Oikein: vesi lisää punnittua massaa.",
+     "correct": true
+    },
+    {
+     "text": "Hiekan massaprosentti saadaan liian pieneksi.",
+     "feedback": "Vesi lisää punnittua massaa, joten suhde kasvaa."
+    },
+    {
+     "text": "Kosteus ei vaikuta, koska vesi ei ole osa seosta.",
+     "feedback": "Vaaka ei erota vettä hiekasta. Vesi lisää punnittua massaa."
+    },
+    {
+     "text": "Vaikutus riippuu vain seoksen massasta, ei hiekan kosteudesta.",
+     "feedback": "Osoittajassa on punnittu hiekan massa, johon vesi kuuluu."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L2-06",
+   "level": 2,
+   "text": "Kuvassa on kolmen näytteen kromatogrammi. Näytteet 1, 2 ja 3 tutkittiin samalla paperilla samassa kokeessa. Missä näytteissä voi olla sama väriaine?",
+   "answer": "Näytteissä 1 ja 3",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-naytteet",
+   "core": true,
+   "kind": [
+    "data",
+    "reasoning"
+   ],
+   "choices": [
+    {
+     "text": "Näytteissä 1 ja 3",
+     "feedback": "Oikein: punaiset täplät ovat samalla korkeudella samassa kokeessa, joten väriaine voi olla sama.",
+     "correct": true
+    },
+    {
+     "text": "Näytteissä 1 ja 2",
+     "feedback": "Näytteen 2 punainen täplä on eri korkeudella kuin näytteen 1. Väri ei yksin riitä."
+    },
+    {
+     "text": "Näytteissä 2 ja 3",
+     "feedback": "Näytteen 2 punainen täplä on alempana kuin näytteen 3."
+    },
+    {
+     "text": "Kaikissa kolmessa",
+     "feedback": "Näytteen 2 täplä on eri korkeudella, joten se on eri väriaine."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L2-07",
+   "level": 2,
+   "text": "Yrttihauduke valmistetaan kaatamalla kuumaa vettä yrttien päälle. Kun yrtit ovat hautuneet, juoma kaadetaan siivilän läpi kuppiin. Mitä erotusmenetelmiä tässä käytetään?",
+   "answer": "uutto ja siivilöinti",
+   "unit": "",
+   "tolerance": 0.02,
+   "core": true,
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "choices": [
+    {
+     "text": "uutto ja siivilöinti",
+     "feedback": "Oikein: vesi uuttaa yrteistä aineita, ja siivilä pidättää yrtit.",
+     "correct": true
+    },
+    {
+     "text": "tislaus ja dekantointi",
+     "feedback": "Höyryä ei tiivistetä talteen, eikä nestettä kaadeta laskeutuneen sakan päältä."
+    },
+    {
+     "text": "haihdutus ja magneettierotus",
+     "feedback": "Hauduketta ei haihduteta, eivätkä yrtit ole magneettisia."
+    },
+    {
+     "text": "sentrifugointi ja uutto",
+     "feedback": "Hauduketta ei pyöritetä. Yrtit erotetaan siivilällä."
+    }
+   ]
+  }
+ ],
+ "level3": [
+  {
+   "id": "ke1-6-L3-01",
+   "level": 3,
+   "text": "Kuivassa seoksessa on rautajauhetta, korkkimurskaa, hiekkaa ja ruokasuolaa. Kuvan erotuskaavio kertoo, mikä aine saadaan talteen missäkin vaiheessa. Vaiheessa 2 seokseen lisätään vettä. Mitkä menetelmät sopivat vaiheisiin 1–4?",
+   "answer": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 suodatus, 4 haihdutus",
+   "unit": "",
+   "tolerance": 0.02,
+   "figure": "ke1-6/t-kaavio",
+   "kind": [
+    "reasoning",
+    "model"
+   ],
+   "choices": [
+    {
+     "text": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 suodatus, 4 haihdutus",
+     "feedback": "Oikein: jokainen vaihe käyttää eri ominaisuuseroa.",
+     "correct": true
+    },
+    {
+     "text": "1 magneettierotus, 2 suodatus, 3 korkkimurskan kerääminen pinnalta, 4 haihdutus",
+     "feedback": "Jos seos suodatetaan ennen korkin keräämistä, korkki jää suodatinpaperille hiekan sekaan."
+    },
+    {
+     "text": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 haihdutus, 4 suodatus",
+     "feedback": "Jos vesi haihdutetaan ennen suodatusta, suola jää taas hiekan sekaan."
+    },
+    {
+     "text": "1 magneettierotus, 2 korkkimurskan kerääminen pinnalta, 3 suodatus, 4 dekantointi",
+     "feedback": "Dekantointi erottaa pohjalle laskeutuneen aineen nesteestä. Veteen liuennutta suolaa se ei erota."
+    }
+   ]
+  },
+  {
+   "id": "ke1-6-L3-02",
+   "level": 3,
+   "text": "Saarelle halutaan juomavettä merivedestä. Vertaa tislausta ja käänteisosmoosia: mitä yhteistä niillä on ja mitä eroa? Kumpaa suosittelisit, jos energiaa on vähän? Perustele.",
+   "answer": "Molemmat poistavat suolan. Käänteisosmoosi kuluttaa yleensä vähemmän energiaa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "concept"
+   ]
+  },
+  {
+   "id": "ke1-6-L3-03",
+   "level": 3,
+   "text": "Opiskelija erotti toisistaan hiekan ja suolan, joita oli seoksessa yhteensä $20{,}00\\,\\text{g}$. Kuivaa hiekkaa saatiin $7{,}10\\,\\text{g}$ ja kuivaa suolaa $12{,}60\\,\\text{g}$. Toisella kerralla hän otti saman määrän seosta, ja massojen summaksi tuli $20{,}40\\,\\text{g}$. Miksi massojen summa voi ensimmäisellä kerralla olla seoksen massaa pienempi ja toisella kerralla sitä suurempi?",
+   "answer": "Ensimmäisellä kerralla osa aineesta jäi astioihin tai suodattimeen. Toisella kerralla näyte jäi kosteaksi.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "data",
+    "error"
+   ]
+  },
+  {
+   "id": "ke1-6-L3-04",
+   "level": 3,
+   "text": "Appelsiinin kuoriraasteessa on tuoksuaineita, sokeria ja liukenematonta kuitua. Taulukossa näkyy, miten aineet liukenevat veteen ja etanoliin. Haluat liuoksen, jossa on tuoksuaineita mutta mahdollisimman vähän sokeria. Kumman liuottimen valitset, ja miten saat raasteen erilleen liuoksesta? Perustele.",
+   "answer": "Etanoli. Raaste suodatetaan pois.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "reasoning",
+    "data"
+   ],
+   "data": {
+    "caption": "Aineiden liukeneminen",
+    "columns": [
+     "Aine",
+     "Veteen",
+     "Etanoliin"
+    ],
+    "rows": [
+     [
+      "tuoksuaineet",
+      "huonosti",
+      "hyvin"
+     ],
+     [
+      "sokeri",
+      "hyvin",
+      "huonosti"
+     ],
+     [
+      "kuitu",
+      "ei liukene",
+      "ei liukene"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ke1-6-L3-05",
+   "level": 3,
+   "text": "Suunnittele koe, jolla selvität, onko karkin värikuoressa yksi vai useampi väriaine. Koetta ei tarvitse tehdä. Kerro, mitä teet, mitä kirjaat ja miten päättelet tuloksen.",
+   "answer": "Kuoren väri liuotetaan veteen, tehdään paperikromatografia ja lasketaan täplät.",
+   "unit": "",
+   "tolerance": 0.02,
+   "kind": [
+    "experiment",
+    "model"
+   ]
+  }
+ ]
+}

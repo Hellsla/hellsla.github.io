@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "contribution": "A chemistry chapter on separation techniques: a method is chosen from a difference in properties, proportions are determined by weighing and a chromatogram is interpreted.",
+  "learn": [
+    "choose a separation method for a mixture based on the properties of the substances.",
+    "determine the proportions of the parts of a mixture by weighing.",
+    "interpret a chromatogram."
+  ],
+  "prior": [
+    "Pure substance, mixture and solution (chapter *Pure substances and mixtures*)",
+    "Density and changes of state (lower secondary school)",
+    "Percentage calculations (lower secondary school)"
+  ],
+  "activities": [
+    {
+      "id": "hook",
+      "stage": "herata",
+      "type": "hook",
+      "text": "When you make filter coffee, hot water runs through the ground coffee in the filter. A brown drink collects in the jug, but the grounds stay in the filter.",
+      "question": "Why does the filter let the drink through but not the grounds?"
+    },
+    {
+      "id": "pr-kahvi",
+      "stage": "herata",
+      "type": "choice",
+      "title": "Review: pure substance or mixture",
+      "prompt": "What is the finished coffee in the jug?",
+      "choices": [
+        {
+          "text": "A mixture in which substances from the coffee are dissolved in water.",
+          "correct": true,
+          "feedback": "That is right. Coffee contains water and substances from the coffee dissolved in it."
+        },
+        {
+          "text": "A pure substance, because the filter has removed the other substances.",
+          "feedback": "The filter holds back only the undissolved grounds. The colour and taste of the coffee show that there are still dissolved substances in the water."
+        },
+        {
+          "text": "A pure substance, because it can no longer be separated into parts.",
+          "feedback": "Coffee can be separated into parts: when it is evaporated, substances dissolved in it are left in the vessel. So coffee is a mixture."
+        },
+        {
+          "text": "A compound formed when water and the grounds have reacted.",
+          "feedback": "Water does not turn into a new substance in the coffee grounds. It dissolves substances from the grounds, and the result is a mixture."
+        }
+      ]
+    },
+    {
+      "id": "pred-1",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: a black felt-tip pen and water",
+      "prompt": "You draw a dot on paper with a water-soluble black felt-tip pen and dip the bottom edge of the paper into water. What do you think you will see as the water travels up the paper?",
+      "justify": true,
+      "reveal": {
+        "after": "theory",
+        "pending": "The feedback opens when you have read about chromatography in the theory. You can also test your prediction yourself in the Investigate stage experiment \"What is in the felt-tip ink?\"."
+      },
+      "choices": [
+        {
+          "text": "The colour splits into spots of different colours that rise to different heights.",
+          "correct": true,
+          "feedback": "This often happens. Black felt-tip ink usually contains several dyes, and they travel up the paper at different speeds. The result depends on the pen."
+        },
+        {
+          "text": "The whole dot rises with the water as one black spot.",
+          "feedback": "This would happen only if the black colour were a single substance that travels with the water. Many black felt-tip pens contain several dyes, and they separate."
+        },
+        {
+          "text": "The dot stays where it is, and the water goes past it.",
+          "feedback": "The colour of a water-soluble felt-tip pen dissolves in water, so the water carries it along."
+        },
+        {
+          "text": "The colour turns into a new substance with the water.",
+          "feedback": "The substances do not change in separation. The spots of different colours are dyes that were already in the pen."
+        }
+      ]
+    },
+    {
+      "id": "pred-2",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction: filtration first",
+      "prompt": "A vessel contains sand, table salt, iron powder and water. The salt has dissolved in the water. You filter the whole mixture straight away. What is left on the filter paper?",
+      "reveal": {
+        "after": "exp-1",
+        "min": 2
+      },
+      "choices": [
+        {
+          "text": "Sand and iron powder.",
+          "correct": true,
+          "feedback": "Yes: in the simulation, sand and iron powder are left on the filter. They do not dissolve in water."
+        },
+        {
+          "text": "Only sand.",
+          "feedback": "Iron powder is also undissolved, so it stays on the filter. Look in the simulation at what ends up under *On the filter*."
+        },
+        {
+          "text": "Sand, iron powder and salt.",
+          "feedback": "The salt has dissolved in the water and passes through the filter paper with the water."
+        },
+        {
+          "text": "All four substances.",
+          "feedback": "The water and the salt dissolved in it run through the paper. Only the undissolved substances are left."
+        }
+      ]
+    },
+    {
+      "id": "simulaatio",
+      "stage": "tutki",
+      "type": "sim",
+      "text": "Choose the methods in order and see where each substance ends up.",
+      "howto": "Choose at most three methods. The mixture left in the vessel changes after each method. *Restart* brings back the original mixture.",
+      "model": "In the model the separation is complete: the filter holds back all the sand and iron powder, and the dissolved salt passes through with the water. In practice some of the material is left in the vessels and on the filter. Magnetic separation does not need water. Filtration, evaporation and distillation require water in the vessel.",
+      "calc": "The simulation does not calculate masses. It tracks where each substance ends up according to the methods you choose."
+    },
+    {
+      "id": "exp-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 1: what each method separates",
+      "intro": "Press *Set up*: the vessel holds the whole mixture, and nothing has been separated yet. Choose filtration for *method 1* and record. Then change it to magnetic separation and record again. What does each one take from the mixture?",
+      "initial": {
+        "m1": "none",
+        "m2": "none",
+        "m3": "none"
+      },
+      "locked": [
+        "m2",
+        "m3"
+      ],
+      "vary": "m1",
+      "names": {
+        "m1": "method 1",
+        "m2": "method 2",
+        "m3": "method 3"
+      },
+      "values": {
+        "m1": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        },
+        "m2": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        },
+        "m3": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        }
+      },
+      "measure": [
+        {
+          "key": "astia",
+          "label": "vessel"
+        },
+        {
+          "key": "suodatin",
+          "label": "filter"
+        },
+        {
+          "key": "magneetti",
+          "label": "magnet"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "exp-2",
+      "stage": "tutki",
+      "type": "experiment",
+      "core": true,
+      "title": "Experiment 2: where the water goes",
+      "intro": "Press *Set up*: methods 1 and 2 are magnetic separation and filtration. Choose evaporation for *method 3* and record. Then choose distillation and record again. What difference do you see?",
+      "initial": {
+        "m1": "magnet",
+        "m2": "filter",
+        "m3": "none"
+      },
+      "locked": [
+        "m1",
+        "m2"
+      ],
+      "vary": "m3",
+      "names": {
+        "m1": "method 1",
+        "m2": "method 2",
+        "m3": "method 3"
+      },
+      "values": {
+        "m1": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        },
+        "m2": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        },
+        "m3": {
+          "none": "nothing",
+          "magnet": "magnetic separation",
+          "filter": "filtration",
+          "evap": "evaporation",
+          "distil": "distillation"
+        }
+      },
+      "measure": [
+        {
+          "key": "astia",
+          "label": "vessel"
+        },
+        {
+          "key": "vastaanotin",
+          "label": "receiver"
+        },
+        {
+          "key": "ilma",
+          "label": "air"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "johtopaatos",
+      "stage": "tutki",
+      "type": "explain",
+      "after": [
+        "exp-1",
+        "exp-2"
+      ],
+      "core": true,
+      "title": "Conclusion",
+      "prompt": "Using your recorded results, explain which methods you would use, and in what order, to collect the iron powder, the sand, the salt and the water. Justify the order and say which difference in properties each method is based on.",
+      "model": "First the iron powder is picked up with a magnet, because it is magnetic. Then the mixture is filtered: the undissolved sand stays on the filter and the salt solution passes through. Finally the salt solution is distilled, so that the water is collected in the receiver and the salt stays in the vessel. With evaporation the water would be lost into the air. The results follow the model of the simulation: in reality some of the material is left in the vessels.",
+      "criteria": [
+        "I named every method and the property it makes use of.",
+        "I justified why the order works.",
+        "I explained why the water is collected by distillation but not by evaporation."
+      ]
+    },
+    {
+      "id": "tussikoe",
+      "stage": "tutki",
+      "type": "explain",
+      "title": "Experiment: what is in the felt-tip ink?",
+      "prompt": "Do the experiment at home or in class. You can also do it later.\n\nYou need a water-soluble black felt-tip pen, a strip of filter paper, a drinking glass, water, a ruler and a pencil. Pour water into the glass to a height of about $1\\,\\text{cm}$.\n\nDraw a baseline with the pencil about $2\\,\\text{cm}$ from the bottom edge of the paper and make a dot on the line with the felt-tip pen. Dip the bottom edge of the paper into the water so that the dot stays above the water surface. Lift the paper out of the water before the water reaches the top edge, and immediately mark with the pencil how far the water got.\n\nRecord the colours. Measure their distances and the distance of the solvent with the ruler. Measure both distances from the baseline: the distance of the substance to the centre of the spot and the distance of the solvent to the solvent front (the point the water reached).\n\nUse only water as the solvent. Do not use other solvents at home. If felt-tip ink or water gets into your eye, rinse the eye with plenty of water. Finally, pour the water down the drain and put the paper in mixed waste.\n\nWrite down what you observed and whether the colour of the pen is a single substance.",
+      "model": "The result depends on the pen, the paper and the conditions. If the colour splits into spots of several colours, the pen contains several dyes. If only one spot is visible, you cannot say for certain that there is only one dye: two dyes can travel equally far.\n\nFor each spot, $R_\\mathrm{f} = \\dfrac{s_\\text{substance}}{s_\\text{solvent}}$ is calculated. The values are compared only within the same experiment.",
+      "criteria": [
+        "I recorded the colours and their distances and the distance of the solvent.",
+        "I measured both distances from the baseline.",
+        "I used my observation to justify whether the colour is a single substance."
+      ]
+    },
+    {
+      "id": "theory",
+      "stage": "selita",
+      "type": "theory",
+      "sections": [
+        "Ydinajatus",
+        "Kaava"
+      ]
+    },
+    {
+      "id": "reflect",
+      "stage": "selita",
+      "type": "reflect",
+      "optional": true,
+      "title": "Return to your predictions",
+      "prompt": "Compare your predictions with the readings of the simulation and with the theory. How are salt and drinking water obtained from seawater?",
+      "predictions": [
+        "pred-1",
+        "pred-2"
+      ]
+    },
+    {
+      "id": "example",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Esimerkki"
+      ]
+    },
+    {
+      "id": "virhe",
+      "stage": "sovella",
+      "type": "choice",
+      "optional": true,
+      "title": "Find the error",
+      "prompt": "A student weighs a mixture of sand and salt as $10.0\\,\\text{g}$, the dry sand as $2.0\\,\\text{g}$ and the salt as $8.0\\,\\text{g}$. The student writes: the mass percentage of sand is $\\dfrac{2.0\\,\\text{g}}{8.0\\,\\text{g}} \\cdot 100\\,\\% = 25\\,\\%$. Where is the error?",
+      "choices": [
+        {
+          "text": "The denominator must be the mass of the whole mixture.",
+          "correct": true,
+          "feedback": "Correct. The mass percentage is the mass of the part divided by the mass of the whole mixture: $\\dfrac{2.0\\,\\text{g}}{10.0\\,\\text{g}} \\cdot 100\\,\\% = 20\\,\\%$."
+        },
+        {
+          "text": "The numerator must be the mass of the salt.",
+          "feedback": "The question is about the share of sand, so the mass of the sand belongs in the numerator. Check what you divide by."
+        },
+        {
+          "text": "The result must not be multiplied by one hundred per cent.",
+          "feedback": "Multiplying by $100\\,\\%$ only expresses the ratio as a percentage. The error is in what is divided by."
+        },
+        {
+          "text": "The masses must first be converted to kilograms.",
+          "feedback": "The units cancel when both masses are in grams. The error is in the denominator."
+        }
+      ]
+    },
+    {
+      "id": "siirto",
+      "stage": "sovella",
+      "type": "numeric",
+      "title": "Interpreting a chromatogram",
+      "figure": "ke1-6/t-esimerkki",
+      "prompt": "What is the $R_\\mathrm{f}$ value of the blue spot?",
+      "answer": 0.6,
+      "unit": "",
+      "tolerance": 0.03,
+      "hints": [
+        "Which two distances do you need? From where are they measured?",
+        "Read the centre of the blue spot and the solvent front from the ruler. The baseline is at $0$.",
+        "Substitute the distances into the formula $R_\\mathrm{f} = \\dfrac{s_\\text{substance}}{s_\\text{solvent}}$."
+      ],
+      "mistakes": [
+        {
+          "value": 1.67,
+          "feedback": "You calculated the ratio the wrong way round. $R_\\mathrm{f}$ is the distance of the substance divided by the distance of the solvent."
+        },
+        {
+          "value": 0.27,
+          "feedback": "This is the value of the red spot. The question is about the blue one."
+        }
+      ],
+      "solution": "**Given:** a chromatogram and a ruler with its zero on the baseline\n\n**Asked:** the $R_\\mathrm{f}$ value of the blue spot (no unit)\n\n**Principle:** $R_\\mathrm{f}$ compares the distance travelled by the substance with the distance travelled by the solvent in the same experiment.\n\n**Reading the graph:** The centre of the blue spot is at $4.5\\,\\text{cm}$ on the ruler and the solvent front at $7.5\\,\\text{cm}$.\n\n**Formula:** $$\\begin{aligned} R_\\mathrm{f} &= \\dfrac{s_\\text{substance}}{s_\\text{solvent}} \\end{aligned}$$\n\n**Conversions:** None needed: both distances are in centimetres, so the unit cancels.\n\n**Substitution:** $$\\begin{aligned} R_\\mathrm{f} &= \\dfrac{s_\\text{substance}}{s_\\text{solvent}} \\\\ &= \\dfrac{4.5\\,\\text{cm}}{7.5\\,\\text{cm}} \\\\ &= 0.60 \\end{aligned}$$\n\n**Answer:** $R_\\mathrm{f} = 0.60$, two significant figures as in the readings.\n\n**Sense check:** The spot has travelled more than half the distance of the solvent, and the value is between $0$ and $1$."
+    },
+    {
+      "id": "harjoitukset",
+      "stage": "sovella",
+      "type": "exercises"
+    },
+    {
+      "id": "pohdinta",
+      "stage": "tarkista",
+      "type": "exit"
+    },
+    {
+      "id": "check-1",
+      "stage": "tarkista",
+      "type": "choice",
+      "title": "1. Filtration",
+      "prompt": "Why does filtration not separate table salt from water in which the salt is dissolved?",
+      "choices": [
+        {
+          "text": "The dissolved salt is in such small parts that it goes through the filter paper.",
+          "correct": true,
+          "feedback": "Correct. The dissolved salt is spread out in the water as ions, and they fit through the pores of the paper."
+        },
+        {
+          "text": "Salt is so dense that it does not stay on the paper.",
+          "feedback": "Density is what matters in sedimentation, not in filtration. Filtration is based on particle size."
+        },
+        {
+          "text": "The salt has turned into a new substance with the water.",
+          "feedback": "Dissolving does not make salt a new substance. The salt is recovered by evaporation."
+        },
+        {
+          "text": "The filter paper dissolves in salt water.",
+          "feedback": "The paper does not dissolve. The salt goes through because it is dissolved."
+        }
+      ]
+    },
+    {
+      "id": "check-2",
+      "stage": "tarkista",
+      "type": "numeric",
+      "title": "2. The share of salt",
+      "prompt": "A mixture of sand and salt weighed $6.40\\,\\text{g}$. After separation, $1.44\\,\\text{g}$ of dry salt was obtained. What is the mass percentage of salt in the mixture?",
+      "answer": 22.5,
+      "unit": "%",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 77.5,
+          "feedback": "You calculated the share of sand. The question asks for the mass percentage of salt."
+        },
+        {
+          "value": 29.0,
+          "feedback": "You divided the mass of the salt by the mass of the sand. Divide the mass of the salt by the mass of the whole mixture."
+        }
+      ],
+      "solution": "**Given:** mass of the mixture $m(\\text{mixture}) = 6.40\\,\\text{g}$ and mass of the dry salt $m(\\ce{NaCl}) = 1.44\\,\\text{g}$\n\n**Asked:** mass percentage of salt, unit $\\%$\n\n**Principle:** The mass percentage is the share of the mass of the substance in the mass of the whole mixture.\n\n**Formula:** $$\\begin{aligned} &\\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{mixture})} \\cdot 100\\,\\% \\end{aligned}$$\n\n**Conversions:** None needed: both masses are in grams, so the unit cancels.\n\n**Substitution:** $$\\begin{aligned} &\\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{mixture})} \\cdot 100\\,\\% \\\\ &= \\dfrac{1.44\\,\\text{g}}{6.40\\,\\text{g}} \\cdot 100\\,\\% \\\\ &= 22.5\\,\\% \\end{aligned}$$\n\n**Answer:** $22.5\\,\\%$, three significant figures as in the masses.\n\n**Sense check:** $1.44\\,\\text{g}$ is a little under a quarter of $6.40\\,\\text{g}$, so the result is a little under $25\\,\\%$."
+    },
+    {
+      "id": "check-3",
+      "stage": "tarkista",
+      "type": "explain",
+      "title": "3. What is compared in chromatography?",
+      "prompt": "Two ink spots rise to different heights on the paper. Explain what the $R_\\mathrm{f}$ value tells you and why the spots end up at different heights. When may two values be compared?",
+      "model": "$R_\\mathrm{f}$ is the distance travelled by the substance divided by the distance travelled by the solvent, both from the baseline. The substances travel different distances because they differ in how well they travel with the solvent and how readily they stick to the paper. Two $R_\\mathrm{f}$ values can be compared when the samples have been in the same experiment.",
+      "criteria": [
+        "I said that $R_\\mathrm{f}$ is the distance of the substance divided by the distance of the solvent.",
+        "I said that the substances travel with the solvent in different ways.",
+        "I said that values are compared only within the same experiment."
+      ]
+    }
+  ]
+}

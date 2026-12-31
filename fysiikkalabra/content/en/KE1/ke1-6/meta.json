@@ -1,0 +1,29 @@
+{
+  "id": "ke1-6",
+  "course": "KE1",
+  "title": "Separation techniques",
+  "goals": [
+    "LOPS KE1: pure substances, mixtures and separation techniques",
+    "LOPS KE1: can investigate the composition and concentration of a mixture experimentally and take occupational safety aspects into account",
+    "Specification: choosing a method from a difference in properties, mass percentage from weighings, interpreting a chromatogram"
+  ],
+  "prerequisites": [
+    "ke1-5"
+  ],
+  "glossary": [
+    "separation technique",
+    "filtration",
+    "filtrate",
+    "residue",
+    "decanting",
+    "distillation",
+    "evaporation",
+    "extraction",
+    "chromatography",
+    "mass percentage",
+    "reverse osmosis"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

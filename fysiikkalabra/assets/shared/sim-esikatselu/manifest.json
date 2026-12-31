@@ -599,10 +599,22 @@
   "bytes": 5826,
   "settled": true
  },
+ "ke1-6": {
+  "hash": "40174cbf4917ab92",
+  "title": "Erotusmenetelmät",
+  "bytes": 7632,
+  "settled": true
+ },
  "ke1-7": {
   "hash": "9b02af8c01424ac7",
   "title": "Ainemäärä ja moolimassa",
   "bytes": 10010,
+  "settled": true
+ },
+ "ke1-8": {
+  "hash": "78e89aa5d746c5bb",
+  "title": "Pitoisuus: massaprosentti ja konsentraatio",
+  "bytes": 6134,
   "settled": true
  }
 }
