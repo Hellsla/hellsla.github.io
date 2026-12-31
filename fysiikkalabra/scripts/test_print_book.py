@@ -22,6 +22,7 @@ MARK = "\n.katex .sqrt .svg-align,.katex .sqrt .svg-align *{color:#ff00ff!import
 # the chapters of a book in which pages came out blank when it was compressed in the wrong order (pypdf 7)
 BOOK = ("fy1-1", "fy1-2", "fy1-3", "fy1-4")
 TITLES = "fy7-7"      # a chapter where "Yleinen virhekäsitys" stayed alone at the foot of a page
+LONE = "fy1-2"        # a calculation split by hand whose first row is "s" alone (teacher 2026-12-09, B 326)
 errors = []
 
 
@@ -60,6 +61,8 @@ def main():
             back_file.unlink()
         g = pb.SITE / f"{TITLES}.html"
         titles_pdf = pb.render_chapter(page, g, pb.page_url("fi", g.name), pb.TEXT["fi"]["qr"])[1]
+        g = pb.SITE / "en" / f"{LONE}.html"
+        lone_pdf = pb.render_chapter(page, g, pb.page_url("en", g.name), pb.TEXT["en"]["qr"])[1]
         chapters = []
         for cid in BOOK:
             g = pb.SITE / "en" / f"{cid}.html"
@@ -95,6 +98,10 @@ def main():
         check("page numbers are stamped with this pypdf", texts[0].strip().endswith("1") and str(len(pages)) in texts[len(pages) - 1])
         shots = pictures(out.getvalue())
         check("the chapter's QR code reads from the printed page", url in codes(shots[0]), f"read {codes(shots[0])}")
+        found = [c for c in zxingcpp.read_barcodes(shots[0]) if c.text == url]
+        check("the QR code stands beside the opening illustration, on the right", bool(found) and found[0].position.top_left.x > shots[0].width / 2)
+        first = "".join(texts[0].split())
+        check("the printed address has no .html", "ruukkilab.fi/fy7-8" in first and "fy7-8.html" not in first, first[:200])
         check("the back cover's QR code reads from the printed page", pb.SITE_HOME in codes(shots[-1]), f"read {codes(shots[-1])}")
         marked = [i + 1 for i, img in enumerate(shots) if sum(n for n, (r, g, bl) in img.getcolors(1 << 24) if r > 180 and g < 90 and bl > 180) > 40]
         check("what is under a square root shows", bool(marked), "no pixel of a radicand on any page")
@@ -108,6 +115,9 @@ def main():
               f"(page, boxes, answers): {split}")
         check("the last page of the chapter has text", bool(texts[len(pages) - 1].strip().rstrip("0123456789").strip()))
         check("no web-only link line is printed", not any("Harjoittele lisää" in t for t in texts))
+    rows = [l.replace(" ", "") for p in PdfReader(io.BytesIO(lone_pdf)).pages for l in p.extract_text().split("\n")]
+    check("a calculation never starts with the quantity alone on its row", any(r.startswith("s=30.1AU") for r in rows) and "=30.1AU" not in rows,
+          f"rows: {[r for r in rows if '30.1AU' in r][:6]}")
     bare = []      # a box title as the lowest line of a page: its box went to the next one
     for i, pg in enumerate(pypdfium2.PdfDocument(titles_pdf)):
         text = pg.get_textpage()

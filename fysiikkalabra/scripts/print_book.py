@@ -100,12 +100,16 @@ figure,.book-qr,.stop-think{break-inside:avoid}
 .book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
 main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
-/* a box taller than about half a page may break (print_book.py marks it): moved whole it left a page nearly empty */
+/* a box taller than about half a page may break, a framed box only when it is nearly a page (print_book.py marks it): moved whole it left a page nearly empty */
 .book-may-break{break-inside:auto!important}
 .intro-row{flex-direction:column!important}svg{max-width:100%;height:auto}img{max-width:100%}
 .book-qr{display:flex;gap:4mm;align-items:center;margin:0 0 3mm;padding:2.5mm 3mm;border:1px solid #bbb;border-radius:2mm;break-inside:avoid}
 .book-qr svg{width:21mm;height:21mm;flex:none}.book-qr p{margin:0;font-size:8.5pt!important;line-height:1.35}
-.book-qr .u{font-family:monospace;word-break:break-all}
+.book-qr .u{font-family:monospace;word-break:normal;overflow-wrap:normal}
+/* the QR code and the address stand beside the chapter's opening illustration (teacher 2026-12-09, B 326), not above it */
+.book-hero{display:flex;flex-direction:row;gap:3mm;align-items:center;break-inside:avoid;width:100%}
+.book-hero>.intro-media{flex:1 1 auto;min-width:0}
+.book-hero>.book-qr{flex:0 0 36mm;box-sizing:border-box;flex-direction:column;gap:2mm;margin:0;padding:2.5mm 2mm;text-align:center}
 /* ONE SIZE SYSTEM (teacher 2026-12-07, B 308; work queue 65.3). Before: a page had 12.4, 13, 14, 16, 17 and 18 px next to each
    other (Pohjatiedot 17 px, the opening hook 17 px, the question 18 px, the goals list 12.4 px). Now five sizes, all in pt:
    title 15 / section 12 / subsection 10.5 / text 9.3 (body, lists, boxes, goals, Pohjatiedot, hook, question, example, table)
@@ -159,7 +163,27 @@ def _whiten_url(url):
     return bw.whiten_file(pathlib.Path(unquote(u.path)))
 
 
-def render_chapter(page, f, url, label):
+# A calculation split by hand into rows has a narrow (phone) and a wide form; the book uses the narrow one. When its first row is the
+# quantity alone ("s", with "= ..." under it), the wide form ("s = ...") is printed if it fits the column (teacher 2026-12-09, B 326).
+LONE_FIRST_ROW = r"""() => { const rel = /=|\\approx|<|>|\\le(?![a-z])|\\ge(?![a-z])/;
+  for (const n of document.querySelectorAll('main .mj-narrow')) {
+    const w = n.previousElementSibling, a = n.querySelector('annotation');
+    if (!w || !w.classList.contains('mj-wide') || !a) continue;
+    const first = a.textContent.replace(/\\begin\{aligned\}/, '').split('\\\\')[0].replace(/&/g, '').trim();
+    // only a quantity alone: no number, sign or operation outside its subscript
+    if (!first || first.length > 30 || rel.test(first) || /[0-9+:-]|\\cdot|\\frac/.test(first.replace(/_(\{[^}]*\}|\w)/g, ''))) continue;
+    w.style.setProperty('display', 'block', 'important'); n.style.setProperty('display', 'none', 'important');
+    const k = w.querySelector('.katex-html');
+    if (!k || k.getBoundingClientRect().width > w.parentElement.getBoundingClientRect().width + .5) {
+      w.style.removeProperty('display'); n.style.removeProperty('display'); } } }"""
+
+# the address as a reader types it (B 326): without ".html"; the QR code keeps the full address
+def shown_url(url):
+    return url.replace("https://", "").removesuffix(".html")
+
+
+def render_chapter(page, f, url, label, probe=None):
+    """(the chapter title as HTML, its A5 pages as a PDF). probe: called with the page just before it is printed (the checks)."""
     page.goto(f.as_uri(), wait_until="networkidle")
     page.evaluate("() => window.dispatchEvent(new Event('beforeprint'))")
     # the title as HTML: a formula in it stays KaTeX (rule 1); the MathML copy is dropped so it is not printed twice
@@ -182,13 +206,15 @@ def render_chapter(page, f, url, label):
       d.replaceWith(box); } }""")
     page.add_style_tag(content=BOOK_CSS)
     box = (f'<div class="book-qr">{qr_svg(url)}<p>{html.escape(label)}:<br>'
-           f'<span class="u">{html.escape(url.replace("https://", ""))}</span></p></div>')
+           f'<span class="u">{html.escape(shown_url(url)).replace("/", "/<wbr>")}</span></p></div>')   # a line breaks only after a slash
     # measure in the printed column width: a kept-whole box taller than ~45 % of the page body may break instead
     page.emulate_media(media="print")
     page.set_viewport_size({"width": round(126 * 96 / 25.4), "height": 900})
-    page.evaluate("""() => { const limit = 0.45 * 188 * 96 / 25.4;
+    page.evaluate("""() => { const page = 188 * 96 / 25.4;
+      // a framed box is not split needlessly (teacher 2026-12-09, B 326): it stays whole while it fits on a page
+      const framed = '.stop-think,.theory-box,details.prior,details.opt,.worked .step,figure.unit-photo';
       for (const el of document.querySelectorAll('main *'))
-        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > limit)
+        if (getComputedStyle(el).breakInside === 'avoid' && el.getBoundingClientRect().height > (el.matches('.stop-think') ? 0.9 : el.matches(framed) ? 0.65 : 0.45) * page)
           el.classList.add('book-may-break'); }""")
     # photos as JPEG at print resolution (about 190 dpi over the column): Chromium otherwise embeds them as lossless PNG
     # at full size and a course book grows to 20-30 MB
@@ -226,8 +252,14 @@ def render_chapter(page, f, url, label):
       const vb = (svg.getAttribute('viewBox') || '').split(/[\\s,]+/).map(Number);
       for (const r of svg.querySelectorAll(':scope > rect, :scope > g > rect'))
         if (/^#f6f1e6$/i.test(r.getAttribute('fill') || '') && vb.length === 4 && +r.getAttribute('width') >= 0.9 * vb[2]) r.setAttribute('fill', '#fff'); } }""")
-    page.evaluate("(b) => { const h = document.querySelector('main h1'); "
-                  "const q = h.closest('.intro-head')?.querySelector('blockquote') || h; q.insertAdjacentHTML('afterend', b); }", box)
+    page.evaluate("""(b) => { const h = document.querySelector('main h1');
+      const media = h.closest('.intro')?.querySelector('.intro-media');
+      if (!media) { (h.closest('.intro-head')?.querySelector('blockquote') || h).insertAdjacentHTML('afterend', b); return; }
+      const hero = document.createElement('div'); hero.className = 'book-hero'; media.before(hero);
+      hero.appendChild(media); hero.insertAdjacentHTML('beforeend', b); }""", box)
+    page.evaluate(LONE_FIRST_ROW)
+    if probe:
+        probe(page)
     return title, page.pdf(format="A5", print_background=True, prefer_css_page_size=True)
 
 
@@ -390,17 +422,28 @@ def write_book(book, path, chapter_texts):
         sys.exit(f"{pathlib.Path(path).name}: pages {lost} lost their content when the book was written")
 
 
-def choose_parts(course, lang, sizes, max_sheets):
+def parts_note(out, course, lang):
+    """Where a build into `out` notes its cut, so that the next language of a preview takes it as --publish would."""
+    return pathlib.Path(out) / f".parts-{course}-{lang}.json"
+
+
+def choose_parts(course, lang, sizes, max_sheets, preview=None):
     """The parts of the course as (first chapter, end chapter) pairs. The same parts in every language: when another language of
-    the course is published with the same limit and its parts still fit these page counts, they are kept."""
+    the course is published with the same limit and its parts still fit these page counts, they are kept. preview: the --out
+    folder of a build that does not publish; a cut noted there counts before the published one."""
     import booklets
     plan = bp.plan_parts(sizes, bp.module_starts(course), max_sheets)
-    for other in sorted({e["lang"] for e in booklets.load().values() if e["course"] == course and e["lang"] != lang}):
-        es = sorted((e for e in booklets.load().values() if e["course"] == course and e["lang"] == other and e.get("max_sheets") == max_sheets),
-                    key=lambda e: e["part"])
-        if not es:
-            continue
-        theirs = [(e["first"] - 1, e["last"]) for e in es]
+    cuts = {}
+    for e in sorted(booklets.load().values(), key=lambda e: e["part"]):
+        if e["course"] == course and e.get("max_sheets") == max_sheets:
+            cuts.setdefault(e["lang"], []).append((e["first"] - 1, e["last"]))
+    if preview:
+        for f in sorted(pathlib.Path(preview).glob(f".parts-{course}-*.json")):
+            note = json.loads(f.read_text())
+            if note["max_sheets"] == max_sheets:
+                cuts[f.stem.split(f".parts-{course}-")[1]] = [tuple(x) for x in note["parts"]]
+    for other in sorted(set(cuts) - {lang}):
+        theirs = cuts[other]
         if theirs[0][0] == 0 and theirs[-1][1] == len(sizes) and all(sum(sizes[a:b]) <= bp.capacity(max_sheets) for a, b in theirs):
             if theirs != plan:
                 print(f"{course}-{lang}: parts follow the published {other} book ({len(theirs)} parts)", file=sys.stderr)
@@ -441,7 +484,9 @@ def main():
         sizes = [len(r) for _, r in rendered]
         titles = [t for t, _ in rendered]
         starts = [1 + sum(sizes[:i]) for i in range(len(sizes))]       # chapter 1 is page 1
-        bounds = choose_parts(course, a.lang, sizes, a.max_sheets)
+        bounds = choose_parts(course, a.lang, sizes, a.max_sheets, preview=None if a.publish else out)
+        if not a.publish:
+            parts_note(out, course, a.lang).write_text(json.dumps({"max_sheets": a.max_sheets, "parts": bounds}))
         fronts = []
         today = datetime.date.today()                              # the cover's edition day and booklets.json's
         for k in range(1, len(bounds) + 1):
