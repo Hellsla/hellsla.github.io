@@ -6306,5 +6306,95 @@
       "erotusmenetelmä"
     ],
     "locked": false
+  },
+  {
+    "term": "varoitusmerkki",
+    "definition": "Punareunainen, kärjellään seisova neliön muotoinen merkki, jonka kuva kertoo, millaisesta vaarasta on kyse (CLP-asetus).",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "huomiosana",
+    "definition": "Sana Vaara tai Varoitus, joka kertoo varoitusmerkin yhteydessä vaaran vakavuudesta. Vaara on vakavampi.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "vaaralauseke",
+    "definition": "Etiketin lause, joka kertoo, millaista haittaa aine tai seos voi aiheuttaa.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "turvalauseke",
+    "definition": "Etiketin lause, joka neuvoo, miten vaara vältetään tai miten toimitaan vahingossa.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "käyttöturvallisuustiedote",
+    "definition": "Vaarallisen kemikaalin valmistajan tai maahantuojan asiakirja, jossa kerrotaan vaarat, suojautuminen, ensiapu ja jätteen käsittely.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "LD50-arvo",
+    "definition": "Annos kehon massaa kohti, johon puolet koe-eläimistä kuolee. Pienempi arvo tarkoittaa suurempaa välitöntä myrkyllisyyttä. Arvo riippuu eläinlajista ja antotavasta.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "ADI-arvo",
+    "definition": "Hyväksyttävä päivittäinen saanti: määrä kehon massaa kohti, jonka voi arvion mukaan saada joka päivä koko eliniän ajan ilman merkittävää terveyshaittaa.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "elinkaari",
+    "definition": "Tuotteen vaiheet raaka-aineista valmistuksen ja käytön kautta kierrätykseen tai jätteeksi.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "kiertotalous",
+    "definition": "Talous, jossa tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään korjaamalla, käyttämällä uudelleen ja kierrättämällä.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "kemianteollisuus",
+    "definition": "Teollisuudenala, joka valmistaa raaka-aineista kemian avulla esimerkiksi polttoaineita, peruskemikaaleja, lääkkeitä, muoveja ja pesuaineita.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
   }
 ]

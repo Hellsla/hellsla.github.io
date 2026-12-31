@@ -144,7 +144,7 @@ def table_of_units():
     for u in ("kertaa", "kpl", "€", "dB", ""):
         expect(f"unit table does not read {u!r}", yksikot.parse_unit(u)[0] in ("unparsed", "empty"))
     ex, _ = yksikot.collect()
-    expect("218 distinct unit strings in the numeric tasks (mol/l came with ke1-8)", len(ex) == 218 and ex["mol/l"] == 6, str(len(ex)))
+    expect("220 distinct unit strings in the numeric tasks (mol/l came with ke1-8, mrd € with ke1-2, lasillista with ke1-1)", len(ex) == 220 and ex["mol/l"] == 6, str(len(ex)))
     # the JS table (virhe.js flUnit) and the Python table (yksikot.py) read every unit string of the tasks alike, and the spellings a student types
     ex, inq = yksikot.collect()
     typed = ["m/s", "m s^-1", "m·s⁻¹", "m s⁻¹", "m*s^-1", "m s-1", "m/s^2", "m/s2", "m s^-2", "km/h", "kW h", "kW·h", "N/kg", "J/(kg K)", "J/(kg·°C)",

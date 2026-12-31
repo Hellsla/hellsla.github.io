@@ -1,0 +1,23 @@
+{
+  "id": "ke1-1",
+  "course": "KE1",
+  "title": "Chemistry in your own life and the safety of everyday substances",
+  "goals": [
+    "LOPS KE1: evaluating the safety of everyday substances and the significance of chemistry for the students’ own lives",
+    "LOPS KE1: are able to use and apply information about the properties of substances and their safety in everyday choices",
+    "LOPS KE1: gain the ability to participate in a social debate related to chemistry and can evaluate the reliability of information sources"
+  ],
+  "prerequisites": [],
+  "glossary": [
+    "hazard pictogram",
+    "signal word",
+    "hazard statement",
+    "precautionary statement",
+    "safety data sheet",
+    "LD50 value",
+    "ADI value"
+  ],
+  "sim": false,
+  "solutions": "all",
+  "image": false
+}
