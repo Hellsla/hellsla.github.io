@@ -4,7 +4,7 @@
 
 ## Puuttuu: aiheiden nimet (jaettu muutos, erillinen PR)
 
-`lang/fi.json`, `en.json` ja `fi-easy.json`: `harjoittelu.g_<tavoite>` on vain FY4:llä. Ilman FY1:n 24 nimeä kohdat "Tänään sinulle" ja "Muistatko vielä?" näyttävät tyhjän nimen (`tanaan-390.png`). Nimet ovat opiskelijalle näkyvää tekstiä, joten ne hyväksyy opettaja (vrt. B 1238). **Ne yhdistetään ennen tätä PR:ää.**
+`lang/fi.json`, `en.json` ja `fi-easy.json`: `harjoittelu.g_<tavoite>` on vain FY4:llä. Ilman FY1:n 24 nimeä kohdat "Tänään sinulle" ja "Muistatko vielä?" näyttävät tyhjän nimen (`tanaan-390.png`). Ehdotus: [`nimet.md`](nimet.md). Nimet ovat opiskelijalle näkyvää tekstiä, joten ne hyväksyy opettaja (vrt. B 1238). **Ne yhdistetään ennen tätä PR:ää.**
 
 ## Mihin linkit vievät
 
