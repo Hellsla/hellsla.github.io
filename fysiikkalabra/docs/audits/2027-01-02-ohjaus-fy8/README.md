@@ -6,6 +6,7 @@ Uusi tiedosto on `tavoitteet/fy8.json`: 48 tavoitetta 16 luvussa, ja jokainen lu
 - [nimet.md](nimet.md): lyhyet nimiehdotukset fi, en ja selkosuomi (odottaa opettajan hyväksyntää).
 - [ohuet.md](ohuet.md): 9 tavoitetta, joilla on alle 3 päätehtävää.
 - [ehdotukset.md](ehdotukset.md): 13 uuden tehtävän luonnokset (odottaa opettajan hyväksyntää).
+- [kuvat/](kuvat/): kolmen tehtävän kuvaluonnokset (`kuvat.py` piirtää ne `scripts/figlib.py`:llä).
 
 ## Ennen yhdistämistä
 

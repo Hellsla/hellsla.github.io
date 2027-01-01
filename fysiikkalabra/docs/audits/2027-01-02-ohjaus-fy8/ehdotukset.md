@@ -4,7 +4,7 @@ Tehtäviä on 13. Niiden jälkeen jokaisella yhdeksällä ohuella tavoitteella o
 
 Vaihtoehdot sekoitetaan sivulla, joten ratkaisut viittaavat niiden sisältöön eivätkä kirjaimiin. Kirjaimet merkitsevät tässä vain luonnoksen vaihtoehtoja.
 
-Fysiikan ja pedagogiikan katselmoija ovat lukeneet luonnokset kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kuvia ei ole vielä piirretty.
+Fysiikan ja pedagogiikan katselmoija ovat lukeneet luonnokset kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kolmesta kuvasta on luonnokset kansiossa `kuvat/`.
 
 Yhdessäkään tehtävässä ei tarvitse hakea arvoja taulukoista. Mittausarvot ovat esimerkkiarvoja.
 
@@ -75,6 +75,8 @@ d) Jos mikä tahansa rata kävisi, myös energia voisi olla mikä tahansa. Miksi
 **Mallivastaus:** Kielen päiden on oltava solmukohtia, joten vain tietyt värähtelytavat ovat mahdollisia. Atomissa ytimen vetovoima sitoo elektronin, ja sen aallon on sovittava ytimen ympärille. Siksi vain tietyt tilat ja energiat ovat mahdollisia.
 
 **Kuva:** kielen kolme ensimmäistä seisovaa aaltoa (yksi, kaksi ja kolme kupua).
+
+![fy8-5-L1-10: kuvaluonnos](kuvat/fy8-5-L1-10.png)
 
 ## fy8-5-L2-10
 
@@ -214,7 +216,7 @@ d) Elinkaareen kuuluvat esimerkiksi uraanin louhinta ja voimalan rakentaminen, j
 **Ratkaisu**
 **Kysytty:** pitääkö väite paikkansa
 **Periaate:** Väite päästöistä tarkistetaan vertaamalla koko elinkaaren päästöjä tuotettua kilowattituntia kohti.
-**Mallivastaus:** $$\tfrac{12}{820} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis murto-osa kivihiilen päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet, mutta ne ovat eri asia kuin ilmastopäästöt.
+**Mallivastaus:** $$\tfrac{12}{820} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilen päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet, mutta ne ovat eri asia kuin ilmastopäästöt.
 
 ## fy8-12-L2-10
 
@@ -231,7 +233,7 @@ d) Gammasäteily kuumentaa solua niin paljon, että DNA hajoaa lämmön vaikutuk
 **Palautteet:**
 a) Oikein: tätä sanotaan epäsuoraksi vaikutukseksi.
 b) Gammafotoni voi ionisoida myös DNA:ta suoraan. Miksi osuma vesimolekyyliin on silti yleisempi?
-c) Radioaktiivisten aineiden gammasäteilyn energia ei yleensä riitä muuttamaan ytimiä, joten DNA ei muutu radioaktiiviseksi. Säteily irrottaa elektroneja.
+c) Gammasäteily irrottaa elektroneja, mutta se ei tee DNA:sta radioaktiivista.
 d) Säteilyannoksen energia lämmittäisi solua vain häviävän vähän. Vaurio syntyy ionisaatioista.
 
 **Vihje:** Mistä aineesta solu enimmäkseen koostuu?
@@ -268,6 +270,8 @@ d) Suunnat kertovat linjan, eivät kohtaa linjalla.
 
 **Kuva:** ilmaisinrengas ja kaksi vastakkaista, havainnon tehnyttä ilmaisinta korostettuina (ei janaa eikä lähtöpistettä, koska ne paljastaisivat vastauksen).
 
+![fy8-14-L1-10: kuvaluonnos](kuvat/fy8-14-L1-10.png)
+
 ## fy8-14-L2-10
 
 **Tavoite:** fy8-14-t2 · **Taso:** 2
@@ -293,6 +297,8 @@ d) Suunnat kertovat linjan, eivät kohtaa linjalla.
 **Järkevyys:** A on lähempänä lähdettä, joten sen fotoni saapuu ensin. Koko $80\,\text{cm}$:n matkaan kuluu vain noin $2{,}7\,\text{ns}$, ja ero on sitä pienempi.
 
 **Kuva:** ilmaisimet A ja B, niiden välinen jana ($80\,\text{cm}$) ja annihilaatiokohta $22\,\text{cm}$:n päässä A:sta, kaksi vastakkaisiin suuntiin lähtevää fotonia.
+
+![fy8-14-L2-10: kuvaluonnos](kuvat/fy8-14-L2-10.png)
 
 ## fy8-15-L1-11
 
@@ -369,4 +375,4 @@ d) Fuusio vapauttaa energiaa vain rautaan ja nikkeliin asti. Mistä kulta silloi
 **Ratkaisu**
 **Kysytty:** missä vedyn, hiilen ja kullan ytimet pääosin syntyivät
 **Periaate:** Kevyimmät ytimet ovat alkuräjähdyksen ajalta. Rautaan asti ytimiä syntyy tähtien fuusiossa ja sitä raskaampia pääosin neutronisieppauksessa.
-**Mallivastaus:** Protonit olivat olemassa jo ensimmäisinä sekunteina. Hiili syntyy, kun tähdessä kolme heliumydintä yhtyy. Kulta on rautaa raskaampi, joten sen ytimet syntyvät pääosin siten, että ytimet sieppaavat neutroneja ja osa neutroneista muuttuu beeta miinus -hajoamisessa protoneiksi. Näin tapahtuu punaisissa jättiläistähdissä, supernovissa ja neutronitähtien törmäyksissä.
+**Mallivastaus:** Protonit olivat olemassa jo ensimmäisinä sekunteina. Hiili syntyy, kun tähdessä kolme heliumydintä yhtyy. Kulta on rautaa raskaampi, joten sen ytimet syntyvät pääosin siten, että ytimet sieppaavat neutroneja ja osa neutroneista muuttuu beeta miinus -hajoamisessa protoneiksi. Suurin osa kullasta syntyy nopeassa neutronisieppauksessa, esimerkiksi kahden neutronitähden törmäyksissä. Punaisissa jättiläistähdissä tapahtuva hidas neutronisieppaus tuottaa kullasta vain pienen osan.
