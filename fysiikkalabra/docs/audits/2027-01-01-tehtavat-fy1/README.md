@@ -1,6 +1,6 @@
 # FY1: kymmenen uutta tehtävää (työjono 115.C, 2027-01-01)
 
-Hyväksytty sanamuoto: B 1249 (`docs/audits/2027-01-01-ohjaus-fy1/ehdotukset.md`, commit 285a678). Kolme kuvaa ja fy1-1-L1-12:n viiden palauterivin poisjättö: B 1254 (merkitään, kun rivi on mainissa).
+Hyväksytty sanamuoto: B 1249 (`docs/audits/2027-01-01-ohjaus-fy1/ehdotukset.md`, commit 285a678). Kolme kuvaa ja fy1-1-L1-12:n viiden palauterivin poisjättö: B 1254 (merkitty `approve-figures`).
 
 ## Poikkeamat hyväksytystä tekstistä
 - fy1-1-L1-12: järjestämistehtävässä ei ole osakohtaista palautetta, joten viisi palauteriviä puuttuu.
