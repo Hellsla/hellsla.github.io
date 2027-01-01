@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6fdb573559de57aa
+CONTENT-HASH: 4f833586cd1c5c1a
 
 ## Blocking
 
 ## Polish
-- exercises.json:211 — "30 volume percent pure orange juice" is stiff. — "a drink that is 30 % pure orange juice by volume".
-- solutions.md:79, 94; exercises.json:162 — a colon as the division sign reads as a ratio in English. — Use "/" or a fraction.
-- exercises/solutions.md:168 — model answer a) starts with the imperative "Weigh the empty container" and continues in the passive. — "The empty container is weighed, …".
+- `content/en/KE1/ke1-8/exercises/exercises.json:482` — L3-02, value 0.096 comes from multiplying the two readings (n · V), but the hint only asks about the axes — add what to do with them: "Check which quantity is on each axis and which one is divided by which."
 
 ## Checked
-- Levels fit the rubric; none repeats the worked example.
-- Concept, error, graph, data, experiment and reasoning tasks are mixed.
-- Choice feedback names the specific misconception.
-- Task figures (containers, label, flask, colour series, graph) are needed and legible in the captures.
-- Solutions show given, principle, symbols, conversions, substitution and sense check.
-- English is clear for a student with the prerequisites.
-- delta: changed lines only
-- L3-04 model answer: same steps and precautions in the passive.
+- Delta only: the added `mistakes` hints, matched against each task's wrong values.
+- Hints point to the error and give neither the answer nor the correct value.
+- Apart from the Polish items, the hint wording suits the level and fits the error it is attached to.
+- The replaced L3-03 hint no longer names the solution mass; the new denominator hint leaves that step to the student.
+- English hints carry the same guidance as the Finnish.

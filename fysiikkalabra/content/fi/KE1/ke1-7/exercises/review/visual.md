@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a5b4ad42e865c39d
+CONTENT-HASH: d95c5428c8cb82b2
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json, kidevesihuti (three hints) — "…myös kidevesi, koko määrä" has a tacked-on tail — "Tarkista moolimassa: myös kaiken kideveden pitää olla siinä mukana." (B 1256 wording; change needs the teacher)
+- [Minor] exercises.json, "Koko näyte ei ole vettä" — can be read as "none of it is water" — "Näyte ei ole kokonaan vettä. Mitä muuta kaavayksikössä on?"
 
 ## Checked
-- Delta (diff read): one sentence in solutions.md (subscript 2 and its wording/LaTeX). No captures opened for this file; judged from the diff; layout check reported passed at 360-1280 px.
+- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
+- ke1-7-stage-exercises-390-1: task cards intact, no clipping.
+- Hints are not in the captures; their rendering was judged from the shared feedback component (probed on ke1-8).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

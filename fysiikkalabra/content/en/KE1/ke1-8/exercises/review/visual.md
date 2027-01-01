@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6fdb573559de57aa
+CONTENT-HASH: 4f833586cd1c5c1a
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] exercises.json L3-01 feedback — "compare the strength of the same colouring" — "compare how intense the colour of the same colouring is".
+- [Minor] exercises.json, "Read which quantity is asked for" — slightly unidiomatic — "Check which quantity the question asks for."
 
 ## Checked
-- delta: changed places only (L3-04 model answer a, now passive after the opening instruction).
-- open-exercises-L2-1280-5: the longer text stays inside its card.
+- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
+- ke1-8-stage-exercises-390-1: task cards intact, no clipping.
+- Rendered probe at 390 px (preview build, CI browser): two hints with \ce{NaCl} and \textsf{l} per language, KaTeX without errors, no overflow; shot-fi-2 opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4

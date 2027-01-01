@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 04c41e308b00b4eb
+CONTENT-HASH: ed1943c0b32308b8
 
 ## Blocking
 
 ## Polish
-- exercises/exercises.json (L3-04) — the data in part b) reveals the method asked in part a). — Word b) without naming the method's quantities, e.g. "200,0 g:n näytteestä saatiin 6,8 g. Laske massaprosentti."
-- lessons/KE1/ke1-8/figures.py (t_varisarja description) — "näyte X on 30" suggests an exact 3 mg/l, although the solution says the eye gives no number. — Call it approximate ("noin 30").
+- `content/fi/KE1/ke1-8/exercises/exercises.json:482` — L3-02, value 0.096 comes from multiplying the two readings (n · V), but the hint only asks about the axes — add what to do with them: "Tarkista, mikä suure on kummallakin akselilla ja kumpi jaetaan kummalla."
 
 ## Checked
-- L3-04 model answer: heating with a hot plate, goggles and cooling before weighing fit the procedure and can be followed.
-- L1-08 figure: the leader line from "500 ml" now ends at the red mark, so the volume is tied to the line; legible at 360 px, answer not disclosed.
-- delta: changed lines only
-- L3-04 model answer: the passive matches "Punnitaan"; same steps and precautions, natural Finnish.
+- Delta only: the added `mistakes` hints, matched against each task's wrong values.
+- Hints point to the error and give neither the answer nor the correct value.
+- Apart from the Polish items, the hint wording suits the level and fits the error it is attached to.
+- The replaced L3-03 hint no longer names the solution mass; the new denominator hint leaves that step to the student.

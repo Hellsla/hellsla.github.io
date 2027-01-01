@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 80226b5dfe13b434
+CONTENT-HASH: 852a35546270ffff
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json, "Read which quantity is asked for" (intermediate-step hints) — slightly unidiomatic — "Check which quantity the question asks for."
 
 ## Checked
-- Delta (diff read): one sentence in solutions.md (subscript 2 and its wording/LaTeX). No captures opened for this file; judged from the diff; layout check reported passed at 360-1280 px.
+- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
+- ke1-7-stage-exercises-390-1: task cards intact, no clipping.
+- Hints are not in the captures; their rendering was judged from the shared feedback component (probed on ke1-8).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4

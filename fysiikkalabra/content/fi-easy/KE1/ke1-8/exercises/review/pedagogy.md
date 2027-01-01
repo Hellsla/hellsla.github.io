@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 27547d05999f8e14
+CONTENT-HASH: e4faae17651d4692
 
 ## Blocking
 
 ## Polish
-- solutions.md:173 — "suuruusluokkaa" is not explained (NOTES.md §12). — "… tulos on samaa suuruusluokkaa eli suunnilleen saman kokoinen."
-- solutions.md:146 — "suoraan verrannollinen" is not explained. — "… suoraan verrannollinen tilavuuteen: kun tilavuus kaksinkertaistuu, myös ainemäärä kaksinkertaistuu."
-- exercises.json:271 — "näytteiden ainemäärää" does not say of what. — "Kuvaaja esittää, kuinka paljon glukoosia (ainemääränä) on samasta liuoksesta otetuissa näytteissä, joiden tilavuus vaihtelee."
-- exercises.json:54 — "nimittäjässä" is unexplained in the question. — "… nimittäjässä eli jakoviivan alla?"
+- `content/fi-easy/KE1/ke1-8/exercises/exercises.json:482` — L3-02, value 0.096 comes from multiplying the two readings (n · V), but the hint only asks about the axes — add what to do with them: "Tarkista, mikä suure on kummallakin akselilla. Kumpi niistä jaetaan kummalla?"
 
 ## Checked
-- Levels fit the rubric; none repeats the worked example.
-- Task texts are clear and in order; hard words mostly explained.
-- Choice feedback names the specific misconception.
-- Solutions can be followed step by step.
-- Task figures are needed and legible.
-- delta: changed lines only
-- L3-04 model answer: the passive matches "Punnitaan"; same steps and precautions, clear.
+- Delta only: the added `mistakes` hints, matched against each task's wrong values.
+- Hints point to the error and give neither the answer nor the correct value.
+- Apart from the Polish items, the hint wording suits the level and fits the error it is attached to.
+- The replaced L3-03 hint no longer names the solution mass; the new denominator hint leaves that step to the student.
+- Selkosuomi hints are clear and explain alaindeksi where used.
