@@ -169,6 +169,71 @@
           "feedback": "The error: the atom's diameter was taken as $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), but $10^{-10}\\,\\text{m}$ is $100\\,\\text{pm}$. Then $N = 7\\cdot10^{7} \\approx 10^{8}$, but with the given diameter $10^{-10}\\,\\text{m}$ the result is $7\\cdot10^{5}$."
         }
       ]
+    },
+    {
+      "id": "fy1-1-L1-12",
+      "level": 1,
+      "text": "A glass of water consists of water molecules.",
+      "kind": [
+        "concept"
+      ],
+      "prompt": "Put the parts of the structure in order from the largest to the smallest ($1$ = largest).",
+      "order": [
+        {
+          "text": "water molecule"
+        },
+        {
+          "text": "oxygen atom"
+        },
+        {
+          "text": "nucleus of the oxygen atom"
+        },
+        {
+          "text": "proton"
+        },
+        {
+          "text": "quark"
+        }
+      ],
+      "answer": "Water molecule, oxygen atom, nucleus of the oxygen atom, proton, quark",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Ask about each pair: which one is inside the other?"
+      ]
+    },
+    {
+      "id": "fy1-1-L1-13",
+      "level": 1,
+      "text": "A climber is hanging from a rope. The rope holds because the atoms and molecules of its fibres stay stuck to one another. Which fundamental interaction keeps them together?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "The electromagnetic interaction",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The electromagnetic interaction",
+          "correct": true,
+          "feedback": "Correct: atoms and molecules are bound to one another by electric interactions between charged particles."
+        },
+        {
+          "text": "Gravitation",
+          "feedback": "Gravitation pulls the climber down, but between atoms it is far too weak to hold the rope together."
+        },
+        {
+          "text": "The strong interaction",
+          "feedback": "The strong interaction reaches only distances of about the size of an atomic nucleus, not from one atom to another."
+        },
+        {
+          "text": "The weak interaction",
+          "feedback": "The weak interaction causes some radioactive decays and does not hold structures together."
+        }
+      ],
+      "hints": [
+        "How far apart are neighbouring atoms, and which interactions reach that far or are strong enough there?"
+      ]
     }
   ],
   "level2": [
@@ -351,6 +416,77 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-1-L2-08",
+      "level": 2,
+      "text": "The figure is a schematic drawing of a helium atom, not to scale. Which of the parts marked with letters are elementary particles, that is, particles that are not known to have smaller parts?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "figure": "fy1-1/helium-parts",
+      "answer": "B and D",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "B and D",
+          "correct": true,
+          "feedback": "Correct: B is an electron and D is a quark, and neither is known to have parts."
+        },
+        {
+          "text": "Only D",
+          "feedback": "The electron (B) is also an elementary particle."
+        },
+        {
+          "text": "C and D",
+          "feedback": "A proton (C) consists of three quarks, so it is not an elementary particle."
+        },
+        {
+          "text": "A, B and C",
+          "feedback": "The nucleus (A) consists of protons and neutrons, and a proton (C) of quarks."
+        }
+      ],
+      "hints": [
+        "First identify which part of the structure each letter marks."
+      ]
+    },
+    {
+      "id": "fy1-1-L2-09",
+      "level": 2,
+      "text": "Decide whether the statements are true.",
+      "kind": [
+        "concept"
+      ],
+      "statements": [
+        {
+          "text": "Lightning is explained by gravitation, because lightning strikes downwards from a cloud.",
+          "true": false,
+          "feedback": "Lightning is a discharge of electric charge, so it belongs to the electromagnetic interaction."
+        },
+        {
+          "text": "The Moon's gravitation causes most of the tides.",
+          "true": true,
+          "feedback": "The Moon pulls the sea water and the Earth differently on different sides of the Earth."
+        },
+        {
+          "text": "The decay of a carbon-14 nucleus into a nitrogen-14 nucleus is an electromagnetic phenomenon, because an electron is produced in it.",
+          "true": false,
+          "feedback": "In this beta decay a neutron in the nucleus changes into a proton, and it is caused by the weak interaction."
+        },
+        {
+          "text": "The electromagnetic interaction holds the quarks of a proton together, because quarks have electric charge.",
+          "true": false,
+          "feedback": "The quarks are bound to one another by the strong interaction."
+        }
+      ],
+      "answer": "1 false (electromagnetic), 2 true, 3 false (weak), 4 false (strong).",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Think about whether the phenomenon involves masses, electric charges, the decay of a nucleus or quarks."
+      ]
     }
   ],
   "level3": [
@@ -407,6 +543,37 @@
       "answer": 142.5,
       "unit": "AU",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-1-L3-06",
+      "level": 3,
+      "text": "A water molecule has two hydrogen atoms and one oxygen atom. The nucleus of each hydrogen atom has one proton and no neutrons. The nucleus of the oxygen atom has $8$ protons and $8$ neutrons. The atoms are electrically neutral. How many elementary particles does the molecule consist of, when a proton and a neutron are each taken to contain only three quarks?",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": 64,
+      "unit": "pcs",
+      "tolerance": 0.02,
+      "exact": true,
+      "hints": [
+        "First count the protons, neutrons and electrons. Which of them are elementary particles?"
+      ]
+    },
+    {
+      "id": "fy1-1-L3-07",
+      "level": 3,
+      "text": "An astronaut floats on a space station that orbits the Earth at a height of about $400\\,\\text{km}$. A student claims: “The astronaut floats because there is no gravitation in space.” Is the claim correct? Justify your answer with the motion of the station. Which fundamental interaction keeps the molecules of the astronaut's body together?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The claim is wrong. Gravitation keeps the station in its orbit. The molecules of the body are held together by the electromagnetic interaction.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What would happen to the station if nothing pulled it towards the Earth?"
+      ]
     }
   ]
 }

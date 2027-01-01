@@ -30,5 +30,9 @@
  "Kaavakuva: neliö, jonka sivu on 1 km eli 1000 m, on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000, joten ruutuja on 1000 · 1000 = 1 000 000 = 10^6 eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.": "Kaavakuva: neliön sivu on 1 km eli 1000 m. Neliö on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000. Ruutuja on siis 1000 · 1000 = 1 000 000 = 10^6, eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.",
  "ruutua rivissä": "ruutua rivissä",
  "riviä": "riviä",
- "ruutua": "ruutua"
+ "ruutua": "ruutua",
+ "Urheilukellon näyttö: matka 5,02 km, aika 27:14 (minuutit ja sekunnit).": "Urheilukellon näyttö. Matka on 5,02 km. Aika on 27:14 eli 27 minuuttia ja 14 sekuntia.",
+ "Matka": "Matka",
+ "Aika": "Aika",
+ "km": "km"
 }

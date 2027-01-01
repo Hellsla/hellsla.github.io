@@ -243,3 +243,13 @@ In reality cooling slows down (compare the earlier cooling exercise), and in the
 **Substitution:** $t_\text{min} = \dfrac{0.2\,\text{s}}{0.05} = 4\,\text{s}$ and $s = 343.4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373.6\,\text{m} = 1.3736\,\text{km}$
 **Answer:** $1.4\,\text{km}$ (more precisely $1.37\,\text{km}$), a design estimate given to practical precision and rounded up so that the $5\,\%$ limit is surely met.
 **Reasonableness:** Check backwards: $0.2\,\text{s} : 4.0\,\text{s} = 0.05 = 5\,\%$. Sound travels about $1.4\,\text{km}$ in four seconds, so with hand timing the distance has to be long.
+
+## fy1-8-L2-08
+**Find:** what is wrong with the question, a new research question and a hypothesis
+**Principle:** A research question can be answered by measuring. A hypothesis is a justified prediction that a measurement can show to be false.
+**Model answer:** The word “good” does not say what is measured. A better question is, for example: “By how many percentage points does the charge of the phone battery rise in $30$ minutes with a fast charger, and by how many with an ordinary charger?” The independent variable is the charger and the dependent variable is the rise in charge. Hypothesis: “With a fast charger the charge rises more in $30$ minutes than with an ordinary charger, because a phone that supports fast charging draws more power from it.” The hypothesis turns out to be false if the charge rises as much or less with the fast charger. The phone, the charging cable, the use of the phone during charging and the initial charge are kept the same.
+
+## fy1-8-L3-06
+**Find:** a research question, a hypothesis and a result that would disprove the hypothesis
+**Principle:** A research question connects the quantity that is changed with the quantity that is measured. A hypothesis leads to something measurable that can turn out to be false.
+**Model answer:** Research question: “How does the flight distance $d$ of the rubber band depend on the stretch $x$, when the band, the launch height and the direction are kept the same?” Hypothesis: “The larger the stretch $x$, the farther the band flies, because rubber that is stretched more pulls harder, so the band leaves at a higher speed.” The hypothesis would turn out to be false if $d$ did not increase when $x$ increases, or if it decreased, and the difference was clearly larger than the measurement uncertainty. Another justified hypothesis is also fine if a measurement can disprove it.

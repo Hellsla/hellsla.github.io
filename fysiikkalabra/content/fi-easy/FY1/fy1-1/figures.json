@@ -57,5 +57,10 @@
  "Kymmenpotenssien väli 10^3–10^4 suurennettuna kymmenpotenssiakselilla, jossa akselin puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen suuruusluokka on 10^3 ja oikealla puolella olevien 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein.": "Kymmenpotenssien väli 10^3–10^4 on suurennettu kymmenpotenssiakselilla. Akselin puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen suuruusluokka on 10^3. Oikealla puolella olevien lukujen suuruusluokka on 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein.",
  "akselin puoliväli": "akselin puoliväli",
  "lähin: ": "lähin: ",
- "suuruusluokka ": "suuruusluokka "
+ "suuruusluokka ": "suuruusluokka ",
+ "Kaavakuva heliumatomista, ei mittakaavassa. Keskellä on neljä hiukkasta yhdessä: kaksi plusmerkkistä ja kaksi merkitöntä. Kauempana on kaksi pientä miinusmerkkistä hiukkasta. Nuoli A osoittaa koko keskellä olevaan ryppääseen, nuoli B yhteen miinusmerkkiseen hiukkaseen ja nuoli C yhteen ryppään plusmerkkiseen hiukkaseen. C:stä on suurennos, jossa on kolme pienempää osaa; nuoli D osoittaa yhteen niistä.": "Kaavakuva heliumatomista. Kuva ei ole mittakaavassa. Keskellä on neljä hiukkasta yhdessä: kahdessa on plusmerkki ja kahdessa ei ole merkkiä. Kauempana on kaksi pientä hiukkasta, joissa on miinusmerkki. Nuoli A osoittaa koko ryppääseen keskellä. Nuoli B osoittaa yhteen miinusmerkkiseen hiukkaseen. Nuoli C osoittaa yhteen ryppään plusmerkkiseen hiukkaseen. C:stä on suurennos, jossa on kolme pienempää osaa. Nuoli D osoittaa yhteen niistä.",
+ "A": "A",
+ "B": "B",
+ "C": "C",
+ "D": "D"
 }
