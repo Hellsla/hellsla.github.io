@@ -2,13 +2,13 @@
 
 Ei julkaistavaa sisältöä ennen opettajan hyväksyntää. Kaikki tuotteet, henkilöt, ilmoitukset ja mittaukset ovat keksittyjä esimerkkejä. Turvallisuuteen liittyvät virkkeet on merkitty **[T1]** jne. ja koottu tiedoston loppuun.
 
-**Johdanto sivulle:** Tehtävissä käytät moduulin taitoja uusissa tilanteissa: kotona, työssä ja tutkimuksessa. Päätät itse, mitä tietoja ja menetelmiä tarvitset, ja perustelet valintasi. Moolimassat saat jaksollisen järjestelmän atomimassoista.
+**Johdanto sivulle:** Tehtävissä käytät moduulin taitoja uusissa tilanteissa: kotona, työssä ja tutkimuksessa. Päätät itse, mitä tietoja ja menetelmiä tarvitset, ja perustelet valintasi. Moolimassat saat jaksollisen järjestelmän atomimassoista. Avogadron vakio on $6{,}022 \cdot 10^{23}\,\text{1/mol}$. Jos jatkat väärällä välituloksella oikein, saat myöhempien vaiheiden rastit.
 
 Yhteensä 8 tehtävää. Kukin kohta pisteytetään rasteilla, 1 piste rastia kohti.
 
 ---
 
-## 1. Terassipesun etiketti (12 p, luku 1)
+## 1. Terassipesun etiketti (13 p, luku 1)
 
 Olet kesätöissä rautakaupassa. Asiakas ostaa terassin pesuun tuotteen *Terassipesu Kirkas* (keksitty tuote). Pakkauksessa on $2{,}5\,\text{kg}$ pesuainetta, ja etiketissä lukee:
 
@@ -23,7 +23,7 @@ Asiakas näyttää puhelimestaan blogikirjoituksen, jossa ei mainita kirjoittaja
 - **a)** Mitä varoitusmerkki, huomiosana ja vaaralauseke kertovat tuotteen vaarallisuudesta? (3 p)
 - **b)** Mitkä suojavarusteet asiakkaan pitää hankkia? Perustele etiketin avulla. (3 p)
 - **c)** Kuinka monta grammaa natriumhydroksidia pakkauksessa on? (3 p)
-- **d)** Arvioi blogikirjoituksen luotettavuutta ja korjaa väite, ettei silmiä tarvitse suojata. (3 p)
+- **d)** Arvioi blogikirjoituksen luotettavuutta ja korjaa väite, ettei silmiä tarvitse suojata. Kerro myös, miten toimit, jos pesuainetta joutuu silmään. (4 p)
 
 ### a) Ratkaisu
 **Kysytty:** mitä kolme merkintää kertovat.
@@ -33,7 +33,7 @@ Asiakas näyttää puhelimestaan blogikirjoituksen, jossa ei mainita kirjoittaja
 ### b) Ratkaisu
 **Kysytty:** tarvittavat suojavarusteet perusteluineen.
 **Periaate:** Suojavaruste valitaan vaaran mukaan, ja etiketti kertoo vaaran.
-**Mallivastaus:** **[T4]** Asiakas tarvitsee tiiviit suojalasit, koska tuote vaurioittaa silmiä, sekä sopivat suojakäsineet ja ihoa peittävän vaatetuksen, koska tuote syövyttää ihoa.
+**Mallivastaus:** **[T4]** Asiakas tarvitsee tiiviit suojalasit ja kasvonsuojaimen, koska tuote vaurioittaa silmiä ja syövyttää ihoa, sekä sopivat suojakäsineet ja ihoa peittävän vaatetuksen, koska tuote syövyttää ihoa.
 
 ### c) Ratkaisu
 **Annettu:** $m(\text{tuote}) = 2{,}5\,\text{kg}$, massaprosentti(NaOH) $= 4{,}0\,\%$.
@@ -48,15 +48,15 @@ $$\begin{aligned} m(\ce{NaOH}) &= \frac{\text{massaprosentti}(\ce{NaOH})}{100\,\
 **Järkevyys:** Neljä prosenttia $2500$ grammasta on $100$ grammaa.
 
 ### d) Ratkaisu
-**Kysytty:** luotettavuuden arvio ja väitteen korjaus.
+**Kysytty:** luotettavuuden arvio, väitteen korjaus ja toiminta, jos ainetta joutuu silmään.
 **Periaate:** Kysytään, kuka on julkaissut tiedon, milloin, mihin se perustuu ja miksi sivu on tehty.
 **Mallivastaus:** Blogi on epäluotettava: kirjoittajaa, päivämäärää ja lähteitä ei mainita, ja sivu myy pesuharjoja. Aineen luonnollisuus ei kerro, onko se vaaraton. **[T5]** Etiketin mukaan tuote vaurioittaa silmiä, joten silmät on suojattava. **[T6]** Jos syövyttävää ainetta joutuu silmään, huuhtelu aloitetaan heti, silmää huuhdellaan vedellä vähintään $30\,\text{min}$ ja hakeudutaan lääkäriin. **[T8]** Etiketin huuhteluohje on yleinen: syövyttävällä aineella noudatetaan pidempää aikaa.
 
 ### Rubriikki
 a) Kirjoitin, että merkki kertoo aineen syövyttävyydestä. · Kirjoitin, että huomiosana *Vaara* kertoo vakavasta vaarasta. · Kirjoitin vaaralausekkeesta, että tuote vaurioittaa ihoa tai silmiä.
-b) Valitsin silmiensuojaimen ja kirjoitin syyksi silmävaurion vaaran. · Valitsin suojakäsineet ja kirjoitin syyksi ihon syöpymisen vaaran. · Lisäsin ihoa peittävän vaatetuksen.
+b) Valitsin silmiensuojaimen ja kasvonsuojaimen ja kirjoitin syyksi silmävaurion vaaran. · Valitsin suojakäsineet ja kirjoitin syyksi ihon syöpymisen vaaran. · Lisäsin ihoa peittävän vaatetuksen.
 c) Kirjoitin kaavan, jolla natriumhydroksidin massa lasketaan. · Muunsin kilogrammat grammoiksi. · Sain massaksi $100\,\text{g}$.
-d) Nimesin blogista vähintään kaksi luotettavuutta heikentävää seikkaa. · Kirjoitin, että luonnollisuus ei tee aineesta turvallista. · Korjasin väitteen: silmät on suojattava.
+d) Nimesin blogista vähintään kaksi luotettavuutta heikentävää seikkaa. · Kirjoitin, että luonnollisuus ei tee aineesta turvallista. · Korjasin väitteen: silmät on suojattava. · Kirjoitin, että silmää huuhdellaan heti ja pitkään, vähintään $30\,\text{min}$, ja hakeudutaan lääkäriin.
 
 ### Yleisiä virheitä
 Pidetään kemikaalia vaarattomana, koska se on ”luonnollinen”. Massaprosentti jaetaan $100$:lla kahdesti. Huomiosana *Varoitus* ajatellaan vakavammaksi kuin *Vaara*.
@@ -225,9 +225,9 @@ Ryhmän ja jakson numerot sekoitetaan keskenään. Ionin massaksi lasketaan $m =
 
 ---
 
-## 5. Sulaako merijää juomavedeksi? (12 p, luku 5)
+## 5. Onko sulatettu merijää puhdasta vettä? (12 p, luku 5)
 
-Ryhmä haki Itämeren rannalta jäätä, sulatti sen ja suodatti veden. Sitten ryhmä jäähdytti sulamisvettä ja tislattua vettä samanlaisissa astioissa samassa pakastimessa ja mittasi lämpötilaa (esimerkkiaineisto). Kummassakin näytteessä alkoi muodostua jäätä noin neljän minuutin kohdalla, ja mittaus lopetettiin, kun osa vedestä oli vielä nestettä.
+Ryhmä haki Itämeren rannalta jäätä, sulatti sen ja suodatti veden. Sitten ryhmä jäähdytti sulamisvettä ja tislattua vettä samanlaisissa astioissa samassa pakastimessa ja mittasi lämpötilaa (esimerkkiaineisto). Kummassakin näytteessä alkoi muodostua jäätä noin neljän minuutin kohdalla, ja mittaus lopetettiin, kun osa vedestä oli vielä nestettä. **[T9]** Heikolle jäälle ei mennä, vaan jää kerätään rannalta.
 
 | $t\,(\text{min})$ | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ | $12$ |
 |---|---|---|---|---|---|---|---|
@@ -263,7 +263,7 @@ Ryhmä haki Itämeren rannalta jäätä, sulatti sen ja suodatti veden. Sitten r
 ### e) Ratkaisu
 **Kysytty:** väitteen arvio ja toinen menetelmä.
 **Periaate:** Jäätymiskäyrä paljastaa liuenneen aineen, jota ei näe. Haihdutus jättää liuenneen kiinteän aineen jäljelle.
-**Mallivastaus:** Mittaus ei tue päätelmää, että sulamisvesi on puhdasta: sen lämpötila laski jäätymisen aikana, joten siinä on todennäköisesti liuennutta ainetta. Vaikka jää on lähes puhdasta vettä, jään väliin on voinut jäädä suolaista vettä. Tarkistaa voi haihduttamalla mitatun määrän sulamisvettä kuiviin: jos astiaan jää kiinteää ainetta, vesi ei ollut puhdasta. **[T7]** Luonnosta otettua vettä ei maisteta eikä juoda, vaikka se olisi suodatettu ja näyttäisi kirkkaalta.
+**Mallivastaus:** Mittaus ei tue päätelmää, että sulamisvesi on puhdasta: sen lämpötila laski jäätymisen aikana, joten siinä on todennäköisesti liuennutta ainetta. Vaikka jää on lähes puhdasta vettä, jään väliin on voinut jäädä suolaista vettä. Tarkistaa voi haihduttamalla mitatun määrän sulamisvettä kuiviin: jos astiaan jää kiinteää ainetta, vesi ei ollut puhdasta. **[T10]** Haihdutus tehdään koulussa opettajan ohjeen mukaan, ja suojalaseja käytetään koko työn ajan. **[T7]** Luonnosta otettua vettä ei maisteta eikä juoda, vaikka se olisi suodatettu ja näyttäisi kirkkaalta.
 
 ### Rubriikki
 a) Merkitsin akseleille suureet ja yksiköt. · Piirsin kummankin näytteen pisteet taulukon mukaan. · Erotin näytteet toisistaan merkeillä tai väreillä.
@@ -328,7 +328,7 @@ $$\begin{aligned} \text{massaprosentti}(\text{C}) &= \frac{m(\text{C})}{m(\text{
 
 ### Rubriikki
 a) Erotin niitit magneetilla ja nimesin ominaisuudeksi magneettisuuden. · Käytin vettä muovin A erottamiseen. · Kirjoitin, että muovit erottuvat tiheyseron takia. · Käytin suolaliuosta muovien B ja C erottamiseen. · Lisäsin suunnitelmaan huuhtelun tai kuivauksen.
-b) Laskin niittien massaprosentiksi $2{,}48\,\%$. · Laskin muovin A massaprosentiksi $46{,}20\,\%$. · Laskin muovin B massaprosentiksi $31{,}70\,\%$. · Laskin muovin C massaprosentiksi $19{,}2\,\%$.
+b) Laskin niittien massaprosentiksi $2{,}48\,\%$. · Laskin muovin A massaprosentiksi $46{,}20\,\%$. · Laskin muovin B massaprosentiksi $31{,}70\,\%$. · Laskin muovin C massaprosentiksi $19{,}2\,\%$ tai $19{,}22\,\%$.
 c) Kirjoitin, että osa aineesta voi jäädä astioihin tai välineisiin. · Kirjoitin, että vesi kasvattaisi punnittua massaa.
 d) Kirjoitin, että muovissa A on useita aineita, joten se on seos.
 
@@ -402,11 +402,11 @@ Patruunan koko massaa käytetään hiilidioksidin massana. $20{,}7$ pulloa pyör
 
 ## 8. Juuston suolaliemi (13 p, luku 8)
 
-Pienjuustola suolaa juustot liemessä, jossa on ruokasuolaa $\ce{NaCl}$ vedessä. Ohjeen mukaan liemen massaprosentti on $18{,}0\,\%$.
+Pienjuustola suolaa juustot liemessä, jossa on ruokasuolaa $\ce{NaCl}$ vedessä. Ohjeen mukaan suolan massaprosentti liemessä on $18{,}0\,\%$.
 
 - **a)** Kuinka monta kilogrammaa ruokasuolaa ja vettä tarvitaan, kun lientä tehdään $40{,}0\,\text{kg}$? (3 p)
-- **b)** Kuukauden kuluttua liemestä otettiin näyte, jonka tilavuus oli $25{,}0\,\textsf{ml}$ ja massa $27{,}9\,\text{g}$. Näytteestä haihdutettiin vesi pois, ja jäljelle jäi $4{,}27\,\text{g}$ kuivaa suolaa (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on pelkkää natriumkloridia. Laske liemen massaprosentti ja konsentraatio. (6 p)
-- **c)** Liemiastiassa on nyt $38{,}5\,\text{kg}$ lientä. Kuinka paljon suolaa siihen pitää lisätä, jotta massaprosentti on taas $18{,}0\,\%$? (4 p)
+- **b)** Kuukauden kuluttua liemestä otettiin näyte, jonka tilavuus oli $25{,}0\,\textsf{ml}$ ja massa $27{,}9\,\text{g}$. Näytteestä haihdutettiin vesi pois, ja jäljelle jäi $4{,}27\,\text{g}$ kuivaa suolaa (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on pelkkää natriumkloridia. Laske suolan massaprosentti liemessä ja liemen konsentraatio. (6 p)
+- **c)** Liemiastiassa on nyt $38{,}5\,\text{kg}$ lientä, ja suolan massaprosentti siinä on b-kohdan tulos. Kuinka paljon suolaa siihen pitää lisätä, jotta massaprosentti on taas $18{,}0\,\%$? (4 p)
 
 ### a) Ratkaisu
 **Annettu:** $m(\text{liuos}) = 40{,}0\,\text{kg}$, massaprosentti(NaCl) $= 18{,}0\,\%$.
@@ -437,13 +437,15 @@ $$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M
 **Annettu:** $m(\text{liuos}) = 38{,}5\,\text{kg}$, massaprosentti nyt $15{,}3047\,\%$, tavoite $18{,}0\,\%$.
 **Kysytty:** lisättävän suolan massa $x$. Liemessä nyt olevan suolan massa on $m(\ce{NaCl})$.
 **Periaate:** Suolan lisääminen kasvattaa sekä liuenneen suolan että koko liuoksen massaa.
-**Kaava:** Liemessä on nyt suolaa $m(\ce{NaCl}) = \dfrac{15{,}3047\,\%}{100\,\%} \cdot 38{,}5\,\text{kg}$. Lisäyksen jälkeen
-$$\frac{m(\ce{NaCl}) + x}{38{,}5\,\text{kg} + x} = 0{,}180,$$
-josta $x = \dfrac{0{,}180 \cdot 38{,}5\,\text{kg} - m(\ce{NaCl})}{1 - 0{,}180}$.
+**Kaava:** Liemessä on nyt suolaa
+$$m(\ce{NaCl}) = \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos}).$$
+Lisäyksen jälkeen suolan massaprosentti on tavoite $18{,}0\,\%$, joten
+$$\frac{m(\ce{NaCl}) + x}{m(\text{liuos}) + x} = \dfrac{\text{tavoite}}{100\,\%},$$
+josta $x = \dfrac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}}$.
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{NaCl}) &= \frac{15{,}3047\,\%}{100\,\%} \cdot 38{,}5\,\text{kg} \\ &= 5{,}8923\,\text{kg} \end{aligned}$$
-$$\begin{aligned} x &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - m(\ce{NaCl})}{1 - 0{,}180} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} = 1{,}2655\,\text{kg} \end{aligned}$$
+$$\begin{aligned} m(\ce{NaCl}) &= \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos}) \\ &= \frac{15{,}3047\,\%}{100\,\%} \cdot 38{,}5\,\text{kg} \\ &= 5{,}8923\,\text{kg} \end{aligned}$$
+$$\begin{aligned} x &= \frac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} = 1{,}2655\,\text{kg} \end{aligned}$$
 **Vastaus:** Suolaa lisätään $1{,}27\,\text{kg}$.
 **Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja $7{,}16 : 39{,}8 \approx 0{,}180$.
 
@@ -466,8 +468,10 @@ Vain suolan massaa kasvatetaan ja liuoksen massa pidetään $38{,}5\,\text{kg}$:
 | T1 | Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa. | 1, etiketti | Keksitty etiketti; sanamuoto CLP-vaaralauseke H314 **muistista, ei avattu** |
 | T2 | Käytä suojakäsineitä, suojavaatetusta, silmiensuojainta ja kasvonsuojainta. | 1, etiketti | Keksitty; P280-tyyppinen sanamuoto muistista |
 | T3 | JOS KEMIKAALIA JOUTUU SILMIIN: huuhdo huolellisesti vedellä usean minuutin ajan. Ota välittömästi yhteys Myrkytystietokeskukseen tai lääkäriin. | 1, etiketti | Keksitty etiketti. Luvun 1 mukaan syövyttävällä aineella huuhdellaan vähintään 30 min; d-kohta korjaa |
-| T4 | Asiakas tarvitsee tiiviit suojalasit, koska tuote vaurioittaa silmiä, sekä sopivat suojakäsineet ja ihoa peittävän vaatetuksen, koska tuote syövyttää ihoa. | 1 b | Luku 1 |
+| T4 | Asiakas tarvitsee tiiviit suojalasit ja kasvonsuojaimen, koska tuote vaurioittaa silmiä ja syövyttää ihoa, sekä sopivat suojakäsineet ja ihoa peittävän vaatetuksen, koska tuote syövyttää ihoa. | 1 b | Luku 1 |
 | T5 | Etiketin mukaan tuote vaurioittaa silmiä, joten silmät on suojattava. | 1 d | Luku 1 |
 | T6 | Jos syövyttävää ainetta joutuu silmään, huuhtelu aloitetaan heti, silmää huuhdellaan vedellä vähintään 30 min ja hakeudutaan lääkäriin. | 1 d | Luku 1 (HUS) |
 | T7 | Luonnosta otettua vettä ei maisteta eikä juoda, vaikka se olisi suodatettu ja näyttäisi kirkkaalta. | 5 e | Uusi virke |
 | T8 | Etiketin huuhteluohje on yleinen: syövyttävällä aineella noudatetaan pidempää aikaa. | 1 d | Luku 1 |
+| T9 | Heikolle jäälle ei mennä, vaan jää kerätään rannalta. | 5, tehtävänanto | Uusi virke |
+| T10 | Haihdutus tehdään koulussa opettajan ohjeen mukaan, ja suojalaseja käytetään koko työn ajan. | 5 e | Uusi virke |
