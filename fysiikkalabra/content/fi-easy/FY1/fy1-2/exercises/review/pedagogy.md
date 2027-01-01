@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 90f6c71dc591cbe9
+CONTENT-HASH: d0ec8c154ba355d8
+SCOPE: delta added-exercise from e3b889e4210f8908 base 1570e6eddaa6
 
 ## Blocking
-- none
 
 ## Polish
-- exercises/exercises.json:330 — "Virhe: ... Virhe on, että ..." repeats "virhe" and is heavy for S2 — write "Tulosta ei muutettu kilometreistä metreiksi."
+- content/fi-easy/FY1/fy1-2/exercises/exercises.json:404 — "niin monella ... kuin näytön lukemat antavat mahdollisuuden" is an incomplete, unnatural sentence for S2 readers — "Käytä vastauksessa niin monta merkitsevää numeroa kuin näytön lukujen tarkkuus sallii."
 
 ## Checked
-- New mistake feedbacks match their wrong values and name the error without the answer.
-- L2-09: the factor-3 rule is consistent in task and solution and agrees with the lesson.
-- L3-02 and L3-05 solution wording changes are followable.
-- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.
+- L1-11 and L2-10: levels fit; concept choice and watch-display data task do not repeat each other or the set.
+- Each distractor is one recognisable error with feedback naming it (27:14 read as 27,14 min gives 3,08).
+- Watch figure gives both values, legible, no speed disclosed; solution follows step by step.
+- Delta only: the added tasks; text read from the packet, figures seen in the Finnish captures.

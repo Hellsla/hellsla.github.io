@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0a95afbb6178d4d2
+CONTENT-HASH: bd1ad11dfcdf0e6d
+SCOPE: delta added-exercise from f664b437d7d37f4c base 1570e6eddaa6
 
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-1/exercises/solutions.md, fy1-1-L1-10, Reasonableness — a student may read 695 700 km as order of magnitude 10^5 km — add the reason: "The factors 6.96 and 6.38 are more than 3, so the orders of magnitude are $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$."
+- content/en/FY1/fy1-1/exercises/solutions.md:253 — the model answer names B and C without saying how they are recognised — add: "B is an electron: it has a minus sign and is outside the nucleus. C is a proton: it has a plus sign and is in the nucleus."
+- content/en/FY1/fy1-1/exercises/solutions.md:258 — the model answer is only verdicts; the reasons sit in the feedbacks — add one short reason per statement: "1 false: lightning is a discharge of electric charge (electromagnetic). …" for all four, from the statement feedbacks
 
 ## Checked
-- Delta only.
-- L2-03 check with a 2 m person is an independent estimate a student can follow (2.0·10^7, a little below 2.4·10^7); better than restating orders of magnitude.
-- Order-of-magnitude principle without "nearest" agrees with the threshold-of-3 rule that follows it.
-- L1-10 orders of magnitude 10^6 and 10^4 km follow that rule and give the ratio 10^2.
-- Changed English is correct.
+- L1-12, L1-13, L2-08, L2-09, L3-06, L3-07: levels fit; no repeat of the worked example; kinds vary.
+- Helium figure gives A–D without part names; legible; description matches without the answer.
+- L3-06 count (54 quarks + 10 electrons = 64) is followable; L3-07 distractor idea is a real misconception.
+- Delta only: the added tasks; captures opened only for the figure tasks (this language); other new tasks judged from the packet.

@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e622831803b46481
+CONTENT-HASH: 9392c8b43e7a588f
+SCOPE: delta added-exercise from 28d7470786a1c0af base 1570e6eddaa6
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md:177 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
+- solutions.md:215 and the `answer` of fy1-8-L3-06 — "ja ero olisi selvästi mittausepävarmuutta suurempi" can be read to cover also the case where d does not grow, where there is no difference to compare — "jos d pienenisi selvästi mittausepävarmuutta enemmän tai pysyisi mittausepävarmuuden rajoissa samana, vaikka x kasvaa selvästi".
+- solutions.md:210 (L2-08) — the refuting result ("yhtä paljon tai vähemmän") does not mention measurement uncertainty, as L3-06 does — "mittausepävarmuuden rajoissa yhtä paljon tai vähemmän".
+- lessons/FY1/fy1-8/figures.py:280 (rubber-band) — the flight path starts slightly upwards, though the ruler is horizontal and the band is pulled almost along it — start the path horizontally.
 
 ## Checked
-- Delta review of the Finnish diff: the tolerances of L2-07 and L3-04.
-- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
-- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
-- L3-04: the inverted ratio 0,267 stays far outside.
-- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
+- Delta review of the two added exercises, L2-08 and L3-06; neither has a number to recompute.
+- L2-08: the better question has one changed variable (charger) and one measured (charge gained in 30 min, percentage points); the hypothesis can be refuted.
+- L2-08: the reason is right with its stated condition (a phone that supports fast charging takes more power); the starting charge is rightly controlled.
+- L3-06: x is the variable changed and d the one measured; band, height and direction are controlled.
+- L3-06: the reason (more stretch, stronger pull, faster launch) is right and stays qualitative, within FY1; other refutable hypotheses are accepted.
+- Figure, opened as rendered: x is measured from the relaxed band's end to the stretched end, d from below the ruler's end to the landing point; the description agrees and gives no answer away.
 - Hash the same at the start and the end.

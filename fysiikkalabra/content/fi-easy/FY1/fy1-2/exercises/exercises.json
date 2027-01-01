@@ -401,7 +401,7 @@
     {
       "id": "fy1-2-L2-10",
       "level": 2,
-      "text": "Kuvassa on urheilukellon näyttö juoksulenkin jälkeen. Mikä on juoksijan keskinopeus? Anna vastaus niin monella merkitsevällä numerolla kuin näytön lukemat antavat mahdollisuuden.",
+      "text": "Kuvassa on urheilukellon näyttö juoksulenkin jälkeen. Mikä on juoksijan keskinopeus? Katso näytön lukuja ja päätä, kuinka monta merkitsevää numeroa vastaukseen tulee. Anna vastaus niin monella numerolla.",
       "figure": "fy1-2/watch-run",
       "kind": [
         "data",

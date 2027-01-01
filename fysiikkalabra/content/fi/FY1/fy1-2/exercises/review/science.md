@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 1039f24cb339b94a
+CONTENT-HASH: b11293f0dcb94ca9
+SCOPE: delta added-exercise from 0d81f20f0a05a473 base 1570e6eddaa6
 
 ## Blocking
 (none)
@@ -8,13 +9,12 @@ CONTENT-HASH: 1039f24cb339b94a
 (none)
 
 ## Checked
-- Delta review of the diff in the packet; every answer and mistake value it touches was recomputed from the task text.
-- L1-05: 400,7 px; inverted ratio 0,0024957.
-- L2-01: 3,2·10^9 · 5,0·10^-3 = 1,6·10^7; division gives 6,4·10^11, as the feedback says.
-- L2-07: 12 : 0,20 = 60 s = 1,0 min; the product qV = 2,4 has the unit l²/s, so the unit hint is right.
-- L3-02: 1,2949·10^6 px : 1920 px = 674,4; the longer intermediate value now gives the printed answer.
-- L3-03: one way 20,10 h, both ways 40,2 h. L3-04: a = 1/2 gives 2,0 s; direct proportionality gives 4 s.
-- L3-05: 7,647 h and 6,111 h, difference 1,54 h; 650 Wh : 90 W ≈ 7,2 h agrees with "noin 7 h".
-- Order-of-magnitude task: 0,0937 m = 9,4·10^-2 m, above the limit 3, so 10^-1 m; the limit agrees with the glossary.
-- L2-08: only the source's Finnish title changed.
+- Delta review of the two added exercises: L1-11 and L2-10.
+- L1-11: 1200 m / 251 s = 4.780876 m/s; two figures from 1.2 km give 4.8 m/s, the only correct option.
+- L1-11: seven figures of 1.2 km would mean 1200.000 m, so "millimetrien tarkkuudella" in the feedback is right.
+- L2-10: 5020 m / 1634 s = 3.0722 m/s, three figures from 5.02 km give 3.07 m/s; the only correct option.
+- L2-10 distractor: 27:14 read as 27.14 min gives 3.0828, so 3.08 m/s, as its feedback says; 3.1 and 3.0722 are wrong for the reasons given.
+- L2-10 reasonableness: 3.07 m/s = 11.1 km/h, a usual running speed.
+- Figure, opened as rendered: 5,02 km and 27:14, same as the data; the description gives both readings and no speed.
+- The significant-figure rule is the brief's own; mean speed stays within FY1.
 - Hash the same at the start and the end.
