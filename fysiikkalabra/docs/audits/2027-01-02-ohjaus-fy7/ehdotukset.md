@@ -1,6 +1,6 @@
 # FY7: ehdotukset uusiksi päätehtäviksi (luonnos opettajalle)
 
-Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija ovat lukeneet ne kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kuvia ei ole vielä piirretty. Tehtäviä ei ole lisätty sisältötiedostoihin eikä käännetty. Tehtäviä on 32, ja niiden jälkeen jokaisella 18 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus ovat ehdotuksia.
+Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija ovat lukeneet ne kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kuvista on luonnokset kansiossa [kuvat/](kuvat/) (tehtävän tunnuksen nimellä). Tehtäviä ei ole lisätty sisältötiedostoihin eikä käännetty. Tehtäviä on 32, ja niiden jälkeen jokaisella 18 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus ovat ehdotuksia.
 
 Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaavat sisältöön eivätkä kirjaimiin.
 
@@ -112,7 +112,7 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 
 **Tavoite:** fy7-4-t3 · **Taso:** 1
 
-**Tehtävä:** Tasavirtamoottorin virtasilmukka on magneetin napojen välissä asennossa, jossa silmukan taso on kentän suuntainen. Silmukan kahdessa kentän poikki kulkevassa sivussa virta kulkee vastakkaisiin suuntiin. Miksi silmukka alkaa pyöriä?
+**Tehtävä:** Tasavirtamoottorin virtasilmukka on magneetin napojen välissä asennossa, jossa silmukan taso on kentän suuntainen. Virta kulkee silmukan kahdessa kenttää vastaan kohtisuorassa sivussa vastakkaisiin suuntiin. Miksi silmukka alkaa pyöriä?
 
 **Vaihtoehdot:**
 
@@ -123,7 +123,7 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 - Magneetin pohjoisnapa vetää silmukan kuparia puoleensa.
   **Palaute:** Kupari ei ole ferromagneettista, eikä magneetti vedä virratonta kuparijohdinta. Voima syntyy vasta, kun johtimessa kulkee virta.
 - Vain toiseen sivuun kohdistuu voima, koska virta tulee silmukkaan sen kautta.
-  **Palaute:** Sama virta kulkee koko silmukassa, joten voima kohdistuu kumpaankin kentän poikki kulkevaan sivuun.
+  **Palaute:** Sama virta kulkee koko silmukassa, joten voima kohdistuu kumpaankin kenttää vastaan kohtisuoraan sivuun.
 
 **Vihje:** Päättele ensin kummankin sivun voiman suunta ja mieti, millä suorilla voimat vaikuttavat.
 
@@ -357,9 +357,9 @@ Palaute: Kun käämin taso on kentän suuntainen, sivut liikkuvat kohtisuoraan k
 **Ratkaisu**
 **Kysytty:** miksi jännite on suurin, kun vuo on nolla
 **Periaate:** Induktiojännite riippuu vuon muutosnopeudesta. Liikkuvan johtimen jännitteeseen vaikuttaa nopeuden kenttää vastaan kohtisuora komponentti.
-**Mallivastaus:** Kun käämin taso on kentän suuntainen, sivujen nopeus on kokonaan kohtisuorassa kenttää vastaan. Vuo muuttuu silloin nopeimmin, ja jännite on huippuarvossaan $e_0$, vaikka vuo on sillä hetkellä nolla.
+**Mallivastaus:** Kun käämin taso on kentän suuntainen, kenttää vastaan kohtisuorat sivut liikkuvat sillä hetkellä kohtisuoraan kenttäviivojen poikki: toinen sivu yhteen suuntaan ja toinen vastakkaiseen. Vuo muuttuu silloin nopeimmin, ja jännite on huippuarvossaan $e_0$, vaikka vuo on sillä hetkellä nolla.
 
-**Kuva:** käämi akselin suunnasta, taso kentän suuntaisena; kenttäviivat ja sivujen nopeusnuolet.
+**Kuva:** käämi akselin suunnasta, taso kentän suuntaisena; kenttäviivat ja pyörimissuunta. Nopeusnuolia ei piirretä, koska ne paljastaisivat vastauksen.
 
 ## fy7-8-L1-09
 
@@ -506,8 +506,8 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 
 **Ratkaisu**
 **Kysytty:** säteen kulku, kun lasilla ja nesteellä on sama taitekerroin
-**Periaate:** Taittuminen johtuu valon nopeuden muutoksesta, ja nopeus aineessa on $v = c : n$.
-**Mallivastaus:** Valon nopeus on sekä nesteessä että lasissa $v = 3{,}00 \cdot 10^{8}\,\text{m/s} : 1{,}47 \approx 2{,}04 \cdot 10^{8}\,\text{m/s}$. Nopeus ei muutu, joten säde jatkaa suoraan. Taittumislaki antaa saman tuloksen: kun $n_1 = n_2$, taitekulma on yhtä suuri kuin tulokulma.
+**Periaate:** Taittuminen johtuu valon nopeuden muutoksesta, ja nopeus aineessa on $v = \tfrac{c}{n}$.
+**Mallivastaus:** Valon nopeus on sekä nesteessä että lasissa $v = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{1{,}47} \approx 2{,}04 \cdot 10^{8}\,\text{m/s}$. Nopeus ei muutu, joten säde jatkaa suoraan. Taittumislaki antaa saman tuloksen: kun $n_1 = n_2$, taitekulma on yhtä suuri kuin tulokulma.
 
 **Kuva:** ei
 
@@ -546,11 +546,11 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 a) Valo leviää jokaisesta raosta diffraktion vuoksi moneen suuntaan, ja pisteen suunnassa eri rakojen aallot vahvistavat toisiaan. (oikea)
    Palaute: Oikein: diffraktio levittää valoa raoista sivuille, ja interferenssi määrää, missä suunnissa aallot vahvistavat toisiaan.
 b) Hila taittaa koko säteen sivulle samalla tavalla kuin prisma, koska valo kulkee raoissa hitaammin.
-   Palaute: Väärin: hilan raoissa valo ei taitu kuten prismassa. Sivumaksimi syntyy, kun monesta raosta leviävät aallot interferoivat.
+   Palaute: Hilan raoissa valo ei taitu kuten prismassa. Sivumaksimi syntyy, kun monesta raosta leviävät aallot interferoivat.
 c) Jokainen rako ohjaa valonsa vain yhteen suuntaan, ja piste on sen yhden raon valoa, joka osuu sivulle.
-   Palaute: Väärin: kapeasta raosta valo leviää laajalle alueelle. Kirkas piste syntyy monen raon valosta yhdessä.
+   Palaute: Kapeasta raosta valo leviää laajalle alueelle. Kirkas piste syntyy monen raon valosta yhdessä.
 d) Osa valosta kimpoaa rakojen reunoista sivulle, ja piste on sitä kirkkaampi, mitä useampi reuna siihen heijastaa.
-   Palaute: Väärin: selitys ei käytä valon aaltoluonnetta eikä kerro, miksi pisteiden välissä on pimeää. Pisteet syntyvät diffraktiosta ja interferenssistä.
+   Palaute: Selitys ei käytä valon aaltoluonnetta eikä kerro, miksi pisteiden välissä on pimeää. Pisteet syntyvät diffraktiosta ja interferenssistä.
 
 **Vihje:** Mieti erikseen, miten valo pääsee raosta sivulle ja miksi se on kirkasta juuri tietyssä suunnassa.
 
@@ -571,11 +571,11 @@ d) Osa valosta kimpoaa rakojen reunoista sivulle, ja piste on sitä kirkkaampi, 
 a) Hieman maksimin sivulla monen raon aallot ovat keskenään eri vaiheissa ja kumoavat toisensa lähes kokonaan. (oikea)
    Palaute: Oikein: kun rakoja on paljon, jo pieni poikkeama maksimin suunnasta riittää siihen, että aallot kumoavat toisensa lähes kokonaan.
 b) Hilan raot ovat niin lähekkäin, että valo ei enää diffraktoidu vaan kulkee niiden läpi suorina kapeina säteinä.
-   Palaute: Väärin: rakojen väli on tehtävässä sama kuin ennen, ja ilman diffraktiota sivumaksimeja ei syntyisi lainkaan.
+   Palaute: Rakojen väli on tehtävässä sama kuin ennen, ja ilman diffraktiota sivumaksimeja ei syntyisi lainkaan.
 c) Suuri rakojen määrä lyhentää valon aallonpituutta, joten jokainen maksimi mahtuu pienemmälle alueelle varjostimella.
-   Palaute: Väärin: hila ei muuta aallonpituutta. Aallonpituus määräytyy laserista.
+   Palaute: Hila ei muuta aallonpituutta. Aallonpituus määräytyy laserista.
 d) Satojen rakojen läpi pääsee enemmän valoa, ja kirkas valo näyttää aina terävämmältä ja kapeammalta kuin himmeä.
-   Palaute: Väärin: kirkkaus ei selitä kapeutta. Kapeus johtuu siitä, että monen raon aallot kumoutuvat maksimien välissä.
+   Palaute: Kirkkaus ei selitä kapeutta. Kapeus johtuu siitä, että monen raon aallot kumoutuvat maksimien välissä.
 
 **Vihje:** Mieti, montako aaltoa varjostimella yhdistyy ja mitä niiden vaihe-eroille tapahtuu suunnan muuttuessa.
 
@@ -596,11 +596,11 @@ d) Satojen rakojen läpi pääsee enemmän valoa, ja kirkas valo näyttää aina
 a) Vain yläpinnasta heijastunut aalto kääntyy, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa. (oikea)
    Palaute: Oikein: yksi heijastus kääntää aallon, ja koska matkaero on lähes nolla, aallot kumoavat toisensa.
 b) Kumpikin heijastunut aalto kääntyy, ja kaksi käännöstä yhdessä saavat aallot kumoamaan toisensa.
-   Palaute: Väärin: kaksi käännöstä toisi aallot samaan vaiheeseen. Lisäksi alapinnassa aalto ei käänny, koska pinnan takana on ilmaa, jonka taitekerroin on pienempi.
+   Palaute: Kaksi käännöstä toisi aallot samaan vaiheeseen. Lisäksi alapinnassa aalto ei käänny, koska pinnan takana on ilmaa, jonka taitekerroin on pienempi.
 c) Näin ohut kalvo absorboi kaiken siihen tulevan valon, joten kummastakaan pinnasta ei heijastu mitään.
-   Palaute: Väärin: saippuakalvo ei juuri absorboi näkyvää valoa. Kumpikin pinta heijastaa pienen osan valosta, mutta heijastuneet aallot kumoavat toisensa, ja valo menee kalvon läpi.
+   Palaute: Saippuakalvo ei juuri absorboi näkyvää valoa. Kumpikin pinta heijastaa pienen osan valosta, mutta heijastuneet aallot kumoavat toisensa, ja valo menee kalvon läpi.
 d) Lähes nollan matkaeron vuoksi aallot vahvistavat toisiaan, mutta näin ohuesta kalvosta heijastunutta valoa silmä ei näe.
-   Palaute: Väärin: silmä näkee valon kalvon paksuudesta riippumatta. Tarkista, ovatko aallot todella samassa vaiheessa, kun heijastuksen käännökset otetaan huomioon.
+   Palaute: Silmä näkee valon kalvon paksuudesta riippumatta. Tarkista, ovatko aallot todella samassa vaiheessa, kun heijastuksen käännökset otetaan huomioon.
 
 **Vihje:** Tarkista kummastakin pinnasta erikseen, onko sen takana suuremman vai pienemmän taitekertoimen ainetta.
 
@@ -621,11 +621,11 @@ d) Lähes nollan matkaeron vuoksi aallot vahvistavat toisiaan, mutta näin ohues
 a) Kalvon paksuus vaihtelee korkeuden mukaan, kukin paksuus vahvistaa eri värejä, ja paksuus muuttuu veden valuessa. (oikea)
    Palaute: Oikein: raita kulkee kohtia pitkin, joissa paksuus on sama, ja se siirtyy, kun saippuavesi valuu ja haihtuu.
 b) Kalvo taittaa eri värit eri suuntiin kuten prisma, ja raidat liikkuvat, kun katselusuunta vähitellen muuttuu.
-   Palaute: Väärin: värit syntyvät kalvon kahden pinnan heijastusten interferenssistä, eivät taittumisesta eri suuntiin.
+   Palaute: Värit syntyvät kalvon kahden pinnan heijastusten interferenssistä, eivät taittumisesta eri suuntiin.
 c) Saippuavedessä on värillisiä aineita, jotka painuvat painonsa vuoksi alaspäin ja vievät värit mukanaan.
-   Palaute: Väärin: saippuavesi on väritöntä. Värit syntyvät, kun osa valon aallonpituuksista vahvistuu ja osa heikkenee.
+   Palaute: Saippuavesi on väritöntä. Värit syntyvät, kun osa valon aallonpituuksista vahvistuu ja osa heikkenee.
 d) Kalvo on joka kohdasta yhtä paksu, mutta sen taitekerroin kasvaa alaspäin, kun saippua kertyy kalvon alaosaan.
-   Palaute: Väärin: painovoima valuttaa vettä alaspäin, joten kalvon paksuus ei ole sama joka kohdassa. Raidat syntyvät paksuuseroista.
+   Palaute: Painovoima valuttaa vettä alaspäin, joten kalvon paksuus ei ole sama joka kohdassa. Raidat syntyvät paksuuseroista.
 
 **Vihje:** Mieti, mitä painovoima tekee saippuavedelle ja mistä suureesta vahvistuva aallonpituus riippuu.
 
@@ -646,11 +646,11 @@ d) Kalvo on joka kohdasta yhtä paksu, mutta sen taitekerroin kasvaa alaspäin, 
 a) Pystysuuntainen värähtely pääsee läpi, mutta vaakasuuntainen pysähtyy rakoon. (oikea)
    Palaute: Oikein: rako päästää läpi vain yhden värähtelysuunnan. Tämä on mahdollista, koska aalto on poikittainen.
 b) Molemmat pääsevät läpi, koska aalto etenee kummassakin tapauksessa raon suuntaan.
-   Palaute: Väärin: ratkaisevaa ei ole etenemissuunta vaan se, mihin suuntaan köysi värähtelee.
+   Palaute: Ratkaisevaa ei ole etenemissuunta vaan se, mihin suuntaan köysi värähtelee.
 c) Vaakasuuntainen värähtely pääsee läpi, mutta pystysuuntainen pysähtyy rakoon.
-   Palaute: Väärin: mieti, mihin suuntaan köysi mahtuu liikkumaan pystysuorassa raossa.
+   Palaute: Mieti, mihin suuntaan köysi mahtuu liikkumaan pystysuorassa raossa.
 d) Kumpikaan ei pääse läpi, koska kapea rako pysäyttää kaikki köyden värähtelyt.
-   Palaute: Väärin: rako rajoittaa köyden liikettä vain sivusuunnassa. Raon suuntaan köysi voi värähdellä.
+   Palaute: Rako rajoittaa köyden liikettä vain sivusuunnassa. Raon suuntaan köysi voi värähdellä.
 
 **Vihje:** Mihin suuntaan köysi voi liikkua raossa?
 
@@ -671,11 +671,11 @@ d) Kumpikaan ei pääse läpi, koska kapea rako pysäyttää kaikki köyden vär
 a) Oletuksen mukaan kirkkaus ei muuttuisi, mutta todellisuudessa se muuttuu, joten oletus on väärä. (oikea)
    Palaute: Oikein: pitkittäisellä aallolla ei olisi kalvon asennosta riippuvaa värähtelysuuntaa. Havaittu muutos osoittaa valon poikittaiseksi.
 b) Oletuksen mukaan kirkkaus muuttuisi, ja niin myös nähdään, joten oletus pitää paikkansa.
-   Palaute: Väärin: pitkittäisen aallon värähtely on aina etenemissuunnassa, joten kalvon kiertäminen ei vaikuttaisi siihen.
+   Palaute: Pitkittäisen aallon värähtely on aina etenemissuunnassa, joten kalvon kiertäminen ei vaikuttaisi siihen.
 c) Oletuksen mukaan valo ei pääsisi lainkaan läpi, mutta todellisuudessa kirkkaus pysyy aina samana.
-   Palaute: Väärin: kahden kalvon läpi näkyvä kirkkaus ei pysy samana, vaan se muuttuu, kun toista kalvoa kierretään.
+   Palaute: Kahden kalvon läpi näkyvä kirkkaus ei pysy samana, vaan se muuttuu, kun toista kalvoa kierretään.
 d) Oletuksen mukaan valon väri muuttuisi, mutta todellisuudessa väri pysyy samana, joten oletus on väärä.
-   Palaute: Väärin: pitkittäisen aallon oletus ei ennusta värin muutosta. Ratkaisevaa on, muuttuuko kirkkaus, kun kalvoa kierretään.
+   Palaute: Pitkittäisen aallon oletus ei ennusta värin muutosta. Ratkaisevaa on, muuttuuko kirkkaus, kun kalvoa kierretään.
 
 **Vihje:** Mihin suuntaan pitkittäinen aalto värähtelee? Muuttuuko mikään sen kannalta, kun kalvoa kierretään?
 
@@ -721,11 +721,11 @@ d) Kun valo tulee ilmasta veteen, osa siitä heijastuu pinnasta ja osa taittuu v
 a) Lähetinkäämin vaihtovirta synnyttää muuttuvan magneettikentän, ja muuttuva vuo indusoi jännitteen vastaanotinkäämiin. (oikea)
    Palaute: Oikein: vaihtovirta muuttaa vuota koko ajan, ja vuon muutos indusoi vastaanotinkäämiin jännitteen.
 b) Lähetinkäämin tasavirta synnyttää tasaisen magneettikentän, ja voimakas vuo indusoi jännitteen vastaanotinkäämiin.
-   Palaute: Väärin: tasaisesta virrasta syntyvä vuo ei muutu, joten jännitettä ei indusoidu, olipa kenttä kuinka voimakas tahansa.
+   Palaute: Tasaisesta virrasta syntyvä vuo ei muutu, joten jännitettä ei indusoidu, olipa kenttä kuinka voimakas tahansa.
 c) Lähetinkäämin elektronit siirtyvät ohuen ilmaraon ja muovin yli vastaanotinkäämiin ja kulkevat siitä akkuun.
-   Palaute: Väärin: ilma ja muovi eivät johda virtaa tässä laitteessa, eikä elektroneja siirry käämistä toiseen.
+   Palaute: Ilma ja muovi eivät johda virtaa tässä laitteessa, eikä elektroneja siirry käämistä toiseen.
 d) Lähetinkäämi lämpenee, ja sen lämpösäteily muuttuu puhelimen takakuoren alla olevassa käämissä sähköksi.
-   Palaute: Väärin: lämpeneminen on laturin hukkaa. Energia siirtyy muuttuvan magneettikentän välityksellä.
+   Palaute: Lämpeneminen on laturin hukkaa. Energia siirtyy muuttuvan magneettikentän välityksellä.
 
 **Vihje:** Mieti, mitä magneettivuolle on tapahduttava, jotta käämiin indusoituu jännite.
 
@@ -746,11 +746,11 @@ d) Lähetinkäämi lämpenee, ja sen lämpösäteily muuttuu puhelimen takakuore
 a) Pohja ei lämpene induktiolla, koska vuo ei muutu eikä pohjaan siksi synny pyörrevirtoja. (oikea)
    Palaute: Oikein: pyörrevirrat syntyvät vain, kun pohjan läpi kulkeva vuo muuttuu.
 b) Pohja lämpenee kuten ennenkin, koska kelan magneettikenttä kulkee lasin läpi kattilan pohjaan.
-   Palaute: Väärin: kentän olemassaolo ei riitä. Induktio vaatii, että vuo muuttuu.
+   Palaute: Kentän olemassaolo ei riitä. Induktio vaatii, että vuo muuttuu.
 c) Pohja lämpenee voimakkaammin, koska tasavirran synnyttämä kenttä osoittaa koko ajan samaan suuntaan.
-   Palaute: Väärin: muuttumaton vuo ei indusoi jännitettä pohjaan, joten pyörrevirtoja ei synny.
+   Palaute: Muuttumaton vuo ei indusoi jännitettä pohjaan, joten pyörrevirtoja ei synny.
 d) Pohja lämpenee, koska teräs on ferromagneettista ja magnetoituu kelan kentässä.
-   Palaute: Väärin: teräs magnetoituu, mutta muuttumaton vuo ei indusoi pohjaan jännitettä eikä pyörrevirtoja.
+   Palaute: Teräs magnetoituu, mutta muuttumaton vuo ei indusoi pohjaan jännitettä eikä pyörrevirtoja.
 
 **Vihje:** Mieti, millä ehdolla pohjaan indusoituu jännite.
 
@@ -771,11 +771,11 @@ d) Pohja lämpenee, koska teräs on ferromagneettista ja magnetoituu kelan kent�
 a) Vastaanotinkäämin läpi kulkeva vuo on pienempi, joten myös indusoituva jännite on pienempi. (oikea)
    Palaute: Oikein: sivuun siirretyn käämin läpi kulkee vähemmän lähetinkäämin kenttäviivoja.
 b) Kentän taajuus on käämin reunalla pienempi, joten vuo muuttuu siellä hitaammin.
-   Palaute: Väärin: taajuus on joka kohdassa sama kuin lähetinkäämin virran taajuus.
+   Palaute: Taajuus on joka kohdassa sama kuin lähetinkäämin virran taajuus.
 c) Käämien välillä ei ole enää kosketusta, joten elektronit eivät pääse siirtymään.
-   Palaute: Väärin: elektroneja ei siirry käämistä toiseen missään asennossa. Energia siirtyy muuttuvan magneettikentän välityksellä.
+   Palaute: Elektroneja ei siirry käämistä toiseen missään asennossa. Energia siirtyy muuttuvan magneettikentän välityksellä.
 d) Vain laturin kohdalla olevat kierrokset ovat enää osa puhelimen virtapiiriä.
-   Palaute: Väärin: käämi on edelleen kokonaan kytketty piiriin. Muuttunut on sen läpi kulkeva vuo.
+   Palaute: Käämi on edelleen kokonaan kytketty piiriin. Muuttunut on sen läpi kulkeva vuo.
 
 **Vihje:** Mieti, kuinka moni lähetinkäämin kenttäviiva kulkee nyt vastaanotinkäämin läpi.
 

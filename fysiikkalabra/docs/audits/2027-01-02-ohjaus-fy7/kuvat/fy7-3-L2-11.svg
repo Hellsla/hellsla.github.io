@@ -1,0 +1,32 @@
+<svg viewBox="0 0 600 320" role="img" aria-label="Periaatekuva käämistä etelästä katsottuna. Akseli on itä–länsi-suuntainen: länsi on vasemmalla ja itä oikealla. Käämin näkyvällä etupuolella virta kulkee jokaisessa kierroksessa alaspäin." style="max-width:100%;font-size:24px">
+  <path d="M170,80 A16,70 0 0 1 170,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M214,80 A16,70 0 0 1 214,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M258,80 A16,70 0 0 1 258,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M302,80 A16,70 0 0 1 302,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M346,80 A16,70 0 0 1 346,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M390,80 A16,70 0 0 1 390,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M434,80 A16,70 0 0 1 434,220" fill="none" stroke="#8a96a3" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M170,80 A16,70 0 0 0 170,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M154,162 L145,142 L163,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M214,80 A16,70 0 0 0 214,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M198,162 L189,142 L207,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M258,80 A16,70 0 0 0 258,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M242,162 L233,142 L251,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M302,80 A16,70 0 0 0 302,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M286,162 L277,142 L295,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M346,80 A16,70 0 0 0 346,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M330,162 L321,142 L339,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M390,80 A16,70 0 0 0 390,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M374,162 L365,142 L383,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M434,80 A16,70 0 0 0 434,220" fill="none" stroke="#b8622d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M418,162 L409,142 L427,142 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="118" y="147.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="170" y1="80" x2="120" y2="50" stroke="#b8622d" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="434" y1="80" x2="484" y2="50" stroke="#b8622d" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="300" y1="275" x2="111" y2="275" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,275 L112,269.5 L112,280.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="275" x2="489" y2="275" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M500,275 L488,280.5 L488,269.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="60" y="283.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{länsi}$</div></foreignObject>
+  <foreignObject x="460" y="283.5" width="80" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{itä}$</div></foreignObject>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 600 360" role="img" aria-label="Periaatekuva tasavirtamoottorin virtasilmukasta akselin suunnasta katsottuna. Vasemmalla on magneetin N-napa ja oikealla S-napa. Silmukan taso on vaakasuora eli kentän suuntainen. Vasemmassa sivussa virta kulkee paperiin päin ja oikeassa paperista ulos. Akseli on silmukan keskellä." style="max-width:100%;font-size:24px">
+  <rect x="30" y="80" width="70" height="200" rx="4" fill="#f2a69c" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="55" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+  <rect x="500" y="80" width="70" height="200" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="525" y="165.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <line x1="115" y1="105" x2="473" y2="105" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M485,105 L472,111 L472,99 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <line x1="115" y1="255" x2="473" y2="255" stroke="#2b8a3e" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M485,255 L472,261 L472,249 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="437" y="263.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+  <line x1="200" y1="180" x2="400" y2="180" stroke="#b8622d" stroke-width="6" stroke-linecap="butt"/>
+  <circle cx="200" cy="180" r="16" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <line x1="191" y1="171" x2="209" y2="189" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="209" y1="171" x2="191" y2="189" stroke="#7048e8" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="400" cy="180" r="16" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="400" cy="180" r="5.12" fill="#7048e8"/>
+  <circle cx="300" cy="180" r="8" fill="#1f2933"/>
+  <foreignObject x="255" y="197.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{akseli}$</div></foreignObject>
+  <foreignObject x="210" y="321.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virtasilmukka}$</div></foreignObject>
+</svg>

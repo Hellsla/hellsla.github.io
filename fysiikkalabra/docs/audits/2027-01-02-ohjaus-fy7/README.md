@@ -5,6 +5,7 @@ Uusi tiedosto on `tavoitteet/fy7.json`: 48 tavoitetta 16 luvussa, ja jokainen lu
 - [linkit.md](linkit.md): mihin kunkin tavoitteen linkit vievät.
 - [ohuet.md](ohuet.md): 18 tavoitetta, joilla on alle 3 päätehtävää.
 - [ehdotukset.md](ehdotukset.md): 32 tehtäväluonnosta (odottaa opettajan hyväksyntää).
+- [kuvat/](kuvat/): 12 tehtäväkuvan luonnokset (PNG 390 px, SVG ja lähde `kuvat.py`); ei vielä `content/`-tiedostoissa.
 - [nimet.md](nimet.md): tavoitteiden lyhyet nimet (odottaa opettajan hyväksyntää).
 
 ## Ennen yhdistämistä
