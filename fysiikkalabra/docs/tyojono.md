@@ -147,6 +147,8 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 ## 115. Henkilökohtainen oppimisen ohjaus (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`, suunnitelma `docs/audits/2026-12-29-oppimisen-ohjaus/suunnitelma.md`)
 - 115.B Ohjaus kaikkiin opintojaksoihin (opettaja 2027-01-01, B 1246), kun FY4 on verkossa: jokaiselle opintojaksolle tavoitekartta `tavoitteet/<kurssi>.json`, esimerkki- ja teorialinkit sekä luettelo tavoitteista, joilla on liian vähän tehtäviä. Yksi opintojakso kerrallaan työntekijää kohti; uudet tehtävät opettajan hyväksyntään.
   - 115.C FY3: 18 uutta tehtävää (B 1249; tekstit `docs/audits/2027-01-01-ohjaus-fy3/ehdotukset.md`, commit 90b92005c0): kuvat opettajalle, käännökset, katselmoinnit ja tavoitekartan päivitys. **Varattu: claude/115-tehtavat-fy3**
+  - 115.C FY1:n, FY2:n ja FY3:n 44 uutta tehtävää (B 1249): kuvat opettajalle, käännökset, katselmoinnit ja tavoitekartan päivitys; yksi työntekijä opintojaksoa kohti, yhdistetään saman opintojakson ohjauksen jälkeen.
+  - 115.D `test_edistyminen.py`: QR-tarkistus etsii tekstiä "fy3" raa’asta base64-merkkijonosta ja voi epäonnistua sattumalta (ajo 53159112283, checks-5). Tarkistus tehdään puretusta sisällöstä. Jaettu muutos.
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.

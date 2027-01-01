@@ -50,7 +50,29 @@ def place(fi, own, theory):
     i, j = hits[0]
     if j is None: return own[i][2], "head"
     if len(own[i][3]) == len(fi[i][3]): return own[i][3][j][0], "para"
-    return own[i][2], "head"      # the section is cut differently here: its heading
+    # the section is cut differently here: its start. A mark on a # or ## line would change the section's key (build.py
+    # finds its sections by that text), so there it goes before the first paragraph.
+    if own[i][0] == 3: return own[i][2], "head"
+    return (own[i][3][0][0], "para") if own[i][3] else None
+
+
+def recut(fi, own, theory):
+    """(heading, Finnish paragraphs, own paragraphs) when the theory paragraph's section is cut differently, else None."""
+    if isinstance(theory, str): return None
+    for h, o in zip(fi, own):
+        if any(p[1].startswith(theory["para"]) for p in h[3]) and len(h[3]) != len(o[3]): return h[1], len(h[3]), len(o[3])
+
+
+def anchored(fi_md, md, goals):
+    """`md` (a lesson.md, `fi_md` its Finnish one) with a span teoria-tN at the place each of the chapter's goals names."""
+    fi, own = layout(fi_md), layout(md)
+    marks = {}                                              # two goals may name the same place
+    for g in goals:
+        at = g["theory"] and place(fi, own, g["theory"])
+        if at: marks[at] = marks.get(at, "") + f'<span id="teoria-t{g["id"].rsplit("-t", 1)[1]}"></span>'
+    for (i, kind), spans in sorted(marks.items(), reverse=True):
+        md = md[:i] + (" " if kind == "head" else "") + spans + md[i:]
+    return md
 
 
 def chapter_facts(root, course, lid):
@@ -105,6 +127,9 @@ def check_map(root, path):
                 for lang, own in texts.items():
                     if place(texts["fi"], own, spec) is None:
                         errors.append(f"{gid}: no one place for theory {spec!r} in {lang}"); break
+                    cut = recut(texts["fi"], own, spec)
+                    if cut: warnings.append(f"{gid}: in {lang} the section {cut[0]!r} has {cut[2]} paragraphs, in Finnish {cut[1]}: "
+                                            f"\"Lue teoria\" lands at the start of the section")
             for s in g["sim"]:
                 if s not in acts: errors.append(f"{gid}: no experiment {s}")
             if g["example"] is not None and g["example"] not in boxes: errors.append(f"{gid}: no example {g['example']}")
