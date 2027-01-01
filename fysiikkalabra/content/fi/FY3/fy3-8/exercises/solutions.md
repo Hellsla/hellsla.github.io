@@ -411,6 +411,6 @@ Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa n
 **Taulukon lukeminen:** Alumiinisauva on puolet kuparisauvan pituudesta, ja sen muutos on $0{,}69\,\text{mm}$.
 **Kaava:** $x = \dfrac{\Delta l}{l_0}$
 **Muunnokset:** Muutos millimetreinä ja pituus metreinä, joten tulos on yksikössä mm/m.
-**Sijoitus:** $x_\text{Al} = \dfrac{0{,}69\,\text{mm}}{0{,}50\,\text{m}} = 1{,}38\,\text{mm/m}$ ja $x_\text{Cu} = \dfrac{1{,}02\,\text{mm}}{1{,}00\,\text{m}} = 1{,}02\,\text{mm/m}$
-**Vastaus:** a) Sauvoilla on eri alkupituus, joten pidemmän sauvan suurempi muutos ei yksin kerro, kumpi aine laajenee enemmän, koska myös alkupituus vaikuttaa. b) Alumiini $1{,}38\,\text{mm/m}$ ja kupari $1{,}02\,\text{mm/m}$: alumiini laajenee enemmän. c) Käytetään yhtä pitkiä sauvoja, joiden lämpötilaa nostetaan yhtä paljon.
+**Sijoitus:** $x_\text{Al} = \dfrac{0{,}69\,\text{mm}}{0{,}50\,\text{m}} = 1{,}38\,\text{mm/m} \approx 1{,}4\,\text{mm/m}$ ja $x_\text{Cu} = \dfrac{1{,}02\,\text{mm}}{1{,}00\,\text{m}} = 1{,}02\,\text{mm/m}$
+**Vastaus:** a) Sauvoilla on eri alkupituus, joten pidemmän sauvan suurempi muutos ei yksin kerro, kumpi aine laajenee enemmän, koska myös alkupituus vaikuttaa. b) Alumiini $1{,}4\,\text{mm/m}$ (kaksi merkitsevää numeroa kuten tiedoissa $0{,}69\,\text{mm}$ ja $0{,}50\,\text{m}$) ja kupari $1{,}02\,\text{mm/m}$: alumiini laajenee enemmän. c) Käytetään yhtä pitkiä sauvoja, joiden lämpötilaa nostetaan yhtä paljon.
 **Järkevyys:** Alumiinin pituuden lämpötilakerroin (MAFY-taulukot, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$) on suurempi kuin kuparin ($17 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$), kuten tulos osoittaa.

@@ -458,7 +458,7 @@
         },
         {
           "text": "Pallon sisälle kertyy lisää hiukkasia kuvusta, koska ne kulkevat kalvon läpi tyhjiön suuntaan.",
-          "feedback": "Palloon ei tule lisää hiukkasia. Pallo laajenee, koska ulkoa kalvoon törmätään harvemmin kuin ennen."
+          "feedback": "Palloon ei tule lisää hiukkasia. Pallo laajenee, koska ulkoa kalvoon osuu harvemmin hiukkasia kuin ennen."
         }
       ],
       "hints": [

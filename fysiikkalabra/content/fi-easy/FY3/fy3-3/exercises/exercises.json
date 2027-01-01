@@ -197,11 +197,11 @@
           "feedback": "Nopeammat hiukkaset törmäävät seinämiin useammin ja voimakkaammin. Siksi B:n paine on suurempi."
         },
         {
-          "text": "Vika on syyssä: hiukkaset laajenevat lämmetessään, ja siksi ne painavat seinämiä enemmän kuin ennen.",
+          "text": "Vika on perustelussa: hiukkaset laajenevat lämmetessään, ja siksi ne painavat seinämiä enemmän kuin ennen.",
           "feedback": "Hiukkaset eivät laajene lämmetessään. Paine syntyy, kun hiukkaset törmäävät seinämiin."
         },
         {
-          "text": "Vika on suureessa: B:ssä on korkeampi paine, mutta lämpötila ei riipu hiukkasten liikkeestä lainkaan.",
+          "text": "Vika on lämpötilassa: B:ssä on kyllä korkeampi paine, mutta lämpötila ei riipu hiukkasten liikkeestä lainkaan.",
           "feedback": "Lämpötila kertoo nimenomaan hiukkasten keskimääräisestä liike-energiasta."
         }
       ],

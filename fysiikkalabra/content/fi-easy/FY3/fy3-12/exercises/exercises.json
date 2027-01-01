@@ -152,7 +152,7 @@
     {
       "id": "fy3-12-L1-10",
       "level": 1,
-      "text": "Kuvassa vettä lämmitetään kattilassa kuumalla levyllä. Miten lämpö siirtyy pääasiassa kohdissa A, B ja C?\n\n- A: Kattilan metallikahva lämpenee, vaikka se ei kosketa kuumaa levyä.\n\n- B: Vesi kiertää kattilassa. Lämmin vesi nousee keskeltä, ja viileämpi vesi laskeutuu reunoilta.\n\n- C: Käsi on kuuman levyn vieressä sivulla ja tuntee lämmön.",
+      "text": "Kuvassa vettä lämmitetään kattilassa kuumalla levyllä. Miten lämpö siirtyy pääasiassa kohdissa A, B ja C?\n\nA: Kattilan metallikahva lämpenee, vaikka se ei kosketa kuumaa levyä.\n\nB: Vesi kiertää kattilassa. Lämmin vesi nousee keskeltä, ja viileämpi vesi laskeutuu reunoilta.\n\nC: Käsi on kuuman levyn vieressä sivulla ja tuntee lämmön.",
       "kind": [
         "concept"
       ],

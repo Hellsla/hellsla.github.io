@@ -353,7 +353,7 @@ Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1
 **Muunnokset:** Molemmat tehot ovat megawatteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $x = \dfrac{400\,\text{MW}}{800\,\text{MW}} = 0{,}50$
 **Vastaus:** Lauhduttimessa, $50\,\%$ polttoainetehosta.
-**Järkevyys:** Sähköä saadaan $$\begin{aligned} &800 - 80 - 400 - 8 \\ &= 312\,\text{MW} \end{aligned}$$. Hyötysuhde on siis $39\,\%$. Se on tavallinen arvo lauhdevoimalalle.
+**Järkevyys:** Sähköä saadaan $800 - 80 - 400 - 8$ $= 312\,\text{MW}$. Hyötysuhde on siis $39\,\%$. Se on tavallinen arvo lauhdevoimalalle.
 
 ## fy3-15-L2-11
 **Annettu:** $P_\text{r} = 3000\,\text{MW}$, $P_\text{s} = 1030\,\text{MW}$, $P_\text{g} = 40\,\text{MW}$
@@ -363,7 +363,7 @@ Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1
 **Kaava:** $P_\text{L} = P_\text{r} - P_\text{s} - P_\text{g}$ ja $x = \dfrac{P_\text{L}}{P_\text{r}}$
 **Muunnokset:** Kaikki tehot ovat megawatteina.
 **Sijoitus:** $P_\text{L} = (3000 - 1030 - 40)\,\text{MW} = 1930\,\text{MW}$, $x = \dfrac{1930\,\text{MW}}{3000\,\text{MW}} = 0{,}643$
-**Vastaus:** $1930\,\text{MW}$ eli $64\,\%$. Opiskelija on väärässä. Suurin häviö on lauhduttimessa. Siellä lämpöä siirtyy jäähdytysveteen.
+**Vastaus:** $1930\,\text{MW}$. Se on $64\,\%$ reaktorin tehosta. Opiskelija on väärässä. Suurin häviö on lauhduttimessa. Siellä lämpöä siirtyy jäähdytysveteen.
 **Järkevyys:** Sähköteho on noin kolmasosa reaktorin tehosta. Se on ydinvoimaloissa tavallista. Suurin osa lopusta siirtyy mereen.
 
 ## fy3-15-L2-12

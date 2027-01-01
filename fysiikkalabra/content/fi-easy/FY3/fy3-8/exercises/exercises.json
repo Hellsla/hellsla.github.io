@@ -426,7 +426,7 @@
           "feedback": "Tässä muuttuvat sekä alkupituus että aine. Siksi eron syytä ei voi päätellä."
         },
         {
-          "text": "Samasta metallista tehtyjen $0{,}50\\,\\text{m}$:n ja $1{,}00\\,\\text{m}$:n sauvojen lämpötilaa nostetaan, pidemmän enemmän.",
+          "text": "Samasta metallista tehtyjen $0{,}50\\,\\text{m}$:n ja $1{,}00\\,\\text{m}$:n sauvojen lämpötilaa nostetaan niin, että pidemmän sauvan lämpötila nousee enemmän.",
           "feedback": "Tässä muuttuvat sekä alkupituus että lämpötilan muutos. Siksi eron syytä ei voi päätellä."
         },
         {

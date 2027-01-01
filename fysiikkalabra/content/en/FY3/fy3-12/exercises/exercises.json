@@ -152,7 +152,7 @@
     {
       "id": "fy3-12-L1-10",
       "level": 1,
-      "text": "In the figure, water is being heated in a pot on a hot plate. How does heat mainly transfer at places A, B and C?\n\n- A: The metal handle of the pot gets warm even though it does not touch the hot plate.\n\n- B: The water circulates in the pot: warm water rises in the middle and cooler water sinks along the sides.\n\n- C: A hand feels the warmth when it is beside the hot plate.",
+      "text": "In the figure, water is being heated in a pot on a hot plate. How does heat mainly transfer at places A, B and C?\n\nA: The metal handle of the pot gets warm even though it does not touch the hot plate.\n\nB: The water circulates in the pot: warm water rises in the middle and cooler water sinks along the sides.\n\nC: A hand feels the warmth when it is beside the hot plate.",
       "kind": [
         "concept"
       ],
@@ -175,7 +175,7 @@
         },
         {
           "text": "A by conduction, B by radiation, C by convection",
-          "feedback": "In the water, energy travels with the flowing water, and it reaches the side of the plate mainly as radiation."
+          "feedback": "In the water, energy travels with the flowing water, whereas the hand beside the plate receives it mainly as radiation."
         }
       ],
       "hints": [

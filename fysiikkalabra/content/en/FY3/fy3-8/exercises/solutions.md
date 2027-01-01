@@ -415,6 +415,6 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 **Reading the table:** The aluminium rod is half as long as the copper rod, and its change is $0.69\,\text{mm}$.
 **Formula:** $x = \dfrac{\Delta l}{l_0}$
 **Conversions:** The change is in millimetres and the length in metres, so the result is in the unit mm/m.
-**Substitution:** $x_\text{Al} = \dfrac{0.69\,\text{mm}}{0.50\,\text{m}} = 1.38\,\text{mm/m}$ and $x_\text{Cu} = \dfrac{1.02\,\text{mm}}{1.00\,\text{m}} = 1.02\,\text{mm/m}$
-**Answer:** a) The rods have different original lengths, so the greater change of the longer rod does not alone tell which material expands more, because the original length also has an effect. b) Aluminium $1.38\,\text{mm/m}$ and copper $1.02\,\text{mm/m}$: aluminium expands more. c) Rods of equal length are used, and their temperatures are raised by the same amount.
+**Substitution:** $x_\text{Al} = \dfrac{0.69\,\text{mm}}{0.50\,\text{m}} = 1.38\,\text{mm/m} \approx 1.4\,\text{mm/m}$ and $x_\text{Cu} = \dfrac{1.02\,\text{mm}}{1.00\,\text{m}} = 1.02\,\text{mm/m}$
+**Answer:** a) The rods have different original lengths, so the greater change of the longer rod does not alone tell which material expands more, because the original length also has an effect. b) Aluminium $1.4\,\text{mm/m}$ (two significant figures, as in the data $0.69\,\text{mm}$ and $0.50\,\text{m}$) and copper $1.02\,\text{mm/m}$: aluminium expands more. c) Rods of equal length are used, and their temperatures are raised by the same amount.
 **Reasonableness:** The temperature coefficient of the length of aluminium (MAFY tables, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$) is greater than that of copper ($17 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$), as the result shows.
