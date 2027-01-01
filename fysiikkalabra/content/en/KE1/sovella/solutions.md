@@ -217,7 +217,7 @@ The group and period numbers are mixed up with each other. The mass of an ion is
 ### e)
 **Find:** an assessment of the claim and another method.
 **Principle:** A freezing curve reveals a dissolved substance that cannot be seen. Evaporation leaves the dissolved solid behind.
-**Model answer:** The measurement does not support the conclusion that the meltwater is pure: its temperature fell during freezing, so it probably contains a dissolved substance. Although ice is almost pure water, salty water may have been trapped between the ice crystals. It can be checked by evaporating a measured amount of meltwater to dryness: if solid matter is left in the vessel, the water was not pure. At school the evaporation is done according to the teacher's instructions, and safety goggles are worn throughout the work. Water taken from nature is not tasted or drunk, even if it has been filtered and looks clear.
+**Model answer:** The measurement does not support the conclusion that the meltwater is pure: its temperature fell during freezing, so it probably contains a dissolved substance. Although ice is almost pure water, salty water may have been trapped between the ice crystals. It can be checked by evaporating a measured amount of meltwater to dryness: if solid matter is left in the vessel, the water was not pure. The evaporation is done at school according to the teacher's instructions, and safety goggles are worn throughout the work. Water taken from nature is not tasted or drunk, even if it has been filtered and looks clear.
 
 ### Yleisiä virheitä
 Clear water is considered a pure substance. The freezing temperature is confused with the temperature of the meltwater at $0\,\text{min}$.

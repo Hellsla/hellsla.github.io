@@ -56,3 +56,12 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 **Monivalintojen palaute (koe.md):** kuten FY-kokeissa, jokaisella monivalinnalla on yksi *Perustelu*. Vaihtoehtokohtaista palautetta ei ole eikä uutta kenttää tarvita.
 
 **Kuvaluonnokset (`kuvat/`):** Sovellan tehtävien 1, 6 ja 7 kuvat SVG:nä ja PNG-esikatseluina; `kuvat/figures.py` piirtää ne `scripts/figlib.py`:llä. Opettaja ei ole hyväksynyt niitä.
+
+## Opettajalle näytettävät muutokset (hyväksytyn 9230ee901:n jälkeen)
+
+1. **Uusi teksti:** kokeen monivalintatehtävään (ke1-k1) lisätty ”Yleisiä virheitä”, koska `practice.py check` vaatii sen: ”Eri koe-eläinlajien tai antotapojen $\text{LD50}$-arvoja verrataan keskenään. Alkuaine päätellään elektronien lukumäärästä. Laimentamatonta ja laimennettua liuosta pidetään yhtä väkevinä, kun tilavuus on sama.”
+2. **Muutettu hyväksynnän jälkeen:** kokeen tehtävän 2 yleinen virhe ”Tilavuutta ei muunneta litraa vastaavaksi.” on nyt ”Suolan massaa ei lasketa litraa kohti.”
+3. **Turvallisuusvirke, englanti (T10 = K3):** ”At school the evaporation is done …” on nyt ”The evaporation is done at school according to the teacher's instructions, and safety goggles are worn throughout the work.”
+4. **Turvalauseke P310, englanti:** ”Immediately call a POISON CENTER/doctor.” Sanamuotoa ei ole tarkistettu CLP-asetuksesta: legislation.gov.uk vastasi virheellä 503.
+5. **Pois jätetty:** monivalintojen ”(luku N)” -merkinnät; kertausluku tulee `koe_kertaus.json`:sta.
+6. **Kuva:** tehtävän 5 kuvaajan aika-akseli on arvon −1 kohdalla, jotta vaakasuora käyrä ei peity akselin alle.

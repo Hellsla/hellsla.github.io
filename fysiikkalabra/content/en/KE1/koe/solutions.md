@@ -38,7 +38,7 @@ $\text{LD50}$ values for different test animal species or routes of administrati
 ### a)
 **Find:** the principle on which evaporation works.
 **Principle:** A separation method is based on a difference in the properties of substances.
-**Model answer:** The boiling point of water is much lower than that of salt, so the water vaporises and the salt is left behind as a solid. At school the evaporation is done according to the teacher's instructions, and safety goggles are worn throughout the work.
+**Model answer:** The boiling point of water is much lower than that of salt, so the water vaporises and the salt is left behind as a solid. The evaporation is done at school according to the teacher's instructions, and safety goggles are worn throughout the work.
 
 ### b)
 **Find:** a graph and a fit.

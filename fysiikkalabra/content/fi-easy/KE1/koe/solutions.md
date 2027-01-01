@@ -102,7 +102,7 @@ Verrataan $\text{LD50}$-arvoja, jotka on mitattu eri eläinlajeilla tai eri anto
 **Mallivastaus:** Kun $V = 40{,}0\,\textsf{ml}$, suoralta luetaan $m = 1{,}40\,\text{g}$. Litrassa eli $1000\,\textsf{ml}$:ssa suolaa on $\dfrac{1000\,\textsf{ml}}{40{,}0\,\textsf{ml}} \cdot 1{,}40\,\text{g} = 35\,\text{g}$. Tulos vastaa ohjearvoa $35\,\text{g}$ litrassa (lukemat $34$–$36\,\text{g}$ hyväksytään).
 
 ### Yleisiä virheitä
-Suora piirretään myös poikkeavan pisteen kautta, tai pisteet yhdistetään toisiinsa murtoviivalla. Tulosta ei muunneta litraa kohti.
+Suora piirretään myös poikkeavan pisteen kautta, tai pisteet yhdistetään toisiinsa murtoviivalla. Suolan massaa ei lasketa litraa kohti.
 
 ## ke1-k3
 

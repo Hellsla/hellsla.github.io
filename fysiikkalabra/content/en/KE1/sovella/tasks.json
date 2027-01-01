@@ -5,7 +5,7 @@
    "id": "ke1-s1",
    "rasti": true,
    "title": "The label of a patio cleaner",
-   "text": "You have a summer job in a hardware shop. A customer is buying the product *Terrace Wash Bright* (an invented product) for washing a patio. The package contains $2.5\\,\\text{kg}$ of cleaner, and the label says:\n\n> **Danger.** Corrosive hazard pictogram.\n> Contains sodium hydroxide, mass percentage $4.0\\,\\%$.\n> Causes severe skin burns and eye damage.\n> Wear protective gloves/protective clothing/eye protection/face protection.\n> IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. Immediately call a POISON CENTER or doctor.\n\nThe customer shows you a blog post on their phone that gives no author and no date: *”This cleaner is completely natural, so there is no need to protect your eyes.”* The page sells scrubbing brushes.",
+   "text": "You have a summer job in a hardware shop. A customer is buying the product *Terrace Wash Bright* (an invented product) for washing a patio. The package contains $2.5\\,\\text{kg}$ of cleaner, and the label says:\n\n> **Danger.** Corrosive hazard pictogram.\n> Contains sodium hydroxide, mass percentage $4.0\\,\\%$.\n> Causes severe skin burns and eye damage.\n> Wear protective gloves/protective clothing/eye protection/face protection.\n> IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. Immediately call a POISON CENTER/doctor.\n\nThe customer shows you a blog post on their phone that gives no author and no date: *”This cleaner is completely natural, so there is no need to protect your eyes.”* The page sells scrubbing brushes.",
    "parts": [
     {
      "id": "a",
