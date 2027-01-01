@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bef8f38db0dc02db
-SCOPE: delta added-exercise from ec0bf0bc00d3232d base c623fb1d07b4
+CONTENT-HASH: 06f3f3216b0fcd94
 
 ## Blocking
 None.
@@ -9,6 +8,5 @@ None.
 None.
 
 ## Checked
-- L1-10: handle conduction, water convection, hand beside the plate mainly radiation ("pääasiassa" is stated); one right option, feedback right.
-- Figure pot-modes (rendered): handle clear of the plate, water up in the middle and down at the sides, hand at the side; no mechanism named.
-- L2-10: outgoing radiation falls, internal energy starts to grow, temperature and radiation rise, new balance: 3–1–2–4 is the only causal order; constant absorbed solar power is stated.
+- L1-10 diff: the places A–C are now paragraphs instead of list items; every word is unchanged.
+- L1-10 in context: A conduction, B convection, C mainly radiation is still the only right option; "pääasiassa" is still in the question; feedback and solution agree with the text.

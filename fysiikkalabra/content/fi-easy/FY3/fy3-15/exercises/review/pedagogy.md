@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c70919bbe9228726
-SCOPE: delta added-exercise from d10ea5979266ecc0 base 1570e6eddaa6
+CONTENT-HASH: 5bb28ef1a56aa243
 
 ## Blocking
 None.
@@ -9,9 +8,6 @@ None.
 None.
 
 ## Checked
-- L1-10: kaavion luku ja yksi jakolasku; tarvittavat arvot näkyvät kuvassa, sähköhaara on ilman lukua.
-- L2-11: puuttuva haara energian säilymisestä ja väitteen arviointi; taso 2 sopii.
-- L2-12: energian laskeminen, yksikkömuunnos ja selitys; vihje antaa GWh-muunnoksen.
-- Ratkaisuja voi seurata vaihe vaiheelta; luvut 50 %, 1930 MW ja 6,5 GWh vastaavat sijoituksia.
-- Kolme lisäystä eivät toista esimerkkiä eivätkä toisiaan.
-- Kaaviot ja ratkaisut näkyvät kuvakaappauksissa (1280 px) ehjinä.
+- L2-11: "1930 MW. Se on 64 % reaktorin tehosta." on selkeämpää kuin "eli 64 %".
+- Osuus vastaa sijoitusta (1930/3000 = 0,643), ja vertailukohta on nyt nimetty.
+- Ratkaisu vastaa yhä tehtävän kysymyksiin, ja sitä voi seurata.

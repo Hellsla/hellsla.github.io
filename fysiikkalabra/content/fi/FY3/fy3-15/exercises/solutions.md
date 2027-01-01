@@ -353,7 +353,7 @@ Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1
 **Muunnokset:** Molemmat tehot ovat megawatteina, joten muunnoksia ei tarvita.
 **Sijoitus:** $x = \dfrac{400\,\text{MW}}{800\,\text{MW}} = 0{,}50$
 **Vastaus:** Lauhduttimessa, $50\,\%$ polttoainetehosta.
-**Järkevyys:** $800 - 80 - 400 - 8$ $= 312\,\text{MW}$ sähköä eli hyötysuhde $39\,\%$, tavallinen lauhdevoimalan arvo.
+**Järkevyys:** Sähköteho on $P_\text{s} = (800 - 80 - 400 - 8)\,\text{MW} = 312\,\text{MW}$, joten hyötysuhde on $39\,\%$. Se on lauhdevoimalaitokselle tavallinen arvo.
 
 ## fy3-15-L2-11
 **Annettu:** $P_\text{r} = 3000\,\text{MW}$, $P_\text{s} = 1030\,\text{MW}$, $P_\text{g} = 40\,\text{MW}$

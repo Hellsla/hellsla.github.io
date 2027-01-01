@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e9b55e32aaf9f972
-SCOPE: delta added-exercise from ec555073849ff3d1 base 1570e6eddaa6
+CONTENT-HASH: 36a1dd99d1a87c50
 
 ## Blocking
 None.
@@ -9,5 +8,5 @@ None.
 None.
 
 ## Checked
-- L1-10: pot-modes shows places A to C without naming a mechanism; description matches.
-- L2-10: ordering task with a distinct error in each distractor; solution gives the causal chain.
+- L1-10 delta: items A to C render as separate paragraphs (1280 px capture); the pot-modes figure matches.
+- L1-10 feedback: the reworded sentence still names the error (radiation and convection swapped).

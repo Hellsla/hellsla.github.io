@@ -1,12 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 4ffe770f71b2d72c
+VERDICT: PASS
+CONTENT-HASH: 41055d3459b2b391
+SCOPE: delta added-exercise from 14151866874597b3 base c623fb1d07b4
 
 ## Blocking
-- exercises/exercises.json:127 — fy3-2-L1-10: the A–D list is separated by single newlines, so at 360 px the page shows one run-on block with literal hyphens ("... kannatteleva voima. - B: Satelliitti ..."); the four cases cannot be told apart at a glance. — Put a blank line before each item (\n\n) and drop the "- " markers; the approved words stay.
+None.
 
 ## Polish
 None.
 
 ## Checked
-- L1-10 and L2-10: levels, no repeat, choices and feedback fit; solutions explain the work condition.
-- work-cases figure legible at 360 px, no verdict in it.
+- Earlier Blocking on L1-10 fixed: cases A–D now show as separate paragraphs with no "- " markers (1280 px captures).
+- L1-10: level 1 concept; work-cases figure shows forces and motion without a verdict; description matches; each distractor's feedback names its error.
+- L2-10: level 2, four forces to judge; no cos α needed; feedback and model answer explain each force.
+- Neither repeats the worked example or another task closely; L1-10 complements L1-06.

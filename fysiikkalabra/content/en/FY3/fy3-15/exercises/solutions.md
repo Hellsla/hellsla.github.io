@@ -395,7 +395,7 @@ The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The fact
 **Conversions:** Both powers are in megawatts, so no conversions are needed.
 **Substitution:** $x = \dfrac{400\,\text{MW}}{800\,\text{MW}} = 0.50$
 **Answer:** In the condenser, $50\,\%$ of the fuel power.
-**Reasonableness:** $800 - 80 - 400 - 8$ $= 312\,\text{MW}$ of electricity, that is an efficiency of $39\,\%$, a usual value for a condensing power plant.
+**Reasonableness:** The electrical power is $P_\text{s} = (800 - 80 - 400 - 8)\,\text{MW} = 312\,\text{MW}$, so the efficiency is $39\,\%$. This is a usual value for a condensing power plant.
 
 ## fy3-15-L2-11
 **Given:** $P_\text{r} = 3000\,\text{MW}$, $P_\text{s} = 1030\,\text{MW}$, $P_\text{g} = 40\,\text{MW}$

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bef8f38db0dc02db
-SCOPE: delta added-exercise from ec0bf0bc00d3232d base c623fb1d07b4
+CONTENT-HASH: 06f3f3216b0fcd94
 
 ## Blocking
 None.
 
 ## Polish
-- exercises/exercises.json:153 — fy3-12-L1-10: the page shows literal "- A:" markers. — Drop "- "; the blank lines already separate the items.
+None.
 
 ## Checked
-- L1-10: pot-modes figure legible at 360 px, names no mechanism.
-- L2-10: causal ordering; distractor feedback names the broken step.
+- Diff: the "- " markers before A, B and C in fy3-12-L1-10 are removed; the words are unchanged.
+- L1-10 capture: the three places show as separate paragraphs, and the figure names no transfer mechanism.

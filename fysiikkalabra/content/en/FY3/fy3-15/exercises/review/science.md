@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: e1e3e94ef4480025
+CONTENT-HASH: 335e42ddeb0176e9
+SCOPE: delta added-exercise from c904b480e89f62ad base 1570e6eddaa6
 
 ## Blocking
 None.
@@ -8,10 +9,10 @@ None.
 None.
 
 ## Checked
-- Delta review: the changed lines of L1-03, L1-05, L2-04, L2-05 and L3-05, read with their tasks. The rest was not re-read.
-- L2-05: the table now has 2550 GWh for 2022; recomputed 800/2550 = 31.4 % and 2210/2550 = 86.7 %. Electrical efficiency falls (35.0, 31.4, 30.0 %) and overall rises (84.6, 86.7, 90.0 %), as part c says.
-- L1-05: the precision reason now matches 75.0 MW; 225/250 = 90.0 %.
-- L1-03: intensity is the right name for 1.00 kW/m²; 4.20 kW.
-- L2-04: 7159.9 kg/s, answer 7.16 t/s; the cooling-water sentence is right.
-- L3-05: the rises 10.9, 10.7, 10.6 and 10.9 K are read from the table, so the new step name is right.
+- Added exercises L1-10, L2-11 and L2-12 only; recomputed from the task data, all agree with answers.py.
+- L1-10: 400/800 = 50 %; electricity 312 MW, 39 %.
+- L2-11: 3000 − 1030 − 40 = 1930 MW, 64.3 %; electricity 34 %.
+- L2-12: 12.5 GWh of fuel; 0.52 · 12.5 = 6.5 GWh. Useful energy 11.25 and 4.75 GWh, electricity 3.375 and 4.75 GWh, heat 7.875 GWh.
+- Diagram widths are to scale (0.3 and 0.08 units per MW); the missing numbers are named as missing in the descriptions.
+- Compared with the Finnish text, options, feedback, hints and solutions sentence by sentence: the physics is the same. Exactly one option is right in each multiple-choice task.
 - Hash the same at the start and the end.

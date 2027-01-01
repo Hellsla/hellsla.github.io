@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 20a03a0400c91d0c
+CONTENT-HASH: b82063f69ec2a763
 
 ## Blocking
 None.
@@ -8,4 +8,9 @@ None.
 None.
 
 ## Checked
-- Kierros 3, yksi korjattu virke (solutions.md:104): metrin kappale pitenee 50 K:lla noin millimetrin (teräs 0,60, kupari 0,85, alumiini 1,15 mm). Muu sisältö on sama kuin kierroksella 2.
+- Erotus: uudet L1-10, L2-12 ja L2-13 sekä yhden reason_prompt-kysymyksen sanamuoto, joka ei muuta fysiikkaa.
+- L1-10: heikommat sidokset, suurempi keskimääräisen etäisyyden kasvu; tasolle sopiva selitys.
+- L2-12: vain oikeassa vaihtoehdossa muuttuu pelkkä alkupituus.
+- L2-13 laskettu uudelleen: 0,69/0,50 = 1,38 mm/m ja 1,02/1,00 = 1,02 mm/m. Jaettuna 60 K:lla saadaan 23 ja 17 · 10⁻⁶ 1/K, samat kuin MAFY-arvot. Pyöristys 1,4 mm/m mahtuu toleranssiin.
+- Verrattu suomenkieliseen lause lauseelta: fysiikka ja luvut ovat samat.
+- Hash the same at the start and the end.

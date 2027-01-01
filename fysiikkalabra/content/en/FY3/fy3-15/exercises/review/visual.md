@@ -1,16 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: f6328177283d2c91
+VERDICT: PASS
+CONTENT-HASH: 335e42ddeb0176e9
 
 ## Blocking
-- [Major] solutions.md fy3-15-L1-10 Reasonableness (task 14-10) — the sentence starts with a display block "800 − 80 − 400 − 8 = 312 MW" and continues below it "of electricity, that is …"; the chain names no quantity — the sentence is broken in two and hard to read — write "The electric power is $P_\text{e} = 800\,\text{MW} - 80\,\text{MW} - 400\,\text{MW} - 8\,\text{MW} = 312\,\text{MW}$, so the efficiency is $39\,\%$, a usual value for a condensing power plant." (inline; the Finnish has the same structure).
-
-## Polish
 None.
 
+## Polish
+- [Minor] solutions.md fy3-15-L1-10 Reasonableness — the terms of "800 − 80 − 400 − 8 = 312 MW" have no unit and the sentence starts with a bare number — write "The electric power is $(800 - 80 - 400 - 8)\,\text{MW} = 312\,\text{MW}$, that is …".
+- [Minor] solutions.md fy3-15-L2-11, L2-12 — Finnish subscripts in English: $P_\text{s}$ (sähkö) and $\eta_\text{y}$ (yhteistuotanto) — use $P_\text{e}$ and $\eta_\text{CHP}$.
+- [Minor] solutions.md fy3-15-L1-04 Reasonableness — a display block with a trailing comma splits the sentence — set the sum inline.
+
 ## Checked
-- Own element captures of L1-10, L2-11, L2-12 from the current preview page at 390 px, every hint, feedback and solution open; opened and read.
-- Same cards at 360 px: measured only (no element past the card, no KaTeX error). Also both Sankey figures at 2x (widths consistent with values, legible) and the changed solutions of fy3-15-L1-04 and L2-09 at desktop width; L3-03's changed last sentence read in the diff only.
-- 1280 px captures not opened.
+- Own element captures of L1-10, L2-11, L2-12 (both Sankey figures included), L1-04 and L2-09 from the current preview at 390 px, everything open; L3-03 at 1280 px. All opened and read.
+- L1-10 Reasonableness is now one inline sentence (previous Major fixed).
+- 360 px: measured only (no element past the card, no KaTeX error).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5
