@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fec89d76dff534dc
+CONTENT-HASH: eb087eead68de48c
+SCOPE: delta added-exercise from 9dee3e82fc7d1350 base 1570e6eddaa6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/en/FY3/fy3-10/exercises/exercises.json:437 — "vacuum jar" — "vacuum bell jar", as in the figure label and description.
 
 ## Checked
-- Delta: unrounded intermediate values (12.2868, 5.3183, 105.45, 12.516) reproduce the printed results; steps unchanged.
-- "Keeps the precision to the ones place" now states the significant-figure reason correctly.
-- "Read from the line two points" is clearer; judged from the packet diff; captures not opened.
+- L1-10, L2-11, L2-12: particle-level reasoning with misconception distractors; levels fit.
+- vacuum-balloon gives the situation without disclosing the answer; legible at 360 px.

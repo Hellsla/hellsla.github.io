@@ -1,18 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: e1e3e94ef4480025
+VERDICT: FAIL
+CONTENT-HASH: f6328177283d2c91
 
 ## Blocking
+- [Major] solutions.md fy3-15-L1-10 Reasonableness (task 14-10) — the sentence starts with a display block "800 − 80 − 400 − 8 = 312 MW" and continues below it "of electricity, that is …"; the chain names no quantity — the sentence is broken in two and hard to read — write "The electric power is $P_\text{e} = 800\,\text{MW} - 80\,\text{MW} - 400\,\text{MW} - 8\,\text{MW} = 312\,\text{MW}$, so the efficiency is $39\,\%$, a usual value for a condensing power plant." (inline; the Finnish has the same structure).
 
 ## Polish
-- [Minor] solutions.md fy3-15-L1-03, Given — still "radiation power per unit area" while the Answer now says "intensity" — "intensity (power per unit area) I".
-- [Minor] solutions.md fy3-15-L2-05, Substitution — at both widths the first quotient becomes a box and "(2021)," starts the next line — give the three years the same inline form or one display row each.
-- [Minor] fy3-15-L2-05 — the table has E_fuel, E_electricity, E_district heating but the solution uses E_o, E_s, E_k (Finnish-derived) — use matching subscripts when the set is next edited.
+None.
 
 ## Checked
-- Delta: the changed tasks and solutions L1-03, L1-05, L2-04, L2-05, L3-05.
-- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-05 also at 1280 px.
-- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
-- Hash run at start and end, unchanged.
+- Own element captures of L1-10, L2-11, L2-12 from the current preview page at 390 px, every hint, feedback and solution open; opened and read.
+- Same cards at 360 px: measured only (no element past the card, no KaTeX error). Also both Sankey figures at 2x (widths consistent with values, legible) and the changed solutions of fy3-15-L1-04 and L2-09 at desktop width; L3-03's changed last sentence read in the diff only.
+- 1280 px captures not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

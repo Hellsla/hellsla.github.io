@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 9c44f8e1bfdfd814
+CONTENT-HASH: 050465223cf43bff
+SCOPE: delta added-exercise from 9c44f8e1bfdfd814 base 3580634cb190
 
 ## Blocking
 None.
@@ -8,4 +9,5 @@ None.
 None.
 
 ## Checked
-Kierros 6: L2-06: 10,1/5,8 = 1,741 ≈ 1,7. Kahdella numerolla on vain lasku 5,8 K (10,1 K on kolmella), joten uusi perustelu on oikein. Vastaus vastaa sijoitusta; tarkistuksen luvut 10,1/60,0 = 0,168 ja 5,8/34,4 = 0,169 täsmäävät.
+- L1-11: temperature is a property of the particle set, pressure comes from collisions; the student's conclusion (higher pressure in B) is true and the feedback says so. One right option.
+- Figure two-vessels (rendered): 8 particles in each, equal vessels; mean square of arrow lengths 490 (A) and 2050 (B), so the mean kinetic energy in B is larger, as the task needs.

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9c44f8e1bfdfd814
+CONTENT-HASH: 050465223cf43bff
+SCOPE: delta added-exercise from 9c44f8e1bfdfd814 base 3580634cb190
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises/exercises.json:178 — fy3-3-L1-11, third option: "enemmän kuin ennen" has no "before" (A and B are compared). — "Vika on syyssä: hiukkaset laajenevat lämmetessään, ja siksi ne painavat seinämiä enemmän."
 
 ## Checked
-L2-06:n vastausrivi (solutions.md): merkitsevien numeroiden perustelu viittaa vain laskuun 5,8 K (kaksi numeroa); sopii vastaukseen 1,7 ja sijoitukseen.
+- L1-11: level, fit, distractors and own feedback, model answer.
+- two-vessels figure legible at 360 px, gives no answer.

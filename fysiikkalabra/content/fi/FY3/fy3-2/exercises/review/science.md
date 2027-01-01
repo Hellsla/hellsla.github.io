@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 14151866874597b3
+CONTENT-HASH: 4ffe770f71b2d72c
+SCOPE: delta added-exercise from 14151866874597b3 base c623fb1d07b4
 
 ## Blocking
 None.
@@ -8,4 +9,7 @@ None.
 None.
 
 ## Checked
-Delta: muuttuneet rivit; 60/588,6 ≈ 0,10, W2/W1 = 4, keskivoima 60 J / 2,0 m = 30 N, terästehtävä noin 18 kJ; vastaukset ennallaan.
+- L1-10: C and D do work (friction negative), A has no displacement, B gravity is perpendicular to the circular motion; exactly one right option, every feedback right.
+- Figure work-cases (rendered): force directions, motion arrows and description agree with the text; no verdict given away.
+- L2-10: on level ground weight and normal force are perpendicular to the motion, rope force and friction are not; one right option.
+- No cos α needed, so the scope (FY4) is respected.

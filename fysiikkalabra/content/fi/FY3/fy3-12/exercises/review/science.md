@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: ec0bf0bc00d3232d
+CONTENT-HASH: bef8f38db0dc02db
+SCOPE: delta added-exercise from ec0bf0bc00d3232d base c623fb1d07b4
 
 ## Blocking
 None.
@@ -8,4 +9,6 @@ None.
 None.
 
 ## Checked
-Kierroksen 2 muutokset. L2-08: alat 2,0; 8,0; 80; 90 m² ja tehot 60; 216; 288; 459 W, joten yläpohja on oikea syy. L3-04: sulanut alue jäättömäksi oletettuna antaa yhä ylärajan. L1-08: yksi oikea vaihtoehto.
+- L1-10: handle conduction, water convection, hand beside the plate mainly radiation ("pääasiassa" is stated); one right option, feedback right.
+- Figure pot-modes (rendered): handle clear of the plate, water up in the middle and down at the sides, hand at the side; no mechanism named.
+- L2-10: outgoing radiation falls, internal energy starts to grow, temperature and radiation rise, new balance: 3–1–2–4 is the only causal order; constant absorbed solar power is stated.

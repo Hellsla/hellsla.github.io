@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b09726ec1d27b818
+CONTENT-HASH: 38a60c39a012f6ee
+SCOPE: delta added-exercise from b09726ec1d27b818 base 1570e6eddaa6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the reason for two figures in the kettle answer now rests on 2.0 kW and 90 s.
-- L3-04: answer 19 J (calculated 18.72 J) lies within the 3 % tolerance of the key 18.7.
-- "Reading the table" and "string" now match the task texts.
-- Judged from the packet diff; captures not opened.
+- L1-11 and L2-09: heat versus internal energy, matching the lesson's misconception; feedback names each error.
+- Solutions follow from the principle; neither repeats the worked example.
