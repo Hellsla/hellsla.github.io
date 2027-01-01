@@ -8,7 +8,7 @@ Sivusto tallentaa työsi vain tämän laitteen selaimeen. Esimerkiksi ratkaisusi
 
 Harjoitusten laskurit: selain muistaa vain, montako rutiinitehtävää olet yrittänyt ja montako meni heti oikein (montako oikein, ei vastauksia). Laskurit ovat vain tämän laitteen selaimessa. Niitä ei lähetetä minnekään. Voit poistaa ne harjoitussivun painikkeella Poista harjoitusten tiedot.
 
-<p>Selain muistaa jokaisesta tehtävästä, ratkaisitko sen itse, vihjeen avulla vai katsottuasi ratkaisun. Se muistaa myös, milloin harjoittelit viimeksi. Näiden avulla sivu ehdottaa kertausta. Tiedot ovat vain tämän laitteen selaimessa. Niissä ei ole nimeäsi eikä tekstejäsi, eikä niitä lähetetä minnekään.</p>
+<p>Selain muistaa jokaisesta tehtävästä, ratkaisitko sen itse, vihjeen avulla vai katsottuasi ratkaisun. Se muistaa myös, milloin harjoittelit viimeksi. Lisäksi selain muistaa, kuinka monta kertaa vastasit väärin ja mitkä kohdat menivät väärin. Se muistaa, mitkä vihjeet ja ratkaisut avasit. Se muistaa myös, mitä harjoiteltavaa sivu ehdotti ja mitkä ehdotukset ohitit. Näiden avulla sivu ehdottaa kertausta. Tiedot ovat vain tämän laitteen selaimessa. Niissä ei ole nimeäsi eikä tekstejäsi, eikä niitä lähetetä minnekään.</p>
 
 Voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon laitteellesi. Tiedoston voi avata toisella laitteella. Tiedostossa ovat kaikkien opintojaksojen työt, FY9-kurssin tehtäväkirjaus, harjoittelutiedot, käsitekorttien eteneminen ja viimeksi avattu luku. Siinä ei ole nimeäsi eikä yhteystietojasi. Tämä tiedosto ei ole palautus. Palautat työn opintojakson omalla työtiedostolla.
 
