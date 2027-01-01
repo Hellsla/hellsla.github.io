@@ -314,5 +314,5 @@ Assess your answer: (1) you say that the total energy is conserved, (2) you use 
 **Formula:** $E_\text{h} = \dfrac{n_\text{h}}{n}\, E_\text{o}$, where $n_\text{h}$ is the width of the asked branches and $n$ the width of the incoming arrow
 **Conversions:** The ratio of the squares has no unit, and the energy is already in megajoules, so no conversions are needed.
 **Substitution:** $E_\text{h} = \dfrac{7 + 6}{20} \cdot 400\,\text{MJ} = 260\,\text{MJ}$
-**Answer:** $260\,\text{MJ}$ leaves with the exhaust gases and the cooling. The useful energy is “moving the car” ($5$ squares, that is $100\,\text{MJ}$); the other three branches are losses.
+**Answer:** The exhaust gases and the cooling carry away $260\,\text{MJ}$. The useful energy is “moving the car” ($5$ squares, that is $100\,\text{MJ}$); the other three branches are losses.
 **Reasonableness:** $13$ squares out of $20$ is about two thirds, and $260\,\text{MJ}$ is about two thirds of $400\,\text{MJ}$.

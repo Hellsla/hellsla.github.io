@@ -809,7 +809,7 @@
         "data",
         "reasoning"
       ],
-      "answer": "The number in claim 1 is correct, but the conclusion is wrong. The main gases of air, nitrogen and oxygen, absorb hardly any thermal radiation, so it is precisely the few greenhouse gas molecules that decide. Even a small concentration can therefore have a large effect. The reasoning in claim 2 is faulty: the natural phenomenon exists and is necessary, but it does not follow that adding gas would be meaningless. The concentration has grown to about one and a half times, and the increase comes mainly from the carbon of fossil fuels, so the effect gets stronger.",
+      "answer": "The number in claim 1 is correct, but the conclusion is wrong. The main gases of air, nitrogen and oxygen, absorb hardly any thermal radiation, so it is precisely the few greenhouse gas molecules that matter. Even a small concentration can therefore have a large effect. The reasoning in claim 2 is faulty: the natural phenomenon exists and is necessary, but it does not follow that adding gas would be meaningless. The concentration is now about one and a half times what it was, and the increase comes mainly from the carbon of fossil fuels, so the effect gets stronger.",
       "unit": "",
       "tolerance": 0.02,
       "hints": [
@@ -824,7 +824,7 @@
         "data",
         "reasoning"
       ],
-      "answer": "It is correct that the emissions of solar power are much smaller than those of natural gas. One number is not enough, however: solar power is not even the lowest-emission of these three, it produces no electricity at night and very little in winter, and large solar parks need a lot of land. A better argument: solar power reduces emissions when it replaces electricity produced with natural gas, the panels can be placed on roofs so no new land is needed, and they use no fuel. In addition, adjustable production or storage is needed for winter and night.",
+      "answer": "It is correct that the emissions of solar power are much smaller than those of natural gas. One number is not enough, however: solar power does not even have the lowest emissions of these three, it produces no electricity at night and very little in winter, and large solar parks need a lot of land. A better argument: solar power reduces emissions when it replaces electricity produced with natural gas, the panels can be placed on roofs so no new land is needed, and they use no fuel. In addition, adjustable production or storage is needed for winter and night.",
       "unit": "",
       "tolerance": 0.02,
       "hints": [

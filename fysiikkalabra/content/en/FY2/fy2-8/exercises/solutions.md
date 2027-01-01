@@ -441,11 +441,11 @@ The number also concerns only electricity, not all energy use, for example trans
 ## fy2-8-L1-10
 **Find:** the reason for the strengthening of the greenhouse effect.
 **Principle:** Greenhouse gases absorb the thermal radiation of the ground and radiate part of it back. Burning fossil carbon adds to their amount.
-**Model answer:** The carbon in coal has been underground for millions of years, and burning it produces carbon dioxide into the atmosphere. Carbon dioxide absorbs the thermal radiation sent out by the ground, so heat escapes into space more slowly than before and the Earth warms up.
+**Model answer:** The carbon in coal has been underground for millions of years, and burning it releases carbon dioxide into the atmosphere. Carbon dioxide absorbs the thermal radiation sent out by the ground, so heat escapes into space more slowly than before and the Earth warms up.
 
 ## fy2-8-L2-13
 **Find:** a step-by-step explanation and how wood is different.
-**Principle:** The carbon of fossil fuel adds carbon dioxide to the atmosphere, and it absorbs the thermal radiation of the ground.
+**Principle:** Burning fossil fuel adds carbon dioxide to the atmosphere, and carbon dioxide absorbs the thermal radiation of the ground.
 **Model answer:** The carbon in natural gas has been underground for millions of years. When it burns, it combines with oxygen and becomes carbon dioxide, which ends up in the atmosphere. Carbon dioxide lets most of the Sun's radiation through but absorbs the thermal radiation sent out by the ground and radiates part of the energy back. So heat escapes into space more slowly and the average temperature of the Earth rises. Burning wood also releases carbon dioxide at once. However, the carbon of the wood was bound from the air into it in recent decades, and new growth can bind it back. This takes decades and requires that the forest really grows again. In addition, harvesting and transporting wood cause emissions.
 
 Assess your answer: (1) all stages of the chain are in the correct order, (2) you mention thermal radiation, (3) you say that burning wood also releases carbon dioxide, (4) you explain why wood is still different.
@@ -453,7 +453,7 @@ Assess your answer: (1) all stages of the chain are in the correct order, (2) yo
 ## fy2-8-L3-07
 **Find:** an assessment of each claim with justifications.
 **Principle:** Of the gases of the air, only greenhouse gases absorb thermal radiation significantly, and their amount affects how easily heat can escape.
-**Model answer:** The number in claim 1 is correct, but the conclusion is wrong. The main gases of air, nitrogen and oxygen, absorb hardly any thermal radiation, so it is precisely the few greenhouse gas molecules that decide. Even a small concentration can therefore have a large effect. The reasoning in claim 2 is faulty: the natural phenomenon exists and is necessary, but it does not follow that adding gas would be meaningless. The concentration has grown to about one and a half times, and the increase comes mainly from the carbon of fossil fuels, so the effect gets stronger.
+**Model answer:** The number in claim 1 is correct, but the conclusion is wrong. The main gases of air, nitrogen and oxygen, absorb hardly any thermal radiation, so it is precisely the few greenhouse gas molecules that matter. Even a small concentration can therefore have a large effect. The reasoning in claim 2 is faulty: the natural phenomenon exists and is necessary, but it does not follow that adding gas would be meaningless. The concentration is now about one and a half times what it was, and the increase comes mainly from the carbon of fossil fuels, so the effect gets stronger.
 
 Assess your answer: (1) you assess both claims, (2) you separate what is correct in a claim, (3) you justify with thermal radiation, (4) you use the concentrations given.
 
@@ -467,6 +467,6 @@ Assess your answer: (1) there are at least three arguments, (2) emissions are me
 ## fy2-8-L3-08
 **Find:** an assessment of the argument and a better argument.
 **Principle:** The emission factor describes only the climate effect. In an energy choice you also weigh, for example, availability, land use, waste, safety and price.
-**Model answer:** It is correct that the emissions of solar power are much smaller than those of natural gas. One number is not enough, however: solar power is not even the lowest-emission of these three, it produces no electricity at night and very little in winter, and large solar parks need a lot of land. A better argument: solar power reduces emissions when it replaces electricity produced with natural gas, the panels can be placed on roofs so no new land is needed, and they use no fuel. In addition, adjustable production or storage is needed for winter and night.
+**Model answer:** It is correct that the emissions of solar power are much smaller than those of natural gas. One number is not enough, however: solar power does not even have the lowest emissions of these three, it produces no electricity at night and very little in winter, and large solar parks need a lot of land. A better argument: solar power reduces emissions when it replaces electricity produced with natural gas, the panels can be placed on roofs so no new land is needed, and they use no fuel. In addition, adjustable production or storage is needed for winter and night.
 
 Assess your answer: (1) you say what in the argument is correct, (2) you name what is missing from it, (3) the better argument has at least three reasons.

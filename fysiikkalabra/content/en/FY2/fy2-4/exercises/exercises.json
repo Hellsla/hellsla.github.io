@@ -131,7 +131,7 @@
     {
       "id": "fy2-4-L1-10",
       "level": 1,
-      "text": "The efficiency of an electric motor is $85\\,\\%$. Which best explains where the remaining $15\\,\\%$ of the energy the motor takes goes?",
+      "text": "The efficiency of an electric motor is $85\\,\\%$. Which option best explains what happens to the remaining $15\\,\\%$ of the energy the motor takes in?",
       "kind": [
         "concept"
       ],
@@ -146,7 +146,7 @@
           "correct": true
         },
         {
-          "text": "It is used up into the electric current, because the current gets smaller as it goes through the motor.",
+          "text": "It is used up by the electric current, because the current gets smaller as it goes through the motor.",
           "feedback": "The same current that goes into the motor also comes out of it; energy is transferred, but the current is not used up."
         },
         {
