@@ -110,6 +110,8 @@
     panel.setAttribute('role', 'region'); panel.setAttribute('aria-labelledby', h.id);
     head.append(h, x); goals.append(...ch.goals.slice(0, map.goals.length).map((text, i) => goalRow(ch, map, i + 1, text, all)));
     panel.replaceChildren(head, goals);
+    // a chapter title may have a formula ("$pV = nRT$"): the page's KaTeX rendered only what was there on load
+    if (map.title.includes('$') && window.renderMathInElement) window.renderMathInElement(h, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false });
   };
 
   // the grid of omaarvio.js: every cell placed by hand, so that a button can lie over a chapter's whole column
