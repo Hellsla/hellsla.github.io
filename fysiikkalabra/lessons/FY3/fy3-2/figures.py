@@ -2,6 +2,10 @@
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, \
     ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, GLASS, COPPER, fi
 import herolib as H
+import pathlib, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "FY10"))
+import people as P  # noqa: E402  (the detailed style of the people, B 1106)
 
 
 def backpack(f, x, y):
@@ -219,6 +223,31 @@ def pull_steps():
 
 
 
+def weightlifter(f, x, floor, h, bar_y):
+    """A person (people.py) holding a bar still overhead: the wide grip's fists are closed round the bar, which is drawn
+    between the arms and the fingers. Returns the x of the two hands."""
+    s = h / 500.0
+    by = (bar_y - floor) / s                                   # the bar in the person's own frame
+    lk = P.look("light", "brown", "short", "blue", "dark", collar=False)
+    arms = [((-52, -370), (-94, -446), (-92, by + 20), -90), ((52, -370), (94, -446), (92, by + 20), -90)]
+    f.add(P.front(x, floor, h, lk, arms=arms, outline=2.4))
+    f.line(x - 100, bar_y, x + 100, bar_y, INK, 6, cap="round")
+    for px in (x - 88, x + 74):
+        f.rect(px, bar_y - 30, 14, 60, IRON, INK, 2, 3)
+    skin, sw = P.SKIN[lk["skin"]], 2.2 / s
+    g = ""
+    for sgn in (-1, 1):
+        # the fist: back of the hand below the bar, four fingers curled over it, the thumb across them from the inside
+        g += P._p(f"M{sgn * 92 - 19},{by - 12} Q{sgn * 92 - 21},{by + 18} {sgn * 92 - 10},{by + 24} H{sgn * 92 + 10} "
+                  f"Q{sgn * 92 + 21},{by + 18} {sgn * 92 + 19},{by - 12} Z", skin[0], sw)
+        for k in range(4):
+            g += f'<rect x="{sgn * 92 - 20 + 10 * k}" y="{by - 20}" width="10" height="24" rx="5" fill="{skin[0]}" stroke="{P.OUT}" stroke-width="{sw:.1f}"/>'
+        g += P._p(f"M{sgn * 92 - sgn * 19},{by + 14} Q{sgn * 92 - sgn * 22},{by - 2} {sgn * 92 - sgn * 8},{by + 2} "
+                  f"Q{sgn * 92 + sgn * 6},{by + 10} {sgn * 92 - sgn * 4},{by + 16} Z", skin[0], sw)
+    f.add(P._place(x, floor, h, g))
+    return x - 92 * s, x + 92 * s
+
+
 def work_cases():
     """Task figure (fy3-2-L1-10, no lesson.md block): four situations A–D. The named force is red (it touches the body it
     acts on, B 820), the motion arrow muted. A: the barbell is held still, B: a satellite on a circular orbit, C: a sled
@@ -233,15 +262,12 @@ def work_cases():
     for x, y, t in ((14, 30, "A"), (314, 30, "B"), (14, 352, "C"), (314, 352, "D")):
         f.tex(x, y, r"\textbf{" + t + "}", "start", size=32)
     # A: the bar held still above the head
-    H.person(f, 150, 278, sc=0.6, arms="up")
-    bar = 278 - 334 * 0.6 - 10                               # just above the hands
-    f.line(40, bar, 260, bar, INK, 6, cap="round")
-    for x in (44, 232):
-        f.rect(x, bar - 30, 14, 60, IRON, INK, 2, 3)
-    for x in (108, 192):                                    # beside each hand, where it pushes the bar up
+    bar = 44                                                 # the plates stay clear of the letter A
+    weightlifter(f, 150, 276, 214, bar)
+    for x in (95, 205):                                     # beside each hand, where it pushes the bar up
         f.arrow(x, bar + 74, x, bar + 3, HOT, 5, 20)
-    f.tex(96, bar + 52, "F", "end", HOT)
-    f.tex(204, bar + 52, "F", "start", HOT)
+    f.tex(83, bar + 52, "F", "end", HOT)
+    f.tex(217, bar + 52, "F", "start", HOT)
     f.tex(150, 300, r"\text{paikallaan}", "middle", size=26)
     # B: the satellite at the top of its orbit
     H.earth(f, "fy32wc", 450, 202, 44)

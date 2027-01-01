@@ -338,6 +338,7 @@ def pot_modes():
         head(f, cx_up, 214, "up", HEAT, 20)
         head(f, cx_dn, 256, "down", WHITE, 20)
     # C: an open hand beside the plate, palm towards it: drawn as round strokes, ink first, skin on top
+    f.add('<g transform="translate(22,388) scale(0.82) translate(-22,-388)">')     # clear of the stove and the plate
     f.path("M22,388 L64,350", stroke=INK, w=40)
     f.path("M24,386 L62,352", stroke=COLD, w=35)
     strokes = (("M80,332 L90,316", 46), ("M68,316 L70,270", 14), ("M83,310 L86,256", 14), ("M98,310 L104,260", 14),
@@ -346,6 +347,7 @@ def pot_modes():
         f.path(d, stroke=INK, w=w + 5, extra='stroke-linecap="round"')
     for d, w in strokes:
         f.path(d, stroke=SAND_LIGHT, w=w, extra='stroke-linecap="round"')
+    f.add("</g>")
     # letters on white discs with leaders
     def mark(x, y, t, to):
         f.line(x, y, to[0], to[1], INK, 1.5)
@@ -354,7 +356,7 @@ def pot_modes():
         f.tex(x, y, r"\textbf{" + t + "}", "middle", size=30)
     mark(520, 84, "A", (500, 152))
     mark(150, 70, "B", (236, 170))
-    mark(40, 190, "C", (80, 296))
+    mark(40, 190, "C", (70, 313))
     f.tex(520, 40, r"\text{metallikahva}", "middle", size=28)
     f.tex(305, 396, r"\text{kuuma levy}", "middle", size=28)
     return f.svg()

@@ -32,6 +32,36 @@ def particle(f, x, y, r, color, ang, speed, ok=None):
         f.arrow(x + c * (r + 2), y + s * (r + 2), x + c * (r + 2 + speed), y + s * (r + 2 + speed), INK, 2, 9)
 
 
+def _gap(a, b, c, d):
+    """The shortest distance between the segments ab and cd (0 when they cross)."""
+    def side(p, q, r): return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    def to(p, q, r):
+        dx, dy = r[0] - q[0], r[1] - q[1]
+        t = max(0, min(1, ((p[0] - q[0]) * dx + (p[1] - q[1]) * dy) / (dx * dx + dy * dy)))
+        return math.hypot(p[0] - q[0] - t * dx, p[1] - q[1] - t * dy)
+    if side(a, b, c) * side(a, b, d) < 0 and side(c, d, a) * side(c, d, b) < 0:
+        return 0
+    return min(to(a, c, d), to(b, c, d), to(c, a, b), to(d, a, b))
+
+
+def apart(seed, n, place, reach, clear=15, dist=24, tries=100000):
+    """n particles (x, y, angle) whose discs with their arrows (centre to tip, `reach` long) stay `clear` apart, so that
+    no arrow touches another arrow or particle; the directions step by the golden angle, the seed is fixed."""
+    rnd, done = random.Random(seed), []
+    for _ in range(tries):
+        ang = len(done) * 2.399
+        p = place(rnd.uniform(-1, 1), rnd.uniform(-1, 1), ang)
+        if p is None:
+            continue
+        tip = (p[0] + math.cos(ang) * reach, p[1] + math.sin(ang) * reach)
+        if any(math.hypot(p[0] - q[0], p[1] - q[1]) < dist or _gap(p, tip, q, t) < clear for q, t, _a in done):
+            continue
+        done.append((p, tip, ang))
+        if len(done) == n:
+            return [(q[0], q[1], a) for q, _t, a in done]
+    raise RuntimeError("could not place the particles")
+
+
 def glass(f, fid):
     f.defs_add(f'<radialGradient id="{fid}" cx="0.38" cy="0.32" r="0.8"><stop offset="0" stop-color="#ffffff"/>'
                f'<stop offset="0.7" stop-color="#eef5f9"/><stop offset="1" stop-color="#d0e6fb"/></radialGradient>')
@@ -201,15 +231,19 @@ def vacuum_balloon():
     bx, by, rx, ry = 250, 196, 98, 104
     f.add(f'<ellipse cx="{bx}" cy="{by}" rx="{rx}" ry="{ry}" fill="#f2a69c" fill-opacity="0.35" stroke="{INK}" stroke-width="3"/>')
     f.path(f"M{bx - 10},{by + ry + 14} L{bx + 10},{by + ry + 14} L{bx},{by + ry} Z", INK, INK, 2)
-    inside = scatter(4, 20, lambda x, y: (bx + x * (rx - 22), by + y * (ry - 22)) if math.hypot(x, y) < 1 else None, 24)
-    for k, (x, y) in enumerate(inside):
-        particle(f, x, y, 6, AIR, k * 2.399, 13, lambda a, b: math.hypot((a - bx) / (rx - 5), (b - by) / (ry - 5)) < 1)
+    def place(u, v, ang):
+        x, y = bx + u * (rx - 13), by + v * (ry - 13)
+        tx, ty = x + math.cos(ang) * 21, y + math.sin(ang) * 21
+        inner = lambda a, b, m: math.hypot((a - bx) / (rx - m), (b - by) / (ry - m)) < 1
+        return (x, y) if inner(x, y, 13) and inner(tx, ty, 9) else None
+    for x, y, ang in apart(4, 20, place, 21):
+        particle(f, x, y, 6, AIR, ang, 13)
     for k, (x, y) in enumerate(((128, 130), (372, 118), (124, 300), (372, 290), (170, 66))):
         particle(f, x, y, 6, AIR, (0.4, 2.2, 5.6, 4.0, 0.2)[k], 13)
     f.tex(588, 30, r"\text{tyhjiökupu}", "end", size=28)
     f.line(450, 46, 370, 81, MUTED, 1.5); f.circle(369, 81, 3.5, MUTED)
-    f.tex(566, 214, r"\text{ilmapallo}", "end", size=28)
-    f.line(428, 214, 346, 206, MUTED, 1.5); f.circle(346, 206, 3.5, MUTED)
+    f.tex(446, 214, r"\text{ilmapallo}", "start", size=28)          # from the left, so every language meets its leader
+    f.line(440, 214, 346, 206, MUTED, 1.5); f.circle(346, 206, 3.5, MUTED)
     return f.svg()
 
 
