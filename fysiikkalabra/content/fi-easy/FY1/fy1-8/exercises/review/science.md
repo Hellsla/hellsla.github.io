@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6d06eeab04bc0a7a
+CONTENT-HASH: 56ccf19b3bdd1239
+SCOPE: delta added-exercise from 14e6ae97731e24fa base 1570e6eddaa6
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md:178 (L3-04) — the field now accepts 4, but the answer gives only about 3,8 — add that 4 is also accepted, because the difference 0,04 s has one significant figure.
+- solutions.md:217 and the `answer` of L3-06 — the uncertainty condition also seems to cover the case where d does not grow, where there is no difference to compare (same as in the Finnish set) — let it apply only to a decrease, and say "stays the same within the measurement uncertainty" for the other case.
+- solutions.md:212 (L2-08) — the refuting result does not mention measurement uncertainty, as L3-06 does (same as in the Finnish set) — add "within the measurement uncertainty".
 
 ## Checked
-- Delta review of the easy Finnish diff: the tolerances of L2-07 and L3-04.
-- L2-07: tolerance 4 % accepts 0,288–0,312 m/s. My least-squares slope is 0,2995 m/s, and through the origin 0,3005 m/s; a line read by eye can give 0,29 or 0,31, so the width suits a graph reading. The inverse 3,3 stays outside.
-- L3-04: 0,15 : 0,04 = 3,75; tolerance 7 % accepts 3,49–4,01, so 3,8 and the one-figure 4 pass. The difference 0,04 s has one figure and the solution calls the ratio rough, so the width is justified.
-- L3-04: the inverted ratio 0,267 stays far outside.
-- answers.py still gives 0,3 and 3,75; answers, units, data and solutions are unchanged.
+- Delta review of the added exercises (L2-08, L3-06) against the Finnish set that has a science PASS: same physics, data, answers, correct options and solution steps.
+- L2-08: independent, dependent and controlled variables and the reason for the hypothesis are kept.
+- L3-06: x is chosen and d measured, as in the figure description (image not opened); the causal chain stretch, force, launch speed, distance is kept.
 - Hash the same at the start and the end.

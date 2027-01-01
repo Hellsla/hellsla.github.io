@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d0ec8c154ba355d8
-SCOPE: delta added-exercise from e3b889e4210f8908 base 1570e6eddaa6
+CONTENT-HASH: 6fbe90922480eaec
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY1/fy1-2/exercises/exercises.json:404 — "niin monella ... kuin näytön lukemat antavat mahdollisuuden" is an incomplete, unnatural sentence for S2 readers — "Käytä vastauksessa niin monta merkitsevää numeroa kuin näytön lukujen tarkkuus sallii."
+- content/fi-easy/FY1/fy1-2/exercises/exercises.json:404 (task fy1-2-L2-10, "text") — "niin monella numerolla" drops the term "merkitsevä", so an S2 reader might count all digits — "Anna vastaus niin monella merkitsevällä numerolla."
 
 ## Checked
-- L1-11 and L2-10: levels fit; concept choice and watch-display data task do not repeat each other or the set.
-- Each distractor is one recognisable error with feedback naming it (27:14 read as 27,14 min gives 3,08).
-- Watch figure gives both values, legible, no speed disclosed; solution follows step by step.
-- Delta only: the added tasks; text read from the packet, figures seen in the Finnish captures.
+- The corrected instruction is natural, short-sentence Finnish; the incomplete phrase from the previous Polish is gone.
+- It leaves the choice of significant figures to the student and does not disclose the count or the answer.
+- The solution (solutions.md, fy1-2-L2-10) justifies the three figures, which matches the instruction.
+- Delta only: this sentence and its task; no captures opened.

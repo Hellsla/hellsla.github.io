@@ -1,16 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: d0ec8c154ba355d8
+VERDICT: PASS
+CONTENT-HASH: 6fbe90922480eaec
 
 ## Blocking
-- [Major] exercises/exercises.json L2-10 (card 2-21) question: "niin monella merkitsevällä numerolla kuin näytön lukemat antavat mahdollisuuden" is clumsy, unfinished phrasing, hard for a plain-language reader — it is the core instruction of the task — "Mikä on juoksijan keskinopeus? Päättele näytön luvuista, kuinka monta merkitsevää numeroa vastaukseen sopii, ja anna vastaus niin monella numerolla."
 
 ## Polish
-- none
 
 ## Checked
-- Delta, new tasks only: own 390 px element renders of the current preview build, cards 2-11, 2-21, every hint, answer, solution and choice feedback open; figures judged there; no KaTeX errors or card overflow.
-- 1280 px captures and contact sheets not opened (scope).
-- Disclosure: a text search showed me one line of the pedagogy report naming this sentence; I had already noted it from the render.
+- Delta, round 2: only the corrected instruction of L2-10 (card 2-21), which resolves the previous Major finding: the Finnish is natural and clear.
+- Capture opened: review/shots/fy1-2-open-exercises-L2-1280-11.png (current for this hash): question, watch figure and choices fit the card, no clipping.
+- No 390 px capture, contact sheets or other tasks opened (scope).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
