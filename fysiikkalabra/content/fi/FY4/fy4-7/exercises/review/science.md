@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9e8c52aaefe92389
+CONTENT-HASH: b6e02b29bf10e668
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review, round 3: only the term oppilas → opiskelija changed in one place (the diver's mechanical energy); its numbers and the error to find are the same.
+- L2-11 statement 2: a push around a loop back to the start; friction work is negative throughout, so "true" holds.
+- L2-11 statement 3 feedback: "itseisarvoltaan yhtä suuri" is right for signed work and settles the previous Polish item.
+- Mode: delta; only the changed parts were judged, the rest stands on the previous PASS. Captures not opened. Hash the same at the start and the end.

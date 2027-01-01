@@ -93,14 +93,12 @@
       const st = tickState(); Object.keys(st.done).forEach((id) => { if (inScope(scope, id)) delete st.done[id]; }); st.log = st.log.filter((r) => !inScope(scope, r[0])); if (Object.keys(st.done).length || st.log.length) set(K.done, st); else drop(K.done); },
   });
 
-  // ---- learning guidance trial (work queue 115): the practice records of harjoittelu.js, only where the trial is on ----
+  // ---- learning guidance (work queue 115): the practice records of harjoittelu.js ----
   // A backup carries each task's outcome, days and history; a QR packet (compact) only the outcome and the day last practised.
   // Today's notes of hints and solutions seen (day) stay on the device they were made on.
   const PK = 'ruukkilabra:harjoittelu', OUTCOME = /^(own|hint|sol|todo|saved)$/, DAY = /^\d{4}-\d\d-\d\d$/;
-  const trial = () => { try { return localStorage.getItem('ruukkilabra:ohjaus-kokeilu') === '1'; } catch (e) { return false; } };
-  document.querySelectorAll('.ohjaus-vain').forEach((n) => { n.hidden = !trial(); });   // the privacy page's sentences about it
-  // null where the trial is off, or where the store is damaged or newer: then nothing is read, written or removed
-  const practice = () => { if (!trial()) return null; try { const raw = localStorage.getItem(PK); if (raw === null) return { v: 1, tasks: {} };
+  // null where the store is damaged or newer: then nothing is read, written or removed
+  const practice = () => { try { const raw = localStorage.getItem(PK); if (raw === null) return { v: 1, tasks: {} };
     const v = JSON.parse(raw); return is.obj(v) && v.v === 1 && is.obj(v.tasks) ? v : null; } catch (e) { return null; } };
   const rec = (r) => { if (!is.obj(r) || !OUTCOME.test(r.c) || !DAY.test(r.last)) return null; const o = { c: r.c, last: r.last };
     if (is.int(r.w, 1, 1e6)) o.w = r.w;

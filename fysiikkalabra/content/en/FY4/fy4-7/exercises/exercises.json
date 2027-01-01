@@ -143,6 +143,39 @@
           "feedback": "The unit of the expression is $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m/s}^2} = \\text{m}$, that is, it is the height to which a frictionless object rises from the speed $v$, like the rise height of the ramp in the theory of the chapter. The mass is missing, so it is not energy."
         }
       ]
+    },
+    {
+      "id": "fy4-7-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Which of the following forces is conservative?",
+      "answer": "Weight, because its work depends only on the height difference between the start and end points.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Weight, because its work depends only on the height difference between the start and end points.",
+          "feedback": "Correct: the work done by weight depends only on the height difference, not on the path. That is why weight has a potential energy.",
+          "correct": true
+        },
+        {
+          "text": "Sliding friction, because it has the same magnitude all the way.",
+          "feedback": "The longer the path, the larger the magnitude of the work of sliding friction. Mechanical energy turns into internal energy, and it cannot be recovered."
+        },
+        {
+          "text": "Air resistance, because it opposes the motion in both directions.",
+          "feedback": "Air resistance opposes the motion all the way, so its work depends on the path."
+        },
+        {
+          "text": "A push by hand, because the hand can bring the object back to its starting point.",
+          "feedback": "The size and direction of a push depend on the person pushing, not only on where the object is, so its work can differ between routes."
+        }
+      ],
+      "hints": [
+        "Compare two routes of different lengths between the same end points. Which force does the same work?"
+      ]
     }
   ],
   "level2": [
@@ -365,6 +398,60 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy4-7-L2-11",
+      "level": 2,
+      "kind": [
+        "concept"
+      ],
+      "text": "A book is lifted from the floor onto a shelf.\n\nDecide which statements are true and which are false.",
+      "answer": "1 true, 2 true, 3 true, 4 false",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "The work done by weight is the same whether the book is lifted straight up or along a long detour.",
+          "true": true,
+          "feedback": "True: the work of weight depends only on the height difference."
+        },
+        {
+          "text": "When the book is pushed around a loop on a table and back to the starting point, the total work of friction is not zero.",
+          "true": true,
+          "feedback": "True: friction opposes the motion all the way round the loop, so its work is negative all the time and does not cancel."
+        },
+        {
+          "text": "When the book is lifted and lowered back to the starting point, the total work of weight is zero.",
+          "true": true,
+          "feedback": "True: going up, the work of weight is negative, and going down it is equally large and positive."
+        },
+        {
+          "text": "Friction has a potential energy, because friction does work.",
+          "true": false,
+          "feedback": "False: doing work is not enough. Potential energy belongs only to a force whose work does not depend on the path."
+        }
+      ],
+      "hints": [
+        "Think about what changes if the path is made longer."
+      ]
+    },
+    {
+      "id": "fy4-7-L2-12",
+      "level": 2,
+      "text": "A box is slid across a floor from point A to point B along two routes. The straight route is $3.0\\,\\text{m}$ long and the winding route $5.0\\,\\text{m}$. The friction force of the floor on the box is $12\\,\\text{N}$ on both routes, and air resistance is neglected.\n\nHow much more mechanical energy turns into internal energy on the winding route than on the straight one?",
+      "answer": 24,
+      "unit": "J",
+      "tolerance": 0.02,
+      "figure": "fy4-7/reitit",
+      "mistakes": [
+        {
+          "value": 0,
+          "feedback": "The work of friction does not depend only on the end points. Calculate the work for each route separately."
+        }
+      ],
+      "hints": [
+        "Calculate the magnitude of the work of friction on each route."
+      ]
     }
   ],
   "level3": [

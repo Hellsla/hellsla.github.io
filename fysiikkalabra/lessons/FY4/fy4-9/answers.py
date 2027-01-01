@@ -74,4 +74,7 @@ assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3
 # the wrong choices: dt = 5 s (62 N), dt = 0,5 s (620 N), dt = 5 ms (6,2e4 N)
 p9 = 70 * math.sqrt(2 * 9.81 * 1.0)
 assert [decade(x) for x in (p9 / 5, p9 / 0.5, p9 / 0.005)] == [2, 3, 5]
+# Added exercise (work queue 115): the same momentum change in 2,0 ms and 80 ms
+_p = 0.060 * 4.0                                                                # Δp = m v = 0,24 kg·m/s
+a["fy4-9-L2-11"] = (_p / 2.0e-3) / (_p / 80e-3)                                 # F1/F2 = 120 N : 3,0 N = 40
 print(json.dumps(a))

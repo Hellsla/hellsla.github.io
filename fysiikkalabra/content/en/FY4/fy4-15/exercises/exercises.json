@@ -99,6 +99,39 @@
       "hints": [
         "The density is in the MAFY table *Tiheyksiä: Kaasujen tiheyksiä* (Densities: densities of gases)."
       ]
+    },
+    {
+      "id": "fy4-15-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "In what order is energy converted in a hydroelectric power station?",
+      "answer": "Potential energy of water → kinetic energy of water → rotational energy of the turbine → electrical energy",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Potential energy of water → kinetic energy of water → rotational energy of the turbine → electrical energy",
+          "feedback": "Correct: water high up flows down and turns the turbine, and the generator turns the rotation into electricity.",
+          "correct": true
+        },
+        {
+          "text": "Potential energy of water → kinetic energy of water → electrical energy → rotational energy of the turbine",
+          "feedback": "Electricity is made only when the rotating turbine turns the generator."
+        },
+        {
+          "text": "Electrical energy → rotational energy of the turbine → kinetic energy of water → potential energy of water",
+          "feedback": "This is how a pump works. A power station produces electricity from the energy of water, not the other way round."
+        },
+        {
+          "text": "Internal energy of water → kinetic energy of water → rotational energy of the turbine → electrical energy",
+          "feedback": "In a hydroelectric station the energy comes from the height of the water, not from its temperature."
+        }
+      ],
+      "hints": [
+        "In what form is the energy before the water moves?"
+      ]
     }
   ],
   "level2": [
@@ -347,6 +380,42 @@
           "text": "The power is the kinetic energy $\\tfrac{1}{2}mv^2$, with the mass taken as the air $\\rho A$ at the square metre.",
           "feedback": "The value $\\tfrac{1}{2}\\rho A v^2 \\approx 125\\,\\text{N}$ has the unit of force, not power. The mass is not $\\rho A$ but the mass passing through the square metre each second, $\\rho A v$, so the power is $\\tfrac{1}{2}\\rho A v^3 \\approx 1.7\\cdot10^{3}\\,\\text{W}$."
         }
+      ]
+    },
+    {
+      "id": "fy4-15-L2-12",
+      "level": 2,
+      "kind": [
+        "concept"
+      ],
+      "text": "Consider a wind turbine.\n\nDecide which statements are true and which are false.",
+      "answer": "1 true, 2 false, 3 true, 4 false",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "Moving air turns the rotor, and behind the rotor the air moves more slowly than in front of it.",
+          "true": true,
+          "feedback": "True: the air gives part of its kinetic energy to the rotor, so its speed decreases."
+        },
+        {
+          "text": "The rotor of the turbine can point in any direction relative to the wind, and the same amount of air still flows through it.",
+          "true": false,
+          "feedback": "False: much less air flows through a rotor that is sideways to the wind. That is why the nacelle is turned to face the wind."
+        },
+        {
+          "text": "The generator turns the rotational energy of the rotor into electrical energy.",
+          "true": true,
+          "feedback": "True: the generator works by electromagnetic induction."
+        },
+        {
+          "text": "The turbine produces electricity even if the air does not move.",
+          "true": false,
+          "feedback": "False: the energy of the electricity comes from the kinetic energy of the wind, and there is none when it is calm."
+        }
+      ],
+      "hints": [
+        "Follow the energy: where does it come from and where does it go?"
       ]
     }
   ],

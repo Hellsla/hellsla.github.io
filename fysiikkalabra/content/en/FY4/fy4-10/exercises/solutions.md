@@ -370,3 +370,8 @@ In the example the momentum of ball 1 changes by $-1.125\,\text{kg}\cdot\text{m/
 Kinetic energy is a scalar quantity that is never negative, and no law requires it to be conserved. When the collision is not elastic, the internal forces do work that deforms the bodies permanently and warms them: kinetic energy is changed into internal energy and sound. The total energy is conserved, the mechanical energy is not.
 
 Check and limitations: in a perfectly inelastic collision the conservation law gives $v' = \dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$, that is $-0.125\,\text{m/s}$, which agrees with the value $-0.13\,\text{m/s}$ the simulation shows. The simulation is a model: the balls are ideal, there is no friction and the values are shown rounded. In a real experiment friction and measurement uncertainty would cause small deviations.
+
+## fy4-10-L1-09
+**Find:** why the total momentum of the carts is conserved in the collision.
+**Principle:** Newton's third law and the impulse principle $\overline{F}\,\Delta t = \Delta \overline{p}$.
+**Model answer:** During the collision cart 1 pushes cart 2 with a force $\overline{F}$ and cart 2 pushes cart 1 with a force $-\overline{F}$ for exactly as long. So the impulses are equal and opposite, and the changes in the carts' momenta are equal and opposite. There are no horizontal external forces, so the sum of the momenta does not change.

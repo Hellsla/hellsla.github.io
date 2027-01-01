@@ -367,3 +367,8 @@ The change in the motion of the car is decided only by the forces that act on th
 **Substitution:** $\Delta t = 0.15\,\text{s} - 0.05\,\text{s} = 0.10\,\text{s}$
 **Answer:** $0.10\,\text{s}$; the points of the graph are $0.01\,\text{s}$ apart, so the time is read to about a hundredth of a second.
 **Reasonableness:** A collision of carts lasts a fraction of a second, and the force peaks ($4.0\,\text{N}$) halfway through the contact at $0.10\,\text{s}$, the middle of the interval $0.05\,\text{s}\ldots 0.15\,\text{s}$. The time is the same for both carts because the forces are a third-law pair.
+
+## fy4-3-L1-10
+**Find:** why a standing passenger leans forwards when the bus brakes.
+**Principle:** By Newton's first law, the velocity of an object changes only if the net force on it is not zero.
+**Model answer:** The friction of the floor and possibly a grip on a handrail slow the passenger, but the force acts first on the feet or hands. The upper body continues for a moment at its earlier velocity, so it moves ahead of the feet and the passenger leans forwards.

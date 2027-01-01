@@ -143,6 +143,39 @@
           "feedback": "Lausekkeen yksikkö on $\\tfrac{\\text{m}^2/\\text{s}^2}{\\text{m/s}^2} = \\text{m}$, eli se on korkeus, jolle kitkaton kappale nousee nopeudesta $v$, kuten rampin nousukorkeus luvun teoriassa. Massa puuttuu, joten se ei ole energiaa."
         }
       ]
+    },
+    {
+      "id": "fy4-7-L1-10",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Mikä seuraavista voimista on konservatiivinen?",
+      "answer": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Paino, koska sen työ riippuu vain alku- ja loppukohdan korkeuserosta.",
+          "feedback": "Oikein: painon tekemä työ riippuu vain korkeuserosta, ei reitistä. Siksi painoon liittyy potentiaalienergia.",
+          "correct": true
+        },
+        {
+          "text": "Liukukitka, koska se on koko matkan ajan yhtä suuri.",
+          "feedback": "Liukukitkan työn suuruus on sitä suurempi, mitä pidempi reitti on. Mekaaninen energia muuttuu sisäenergiaksi, eikä sitä saada takaisin."
+        },
+        {
+          "text": "Ilmanvastus, koska se vastustaa liikettä kumpaankin suuntaan.",
+          "feedback": "Ilmanvastus vastustaa liikettä koko matkan, joten sen työ riippuu reitistä."
+        },
+        {
+          "text": "Käden työntövoima, koska käsi voi palauttaa kappaleen lähtökohtaan.",
+          "feedback": "Työntövoiman suuruus ja suunta riippuvat työntäjästä, eivät pelkästään kappaleen paikasta, joten sen työ voi olla eri reiteillä erisuuri."
+        }
+      ],
+      "hints": [
+        "Vertaa kahta eri pituista reittiä samojen päätepisteiden välillä. Minkä voiman työ ei muutu?"
+      ]
     }
   ],
   "level2": [
@@ -365,6 +398,60 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy4-7-L2-11",
+      "level": 2,
+      "kind": [
+        "concept"
+      ],
+      "text": "Kirja nostetaan lattialta hyllylle.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "answer": "1 tosi, 2 tosi, 3 tosi, 4 epätosi",
+      "unit": "",
+      "tolerance": 0.02,
+      "statements": [
+        {
+          "text": "Painon tekemä työ on sama, nostetaanpa kirja suoraan tai pitkää kiertotietä.",
+          "true": true,
+          "feedback": "Tosi: painon työ riippuu vain korkeuserosta."
+        },
+        {
+          "text": "Jos kirjaa työnnetään pöytää pitkin lenkin ympäri takaisin lähtökohtaan, kitkan kokonaistyö ei ole nolla.",
+          "true": true,
+          "feedback": "Tosi: kitka vastustaa liikettä koko lenkin ajan, joten sen työ on koko ajan negatiivinen eikä kumoudu."
+        },
+        {
+          "text": "Kun kirja nostetaan ja lasketaan takaisin lähtökohtaan, painon kokonaistyö on nolla.",
+          "true": true,
+          "feedback": "Tosi: nostettaessa painon työ on negatiivinen ja laskettaessa positiivinen ja itseisarvoltaan yhtä suuri."
+        },
+        {
+          "text": "Kitkaan liittyy potentiaalienergia, koska kitka tekee työtä.",
+          "true": false,
+          "feedback": "Epätosi: työn tekeminen ei riitä. Potentiaalienergia liittyy vain voimaan, jonka työ ei riipu reitistä."
+        }
+      ],
+      "hints": [
+        "Mieti, mitä muuttuu, jos reittiä pidennetään."
+      ]
+    },
+    {
+      "id": "fy4-7-L2-12",
+      "level": 2,
+      "text": "Laatikko liu'utetaan lattiaa pitkin kohdasta A kohtaan B kahta eri reittiä. Suora reitti on $3{,}0\\,\\text{m}$ ja mutkainen reitti $5{,}0\\,\\text{m}$ pitkä. Lattian kitkavoima laatikkoon on $12\\,\\text{N}$ molemmilla reiteillä, ja ilmanvastus jätetään huomiotta.\n\nKuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi mutkaisella reitillä kuin suoralla?",
+      "answer": 24,
+      "unit": "J",
+      "tolerance": 0.02,
+      "figure": "fy4-7/reitit",
+      "mistakes": [
+        {
+          "value": 0,
+          "feedback": "Kitkan työ ei riipu vain päätepisteistä. Laske kummankin reitin työ erikseen."
+        }
+      ],
+      "hints": [
+        "Laske kitkan työn suuruus kummallakin reitillä."
+      ]
     }
   ],
   "level3": [

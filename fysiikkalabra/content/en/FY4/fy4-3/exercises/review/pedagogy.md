@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 2bcdc8149a3d267d
+CONTENT-HASH: 1c47e9b8c6db7b2a
+SCOPE: delta added-exercise from 611f8c1142e02f2c base 9521a3754458
 
 ## Blocking
 None.
@@ -8,7 +9,6 @@ None.
 None.
 
 ## Checked
-- Delta: $13.0\,\text{N}$ now agrees between substitution and answer.
-- Reworded book and magnet sentences no longer say that weight itself is transmitted; still easy to follow.
-- Table/floor pair now separates the contact force from the table's weight; agrees with the choice text in exercises.json.
-- Delta only; unchanged content rests on the previous PASS. No captures opened.
+- L1-10: level 1 concept task, new context within the set, clear question.
+- Distractors are real misconceptions; each feedback repairs its own.
+- Solution explains the first law through the situation. No figure; no captures needed.

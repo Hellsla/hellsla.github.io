@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: db302abd07878791
+CONTENT-HASH: f8c015e0411ce2ba
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md fy4-9-L3-02 Vastaus — the answer starts in lower case ("enintään …") and is not set apart like other answers — write "Nopeus on enintään $57\,\text{km/h}$."
-- [Minor] solutions.md fy4-9-L2-10 Tarkempi lasku — the chapter name in "ks. FY1:n luku Fysiikka tieteenä …" runs into the sentence — italicise it: "ks. FY1:n luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*".
+None.
 
 ## Checked
-- Delta only. Own captures from the current preview (packet captures had matching stamps; not opened, as they lack 390 px solutions).
-- Details opened, 390 px: L3-02 Vastaus and Järkevyys; L2-05 Periaate, Kaava, Muunnokset; L2-07 Vastaus and Järkevyys; L2-10 whole card. 1280 px: L3-02 Vastaus, L2-05 steps, L2-07 Vastaus.
-- $v_\text{ka}$ consistent, chains unclipped, no KaTeX errors or horizontal overflow.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-10 (Mallivastaus fixed); L2-11 and L3-05 text read in the diff (captured in round 1). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

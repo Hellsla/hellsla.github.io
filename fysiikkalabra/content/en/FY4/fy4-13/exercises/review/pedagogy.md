@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e9e46a4d3eb1bbb6
+CONTENT-HASH: 385aa4b205443e98
+SCOPE: delta added-exercise from 8a78f8719c3530ff base 9521a3754458
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY4/fy4-13/exercises/exercises.json:330 (fy4-13-L3-01) — "The motor and the brake" are named for the first time here — write "The elevator's motor and brake are disconnected".
+- content/en/FY4/fy4-13/exercises/exercises.json (fy4-13-L1-09, text, feedback) and solutions.md (Principle) — "force diagram", while the lesson and the rest of the set say "free-body diagram" — use "free-body diagram".
 
 ## Checked
-- L3-01 now says why the system accelerates, so a student cannot read the motion as constant velocity; no answer is disclosed.
-- "Almost on a straight line" fits the data points (3.9 and 2.9 m/s) and still supports constant acceleration.
-- Delta only (diff, figure descriptions in the packet, previous report); no captures opened.
+- L1-09: level 1 diagram selection, fits the chapter; no repeat of the worked example.
+- Feedback names the error in each option; the diagram options match their texts.
+- Capture: four diagrams legible; diagram-only solution, no equations needed.

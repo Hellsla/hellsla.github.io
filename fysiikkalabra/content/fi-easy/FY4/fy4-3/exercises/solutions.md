@@ -331,3 +331,8 @@ Henkilöauton liikkeen muutoksen ratkaisevat vain henkilöautoon vaikuttavat voi
 **Sijoitus:** $\Delta t = 0{,}15\,\text{s} - 0{,}05\,\text{s} = 0{,}10\,\text{s}$
 **Vastaus:** $0{,}10\,\text{s}$. Kuvaajan pisteet ovat $0{,}01\,\text{s}$ välein, joten aika luetaan noin sadasosasekunnin tarkkuudella.
 **Järkevyys:** Kärryjen törmäys kestää vain osan sekunnista. Voima on suurin ($4{,}0\,\text{N}$) kosketuksen puolivälissä hetkellä $0{,}10\,\text{s}$, eli välin $0{,}05\,\text{s}\ldots 0{,}15\,\text{s}$ keskellä. Aika on sama kummallekin kärrylle, koska voimat ovat kolmannen lain pari.
+
+## fy4-3-L1-10
+**Kysytty:** miksi seisova matkustaja kallistuu eteenpäin, kun bussi jarruttaa.
+**Periaate:** Newtonin ensimmäisen lain mukaan kappaleen nopeus muuttuu vain, jos kokonaisvoima ei ole nolla. Kokonaisvoima tarkoittaa kaikkia voimia yhteensä.
+**Mallivastaus:** Lattian kitka ja ehkä ote kaiteesta hidastavat matkustajaa. Voima kohdistuu ensin jalkoihin tai käsiin. Yläruumis jatkaa hetken entisellä nopeudella. Siksi se liikkuu jalkojen edelle, ja matkustaja kallistuu eteenpäin.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 87257b89bcb3eb99
+CONTENT-HASH: 48f139a1ad26f7b1
+SCOPE: delta added-exercise from 87257b89bcb3eb99 base 9922ac031838
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] fy4-7-L2-11 statement 3 feedback: "noustessa painon työ on negatiivinen" — "nostettaessa painon työ on negatiivinen", parallel with "Laskettaessa".
+- [Minor] figure fy4-7/reitit — nothing says the drawing is schematic.
 
 ## Checked
-- Delta: own 390 px element capture from the built preview of 11-14 (fy4-7-L2-05), solution open.
-- 1,002 J agrees in the calculation and the table, sum 7,062 J renders; no KaTeX errors, page width 390 px.
-- 1280 px not re-opened (digits only).
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L2-11 and L2-12 with figure (all three rewritten sentences fixed). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

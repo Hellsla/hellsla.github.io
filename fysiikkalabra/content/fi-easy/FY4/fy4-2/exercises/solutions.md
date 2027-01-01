@@ -249,3 +249,28 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, eli $s_2 = 16\,\text{m}$
 **Vastaus:** $10^{3}\,\text{m}$.
 
 **Järkevyys:** Kun aika on $22\ldots28\,\text{s}$, matka on $770\ldots980\,\text{m}$. Suuruusluokka pysyy samana. Todelliset kiitotiet ovat parin kilometrin mittaisia, koska lentoonlähtöön tarvitaan lisää varmuutta.
+
+## fy4-2-L1-11
+**Kysytty:** kiihtyvyyden etumerkki hissin kolmessa vaiheessa.
+**Periaate:** Kiihtyvyys on nopeuden muutos jaettuna ajalla, $a = \dfrac{\Delta v}{\Delta t}$. Siksi kiihtyvyys osoittaa samaan suuntaan kuin nopeuden muutos. Positiivinen suunta on ylös.
+**Mallivastaus:** Ensimmäisessä vaiheessa hissin alaspäin suuntautuva nopeus kasvaa. Muutos osoittaa alas, joten kiihtyvyys on negatiivinen. Toisessa vaiheessa nopeus ei muutu, joten kiihtyvyys on nolla. Kolmannessa vaiheessa nopeus alaspäin pienenee nollaan. Muutos osoittaa ylös, joten kiihtyvyys on positiivinen.
+
+## fy4-2-L1-12
+**Annettu:** $h = 1{,}20\,\text{m}$. Ajat ovat $0{,}497\,\text{s}$, $0{,}492\,\text{s}$ ja $0{,}493\,\text{s}$.
+**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
+**Periaate:** Levosta lähtevä kappale putoaa niin, että nopeus kasvaa tasaisesti. Silloin $h = \tfrac{1}{2}\,g t^2$. Usean mittauksen keskiarvo pienentää satunnaisvirhettä (sattumalta vaihtelevaa mittausvirhettä).
+**Kaava:** $h = \tfrac{1}{2}\,g t^2$, joten $g = \dfrac{2h}{t^2}$. Aika $t$ on aikojen keskiarvo.
+**Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
+**Sijoitus:** $$\begin{aligned} &t = \dfrac{0{,}497\,\text{s} + 0{,}492\,\text{s} + 0{,}493\,\text{s}}{3} \\ &= 0{,}494\,\text{s} \end{aligned}$$ $$\begin{aligned} &g = \dfrac{2 \cdot 1{,}20\,\text{m}}{(0{,}494\,\text{s})^2} \\ &= 9{,}8346\,\text{m/s}^2 \end{aligned}$$
+**Vastaus:** $9{,}83\,\text{m/s}^2$. Vastauksessa on kolme merkitsevää numeroa kuten annetuissa arvoissa.
+**Järkevyys:** Tulos eroaa taulukkoarvosta $9{,}81\,\text{m/s}^2$ vain noin $0{,}3\,\%$.
+
+## fy4-2-L2-09
+**Annettu:** $v_1 = -6{,}0\,\text{m/s}$, $v_2 = -2{,}0\,\text{m/s}$ ja $\Delta t = 4{,}0\,\text{s}$
+**Kysytty:** kiihtyvyys $a$ yksikössä $\text{m/s}^2$
+**Periaate:** Kiihtyvyys on vakio. Siksi se on nopeuden muutos jaettuna ajalla.
+**Kaava:** $a = \dfrac{\Delta v}{\Delta t}$, joten $a = \dfrac{v_2 - v_1}{\Delta t}$
+**Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
+**Sijoitus:** $$\begin{aligned} &a = \dfrac{-2{,}0\,\text{m/s} - (-6{,}0\,\text{m/s})}{4{,}0\,\text{s}} \\ &= 1{,}0\,\text{m/s}^2 \end{aligned}$$
+**Vastaus:** $+1{,}0\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa. Kiihtyvyys osoittaa itään.
+**Järkevyys:** Pyöräilijä liikkuu länteen ja hidastuu. Siksi kiihtyvyyden pitää osoittaa itään eli olla positiivinen. Etumerkki kertoo, että nopeuden muutos osoittaa itään.
