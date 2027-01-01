@@ -192,7 +192,7 @@ Sivulla lukee nyt (`content/en/FY4/fy4-7/inquiry.json`, check-1) "the spring **s
 ### `content/en/FY5/fy5-12/inquiry.json`
 
 - Ennen: `why the sound is sometimes loud and sometimes weak as you walk, why at a quiet spot the sound gets louder when one loudspeaker is covered, and what happens to the quiet spots if the frequency of the sound is raised.`
-- Jälkeen: `why the sound is sometimes loud and sometimes weak as you walk, and why at a quiet spot the sound gets louder when one loudspeaker is covered. Explain also what happens to the quiet spots if the frequency of the sound is raised.`
+- Jälkeen: `why the sound is sometimes loud and sometimes weak as you walk, and why at a quiet spot the sound gets louder when one loudspeaker is covered. Also explain what happens to the quiet spots if the frequency of the sound is raised.`
 
 ### `content/en/FY5/fy5-1/exercises/exercises.json`
 
@@ -202,7 +202,7 @@ Sivulla lukee nyt (`content/en/FY4/fy4-7/inquiry.json`, check-1) "the spring **s
 ### `content/en/FY5/fy5-17/exercises/exercises.json`
 
 - Ennen: `so in every section it is much larger than the depth of the water, and that the speed of the wave follows the formula $v = \sqrt{g h}$.`
-- Jälkeen: `so in every section it is much larger than the depth of the water. Assume also that the speed of the wave follows the formula $v = \sqrt{g h}$.`
+- Jälkeen: `so in every section it is much larger than the depth of the water. Also assume that the speed of the wave follows the formula $v = \sqrt{g h}$.`
 
 ### `content/en/FY5/fy5-16/exercises/exercises.json`
 
@@ -213,3 +213,51 @@ Sivulla lukee nyt (`content/en/FY4/fy4-7/inquiry.json`, check-1) "the spring **s
 
 - Ennen: `directly in front of it perpendicular to the breakwater, and the boat is on the nodal line`
 - Jälkeen: `directly in front of it perpendicular to the breakwater. The boat is on the nodal line`
+
+## 5. Suomi, FY5: "Alkutila valitsee/asettaa" (7 kohtaa, ehdotus)
+
+Painikkeen nimi suomeksi ja selkosuomeksi on **Alkutila**. Arvot pysyvät. Selkosuomessa sama muoto on vain luvussa fy5-8 (3 kohtaa, sama ehdotus). Yhtäkään näistä virkkeistä ei käytetä äänitallenteessa (`assets/audio/fi/` ei sisällä FY5:n manifesteja) eikä oppituntikalvolla (FY5:n `kalvot*.json`-tiedostoissa ei ole niitä).
+
+### `fy5-1`, koe 1 (suomi)
+
+- Ennen: `Alkutila valitsee tiukassa olevan mutterin ja kulman $\alpha = 90^\circ$.`
+- Jälkeen: `Paina *Alkutila*: mutteri on tiukassa ja kulma on $\alpha = 90^\circ$.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-1`, koe 2 (suomi)
+
+- Ennen: `Alkutila valitsee ruosteessa olevan mutterin, voiman $F = 200\,\text{N}$ ja otekohdan $d = 0{,}40\,\text{m}$.`
+- Jälkeen: `Paina *Alkutila*: mutteri on ruosteessa, voima on $F = 200\,\text{N}$ ja otekohta on kohdassa $d = 0{,}40\,\text{m}$.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-4`, koe 1 (suomi)
+
+- Ennen: `Alkutila valitsee säteen $50\,\text{m}$, massan $1500\,\text{kg}$ ja kuivan asfaltin.`
+- Jälkeen: `Paina *Alkutila*: säde on $50\,\text{m}$, massa on $1500\,\text{kg}$ ja asfaltti on kuiva.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-4`, koe 2 (suomi)
+
+- Ennen: `Alkutila valitsee säteen $50\,\text{m}$, kuivan asfaltin ja nopeuden $19\,\text{m/s}$, joka on lähellä rajaa.`
+- Jälkeen: `Paina *Alkutila*: säde on $50\,\text{m}$, asfaltti on kuiva ja nopeus on $19\,\text{m/s}$, joka on lähellä rajaa.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-8`, koe 1 (suomi ja selkosuomi)
+
+- Ennen: `Alkutila valitsee jousen B.`
+- Jälkeen: `Paina *Alkutila*: valittuna on jousi B.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-8`, koe 2 (suomi ja selkosuomi)
+
+- Ennen: `Alkutila valitsee jousen B.`
+- Jälkeen: `Paina *Alkutila*: valittuna on jousi B.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+### `fy5-8`, koe 3 (suomi ja selkosuomi)
+
+- Ennen: `Alkutila asettaa kärryn kohtaan $x = 0{,}10\,\text{m}$.`
+- Jälkeen: `Paina *Alkutila*: kärry on kohdassa $x = 0{,}10\,\text{m}$.`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+Lisäksi FY7:ssä (ei mukana yllä): `fy7-1`, koe 2, "Alkutila poistaa Maan kentän, jolloin …" → "Paina *Alkutila*: Maan kenttä on poissa, joten …" (ei tallennetta, ei kalvoa; selkosuomessa ei tätä muotoa).
