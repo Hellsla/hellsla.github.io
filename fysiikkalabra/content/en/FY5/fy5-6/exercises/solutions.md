@@ -430,3 +430,8 @@ The factor $1.98$ is below about $3$ ($\sqrt{10} \approx 3.2$; chapter *Physics 
 **Answer:** $10^{20}\,\text{N}$.
 
 **Reasonableness:** With rounded values ($M = 5.9\ldots6.0 \cdot 10^{24}\,\text{kg}$, $m = 7.3\ldots7.4 \cdot 10^{22}\,\text{kg}$, $r = 3.8\ldots3.9 \cdot 10^{8}\,\text{m}$) the result is $1.89\ldots2.05 \cdot 10^{20}\,\text{N}$, always the same order of magnitude. Check from the circular motion: $F = m\dfrac{v^2}{r}$ gives, with $v = 1020\,\text{m/s}$, $1.99 \cdot 10^{20}\,\text{N}$, the same.
+
+## fy5-6-L2-10
+**Find:** for which body's orbit the circle model is suitable
+**Principle:** On a circular orbit the distance from the central body stays constant.
+**Model answer:** For X the variation is $102 - 98 = 4\,\text{million km}$, that is, $4\,\%$ of the mean distance of $100\,\text{million km}$. For Y the variation is $320\,\text{million km}$ when the mean distance is $200\,\text{million km}$, that is, $160\,\%$. The circle model therefore suits the orbit of X.

@@ -111,6 +111,41 @@
       "mistakes": [
         {"value": 0.8, "feedback": "Lankulla on oma massa. Missä lankun painopiste on?"}
       ]
+    },
+    {
+      "id": "fy5-2-L1-09",
+      "level": 1,
+      "figure": "fy5-2/ex-tanko",
+      "text": "Kevyt, vaakasuora tanko on levossa. Tangon vasempaan päähän, kohtaan A, on ripustettu punnus. Sen paino on $G_1$. Oikeaan päähän, kohtaan B, on ripustettu toinen punnus. Sen paino on $G_2$. Tankoa tukee yksi tuki kohdassa O, ja tuen tukivoiman suuruus on $N$. Etäisyys AO on $r_1$, ja etäisyys OB on $r_2$. Tangon omaa painoa ei oteta huomioon. Vastapäivään kiertävä momentti on positiivinen. Mitkä ovat tangon tasapainoehdot, eli mitkä yhtälöt ovat voimassa, kun tanko pysyy levossa?",
+      "kind": [
+        "concept",
+        "model"
+      ],
+      "answer": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Merkitse ensin kaikki voimat, jotka vaikuttavat tankoon. Mieti sitten, mihin suuntaan kumpikin paino kiertäisi tankoa tuen ympäri."
+      ],
+      "choices": [
+        {
+          "text": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "Oikein. Voimien summa on nolla: tuki kannattelee molempia punnuksia. Momenttien summa tuen suhteen on nolla: vasen punnus kiertää tankoa vastapäivään ja oikea punnus myötäpäivään.",
+          "correct": true
+        },
+        {
+          "text": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 + G_2 r_2 = 0$",
+          "feedback": "Punnusten painot kiertävät tankoa eri suuntiin. Siksi niiden momenteilla on eri etumerkit. Kahden positiivisen momentin summa ei voi olla nolla."
+        },
+        {
+          "text": "$N + G_1 + G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "Tukivoima osoittaa ylöspäin, ja painot osoittavat alaspäin. Siksi niillä on eri etumerkit. Tässä yhtälössä kaikki voimat lasketaan samaan suuntaan."
+        },
+        {
+          "text": "$G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "Tankoon vaikuttaa kolme pystysuoraa voimaa. Ensimmäisestä yhtälöstä puuttuu tuen tukivoima. Lisäksi yhtälö vaatisi, että painot ovat yhtä suuret."
+        }
+      ]
     }
   ],
   "level2": [

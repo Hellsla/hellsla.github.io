@@ -488,13 +488,31 @@ def ex_silmukka():
     return f.svg()
 
 
+def ex_ympyra():
+    f = Fig("fy54-ex-ympyra", 460, "Liikenneympyrä ylhäältä katsottuna. Auto on ympyrän oikeassa reunassa kohdassa P, "
+            "ja sen nopeus osoittaa kuvassa ylöspäin.", size=28)
+    cx, cy = 270, 240
+    f.circle(cx, cy, 200, ALUMINIUM, INK, 2.5)
+    f.circle(cx, cy, 90, GOOD_LIGHT, INK, 2.5)
+    f.add(f'<circle cx="{n(cx)}" cy="{n(cy)}" r="152" fill="none" stroke="{WHITE}" stroke-width="4" stroke-dasharray="16 16"/>')
+    x = cx + 152
+    f.arrow(x, cy - 40, x, cy - 136, COLD, 6, 22)
+    f.rect(x - 25, cy - 42, 50, 84, SAND, INK, 2.5, 12)
+    f.rect(x - 18, cy - 24, 36, 20, COLD_LIGHT, INK, 1.5, 4); f.rect(x - 18, cy + 18, 36, 12, COLD_LIGHT, INK, 1.5, 4)
+    f.circle(x, cy + 2, 6, INK)
+    f.tex(x - 38, cy + 2, r"\text{P}", "middle")
+    f.tex(x + 40, cy - 125, r"\overline{v}", color=COLD)
+    return f.svg()
+
+
 FIGURES = {"opt-in": opt_sumf_in, "opt-tan": opt_sumf_tan, "opt-out": opt_sumf_out, "opt-zero": opt_sumf_zero,
            "hero": hero, "muutos": muutos, "kaarre": kaarre, "kuvaaja": kuvaaja, "kuvaaja-a": kuvaaja_a, "kuvaaja-b": kuvaaja_b, "nyppyla": nyppyla, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-kiekko": malli_kiekko, "pick-alas": pick_alas, "pick-keskipako": pick_keskipako, "pick-ylos": pick_ylos,
-           "pick-nopeus": pick_nopeus, "ex-silmukka": ex_silmukka}
+           "pick-nopeus": pick_nopeus, "ex-silmukka": ex_silmukka, "ex-ympyra": ex_ympyra}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-ympyra": "safe: a car in a roundabout at P with its velocity, no acceleration (new exercise, work queue 115.B)",
     "ex-silmukka": "safe: the loop of task fy5-4-L3-04 with the measured speeds; no radius, no forces",
     "opt-in": "safe: one option of Tarkistus 1 (sum of forces towards the centre), no verdict",
     "opt-tan": "safe: one option of Tarkistus 1 (sum of forces along the velocity), no verdict",

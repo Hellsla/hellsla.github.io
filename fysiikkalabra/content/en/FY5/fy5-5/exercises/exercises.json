@@ -164,6 +164,107 @@
       "mistakes": [
         {"value": 833.9, "feedback": "Check which body the value belongs to. The astronaut is on Mars."}
       ]
+    },
+    {
+      "id": "fy5-5-L1-10",
+      "level": 1,
+      "text": "Far out in space a probe with a mass of $500\\,\\text{kg}$ passes an asteroid with a mass of $5.0 \\cdot 10^{10}\\,\\text{kg}$. A student claims: “The asteroid pulls the probe with a greater force, because its mass is greater.” Which justification is correct?",
+      "kind": [
+        "concept",
+        "error"
+      ],
+      "answer": "The forces are the action and reaction of the same interaction, so they are equal.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "How many interactions are there between the bodies, and what does the third law say about an interaction?"
+      ],
+      "choices": [
+        {
+          "text": "The forces are the action and reaction of the same interaction, so they are equal.",
+          "feedback": "Correct. According to Newton's third law the forces are equal in magnitude and opposite in direction.",
+          "correct": true
+        },
+        {
+          "text": "The forces are equal because they cancel each other and the bodies are in equilibrium.",
+          "feedback": "The forces act on different bodies, so they do not cancel each other."
+        },
+        {
+          "text": "The forces are equal because the probe and the asteroid get the same acceleration.",
+          "feedback": "An equal force gives the smaller mass a greater acceleration."
+        },
+        {
+          "text": "The claim is true, because the greater mass causes a greater force on the other.",
+          "feedback": "The law of gravitation contains the product of both masses, so an equal force acts on each."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L1-11",
+      "level": 1,
+      "text": "A gas cloud contains a condensation of mass $M$, and outside it there is a gas particle at a distance $r$ from the centre of the condensation. Matter gathers into the condensation until its mass is $2M$. The distance of the particle does not change. What happens to the gravitational force on the particle?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The force doubles, so the condensation gathers matter more and more strongly.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "On which quantities does the force depend in the law of gravitation?"
+      ],
+      "choices": [
+        {
+          "text": "The force doubles, so the condensation gathers matter more and more strongly.",
+          "feedback": "Correct. The gravitational force is directly proportional to the mass of the condensation.",
+          "correct": true
+        },
+        {
+          "text": "The force does not change, because the particle's own mass stays the same.",
+          "feedback": "The force depends on both masses, and the mass of the condensation grows."
+        },
+        {
+          "text": "The force halves, because it is divided over a larger amount of matter.",
+          "feedback": "The force is not divided. Every addition of mass increases the force on the particle."
+        },
+        {
+          "text": "The force becomes four times as large, because the mass affects it as the square.",
+          "feedback": "The square dependence concerns the distance. The force is directly proportional to the mass."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L1-12",
+      "level": 1,
+      "text": "The early universe was an almost uniform cloud of gas in which some places had slightly more matter than average. What happened to these condensations under the effect of gravitation?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "They pulled the surrounding matter towards them more strongly and became denser still.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Where is the pull of gravitation the greatest?"
+      ],
+      "choices": [
+        {
+          "text": "They pulled the surrounding matter towards them more strongly and became denser still.",
+          "feedback": "Correct. A condensation has more mass, so its pull is greater, and more matter gathers into it.",
+          "correct": true
+        },
+        {
+          "text": "They evened out, because gravitation always spreads matter evenly.",
+          "feedback": "Gravitation pulls matter together. The unevenness grows and does not even out."
+        },
+        {
+          "text": "They stayed as they were, because the universe as a whole is at rest.",
+          "feedback": "The pull of a condensation acts on the surrounding matter, so that matter starts to move."
+        },
+        {
+          "text": "They broke apart, because a greater mass repels a smaller one.",
+          "feedback": "Gravitation is always attractive. Masses do not repel each other."
+        }
+      ]
     }
   ],
   "level2": [
@@ -435,6 +536,39 @@
         {
           "text": "The acceleration is the gravitational force divided by the mass of the Moon, $g = \\tfrac{F}{M}$.",
           "feedback": "By Newton's second law the acceleration is the force divided by the mass of the body that accelerates. The falling body accelerates as $\\tfrac{F}{m}$, not $\\tfrac{F}{M}$."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L2-11",
+      "level": 2,
+      "text": "In what order is a star born from a gas cloud?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "The condensation grows → the central part collapses → the gas heats up → nuclear reactions start",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What has to happen to the gas before nuclear reactions can start?"
+      ],
+      "choices": [
+        {
+          "text": "The condensation grows → the central part collapses → the gas heats up → nuclear reactions start",
+          "feedback": "Correct. Gravitation gathers the matter together, and the collapse heats the gas so much that nuclear reactions can start.",
+          "correct": true
+        },
+        {
+          "text": "The condensation grows → nuclear reactions start → the central part collapses → the gas heats up",
+          "feedback": "Nuclear reactions need a very hot and dense centre. It forms only after gravitation has squeezed the gas together."
+        },
+        {
+          "text": "The condensation grows → planets accumulate → the planets merge in the middle → nuclear reactions start",
+          "feedback": "A star is born when the central part of the cloud collapses under its own weight; planets do not form it. Planets accumulate from the matter of the disc around the star, and their mass is much smaller than that of the star."
+        },
+        {
+          "text": "The condensation expands → the matter spreads evenly → the gas heats up → nuclear reactions start",
+          "feedback": "Gravitation squeezes the cloud together. An expanding cloud whose matter spreads evenly does not form a star."
         }
       ]
     }

@@ -127,6 +127,74 @@
       "mistakes": [
         {"value": 400, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
       ]
+    },
+    {
+      "id": "fy5-12-L1-09",
+      "level": 1,
+      "text": "Optional: In which of the following is the Fourier transform useful?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Finding out why a piano and a violin sound different.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What does the Fourier transform tell about a sound?"
+      ],
+      "choices": [
+        {
+          "text": "Finding out why a piano and a violin sound different.",
+          "feedback": "Correct. The spectrum shows which frequencies the sound of each instrument contains and how strong they are.",
+          "correct": true
+        },
+        {
+          "text": "Finding out how far away a lightning strike was.",
+          "feedback": "The distance is obtained from the speed of sound and the delay."
+        },
+        {
+          "text": "Finding out how fast sound travels in water.",
+          "feedback": "The speed is obtained from the distance travelled and the time."
+        },
+        {
+          "text": "Finding out how long an echo can be heard in a hall.",
+          "feedback": "The duration of an echo is found by measuring the time in which the sound level falls, not by separating frequencies."
+        }
+      ]
+    },
+    {
+      "id": "fy5-12-L1-10",
+      "level": 1,
+      "figure": "fy5-12/ex-spektri",
+      "text": "Optional: A sound rings steadily and does not change during the measurement. Its spectrum has three bars: the tallest at the frequency $200\\,\\text{Hz}$, a lower one at $400\\,\\text{Hz}$ and the lowest at $600\\,\\text{Hz}$. Which of the following describes the sound?",
+      "kind": [
+        "graph",
+        "concept"
+      ],
+      "answer": "Three sine waves sound at the same time, and the $200\\,\\text{Hz}$ wave is the strongest.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What do the position of a bar on the horizontal axis and the height of the bar tell you?"
+      ],
+      "choices": [
+        {
+          "text": "Three sine waves sound at the same time, and the $200\\,\\text{Hz}$ wave is the strongest.",
+          "feedback": "Correct. Each bar is one sine wave, and the height of the bar is its amplitude.",
+          "correct": true
+        },
+        {
+          "text": "Three sine waves sound at the same time, and the $600\\,\\text{Hz}$ wave is the strongest.",
+          "feedback": "The bar at $600\\,\\text{Hz}$ is the lowest, so its amplitude is the smallest."
+        },
+        {
+          "text": "Three sine waves sound one after another, and the $200\\,\\text{Hz}$ wave sounds first.",
+          "feedback": "According to the task the sound does not change during the measurement, so all three frequencies sound together all the time. A spectrum in itself does not tell the order in time."
+        },
+        {
+          "text": "One sine wave sounds, and its frequency is $1\\,200\\,\\text{Hz}$.",
+          "feedback": "The spectrum shows three separate frequencies. They are not added together into one frequency."
+        }
+      ]
     }
   ],
   "level2": [
@@ -373,6 +441,40 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.8, "feedback": "At a quiet point the waves are in opposite phase. How large is the path difference then compared with the wavelength?"}
+      ]
+    },
+    {
+      "id": "fy5-12-L2-11",
+      "level": 2,
+      "text": "Optional: You want to find out what kind of damping panels would suit a noisy factory. How is the Fourier transform useful here?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The spectrum shows which frequencies dominate the noise, so the damping can be chosen for them.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What do you need to know about the noise before suitable damping can be chosen?"
+      ],
+      "choices": [
+        {
+          "text": "The spectrum shows which frequencies dominate the noise, so the damping can be chosen for them.",
+          "feedback": "Correct. Damping depends on the frequency, so first you find out which frequencies are the strongest in the noise.",
+          "correct": true
+        },
+        {
+          "text": "The spectrum shows directly by how many decibels the panels damp.",
+          "feedback": "A spectrum tells the frequencies of the noise and their amplitudes, not how a particular panel affects them."
+        },
+        {
+          "text": "The Fourier transform damps the noise when the result is played back into the room.",
+          "feedback": "Analysing does not damp sound. Active noise cancellation is another method, which produces an opposite wave."
+        },
+        {
+          "text": "The spectrum shows where in the hall the source of the noise is.",
+          "feedback": "The spectrum measured at one point does not tell the position of the source."
+        }
       ]
     }
   ],

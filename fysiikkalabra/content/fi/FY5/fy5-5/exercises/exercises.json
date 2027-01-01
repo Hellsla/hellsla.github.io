@@ -164,8 +164,109 @@
       "mistakes": [
         {"value": 833.9, "feedback": "Lue kuvasta, mille taivaankappaleelle arvo kuuluu. Astronautti on Marsissa."}
       ]
+    },
+  {
+   "id": "fy5-5-L1-10",
+   "level": 1,
+   "text": "Kaukana avaruudessa luotain, jonka massa on $500\\,\\text{kg}$, ohittaa asteroidin, jonka massa on $5{,}0 \\cdot 10^{10}\\,\\text{kg}$. Opiskelija väittää: ”Asteroidi vetää luotainta suuremmalla voimalla, koska sen massa on suurempi.” Mikä perustelu on oikein?",
+   "kind": [
+    "concept",
+    "error"
+   ],
+   "answer": "Voimat ovat saman vuorovaikutuksen voima ja vastavoima, joten ne ovat yhtä suuret.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Montako vuorovaikutusta kappaleiden välillä on, ja mitä kolmas laki sanoo vuorovaikutuksesta?"
+   ],
+   "choices": [
+    {
+     "text": "Voimat ovat saman vuorovaikutuksen voima ja vastavoima, joten ne ovat yhtä suuret.",
+     "feedback": "Oikein. Newtonin kolmannen lain mukaan voimat ovat yhtä suuret ja vastakkaissuuntaiset.",
+     "correct": true
+    },
+    {
+     "text": "Voimat ovat yhtä suuret, koska ne kumoavat toisensa ja kappaleet ovat tasapainossa.",
+     "feedback": "Voimat vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan."
+    },
+    {
+     "text": "Voimat ovat yhtä suuret, koska luotain ja asteroidi saavat saman kiihtyvyyden.",
+     "feedback": "Yhtä suuri voima antaa pienemmälle massalle suuremman kiihtyvyyden."
+    },
+    {
+     "text": "Väite pitää paikkansa, koska suurempi massa aiheuttaa toiseen suuremman voiman.",
+     "feedback": "Gravitaatiolaissa on molempien massojen tulo, joten yhtä suuri voima kohdistuu kumpaankin."
     }
-  ],
+   ]
+  },
+  {
+   "id": "fy5-5-L1-11",
+   "level": 1,
+   "text": "Kaasupilvessä on tihentymä, jonka massa on $M$, ja sen ulkopuolella kaasuhiukkanen etäisyydellä $r$ tihentymän keskipisteestä. Tihentymään kertyy ainetta, kunnes sen massa on $2M$. Hiukkasen etäisyys ei muutu. Mitä hiukkaseen kohdistuvalle gravitaatiovoimalle tapahtuu?",
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "answer": "Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä voimakkaammin.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mistä suureista gravitaatiolaissa voima riippuu?"
+   ],
+   "choices": [
+    {
+     "text": "Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä voimakkaammin.",
+     "feedback": "Oikein. Gravitaatiovoima on suoraan verrannollinen tihentymän massaan.",
+     "correct": true
+    },
+    {
+     "text": "Voima ei muutu, koska hiukkasen oma massa pysyy samana.",
+     "feedback": "Voima riippuu kummankin massasta, ja tihentymän massa kasvaa."
+    },
+    {
+     "text": "Voima puolittuu, koska se jakautuu suuremmalle ainemäärälle.",
+     "feedback": "Voima ei jakaannu. Jokainen massan lisäys kasvattaa hiukkaseen kohdistuvaa voimaa."
+    },
+    {
+     "text": "Voima nelinkertaistuu, koska massa vaikuttaa siihen neliöllisesti.",
+     "feedback": "Neliöllinen riippuvuus koskee etäisyyttä. Massaan voima on suoraan verrannollinen."
+    }
+   ]
+  },
+  {
+   "id": "fy5-5-L1-12",
+   "level": 1,
+   "text": "Varhainen maailmankaikkeus oli lähes tasainen kaasupilvi, jossa joissakin kohdissa oli hieman keskimääräistä enemmän ainetta. Mitä näille tihentymille tapahtui gravitaation vaikutuksesta?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Ne vetivät ympäröivää ainetta puoleensa voimakkaammin ja tihenivät entisestään.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Missä kohdassa gravitaation veto on suurin?"
+   ],
+   "choices": [
+    {
+     "text": "Ne vetivät ympäröivää ainetta puoleensa voimakkaammin ja tihenivät entisestään.",
+     "feedback": "Oikein. Tihentymässä on enemmän massaa, joten sen veto on suurempi, ja siihen kertyy lisää ainetta.",
+     "correct": true
+    },
+    {
+     "text": "Ne tasoittuivat, koska gravitaatio jakaa aineen aina tasaisesti.",
+     "feedback": "Gravitaatio vetää ainetta yhteen. Epätasaisuus kasvaa eikä tasoitu."
+    },
+    {
+     "text": "Ne pysyivät ennallaan, koska maailmankaikkeus on kokonaisuutena levossa.",
+     "feedback": "Ympäröivään aineeseen vaikuttaa tihentymän veto, joten se alkaa liikkua."
+    },
+    {
+     "text": "Ne hajosivat, koska suurempi massa hylkii pienempää.",
+     "feedback": "Gravitaatio on aina vetävä. Massat eivät hylji toisiaan."
+    }
+   ]
+  }
+ ],
   "level2": [
     {
       "id": "fy5-5-L2-01",
@@ -437,8 +538,41 @@
           "feedback": "Newtonin toisen lain mukaan kiihtyvyys on voima jaettuna sen kappaleen massalla, joka kiihtyy. Pudotettavan kappaleen kiihtyvyys on $\\tfrac{F}{m}$, ei $\\tfrac{F}{M}$."
         }
       ]
+    },
+  {
+   "id": "fy5-5-L2-11",
+   "level": 2,
+   "text": "Missä järjestyksessä tähti syntyy kaasupilvestä?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Tihentymä kasvaa → keskiosa luhistuu → kaasu kuumenee → ydinreaktiot alkavat",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä kaasulle pitää tapahtua ennen kuin ydinreaktiot voivat alkaa?"
+   ],
+   "choices": [
+    {
+     "text": "Tihentymä kasvaa → keskiosa luhistuu → kaasu kuumenee → ydinreaktiot alkavat",
+     "feedback": "Oikein. Gravitaatio kerää aineen yhteen, ja luhistuminen kuumentaa kaasun niin kuumaksi, että ydinreaktiot voivat alkaa.",
+     "correct": true
+    },
+    {
+     "text": "Tihentymä kasvaa → ydinreaktiot alkavat → keskiosa luhistuu → kaasu kuumenee",
+     "feedback": "Ydinreaktiot vaativat hyvin kuuman ja tiheän keskustan. Se syntyy vasta, kun gravitaatio on puristanut kaasun kokoon."
+    },
+    {
+     "text": "Tihentymä kasvaa → planeetat kasautuvat → planeetat yhtyvät keskellä → ydinreaktiot alkavat",
+     "feedback": "Tähti syntyy pilven keskiosan luhistuessa oman painonsa alla, eivätkä planeetat muodosta sitä. Planeetat kasautuvat tähteä ympäröivän kiekon aineesta, ja niiden massa on paljon pienempi kuin tähden."
+    },
+    {
+     "text": "Tihentymä laajenee → aine jakautuu tasaisesti → kaasu kuumenee → ydinreaktiot alkavat",
+     "feedback": "Gravitaatio puristaa pilveä kokoon. Laajeneva pilvi, jonka aine jakautuu tasaisesti, ei muodosta tähteä."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {
       "id": "fy5-5-L3-01",

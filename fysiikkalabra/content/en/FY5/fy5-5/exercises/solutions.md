@@ -431,3 +431,23 @@ and $21.1\,\text{kN} : 4 = 5.27\,\text{kN}$.
 **Answer:** $10^{0}\,\text{m/s}^2$.
 
 **Reasonableness:** With rounded values ($M = 7.0\ldots7.4\cdot10^{22}\,\text{kg}$, $R = 1.7\ldots1.8\cdot10^{6}\,\text{m}$) the result is $1.4\ldots1.7\,\text{m/s}^2$, always the same order of magnitude. The result is reasonable: the MAFY value $1.622\,\text{m/s}^2$ is about a sixth of the value on the Earth, $9.81\,\text{m/s}^2$, and the Moon has about one eightieth of the mass of the Earth but a quarter of its radius.
+
+## fy5-5-L1-10
+**Find:** which justification is correct
+**Principle:** Newton's third law: when two bodies interact, forces of equal magnitude and opposite direction act on each of them.
+**Model answer:** The claim is false. The probe pulls the asteroid with as large a force as the asteroid pulls the probe. Because $a = \tfrac{F}{m}$, the same force gives the probe an acceleration $1.0 \cdot 10^{8}$ times as large as that of the asteroid.
+
+## fy5-5-L1-11
+**Find:** how the force on the particle changes
+**Principle:** The law of gravitation $F = G\dfrac{m_1 m_2}{r^2}$: the force is directly proportional to each of the masses.
+**Model answer:** The distance and the mass of the particle stay the same, and the mass of the condensation doubles, so the force doubles. The more matter gathers into the condensation, the more strongly it pulls in more matter.
+
+## fy5-5-L1-12
+**Find:** what happened to the condensations
+**Principle:** The larger the masses that pull each other, the greater the gravitation.
+**Model answer:** A condensation has more matter than its surroundings, so it pulls the surrounding matter towards it. Matter gathers into the condensation, which grows further.
+
+## fy5-5-L2-11
+**Find:** the order of the stages of the birth of a star
+**Principle:** Gravitation makes matter denser, and a gas that is being compressed heats up.
+**Model answer:** The condensation grows into a gas cloud whose central part collapses under its own weight. The gas becomes denser and hotter, and nuclear reactions start in the centre: a star is born. Planets accumulate from the matter of the disc around the developing star.

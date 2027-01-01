@@ -32,5 +32,6 @@
  "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.": "Option: a roundabout turning steadily counterclockwise, seen from above, with a child sitting on it. No arrow of the sum of the forces is drawn, and the sum of the forces is marked as zero.",
  "Vuoristoradan vaunu pystysuorassa, ympyrän muotoisessa silmukassa. Vaunu on piirretty silmukan alimpaan kohtaan ja ylimpään kohtaan, jossa se on ylösalaisin. Alhaalla nopeuden nuoli osoittaa oikealle ja nopeus on 27,2 metriä sekunnissa, ylhäällä nuoli osoittaa vasemmalle ja nopeus on 14,0 metriä sekunnissa. Alanuoli on noin kaksi kertaa niin pitkä kuin ylänuoli.": "A roller-coaster car in a vertical circular loop. The car is drawn at the lowest point of the loop and at the highest point, where it is upside down. At the bottom the velocity arrow points to the right and the speed is 27.2 metres per second; at the top the arrow points to the left and the speed is 14.0 metres per second. The lower arrow is about twice as long as the upper one.",
  "ylhäällä": "top",
- "alhaalla": "bottom"
+ "alhaalla": "bottom",
+ "Liikenneympyrä ylhäältä katsottuna. Auto on ympyrän oikeassa reunassa kohdassa P, ja sen nopeus osoittaa kuvassa ylöspäin.": "A roundabout seen from above. A car is at point P on the right edge of the circle, and its velocity points upwards in the figure."
 }

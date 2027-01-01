@@ -111,6 +111,41 @@
       "mistakes": [
         {"value": 0.8, "feedback": "The plank has a mass of its own. Where is its centre of mass?"}
       ]
+    },
+    {
+      "id": "fy5-2-L1-09",
+      "level": 1,
+      "figure": "fy5-2/ex-tanko",
+      "text": "A light, horizontal rod is at rest. At its left end, at point A, hangs a mass of weight $G_1$, and at its right end, at point B, a mass of weight $G_2$. The rod is held up by one support at point O, and the magnitude of the support force is $N$. The distance AO is $r_1$ and the distance OB is $r_2$. The weight of the rod is ignored, and a torque that turns anticlockwise is positive. What are the equilibrium conditions of the rod?",
+      "kind": [
+        "concept",
+        "model"
+      ],
+      "answer": "$N - G_1 - G_2 = 0$ and $G_1 r_1 - G_2 r_2 = 0$",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mark all the forces acting on the rod. In which direction would each weight turn the rod about the support?"
+      ],
+      "choices": [
+        {
+          "text": "$N - G_1 - G_2 = 0$ and $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "Correct. The sum of the forces is zero: the support holds up both masses. The sum of the torques about the support is zero: the left mass turns the rod anticlockwise and the right mass clockwise.",
+          "correct": true
+        },
+        {
+          "text": "$N - G_1 - G_2 = 0$ and $G_1 r_1 + G_2 r_2 = 0$",
+          "feedback": "The weights of the masses turn the rod in opposite directions, so their torques have different signs. The sum of two positive torques cannot be zero."
+        },
+        {
+          "text": "$N + G_1 + G_2 = 0$ and $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "The support force points up and the weights point down, so they have different signs. This equation counts all the forces in the same direction."
+        },
+        {
+          "text": "$G_1 - G_2 = 0$ and $G_1 r_1 - G_2 r_2 = 0$",
+          "feedback": "Three vertical forces act on the rod. The first equation is missing the support force, and it would require the weights to be equal."
+        }
+      ]
     }
   ],
   "level2": [

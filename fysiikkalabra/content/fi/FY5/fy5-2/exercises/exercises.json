@@ -111,6 +111,41 @@
    "mistakes": [
     {"value": 0.8, "feedback": "Lankulla on oma massa. Missä sen painopiste on?"}
    ]
+  },
+  {
+   "id": "fy5-2-L1-09",
+   "level": 1,
+   "figure": "fy5-2/ex-tanko",
+   "text": "Kevyt, vaakasuora tanko on levossa. Sen vasempaan päähän, kohtaan A, on ripustettu punnus, jonka paino on $G_1$, ja oikeaan päähän, kohtaan B, punnus, jonka paino on $G_2$. Tankoa tukee yksi tuki kohdassa O, ja tuen tukivoiman suuruus on $N$. Etäisyys AO on $r_1$ ja etäisyys OB on $r_2$. Tangon paino jätetään huomiotta, ja vastapäivään kiertävä momentti on positiivinen. Mitkä ovat tangon tasapainoehdot?",
+   "kind": [
+    "concept",
+    "model"
+   ],
+   "answer": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Merkitse kaikki tankoon vaikuttavat voimat. Mihin suuntaan kumpikin paino kiertäisi tankoa tuen ympäri?"
+   ],
+   "choices": [
+    {
+     "text": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+     "feedback": "Oikein. Voimien summa on nolla: tuki kannattelee molempia punnuksia. Momenttien summa tuen suhteen on nolla: vasen punnus kiertää tankoa vastapäivään ja oikea myötäpäivään.",
+     "correct": true
+    },
+    {
+     "text": "$N - G_1 - G_2 = 0$ ja $G_1 r_1 + G_2 r_2 = 0$",
+     "feedback": "Punnusten painot kiertävät tankoa eri suuntiin, joten niiden momenteilla on eri etumerkit. Kahden positiivisen momentin summa ei voi olla nolla."
+    },
+    {
+     "text": "$N + G_1 + G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+     "feedback": "Tukivoima osoittaa ylöspäin ja painot alaspäin, joten niillä on eri etumerkit. Tässä yhtälössä kaikki voimat lasketaan samaan suuntaan."
+    },
+    {
+     "text": "$G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$",
+     "feedback": "Tankoon vaikuttaa kolme pystysuoraa voimaa. Ensimmäisestä yhtälöstä puuttuu tuen tukivoima, ja se vaatisi, että painot ovat yhtä suuret."
+    }
+   ]
   }
  ],
  "level2": [

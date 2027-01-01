@@ -329,3 +329,18 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
 **Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti ja kaikki ympärillämme liikkuu mukana.
+
+## fy5-3-L1-13
+**Kysytty:** miten väite lapsen nopeudesta korjataan
+**Periaate:** Nopeus on vektori, jolla on suuruus ja suunta.
+**Mallivastaus:** Lapsen vauhti eli nopeuden suuruus pysyy samana. Nopeuden suunta on joka hetki radan tangentin suuntainen. Kun lapsi kiertää ympyrää, tangentin suunta kääntyy. Siksi nopeus muuttuu.
+
+## fy5-3-L1-14
+**Kysytty:** kiekon liike kohdan P jälkeen
+**Periaate:** Newtonin ensimmäinen laki: kun kokonaisvoima on nolla, kappaleen nopeus ei muutu.
+**Mallivastaus:** Reuna painaa kiekkoa vain niin kauan kuin kiekko koskettaa sitä. Kohdan P jälkeen kiekko jatkaa suoraan radan tangentin suuntaan.
+
+## fy5-3-L2-09
+**Kysytty:** pisaran liikesuunta irtoamishetkellä
+**Periaate:** Kun kappale irtoaa, se jatkaa aluksi siihen suuntaan, johon sen nopeus sillä hetkellä osoittaa. Tämä suunta on radan tangentin suunta.
+**Mallivastaus:** Rengas pyörii myötäpäivään, joten sen ylin kohta liikkuu oikealle. Pisara lähtee siis vaakasuoraan oikealle. Sen jälkeen painovoima kaartaa sen rataa alaspäin.

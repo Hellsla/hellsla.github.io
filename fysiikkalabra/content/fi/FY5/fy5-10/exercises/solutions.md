@@ -299,3 +299,18 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 **Tarkempi lasku.** $\lambda = \dfrac{343{,}4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, eli $1{,}7 \cdot 10^{1}\,\text{m}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{1}\,\text{m}$.
 **Vastaus:** $10^{1}\,\text{m}$.
 **Järkevyys:** Jos matalin taajuus on $16\,\text{Hz}$…$20\,\text{Hz}$ ja nopeus $331{,}5\,\text{m/s}$…$343{,}4\,\text{m/s}$, tulos on $17\,\text{m}$…$21\,\text{m}$, aina sama suuruusluokka.
+
+## fy5-10-L1-11
+**Kysytty:** mitä aalto kuljettaa
+**Periaate:** Mekaaninen aalto on häiriön etenemistä väliaineessa. Väliaineen hiukkaset värähtelevät tasapainoasemansa ympärillä.
+**Mallivastaus:** Aalto kuljettaa energiaa, ei ainetta. Lehden liike paljastaa, että vesi heilahtelee paikallaan. Todellisessa veden pinta-aallossa voi lisäksi olla pientä kuljetusta aallon suuntaan.
+
+## fy5-10-L1-12
+**Kysytty:** missä tilanteessa aalto on pitkittäinen
+**Periaate:** Pitkittäisessä aallossa hiukkaset värähtelevät etenemissuunnassa, poikittaisessa kohtisuoraan sitä vastaan.
+**Mallivastaus:** Ääni ilmassa on pitkittäinen aalto. Muissa tilanteissa väliaine liikkuu kohtisuoraan aallon etenemissuuntaa vastaan, joten aalto on poikittainen.
+
+## fy5-10-L2-10
+**Kysytty:** mitä liekin liike kertoo ääniaallosta
+**Periaate:** Aallon laji päätellään siitä, mihin suuntaan väliaine värähtelee etenemissuuntaan nähden.
+**Mallivastaus:** Ääni etenee kaiuttimesta poispäin, ja liekki liikkuu samalla suoralla edestakaisin. Ilman hiukkaset värähtelevät siis etenemissuunnassa, ja ääni on pitkittäinen aalto.
