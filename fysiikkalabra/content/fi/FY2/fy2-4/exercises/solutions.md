@@ -293,3 +293,26 @@ Tarkistus: hyötysuhde $167\,\%$ olisi yli $100\,\%$, ja oikea tulos sopii rivii
 **Sijoitus:** $\eta = \dfrac{2}{8} = 0{,}25 = 25\,\%$
 **Vastaus:** Moottorin hyötysuhde on $25\,\%$.
 **Järkevyys:** Hyötyenergia on $0{,}25 \cdot 240\,\text{J} = 60\,\text{J}$. Häviönuolen paksuus on $6$ ruutua, ja $2 + 6 = 8$ ruutua, joten energia säilyy. Hyötysuhde on alle $100\,\%$, kuten pitääkin.
+
+## fy2-4-L1-10
+**Kysytty:** mihin se osa energiasta menee, joka ei muutu hyödyksi.
+**Periaate:** Energia ei katoa. Osa siitä muuttuu muotoon, jota ei voi käyttää haluttuun tarkoitukseen.
+**Mallivastaus:** Moottorin johtimet lämpenevät virran kulkiessa, ja laakereissa on kitkaa. Siksi osa sähköenergiasta muuttuu lämpöenergiaksi, joka siirtyy ympäristöön. Koska tällaisia häviöitä ei voi poistaa kokonaan, hyötysuhde jää alle $100\,\%$.
+
+## fy2-4-L2-10
+**Kysytty:** miksi energian säilyminen ei tarkoita, että hyötysuhde on $100\,\%$.
+**Periaate:** Energian säilymislaki koskee kaikkea energiaa yhteensä. Hyötysuhde laskee vain hyödyksi saadun osan.
+**Mallivastaus:** Energia säilyy: moottoriin otettu energia on yhtä suuri kuin liike-energia ja lämpöenergia yhteensä. Moottorin runko ja laakeri ovat huonetta lämpimämpiä. Tämä osoittaa, että osa energiasta on muuttunut lämpöenergiaksi, joka siirtyy ympäristöön. Hyötyä on vain liike-energia, ja sen osuus otetusta on $0{,}80\,\text{kW} : 1{,}0\,\text{kW} = 0{,}80 = 80\,\%$. Loput $20\,\%$ eivät ole kadonneet, mutta niitä ei saada hyödyksi.
+
+Arvioi vastauksesi: (1) sanot, että kokonaisenergia säilyy, (2) perustelet lämpenemisellä, että osa muuttuu lämpöenergiaksi, (3) lasket hyödyn osuuden tehoista.
+
+## fy2-4-L2-11
+**Annettu:** $E_\text{o} = 400\,\text{MJ}$; leveydet kuvasta: koko nuoli $20$ ruutua, pakokaasut $7$, jäähdytys $6$
+**Kysytty:** pakokaasujen ja jäähdytyksen mukana poistuva energia $E_\text{h}$ sekä hyöty- ja häviönuolet
+**Periaate:** Nuolen leveys on verrannollinen energiaan, ja energia säilyy, joten haarojen leveydet yhteensä ovat tulevan nuolen leveys.
+**Kuvaajan lukeminen:** Tuleva nuoli on $20$ ruutua, pakokaasut $7$ ruutua ja jäähdytys $6$ ruutua. Hyötyä on nuoli ”auton liikuttaminen”.
+**Kaava:** $E_\text{h} = \dfrac{n_\text{h}}{n}\, E_\text{o}$, missä $n_\text{h}$ on kysyttyjen haarojen leveys ja $n$ tulevan nuolen leveys
+**Muunnokset:** Ruutujen suhde on yksikötön, ja energia on valmiiksi megajouleina, joten muunnoksia ei tarvita.
+**Sijoitus:** $E_\text{h} = \dfrac{7 + 6}{20} \cdot 400\,\text{MJ} = 260\,\text{MJ}$
+**Vastaus:** Pakokaasujen ja jäähdytyksen mukana poistuu $260\,\text{MJ}$. Hyötyä on ”auton liikuttaminen” ($5$ ruutua eli $100\,\text{MJ}$), muut kolme haaraa ovat häviöitä.
+**Järkevyys:** $13$ ruutua $20$:stä on noin kaksi kolmasosaa, ja $260\,\text{MJ}$ on noin kaksi kolmasosaa $400\,\text{MJ}$:sta.

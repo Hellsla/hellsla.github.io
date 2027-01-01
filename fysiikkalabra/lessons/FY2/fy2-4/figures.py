@@ -220,7 +220,7 @@ def motor_thermal():
             "Moottorin runko on noin 55 astetta ja akselin laakerin kohta noin 70 astetta, huone 21 astetta. Moottorin ottama teho on "
             "1,0 kW ja antama teho 0,80 kW.")
     f.rect(20, 20, 560, 290, "#1c2c5b", INK, 2.5, rx=8)                    # the cool room, as the camera colours it
-    f.rect(20, 262, 560, 48, "#263a75")
+    f.path("M21,262 H579 V302 Q579,309 572,309 H28 Q21,309 21,302 Z", "#263a75")     # the floor, inside the rounded frame
     body = grad(f, "fy24t-body", 130, 390, "#d9480f", "#f08c00")
     f.rect(130, 140, 260, 120, body, INK, 2.5, rx=22)
     for k in range(9): f.line(158 + 24 * k, 148, 158 + 24 * k, 252, "#a8360b", 4)          # cooling fins

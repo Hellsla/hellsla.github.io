@@ -293,3 +293,26 @@ Check: an efficiency of $167\,\%$ would be over $100\,\%$, and the correct resul
 **Substitution:** $\eta = \dfrac{2}{8} = 0.25 = 25\,\%$
 **Answer:** The efficiency of the motor is $25\,\%$.
 **Reasonableness:** The useful energy is $0.25 \cdot 240\,\text{J} = 60\,\text{J}$. The loss arrow is $6$ squares thick, and $2 + 6 = 8$ squares, so energy is conserved. The efficiency is below $100\,\%$, as it must be.
+
+## fy2-4-L1-10
+**Find:** where the part of the energy that does not become useful goes.
+**Principle:** Energy does not disappear. Part of it changes into a form that cannot be used for the wanted purpose.
+**Model answer:** The wires of the motor warm up when current flows, and there is friction in the bearings. So part of the electrical energy changes into thermal energy, which is transferred to the surroundings. Because losses like these cannot be removed completely, the efficiency stays below $100\,\%$.
+
+## fy2-4-L2-10
+**Find:** why conservation of energy does not mean that the efficiency is $100\,\%$.
+**Principle:** The law of conservation of energy is about all the energy together. The efficiency counts only the useful part.
+**Model answer:** Energy is conserved: the energy taken into the motor is equal to the kinetic energy and the thermal energy together. The body and the bearing of the motor are warmer than the room. This shows that part of the energy has changed into thermal energy, which is transferred to the surroundings. Only the kinetic energy is useful, and its share of the energy taken in is $0.80\,\text{kW} : 1.0\,\text{kW} = 0.80 = 80\,\%$. The remaining $20\,\%$ has not disappeared, but it cannot be used.
+
+Assess your answer: (1) you say that the total energy is conserved, (2) you use the warming to justify that part of it changes into thermal energy, (3) you calculate the useful share from the powers.
+
+## fy2-4-L2-11
+**Given:** $E_\text{o} = 400\,\text{MJ}$; widths from the picture: the whole arrow $20$ squares, exhaust gases $7$, cooling $6$
+**Find:** the energy $E_\text{h}$ leaving with the exhaust gases and the cooling, and which arrows are useful energy and which are losses
+**Principle:** The width of an arrow is proportional to the energy, and energy is conserved, so the widths of the branches add up to the width of the incoming arrow.
+**Reading the graph:** The incoming arrow is $20$ squares, the exhaust gases $7$ squares and the cooling $6$ squares. The useful energy is the arrow “moving the car”.
+**Formula:** $E_\text{h} = \dfrac{n_\text{h}}{n}\, E_\text{o}$, where $n_\text{h}$ is the width of the asked branches and $n$ the width of the incoming arrow
+**Conversions:** The ratio of the squares has no unit, and the energy is already in megajoules, so no conversions are needed.
+**Substitution:** $E_\text{h} = \dfrac{7 + 6}{20} \cdot 400\,\text{MJ} = 260\,\text{MJ}$
+**Answer:** $260\,\text{MJ}$ leaves with the exhaust gases and the cooling. The useful energy is “moving the car” ($5$ squares, that is $100\,\text{MJ}$); the other three branches are losses.
+**Reasonableness:** $13$ squares out of $20$ is about two thirds, and $260\,\text{MJ}$ is about two thirds of $400\,\text{MJ}$.

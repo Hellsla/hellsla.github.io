@@ -185,6 +185,53 @@
           "feedback": "Error: the prefix kilo was read as mega and the conversion factor $4.19$ of the calorie was forgotten, so $2000\\,\\text{kcal}$ became $2000\\,\\text{MJ} = 2.0\\cdot10^{9}\\,\\text{J}$. Kilo is a thousand, not a million."
         }
       ]
+    },
+    {
+      "id": "fy2-2-L1-13",
+      "level": 1,
+      "text": "Water from a mountain lake flows down a pipe to a power station, where it turns a turbine and a generator. The electricity produced heats a sauna stove.\n\nIn what order is the energy in different forms, starting from the water in the lake and ending in the sauna?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "potential energy → kinetic energy → electrical energy → thermal energy",
+          "feedback": "Correct.",
+          "correct": true
+        },
+        {
+          "text": "kinetic energy → potential energy → electrical energy → thermal energy",
+          "feedback": "Water standing high up does not yet have much kinetic energy."
+        },
+        {
+          "text": "potential energy → electrical energy → kinetic energy → thermal energy",
+          "feedback": "Electricity is produced only once the turbine and the generator turn."
+        },
+        {
+          "text": "potential energy → kinetic energy → chemical energy → thermal energy",
+          "feedback": "No chemical energy is produced in the power station or in the stove."
+        }
+      ],
+      "answer": "potential energy → kinetic energy → electrical energy → thermal energy",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Start with the water high up. What happens to it before the generator turns?"
+      ]
+    },
+    {
+      "id": "fy2-2-L1-14",
+      "level": 1,
+      "text": "Water flows from the upper reservoir of a hydroelectric power station through a turbine, and the potential energy of the water decreases by $0.500\\,\\text{GJ}$. Of this, $40\\,\\text{MJ}$ changes into thermal energy in the pipe and the turbine, $20\\,\\text{MJ}$ in the generator and $25\\,\\text{MJ}$ in the electricity grid. The rest of the energy reaches the users as electrical energy.\n\nHow much electrical energy do the users get? Give your answer in megajoules.",
+      "kind": [
+        "model"
+      ],
+      "answer": 415,
+      "unit": "MJ",
+      "tolerance": 0.012,
+      "hints": [
+        "Draw the chain and mark the places where energy leaves it. Check that all the numbers are in the same unit."
+      ]
     }
   ],
   "level2": [

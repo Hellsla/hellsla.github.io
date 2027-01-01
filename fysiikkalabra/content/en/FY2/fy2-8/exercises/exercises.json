@@ -141,6 +141,39 @@
       "mistakes": [
         {"value": 94, "feedback": "This is the energy released in megajoules. The question asks for the mass of carbon dioxide."}
       ]
+    },
+    {
+      "id": "fy2-8-L1-10",
+      "level": 1,
+      "text": "Why does burning coal strengthen the greenhouse effect?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "The heat released in burning stays in the atmosphere and warms it directly.",
+          "feedback": "The heat of burning is not the reason the effect gets stronger; what matters is the gas produced."
+        },
+        {
+          "text": "It releases carbon dioxide, which absorbs the thermal radiation of the ground and slows down the escape of heat into space.",
+          "feedback": "Correct.",
+          "correct": true
+        },
+        {
+          "text": "It releases carbon dioxide, which stops the Sun's light from reaching the ground.",
+          "feedback": "Carbon dioxide lets most of the Sun's radiation through."
+        },
+        {
+          "text": "The gases produced make holes in the ozone layer, so stronger radiation reaches the ground.",
+          "feedback": "Ozone depletion is a different phenomenon from the strengthening of the greenhouse effect."
+        }
+      ],
+      "answer": "It releases carbon dioxide, which absorbs the thermal radiation of the ground and slows down the escape of heat into space.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Follow the carbon: where does it go in burning, and what does it do to radiation?"
+      ]
     }
   ],
   "level2": [
@@ -557,6 +590,35 @@
           "feedback": "For example $50\\,\\text{kg}$ of gas gives the energy $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, of which $2115\\,\\text{MJ}$, or $588\\,\\text{kWh}$, is used. That is only about $3\\,\\%$ of the $20\\,000\\,\\text{kWh}$ needed. A fuel's energy density is large, but the heating need is much larger still."
         }
       ]
+    },
+    {
+      "id": "fy2-8-L2-13",
+      "level": 2,
+      "text": "Explain step by step in your own words why burning natural gas in a power station strengthens the greenhouse effect. Start from where the carbon comes from and finish with what happens to the temperature of the Earth. Why is burning wood different in this respect but still not emission-free?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The carbon in natural gas has been underground for millions of years. When it burns, it combines with oxygen and becomes carbon dioxide, which ends up in the atmosphere. Carbon dioxide lets most of the Sun's radiation through but absorbs the thermal radiation sent out by the ground and radiates part of the energy back. So heat escapes into space more slowly and the average temperature of the Earth rises. Burning wood also releases carbon dioxide at once. However, the carbon of the wood was bound from the air into it in recent decades, and new growth can bind it back. This takes decades and requires that the forest really grows again. In addition, harvesting and transporting wood cause emissions.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "The chain: carbon → burning → gas into the atmosphere → thermal radiation → temperature."
+      ]
+    },
+    {
+      "id": "fy2-8-L2-14",
+      "level": 2,
+      "text": "A village in the archipelago (an invented example) now produces its electricity with a diesel generator whose fuel is brought by ship. The village can replace the generator with either a) an undersea cable to the mainland grid or b) wind turbines and a battery. Choose an option for the village and justify it with at least three different arguments, one of which is emissions. Also mention one argument that speaks against your choice.",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": "For example wind power and a battery: (1) According to the table of the lesson, the life-cycle emissions of wind power are about $12\\,\\text{g/kWh}$. Manufacturing the battery and the backup power add to the emissions, but together they stay clearly smaller than the emissions of diesel electricity if backup power is needed only rarely. (2) No fuel needs to be brought by ship except for backup power. (3) The electricity is produced on the spot, so a fault in an undersea cable does not cut it off. What speaks against the choice is that wind power depends on the weather: during a long calm spell the battery may run out, so backup power is needed. An undersea cable is also a good choice if it is justified, for example, with security of supply and with the mainland electricity being produced with low emissions.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Think about the everyday life of the village on an ordinary day, in a winter storm and during a calm spell lasting a week."
+      ]
     }
   ],
   "level3": [
@@ -737,6 +799,36 @@
       "mistakes": [
         {"value": -329.476, "feedback": "You compared the change with the final value. Relative change is measured from the initial value."},
         {"value": -189.35, "feedback": "This is the change in g/kWh. The question asks for the relative change."}
+      ]
+    },
+    {
+      "id": "fy2-8-L3-07",
+      "level": 3,
+      "text": "Two claims are made in a discussion:\n\n1. “There is less than half a per mille of carbon dioxide in the atmosphere, so adding to it cannot affect the temperature.”\n2. “The greenhouse effect is natural, so it is not true that fossil fuels would strengthen it.”\n\nAssess each claim. Use the information that the concentration of carbon dioxide has risen from about $280\\,\\text{ppm}$ before the industrial age to about $424\\,\\text{ppm}$ (WMO, 2024).",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "The number in claim 1 is correct, but the conclusion is wrong. The main gases of air, nitrogen and oxygen, absorb hardly any thermal radiation, so it is precisely the few greenhouse gas molecules that decide. Even a small concentration can therefore have a large effect. The reasoning in claim 2 is faulty: the natural phenomenon exists and is necessary, but it does not follow that adding gas would be meaningless. The concentration has grown to about one and a half times, and the increase comes mainly from the carbon of fossil fuels, so the effect gets stronger.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Which gases of the air absorb thermal radiation? What does the natural greenhouse effect cause, and what changes in it when a gas is added?"
+      ]
+    },
+    {
+      "id": "fy2-8-L3-08",
+      "level": 3,
+      "text": "A municipal decision-maker argues: “Let us build solar power, because its emission factor is small.” The life-cycle emission factor of rooftop panels is $41\\,\\text{g/kWh}$, of wind power $12\\,\\text{g/kWh}$ and of natural gas $490\\,\\text{g/kWh}$ (the table of the lesson, IPCC). Assess the argument: what in it is correct, what is missing, and write a better argument with at least three reasons.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "It is correct that the emissions of solar power are much smaller than those of natural gas. One number is not enough, however: solar power is not even the lowest-emission of these three, it produces no electricity at night and very little in winter, and large solar parks need a lot of land. A better argument: solar power reduces emissions when it replaces electricity produced with natural gas, the panels can be placed on roofs so no new land is needed, and they use no fuel. In addition, adjustable production or storage is needed for winter and night.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What does an emission factor tell you and what does it not? Think of a winter evening."
       ]
     }
   ]

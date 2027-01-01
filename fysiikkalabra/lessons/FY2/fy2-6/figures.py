@@ -314,7 +314,7 @@ def day_power():
     ax.curve(reg, 0, 24, COLD, 4, 240)
     ax.line(pts4, GOOD, 3.5, "3 6")
     f.tex(ax.X(3), ax.Y(900) - 20, "1", "middle", w=30)
-    f.tex(ax.X(9.6), ax.Y(60), "2", "middle", HOT, w=30, bg=True)
+    f.tex(ax.X(2.8), ax.Y(70), "2", "middle", HOT, w=30)
     f.tex(ax.X(8), ax.Y(600) - 20, "3", "middle", COLD, w=30)
     f.tex(ax.X(13.6), ax.Y(450), "4", "middle", GOOD, w=30)
     for t in X[1:]: f.tex(ax.X(t), 356, str(t), "middle")

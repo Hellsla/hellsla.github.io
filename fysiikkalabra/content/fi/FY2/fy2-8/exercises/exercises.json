@@ -141,6 +141,39 @@
       "mistakes": [
         {"value": 94, "feedback": "Tämä on vapautuva energia megajouleina. Kysyttiin hiilidioksidin massaa."}
       ]
+    },
+    {
+      "id": "fy2-8-L1-10",
+      "level": 1,
+      "text": "Miksi kivihiilen polttaminen voimistaa kasvihuoneilmiötä?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "Palamisessa vapautuva lämpö jää ilmakehään ja lämmittää sitä suoraan.",
+          "feedback": "Palamisen lämpö ei ole syy ilmiön voimistumiseen; ratkaisevaa on syntyvä kaasu."
+        },
+        {
+          "text": "Siinä vapautuu hiilidioksidia, joka imee maanpinnan lämpösäteilyä ja hidastaa lämmön poistumista avaruuteen.",
+          "feedback": "Oikein.",
+          "correct": true
+        },
+        {
+          "text": "Siinä vapautuu hiilidioksidia, joka estää Auringon valoa pääsemästä maanpinnalle.",
+          "feedback": "Hiilidioksidi päästää auringon säteilyn suurelta osin läpi."
+        },
+        {
+          "text": "Siinä syntyvät kaasut tekevät aukkoja otsonikerrokseen, jolloin säteily pääsee maahan voimakkaampana.",
+          "feedback": "Otsonikato on eri ilmiö kuin kasvihuoneilmiön voimistuminen."
+        }
+      ],
+      "answer": "Siinä vapautuu hiilidioksidia, joka imee maanpinnan lämpösäteilyä ja hidastaa lämmön poistumista avaruuteen.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Seuraa hiiltä: minne se joutuu palamisessa, ja mitä se vaikuttaa säteilyyn?"
+      ]
     }
   ],
   "level2": [
@@ -557,6 +590,35 @@
           "feedback": "Esimerkiksi $50\\,\\text{kg}$ kaasua antaa energiaa $50\\,\\text{kg} \\cdot 47\\,\\text{MJ/kg} = 2350\\,\\text{MJ}$, josta saadaan hyödyksi $2115\\,\\text{MJ}$ eli $588\\,\\text{kWh}$. Se on vain noin $3\\,\\%$ tarvittavasta $20\\,000\\,\\text{kWh}$:sta. Maakaasun lämpöarvo on suuri, mutta lämmitykseen tarvitaan silti paljon enemmän energiaa kuin muutama kymmenen kiloa kaasua antaa."
         }
       ]
+    },
+    {
+      "id": "fy2-8-L2-13",
+      "level": 2,
+      "text": "Selitä vaiheittain omin sanoin, miksi maakaasun polttaminen voimalassa voimistaa kasvihuoneilmiötä. Aloita siitä, mistä hiili on peräisin, ja päätä siihen, mitä maapallon lämpötilalle tapahtuu. Miksi puun polttaminen on tältä kannalta erilaista mutta ei silti päästötöntä?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Maakaasun hiili on ollut maan alla miljoonia vuosia. Palaessaan se yhtyy happeen ja muuttuu hiilidioksidiksi, joka päätyy ilmakehään. Hiilidioksidi päästää auringon säteilyn suurelta osin läpi mutta imee maanpinnan lähettämää lämpösäteilyä ja säteilee osan energiasta takaisin. Lämpö pääsee siksi avaruuteen hitaammin ja maapallon keskilämpötila nousee. Myös puuta poltettaessa vapautuu heti hiilidioksidia. Puun hiili on kuitenkin sitoutunut siihen ilmasta viime vuosikymmeninä, ja uusi kasvusto voi sitoa sen takaisin. Se kestää vuosikymmeniä ja edellyttää, että metsä todella kasvaa uudelleen. Lisäksi puun korjuu ja kuljetus aiheuttavat päästöjä.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Ketju: hiili → palaminen → kaasu ilmakehään → lämpösäteily → lämpötila."
+      ]
+    },
+    {
+      "id": "fy2-8-L2-14",
+      "level": 2,
+      "text": "Saariston kylä (keksitty esimerkki) tuottaa nyt sähkönsä dieselgeneraattorilla, jonka polttoaine tuodaan laivalla. Kylä voi korvata generaattorin joko a) merikaapelilla mantereen verkkoon tai b) tuulivoimaloilla ja akulla. Valitse kylälle vaihtoehto ja perustele se vähintään kolmella eri perusteella, joista yksi on päästöt. Mainitse myös yksi peruste, joka puhuu valintaasi vastaan.",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": "Esimerkiksi tuulivoima ja akku: (1) Tuulivoiman elinkaaren päästöt ovat oppitunnin taulukon mukaan noin $12\\,\\text{g/kWh}$. Akun valmistus ja varavoima lisäävät päästöjä, mutta yhteensä ne jäävät selvästi pienemmiksi kuin dieselsähkön päästöt, jos varavoimaa tarvitaan vain harvoin. (2) Polttoainetta ei tarvitse kuljettaa laivalla kuin varavoimaa varten. (3) Sähkö tuotetaan paikan päällä, joten merikaapelin vikaantuminen ei katkaise sitä. Valintaa vastaan puhuu se, että tuulivoima on sääriippuvaista: pitkänä tyynenä jaksona akku voi tyhjentyä, joten tarvitaan varavoimaa. Myös merikaapeli on hyvä valinta, jos se perustellaan esimerkiksi toimitusvarmuudella ja sillä, että mantereen sähkö tuotetaan vähäpäästöisesti.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Ajattele kylän arkea tavallisena päivänä, talvimyrskyssä ja viikon kestävän tyynen jakson aikana."
+      ]
     }
   ],
   "level3": [
@@ -737,6 +799,36 @@
       "mistakes": [
         {"value": -329.476, "feedback": "Vertasit muutosta loppuarvoon. Suhteellinen muutos lasketaan alkuarvosta."},
         {"value": -189.35, "feedback": "Tämä on muutos yksikössä g/kWh. Kysyttiin suhteellista muutosta."}
+      ]
+    },
+    {
+      "id": "fy2-8-L3-07",
+      "level": 3,
+      "text": "Keskustelussa esitetään kaksi väitettä:\n\n1. ”Hiilidioksidia on ilmakehässä alle puoli promillea, joten sen lisääminen ei voi vaikuttaa lämpötilaan.”\n2. ”Kasvihuoneilmiö on luonnollinen, joten ei ole totta, että fossiiliset polttoaineet voimistaisivat sitä.”\n\nArvioi kumpikin väite. Käytä tietoa, että hiilidioksidin pitoisuus on kasvanut esiteollisesta noin $280\\,\\text{ppm}$:stä noin $424\\,\\text{ppm}$:ään (WMO, vuosi 2024).",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "Väitteen 1 lukuarvo pitää paikkansa, mutta johtopäätös on väärä. Ilman pääkaasut typpi ja happi eivät juuri ime lämpösäteilyä, joten juuri harvat kasvihuonekaasumolekyylit ratkaisevat. Pienikin pitoisuus voi siksi vaikuttaa paljon. Väitteen 2 päättely on virheellinen: luonnollinen ilmiö on olemassa ja tarpeellinen, mutta siitä ei seuraa, että kaasun lisääminen olisi merkityksetöntä. Pitoisuus on kasvanut noin puolitoistakertaiseksi, ja lisäys on peräisin pääasiassa fossiilisten polttoaineiden hiilestä, joten ilmiö voimistuu.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitkä ilman kaasut imevät lämpösäteilyä? Mitä luonnollinen kasvihuoneilmiö saa aikaan, ja mikä siinä muuttuu, kun kaasua lisätään?"
+      ]
+    },
+    {
+      "id": "fy2-8-L3-08",
+      "level": 3,
+      "text": "Kunnan päättäjä perustelee: ”Rakennetaan aurinkovoimaa, koska sen päästökerroin on pieni.” Kattopaneelien elinkaaren päästökerroin on $41\\,\\text{g/kWh}$, tuulivoiman $12\\,\\text{g/kWh}$ ja maakaasun $490\\,\\text{g/kWh}$ (oppitunnin taulukko, IPCC). Arvioi perustelu: mikä siinä pitää paikkansa, mikä puuttuu, ja kirjoita parempi perustelu, jossa on vähintään kolme perustetta.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "Oikein on, että aurinkovoiman päästöt ovat paljon pienemmät kuin maakaasun. Yksi luku ei kuitenkaan riitä: aurinkovoima ei ole edes vähäpäästöisin näistä kolmesta, se ei tuota sähköä yöllä ja tuottaa talvella hyvin vähän, ja suuret aurinkopuistot tarvitsevat paljon pinta-alaa. Parempi perustelu: aurinkovoima pienentää päästöjä, kun se korvaa maakaasulla tuotettua sähköä, paneelit voi sijoittaa katoille, jolloin uutta maata ei tarvita, eikä niissä käytetä polttoainetta. Lisäksi tarvitaan säädettävää tuotantoa tai varastointia talven ja yön varalle.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä päästökerroin kertoo ja mitä ei? Ajattele talvi-iltaa."
       ]
     }
   ]

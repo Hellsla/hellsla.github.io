@@ -115,6 +115,39 @@
       "hints": [
         "The value is in the MAFY table *Yksikkömuunnoksia*."
       ]
+    },
+    {
+      "id": "fy2-7-L1-10",
+      "level": 1,
+      "text": "Electricity produced in a distant power station is transmitted to a home. In what order does it pass through the following parts?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "power station → step-up transformer → power line of the national grid → step-down transformers → wall socket at home",
+          "feedback": "Correct.",
+          "correct": true
+        },
+        {
+          "text": "power station → step-down transformer → power line of the national grid → step-up transformers → wall socket at home",
+          "feedback": "For long-distance transmission the voltage is raised, not lowered."
+        },
+        {
+          "text": "power station → power line of the national grid → step-up transformer → wall socket at home",
+          "feedback": "The voltage must be raised before the long distance and lowered before the home."
+        },
+        {
+          "text": "power station → district heating pipe → step-down transformer → wall socket at home",
+          "feedback": "A district heating pipe carries hot water, not electricity."
+        }
+      ],
+      "answer": "power station → step-up transformer → power line of the national grid → step-down transformers → wall socket at home",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "At what voltage is it worth sending electricity over a long distance, and what is the voltage at a wall socket?"
+      ]
     }
   ],
   "level2": [
@@ -449,6 +482,51 @@
           "text": "An hour has $3600\\,\\text{s}$, so $1\\,\\text{kWh}$ is $3600\\,\\text{J}$ and the factor is $3600\\,\\text{J/kWh}$.",
           "feedback": "The seconds of an hour give only a watt-hour: $1\\,\\text{Wh} = 3600\\,\\text{J}$. A kilowatt-hour is a thousand times more, $3.6\\cdot10^{6}\\,\\text{J}$. The product $4380\\cdot 3600\\,\\text{J} = 1.6\\cdot10^{7}\\,\\text{J}$ would be a thousandth of the right value."
         }
+      ]
+    },
+    {
+      "id": "fy2-7-L2-12",
+      "level": 2,
+      "text": "A combined heat and power plant produces both electricity and heat from the same fuel. Draw a diagram showing how the electricity and the heat get from the plant to a home in a town. Mark where the voltage is changed, how the heat is carried and where energy is transferred to the surroundings as heat.",
+      "kind": [
+        "model"
+      ],
+      "answer": "The electricity route: plant → step-up transformer → power line → step-down transformers → wall socket at home. The heat route: plant → district heating supply pipe (hot water) → heat exchanger or heating system of the home → return pipe (cooled water) → plant. Heat is transferred to the surroundings from the power lines, transformers and pipes. It is also right to mark that heat is transferred to the surroundings at the plant, for example with the flue gases.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Draw two routes, one for the electricity and one for the hot water. What happens to the water after it has given off heat?"
+      ]
+    },
+    {
+      "id": "fy2-7-L2-13",
+      "level": 2,
+      "text": "There are two errors in the diagram. Find them and explain how the diagram should be corrected.",
+      "kind": [
+        "error",
+        "concept"
+      ],
+      "figure": "fy2-7/grid-errors",
+      "answer": "The first error: the transformer after the power station must raise the voltage, so that the electricity can be sent a long distance at a high voltage. The second error: a return pipe must lead from the home to the heating plant, along which the cooled water flows back to be heated.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Follow each route from start to end. At each point, check whether the system could really work like that."
+      ]
+    },
+    {
+      "id": "fy2-7-L2-14",
+      "level": 2,
+      "text": "A wind farm is $150\\,\\text{km}$ from a town. A planner suggests that the electricity should be sent the whole way at a voltage of $20\\,\\text{kV}$, because then no large transformer would be needed at the wind farm. Explain why it is better to send the electricity at a clearly higher voltage. Why is a high voltage still not brought all the way to homes?",
+      "kind": [
+        "reasoning",
+        "concept"
+      ],
+      "answer": "If the same power is sent at a voltage of $20\\,\\text{kV}$, the current must be much larger than at, for example, $110\\,\\text{kV}$. A large current heats similar wires much more, so a much larger share of the energy is transferred to the surroundings as heat than at a high voltage. At a high voltage the current and the losses stay smaller. Home appliances are designed for $230\\,\\text{V}$. Even that can be deadly, but a voltage of tens or hundreds of kilovolts would require much thicker insulation and long safety distances in the home. That is why the voltage is lowered with transformers before the user.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What happens in a conductor when a large electric current flows in it?"
       ]
     }
   ],

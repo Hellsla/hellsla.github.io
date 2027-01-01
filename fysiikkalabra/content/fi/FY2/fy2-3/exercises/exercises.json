@@ -387,6 +387,21 @@
           "feedback": "Yksikkö paljastaa virheen: $\\text{J}\\cdot\\text{s}$ ei ole watti. Tulo olisi $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8{,}6\\cdot10^{11}\\,\\text{J s}$, joka ei ole teho."
         }
       ]
+    },
+    {
+      "id": "fy2-3-L2-10",
+      "level": 2,
+      "text": "Akvaarion $50\\,\\text{W}$:n lämmitin on päällä $12\\,\\text{h}$ vuorokaudessa. Vedenkeittimen teho on $2{,}0\\,\\text{kW}$, ja se on päällä $6{,}0\\,\\text{min}$ vuorokaudessa. Sähkö maksaa $15\\,\\text{snt/kWh}$.\n\nKumman laitteen käyttö maksaa $30$ vuorokaudessa enemmän, ja kuinka monta euroa enemmän? Selitä laskujesi avulla, miten teho ja käyttöaika vaikuttavat tulokseen.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 1.8,
+      "unit": "€",
+      "tolerance": 0.028,
+      "hints": [
+        "Sähkölasku riippuu energiasta $E = Pt$. Laske energia kummallekin laitteelle erikseen."
+      ]
     }
   ],
   "level3": [

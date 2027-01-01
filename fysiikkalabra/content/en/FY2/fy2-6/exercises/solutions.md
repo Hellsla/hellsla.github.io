@@ -444,3 +444,9 @@ $$, and $289\,080 : 876\,000 = 0.33$.
 &\approx 20\,200\,\text{GWh}
 \end{aligned}
 $$. By the chapter's model a wind turbine's average power is about a third of its rated power, so the combined rated power is about $3 \cdot 2.30\,\text{GW} \approx 6.9\,\text{GW}$. That equals about $1400$ turbines of rated power $5\,\text{MW}$, a number of the order of thousands.
+
+## fy2-6-L2-11
+**Find:** the groups of the power plants in the graphs.
+**Principle:** The power of a weather-dependent plant varies with the weather, the power of an adjustable plant is changed according to need, and the power of base load is almost constant.
+**Reading the graph:** Curve 1 is horizontal, curve 2 follows daylight, curve 3 grows at the times of consumption peaks and curve 4 swings without a regular pattern.
+**Model answer:** The power of plant 2 is zero at night and largest at midday, so it fits solar power, whose power depends on sunlight and cloudiness. The power of plant 4 varies irregularly like wind power, so it too depends on the weather. The power of plant 3 grows at the times of consumption peaks, so the graph fits an adjustable plant (for example hydropower). The power of plant 1 stays constant, so it fits base load (for example nuclear power).

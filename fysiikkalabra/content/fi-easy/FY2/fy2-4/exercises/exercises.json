@@ -127,6 +127,39 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-4-L1-10",
+      "level": 1,
+      "text": "Sähkömoottorin hyötysuhde on $85\\,\\%$. Mihin loput $15\\,\\%$ moottorin ottamasta energiasta menee? Valitse paras selitys.",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "Se katoaa, koska moottori on vanha.",
+          "feedback": "Energia ei voi kadota, vaikka moottori on vanha tai uusi."
+        },
+        {
+          "text": "Se muuttuu lämpöenergiaksi esimerkiksi johtimissa, joissa kulkee virta, ja laakereissa, joissa on kitkaa.",
+          "feedback": "Oikein.",
+          "correct": true
+        },
+        {
+          "text": "Se kuluu sähkövirtaan, koska virta pienenee, kun se kulkee moottorin läpi.",
+          "feedback": "Moottorista tulee ulos sama virta, joka menee sisään. Energiaa siirtyy, mutta virta ei kulu."
+        },
+        {
+          "text": "Se varastoituu moottoriin, ja moottori antaa sen myöhemmin kokonaan takaisin liike-energiana.",
+          "feedback": "Moottori ei kerää energiaa itseensä rajattomasti. Lämmennyt moottori luovuttaa lämpöä ympäristöön."
+        }
+      ],
+      "answer": "Se muuttuu lämpöenergiaksi esimerkiksi johtimissa, joissa kulkee virta, ja laakereissa, joissa on kitkaa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Voiko energia kadota? Mieti, mitä moottorin sisällä tapahtuu, kun se käy."
+      ]
     }
   ],
   "level2": [
@@ -349,6 +382,38 @@
       "mistakes": [
         {"value": 33.3333, "feedback": "Jaoit häviöillä. Vertaa tulevaan energiaan."},
         {"value": 75, "feedback": "Tämä on häviöiden osuus. Kysytään hyötysuhdetta."}
+      ]
+    },
+    {
+      "id": "fy2-4-L2-10",
+      "level": 2,
+      "text": "Opiskelija sanoo: ”Energia säilyy, joten moottorin hyötysuhteen pitäisi olla $100\\,\\%$.” Selitä, missä opiskelija erehtyy. Perustele vastaus kuvan lämpötiloilla ja tehoilla.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "fy2-4/motor-thermal",
+      "answer": "Energia säilyy: moottorin ottama energia on sama kuin liike-energia ja lämpöenergia yhteensä. Moottorin runko ja laakeri ovat huonetta lämpimämpiä. Tästä näkee, että osa energiasta on muuttunut lämpöenergiaksi, joka siirtyy ympäristöön. Hyötyä on vain liike-energia. Sen osuus otetusta energiasta on $0{,}80\\,\\text{kW} : 1{,}0\\,\\text{kW} = 0{,}80 = 80\\,\\%$. Loput $20\\,\\%$ eivät ole kadonneet, mutta niitä ei saada hyödyksi.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä energian säilymislaki laskee yhteen? Mitä hyötysuhteessa lasketaan mukaan?"
+      ]
+    },
+    {
+      "id": "fy2-4-L2-11",
+      "level": 2,
+      "text": "Yhdellä ajomatkalla auton bensiinistä vapautuu energiaa $400\\,\\text{MJ}$. Kuinka paljon siitä lähtee pakokaasujen ja jäähdytyksen mukana yhteensä? Mikä nuoli kuvaa hyötyä? Mitkä nuolet kuvaavat häviöitä?",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "figure": "fy2-4/car-sankey",
+      "answer": 260,
+      "unit": "MJ",
+      "tolerance": 0.019,
+      "hints": [
+        "Laske ensin, kuinka suuri osa koko nuolen leveydestä on pakokaasuilla ja jäähdytyksellä yhteensä."
       ]
     }
   ],

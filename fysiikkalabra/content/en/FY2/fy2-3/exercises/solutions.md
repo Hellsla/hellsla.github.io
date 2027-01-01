@@ -378,3 +378,13 @@ The model assumes a steady power for all four hours and the same market price in
 **Answer:** $10^{2}\,\text{W}$.
 
 **Reasonableness:** With different assumptions ($\Delta E = 8\ldots12\,\text{MJ}$) the power is $93\ldots139\,\text{W}$, always the same order of magnitude. The result makes sense: a person gives off heat at about the same power as one bright incandescent light bulb uses, which is why a full room warms up.
+
+## fy2-3-L2-10
+**Given:** heater $P_1 = 50\,\text{W}$, $t_1 = 12\,\text{h}$ a day; kettle $P_2 = 2.0\,\text{kW}$, $t_2 = 6.0\,\text{min}$ a day; $30$ days; price $15\,\text{cents/kWh}$
+**Find:** the difference in cost in euros and an explanation
+**Principle:** The bill depends on the energy used, and the energy depends on both the power and the time.
+**Formula:** $E = P t$ and the price $H = E k$, so the difference $\Delta H = (P_1 t_1 - P_2 t_2)\, k$, where $k$ is the unit price of electricity
+**Conversions:** $P_1 = 0.050\,\text{kW}$, $t_1 = 30 \cdot 12\,\text{h} = 360\,\text{h}$, $t_2 = 30 \cdot 6.0\,\text{min} = 180\,\text{min} = 3.0\,\text{h}$, $k = 0.15\,€/\text{kWh}$
+**Substitution:** $\Delta H = (0.050\,\text{kW} \cdot 360\,\text{h} - 2.0\,\text{kW} \cdot 3.0\,\text{h}) \cdot 0.15\,€/\text{kWh} = (18\,\text{kWh} - 6.0\,\text{kWh}) \cdot 0.15\,€/\text{kWh} = 1.8\,€$
+**Answer:** Using the heater costs $1.8\,€$ more. The power of the heater is only one fortieth of the power of the kettle, but it is on $120$ times as long, so it uses $18\,\text{kWh}$ of energy and the kettle only $6.0\,\text{kWh}$.
+**Reasonableness:** The heater uses three times as much as the kettle, because $120 : 40 = 3$.

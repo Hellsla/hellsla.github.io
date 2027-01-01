@@ -387,6 +387,21 @@
           "feedback": "The unit gives the error away: $\\text{J}\\cdot\\text{s}$ is not a watt. The product would be $10^{7}\\,\\text{J}\\cdot 86\\,400\\,\\text{s} = 8.6\\cdot10^{11}\\,\\text{J s}$, which is not a power."
         }
       ]
+    },
+    {
+      "id": "fy2-3-L2-10",
+      "level": 2,
+      "text": "A $50\\,\\text{W}$ aquarium heater is on for $12\\,\\text{h}$ a day. A kettle has a power of $2.0\\,\\text{kW}$, and it is on for $6.0\\,\\text{min}$ a day. Electricity costs $15\\,\\text{cents/kWh}$.\n\nWhich device costs more to use in $30$ days, and how many euros more? Use your calculations to explain how the power and the time of use affect the result.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 1.8,
+      "unit": "€",
+      "tolerance": 0.028,
+      "hints": [
+        "The electricity bill depends on the energy $E = Pt$. Calculate the energy for each device separately."
+      ]
     }
   ],
   "level3": [
