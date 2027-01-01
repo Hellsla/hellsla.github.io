@@ -1,6 +1,6 @@
 # KE1: käsitekortit ja kemian Käsitetakomo (työjono 125.2)
 
-Suomenkieliset 58 korttia ovat sanatarkasti opettajan 2027-01-01 hyväksymät (`kortit/ke1.json`). Selkosuomen sivut käyttävät samoja kortteja, kuten fysiikassa.
+Suomenkieliset 58 korttia ovat sanatarkasti opettajan 2027-01-01 hyväksymät (`docs/hyvaksynnat.md` B 1257, samoin sivu `ke/kasitteet.html`; `kortit/ke1.json`). Selkosuomen sivut käyttävät samoja kortteja, kuten fysiikassa.
 
 ## Katsottavaksi
 - Englanninkieliset kortit: `kaannokset.md`; kemian tarkistus: `chemistry-review.md` (PASS, ehdotetut sanamuotokorjaukset tehty; aiheiden nimet ovat `content/en/courses.json`:n luvun nimet).
