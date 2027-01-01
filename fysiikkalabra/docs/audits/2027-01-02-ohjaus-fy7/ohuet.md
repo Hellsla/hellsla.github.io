@@ -4,7 +4,7 @@ Täydet tehtäväluonnokset: [ehdotukset.md](ehdotukset.md).
 
 | Tavoite | Väite | Päätehtävät | Mitä uusi tehtävä lisää |
 |---|---|---|---|
-| fy7-1-t2 | Osaan piirtää ja tulkita magneettikentän kenttäviivoja. | fy7-1-L1-09, fy7-1-L3-01 | fy7-1-L2-10: kenttäviivakuvan tulkinta (navat, kentän voimakkuus viivatiheydestä, neulan suunta) |
+| fy7-1-t2 | Osaan piirtää ja tulkita magneettikentän kenttäviivoja. | fy7-1-L1-09, fy7-1-L3-01 | fy7-1-L2-10: kenttäviivakuvan tulkinta (navat, kentän voimakkuus viivatiheydestä) |
 | fy7-3-t1 | Osaan päätellä virtajohtimen ja käämin kentän suunnan oikean käden säännöllä. | fy7-3-L1-06 | fy7-3-L1-10: kentän suunta vaakasuoran johtimen alapuolella; fy7-3-L2-11: käämin navat ja sisäkentän suunta |
 | fy7-4-t2 | Osaan päätellä suunnista, vetävätkö vai hylkivätkö rinnakkaiset virtajohtimet toisiaan. | fy7-4-L3-02, fy7-4-L3-05 | fy7-4-L2-10: kolmen johtimen keskimmäiseen kohdistuvan voiman suunta |
 | fy7-4-t3 | Pystyn selittämään tasavirtamoottorin ja kaiuttimen toiminnan. | (ei yhtään) | fy7-4-L1-09: miksi moottorin silmukka kääntyy; fy7-4-L1-10: kaiuttimen kartio ja virran suunta; fy7-4-L2-11: moottorin pyörimissuunnan kääntäminen |
@@ -21,4 +21,4 @@ Täydet tehtäväluonnokset: [ehdotukset.md](ehdotukset.md).
 | fy7-14-t3 | Pystyn selittämään saippuakuplan värit. | L2-01, L3-04 | 1: liikkuvat värilliset raidat pystysuorassa kalvossa (L2-10) |
 | fy7-15-t1 | Osaan selittää omin sanoin, miksi polarisaatio osoittaa valon poikittaiseksi aalloksi. | ei yhtään | 3: mitä polarisoitavuus osoittaa (L1-12); pitkittäisen aallon ennuste (L1-13); mikä havainto osoittaa poikittaisuuden (L2-10) |
 | fy7-16-t1 | Osaan selittää omin sanoin, miten langaton laturi ja induktioliesi hyödyntävät induktiota. | L1-06 | 2: laturin toimintaketju (L1-09); tasavirta lieden kelassa (L2-11) |
-| fy7-16-t2 | Pystyn arvioimaan, miksi langaton lataus heikkenee etäisyyden kasvaessa. | L2-09 | 2: selitys kenttäviivoilla (L1-10); jännitteen arvio kahdella etäisyydellä (L2-12) |
+| fy7-16-t2 | Pystyn arvioimaan, miksi langaton lataus heikkenee etäisyyden kasvaessa. | L2-09 | 2: miksi sivuun siirretty puhelin latautuu heikommin (L1-10); jännitteen arvio kahdella etäisyydellä (L2-12) |

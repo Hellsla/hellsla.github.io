@@ -1,6 +1,6 @@
 # FY7: ehdotukset uusiksi päätehtäviksi (luonnos opettajalle)
 
-Nämä ovat luonnoksia. Kuvia ei ole vielä piirretty. Tehtäviä ei ole lisätty sisältötiedostoihin eikä käännetty. Tehtäviä on 32, ja niiden jälkeen jokaisella 18 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus ovat ehdotuksia.
+Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija ovat lukeneet ne kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kuvia ei ole vielä piirretty. Tehtäviä ei ole lisätty sisältötiedostoihin eikä käännetty. Tehtäviä on 32, ja niiden jälkeen jokaisella 18 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus ovat ehdotuksia.
 
 Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaavat sisältöön eivätkä kirjaimiin.
 
@@ -8,18 +8,18 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 
 **Tavoite:** fy7-1-t2 · **Taso:** 2
 
-**Tehtävä:** Kuvassa on sauvamagneetin kenttäviivat, mutta magneetin napoja ei ole merkitty. Nuolenkärkien mukaan viivat tulevat ulos magneetin oikeasta päästä ja palaavat sen vasempaan päähän. Piste $P$ on lähellä magneetin oikeaa päätä, missä viivat ovat tiheässä. Piste $Q$ on magneetin yläpuolella sen keskikohdan kohdalla, missä viivat ovat harvassa. Maan magneettikenttää ei oteta huomioon. Mikä seuraavista väitteistä on oikein?
+**Tehtävä:** Kuvassa on sauvamagneetin kenttäviivat, mutta magneetin napoja ei ole merkitty. Piste $P$ on lähellä magneetin oikeaa päätä ja piste $Q$ magneetin yläpuolella sen keskikohdalla. Maan magneettikenttää ei oteta huomioon. Mikä seuraavista väitteistä on oikein?
 
 **Vaihtoehdot:**
 
-- Oikea pää on pohjoisnapa, kenttä on pisteessä $P$ voimakkaampi kuin pisteessä $Q$, ja pisteessä $Q$ kompassin neulan pohjoispää osoittaa vasemmalle. (oikea)
-  **Palaute:** Oikein: magneetin ulkopuolella viivat lähtevät pohjoisnavasta ja päättyvät etelänapaan. Tiheät viivat kertovat voimakkaasta kentästä, ja pisteessä $Q$ viiva kulkee oikealta vasemmalle.
-- Vasen pää on pohjoisnapa, kenttä on pisteessä $P$ voimakkaampi kuin pisteessä $Q$, ja pisteessä $Q$ kompassin neulan pohjoispää osoittaa vasemmalle.
-  **Palaute:** Navat ovat väärin päin. Magneetin ulkopuolella kenttäviivat lähtevät pohjoisnavasta, ja tässä kuvassa ne lähtevät oikeasta päästä.
-- Oikea pää on pohjoisnapa, kenttä on yhtä voimakas pisteissä $P$ ja $Q$, ja pisteessä $Q$ kompassin neulan pohjoispää osoittaa vasemmalle.
-  **Palaute:** Saman magneetin kenttä ei ole kaikkialla yhtä voimakas. Vertaa, kuinka tiheässä viivat ovat pisteiden kohdalla.
-- Oikea pää on pohjoisnapa, kenttä on pisteessä $P$ voimakkaampi kuin pisteessä $Q$, ja pisteessä $Q$ kompassin neulan pohjoispää osoittaa oikealle, kohti pohjoisnavan puolta.
-  **Palaute:** Neulan pohjoispää ei hakeudu magneetin pohjoisnavan puolelle vaan kääntyy kenttäviivan suuntaan. Pisteessä $Q$ viiva kulkee pohjoisnavan puolelta etelänavan puolelle eli vasemmalle.
+- Oikea pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $P$ kuin pisteessä $Q$. (oikea)
+  **Palaute:** Oikein: magneetin ulkopuolella viivat lähtevät pohjoisnavasta, ja tiheät viivat kertovat voimakkaasta kentästä.
+- Vasen pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $P$ kuin pisteessä $Q$.
+  **Palaute:** Katso nuolenkärjistä, kummasta päästä viivat tulevat ulos. Magneetin ulkopuolella ne lähtevät pohjoisnavasta.
+- Oikea pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $Q$ kuin pisteessä $P$.
+  **Palaute:** Navat ovat oikein. Vertaa vielä, kuinka tiheässä viivat ovat pisteiden kohdalla.
+- Vasen pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $Q$ kuin pisteessä $P$.
+  **Palaute:** Tarkista sekä nuolten suunta että viivojen tiheys. Ne kertovat eri asiat: navat ja kentän voimakkuuden.
 
 **Vihje:** Mistä navasta kenttäviivat lähtevät magneetin ulkopuolella, ja mitä viivojen tiheys kertoo?
 
@@ -28,7 +28,7 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 **Periaate:** Kenttäviivan suunta on kentän suunta, johon kompassin neulan pohjoispää kääntyy. Magneetin ulkopuolella viivat kulkevat pohjoisnavasta etelänapaan. Missä viivat ovat tiheässä, kenttä on voimakas.
 **Mallivastaus:** Viivat lähtevät oikeasta päästä, joten oikea pää on pohjoisnapa ja vasen pää etelänapa. Pisteessä $P$ viivat ovat tiheämmässä kuin pisteessä $Q$, joten kenttä on siellä voimakkaampi. Magneetin yläpuolella viiva kulkee pohjoisnavalta etelänapaa kohti eli vasemmalle, ja neulan pohjoispää osoittaa samaan suuntaan.
 
-**Kuva:** kyllä: sauvamagneetti ilman napamerkkejä, kenttäviivat nuolenkärkineen, pisteet $P$ ja $Q$
+**Kuva:** kyllä: sauvamagneetti ilman napamerkkejä, kenttäviivat nuolenkärkineen, pisteet $P$ ja $Q$; viivat tulevat ulos oikeasta päästä ja ovat pisteessä $P$ tiheämmässä kuin pisteessä $Q$ (sama kerrotaan kuvan tekstivastineessa)
 
 ## fy7-3-L1-10
 
@@ -41,7 +41,7 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 - Länteen. (oikea)
   **Palaute:** Oikein: kun oikean käden peukalo osoittaa pohjoiseen, koukistetut sormet kulkevat johtimen alapuolella idästä länteen.
 - Itään.
-  **Palaute:** Suunta on päinvastainen. Käytä oikeaa kättä: peukalo virran suuntaan pohjoiseen, ja katso, mihin sormet osoittavat johtimen alapuolella. Itään kenttä osoittaa johtimen yläpuolella.
+  **Palaute:** Tarkista, kumpaa puolta johtimesta tarkastelet. Osoita oikean käden peukalolla pohjoiseen ja seuraa koukistettuja sormia johtimen alle asti.
 - Pohjoiseen eli virran suuntaan.
   **Palaute:** Suoran johtimen kenttä ei ole virran suuntainen. Kenttäviivat kiertävät johdinta ympyröinä, jotka ovat kohtisuorassa johdinta vastaan.
 - Ylöspäin kohti johdinta.
@@ -69,7 +69,7 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
 - Läntinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.
   **Palaute:** Kiertosuunta on tulkittu väärin päin. Itäisestä päästä katsottuna vastapäivään kiertävät sormet saavat oikean käden peukalon osoittamaan katsojaa kohti eli itään.
 - Itäinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.
-  **Palaute:** Napa on oikein, mutta sisällä kenttä ei osoita etelänapaa kohti samoin kuin ulkopuolella. Käämin sisällä kenttä osoittaa kohti pohjoisnapaa.
+  **Palaute:** Pohjoisnapa on oikein, mutta sisäkentän suunta ei. Käämin ulkopuolella kenttä kulkee pohjoisnavalta etelänavalle, mutta sisällä etelänavalta pohjoisnavalle.
 - Kummassakaan päässä ei ole napaa, koska käämissä ei ole rautasydäntä.
   **Palaute:** Myös ilman rautasydäntä virrallisella käämillä on pohjoisnapa ja etelänapa. Rautasydän vain voimistaa kenttää.
 
@@ -122,8 +122,8 @@ Vaihtoehdot sekoitetaan sivulla, joten vihjeet, ratkaisut ja palautteet viittaav
   **Palaute:** Virta kulkee sivuissa vastakkaisiin suuntiin, joten myös voimat ovat vastakkaissuuntaiset. Samansuuntaiset voimat vain siirtäisivät silmukkaa.
 - Magneetin pohjoisnapa vetää silmukan kuparia puoleensa.
   **Palaute:** Kupari ei ole ferromagneettista, eikä magneetti vedä virratonta kuparijohdinta. Voima syntyy vasta, kun johtimessa kulkee virta.
-- Vastakkaissuuntaiset voimat kumoavat toisensa täysin, ja silmukan pyörittävät hiiliharjat.
-  **Palaute:** Voimat ovat eri suorilla, joten ne eivät siirrä silmukkaa mutta kääntävät sitä. Hiiliharjat vain johtavat virran silmukkaan.
+- Vain toiseen sivuun kohdistuu voima, koska virta tulee silmukkaan sen kautta.
+  **Palaute:** Sama virta kulkee koko silmukassa, joten voima kohdistuu kumpaankin kentän poikki kulkevaan sivuun.
 
 **Vihje:** Päättele ensin kummankin sivun voiman suunta ja mieti, millä suorilla voimat vaikuttavat.
 
@@ -215,17 +215,17 @@ Palaute: Homogeenisessa kentässä magneettivuon tiheys on kaikkialla sama, jote
 
 **Tavoite:** fy7-5-t3 · **Taso:** 2
 
-**Tehtävä:** Metallitanko liikkuu tasaisella vauhdilla $v$ kohtisuoraan homogeenista magneettikenttää vastaan, eikä se ole osa virtapiiriä. Aluksi elektroneja siirtyy kohti tangon toista päätä, mutta siirtyminen loppuu hyvin nopeasti ja jännite pysyy arvossa $e = vBl$. Miksi siirtyminen loppuu, vaikka tanko liikkuu edelleen?
+**Tehtävä:** Metallitanko, jonka pituus on $l$, liikkuu tasaisella vauhdilla $v$ homogeenisessa magneettikentässä. Tanko, sen nopeus ja kenttä ovat keskenään kohtisuorassa, eikä tanko ole osa virtapiiriä. Aluksi elektroneja siirtyy kohti tangon toista päätä, mutta siirtyminen loppuu hyvin nopeasti ja jännite pysyy arvossa $e = vBl$. Miksi siirtyminen loppuu, vaikka tanko liikkuu edelleen?
 
 **Vaihtoehdot:**
 a) Päihin kertyneet varaukset synnyttävät tankoon sähkökentän, ja elektroniin kohdistuva sähköinen voima kasvaa, kunnes se kumoaa magneettisen voiman. (oikea)
 Palaute: Oikein. Kun sähköinen voima $|q|E$ on yhtä suuri kuin magneettinen voima $|q|vB$ ja vastakkaissuuntainen, elektroneja ei siirry enempää.
 b) Magneettinen voima lakkaa vaikuttamasta elektroneihin, kun tangon päihin on kertynyt riittävästi varausta.
-Palaute: Magneettinen voima $|q|vB$ vaikuttaa niin kauan kuin tanko liikkuu kentässä. Siirtyminen loppuu, koska sähköinen voima kumoaa sen.
+Palaute: Magneettinen voima $|q|vB$ vaikuttaa niin kauan kuin tanko liikkuu kentässä. Mieti, mikä muu voima elektroniin voi alkaa vaikuttaa.
 c) Siirtyminen loppuu, koska kaikki tangon johtavuuselektronit ovat jo siirtyneet toiseen päähän.
-Palaute: Vain hyvin pieni osa johtavuuselektroneista siirtyy. Päihin kertyvä varaus synnyttää sähkökentän, joka pysäyttää siirtymisen paljon ennen kuin elektronit loppuisivat.
+Palaute: Vain hyvin pieni osa johtavuuselektroneista siirtyy, joten elektronit eivät lopu kesken.
 d) Tangon resistanssi kasvaa varauksen kertyessä niin suureksi, että elektronit eivät pääse enää liikkumaan.
-Palaute: Varauksen kertyminen päihin ei muuta tangon resistanssia. Elektronit lakkaavat siirtymästä, koska niihin kohdistuvat voimat kumoavat toisensa.
+Palaute: Varauksen kertyminen päihin ei muuta tangon resistanssia. Mieti, mitä päihin kertyneet varaukset saavat aikaan.
 
 **Vihje:** Mitä tangon päihin kertyvät varaukset saavat aikaan tangon sisällä?
 
@@ -243,7 +243,7 @@ Palaute: Varauksen kertyminen päihin ei muuta tangon resistanssia. Elektronit l
 **Tehtävä:** Sauvamagneettia työnnetään ensin kohti ehjää kuparirengasta ja sitten samalla tavalla kohti rengasta, jossa on katkos. Ehjä rengas vastustaa magneetin liikettä, mutta katkaistu rengas ei. Mikä selittää eron?
 
 **Vaihtoehdot:**
-a) Vain ehjässä renkaassa kulkee induktiovirta, joka vastustaa vuon muutosta. Virran energia saadaan työstä, jota magneetin työntäjä tekee vastustavaa voimaa vastaan. (oikea)
+a) Vain ehjässä renkaassa voi kiertää induktiovirta, jonka synnyttämiseen kuluu työntäjän tekemää työtä. (oikea)
 Palaute: Oikein. Ilman suljettua virtatietä virtaa ei kulje, joten vastustavaa voimaa ei synny eikä energiaa siirry renkaaseen.
 b) Katkaistun renkaan läpi kulkeva magneettivuo ei muutu, koska vuo pääsee ulos katkoksen kautta.
 Palaute: Vuo renkaan rajaaman alueen läpi muuttuu kummassakin tapauksessa. Katkaistusta renkaasta puuttuu suljettu reitti, jota pitkin virta voisi kulkea.
@@ -268,7 +268,7 @@ Palaute: Jos virta auttaisi liikettä, magneetti kiihtyisi itsestään ja virta 
 **Tehtävä:** Sauvamagneetti pudotetaan pystyasennossa vaakasuoran, paikalleen kiinnitetyn kuparirenkaan läpi. Ilmanvastus jätetään huomiotta. Miten magneetin vauhti renkaan alapuolella eroaa vauhdista, joka sillä olisi samassa kohdassa ilman rengasta, ja miksi?
 
 **Vaihtoehdot:**
-a) Vauhti on pienempi, koska rengas vastustaa magneettia sekä sen lähestyessä että loitotessa, ja osa potentiaalienergiasta muuttuu renkaan sisäenergiaksi. (oikea)
+a) Vauhti on pienempi, koska rengas jarruttaa magneettia sekä sen lähestyessä että loitotessa. (oikea)
 Palaute: Oikein. Lähestyvää magneettia rengas hylkii ja loittonevaa vetää, joten voima on kummassakin vaiheessa ylöspäin.
 b) Vauhti on sama, koska rengas hidastaa lähestyvää magneettia ja antaa saman vauhdin takaisin loittonevalle.
 Palaute: Loittonevaa magneettia rengas vetää takaisinpäin eli ylöspäin, joten se ei anna vauhtia takaisin. Renkaan lämpeneminen vaatii energiaa, joka on pois magneetin liike-energiasta.
@@ -315,7 +315,7 @@ Palaute: Neula kääntyy, koska magneettikenttä vaikuttaa magnetoituun kappalee
 
 **Tavoite:** fy7-7-t1 · **Taso:** 1
 
-**Tehtävä:** Käämi pyörii tasaisesti samaan suuntaan homogeenisessa magneettikentässä, ja sen päät on kytketty liukurenkaisiin. Miksi käämin jännite vaihtaa merkkiään puolen kierroksen välein?
+**Tehtävä:** Käämi pyörii tasaisesti samaan suuntaan homogeenisessa magneettikentässä, ja sen päät on kytketty liukurenkaisiin. Pyörimisakseli on kohtisuorassa kenttää vastaan. Miksi käämin jännite vaihtaa merkkiään puolen kierroksen välein?
 
 **Vaihtoehdot:**
 a) Käämin läpi kulkevan magneettivuon muutoksen suunta kääntyy puolen kierroksen välein, joten myös induktiojännitteen suunta kääntyy. (oikea)
@@ -331,7 +331,7 @@ Palaute: Jännite ei synny varauksen kertymisestä ja purkautumisesta vaan vuon 
 
 **Ratkaisu**
 **Kysytty:** miksi jännitteen merkki vaihtuu
-**Periaate:** Induktiolain mukaan jännite riippuu vuon muutoksesta, ja muutoksen suunta määrää jännitteen merkin.
+**Periaate:** Induktiolain mukaan jännite riippuu vuon muutosnopeudesta, ja muutoksen suunta määrää jännitteen merkin.
 **Mallivastaus:** Vuo vaihtelee pyörivässä käämissä arvojen $BA$ ja $-BA$ välillä. Puoli kierrosta se muuttuu yhteen suuntaan ja seuraavan puolikkaan takaisin, joten jännitteen merkki vaihtuu puolen kierroksen välein. Liukurenkaat johtavat tämän vaihtojännitteen ulkoiseen piiriin sellaisenaan.
 
 **Kuva:** ei
@@ -340,7 +340,7 @@ Palaute: Jännite ei synny varauksen kertymisestä ja purkautumisesta vaan vuon 
 
 **Tavoite:** fy7-7-t1 · **Taso:** 2
 
-**Tehtävä:** Käämi pyörii tasaisesti homogeenisessa magneettikentässä. Kun käämin taso on kentän suuntainen, sen läpi kulkeva magneettivuo on nolla mutta jännite on suurimmillaan. Mikä selittää tämän?
+**Tehtävä:** Käämi pyörii tasaisesti homogeenisessa magneettikentässä. Pyörimisakseli on kohtisuorassa kenttää vastaan. Kun käämin taso on kentän suuntainen, sen läpi kulkeva magneettivuo on nolla mutta jännite on suurimmillaan. Mikä selittää tämän?
 
 **Vaihtoehdot:**
 a) Vuo muuttuu juuri silloin nopeimmin, koska käämin sivut liikkuvat kohtisuoraan kenttäviivojen poikki. (oikea)
@@ -365,7 +365,7 @@ Palaute: Kun käämin taso on kentän suuntainen, sivut liikkuvat kohtisuoraan k
 
 **Tavoite:** fy7-8-t1 · **Taso:** 1
 
-**Tehtävä:** Muuntajan ensiökäämi on kytketty kytkimen kautta akkuun, ja toisiokäämiin on kytketty herkkä jännitemittari. Kytkin suljetaan, pidetään pitkään kiinni ja avataan. Mitä mittari näyttää näiden vaiheiden aikana?
+**Tehtävä:** Muuntajan ensiökäämi on kytketty kytkimen kautta akkuun, ja toisiokäämiin herkkä viisarimittari, jonka nollakohta on asteikon keskellä. Kytkin suljetaan, pidetään pitkään kiinni ja avataan. Mitä mittari näyttää näiden vaiheiden aikana?
 
 **Vaihtoehdot:**
 a) Sulkemisen hetkellä neula heilahtaa, kiinni ollessa se näyttää nollaa, ja avaamisen hetkellä se heilahtaa vastakkaiseen suuntaan. (oikea)
@@ -390,10 +390,10 @@ Palaute: Sulkemisen hetkellä vuo kasvaa ja avaamisen hetkellä pienenee. Vastak
 
 **Tavoite:** fy7-8-t1 · **Taso:** 2
 
-**Tehtävä:** Käytettävissä on vain akku ja muuntaja. Toisiokäämiin halutaan jännite, joka ei jää yhteen ainoaan pulssiin vaan syntyy yhä uudelleen. Mikä seuraavista muutoksista saa tämän aikaan?
+**Tehtävä:** Käytettävissä on akku ja muuntaja. Toisiokäämiin kytketyn lampun halutaan saavan jännitettä jatkuvasti eikä vain kytkemisen hetkellä. Mikä seuraavista muutoksista saa tämän aikaan?
 
 **Vaihtoehdot:**
-a) Ensiöpiiriin lisätään elektroninen kytkin, joka katkaisee ja sulkee virran nopeasti yhä uudelleen. (oikea)
+a) Ensiöpiiriin lisätään elektroninen kytkin, joka katkoo virtaa nopeassa tahdissa. (oikea)
 Palaute: Oikein. Ensiövirta ja sen mukana magneettivuo muuttuvat toistuvasti, joten toisiokäämiin indusoituu toistuvasti jännite.
 b) Ensiökäämiin lisätään kierroksia, jolloin akun synnyttämä magneettikenttä voimistuu.
 Palaute: Kierrosten lisääminen ei saa vakiovirtaa muuttumaan. Vakio magneettivuo ei indusoi jännitettä, olipa se kuinka suuri tahansa.
@@ -415,7 +415,7 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 
 **Tavoite:** fy7-9-t1 · **Taso:** 1
 
-**Tehtävä:** Pitkässä suorassa johtimessa kulkee ensin muuttumaton tasavirta ja sitten vaihtovirta, jonka taajuus on $1{,}0\,\text{MHz}$. Vain vaihtovirran aikana johdin lähettää sähkömagneettisia aaltoja. Mikä selittää eron?
+**Tehtävä:** Pitkässä suorassa johtimessa kulkee ensin muuttumaton tasavirta ja sitten vaihtovirta, jonka taajuus on $1{,}0\,\text{MHz}$. Vaihtovirta saa johtimen lähettämään radioaaltoja, mutta tasavirta ei. Mikä selittää eron?
 
 **Vaihtoehdot:**
 - Vaihtovirrassa elektronit värähtelevät edestakaisin eli ovat kiihtyvässä liikkeessä. (oikea)
@@ -427,12 +427,12 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 - Vaihtovirrassa johtimesta irtoaa elektroneja, jotka kulkevat ympäristöön aaltona.
   - Palaute: Elektronit pysyvät johtimessa. Sähkömagneettisessa aallossa etenevät muuttuvat sähkö- ja magneettikenttä, eivät elektronit.
 
-**Vihje:** Vertaa, miten elektronit liikkuvat tasavirrassa ja vaihtovirrassa. Muuttuuko niiden nopeus?
+**Vihje:** Millä ehdolla varattu hiukkanen lähettää sähkömagneettista säteilyä?
 
 **Ratkaisu**
-**Kysytty:** miksi vaihtovirtajohdin säteilee, mutta tasavirtajohdin ei
+**Kysytty:** miksi vaihtovirta synnyttää radioaaltoja, mutta muuttumaton tasavirta ei
 **Periaate:** Klassisen mallin mukaan sähkömagneettista säteilyä syntyy, kun varattu hiukkanen on kiihtyvässä liikkeessä.
-**Mallivastaus:** Vaihtovirrassa elektronit värähtelevät edestakaisin, joten ne ovat kiihtyvässä liikkeessä. Muuttuvat kentät lähtevät etenemään ympäristöön aaltona, jonka taajuus on sama kuin virran taajuus. Muuttumattomassa tasavirrassa suoran johtimen ympärillä oleva kenttä ei muutu, eikä aaltoa synny.
+**Mallivastaus:** Vaihtovirrassa elektronit värähtelevät edestakaisin, joten ne ovat kiihtyvässä liikkeessä. Muuttuvat kentät lähtevät etenemään ympäristöön aaltona, jonka taajuus on sama kuin virran taajuus. Muuttumattoman tasavirran kenttä suoran johtimen ympärillä ei muutu, joten virta ei synnytä radioaaltoja.
 
 **Kuva:** ei
 
@@ -440,13 +440,13 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 
 **Tavoite:** fy7-9-t1 · **Taso:** 2
 
-**Tehtävä:** Pimeässä huoneessa oleva kivi on sähköisesti neutraali, eikä siihen ole kytketty jännitettä. Silti se lähettää koko ajan sähkömagneettista säteilyä. Mikä selittää säteilyn synnyn?
+**Tehtävä:** Kellarin seinän kivi on sähköisesti neutraali, eikä siihen ole kytketty jännitettä. Silti se lähettää koko ajan sähkömagneettista säteilyä. Mikä selittää säteilyn synnyn?
 
 **Vaihtoehdot:**
 - Kiven varatut hiukkaset ovat lämpöliikkeessä, jossa niiden liike muuttuu jatkuvasti. (oikea)
   - Palaute: Oikein. Neutraalissakin kappaleessa on varattuja hiukkasia. Lämpöliikkeessä ne ovat kiihtyvässä liikkeessä, joten ne säteilevät.
-- Neutraali kappale ei voi säteillä, joten kivi vain heijastaa muualta tulevaa säteilyä.
-  - Palaute: Kokonaisvaraus nolla ei tarkoita, ettei varauksia ole. Aineen varatut hiukkaset liikkuvat lämpöliikkeessä, joten kivi säteilee itse myös pimeässä.
+- Kivi on aiemmin varastoinut valoa ja vapauttaa sitä nyt hitaasti säteilynä.
+  - Palaute: Lämpösäteily ei vaadi aiempaa valaisua. Kivi säteilee niin kauan kuin sen hiukkaset ovat lämpöliikkeessä.
 - Kiven atomiytimet hajoavat, ja hajoamisissa syntyy kaikki kiven lähettämä säteily.
   - Palaute: Lämpösäteily ei vaadi radioaktiivisuutta. Jokainen kappale säteilee, koska sen hiukkaset ovat lämpöliikkeessä.
 - Kiven ympärillä oleva ilma värähtelee, ja värähtely etenee sähkömagneettisena aaltona.
@@ -465,12 +465,12 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 
 **Tavoite:** fy7-10-t1 · **Taso:** 1
 
-**Tehtävä:** Valoaalto tulee lasista vinosti lasin ja ilman rajapintaan ja jatkaa ilmaan. Miksi aallon etenemissuunta muuttuu?
+**Tehtävä:** Valoaalto kulkee lasissa, osuu vinosti lasin ja ilman rajapintaan ja jatkaa ilmaan. Miksi aallon etenemissuunta muuttuu?
 
 **Vaihtoehdot:**
-- Aaltorintaman ilmaan ensin ehtivä pää nopeutuu ensin, joten aaltorintama kääntyy. (oikea)
+- Aaltorintaman se pää, joka ehtii ilmaan ensin, nopeutuu ennen toista päätä, joten rintama kääntyy. (oikea)
   - Palaute: Oikein. Kun rintaman toinen pää etenee jo nopeammin ilmassa ja toinen vielä hitaammin lasissa, rintama kääntyy. Säde taittuu normaalista poispäin.
-- Aaltorintaman ilmaan ensin ehtivä pää hidastuu ensin, joten aaltorintama kääntyy.
+- Aaltorintaman se pää, joka ehtii ilmaan ensin, hidastuu ennen toista päätä, joten rintama kääntyy.
   - Palaute: Valo etenee ilmassa nopeammin kuin lasissa, koska ilman taitekerroin on pienempi. Ilmaan ensin ehtivä pää siis nopeutuu.
 - Valon taajuus kasvaa ilmassa, ja suurempi taajuus kääntää aallon uuteen suuntaan.
   - Palaute: Taajuus ei muutu rajapinnassa, koska sen määrää valonlähde. Suunta muuttuu, koska nopeus muuttuu.
@@ -500,9 +500,9 @@ Palaute: Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo 
 - Se taittuu poispäin normaalista, koska se siirtyy nesteestä toiseen aineeseen.
   - Palaute: Aineen vaihtuminen ei yksin muuta valon suuntaa. Suunta muuttuu vain, jos valon nopeus muuttuu.
 - Se heijastuu kokonaan takaisin nesteeseen, koska se osuu sauvan pintaan vinosti.
-  - Palaute: Vino tulokulma ei yksin heijasta valoa takaisin. Kun valon nopeus on sama molemmissa aineissa, valo jatkaa suoraan sauvaan.
+  - Palaute: Vino tulokulma ei yksin heijasta valoa takaisin. Kokonaisheijastumiseen tarvitaan, että valo olisi nopeampaa rajapinnan takana.
 
-**Vihje:** Laske tai päättele, kuinka nopeasti valo etenee nesteessä ja lasissa.
+**Vihje:** Mistä taittuminen johtuu? Tarkista, toteutuuko se tässä.
 
 **Ratkaisu**
 **Kysytty:** säteen kulku, kun lasilla ja nesteellä on sama taitekerroin
@@ -565,7 +565,7 @@ d) Osa valosta kimpoaa rakojen reunoista sivulle, ja piste on sitä kirkkaampi, 
 
 **Tavoite:** fy7-13-t1 · **Taso:** 2
 
-**Tehtävä:** Kaksoisrako vaihdetaan hilaan, jossa on satoja rakoja. Rakojen väli ja laser pysyvät samoina. Kirkkaat kohdat ovat varjostimella samoissa paikoissa kuin ennen, mutta ne ovat nyt kapeita ja teräviä. Miksi?
+**Tehtävä:** Kaksoisrako vaihdetaan hilaan, jossa on satoja rakoja. Rakojen väli, laser ja varjostimen etäisyys pysyvät samoina. Kirkkaat kohdat ovat varjostimella samoissa paikoissa kuin ennen, mutta ne ovat nyt kapeita ja teräviä. Miksi?
 
 **Vaihtoehdot:**
 a) Hieman maksimin sivulla monen raon aallot ovat keskenään eri vaiheissa ja kumoavat toisensa lähes kokonaan. (oikea)
@@ -577,7 +577,7 @@ c) Suuri rakojen määrä lyhentää valon aallonpituutta, joten jokainen maksim
 d) Satojen rakojen läpi pääsee enemmän valoa, ja kirkas valo näyttää aina terävämmältä ja kapeammalta kuin himmeä.
    Palaute: Väärin: kirkkaus ei selitä kapeutta. Kapeus johtuu siitä, että monen raon aallot kumoutuvat maksimien välissä.
 
-**Vihje:** Vertaa, mitä tapahtuu suunnassa, joka on vain vähän sivussa maksimista, kun rakoja on kaksi tai satoja.
+**Vihje:** Mieti, montako aaltoa varjostimella yhdistyy ja mitä niiden vaihe-eroille tapahtuu suunnan muuttuessa.
 
 **Ratkaisu**
 **Kysytty:** miksi hilan maksimit ovat kapeita
@@ -596,18 +596,18 @@ d) Satojen rakojen läpi pääsee enemmän valoa, ja kirkas valo näyttää aina
 a) Vain yläpinnasta heijastunut aalto kääntyy, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa. (oikea)
    Palaute: Oikein: yksi heijastus kääntää aallon, ja koska matkaero on lähes nolla, aallot kumoavat toisensa.
 b) Kumpikin heijastunut aalto kääntyy, ja kaksi käännöstä yhdessä saavat aallot kumoamaan toisensa.
-   Palaute: Väärin: kaksi käännöstä toisi aallot samaan vaiheeseen. Lisäksi alapinnan heijastus kalvosta ilmaan ei käännä aaltoa.
-c) Näin ohut kalvo ei ehdi heijastaa valoa kummastakaan pinnastaan, vaan kaikki valo menee sen läpi.
-   Palaute: Väärin: kumpikin pinta heijastaa pienen osan valosta. Heijastuneet aallot kumoavat toisensa.
-d) Lähes nollan matkaeron vuoksi aallot ovat samassa vaiheessa, ja ne vahvistuvat näkyvän valon ulkopuolelle.
-   Palaute: Väärin: matkaero ei yksin ratkaise vaihetta, eikä heijastus muuta valon aallonpituutta. Yläpinnan käännös on otettava huomioon.
+   Palaute: Väärin: kaksi käännöstä toisi aallot samaan vaiheeseen. Lisäksi alapinnassa aalto ei käänny, koska pinnan takana on ilmaa, jonka taitekerroin on pienempi.
+c) Näin ohut kalvo absorboi kaiken siihen tulevan valon, joten kummastakaan pinnasta ei heijastu mitään.
+   Palaute: Väärin: saippuakalvo ei juuri absorboi näkyvää valoa. Kumpikin pinta heijastaa pienen osan valosta, mutta heijastuneet aallot kumoavat toisensa, ja valo menee kalvon läpi.
+d) Lähes nollan matkaeron vuoksi aallot vahvistavat toisiaan, mutta näin ohuesta kalvosta heijastunutta valoa silmä ei näe.
+   Palaute: Väärin: silmä näkee valon kalvon paksuudesta riippumatta. Tarkista, ovatko aallot todella samassa vaiheessa, kun heijastuksen käännökset otetaan huomioon.
 
 **Vihje:** Tarkista kummastakin pinnasta erikseen, onko sen takana suuremman vai pienemmän taitekertoimen ainetta.
 
 **Ratkaisu**
 **Kysytty:** miksi hyvin ohut kalvo näyttää mustalta
 **Periaate:** Heijastunut aalto kääntyy, kun rajapinnan takana on suuremman taitekertoimen aine. Interferenssiin vaikuttavat sekä matkaero että käännökset.
-**Mallivastaus:** Yläpinnassa valo heijastuu ilmasta kalvoon, joten aalto kääntyy. Alapinnassa valo heijastuu kalvosta ilmaan, joten aalto ei käänny. Matkaero on lähes nolla, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.
+**Mallivastaus:** Yläpinnassa ilmasta tuleva valo heijastuu kalvon pinnasta, ja kalvon taitekerroin on suurempi kuin ilman, joten aalto kääntyy. Alapinnassa kalvossa kulkeva valo heijastuu ilman rajapinnasta, ja ilman taitekerroin on pienempi, joten aalto ei käänny. Matkaero on lähes nolla, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.
 
 **Kuva:** ei
 
@@ -632,7 +632,7 @@ d) Kalvo on joka kohdasta yhtä paksu, mutta sen taitekerroin kasvaa alaspäin, 
 **Ratkaisu**
 **Kysytty:** miksi kalvossa näkyy liikkuvia värillisiä raitoja
 **Periaate:** Kalvon kahdesta pinnasta heijastuneiden aaltojen matkaero on $2nd$. Se ratkaisee, mitkä aallonpituudet vahvistuvat ja mitkä heikentyvät.
-**Mallivastaus:** Painovoima valuttaa vettä alaspäin, joten kalvo ohenee ylhäältä ja paksunee alhaalla. Kullakin paksuudella $d$ vahvistuvat eri aallonpituudet, joten samanpaksuinen kohta näkyy samanvärisenä raitana. Kun vesi valuu ja haihtuu, tietty paksuus siirtyy toiseen kohtaan ja raita liikkuu.
+**Mallivastaus:** Painovoima valuttaa vettä alaspäin, joten kalvo on ylhäällä ohuempi kuin alhaalla. Kullakin paksuudella $d$ vahvistuvat eri aallonpituudet, joten samanpaksuiset kohdat näkyvät samanvärisenä vaakasuorana raitana. Kun vettä valuu pois ja haihtuu, kalvo ohenee. Tietty paksuus löytyy silloin yhä alempaa, joten raita siirtyy alaspäin.
 
 **Kuva:** ei
 
@@ -640,26 +640,26 @@ d) Kalvo on joka kohdasta yhtä paksu, mutta sen taitekerroin kasvaa alaspäin, 
 
 **Tavoite:** fy7-15-t1 · **Taso:** 1
 
-**Tehtävä:** Valon voi polarisoida, mutta ilmassa etenevää ääntä ei voi. Mitä tämä kertoo valosta?
+**Tehtävä:** Köyttä heilutetaan niin, että siihen syntyy poikittainen aalto. Köysi kulkee kapean pystysuoran raon läpi. Opiskelija heiluttaa köyttä ensin pystysuunnassa ja sitten vaakasuunnassa. Rako vastaa polarisaattoria. Mitä raon takana havaitaan?
 
 **Vaihtoehdot:**
-a) Valo on poikittaista aaltoa: sähkökenttä värähtelee kohtisuorassa etenemissuuntaa vastaan. (oikea)
-   Palaute: Oikein: vain poikittaisessa aallossa on useita värähtelysuuntia, joista polarisaattori voi valita yhden.
-b) Valo on pitkittäistä aaltoa: sähkökenttä värähtelee samassa suunnassa, johon valo etenee.
-   Palaute: Väärin: pitkittäisessä aallossa on vain yksi värähtelysuunta, etenemissuunta, joten sitä ei voi polarisoida.
-c) Valo ei ole aaltoliikettä vaan suoraan kulkevia hiukkasia, jotka kalvo päästää läpi tai pysäyttää.
-   Palaute: Väärin: polarisaatio selitetään aallon värähtelysuunnalla. Havainto kertoo, millaista aaltoa valo on.
-d) Valo kulkee ääntä nopeammin, ja siksi sen värähtely ehditään kääntää haluttuun suuntaan.
-   Palaute: Väärin: polarisoitavuus ei riipu aallon nopeudesta vaan siitä, onko aalto poikittaista.
+a) Pystysuuntainen värähtely pääsee läpi, mutta vaakasuuntainen pysähtyy rakoon. (oikea)
+   Palaute: Oikein: rako päästää läpi vain yhden värähtelysuunnan. Tämä on mahdollista, koska aalto on poikittainen.
+b) Molemmat pääsevät läpi, koska aalto etenee kummassakin tapauksessa raon suuntaan.
+   Palaute: Väärin: ratkaisevaa ei ole etenemissuunta vaan se, mihin suuntaan köysi värähtelee.
+c) Vaakasuuntainen värähtely pääsee läpi, mutta pystysuuntainen pysähtyy rakoon.
+   Palaute: Väärin: mieti, mihin suuntaan köysi mahtuu liikkumaan pystysuorassa raossa.
+d) Kumpikaan ei pääse läpi, koska kapea rako pysäyttää kaikki köyden värähtelyt.
+   Palaute: Väärin: rako rajoittaa köyden liikettä vain sivusuunnassa. Raon suuntaan köysi voi värähdellä.
 
-**Vihje:** Mieti, montako eri suuntaa värähtelyllä voi olla pitkittäisessä ja poikittaisessa aallossa.
+**Vihje:** Mihin suuntaan köysi voi liikkua raossa?
 
 **Ratkaisu**
-**Kysytty:** mitä polarisoitavuus kertoo valosta
-**Periaate:** Polarisaatiossa valitaan värähtelysuunta. Se on mahdollista vain, jos värähtely voi tapahtua eri suunnissa etenemissuuntaa vastaan kohtisuorassa.
-**Mallivastaus:** Ilmassa etenevä ääni on pitkittäistä aaltoa: ilma värähtelee etenemissuunnassa, eikä muita suuntia ole. Koska valon voi polarisoida, sen värähtely tapahtuu kohtisuorassa etenemissuuntaa vastaan. Valo on siis poikittaista aaltoa.
+**Kysytty:** mitä raon takana havaitaan kummallakin heilutussuunnalla
+**Periaate:** Poikittaisella aallolla on värähtelysuunta, joka on kohtisuorassa etenemissuuntaa vastaan.
+**Mallivastaus:** Pystysuora rako päästää läpi vain raon suuntaisen värähtelyn, joten pystysuuntainen aalto jatkaa raon taakse ja vaakasuuntainen pysähtyy. Polarisaattori valitsee samoin yhden värähtelysuunnan valosta, joten valonkin täytyy olla poikittaista aaltoa. Polarisaattorikalvo ei kuitenkaan ole mekaaninen rako: se absorboi toisen suuntaisen värähtelyn.
 
-**Kuva:** ei
+**Kuva:** köysi ja pystysuora rako, heilutussuunnat nuolina
 
 ## fy7-15-L1-13
 
@@ -677,7 +677,7 @@ c) Oletuksen mukaan valo ei pääsisi lainkaan läpi, mutta todellisuudessa kirk
 d) Oletuksen mukaan valon väri muuttuisi, mutta todellisuudessa väri pysyy samana, joten oletus on väärä.
    Palaute: Väärin: pitkittäisen aallon oletus ei ennusta värin muutosta. Ratkaisevaa on, muuttuuko kirkkaus, kun kalvoa kierretään.
 
-**Vihje:** Mieti, muuttuuko pitkittäisen aallon värähtelysuunnan ja kalvon läpäisysuunnan välinen tilanne, kun kalvoa kierretään.
+**Vihje:** Mihin suuntaan pitkittäinen aalto värähtelee? Muuttuuko mikään sen kannalta, kun kalvoa kierretään?
 
 **Ratkaisu**
 **Kysytty:** mitä pitkittäisen aallon oletus ennustaisi ja pitääkö ennuste paikkansa
@@ -740,7 +740,7 @@ d) Lähetinkäämi lämpenee, ja sen lämpösäteily muuttuu puhelimen takakuore
 
 **Tavoite:** fy7-16-t1 · **Taso:** 2
 
-**Tehtävä:** Keksijä syöttää induktiolieden kelaan tasaista tasavirtaa. Kattilassa on vettä, ja sen pohja on terästä. Mitä kattilan pohjan lämpenemiselle tapahtuu, kun virta on tasaantunut?
+**Tehtävä:** Keksijä syöttää induktiolieden kelaan tasaista tasavirtaa. Kattilassa on vettä, ja sen pohja on ferromagneettista terästä. Lämpeneekö kattilan pohja induktion avulla, kun virta on tasaantunut?
 
 **Vaihtoehdot:**
 a) Pohja ei lämpene induktiolla, koska vuo ei muutu eikä pohjaan siksi synny pyörrevirtoja. (oikea)
@@ -749,8 +749,8 @@ b) Pohja lämpenee kuten ennenkin, koska kelan magneettikenttä kulkee lasin lä
    Palaute: Väärin: kentän olemassaolo ei riitä. Induktio vaatii, että vuo muuttuu.
 c) Pohja lämpenee voimakkaammin, koska tasavirran synnyttämä kenttä osoittaa koko ajan samaan suuntaan.
    Palaute: Väärin: muuttumaton vuo ei indusoi jännitettä pohjaan, joten pyörrevirtoja ei synny.
-d) Pohja ei lämpene, koska teräs lakkaa olemasta ferromagneettista, kun kelassa kulkee tasavirtaa.
-   Palaute: Väärin: teräs pysyy ferromagneettisena ja magneetti vetää sitä puoleensa. Lämpeneminen puuttuu, koska vuo ei muutu.
+d) Pohja lämpenee, koska teräs on ferromagneettista ja magnetoituu kelan kentässä.
+   Palaute: Väärin: teräs magnetoituu, mutta muuttumaton vuo ei indusoi pohjaan jännitettä eikä pyörrevirtoja.
 
 **Vihje:** Mieti, millä ehdolla pohjaan indusoituu jännite.
 
@@ -765,24 +765,24 @@ d) Pohja ei lämpene, koska teräs lakkaa olemasta ferromagneettista, kun kelass
 
 **Tavoite:** fy7-16-t2 · **Taso:** 1
 
-**Tehtävä:** Puhelin nostetaan langattoman laturin päältä korkeammalle, ja lähetinkäämin virta ja taajuus pysyvät samoina. Miksi vastaanotinkäämin jännitteen huippuarvo pienenee?
+**Tehtävä:** Puhelin on langattoman laturin päällä, mutta se siirretään sivuun niin, että vain osa vastaanotinkäämistä on lähetinkäämin kohdalla. Korkeus, virta ja taajuus pysyvät samoina. Miksi lataus heikkenee?
 
 **Vaihtoehdot:**
-a) Harvempi kenttäviiva kulkee vastaanotinkäämin läpi, joten vuo ja sen muutosnopeus pienenevät. (oikea)
-   Palaute: Oikein: kenttäviivat kääntyvät takaisin jo lähellä lähetinkäämiä, joten kauempana vuo on pienempi.
-b) Kentän vaihtelun taajuus pienenee matkalla, joten vuo muuttuu vastaanottimen kohdalla hitaammin.
-   Palaute: Väärin: taajuus on sama kuin lähetinkäämin virrassa etäisyydestä riippumatta.
-c) Ilma vastustaa magneettikenttää niin voimakkaasti, että kenttä kuluu lämmöksi muutaman millimetrin matkalla.
-   Palaute: Väärin: ilma ei juuri vaikuta kenttään. Kenttä heikkenee, koska kenttäviivat kiertävät lähetinkäämin lähellä.
-d) Vastaanotinkäämin kierrosten lukumäärä pienenee, kun puhelin on kauempana, joten jännitettä kertyy vähemmän.
-   Palaute: Väärin: kierrosten lukumäärä on käämin rakenteen ominaisuus eikä muutu etäisyyden mukana.
+a) Vastaanotinkäämin läpi kulkeva vuo on pienempi, joten myös indusoituva jännite on pienempi. (oikea)
+   Palaute: Oikein: sivuun siirretyn käämin läpi kulkee vähemmän lähetinkäämin kenttäviivoja.
+b) Kentän taajuus on käämin reunalla pienempi, joten vuo muuttuu siellä hitaammin.
+   Palaute: Väärin: taajuus on joka kohdassa sama kuin lähetinkäämin virran taajuus.
+c) Käämien välillä ei ole enää kosketusta, joten elektronit eivät pääse siirtymään.
+   Palaute: Väärin: elektroneja ei siirry käämistä toiseen missään asennossa. Energia siirtyy muuttuvan magneettikentän välityksellä.
+d) Vain laturin kohdalla olevat kierrokset ovat enää osa puhelimen virtapiiriä.
+   Palaute: Väärin: käämi on edelleen kokonaan kytketty piiriin. Muuttunut on sen läpi kulkeva vuo.
 
-**Vihje:** Mieti, miltä lähetinkäämin kenttäviivat näyttävät lähellä käämiä ja kauempana siitä.
+**Vihje:** Mieti, kuinka moni lähetinkäämin kenttäviiva kulkee nyt vastaanotinkäämin läpi.
 
 **Ratkaisu**
-**Kysytty:** miksi jännite pienenee etäisyyden kasvaessa
+**Kysytty:** miksi lataus heikkenee, kun puhelin siirretään sivuun
 **Periaate:** Vastaanotinkäämin jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, jännite riippuu vuon huippuarvosta $\Phi_0$.
-**Mallivastaus:** Ilman rautasydäntä kenttäviivat kiertävät lähetinkäämin johtimien ympäri ja kääntyvät takaisin jo lähellä käämiä. Kauempana olevan vastaanotinkäämin läpi kulkee harvempi viiva, joten vuon huippuarvo $\Phi_0$ ja sen myötä jännite $e_0$ pienenevät.
+**Mallivastaus:** Lähetinkäämin kenttä on voimakkain käämin kohdalla. Kun vain osa vastaanotinkäämistä on sen kohdalla, käämin läpi kulkeva vuo on pienempi. Silloin $\Phi_0$ ja sen mukana jännite $e_0$ pienenevät.
 
 **Kuva:** ei
 
@@ -790,7 +790,7 @@ d) Vastaanotinkäämin kierrosten lukumäärä pienenee, kun puhelin on kauempan
 
 **Tavoite:** fy7-16-t2 · **Taso:** 2
 
-**Tehtävä:** Puhelimen vastaanotinkäämissä on $12$ kierrosta, ja laturin taajuus on $130\,\text{kHz}$. Yhden kierroksen läpi kulkevan vuon huippuarvo on $0{,}60\,\mu\text{Wb}$, kun puhelin on $4{,}0\,\text{mm}$:n päässä laturista, ja $0{,}090\,\mu\text{Wb}$, kun etäisyys on $16\,\text{mm}$. Puhelin latautuu, jos jännitteen huippuarvo on vähintään $1{,}0\,\text{V}$. Kuinka suuri jännitteen huippuarvo on $16\,\text{mm}$:n päässä? Anna vastaus voltteina. Päättele myös, latautuuko puhelin siellä, ja selitä, miksi jännite muuttuu etäisyyden mukana.
+**Tehtävä:** Puhelimen vastaanotinkäämissä on $12$ kierrosta, ja laturin taajuus on $130\,\text{kHz}$. Yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti. Sen huippuarvo on $0{,}60\,\mu\text{Wb}$, kun puhelin on $4{,}0\,\text{mm}$:n päässä laturista, ja $0{,}090\,\mu\text{Wb}$, kun etäisyys on $16\,\text{mm}$. Puhelin latautuu, jos jännitteen huippuarvo on vähintään $1{,}0\,\text{V}$. Kuinka suuri jännitteen huippuarvo on $16\,\text{mm}$:n päässä? Anna vastaus voltteina. Päättele myös, latautuuko puhelin siellä. Mieti lopuksi, miksi jännite muuttuu etäisyyden mukana.
 
 **Vastaus:** $0{,}88\,\text{V}$ (toleranssi $2\,\%$); puhelin ei lataudu.
 
@@ -807,6 +807,6 @@ d) Vastaanotinkäämin kierrosten lukumäärä pienenee, kun puhelin on kauempan
 **Muunnokset:** $f = 1{,}30 \cdot 10^{5}\,\text{Hz}$, $\Phi_0 = 9{,}0 \cdot 10^{-8}\,\text{Wb}$
 **Sijoitus:** $e_0 = 12 \cdot 2\pi \cdot 1{,}30 \cdot 10^{5}\,\text{Hz} \cdot 9{,}0 \cdot 10^{-8}\,\text{Wb} = 0{,}882\,\text{V}$
 **Vastaus:** $e_0 \approx 0{,}88\,\text{V}$. Puhelin ei lataudu, koska jännite on alle $1{,}0\,\text{V}$. Kauempana harvempi kenttäviiva kulkee vastaanotinkäämin läpi, joten vuo ja jännite ovat pienemmät.
-**Järkevyys:** Vuo on $16\,\text{mm}$:n päässä $15\,\%$ lähemmän etäisyyden vuosta, joten jännitteenkin pitää olla $15\,\%$ lähemmän etäisyyden jännitteestä $5{,}9\,\text{V}$ eli noin $0{,}88\,\text{V}$.
+**Järkevyys:** Vuo $16\,\text{mm}$:n päässä on $15\,\%$ vuosta $4{,}0\,\text{mm}$:n päässä. Jännitteen pitää siis olla $15\,\%$ jännitteestä, joka saadaan $4{,}0\,\text{mm}$:n päässä ($5{,}9\,\text{V}$), eli noin $0{,}88\,\text{V}$.
 
 **Kuva:** ei
