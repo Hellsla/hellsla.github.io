@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 8004be9b0a2eb5e4
+VERDICT: PASS
+CONTENT-HASH: 537c8b84993f76ee
+SCOPE: delta added-exercise from b47d8a7d9d83f44b base 1570e6eddaa6
 
 ## Blocking
-- [Major] exercises.json fy2-2-L1-13 (card 2-13), question — "In what order is the energy in different forms, starting from ... and ending in the sauna?" is not natural English; students must reread it to see what is asked — use "Which forms does the energy take, and in what order, on its way from the water in the lake to the sauna?"
 
 ## Polish
 - [Minor] solutions.md fy2-2-L1-14, Reasonableness — "but clearly most of it" reads as translated — "but still by far the largest part of it".
 
 ## Checked
-- Own 360 px captures of cards 2-13 and 2-14 with hint, answer and solution open; no KaTeX errors or elements wider than the card.
+- Round 1 Major (card 2-13 question) is fixed: the question now reads naturally.
+- Own 360 px element captures of cards 2-13 and 2-14 with hint, answer and solution opened; no KaTeX errors or overflow (the sticky stage button overlapping them is a capture artifact).
 - Contact sheet contact-4 for the layout of the set.
 
 ## Scores

@@ -1,14 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 82f21b2ffce67019
+VERDICT: PASS
+CONTENT-HASH: 38b69b3f54bde8ca
+SCOPE: delta added-exercise from 9103e27acba3096a base 1570e6eddaa6
 
 ## Blocking
-- [Major] solutions.md fy2-6-L2-11 — "Kysytty: kuvaajien voimaloiden ryhmät." is a genitive chain nobody says, and "teho vaihtelee epäsäännöllisesti kuten tuulivoiman" drops the noun it compares with — unclear for a Selkeä suomi reader — write "Kysytty: mihin ryhmään kukin kuvaajan voimala kuuluu." and "teho vaihtelee epäsäännöllisesti kuten tuulivoimalan teho".
 
 ## Polish
-- [Minor] exercises.json fy2-6-L2-11 options — "perusvoimaa on 1" reads oddly — "1 on perusvoimaa" in all four options and in the answer.
+- [Minor] exercises.json fy2-6-L2-11 options and answer — "perusvoimaa on 1" reads oddly — "1 on perusvoimaa".
 
 ## Checked
-- Delta: card 6-19 at 360 px from the current preview page, hint, answer, solution and feedback open; figure fy2-6/day-power in the card: curves numbered and dashed differently, axes with units, labels readable. No overflow or KaTeX errors. The sticky bar in the capture is an artefact.
+- Delta round 2: the Major on solutions.md fy2-6-L2-11 (Kysytty, "tuulivoimalan teho") is fixed.
+- open-exercises-L2-1280-11, -12 (card 6-19, figure fy2-6/day-power, hint, answer, solution, feedback).
+- Card 6-19 at 360 px from the preview page: no overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

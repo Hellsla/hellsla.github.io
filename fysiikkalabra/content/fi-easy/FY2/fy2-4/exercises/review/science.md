@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b0da38f4c61005f3
-SCOPE: delta added-exercise from 27f79bfaacc9139a base 1570e6eddaa6
+CONTENT-HASH: 6bad599143706db3
 
 ## Blocking
 None.
@@ -9,10 +8,9 @@ None.
 None.
 
 ## Checked
-- L2-11 recomputed: (20 − 5 − 2)/20 · 400 MJ = 260 MJ; answers.py agrees; useful branch 100 MJ; tolerance fits.
-- car-sankey picture (fi-easy): branches 5, 7, 6 and 2 squares sum to the input's 20; to scale; no percentage shown.
-- L2-10: 0.80 : 1.0 = 80 %; motor-thermal picture shows 55, 70 and 21 °C and both powers; the warm body supports the heat-loss argument.
-- L2-10 criteria ask only what the task and figure give.
-- L1-10: one correct option; feedback on current not being used up and on storage is right.
-- Wording compared with the Finnish original: same physics and numbers.
+- Delta review: only one feedback of L1-10 and two solution lines of L2-11 changed; the other tasks were not judged again.
+- L1-10: the new feedback says energy cannot vanish whether the motor is old or new; right, and the option stays wrong.
+- L2-11, Periaate: the summed width of the branches equals the input's width; 5 + 7 + 6 + 2 = 20 squares, as in the figure.
+- L2-11, Kuvaajan lukeminen: 20, 7 and 6 squares agree with the figure; "auton liikuttaminen" is the useful arrow.
+- L2-11 recomputed: (7 + 6)/20 · 400 MJ = 260 MJ, useful 5/20 · 400 MJ = 100 MJ; solution and answers.py agree.
 - Hash the same at the start and at the end.
