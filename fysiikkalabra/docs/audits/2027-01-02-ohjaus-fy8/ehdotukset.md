@@ -4,6 +4,8 @@ Tehtäviä on 13. Niiden jälkeen jokaisella yhdeksällä ohuella tavoitteella o
 
 Vaihtoehdot sekoitetaan sivulla, joten ratkaisut viittaavat niiden sisältöön eivätkä kirjaimiin. Kirjaimet merkitsevät tässä vain luonnoksen vaihtoehtoja.
 
+Fysiikan ja pedagogiikan katselmoija ovat lukeneet luonnokset kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Kuvia ei ole vielä piirretty.
+
 Yhdessäkään tehtävässä ei tarvitse hakea arvoja taulukoista. Mittausarvot ovat esimerkkiarvoja.
 
 | Tunnus | Tavoite | Taso | Tyyppi | Kuva |
@@ -30,15 +32,15 @@ Yhdessäkään tehtävässä ei tarvitse hakea arvoja taulukoista. Mittausarvot 
 
 **Vaihtoehdot:**
 a) Kiertoradat eivät pidä paikkaansa, mutta vedyn energiatasot vastaavat mittauksia ja ovat samat myös aaltomekaanisessa atomimallissa. (oikea)
-b) Väitteeseen ei tarvita korjausta: koska elektronilla ei ole rataa, vedyn energiatasot ovat todellisuudessa aivan erisuuruiset.
-c) Malli ei ole väärä, koska elektronin kiertoradat on havaittu mikroskoopilla ja energiatasot on siksi varmistettu.
-d) Malli ei ole väärä, koska se antaa kaikkien alkuaineiden energiatasot ja spektriviivojen kirkkaudet oikein.
+b) Opiskelija on oikeassa: kun kiertoradat hylättiin, myös energiatasot korvattiin aaltomekaniikassa erisuuruisilla.
+c) Vain perustilan energia pitää paikkansa, mutta viritystilojen energiat ovat mittausten mukaan toiset.
+d) Energiatasot pitävät paikkansa, joten myös elektronin kiertoratojen täytyy olla todellisia.
 
 **Palautteet:**
 a) Oikein. Malli on välivaihe: energiatasot säilyvät, kiertoradat jäävät pois.
 b) Spektriviivoista mitatut energiatasot ovat samat kuin Bohrin laskemat. Mikä mallista sitten on hylätty?
-c) Kiertoratoja ei ole havaittu. Elektronin paikkaa kuvataan todennäköisyyksillä.
-d) Malli toimii vain yhden elektronin atomeille ja ioneille, eikä se kerro viivojen kirkkautta.
+c) Spektriviivat syntyvät myös siirtymistä viritystilojen välillä. Vastaavatko ne Bohrin laskemia energioita?
+d) Oikea ennuste ei todista koko kuvaa oikeaksi. Miten elektronin paikkaa nykyään kuvataan?
 
 **Vihje:** Erota toisistaan, mitä Bohrin malli ennusti ja millaisen kuvan se antoi elektronin liikkeestä.
 
@@ -51,12 +53,12 @@ d) Malli toimii vain yhden elektronin atomeille ja ioneille, eikä se kerro viiv
 
 **Tavoite:** fy8-5-t1 · **Taso:** 1
 
-**Tehtävä:** Kitaran kieleen, joka on kiinnitetty molemmista päistään, syntyy vain tiettyjä seisovia aaltoja. Mitä tämä vertaus auttaa ymmärtämään atomista?
+**Tehtävä:** Atomin elektronia voidaan verrata kitaran kieleen. Molemmista päistään kiinnitettyyn kieleen syntyy vain tietynlaisia seisovia aaltoja. Mitä vertaus auttaa ymmärtämään atomista?
 
 **Vaihtoehdot:**
 a) Sidottu elektroni voi olla vain tietyissä aaltomuodoissa, ja jokaisella muodolla on oma energiansa. (oikea)
 b) Elektroni värähtelee ytimen ympärillä edestakaisin kuin kieli ja voi saada minkä tahansa energian.
-c) Elektronin energia kasvaa sitä mukaa, mitä laajemmin aalto värähtelee, eikä energialla ole portaita.
+c) Elektronin energia on sitä suurempi, mitä laajemmin sen aalto värähtelee, ja energia voi muuttua portaattomasti.
 d) Elektroni kulkee ytimen ympäri rataa, jonka pituus voi olla mikä tahansa.
 
 **Palautteet:**
@@ -78,7 +80,7 @@ d) Jos mikä tahansa rata kävisi, myös energia voisi olla mikä tahansa. Miksi
 
 **Tavoite:** fy8-5-t1 · **Taso:** 2
 
-**Tehtävä:** Vetyatomin elektroni siirtyy tilasta, jonka aallossa on kaksi solmupintaa, tilaan, jonka aallossa ei ole yhtään solmupintaa. Vedyn energiatasot ovat $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$. Mitä siirtymässä tapahtuu?
+**Tehtävä:** Vetyatomin elektroni siirtyy tilasta, jonka aallossa on yhteensä kaksi solmupintaa, tilaan, jonka aallossa ei ole yhtään solmupintaa. Vedyn energiatasot ovat $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$. Mitä siirtymässä tapahtuu?
 
 **Vaihtoehdot:**
 a) Atomi lähettää fotonin, jonka energia on $12{,}1\,\text{eV}$. (oikea)
@@ -114,14 +116,14 @@ $$
 |---|---|---|---|---|---|---|
 | $I$ (mA) | 0,0 | 0,1 | 1,0 | 3,0 | 5,0 | 7,0 |
 
-Piirrä kuvaaja $(U, I)$, sovita suora kuvaajan suoraan osaan ($U \ge 2{,}70\,\text{V}$) ja määritä LEDin kynnysjännite. Anna vastaus voltteina kolmen merkitsevän numeron tarkkuudella.
+Piirrä $(U, I)$-kuvaaja, sovita suora pisteisiin, joissa $U \ge 2{,}70\,\text{V}$, ja määritä LEDin kynnysjännite. Anna vastaus voltteina kolmen merkitsevän numeron tarkkuudella.
 
 **Vastaus:** $2{,}65\,\text{V}$ (hyväksyttävä poikkeama $\pm 0{,}02\,\text{V}$)
 
 **Virhepalautteet:**
 - $2{,}60$: Tämä on ensimmäinen jännite, jolla virtaa havaittiin. Kynnysjännite saadaan jatkamalla suora jänniteakselille.
 - $2{,}70$: Tämä on suoran osan ensimmäinen piste. Jatka suoraa, kunnes virta on nolla.
-- $2{,}40$: Tällä jännitteellä virtaa ei vielä kulje. Kynnysjännite määritetään suoran osan avulla.
+- $2{,}40$: Tällä jännitteellä mittari ei vielä näytä virtaa. Kynnysjännite määritetään suoran osan avulla.
 
 **Vihje:** Mikä on virta siinä kohdassa, jossa jatkettu suora leikkaa jänniteakselin?
 
@@ -140,17 +142,17 @@ Piirrä kuvaaja $(U, I)$, sovita suora kuvaajan suoraan osaan ($U \ge 2{,}70\,\t
 
 **Tavoite:** fy8-9-t1 · **Taso:** 1
 
-**Tehtävä:** Näytteessä on valtava määrä saman isotoopin radioaktiivisia ytimiä. Miksi jäljellä olevien ytimien määrä puolittuu aina saman ajan välein, vaikka yksittäisen ytimen hajoamishetkeä ei voi ennustaa?
+**Tehtävä:** Näytteessä on valtava määrä saman isotoopin radioaktiivisia ytimiä. Miksi jäljellä olevien ytimien määrä puolittuu aina yhtä pitkässä ajassa, vaikka yksittäisen ytimen hajoamishetkeä ei voi ennustaa?
 
 **Vaihtoehdot:**
 a) Jokaisella jäljellä olevalla ytimellä on sama todennäköisyys hajota tietyssä ajassa, joten samassa ajassa hajoaa suunnilleen sama osuus. (oikea)
 b) Samassa ajassa hajoaa aina sama lukumäärä ytimiä riippumatta siitä, kuinka monta niitä on jäljellä.
-c) Ytimet vanhenevat, ja vanhimmat ytimet hajoavat aina ensin järjestyksessä.
+c) Ytimet vanhenevat, joten ne hajoavat ikäjärjestyksessä vanhimmasta alkaen.
 d) Hajoava ydin saa viereiset ytimet hajoamaan, joten hajoaminen etenee tasaisessa tahdissa.
 
 **Palautteet:**
 a) Oikein: yksittäinen hajoaminen on satunnainen, mutta suuressa joukossa osuus on lähes aina sama.
-b) Jos määrä olisi sama joka puoliintumisajalla, näyte loppuisi kahdessa puoliintumisajassa. Mikä pysyy samana: lukumäärä vai osuus?
+b) Jos jokaisessa puoliintumisajassa hajoaisi yhtä monta ydintä, näyte loppuisi kahdessa puoliintumisajassa. Mikä pysyy samana: lukumäärä vai osuus?
 c) Ydin ei vanhene: pitkään säilynyt ydin hajoaa yhtä todennäköisesti kuin juuri syntynyt.
 d) Ytimet hajoavat toisistaan riippumatta.
 
@@ -168,18 +170,19 @@ d) Ytimet hajoavat toisistaan riippumatta.
 **Tehtävä:** Simulaatiossa on kaksi saman isotoopin näytettä, ja molempia seurataan yhden puoliintumisajan ajan. Pienessä näytteessä on aluksi $20$ ydintä, ja jäljelle jää $13$ ($65\,\%$). Suuressa näytteessä on aluksi $1\,000\,000$ ydintä, ja jäljelle jää $500\,300$ ($50{,}03\,\%$). Miten ero selittyy?
 
 **Vaihtoehdot:**
-a) Hajoaminen on satunnaista, ja pienessä joukossa osuus voi poiketa puolesta selvästi, kun taas suuressa joukossa suhteelliset poikkeamat ovat pieniä. (oikea)
-b) Pienen näytteen puoliintumisaika on pidempi, koska siinä on vähemmän ytimiä.
-c) Pienen näytteen ytimet eivät saa toisiltaan tarpeeksi herätteitä hajotakseen.
-d) Pienen näytteen tulos on virhe, sillä oikeassa simulaatiossa jäljelle jää aina tasan puolet.
+a) Hajoaminen on satunnaista, ja pienessä joukossa hajoava osuus vaihtelee suhteellisesti enemmän. (oikea)
+b) Pienen näytteen puoliintumisaika on pidempi, koska harvalukuiset ytimet hajoavat hitaammin.
+c) Pienessä näytteessä ytimet saavat toisensa hajoamaan harvemmin kuin suuressa näytteessä.
+d) Pienen näytteen tulos on mittausvirhe, koska jäljelle jää aina tasan puolet.
+
 
 **Palautteet:**
-a) Oikein: puoliintumislaki kertoo, mitä tapahtuu keskimäärin.
+a) Oikein: hajoamislaki kertoo, mitä tapahtuu keskimäärin.
 b) Puoliintumisaika on isotoopin ominaisuus, eikä se riipu näytteen koosta.
 c) Ytimet hajoavat toisistaan riippumatta.
 d) Yhden puoliintumisajan jälkeen jää keskimäärin puolet. Yksittäisellä kerralla määrä voi olla enemmän tai vähemmän.
 
-**Vihje:** Vertaa, mitä tapahtuu, jos heität kolikkoa $20$ kertaa tai miljoona kertaa.
+**Vihje:** Vertaa kruunien osuutta, kun heität kolikkoa $20$ kertaa ja miljoona kertaa.
 
 **Ratkaisu**
 **Kysytty:** miksi pienen näytteen osuus poikkeaa puolesta enemmän
@@ -190,21 +193,23 @@ d) Yhden puoliintumisajan jälkeen jää keskimäärin puolet. Yksittäisellä k
 
 **Tavoite:** fy8-11-t3 · **Taso:** 2
 
-**Tehtävä:** Keskustelija väittää: ”Ydinvoima on ilmastolle yhtä haitallista kuin kivihiili, koska molemmissa kulutetaan polttoainetta.” IPCC:n arvion (2014) mukaan ydinvoiman elinkaaren aikaiset päästöt ovat noin $12\,\tfrac{\text{g}}{\text{kWh}}$ ja kivihiilivoiman noin $820\,\tfrac{\text{g}}{\text{kWh}}$ hiilidioksidiekvivalenttia. Miten väitettä pitäisi arvioida?
+**Tehtävä:** Väittelyssä joku sanoo: ”Ydinvoima on ilmastolle yhtä haitallista kuin kivihiili, koska molemmissa kulutetaan polttoainetta.” IPCC:n arvion (2014) mukaan ydinvoiman elinkaaren aikaiset päästöt ovat noin $12\,\tfrac{\text{g}}{\text{kWh}}$ ja kivihiilivoiman noin $820\,\tfrac{\text{g}}{\text{kWh}}$ hiilidioksidiekvivalenttia. Miten väitettä pitäisi arvioida?
 
 **Vaihtoehdot:**
 a) Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\,\%$ kivihiilen päästöistä. (oikea)
-b) Väite pitää paikkansa, koska uraanin fissiossa syntyy hiilidioksidia samalla tavalla kuin hiilen palaessa.
-c) Väite on virheellinen, koska ydinvoima ei aiheuta missään vaiheessa yhtään päästöjä.
-d) Väitettä ei voi arvioida luvuilla, koska se on mielipide ydinvoiman hyvyydestä.
+b) Väite pitää paikkansa: kun louhinta ja voimalan rakentaminen lasketaan mukaan, ydinvoiman päästöt ovat kivihiilivoiman luokkaa.
+c) Väite on virheellinen: ydinvoiman päästöt ovat noin $15\,\%$ kivihiilivoiman päästöistä.
+d) Väite on virheellinen, koska ydinvoima ei aiheuta elinkaarensa missään vaiheessa päästöjä.
+
 
 **Palautteet:**
-a) Oikein: väite koskee päästöjä, ja ne voidaan verrata luvuilla.
-b) Fissiossa ydin halkeaa, eikä palamista eikä hiilidioksidia synny.
-c) Elinkaareen kuuluvat esimerkiksi uraanin louhinta ja voimalan rakentaminen, joten päästöjä syntyy vähän.
-d) Osa kysymyksistä on arvovalintoja, mutta päästöjen määrä on mitattava tieto.
+a) Oikein: väite koskee ilmastovaikutusta, ja päästöjä voidaan verrata lukujen avulla.
+b) Louhinta ja rakentaminen ovat jo mukana elinkaaren luvussa $12\,\tfrac{\text{g}}{\text{kWh}}$.
+c) Tarkista suuruusluokka: jaa $12$ luvulla $820$.
+d) Elinkaareen kuuluvat esimerkiksi uraanin louhinta ja voimalan rakentaminen, joten päästöjä syntyy vähän.
 
-**Vihje:** Laske, kuinka monta prosenttia $12\,\tfrac{\text{g}}{\text{kWh}}$ on $820\,\tfrac{\text{g}}{\text{kWh}}$:sta.
+
+**Vihje:** Laske, kuinka monta prosenttia ydinvoiman päästöt ovat kivihiilivoiman päästöistä.
 
 **Ratkaisu**
 **Kysytty:** pitääkö väite paikkansa
@@ -215,7 +220,7 @@ d) Osa kysymyksistä on arvovalintoja, mutta päästöjen määrä on mitattava 
 
 **Tavoite:** fy8-12-t3 · **Taso:** 2
 
-**Tehtävä:** Gammasäteily voi vaurioittaa solun DNA:ta kahdella tavalla. Miksi suurin osa vauriosta syntyy yleensä niin, että säteily ei osu DNA:han itseensä?
+**Tehtävä:** Gammasäteily voi vaurioittaa solun DNA:ta kahdella tavalla. Miksi suurin osa vaurioista syntyy yleensä niin, että säteily ei osu itse DNA:han?
 
 **Vaihtoehdot:**
 a) Solu on enimmäkseen vettä, joten säteily ionisoi useimmin vesimolekyylejä, ja syntyvät radikaalit vaurioittavat DNA:ta. (oikea)
@@ -226,8 +231,8 @@ d) Gammasäteily kuumentaa solua niin paljon, että DNA hajoaa lämmön vaikutuk
 **Palautteet:**
 a) Oikein: tätä sanotaan epäsuoraksi vaikutukseksi.
 b) Gammafotoni voi ionisoida myös DNA:ta suoraan. Miksi osuma vesimolekyyliin on silti yleisempi?
-c) Gammasäteily ei tee ainetta radioaktiiviseksi. Se irrottaa elektroneja.
-d) Säteilyannoksen energia on hyvin pieni lämpönä. Vaurio syntyy ionisaatioista.
+c) Radioaktiivisten aineiden gammasäteilyn energia ei yleensä riitä muuttamaan ytimiä, joten DNA ei muutu radioaktiiviseksi. Säteily irrottaa elektroneja.
+d) Säteilyannoksen energia lämmittäisi solua vain häviävän vähän. Vaurio syntyy ionisaatioista.
 
 **Vihje:** Mistä aineesta solu enimmäkseen koostuu?
 
@@ -245,13 +250,13 @@ d) Säteilyannoksen energia on hyvin pieni lämpönä. Vaurio syntyy ionisaatioi
 **Vaihtoehdot:**
 a) Annihilaatio tapahtui jossakin näiden kahden ilmaisimen välisellä janalla. (oikea)
 b) Annihilaatio tapahtui täsmälleen ilmaisimien puolivälissä.
-c) Merkkiaine on kertynyt sen ilmaisimen kohdalle, joka havaitsi fotonin voimakkaammin.
+c) Merkkiaine on kertynyt sen ilmaisimen viereen, joka sai voimakkaamman signaalin.
 d) Annihilaatiokohdan paikka selviää täsmälleen, koska fotonit lähtevät vastakkaisiin suuntiin.
 
 **Palautteet:**
 a) Oikein. Yksi havaintopari antaa havaintolinjan, ja kuva syntyy miljoonista linjoista.
-b) Vastakkaisiin suuntiin lähtevät fotonit havaitaan samalla linjalla, mistä kohdasta tahansa ne ovat lähteneet.
-c) Kumpikin fotoni on saman energiainen. Voimakkuudesta ei päätellä paikkaa.
+b) Fotonit osuvat samoihin ilmaisimiin, lähtivätpä ne mistä janan kohdasta tahansa.
+c) Kummankin fotonin energia on sama, $511\,\text{keV}$. Signaalin voimakkuudesta ei päätellä paikkaa.
 d) Suunnat kertovat linjan, eivät kohtaa linjalla.
 
 **Vihje:** Piirrä kaksi vastakkaisiin suuntiin lähtevää fotonia eri kohdista samalta suoralta.
@@ -261,33 +266,33 @@ d) Suunnat kertovat linjan, eivät kohtaa linjalla.
 **Periaate:** Annihilaation fotonit lähtevät lähes vastakkaisiin suuntiin, joten ne määräävät suoran, jolla annihilaatio tapahtui.
 **Mallivastaus:** Laite päättelee, että annihilaatio tapahtui jossakin ilmaisimien välisellä janalla. Koska aikaeroa ei mitata, kohtaa janalla ei saada. Tarvitaan paljon havaintolinjoja eri suunnista, jotta kuva voidaan laskea.
 
-**Kuva:** ilmaisinrengas, kaksi vastakkaista ilmaisinta ja niiden välinen jana.
+**Kuva:** ilmaisinrengas ja kaksi vastakkaista, havainnon tehnyttä ilmaisinta korostettuina (ei janaa eikä lähtöpistettä, koska ne paljastaisivat vastauksen).
 
 ## fy8-14-L2-10
 
 **Tavoite:** fy8-14-t2 · **Taso:** 2
 
-**Tehtävä:** PET-laitteen ilmaisimet A ja B ovat renkaan vastakkaisilla puolilla $80\,\text{cm}$:n päässä toisistaan. Ilmaisin A havaitsee annihilaation fotonin $1{,}2\,\text{ns}$ ennen ilmaisinta B. Valo kulkee $30\,\text{cm}$ nanosekunnissa. Kuinka kaukana ilmaisimesta A annihilaatio tapahtui? Anna vastaus senttimetreinä.
+**Tehtävä:** PET-laitteen ilmaisimet A ja B ovat renkaan vastakkaisilla puolilla $80\,\text{cm}$:n päässä toisistaan. Annihilaatio tapahtuu niiden välisellä janalla $22\,\text{cm}$:n päässä ilmaisimesta A. Valo kulkee $30\,\text{cm}$ nanosekunnissa. Kuinka paljon aiemmin ilmaisin A havaitsee fotonin kuin ilmaisin B? Anna vastaus nanosekunteina.
 
-**Vastaus:** $22\,\text{cm}$ (hyväksyttävä poikkeama $\pm 0{,}5\,\text{cm}$)
+**Vastaus:** $1{,}2\,\text{ns}$ (hyväksyttävä poikkeama $\pm 0{,}05\,\text{ns}$)
 
 **Virhepalautteet:**
-- $18$: Tämä on etäisyys janan keskipisteestä. Kysytään etäisyyttä ilmaisimesta A.
-- $4$: Fotonien matkojen ero on $c\,\Delta t$, mutta lähteen siirtymä keskipisteestä on vain puolet siitä.
-- $58$: Kumpi ilmaisin havaitsi fotonin ensin? Lähde on sitä lähempänä.
+- $0{,}73$: Tämä on aika, jossa fotoni kulkee ilmaisimelle A. Kysytään kahden saapumisajan eroa.
+- $1{,}9$: Tämä on aika, jossa fotoni kulkee ilmaisimelle B. Vähennä siitä A:n fotonin kulkuaika.
+- $0{,}6$: Otit mukaan vain lähteen etäisyyden janan keskipisteestä. Kuinka paljon pidemmän matkan B:n fotoni kulkee kuin A:n fotoni?
 
-**Vihje:** Kuinka paljon pidemmän matkan B:lle menevä fotoni kulkee, ja miten tämä ero näkyy lähteen paikassa?
+**Vihje:** Laske ensin, kuinka pitkän matkan kumpikin fotoni kulkee.
 
 **Ratkaisu**
-**Tunnetut ja kysytty:** ilmaisimien väli $L = 80\,\text{cm}$, aikaero $\Delta t = 1{,}2\,\text{ns}$, valon nopeus $c = 30\,\tfrac{\text{cm}}{\text{ns}}$; kysytään etäisyyttä $d_\text{A}$ ilmaisimesta A.
-**Periaate:** Fotonit lähtevät samalla hetkellä vastakkaisiin suuntiin. Aikaero kertoo, kuinka paljon pidemmän matkan B:lle menevä fotoni kulki.
-**Kaava ratkaistuna:** $d_\text{B} - d_\text{A} = c\,\Delta t$ ja $d_\text{A} + d_\text{B} = L$, joten $d_\text{A} = \tfrac{L - c\,\Delta t}{2}$.
-**Yksikkömuunnokset:** ei tarvita.
-**Sijoitus:** $d_\text{A} = \tfrac{80\,\text{cm} - 30\,\text{cm/ns} \cdot 1{,}2\,\text{ns}}{2} = \tfrac{80\,\text{cm} - 36\,\text{cm}}{2} = 22\,\text{cm}$.
-**Tulos:** annihilaatio tapahtui noin $22\,\text{cm}$:n päässä ilmaisimesta A.
-**Järkevyys:** etäisyys on alle puolet ilmaisimien välistä, kuten pitääkin, koska A havaitsi fotonin ensin.
+**Tunnetut ja kysytty:** ilmaisimien väli $L = 80\,\text{cm}$, etäisyys ilmaisimesta A $d_\text{A} = 22\,\text{cm}$, valon nopeus $c = 30\,\tfrac{\text{cm}}{\text{ns}}$; kysytään saapumisaikojen eroa $\Delta t$.
+**Periaate:** Fotonit lähtevät samalla hetkellä vastakkaisiin suuntiin, joten saapumisaikojen ero johtuu matkojen erosta.
+**Kaava ratkaistuna:** $d_\text{B} = L - d_\text{A}$ ja $\Delta t = \tfrac{d_\text{B} - d_\text{A}}{c}$.
+**Yksikkömuunnokset:** ei tarvita: matkat ovat senttimetreinä ja nopeus senttimetreinä nanosekunnissa.
+**Sijoitus:** $d_\text{B} = 80\,\text{cm} - 22\,\text{cm} = 58\,\text{cm}$ ja $\Delta t = \tfrac{58\,\text{cm} - 22\,\text{cm}}{30\,\text{cm/ns}} = 1{,}2\,\text{ns}$.
+**Tulos:** ilmaisin A havaitsee fotonin noin $1{,}2\,\text{ns}$ aiemmin.
+**Järkevyys:** A on lähempänä lähdettä, joten sen fotoni saapuu ensin. Koko $80\,\text{cm}$:n matkaan kuluu vain noin $2{,}7\,\text{ns}$, ja ero on sitä pienempi.
 
-**Kuva:** ilmaisimet A ja B, niiden välinen jana ($80\,\text{cm}$) ja kaksi vastakkaisiin suuntiin lähtevää fotonia; annihilaatiokohtaa ei merkitä oikeassa mittasuhteessa.
+**Kuva:** ilmaisimet A ja B, niiden välinen jana ($80\,\text{cm}$) ja annihilaatiokohta $22\,\text{cm}$:n päässä A:sta, kaksi vastakkaisiin suuntiin lähtevää fotonia.
 
 ## fy8-15-L1-11
 
@@ -299,13 +304,13 @@ d) Suunnat kertovat linjan, eivät kohtaa linjalla.
 a) Neutronin yksi $d$-kvarkki muuttuu $u$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja elektronin antineutriinoksi. (oikea)
 b) Protonin yksi $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^+$-bosoni muuttuu positroniksi ja neutriinoksi.
 c) Neutronissa valmiina oleva elektroni irtoaa, ja kvarkit pysyvät samoina.
-d) Neutronin kaikki kolme kvarkkia vaihtuvat uusiin, ja yhtäkään niistä ei säily.
+d) Neutronin yksi $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja elektronin antineutriinoksi.
 
 **Palautteet:**
 a) Oikein: $udd$ muuttuu $uud$:ksi eli neutroni protoniksi.
 b) Tämä on beeta plus -hajoaminen. Miinus-hajoamisessa ytimestä lähtee elektroni.
 c) Ytimessä ei ole elektroneja valmiina. Elektroni syntyy hajoamisessa.
-d) Vain yhden kvarkin laji muuttuu.
+d) Tarkista lopputulos: mikä hiukkanen saadaan, jos neutronin ($udd$) $u$-kvarkki muuttuu $d$-kvarkiksi?
 
 **Vihje:** Neutroni on $udd$ ja protoni $uud$. Mikä yhden kvarkin on täytynyt muuttua?
 
@@ -318,24 +323,26 @@ d) Vain yhden kvarkin laji muuttuu.
 
 **Tavoite:** fy8-15-t3 · **Taso:** 2
 
-**Tehtävä:** PET-kuvauksessa käytettävä fluori-18 hajoaa $\beta^+$-hajoamisella. Mikä kvarkkitason kuvaus on oikein?
+**Tehtävä:** PET-kuvauksessa käytettävä fluori-18 hajoaa $\beta^+$-hajoamisella. Miksi välittäjähiukkasen täytyy olla $W^+$-bosoni?
 
 **Vaihtoehdot:**
-a) Yhden protonin $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^+$-bosoni muuttuu positroniksi ja neutriinoksi. (oikea)
-b) Yhden neutronin $d$-kvarkki muuttuu $u$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja antineutriinoksi.
-c) Yhden protonin $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja antineutriinoksi.
-d) Protonissa valmiina oleva positroni irtoaa, ja protoni jää muuttumattomana ytimeen.
+a) Kvarkin varaus muuttuu $+\tfrac{2}{3}e$:stä $-\tfrac{1}{3}e$:hen, joten erotus $+e$ siirtyy välittäjähiukkaselle. (oikea)
+b) Kvarkin varaus muuttuu $-\tfrac{1}{3}e$:stä $+\tfrac{2}{3}e$:hen, joten välittäjähiukkanen saa varauksen $+e$.
+c) Välittäjähiukkasen varauksen täytyy olla sama kuin protonin, koska koko protoni muuttuu välittäjähiukkaseksi.
+d) Fluoriytimen varaus kasvaa yhdellä, joten välittäjähiukkasen täytyy olla positiivinen.
+
 
 **Palautteet:**
-a) Oikein: $uud$ muuttuu $udd$:ksi eli protoni neutroniksi.
-b) Tämä on beeta miinus -hajoaminen, jossa neutroni muuttuu protoniksi. Mitä $\beta^+$-hajoamisessa ytimestä lähtee?
-c) Tarkista varaus: $u \to d$ muuttaa varausta $+\tfrac{2}{3}e$:stä $-\tfrac{1}{3}e$:hen, joten välittäjähiukkasen varaus on positiivinen.
-d) Protonissa ei ole positronia valmiina. Se syntyy hajoamisessa.
+a) Oikein: varaus säilyy, kun $u \to d + W^+$.
+b) Kumpi kvarkki protonissa muuttuu? Laske myös, mikä varaus välittäjähiukkaselle silloin jäisi.
+c) Protoni ei häviä, vaan yksi sen kvarkeista muuttuu.
+d) Muuttuuko protonien määrä ytimessä $\beta^+$-hajoamisessa suuremmaksi vai pienemmäksi?
 
-**Vihje:** Positroni on positiivinen. Mitä kvarkille on tapahtunut, jotta varaus säilyy?
+
+**Vihje:** Mikä protonin kvarkki muuttuu, ja paljonko sen varaus muuttuu?
 
 **Ratkaisu**
-**Kysytty:** mitä kvarkeille tapahtuu $\beta^+$-hajoamisessa
+**Kysytty:** miksi välittäjähiukkasen varaus on positiivinen
 **Periaate:** Beeta plus -hajoamisessa ytimen protoni muuttuu neutroniksi, ja varaus säilyy.
 **Mallivastaus:** Protoni $uud$ muuttuu neutroniksi $udd$, joten yksi $u$-kvarkki muuttuu $d$-kvarkiksi. Välittäjähiukkanen on $W^+$-bosoni, joka muuttuu positroniksi ja neutriinoksi. Ytimen järjestysluku pienenee yhdellä.
 
@@ -343,18 +350,18 @@ d) Protonissa ei ole positronia valmiina. Se syntyy hajoamisessa.
 
 **Tavoite:** fy8-16-t3 · **Taso:** 2
 
-**Tehtävä:** Vedessä on vetyä, ihmisen kehossa hiiltä ja sormuksessa voi olla kultaa. Mikä kuvaus näiden ytimien pääasiallisesta synnystä on oikea?
+**Tehtävä:** Vedessä on vetyä, ihmiskehossa hiiltä ja sormuksessa ehkä kultaa. Mikä kuvaus näiden ytimien pääasiallisesta synnystä on oikea?
 
 **Vaihtoehdot:**
-a) Vety-ytimet eli protonit olivat olemassa jo alkuräjähdyksen jälkeisinä ensimmäisinä sekunteina, hiili syntyi tähtien heliumfuusiossa ja kulta pääosin neutronisieppauksessa. (oikea)
+a) Vety-ytimet syntyivät heti alkuräjähdyksen jälkeen, hiili tähtien heliumfuusiossa ja kulta pääosin neutronisieppauksessa. (oikea)
 b) Kaikkien kolmen ytimet syntyivät muutaman ensimmäisen minuutin aikana alkuräjähdyksen jälkeen.
 c) Vety syntyi tähtien sisällä, ja hiili ja kulta syntyivät alkuräjähdyksessä ennen ensimmäisiä tähtiä.
-d) Hiili ja kulta syntyivät molemmat tähtien tavallisessa fuusiossa, jossa energiaa vapautuu aina raskaampiin ytimiin asti.
+d) Hiili ja kulta syntyivät tähtien tavallisessa fuusiossa, joka vapauttaa energiaa raskaimpiin ytimiin asti.
 
 **Palautteet:**
 a) Oikein: kulta on rautaa raskaampi, joten sitä ei synny fuusiossa, josta tähti saa energiaa.
-b) Ensimmäisinä minuutteina syntyi käytännössä vain vetyä ja heliumia ja hyvin vähän raskaampaa.
-c) Vedyn ytimet ovat vanhimpia. Hiiltä ja kultaa ei alkuräjähdyksessä juuri syntynyt.
+b) Ensimmäisten minuuttien fuusiossa syntyi käytännössä vain heliumia ja hyvin vähän muita kevyitä ytimiä. Protonit olivat olemassa jo ennen sitä.
+c) Vedyn ytimet ovat vanhimpia. Alkuräjähdyksessä hiiltä syntyi korkeintaan hivenen eikä kultaa lainkaan.
 d) Fuusio vapauttaa energiaa vain rautaan ja nikkeliin asti. Mistä kulta silloin syntyy?
 
 **Vihje:** Kuinka pitkälle tähtien fuusio voi jatkua, ja missä raskaammat ytimet syntyvät?
