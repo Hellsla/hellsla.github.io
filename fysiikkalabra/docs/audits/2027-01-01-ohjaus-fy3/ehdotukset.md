@@ -266,7 +266,7 @@ d) Jäähdytys nopeuttaa konetta, mutta ei vaikuta siihen, kuinka suuri osa läm
 **Vihje:** Mäntä palaa alkuun. Paljonko työtä palautus vie, jos paine on sama kuin laajenemisessa?
 
 **Ratkaisu**
-**Kysytty:** miksi jäähdytys tarvitaan
+**Kysytty:** miksi jäähdytystä tarvitaan
 **Periaate:** Kone toistaa liikettään, joten mäntä on palautettava. Palautukseen kuluva työ on sitä suurempi, mitä suurempi paine sylinterissä on.
 **Mallivastaus:** Jos mäntä painettaisiin takaisin samassa paineessa, palautus veisi kaiken saadun työn. Jäähdytys pienentää painetta, mutta silloin osa lämmöstä siirtyy ympäristöön eikä muutu työksi.
 
@@ -286,7 +286,7 @@ d) Kylmempi paikka tarvitaan vain moottorin osien jäähdyttämiseen, jotta ne e
 
 **Ratkaisu**
 **Kysytty:** miksi moottori on mahdoton, vaikka energia säilyy
-**Periaate:** Termodynamiikan toisen pääsäännön mukaan lämpövoimakone ei voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa siirtyy aina kylmempään.
+**Periaate:** Termodynamiikan toisen pääsäännön mukaan lämpövoimakone ei voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa siirtyy aina kylmempään ympäristöön.
 **Mallivastaus:** Meressä on paljon sisäenergiaa, mutta ilman kylmempää paikkaa sitä ei saada jatkuvasti muutetuksi työksi. Ehdotus ei riko energian säilymistä vaan toisen pääsäännön.
 
 ## fy3-12-L1-10
