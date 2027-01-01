@@ -5,8 +5,8 @@
   "file": "FY9-kertaus-fi.pdf",
   "pages": 28,
   "format": "A4",
-  "bytes": 6132441,
-  "sha256": "1daf6776b4e17f46dd59eae71b578424c38016c77488728afcb64d7ff59a3b80",
+  "bytes": 6132522,
+  "sha256": "ac9a08ae326552938c1b3565e75f05296e38a5e0d32ad206f9076d509405086e",
   "date": "2027-01-01",
   "source": "docs/briefs/fy9-teoriatiivistelma/FY9-Teoriatiivistelma-v9.2.pdf, korjaukset docs/briefs/fy9-teoriatiivistelma/korjaukset/fix.py"
  }

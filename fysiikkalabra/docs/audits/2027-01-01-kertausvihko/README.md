@@ -16,9 +16,10 @@ Alkuperäinen v9.2 säilyy kansiossa `docs/briefs/fy9-teoriatiivistelma/`, ja ko
 | [4](vertailu-04-s09-s10.jpg) | 9–10 |
 | [5](vertailu-05-s11-s14.jpg) | 11–14 |
 | [6](vertailu-06-s14-s17.jpg) | 14–17 |
-| [7](vertailu-07-s18-s21.jpg) | 18–21 |
-| [8](vertailu-08-s21-s23.jpg) | 21–23 |
-| [9](vertailu-09-s24-s25.jpg) | 24–25 |
+| [7](vertailu-07-s18-s20.jpg) | 18–20 |
+| [8](vertailu-08-s21-s22.jpg) | 21–22 |
+| [9](vertailu-09-s23-s25.jpg) | 23–25 |
+| [10](vertailu-10-s25-s25.jpg) | 25 |
 
 ## A. Virheet
 
@@ -65,7 +66,7 @@ Alkuperäinen v9.2 säilyy kansiossa `docs/briefs/fy9-teoriatiivistelma/`, ja ko
 | 10 | Väkipyörä, lanka ja punnus irti pöydän kulmasta; G₂ irti nuolesta ja tekstistä | tehty |
 | 10 | "v²/(2a)" mahtuu palkin sisään (palkit korkeammat) | tehty |
 | 15 | v̄ₓ-nuoli hiukan lentoradan yläpuolella | tehty |
-| 18 | Välit "ΔQ kulkee", "ajassa Δt", "ρ riippuu" (ei alkuperäisellä listalla) | tehty |
+| 18 | Välit "ΔQ kulkee", "ajassa Δt", "ρ riippuu", "Tässä I₁ = I₂ + I₃" (ei alkuperäisellä listalla) | tehty |
 | 18 | Napajännite: U-akselin nuolenkärki näkyviin (ei alkuperäisellä listalla) | tehty |
 | 22 | λ_max irti käyrästä ja I irti otsikosta (käyrät hieman matalammat) | tehty |
 | 25 | Gravitaatio: "ääretön" tavallisella kirjasimella | tehty |
