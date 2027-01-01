@@ -155,7 +155,7 @@ Arvioi vastauksesi: (1) sanot, että kokonaisenergia säilyy, (2) perustelet lä
 
 **Kuva.** Neljän voimalan teho yhden kesävuorokauden ajalta (esimerkkiaineisto): **1** on koko vuorokauden tasan $900\,\text{MW}$. **2** on yöllä $0$, nousee aamulla, on suurimmillaan keskipäivällä ($300\,\text{MW}$) ja laskee illalla nollaan. **3** on yöllä $200\,\text{MW}$ ja nousee aamulla ja illalla $600\,\text{MW}$:iin. **4** vaihtelee epäsäännöllisesti $50$–$400\,\text{MW}$. Samassa kuvassa on erikseen sähkön kulutuksen käyrä, jossa on huiput aamulla ja illalla.
 
-**Tehtävä.** Mikä seuraavista luokitteluista sopii kuvaajiin parhaiten?
+**Tehtävä.** Kuvassa on neljän voimalan teho ja sähkön kulutus yhden kesävuorokauden aikana. Mikä seuraavista luokitteluista sopii kuvaajiin parhaiten?
 
 - A) Sääriippuvaisia ovat 2 ja 4, säädettävä on 3 ja perusvoimaa on 1. **(oikea)**
 - B) Sääriippuvaisia ovat 3 ja 4, säädettävä on 2 ja perusvoimaa on 1.
@@ -309,7 +309,7 @@ Arvioi vastauksesi: (1) arvioit molemmat väitteet, (2) erotat, mikä väitteess
 
 **Tehtävä.** Saariston kylä (keksitty esimerkki) tuottaa nyt sähkönsä dieselgeneraattorilla, jonka polttoaine tuodaan laivalla. Kylä voi korvata generaattorin joko a) merikaapelilla mantereen verkkoon tai b) tuulivoimaloilla ja akulla. Valitse kylälle vaihtoehto ja perustele se vähintään kolmella eri perusteella, joista yksi on päästöt. Mainitse myös yksi peruste, joka puhuu valintaasi vastaan.
 
-**Vihje.** Ajattele kylän arkea tavallisena päivänä, talvimyrskyssä ja viikon tyynen aikana.
+**Vihje.** Ajattele kylän arkea tavallisena päivänä, talvimyrskyssä ja viikon kestävän tyynen jakson aikana.
 
 **Haettavat arvot:** opiskelijan ei tarvitse hakea arvoja. Mallivastauksen päästökerroin on luvun oppitunnin taulukosta.
 
