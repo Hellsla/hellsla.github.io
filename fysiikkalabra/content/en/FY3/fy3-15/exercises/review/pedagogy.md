@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f6328177283d2c91
-SCOPE: delta added-exercise from c904b480e89f62ad base 1570e6eddaa6
+CONTENT-HASH: 0ea37ddcba258aac
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY3/fy3-15/exercises/solutions.md:415 — the subscript y in $\eta_\text{y}$ is Finnish and means nothing in English — use $\eta_\text{tot}$, as in the lesson.
-- content/en/FY3/fy3-15/exercises/solutions.md:419 — "total efficiency" — "overall efficiency", the lesson's term.
+- content/en/FY3/fy3-15/exercises/solutions.md:398 — "electrical power" — the lesson and the task's hint say "electric power": "The electric power is".
+- content/en/FY3/fy3-15/exercises/solutions.md:415 — the subscript y in $\eta_\text{y}$ is Finnish — use $\eta_\text{tot}$, as in the lesson.
 
 ## Checked
-- L1-10: losses are read from sankey-coal; 400/800 = 50 %.
-- L2-11: condenser branch unlabelled, 1930 MW follows from energy conservation.
-- L2-12: level 2 with unit conversion and explanation; solution stepwise.
-- Both diagrams and descriptions give the same data; legible at 360 px.
+- L1-10 check line: names the quantity, 800 − 80 − 400 − 8 = 312 MW, 312/800 = 39 %; consistent with sankey-coal.
+- A student can follow it: electric power from the losses, then the efficiency.
+- 360 px (own render) and 1280 px capture: wraps at the equals sign, nothing clipped.
+- The check stays behind the solution button; no new disclosure in the task.

@@ -1,18 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 6dba25e1f620b101
+VERDICT: PASS
+CONTENT-HASH: a6aab1e6985d5aff
+SCOPE: delta added-exercise from aa57b98c20b70a5c base 3580634cb190
 
 ## Blocking
-- [Major] solutions.md fy3-15-L1-10 Järkevyys (task 14-10, 360 and 1280 px) — only partly fixed. The display split is gone, but the line is still a bare chain "800 − 80 − 400 − 8 = 312 MW" with no quantity and no units on the left, followed by the verbless "sähköä eli hyötysuhde 39 %, …". At 360 px it breaks before "= 312 MW". A chain must start with its quantity, and the sentence reads as notes. — Write: "**Järkevyys:** Sähköteho on $P_\text{s} = (800 - 80 - 400 - 8)\,\text{MW} = 312\,\text{MW}$, joten hyötysuhde on $39\,\%$. Se on lauhdevoimalaitokselle tavallinen arvo."
+None.
 
 ## Polish
 - [Minor] solutions.md fy3-15-L2-12 Järkevyys — the first figure does not say which plant — "Yhteistuotannossa hyötyenergiaa saadaan $11{,}25\,\text{GWh}$ eli $90\,\%$ polttoaineen energiasta ja lauhdevoimalassa $4{,}75\,\text{GWh}$."
-- [Minor] task 14-21 answer block — the boxed 1930 MW is followed by the fragment "Eli 64 %." — in Vastaus write "$1930\,\text{MW}$. Osuus reaktorin tehosta on $64\,\%$."
+- [Minor] task 14-21 answer — the boxed 1930 MW is followed by the fragment "Eli 64 %." — "$1930\,\text{MW}$. Osuus reaktorin tehosta on $64\,\%$."
+- [Minor] task 14-21 solution — the step label "Kuvaajan lukeminen" is used for a flow diagram — "Kaavion lukeminen", if the label can be set.
 
 ## Checked
-- Delta: the earlier Blocking finding and the added L1-10 (14-10), L2-11 (14-21), L2-12 (14-22).
-- Own element captures from the preview build (hint and solution open): all three at 360 px, and at 1280 px.
-- fy3-15/sankey-coal and sankey-nuclear in those captures: legible, no answer given away.
-- Packet capture contact-5.png: the set reads as one.
+- Previous Major (14-10 Järkevyys) fixed: starts with $P_\text{s}$, units present, full sentences, aligned rows at 360 px.
+- Own element captures, hints and solutions open: 14-10 at 360 and 1280 px; 14-21, 14-22 at 360 px. Both Sankey figures legible, no answer given away.
+- contact-5.png: the set reads as one. No KaTeX error or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

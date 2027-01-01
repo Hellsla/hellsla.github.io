@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 335e42ddeb0176e9
-SCOPE: delta added-exercise from c904b480e89f62ad base 1570e6eddaa6
+CONTENT-HASH: 0ea37ddcba258aac
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- `exercises/solutions.md:409` (fy3-15-L2-11) — "transferred to the sea", but the task does not say the plant is cooled by sea water. — Fix: "transferred to the cooling water".
 
 ## Checked
-- Added exercises L1-10, L2-11 and L2-12 only; recomputed from the task data, all agree with answers.py.
-- L1-10: 400/800 = 50 %; electricity 312 MW, 39 %.
-- L2-11: 3000 − 1030 − 40 = 1930 MW, 64.3 %; electricity 34 %.
-- L2-12: 12.5 GWh of fuel; 0.52 · 12.5 = 6.5 GWh. Useful energy 11.25 and 4.75 GWh, electricity 3.375 and 4.75 GWh, heat 7.875 GWh.
-- Diagram widths are to scale (0.3 and 0.08 units per MW); the missing numbers are named as missing in the descriptions.
-- Compared with the Finnish text, options, feedback, hints and solutions sentence by sentence: the physics is the same. Exactly one option is right in each multiple-choice task.
+- L1-10 check line recomputed: 800 − 80 − 400 − 8 = 312 MW; 312/800 = 39 %, inside the lesson's 38–42 % for condensing plants. Answer 400/800 = 50 % unchanged.
+- The line now names the quantity and its unit; P_s is the lesson's symbol for electrical power.
+- Delta only: nothing else in the set changed. Same physics as the Finnish line.
 - Hash the same at the start and the end.

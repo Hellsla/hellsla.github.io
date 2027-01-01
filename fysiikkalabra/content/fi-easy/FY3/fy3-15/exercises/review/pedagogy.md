@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5bb28ef1a56aa243
+CONTENT-HASH: be150267e5b00378
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- L2-11: "1930 MW. Se on 64 % reaktorin tehosta." on selkeämpää kuin "eli 64 %".
-- Osuus vastaa sijoitusta (1930/3000 = 0,643), ja vertailukohta on nyt nimetty.
-- Ratkaisu vastaa yhä tehtävän kysymyksiin, ja sitä voi seurata.
+- L1-10 check line: names the quantity, 800 − 80 − 400 − 8 = 312 MW, 312/800 = 39 %; consistent with sankey-coal.
+- A student can follow it: electric power from the losses, then the efficiency.
+- 360 px (own render) and 1280 px capture: wraps at the equals sign, nothing clipped.
+- The check stays behind the solution button; no new disclosure in the task.
