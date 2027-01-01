@@ -12,7 +12,7 @@ Rutiiniharjoitusten laskurit: selain tallentaa vain, montako rutiinitehtävää 
 
 Ruukkilabra ei lähetä näitä tietoja automaattisesti opettajalle eikä muualle, eikä opettaja näe niitä selaimestasi.
 
-<p>Selain kirjaa tehtäväkohtaisesti, ratkaisitko tehtävän itse, vihjeen avulla vai ratkaisun katsottuasi, ja milloin viimeksi harjoittelit. Kirjauksen avulla ehdotetaan kertausta. Se on vain tämän laitteen selaimessa, siinä ei ole nimeäsi eikä kirjoittamaasi tekstiä, eikä sitä lähetetä minnekään.</p>
+<p>Selain kirjaa jokaisesta tehtävästä, ratkaisitko sen itse, vihjeen avulla vai ratkaisun katsottuasi, ja milloin viimeksi harjoittelit. Se kirjaa myös, kuinka monta kertaa vastasit väärin, mitkä kohdat menivät väärin, mitkä vihjeet ja ratkaisut avasit sekä mitä harjoiteltavaa sivu ehdotti ja mitkä ehdotukset ohitit. Kirjauksen avulla ehdotetaan kertausta. Se on vain tämän laitteen selaimessa, siinä ei ole nimeäsi eikä kirjoittamaasi tekstiä, eikä sitä lähetetä minnekään.</p>
 
 Varmuuskopioksi voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon laitteellesi ja avata sen toisella laitteella. Tiedostossa ovat kaikkien opintojaksojen työt (ratkaisut ja vastaukset, itsearviot, tehdyiksi laskettujen tehtävien ajat, FY9-kurssin tehtäväkirjaus, harjoittelutiedot) sekä käsitekorttien eteneminen ja viimeksi avattu luku sekä tarkistussumma. Siinä ei ole nimeäsi, yhteystietojasi eikä ääneenluvun asetuksia. Tämä tiedosto ei ole palautus: opettajan arviointisivu ei ota sitä vastaan, vaan palautat työn opintojakson omalla työtiedostolla.
 

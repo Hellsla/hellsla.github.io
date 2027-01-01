@@ -12,7 +12,7 @@ Routine practice counters: the browser keeps only how many routine tasks you hav
 
 Ruukkilabra does not send this data automatically to your teacher or anywhere else, and your teacher cannot see it in your browser.
 
-<p>Your browser records, task by task, whether you solved it on your own, with a hint or after looking at the solution, and when you last practised. This is used to suggest revision. It stays only in this device's browser, holds no name and nothing you have written, and is not sent anywhere.</p>
+<p>Your browser records for each task whether you solved it on your own, with a hint or after looking at the solution, and when you last practised. It also records how many times you answered incorrectly, which parts you got wrong, which hints and solutions you opened, what practice the page suggested and which suggestions you skipped. This is used to suggest revision. It stays only in this device's browser, holds no name and nothing you have written, and is not sent anywhere.</p>
 
 As a backup you can save all the work in this browser to one file on your device and open it on another device. The file holds the work of every module (solutions and answers, self-assessments, the times of tasks counted as done, the FY9 task record, practice records) as well as concept card progress and the chapter opened last, and a checksum. It has no name, no contact details and no read-aloud settings. This file is not a submission: the teacher's grading page does not accept it, and you submit work with the module's own work file.
 
