@@ -296,10 +296,41 @@ def week():
     return f.svg()
 
 
-FIGURES = {"wind": wind, "week": week, "hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power,
+def day_power():
+    """Task figure: four power plants and the consumption of one summer day (example data)."""
+    f = _fl.Fig("fy26-day", 640, "Esimerkkiaineisto yhden kesävuorokauden ajalta. Ylemmässä kuvaajassa neljän voimalan teho: voimala 1 on "
+            "koko vuorokauden tasan 900 MW. Voimala 2 on yöllä 0, nousee aamulla, on suurimmillaan keskipäivällä noin 300 MW ja laskee "
+            "illalla nollaan. Voimala 3 on yöllä 200 MW ja nousee aamulla ja illalla 600 MW:iin. Voimala 4 vaihtelee epäsäännöllisesti "
+            "välillä 50–400 MW. Alemmassa kuvaajassa on sähkön kulutus, jossa on huiput aamulla ja illalla.")
+    X = [0, 6, 12, 18, 24]
+    ax = _fl.Axes(f, (80, 330), (520, 50), x=(0, 24), y=(0, 1000), xticks=X, yticks=[200, 400, 600, 800, 1000],
+                  xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{MW})", xfmt=lambda v: "", arrow_room=20)
+    solar = lambda t: 300 * math.sin(math.pi * (t - 5) / 16) ** 1.4 if 5 < t < 21 else 0
+    reg = lambda t: min(600, 200 + 420 * (math.exp(-((t - 8) / 1.7) ** 2) + math.exp(-((t - 18.5) / 1.9) ** 2)))
+    pts4 = [(0, 260), (1.5, 340), (3, 190), (4, 230), (5.5, 80), (7, 160), (9, 120), (10.5, 370), (12, 300), (13.5, 400),
+            (15, 210), (16, 260), (17.5, 50), (19, 130), (20.5, 100), (22, 320), (23, 250), (24, 290)]
+    ax.line([(0, 900), (24, 900)], INK, 4)
+    ax.curve(solar, 0, 24, HOT, 4, 240, "12 6")
+    ax.curve(reg, 0, 24, COLD, 4, 240)
+    ax.line(pts4, GOOD, 3.5, "3 6")
+    f.tex(ax.X(3), ax.Y(900) - 20, "1", "middle", w=30)
+    f.tex(ax.X(9.6), ax.Y(60), "2", "middle", HOT, w=30, bg=True)
+    f.tex(ax.X(8), ax.Y(600) - 20, "3", "middle", COLD, w=30)
+    f.tex(ax.X(13.6), ax.Y(450), "4", "middle", GOOD, w=30)
+    for t in X[1:]: f.tex(ax.X(t), 356, str(t), "middle")
+    ax2 = _fl.Axes(f, (80, 580), (520, 430), x=(0, 24), y=(0, 2000), xticks=X, yticks=[1000, 2000],
+                   xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{MW})", xfmt=lambda v: fi(v), arrow_room=20)
+    use = lambda t: 1300 + 500 * math.exp(-((t - 8) / 2.2) ** 2) + 580 * math.exp(-((t - 18.5) / 2.6) ** 2) + 330 * math.exp(-((t - 13) / 3.5) ** 2)
+    ax2.curve(use, 0, 24, IRON, 4, 240)
+    f.tex(ax2.X(12), ax2.Y(700), r"\text{sähkön kulutus}", "middle", w=240, bg=True)
+    return f.svg()
+
+
+FIGURES = {"day-power": day_power, "wind": wind, "week": week, "hero": hero, "plants": plants, "fi-bars": fi_bars, "unit-power": unit_power,
            "opt-wind": opt_wind, "opt-hydro": opt_hydro, "opt-nuclear": opt_nuclear, "opt-fossil": opt_fossil, "opt-solar": opt_solar}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "day-power": "safe: four numbered power curves (MW) and the consumption curve over one day, no source names or classes",
     "fi-bars": "safe: the 2024 production of each source printed at its bar (TWh); the total 79,9 TWh is only in the description, shares are not shown",
     "opt-wind": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a wind plant picture only, no size, share or verdict",
     "opt-hydro": "safe: one option of Ennuste (eniten sähköä) and Käsite 1 (säätövoima), a hydro plant picture only, no size, share or verdict",
