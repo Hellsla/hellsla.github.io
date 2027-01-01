@@ -594,3 +594,6 @@ Vaihtoehto A toteutettu (`templates/valmentaja.js` `flCoach.focus`, valintasää
 
 ## 118. Oppituntikalvojen uudistus, pilotit fy1-3, fy3-7 ja fy7-5 (2026-12-27, #2178)
 Pilotit FI, EN ja EN+FI, neljä arviota ja korjaukset; yhteiset sommittelut, lukutilan teksti, `oppituntikalvot_laatu.py` ja `docs/KALVOT_DESIGN_GUIDE.md`. Ennen ja jälkeen sekä avoimet kohdat: `docs/audits/2026-12-27-kalvouudistus/raportti.md`. Muita esityksiä ei muutettu; niiden uudistaminen vaatii uuden rivin.
+
+## 125.1 KE1:n virhevihjeet (2027-01-01, #2287)
+45 vihjetekstiä (B 1256, käännökset B 1258) luvuille ke1-7 ja ke1-8: 117 virhe–vihje-paria 33 laskutehtävässä, fi, en ja selko, tehtävien `mistakes`-kentässä; ke1-8 L3-03:n vanha vihje korvattu. Testi sivulla `docs/audits/2027-01-01-ke1-vihjeet-kortit/tarkista_vihjeet.py` (351/351). Katselmoinnit kierros 1 PASS.
