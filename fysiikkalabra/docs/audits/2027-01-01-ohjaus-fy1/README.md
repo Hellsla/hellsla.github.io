@@ -2,9 +2,9 @@
 
 `tavoitteet/fy1.json` avaa FY4:n ohjauksen (B 1245, B 1246; valinnat B 1152, B 1166, B 1236–1238) FY1:n 24 tavoitteelle. Uusia tehtäviä tai lukujen tekstejä ei ole kirjoitettu, eikä jaettuun koodiin ole koskettu.
 
-## Puuttuu: aiheiden nimet (jaettu muutos, erillinen PR)
+## Aiheiden nimet
 
-`lang/fi.json`, `en.json` ja `fi-easy.json`: `harjoittelu.g_<tavoite>` on vain FY4:llä. Ilman FY1:n 24 nimeä kohdat "Tänään sinulle" ja "Muistatko vielä?" näyttävät tyhjän nimen (`tanaan-390.png`). Ehdotus: [`nimet.md`](nimet.md). Nimet ovat opiskelijalle näkyvää tekstiä, joten ne hyväksyy opettaja (vrt. B 1238). **Ne yhdistetään ennen tätä PR:ää.**
+FY1:n 24 nimeä (`harjoittelu.g_fy1-*`) tulivat jaetussa muutoksessa #2281 (B 1248, `docs/audits/2027-01-01-ohjaus-nimet/`); `nimet.md` oli tämän työn alkuperäinen ehdotus, ja käytössä ovat #2281:n nimet.
 
 ## Mihin linkit vievät
 
@@ -62,4 +62,4 @@ Tarkistin (`scripts/tavoitteet.py`) varoittaa jo alle neljästä: kolme pääteh
 ![Luvun 1 paneeli, 1280 px](paneeli-1280.png)
 ![Näytä edistyminen, 390 px](nakyma-390.png)
 ![Luvun 5 paneeli, 390 px](paneeli5-390.png)
-![Tänään sinulle ilman aiheiden nimiä, 390 px](tanaan-390.png)
+![Tänään sinulle, 390 px](tanaan-390.png)
