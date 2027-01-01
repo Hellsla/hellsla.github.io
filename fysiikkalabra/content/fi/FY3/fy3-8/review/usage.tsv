@@ -75,3 +75,14 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-17T21:34Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-5		full	1	617456	16	8572	525926	82942	90025	8	77	13		0.6914	transcript	c18f0f6ae069
 2026-12-17T21:34Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-5		full	1	294301	14	5131	219727	69429	76350	6	135	8		0.2689	transcript	0555af9dcf48
 2026-12-17T21:34Z	fy3-8	FY3	orchestrator	orchestrate	claude-fable-5-2		session	1	10521583	116	34790	10336605	150072	224747	58	4418	65		7.3263	transcript	e70d8332be88
+2027-01-01T21:57Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/3	2	184165	7	1724	154020	28414	28591	9	812	20		0.1191	transcript	34d2d81c9ad3
+2027-01-01T21:57Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	263746	6	2317	232126	29297	18474	21	569	32		0.1428	transcript	91e6d878e6fc
+2027-01-01T21:57Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	186436	4	1668	156511	28253	17162	15	560	27		0.1186	transcript	96e1974d79a2
+2027-01-01T21:57Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-6	medium	batch/3	2	160099	5	1534	120284	38276	38551	6	803	16		0.2461	transcript	ac4cadcaa2fc
+2027-01-01T21:57Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	151190	3	1774	125246	24167	24260	9	145	19		0.1032	transcript	5cfad06c306c
+2027-01-01T21:57Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-6	medium	batch/8	1	199505	3	1773	175713	22016	22172	12	282	25		0.1807	transcript	bc79dcef616d
+2027-01-01T21:57Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/3	2	159464	5	2055	125923	31481	31714	7	816	21		0.1245	transcript	563f17cd23fb
+2027-01-01T21:57Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	276363	4	2228	248481	25650	25661	14	494	46		0.1361	transcript	614a6225b50b
+2027-01-01T21:57Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	174766	5	2054	156228	16479	16584	17	415	24		0.0930	transcript	3eedd5ac8d4c
+2027-01-01T21:57Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-6	medium	batch/8	1	273216	5	1553	250208	21450	21584	16	518	33		0.1192	transcript	2b601088e0c3
+2027-01-01T21:57Z	fy3-8	FY3	orchestrator	orchestrate	claude-sonnet-5-6		session	3	22514680	245	57795	21966450	490190	231114	112	18366	101		6.9325	transcript	c685cdf0b628
