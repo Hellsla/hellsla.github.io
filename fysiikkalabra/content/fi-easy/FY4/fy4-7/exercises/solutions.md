@@ -398,5 +398,5 @@ Aineisto ei kerro esimerkiksi näistä asioista: sää ja tien pinta (kitka), n�
 **Kaava:** $\Delta E = F_\mu s_2 - F_\mu s_1$, joten $\Delta E = F_\mu (s_2 - s_1)$
 **Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5{,}0\,\text{m} - 3{,}0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$
-**Vastaus:** $24\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa arvoissa. Alku- ja loppukohta ovat samat, mutta kitkan työ on eri reiteillä erisuuri. Siksi kitka ei ole konservatiivinen voima.
+**Vastaus:** $24\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa kuten annetuissa arvoissa. Alku- ja loppukohta ovat samat, mutta kitkan työ on eri reiteillä eri suuri. Siksi kitka ei ole konservatiivinen voima.
 **Järkevyys:** Pidemmällä reitillä muuttuu enemmän energiaa, kuten pitääkin. Reitti on $2{,}0\,\text{m}$ pidempi, ja $12\,\text{N} \cdot 2{,}0\,\text{m} = 24\,\text{J}$.
