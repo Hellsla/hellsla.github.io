@@ -1,7 +1,7 @@
 # FY5: ehdotukset uusiksi päätehtäviksi (luonnos opettajalle)
 
 Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija lukivat ne kerran, ja huomiot on korjattu; korjattuja
-tekstejä he eivät ole lukeneet uudestaan. Luonnoksia ei ole lisätty sisältötiedostoihin, niitä ei ole käännetty, eikä kuvia ole piirretty.
+tekstejä he eivät ole lukeneet uudestaan. Luonnoksia ei ole lisätty sisältötiedostoihin, niitä ei ole käännetty, ja viiden kuvan luonnokset ovat kansiossa `kuvat/`.
 Tehtäviä on 22. Niiden jälkeen jokaisella 13 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus
 ovat ehdotuksia.
 
@@ -38,8 +38,8 @@ ovat esimerkkiarvoja.
 
 **Tavoite:** fy5-2-t1 · **Taso:** 1
 
-**Tehtävä:** Kevyt, vaakasuora tanko on levossa. Sen vasempaan päähän, kohtaan A, on ripustettu paino, jonka suuruus on
-$G_1$, ja oikeaan päähän, kohtaan B, paino, jonka suuruus on $G_2$. Tankoa tukee yksi tuki kohdassa O, ja tuen
+**Tehtävä:** Kevyt, vaakasuora tanko on levossa. Sen vasempaan päähän, kohtaan A, on ripustettu punnus, jonka paino
+on $G_1$, ja oikeaan päähän, kohtaan B, punnus, jonka paino on $G_2$. Tankoa tukee yksi tuki kohdassa O, ja tuen
 tukivoiman suuruus on $N$. Etäisyys AO on $r_1$ ja etäisyys OB on $r_2$. Tangon paino jätetään huomiotta, ja
 vastapäivään kiertävä momentti on positiivinen. Mitkä ovat tangon tasapainoehdot?
 
@@ -50,8 +50,8 @@ c) $N + G_1 + G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$
 d) $G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$
 
 **Palaute:**
-- a) Oikein. Voimien summa on nolla: tuki kannattelee molempia painoja. Momenttien summa tuen suhteen on nolla: vasen paino kiertää tankoa vastapäivään ja oikea myötäpäivään.
-- b) Painot kiertävät tankoa eri suuntiin, joten niiden momenteilla on eri etumerkit. Kahden positiivisen momentin summa ei voi olla nolla.
+- a) Oikein. Voimien summa on nolla: tuki kannattelee molempia punnuksia. Momenttien summa tuen suhteen on nolla: vasen punnus kiertää tankoa vastapäivään ja oikea myötäpäivään.
+- b) Punnusten painot kiertävät tankoa eri suuntiin, joten niiden momenteilla on eri etumerkit. Kahden positiivisen momentin summa ei voi olla nolla.
 - c) Tukivoima osoittaa ylöspäin ja painot alaspäin, joten niillä on eri etumerkit. Tässä yhtälössä kaikki voimat lasketaan samaan suuntaan.
 - d) Tankoon vaikuttaa kolme pystysuoraa voimaa. Ensimmäisestä yhtälöstä puuttuu tuen tukivoima, ja se vaatisi, että painot ovat yhtä suuret.
 
@@ -61,10 +61,10 @@ d) $G_1 - G_2 = 0$ ja $G_1 r_1 - G_2 r_2 = 0$
 **Kysytty:** tangon tasapainoehdot
 **Periaate:** Levossa olevalle kappaleelle pätee $\Sigma\overline{F} = \overline{0}$ ja $\Sigma M = 0$.
 **Mallivastaus:** Pystysuunnassa ylöspäin vaikuttaa $N$ ja alaspäin $G_1$ ja $G_2$, joten $N - G_1 - G_2 = 0$.
-Kun momentit lasketaan tuen suhteen, tukivoiman varsi on nolla. Paino $G_1$ kiertää tankoa vastapäivään
-ja paino $G_2$ myötäpäivään, joten $G_1 r_1 - G_2 r_2 = 0$.
+Kun momentit lasketaan tuen suhteen, tukivoiman varsi on nolla. Punnuksen paino $G_1$ kiertää tankoa vastapäivään
+ja punnuksen paino $G_2$ myötäpäivään, joten $G_1 r_1 - G_2 r_2 = 0$.
 
-**Kuva:** vaakasuora tanko, tuki O, painot kohdissa A ja B; etäisyydet $r_1$ ja $r_2$ merkitty. Voimia ei ole piirretty.
+**Kuva:** [kuvat/fy5-2-L1-09.png](kuvat/fy5-2-L1-09.png): vaakasuora tanko, tuki O, punnukset kohdissa A ja B; etäisyydet $r_1$ ja $r_2$ merkitty. Voimia ei ole piirretty.
 
 ## fy5-3-L1-13
 
@@ -121,7 +121,7 @@ d) Kaartaen edelleen samaa ympyrää pitkin.
 **Mallivastaus:** Reuna painaa kiekkoa vain niin kauan kuin kiekko koskettaa sitä. Kohdan P jälkeen kiekko
 jatkaa suoraan radan tangentin suuntaan.
 
-**Kuva:** pöytä ylhäältä, kaareva reuna (kolme neljäsosaa ympyrästä), päätepiste P ja kiekko. Suuntanuolta ei piirretä.
+**Kuva:** [kuvat/fy5-3-L1-14.png](kuvat/fy5-3-L1-14.png): pöytä ylhäältä, kaareva reuna (kolme neljäsosaa ympyrästä), päätepiste P ja kiekko. Suuntanuolta ei piirretä.
 
 ## fy5-3-L2-09
 
@@ -151,7 +151,7 @@ d) Suoraan alaspäin, kohti pyörän akselia.
 **Mallivastaus:** Myötäpäivään pyörivän renkaan ylin kohta liikkuu oikealle. Pisara lähtee siis vaakasuoraan
 oikealle. Sen jälkeen painovoima kaartaa sen rataa alaspäin.
 
-**Kuva:** pyörä sivulta, kiertosuunta merkitty kaarinuolella, pisara renkaan ylimmässä kohdassa. Suuntanuolta ei piirretä.
+**Kuva:** [kuvat/fy5-3-L2-09.png](kuvat/fy5-3-L2-09.png): pyörä sivulta, kiertosuunta merkitty kaarinuolella, pisara renkaan ylimmässä kohdassa. Suuntanuolta ei piirretä.
 
 ## fy5-4-L1-09
 
@@ -179,7 +179,7 @@ d) Alaspäin.
 **Periaate:** Tasaisessa ympyräliikkeessä kiihtyvyys osoittaa kohti radan keskipistettä.
 **Mallivastaus:** Keskipiste on kohdasta P katsottuna vasemmalla, joten $\overline{a}_\text{n}$ osoittaa vasemmalle.
 
-**Kuva:** liikenneympyrä ylhäältä, auto kohdassa P ja nopeusnuoli ylöspäin.
+**Kuva:** [kuvat/fy5-4-L1-09.png](kuvat/fy5-4-L1-09.png): liikenneympyrä ylhäältä, auto kohdassa P ja nopeusnuoli ylöspäin.
 
 ## fy5-4-L2-10
 
@@ -233,7 +233,7 @@ d) Väite pitää paikkansa, koska suurempi massa aiheuttaa toiseen suuremman vo
 
 **Ratkaisu**
 **Kysytty:** mikä perustelu on oikein
-**Periaate:** Newtonin kolmas laki: kahden kappaleen vuorovaikutus antaa kummallekin yhtä suuren ja vastakkaissuuntaisen voiman.
+**Periaate:** Newtonin kolmas laki: kun kaksi kappaletta vuorovaikuttaa, kumpaankin kohdistuu yhtä suuri ja vastakkaissuuntainen voima.
 **Mallivastaus:** Väite on väärä. Luotain vetää asteroidia yhtä suurella voimalla kuin asteroidi luotainta. Koska
 $a = \tfrac{F}{m}$, sama voima antaa luotaimelle $1{,}0 \cdot 10^{8}$ kertaa niin suuren kiihtyvyyden kuin asteroidille.
 
@@ -246,7 +246,7 @@ tihentymän keskipisteestä. Tihentymään kertyy ainetta, kunnes sen massa on $
 Mitä hiukkaseen kohdistuvalle gravitaatiovoimalle tapahtuu?
 
 **Vaihtoehdot:**
-a) Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä tehokkaammin. (oikea)
+a) Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä voimakkaammin. (oikea)
 b) Voima ei muutu, koska hiukkasen oma massa pysyy samana.
 c) Voima puolittuu, koska se jakautuu suuremmalle ainemäärälle.
 d) Voima nelinkertaistuu, koska massa vaikuttaa siihen neliöllisesti.
@@ -422,9 +422,9 @@ yhdellä kertaa?
 **Vastaus:** $25$ (jaksoa, kokonaisluku, sallittu poikkeama $0$)
 
 **Palaute (tavalliset virheet):**
-- $24$: Tarkista epävarmuus: $0{,}25\,\text{s} : 24 \approx 0{,}0104\,\text{s}$, mikä ylittää vaaditun $0{,}01\,\text{s}$.
+- $24$: Tarkista epävarmuus: $\tfrac{0{,}25\,\text{s}}{24} \approx 0{,}0104\,\text{s}$, mikä ylittää vaaditun $0{,}01\,\text{s}$.
 - $0{,}04$: Jaoit väärin päin. Jaksojen määrä saadaan jakamalla ajanoton epävarmuus sallitulla jaksonajan epävarmuudella.
-- $250$: Tarkista pilkun paikka: $0{,}25 : 0{,}01 = 25$.
+- $250$: Tarkista pilkun paikka: $\tfrac{0{,}25}{0{,}01} = 25$.
 
 **Vihje:** Yhden jakson epävarmuus on ajanoton epävarmuus jaettuna jaksojen määrällä.
 
@@ -436,7 +436,7 @@ yhdellä kertaa?
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $N \ge \dfrac{0{,}25\,\text{s}}{0{,}01\,\text{s}} = 25$
 **Vastaus:** Vähintään $25$ jaksoa. Jaksojen määrä on kokonaisluku, ja tulos pyöristetään tarvittaessa ylöspäin, jotta raja ei ylity.
-**Järkevyys:** $0{,}25\,\text{s} : 25 = 0{,}01\,\text{s}$.
+**Järkevyys:** $\tfrac{0{,}25\,\text{s}}{25} = 0{,}01\,\text{s}$.
 
 ## fy5-10-L1-11
 
@@ -520,9 +520,9 @@ hiukkaset värähtelevät siis etenemissuunnassa, ja ääni on pitkittäinen aal
 
 ## fy5-12-L1-09
 
-**Tavoite:** fy5-12-t3 · **Taso:** 1
+**Tavoite:** fy5-12-t3 · **Taso:** 1 · **Valinnainen** (kuten luvun 12 Fourier-teoria)
 
-**Tehtävä:** Missä seuraavista Fourier-muunnoksesta on hyötyä?
+**Tehtävä:** Valinnainen: Missä seuraavista Fourier-muunnoksesta on hyötyä?
 
 **Vaihtoehdot:**
 a) Selvitetään, miksi piano ja viulu kuulostavat erilaisilta. (oikea)
@@ -546,9 +546,9 @@ syyn: taajuuksien voimakkuudet ovat erilaiset.
 
 ## fy5-12-L1-10
 
-**Tavoite:** fy5-12-t3 · **Taso:** 1
+**Tavoite:** fy5-12-t3 · **Taso:** 1 · **Valinnainen** (kuten luvun 12 Fourier-teoria)
 
-**Tehtävä:** Ääni soi tasaisena eikä muutu mittauksen aikana. Sen spektrissä on kolme pylvästä: taajuudella
+**Tehtävä:** Valinnainen: Ääni soi tasaisena eikä muutu mittauksen aikana. Sen spektrissä on kolme pylvästä: taajuudella
 $200\,\text{Hz}$ korkein, taajuudella $400\,\text{Hz}$ sitä matalampi ja taajuudella $600\,\text{Hz}$ matalin. Mikä
 seuraavista kuvaa ääntä?
 
@@ -572,13 +572,13 @@ d) Yksi siniaalto soi, ja sen taajuus on $1\,200\,\text{Hz}$.
 **Mallivastaus:** Ääni koostuu kolmesta yhtä aikaa soivasta siniaallosta ($200$, $400$ ja $600\,\text{Hz}$). Voimakkain on
 $200\,\text{Hz}$:n aalto.
 
-**Kuva:** pylväsdiagrammi, vaaka-akselilla $f\ (\text{Hz})$, pystyakselilla $A$.
+**Kuva:** [kuvat/fy5-12-L1-10.png](kuvat/fy5-12-L1-10.png): pylväsdiagrammi, vaaka-akselilla $f\ (\text{Hz})$, pystyakselilla $A$.
 
 ## fy5-12-L2-11
 
-**Tavoite:** fy5-12-t3 · **Taso:** 2
+**Tavoite:** fy5-12-t3 · **Taso:** 2 · **Valinnainen** (kuten luvun 12 Fourier-teoria)
 
-**Tehtävä:** Tehtaan melusta halutaan selvittää, millaiset vaimennuslevyt sopisivat sinne. Miten Fourier-muunnoksesta
+**Tehtävä:** Valinnainen: Tehtaan melusta halutaan selvittää, millaiset vaimennuslevyt sopisivat sinne. Miten Fourier-muunnoksesta
 on tässä hyötyä?
 
 **Vaihtoehdot:**

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 600 400" role="img" aria-label="Spektri: vaaka-akselilla taajuus, pystyakselilla amplitudi. Pylväät taajuuksilla 200, 400 ja 600 hertsiä; 200 hertsin pylväs on korkein ja 600 hertsin matalin." style="max-width:100%;font-size:28px">
+  <rect x="188" y="100" width="44" height="220" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="210" y1="320" x2="210" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="184" y="333" width="52" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$200$</div></foreignObject>
+  <rect x="318" y="180" width="44" height="140" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="340" y1="320" x2="340" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="314" y="333" width="52" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$400$</div></foreignObject>
+  <rect x="448" y="250" width="44" height="70" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="470" y1="320" x2="470" y2="328" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="444" y="333" width="52" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$600$</div></foreignObject>
+  <line x1="90" y1="320" x2="555" y2="320" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M570,320 L554,327 L554,313 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="320" x2="90" y2="55" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M90,40 L97,56 L83,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="78.5" y="5" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$A$</div></foreignObject>
+  <foreignObject x="505" y="369" width="85" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:28px">$f\ (\text{Hz})$</div></foreignObject>
+</svg>

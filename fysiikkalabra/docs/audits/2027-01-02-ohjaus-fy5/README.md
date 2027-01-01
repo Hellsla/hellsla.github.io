@@ -6,6 +6,7 @@ Kartta on tiedostossa `tavoitteet/fy5.json` (17 lukua, 51 tavoitetta, jokainen t
 - `nimet.md`: tavoitteiden lyhyet nimet (fi, selkosuomi, en). **Odottaa opettajan hyväksyntää.**
 - `ohuet.md`: 13 tavoitetta, joilla on alle 3 päätehtävää.
 - `ehdotukset.md`: 22 uuden tehtävän luonnokset. **Odottaa opettajan hyväksyntää.**
+- `kuvat/`: viiden tehtäväluonnoksen kuvat (PNG 390 px:n leveydellä, SVG ja lähdekoodi `piirra.py`). Luonnoksia.
 - `paneeli-1280.png`, `paneeli-390.png`: luvun 3 tavoitepaneeli.
 
 ## Tarkistukset
