@@ -62,11 +62,13 @@ def erottelu():
     f = Fig("ke1s-muovit", 590, "Kulhossa on sekaisin rautaniittejä ja muovipaloja A, B ja C. Vieressä on magneetti sekä kaksi astiaa: vettä, tiheys 1,00 g/cm³, ja kylläistä suolaliuosta, tiheys 1,20 g/cm³.")
     # bowl with the mixture
     f.path("M30,40 H400 Q392,240 215,240 Q38,240 30,40 Z", GLASS, INK, 3)
-    for x, y, l, shape in ((80, 80, "A", "round"), (145, 145, "B", "square"), (205, 80, "C", "tri"), (275, 145, "A", "round"),
-                           (335, 80, "B", "square"), (210, 200, "C", "tri"), (140, 75, "C", "tri"), (275, 75, "B", "square"), (95, 145, "A", "round")):
-        piece(f, x, y, l, shape)
-    for x, y in ((195, 140), (340, 140), (150, 195), (275, 195)):
-        staple(f, x, y)
+    # a heap resting on the bottom: bottom row first, so the upper pieces overlap the lower ones
+    for x, y, l, shape, turn in ((178, 214, "B", "square", -12), (222, 216, "A", "round", 0), (258, 207, "C", "tri", 14),
+                                 (122, 190, "C", "tri", -34), (160, 180, "A", "round", 0), (210, 182, "B", "square", 24),
+                                 (260, 178, "A", "round", 0), (306, 184, "B", "square", -28), (220, 145, "C", "tri", -18)):
+        f.add(f'<g transform="rotate({turn} {x} {y})">'); piece(f, x, y, l, shape); f.add("</g>")
+    for x, y, turn in ((140, 162, -30), (188, 152, 12), (258, 148, -14), (300, 154, 32)):
+        f.add(f'<g transform="rotate({turn} {x} {y})">'); staple(f, x, y); f.add("</g>")
     t(f, 215, 272, "niitit ja muovit A, B, C", w=400)
     # horseshoe magnet
     f.path("M450,70 V150 Q450,205 500,205 Q550,205 550,150 V70 H520 V148 Q520,172 500,172 Q480,172 480,148 V70 Z", HOT, INK, 3)

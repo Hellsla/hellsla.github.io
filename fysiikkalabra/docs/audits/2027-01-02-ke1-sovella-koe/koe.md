@@ -104,7 +104,7 @@ Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä ta
 
 ## 2. Meriakvaarion suolapitoisuus (15 p, luvut 6 ja 8)
 
-Meriakvaarion veteen suositellaan $35\,\text{g}$ suolaa litraa kohti. Harrastaja toi kouluun vettä omasta akvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä, haihdutti niistä veden ja punnitsi jäljelle jääneen aineen (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on suolaa.
+Meriakvaarion veden suolapitoisuuden ohjearvo on $35\,\text{g}$ suolaa litrassa. Harrastaja toi kouluun vettä omasta akvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä, haihdutti niistä veden ja punnitsi jäljelle jääneen aineen (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on suolaa.
 
 | Näytteen tilavuus $(\textsf{ml})$ | $10{,}0$ | $20{,}0$ | $30{,}0$ | $40{,}0$ | $50{,}0$ |
 |---|---|---|---|---|---|
