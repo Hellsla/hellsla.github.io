@@ -397,3 +397,24 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 **Answer:** $10^{0}\,\text{m}$.
 
 **Reasonableness:** With other assumptions ($\Delta T = 30\ldots50\,\text{K}$) the change is $0.36\ldots0.60\,\text{m}$, always the same order of magnitude. The result is sensible: a line of a kilometre moves about $1\,\text{cm}$ per kelvin, and $40$ kelvins make half a metre, which explains the expansion gaps.
+
+## fy3-8-L1-10
+**Find:** why aluminium expands more than steel
+**Principle:** As a solid warms, the vibration of the particles gets stronger and their average distance grows. How much it grows depends on how strongly the particles are bound to each other.
+**Model answer:** The particles of aluminium are bound to each other more weakly, so the same rise in temperature increases their average distance more. The particles themselves do not grow.
+
+## fy3-8-L2-12
+**Find:** the experiment that shows whether the change depends on the original length
+**Principle:** In an experiment only the quantity being studied is varied, and the others are kept constant.
+**Model answer:** When the temperatures of rods of different lengths made of the same metal are raised by the same amount, only the original length changes, so the difference between the changes is due to it. In the other two experiments with rods of different lengths, the material or the change in temperature also changes, and in the experiment with one rod the original length does not change.
+
+## fy3-8-L2-13
+**Given:** $\Delta l_\text{Al} = 0.69\,\text{mm}$, $l_{0,\text{Al}} = 0.50\,\text{m}$, $\Delta l_\text{Cu} = 1.02\,\text{mm}$, $l_{0,\text{Cu}} = 1.00\,\text{m}$, for both $\Delta T = 60\,\text{K}$
+**Find:** why the conclusion does not hold, the change in length per metre and a better experiment
+**Principle:** The change in length depends on the original length as well as on the material, so the change is divided by the original length. The comparison works this way because the change in temperature is the same for both.
+**Reading the table:** The aluminium rod is half as long as the copper rod, and its change is $0.69\,\text{mm}$.
+**Formula:** $x = \dfrac{\Delta l}{l_0}$
+**Conversions:** The change is in millimetres and the length in metres, so the result is in the unit mm/m.
+**Substitution:** $x_\text{Al} = \dfrac{0.69\,\text{mm}}{0.50\,\text{m}} = 1.38\,\text{mm/m}$ and $x_\text{Cu} = \dfrac{1.02\,\text{mm}}{1.00\,\text{m}} = 1.02\,\text{mm/m}$
+**Answer:** a) The rods have different original lengths, so the greater change of the longer rod does not alone tell which material expands more, because the original length also has an effect. b) Aluminium $1.38\,\text{mm/m}$ and copper $1.02\,\text{mm/m}$: aluminium expands more. c) Rods of equal length are used, and their temperatures are raised by the same amount.
+**Reasonableness:** The temperature coefficient of the length of aluminium (MAFY tables, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$) is greater than that of copper ($17 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$), as the result shows.

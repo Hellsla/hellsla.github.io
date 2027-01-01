@@ -125,6 +125,39 @@
       "hints": [
         "The value is in the MAFY table *Yksikkömuunnoksia* (unit conversions)."
       ]
+    },
+    {
+      "id": "fy3-11-L1-10",
+      "level": 1,
+      "text": "In a heat engine, a gas expands and pushes a piston. Why is it worthwhile to cool the gas before the piston is pushed back, and what does that mean for the heat the engine receives?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Returning the piston then takes less work than was obtained from the expansion, but some of the heat is transferred to the surroundings.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Returning the piston then takes less work than was obtained from the expansion, but some of the heat is transferred to the surroundings.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Cooling is needed only to remove the heat produced by friction, and the rest of the heat is converted into work.",
+          "feedback": "Cooling would also be needed in a frictionless engine, so that the piston can be returned with less work."
+        },
+        {
+          "text": "The cooled gas takes up less space, so the piston returns by itself and no heat is wasted.",
+          "feedback": "During cooling, heat is transferred from the gas to the surroundings, so not all of the heat can be converted into work."
+        },
+        {
+          "text": "Cooling makes the engine faster but has no effect on how large a share of the heat is converted into work.",
+          "feedback": "As it cools, the gas gives off heat to the surroundings, and this part cannot be converted into work."
+        }
+      ],
+      "hints": [
+        "The piston returns to the start. How much work does returning it take if the pressure is the same as during the expansion?"
+      ]
     }
   ],
   "level2": [
@@ -343,6 +376,40 @@
       "answer": 7.5,
       "unit": "kWh",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy3-11-L2-11",
+      "level": 2,
+      "text": "An inventor proposes a ship engine that would take heat from sea water and convert all of it into motion. No colder place would be used. The inventor argues: “Energy is neither created nor destroyed.” Why can the engine still not work?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "A heat engine can convert heat into work only if some of the heat is transferred to colder surroundings.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A heat engine can convert heat into work only if some of the heat is transferred to colder surroundings.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The engine cannot work, because taking heat from sea water would break the law of conservation of energy.",
+          "feedback": "Energy would only change from one form to another, so the law of conservation of energy would not be broken."
+        },
+        {
+          "text": "Sea water is too cold: all the heat from a warm sea could be converted into motion.",
+          "feedback": "Even heat taken from a warm sea cannot be converted entirely into work."
+        },
+        {
+          "text": "A colder place is needed only for cooling the parts of the engine so that they do not melt.",
+          "feedback": "Some of the heat has to be transferred to a colder place so that the engine can repeat its motion."
+        }
+      ],
+      "hints": [
+        "What must an engine do so that it can repeat its motion again and again?"
+      ]
     }
   ],
   "level3": [

@@ -400,3 +400,13 @@ Otettu ja luovutettu energia ovat yhtä suuret, joten energia säilyy. Väittees
 **Järkevyys:** Energiatase: $$\begin{aligned} &7{,}5\,\text{kWh} + 2{,}5\,\text{kWh} \\ &= 10\,\text{kWh} \end{aligned}$$ eli $Q_2 + W = Q_1$. Ympäristöstä otettu lämpö on pienempi kuin huoneeseen luovutettu lämpö, kuten pitääkin. Sen osuus on $\tfrac{7{,}5}{10} = 75\,\%$. Sähkölämmitin antaisi samalla sähköenergialla vain $2{,}5\,\text{kWh}$ lämpöä. Mallin rajat: lämpökerroin $4{,}0$ kuvaa yhtä hetkeä hyvissä olosuhteissa.
 
 Aineiston mukaan lämpökerroin riippuu hetkestä ja olosuhteista. Tutkittujen talojen ilma-vesilämpöpumppujen koko vuoden lämpökerroin oli vain noin $1{,}4$–$3$. Yhden hetken lämpökertoimesta ei siksi voi laskea koko vuoden sähkönkulutusta.
+
+## fy3-11-L1-10
+**Kysytty:** miksi jäähdytystä tarvitaan
+**Periaate:** Kone toistaa liikettään, joten mäntä on palautettava. Mitä suurempi paine sylinterissä on, sitä enemmän työtä palauttaminen vie.
+**Mallivastaus:** Jos mäntä painettaisiin takaisin samassa paineessa, palauttaminen veisi kaiken saadun työn. Jäähdytys pienentää painetta. Silloin osa lämmöstä kuitenkin siirtyy ympäristöön eikä muutu työksi.
+
+## fy3-11-L2-11
+**Kysytty:** miksi moottori on mahdoton, vaikka energia säilyy
+**Periaate:** Termodynamiikan toisen pääsäännön mukaan lämpövoimakone ei voi muuttaa kaikkea saamaansa lämpöä työksi. Osa lämmöstä siirtyy aina kylmempään ympäristöön.
+**Mallivastaus:** Meressä on paljon sisäenergiaa. Ilman kylmempää paikkaa sitä ei kuitenkaan voida muuttaa jatkuvasti työksi. Ehdotus ei riko energian säilymistä vaan toisen pääsäännön.

@@ -344,3 +344,34 @@ $$\begin{aligned} m &= \dfrac{5{,}00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text
 
 Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{t}$. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$ kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$ kun lämpöarvo luetaan kymmenesosaksi ja $10^{6}\,\text{t}$ kun se luetaan tuhannesosaksi.
 **Järkevyys:** Karkea arvio: hiiltä kuluu $\tfrac{5 \cdot 10^{8}}{2{,}5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$ eli $20\,\tfrac{\text{kg}}{\text{s}}$, ja vuorokaudessa on noin $10^{5}\,\text{s}$, joten kulutus on noin $2 \cdot 10^{6}\,\text{kg}$, mikä vastaa tulosta. Se on noin $35$ junavaunullista ($50\,\text{t}$ vaunussa), uskottava määrä suurelle voimalaitokselle.
+
+## fy3-15-L1-10
+**Annettu:** $P_\text{o} = 800\,\text{MW}$; kaaviosta luetut häviöt: kattila $80\,\text{MW}$, lauhdutin $400\,\text{MW}$, generaattori ja muuntaja $8\,\text{MW}$
+**Kysytty:** suurin häviökohta ja sen osuus
+**Periaate:** Energiavirtakaaviossa häviöhaaran leveys kertoo, kuinka paljon tehoa siinä kohdassa menetetään.
+**Kaava:** $x = \dfrac{P_\text{häviö}}{P_\text{o}}$
+**Muunnokset:** Molemmat tehot ovat megawatteina, joten muunnoksia ei tarvita.
+**Sijoitus:** $x = \dfrac{400\,\text{MW}}{800\,\text{MW}} = 0{,}50$
+**Vastaus:** Lauhduttimessa, $50\,\%$ polttoainetehosta.
+**Järkevyys:** $$\begin{aligned} &800 - 80 - 400 - 8 \\ &= 312\,\text{MW} \end{aligned}$$ sähköä eli hyötysuhde $39\,\%$, tavallinen lauhdevoimalan arvo.
+
+## fy3-15-L2-11
+**Annettu:** $P_\text{r} = 3000\,\text{MW}$, $P_\text{s} = 1030\,\text{MW}$, $P_\text{g} = 40\,\text{MW}$
+**Kysytty:** lauhduttimen häviö, sen osuus ja opiskelijan väitteen arvio
+**Periaate:** Energia säilyy, joten reaktorin teho jakautuu sähkötehoon ja häviöihin.
+**Kuvaajan lukeminen:** Lauhduttimen haara on kaavion levein häviöhaara.
+**Kaava:** $P_\text{l} = P_\text{r} - P_\text{s} - P_\text{g}$ ja $x = \dfrac{P_\text{l}}{P_\text{r}}$
+**Muunnokset:** Kaikki tehot ovat megawatteina.
+**Sijoitus:** $P_\text{l} = (3000 - 1030 - 40)\,\text{MW} = 1930\,\text{MW}$, $x = \dfrac{1930\,\text{MW}}{3000\,\text{MW}} = 0{,}643$
+**Vastaus:** $1930\,\text{MW}$ eli $64\,\%$. Opiskelija on väärässä: suurin häviö on lauhduttimessa, jossa lämpöä siirtyy jäähdytysveteen.
+**Järkevyys:** Sähköteho on noin kolmasosa reaktorin tehosta, kuten ydinvoimaloissa on tavallista, ja suurin osa lopusta siirtyy mereen.
+
+## fy3-15-L2-12
+**Annettu:** $m = 5000\,\text{t}$, $H = 9{,}0\,\text{MJ/kg}$, lauhde: sähkö $38\,\%$, yhteistuotanto: sähkö $27\,\%$ ja lämpö $63\,\%$
+**Kysytty:** hyötyenergian ero gigawattitunteina ja selitys
+**Periaate:** Polttoaineen energia on massa kertaa lämpöarvo. Hyödyksi saatu osa saadaan hyötysuhteesta.
+**Kaava:** $E = m H$ ja $\Delta E = (\eta_\text{y} - \eta_\text{l}) E$, missä $\eta_\text{y} = 0{,}27 + 0{,}63$ ja $\eta_\text{l} = 0{,}38$
+**Muunnokset:** $5000\,\text{t} = 5{,}0 \cdot 10^{6}\,\text{kg}$, $1\,\text{GWh} = 3{,}6 \cdot 10^{12}\,\text{J}$
+**Sijoitus:** $E = 5{,}0 \cdot 10^{6}\,\text{kg} \cdot 9{,}0 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} = 4{,}5 \cdot 10^{13}\,\text{J} = 12{,}5\,\text{GWh}$, $\Delta E = (0{,}90 - 0{,}38) \cdot 12{,}5\,\text{GWh} = 6{,}5\,\text{GWh}$
+**Vastaus:** $6{,}5\,\text{GWh}$. Lauhdevoimalassa lauhduttimen lämpö siirtyy ympäristöön hukkaan, mutta yhteistuotannossa se käytetään kaukolämmitykseen. Sähköä saadaan selvästi vähemmän ($3{,}4\,\text{GWh}$ eikä $4{,}8\,\text{GWh}$), mutta kaukolämpöä saadaan $7{,}9\,\text{GWh}$.
+**Järkevyys:** Hyötyenergia on $11{,}25\,\text{GWh}$ eli $90\,\%$ polttoaineesta ja lauhdevoimalassa $4{,}75\,\text{GWh}$. Ero on $52\,\%$ polttoaineen energiasta, ja yhteistuotannon $90\,\%$ on tavallinen kokonaishyötysuhde.

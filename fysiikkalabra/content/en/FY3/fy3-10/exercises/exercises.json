@@ -125,6 +125,39 @@
       "hints": [
         "The value is in the MAFY table *Alkuaineiden atomimassat ja moolimassat* (atomic masses and molar masses of the elements)."
       ]
+    },
+    {
+      "id": "fy3-10-L1-10",
+      "level": 1,
+      "text": "A closed rigid box contains gas at a uniform temperature. The area of one wall is twice the area of another wall. How do the gas pressure on these walls and the force on the walls differ, and why?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "The pressure is the same, and the force on the larger wall is twice as large, because twice as many particles hit it every second.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The pressure is the same, and the force on the larger wall is twice as large, because twice as many particles hit it every second.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The pressure on the larger wall is half as large, because the same particle collisions are spread over a wider area.",
+          "feedback": "More particles also hit the larger wall, so the number of collisions per unit area is the same."
+        },
+        {
+          "text": "The force on both walls is the same, because the number of gas particles and the temperature are the same throughout the box.",
+          "feedback": "At the same pressure, the larger the area, the larger the force."
+        },
+        {
+          "text": "The pressure on the larger wall is twice as large, because the particles hit it twice as hard.",
+          "feedback": "The collisions are equally hard on both walls: the larger wall is simply hit by more particles."
+        }
+      ],
+      "hints": [
+        "Think about what happens to one square centimetre of wall, and then to the whole wall."
+      ]
     }
   ],
   "level2": [
@@ -396,6 +429,75 @@
           "text": "The temperature of $20\\,{}^\\circ\\text{C}$ can be put into the equation of state as it is.",
           "feedback": "The equation holds only in kelvins: $T = 293\\,\\text{K}$. With $20$ the result would be about $15$ times too large."
         }
+      ]
+    },
+    {
+      "id": "fy3-10-L2-11",
+      "level": 2,
+      "text": "A lightly inflated balloon is placed under a vacuum jar, and air is pumped out of the jar. The temperature stays the same. Why does the balloon expand?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Fewer particles hit the outer surface of the balloon than the inner surface, so the collisions from inside push the rubber outwards.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Fewer particles hit the outer surface of the balloon than the inner surface, so the collisions from inside push the rubber outwards.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The particles inside the balloon move faster when the air around it is removed, and they push the rubber.",
+          "feedback": "The temperature stays the same, so the particles do not move any faster than before."
+        },
+        {
+          "text": "The pump sucks on the rubber of the balloon, because a vacuum pulls objects towards itself and stretches them in every direction.",
+          "feedback": "A vacuum does not pull anything towards itself: the rubber is pushed only by the particles that hit it."
+        },
+        {
+          "text": "More particles gather inside the balloon from the jar, because they pass through the rubber towards the vacuum.",
+          "feedback": "No more particles get into the balloon: it expands because the rubber is hit from outside less often than before."
+        }
+      ],
+      "hints": [
+        "Compare how often the rubber is hit from inside and from outside."
+      ],
+      "figure": "fy3-10/vacuum-balloon"
+    },
+    {
+      "id": "fy3-10-L2-12",
+      "level": 2,
+      "text": "Two identical bottles are at the same temperature. One contains helium and the other argon, and the bottles hold the same number of particles. An argon particle is about ten times as heavy as a helium particle. Why are the pressures nevertheless equal?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Helium particles hit the walls more often, but each collision pushes the wall less, and the differences cancel each other out.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Helium particles hit the walls more often, but each collision pushes the wall less, and the differences cancel each other out.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Argon particles are heavier, so they move faster and collide more often.",
+          "feedback": "At the same temperature heavier particles move more slowly on average, not faster."
+        },
+        {
+          "text": "Pressure does not depend on the motion of the particles at all.",
+          "feedback": "Pressure is caused by particle collisions, so it depends on their motion."
+        },
+        {
+          "text": "At the same temperature all particles move equally fast, and mass has no effect on the collisions.",
+          "feedback": "At the same temperature the mean kinetic energy is the same, so lighter particles move faster."
+        }
+      ],
+      "hints": [
+        "At the same temperature the mean kinetic energy is the same. What does that tell you about the speeds?"
       ]
     }
   ],

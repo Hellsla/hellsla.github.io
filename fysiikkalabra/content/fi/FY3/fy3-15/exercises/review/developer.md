@@ -1,0 +1,3 @@
+VERDICT: BLOCKED
+
+exercises.json and solutions.md (fi, en, fi-easy): added fy3-15-L1-10, L2-11, L2-12 word for word from the approved proposals (B 1249); wrong-option feedback from palautteet.md. answers.py: three lines. Re-broke the L1-10 Järkevyys chain (clipped at 390 px). Lint still fails on approved wording, needs the teacher: (1) \text{l} subscript (P_l, η_l) reads as litre; suggest P_L (as the chapter) and η_lv; (2) L2-11 Vastaus starts with 1930, the answer field is 64 %; suggest "$64\,\%$ reaktorin tehosta ($1930\,\text{MW}$). …" and in the task "Kirjoita vastauskenttään osuus prosentteina."

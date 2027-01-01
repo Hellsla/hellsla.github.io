@@ -39,4 +39,6 @@ E_v, dU_w = 239.9, 205.1                               # kettle at t = 120 s: re
 a["fy3-5-L3-05"] = E_v - dU_w                          # ΔU = E_v − Q_ulos -> Q_ulos = 239,9 − 205,1 = 34,8 kJ (14,5 % of E_v)
 a["fy3-5-L1-10"] = (2.0 * 1000 * 4.1868 + 3000) / 1000      # 2,0 kcal = 2000 cal; 1 cal = 4,1868 J (MAFY) -> Q = 8373,6 J; W = 3000 J -> ΔU = 11 373,6 J = 11,37 kJ
 a["fy3-5-L2-08"] = W_comp                                         # figure fy3-5/piston-force, fast compression Q = 0 -> ΔU = W = 60 J
+# fy3-5-L1-11 is multiple choice: no number
+# fy3-5-L2-09 is multiple choice: no number
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

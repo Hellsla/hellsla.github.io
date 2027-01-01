@@ -122,6 +122,40 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Tiheyksiä: Kiinteiden aineiden tiheyksiä*."
       ]
+    },
+    {
+      "id": "fy3-2-L1-10",
+      "level": 1,
+      "text": "Kuvassa on neljä tilannetta. Missä tilanteissa nimetty voima tekee mekaanista työtä?\n\n- A: Painonnostaja pitää tankoa paikallaan pään yläpuolella. Voima: käsien kannatteleva voima.\n- B: Satelliitti kiertää Maata ympyräradalla tasaisella vauhdilla. Voima: Maan painovoima.\n- C: Kelkka liukuu jäällä ja hidastuu. Voima: jään kelkkaan kohdistama kitkavoima.\n- D: Hissi nousee. Voima: vaijerin hissikoriin kohdistama voima.",
+      "kind": [
+        "concept"
+      ],
+      "figure": "fy3-2/work-cases",
+      "answer": "C ja D",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A ja C",
+          "feedback": "Tanko ei siirry, joten sitä kannatteleva voima ei tee työtä."
+        },
+        {
+          "text": "C ja D",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "A ja D",
+          "feedback": "Tanko ei siirry, joten sitä kannatteleva voima ei tee työtä, mutta kelkkaan kohdistuva kitkavoima tekee."
+        },
+        {
+          "text": "B, C ja D",
+          "feedback": "Satelliittiin kohdistuva painovoima on koko ajan kohtisuorassa liikesuuntaa vastaan, joten se ei tee työtä."
+        }
+      ],
+      "hints": [
+        "Liikkuuko kappale, johon voima vaikuttaa, ja onko voimalla osa liikkeen suunnassa tai sitä vastaan?"
+      ]
     }
   ],
   "level2": [
@@ -298,6 +332,39 @@
       "answer": 19,
       "unit": "N",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-2-L2-10",
+      "level": 2,
+      "text": "Isä vetää lastaan pulkassa tasaisella pellolla. Naru osoittaa viistosti ylöspäin, ja pulkan ja lumen välillä on kitkaa. Pulkkaan vaikuttavat narun voima, paino, maan tukivoima ja kitkavoima. Mitkä näistä voimista tekevät työtä pulkkaan, kun pulkka liikkuu eteenpäin?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "narun voima ja kitkavoima",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "narun voima ja kitkavoima",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "vain narun voima",
+          "feedback": "Myös kitkavoima tekee työtä: se vastustaa liikettä, joten sen työ on negatiivinen."
+        },
+        {
+          "text": "narun voima, kitkavoima ja tukivoima",
+          "feedback": "Tukivoima on kohtisuorassa pulkan vaakasuoraa liikettä vastaan, joten se ei tee työtä."
+        },
+        {
+          "text": "kaikki neljä",
+          "feedback": "Paino ja tukivoima ovat kohtisuorassa vaakasuoraa liikettä vastaan, joten ne eivät tee työtä."
+        }
+      ],
+      "hints": [
+        "Vertaa jokaisen voiman suuntaa pulkan siirtymän suuntaan."
+      ]
     }
   ],
   "level3": [

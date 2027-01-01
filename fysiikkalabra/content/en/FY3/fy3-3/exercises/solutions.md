@@ -321,3 +321,8 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 **Substitution:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0.275\,\text{kPa}/{}^\circ\text{C}} = 90.9\,{}^\circ\text{C}$
 **Answer:** $\theta \approx 91\,{}^\circ\text{C}$, two significant figures, because the pressure can be read from the graph to about two kilopascals. Because of the reading error, a value within $7\,\%$, $85$ to $97\,{}^\circ\text{C}$, is accepted.
 **Reasonableness:** The pressure $100\,\text{kPa}$ lies between the points $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ and $(100\,{}^\circ\text{C};\ 102.5\,\text{kPa})$, closer to the latter, so the temperature must be between $75$ and $100\,{}^\circ\text{C}$, nearer the upper end. Check: $$\begin{aligned} &75\,\text{kPa} + 0.275\,\text{kPa}/{}^\circ\text{C} \cdot 90.9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.
+
+## fy3-3-L1-11
+**Find:** what is wrong with the student's claim
+**Principle:** Temperature describes the average kinetic energy of the particles. Pressure arises when the particles collide with the walls of the container.
+**Model answer:** Temperature is a property of the whole collection of particles, not of a single particle. The average kinetic energy of the particles in B is greater, so the temperature of B is higher. The particles hit the walls more often and harder, so the pressure is also higher. The particles do not expand.

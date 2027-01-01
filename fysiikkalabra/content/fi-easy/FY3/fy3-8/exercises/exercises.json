@@ -124,6 +124,39 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Pituuden lämpölaajenemiskertoimia*."
       ]
+    },
+    {
+      "id": "fy3-8-L1-10",
+      "level": 1,
+      "text": "Samanpituisten alumiinisauvan ja terässauvan lämpötilaa nostetaan yhtä paljon. Alumiinisauva pitenee enemmän. Mikä selittää eron hiukkasmallilla?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Alumiinissa hiukkasten väliset sidokset ovat heikommat, joten hiukkasten keskimääräinen etäisyys kasvaa enemmän.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Alumiinissa hiukkasten väliset sidokset ovat heikommat, joten hiukkasten keskimääräinen etäisyys kasvaa enemmän.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Alumiinin hiukkaset itse paisuvat lämmetessään enemmän kuin teräksen hiukkaset paisuvat.",
+          "feedback": "Hiukkaset eivät itse paisu. Niiden keskimääräinen etäisyys kasvaa."
+        },
+        {
+          "text": "Alumiinisauvaan tulee lämmetessä lisää hiukkasia, mutta terässauvaan niitä ei tule yhtään.",
+          "feedback": "Sauvaan ei tule lisää hiukkasia, kun se lämpenee. Hiukkasten määrä pysyy samana."
+        },
+        {
+          "text": "Teräksen hiukkaset eivät värähtele lainkaan, joten niiden keskimääräinen etäisyys ei muutu.",
+          "feedback": "Myös teräksen hiukkaset värähtelevät. Värähtely voimistuu, kun teräs lämpenee."
+        }
+      ],
+      "hints": [
+        "Mieti, mikä pitää kiinteän aineen hiukkaset paikoillaan."
+      ]
     }
   ],
   "level2": [
@@ -370,6 +403,74 @@
           "text": "Lämpötilaero muutetaan kelvineiksi lisäämällä $273$: $\\Delta T = 313\\,\\text{K}$.",
           "feedback": "Muutos on sama kelvineinä ja celsiusasteina: $40\\,\\text{K}$. Luvulla $313\\,\\text{K}$ tulisi $3{,}8\\,\\text{m}$."
         }
+      ]
+    },
+    {
+      "id": "fy3-8-L2-12",
+      "level": 2,
+      "text": "Ryhmä haluaa selvittää, riippuuko metallisauvan pituuden muutos sauvan alkuperäisestä pituudesta. Mikä koejärjestely vastaa tähän kysymykseen?",
+      "kind": [
+        "experiment"
+      ],
+      "answer": "Samasta metallista tehtyjen $0{,}50\\,\\text{m}$:n ja $1{,}00\\,\\text{m}$:n sauvojen lämpötilaa nostetaan yhtä paljon.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Samasta metallista tehtyjen $0{,}50\\,\\text{m}$:n ja $1{,}00\\,\\text{m}$:n sauvojen lämpötilaa nostetaan yhtä paljon.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "$0{,}50\\,\\text{m}$:n alumiinisauvan ja $1{,}00\\,\\text{m}$:n kuparisauvan lämpötilaa nostetaan yhtä paljon.",
+          "feedback": "Tässä muuttuvat sekä alkupituus että aine. Siksi eron syytä ei voi päätellä."
+        },
+        {
+          "text": "Samasta metallista tehtyjen $0{,}50\\,\\text{m}$:n ja $1{,}00\\,\\text{m}$:n sauvojen lämpötilaa nostetaan, pidemmän enemmän.",
+          "feedback": "Tässä muuttuvat sekä alkupituus että lämpötilan muutos. Siksi eron syytä ei voi päätellä."
+        },
+        {
+          "text": "Yhden $1{,}00\\,\\text{m}$:n sauvan lämpötilaa nostetaan ensin vähän ja sitten paljon.",
+          "feedback": "Alkupituus ei tässä muutu. Siksi sen vaikutusta ei voi tutkia."
+        }
+      ],
+      "hints": [
+        "Mitkä asiat voivat vaikuttaa pituuden muutokseen? Tarkista, mitkä niistä muuttuvat kussakin kokeessa."
+      ]
+    },
+    {
+      "id": "fy3-8-L2-13",
+      "level": 2,
+      "text": "Ryhmä tutki, laajeneeko alumiini vai kupari enemmän. Kummankin sauvan lämpötilaa nostettiin $60\\,\\text{K}$. Tulokset ovat taulukossa (esimerkkiaineisto).\n\nRyhmä päätteli: ”Kupari laajenee enemmän, koska sauva piteni enemmän.” a) Miksi päätelmä ei ole perusteltu? b) Vertaa aineita. Laske kummankin sauvan pituuden muutos metriä kohti. c) Miten koe pitäisi tehdä, jotta mitatuista pituuden muutoksista näkisi suoraan, kumpi aine laajenee enemmän? Kirjoita vastauskenttään alumiinin tulos (mm/m).",
+      "kind": [
+        "data",
+        "experiment",
+        "error"
+      ],
+      "answer": 1.38,
+      "unit": "mm/m",
+      "tolerance": 0.02,
+      "data": {
+        "columns": [
+          "Sauva",
+          "Alkupituus",
+          "Pituuden muutos"
+        ],
+        "rows": [
+          [
+            "alumiini",
+            "$0{,}50\\,\\text{m}$",
+            "$0{,}69\\,\\text{mm}$"
+          ],
+          [
+            "kupari",
+            "$1{,}00\\,\\text{m}$",
+            "$1{,}02\\,\\text{mm}$"
+          ]
+        ]
+      },
+      "hints": [
+        "Mitkä asiat ovat sauvoissa erilaisia?"
       ]
     }
   ],

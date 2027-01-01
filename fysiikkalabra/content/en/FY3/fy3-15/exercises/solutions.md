@@ -386,3 +386,34 @@ $$\begin{aligned} m &= \dfrac{5.00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s
 
 The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\,\text{t}$. The other options come from errors: $10^{2}\,\text{t}$ from using an hour instead of a day, $10^{4}\,\text{t}$ from reading the heating value as a tenth of its actual value and $10^{6}\,\text{t}$ from reading it a thousand times too small.
 **Reasonableness:** Rough estimate: coal is burned at $\tfrac{5 \cdot 10^{8}}{2.5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$, that is $20\,\tfrac{\text{kg}}{\text{s}}$, and a day has about $10^{5}\,\text{s}$, so the consumption is about $2 \cdot 10^{6}\,\text{kg}$, which matches the result. It is about $35$ train wagons ($50\,\text{t}$ each), a believable amount for a large power plant.
+
+## fy3-15-L1-10
+**Given:** $P_\text{o} = 800\,\text{MW}$; losses read from the diagram: boiler $80\,\text{MW}$, condenser $400\,\text{MW}$, generator and transformer $8\,\text{MW}$
+**Find:** the place of the largest loss and its share
+**Principle:** In an energy flow diagram, the width of a loss branch shows how much power is lost at that point.
+**Formula:** $x = \dfrac{P_\text{loss}}{P_\text{o}}$
+**Conversions:** Both powers are in megawatts, so no conversions are needed.
+**Substitution:** $x = \dfrac{400\,\text{MW}}{800\,\text{MW}} = 0.50$
+**Answer:** In the condenser, $50\,\%$ of the fuel power.
+**Reasonableness:** $$\begin{aligned} &800 - 80 - 400 - 8 \\ &= 312\,\text{MW} \end{aligned}$$ of electricity, that is an efficiency of $39\,\%$, a usual value for a condensing power plant.
+
+## fy3-15-L2-11
+**Given:** $P_\text{r} = 3000\,\text{MW}$, $P_\text{s} = 1030\,\text{MW}$, $P_\text{g} = 40\,\text{MW}$
+**Find:** the loss in the condenser, its share and an evaluation of the student's claim
+**Principle:** Energy is conserved, so the reactor power is divided into the electric power and the losses.
+**Reading the graph:** The condenser branch is the widest loss branch in the diagram.
+**Formula:** $P_\text{l} = P_\text{r} - P_\text{s} - P_\text{g}$ and $x = \dfrac{P_\text{l}}{P_\text{r}}$
+**Conversions:** All the powers are in megawatts.
+**Substitution:** $P_\text{l} = (3000 - 1030 - 40)\,\text{MW} = 1930\,\text{MW}$, $x = \dfrac{1930\,\text{MW}}{3000\,\text{MW}} = 0.643$
+**Answer:** $1930\,\text{MW}$, that is $64\,\%$. The student is wrong: the largest loss is in the condenser, where heat is transferred to the cooling water.
+**Reasonableness:** The electric power is about a third of the reactor power, as is usual in nuclear power plants, and most of the rest is transferred to the sea.
+
+## fy3-15-L2-12
+**Given:** $m = 5000\,\text{t}$, $H = 9.0\,\text{MJ/kg}$, condensing plant: electricity $38\,\%$, combined heat and power: electricity $27\,\%$ and heat $63\,\%$
+**Find:** the difference in useful energy in gigawatt-hours and an explanation
+**Principle:** The energy of the fuel is the mass times the heating value. The useful part is obtained from the efficiency.
+**Formula:** $E = m H$ and $\Delta E = (\eta_\text{y} - \eta_\text{l}) E$, where $\eta_\text{y} = 0.27 + 0.63$ and $\eta_\text{l} = 0.38$
+**Conversions:** $5000\,\text{t} = 5.0 \cdot 10^{6}\,\text{kg}$, $1\,\text{GWh} = 3.6 \cdot 10^{12}\,\text{J}$
+**Substitution:** $E = 5.0 \cdot 10^{6}\,\text{kg} \cdot 9.0 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} = 4.5 \cdot 10^{13}\,\text{J} = 12.5\,\text{GWh}$, $\Delta E = (0.90 - 0.38) \cdot 12.5\,\text{GWh} = 6.5\,\text{GWh}$
+**Answer:** $6.5\,\text{GWh}$. In a condensing power plant the heat from the condenser is transferred to the surroundings and wasted, but in combined heat and power it is used for district heating. Clearly less electricity is obtained ($3.4\,\text{GWh}$ rather than $4.8\,\text{GWh}$), but $7.9\,\text{GWh}$ of district heat is obtained.
+**Reasonableness:** The useful energy is $11.25\,\text{GWh}$, that is $90\,\%$ of the fuel, and $4.75\,\text{GWh}$ in a condensing power plant. The difference is $52\,\%$ of the energy of the fuel, and $90\,\%$ is a usual total efficiency for combined heat and power.

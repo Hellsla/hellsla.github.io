@@ -124,6 +124,39 @@
       "hints": [
         "The value is in the MAFY table *Pituuden lämpölaajenemiskertoimia* (coefficients of linear expansion)."
       ]
+    },
+    {
+      "id": "fy3-8-L1-10",
+      "level": 1,
+      "text": "The temperatures of an aluminium rod and a steel rod of the same length are raised by the same amount. The aluminium rod gets longer. What explains the difference with the particle model?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "In aluminium the bonds between the particles are weaker, so their average distance grows more.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "In aluminium the bonds between the particles are weaker, so their average distance grows more.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The aluminium particles themselves swell more as they warm than the steel particles do.",
+          "feedback": "The particles themselves do not swell; their average distance grows."
+        },
+        {
+          "text": "More particles come into the aluminium rod as it warms, but none come into the steel rod.",
+          "feedback": "No more particles come into a rod as it warms: their number stays the same."
+        },
+        {
+          "text": "The particles of steel do not vibrate at all, so their average distance does not change.",
+          "feedback": "The particles of steel vibrate too, and the vibration gets stronger as it warms."
+        }
+      ],
+      "hints": [
+        "Think about what holds the particles of a solid in place."
+      ]
     }
   ],
   "level2": [
@@ -370,6 +403,74 @@
           "text": "The temperature difference is converted to kelvins by adding $273$: $\\Delta T = 313\\,\\text{K}$.",
           "feedback": "A change is the same in K and in °C: $40\\,\\text{K}$. $313\\,\\text{K}$ would give $3.8\\,\\text{m}$."
         }
+      ]
+    },
+    {
+      "id": "fy3-8-L2-12",
+      "level": 2,
+      "text": "A group wants to find out whether the change in the length of a metal rod depends on its original length. Which experimental setup answers this question?",
+      "kind": [
+        "experiment"
+      ],
+      "answer": "The temperatures of a $0.50\\,\\text{m}$ rod and a $1.00\\,\\text{m}$ rod made of the same metal are raised by the same amount.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The temperatures of a $0.50\\,\\text{m}$ rod and a $1.00\\,\\text{m}$ rod made of the same metal are raised by the same amount.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The temperatures of a $0.50\\,\\text{m}$ aluminium rod and a $1.00\\,\\text{m}$ copper rod are raised by the same amount.",
+          "feedback": "Here both the original length and the material change, so the cause of the difference cannot be worked out."
+        },
+        {
+          "text": "The temperatures of a $0.50\\,\\text{m}$ rod and a $1.00\\,\\text{m}$ rod made of the same metal are raised, the longer one by more.",
+          "feedback": "Here both the original length and the change in temperature change, so the cause of the difference cannot be worked out."
+        },
+        {
+          "text": "The temperature of a single $1.00\\,\\text{m}$ rod is raised first a little and then a lot.",
+          "feedback": "The original length does not change here, so its effect cannot be studied."
+        }
+      ],
+      "hints": [
+        "Which things can affect the change in length? Check which of them change in each experiment."
+      ]
+    },
+    {
+      "id": "fy3-8-L2-13",
+      "level": 2,
+      "text": "A group studied whether aluminium or copper expands more. The temperature of each rod was raised by $60\\,\\text{K}$, and the results are in the table (example data).\n\nThe group concluded: “Copper expands more, because the rod got longer by more.” a) Why is the conclusion not justified? b) Compare the materials by calculating the change in length of each rod per metre. c) How should the experiment be done so that the measured changes in length would show directly which material expands more? Write the result for aluminium in the answer field (mm/m).",
+      "kind": [
+        "data",
+        "experiment",
+        "error"
+      ],
+      "answer": 1.38,
+      "unit": "mm/m",
+      "tolerance": 0.02,
+      "data": {
+        "columns": [
+          "Rod",
+          "Original length",
+          "Change in length"
+        ],
+        "rows": [
+          [
+            "aluminium",
+            "$0.50\\,\\text{m}$",
+            "$0.69\\,\\text{mm}$"
+          ],
+          [
+            "copper",
+            "$1.00\\,\\text{m}$",
+            "$1.02\\,\\text{mm}$"
+          ]
+        ]
+      },
+      "hints": [
+        "Which things differ between the rods?"
       ]
     }
   ],

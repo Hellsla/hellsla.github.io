@@ -125,6 +125,39 @@
       "hints": [
         "Arvo on MAFY-taulukon taulukossa *Alkuaineiden atomimassat ja moolimassat*."
       ]
+    },
+    {
+      "id": "fy3-10-L1-10",
+      "level": 1,
+      "text": "Suljetussa jäykässä laatikossa on kaasua. Lämpötila on joka kohdassa sama. Yhden seinän pinta-ala on kaksi kertaa niin suuri kuin toisen seinän. Miten kaasun paine näillä seinillä eroaa? Miten seiniin kohdistuva voima eli seiniä työntävä voima eroaa? Miksi?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Paine on sama. Isompaan seinään kohdistuu kaksinkertainen voima, koska siihen osuu sekunnissa kaksi kertaa niin monta hiukkasta.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Paine on sama. Isompaan seinään kohdistuu kaksinkertainen voima, koska siihen osuu sekunnissa kaksi kertaa niin monta hiukkasta.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Paine on isommalla seinällä puolet pienempi, koska samat hiukkasten törmäykset jakautuvat laajemmalle alalle.",
+          "feedback": "Isompaan seinään osuu myös enemmän hiukkasia. Siksi törmäyksiä on yhtä paljon jokaista pinta-alan yksikköä kohti."
+        },
+        {
+          "text": "Voima on molempiin seiniin sama, koska kaasun hiukkasmäärä ja lämpötila ovat koko laatikossa samat.",
+          "feedback": "Kun paine on sama, suurempaan pinta-alaan kohdistuu suurempi voima."
+        },
+        {
+          "text": "Paine on isommalla seinällä kaksinkertainen, koska hiukkaset törmäävät siihen kaksi kertaa niin voimakkaasti.",
+          "feedback": "Törmäykset ovat yhtä voimakkaita molemmilla seinillä. Isompaan seinään vain osuu enemmän hiukkasia."
+        }
+      ],
+      "hints": [
+        "Mieti ensin, mitä tapahtuu yhdelle neliösenttimetrille seinää. Mieti sitten koko seinää."
+      ]
     }
   ],
   "level2": [
@@ -396,6 +429,75 @@
           "text": "Lämpötilan $20\\,{}^\\circ\\text{C}$ voi sijoittaa tilanyhtälöön sellaisenaan.",
           "feedback": "Yhtälö pätee vain kelvineillä: $T = 293\\,\\text{K}$. Luvulla $20$ tulos olisi noin $15$-kertainen."
         }
+      ]
+    },
+    {
+      "id": "fy3-10-L2-11",
+      "level": 2,
+      "text": "Ilmapalloon on puhallettu vähän ilmaa. Pallo laitetaan tyhjiökuvun alle. Tyhjiökupu on lasinen kupu, josta ilma voidaan pumpata pois. Kuvusta pumpataan ilmaa pois. Lämpötila pysyy samana. Miksi pallo laajenee eli kasvaa?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Pallon ulkopintaan osuu vähemmän hiukkasia kuin sisäpintaan. Siksi sisäpuolen törmäykset työntävät kalvoa ulospäin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Pallon ulkopintaan osuu vähemmän hiukkasia kuin sisäpintaan. Siksi sisäpuolen törmäykset työntävät kalvoa ulospäin.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Pallon sisällä olevat hiukkaset liikkuvat nopeammin, kun ympäriltä poistetaan ilmaa, ja työntävät kalvoa.",
+          "feedback": "Lämpötila pysyy samana. Siksi hiukkaset eivät liiku nopeammin kuin ennen."
+        },
+        {
+          "text": "Pumppu imee pallon kalvoa, koska tyhjiö vetää kappaleita puoleensa ja venyttää niitä joka suuntaan.",
+          "feedback": "Tyhjiö ei vedä mitään puoleensa. Vain kalvoon törmäävät hiukkaset työntävät kalvoa."
+        },
+        {
+          "text": "Pallon sisälle kertyy lisää hiukkasia kuvusta, koska ne kulkevat kalvon läpi tyhjiön suuntaan.",
+          "feedback": "Palloon ei tule lisää hiukkasia. Pallo laajenee, koska ulkoa kalvoon törmätään harvemmin kuin ennen."
+        }
+      ],
+      "hints": [
+        "Vertaa, kuinka usein hiukkaset törmäävät kalvoon sisältä ja ulkoa."
+      ],
+      "figure": "fy3-10/vacuum-balloon"
+    },
+    {
+      "id": "fy3-10-L2-12",
+      "level": 2,
+      "text": "Kaksi samanlaista pulloa on samassa lämpötilassa. Toisessa pullossa on heliumia ja toisessa argonia. Pulloissa on yhtä monta hiukkasta. Argonhiukkanen on noin kymmenen kertaa niin raskas kuin heliumhiukkanen. Miksi paineet ovat silti yhtä suuret?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Heliumhiukkaset törmäävät seinämiin useammin, mutta jokainen törmäys työntää seinämää heikommin. Erot kumoavat toisensa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Heliumhiukkaset törmäävät seinämiin useammin, mutta jokainen törmäys työntää seinämää heikommin. Erot kumoavat toisensa.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Argonhiukkaset ovat raskaampia, joten ne liikkuvat nopeammin ja törmäävät useammin.",
+          "feedback": "Samassa lämpötilassa raskaammat hiukkaset liikkuvat keskimäärin hitaammin, eivät nopeammin."
+        },
+        {
+          "text": "Paine ei riipu hiukkasten liikkeestä lainkaan.",
+          "feedback": "Paine syntyy hiukkasten törmäyksistä. Siksi se riippuu hiukkasten liikkeestä."
+        },
+        {
+          "text": "Samassa lämpötilassa kaikki hiukkaset liikkuvat yhtä nopeasti, eikä massa vaikuta törmäyksiin.",
+          "feedback": "Samassa lämpötilassa keskimääräinen liike-energia on sama. Siksi kevyemmät hiukkaset liikkuvat nopeammin."
+        }
+      ],
+      "hints": [
+        "Samassa lämpötilassa keskimääräinen liike-energia on sama. Mitä se kertoo hiukkasten nopeuksista?"
       ]
     }
   ],

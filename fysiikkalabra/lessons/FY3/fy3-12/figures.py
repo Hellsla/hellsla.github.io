@@ -357,7 +357,7 @@ def pot_modes():
     mark(520, 84, "A", (500, 152))
     mark(150, 70, "B", (236, 170))
     mark(40, 190, "C", (70, 313))
-    f.tex(520, 40, r"\text{metallikahva}", "middle", size=28)
+    f.tex(510, 40, r"\text{metallikahva}", "middle", size=28)
     f.tex(305, 396, r"\text{kuuma levy}", "middle", size=28)
     return f.svg()
 

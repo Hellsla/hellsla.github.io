@@ -173,6 +173,41 @@
       "hints": [
         "Arvo on MAFY-taulukon taulukossa *Aineiden olomuodon muutokset: Kaasut*."
       ]
+    },
+    {
+      "id": "fy3-3-L1-11",
+      "level": 1,
+      "text": "Kuvassa on kaksi samanlaista jäykkää astiaa. Astioissa on yhtä monta saman kaasun hiukkasta. Astiassa B hiukkasten nopeusnuolet ovat keskimäärin pidemmät kuin astiassa A. Opiskelija sanoo: ”B:ssä jokainen hiukkanen on kuumempi kuin A:ssa, joten B:n paine on suurempi.” Mikä väitteessä on vikana?",
+      "kind": [
+        "concept",
+        "error"
+      ],
+      "figure": "fy3-3/two-vessels",
+      "answer": "Yksittäisellä hiukkasella ei ole lämpötilaa. Lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja paine johtuu törmäyksistä seinämiin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Yksittäisellä hiukkasella ei ole lämpötilaa. Lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja paine johtuu törmäyksistä seinämiin.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Vika on paineessa: paineet ovat yhtä suuret, koska hiukkasia on yhtä monta ja astiat ovat yhtä suuret.",
+          "feedback": "Nopeammat hiukkaset törmäävät seinämiin useammin ja voimakkaammin. Siksi B:n paine on suurempi."
+        },
+        {
+          "text": "Vika on syyssä: hiukkaset laajenevat lämmetessään, ja siksi ne painavat seinämiä enemmän kuin ennen.",
+          "feedback": "Hiukkaset eivät laajene lämmetessään. Paine syntyy, kun hiukkaset törmäävät seinämiin."
+        },
+        {
+          "text": "Vika on suureessa: B:ssä on korkeampi paine, mutta lämpötila ei riipu hiukkasten liikkeestä lainkaan.",
+          "feedback": "Lämpötila kertoo nimenomaan hiukkasten keskimääräisestä liike-energiasta."
+        }
+      ],
+      "hints": [
+        "Mieti erikseen, mistä lämpötila kertoo ja mikä saa aikaan paineen."
+      ]
     }
   ],
   "level2": [

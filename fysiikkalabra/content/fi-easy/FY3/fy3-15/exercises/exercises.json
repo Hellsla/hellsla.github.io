@@ -106,6 +106,22 @@
       "hints": [
         "Arvo on MAFY-taulukon taulukossa *Ominaislämpökapasiteetteja: Nesteet*."
       ]
+    },
+    {
+      "id": "fy3-15-L1-10",
+      "level": 1,
+      "text": "Kuvassa on lauhdevoimalaitoksen energiavirtakaavio. Se näyttää, minne energia kulkee. Polttoaineteho on $800\\,\\text{MW}$. Lue häviöt kaaviosta. a) Missä häviö on suurin? b) Kuinka suuri osa polttoainetehosta häviää siinä? Anna vastaus prosentteina. Kirjoita vastauskenttään b-kohdan luku.",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0.02,
+      "hints": [
+        "Vertaa häviöitä polttoainetehoon, älä sähkötehoon."
+      ],
+      "figure": "fy3-15/sankey-coal"
     }
   ],
   "level2": [
@@ -321,6 +337,36 @@
           "text": "Tulos $1{,}7 \\cdot 10^{6}\\,\\text{kg}$ on suuruusluokaltaan $10^{7}\\,\\text{kg}$, koska luku pyöristetään aina ylöspäin.",
           "feedback": "Seuraava suurempi kymmenpotenssi valitaan vain, kun kerroin on yli $3$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
         }
+      ]
+    },
+    {
+      "id": "fy3-15-L2-11",
+      "level": 2,
+      "text": "Ydinvoimala on myös lauhdevoimalaitos. Kuvassa on sen energiavirtakaavio. Reaktorin lämpöteho on $3000\\,\\text{MW}$. Sähköteho on $1030\\,\\text{MW}$. Generaattorin ja muuntajan häviö on $40\\,\\text{MW}$. Lauhduttimen haaraan ei ole merkitty lukua. Muita häviöitä ei oteta huomioon. Opiskelija väittää: ”Eniten häviää generaattorissa, koska sähkö tehdään siellä.” Määritä lauhduttimen häviö kaavion avulla. Laske, kuinka suuri osa se on reaktorin tehosta. Onko opiskelija oikeassa?",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 1930,
+      "unit": "MW",
+      "tolerance": 0.02,
+      "hints": [
+        "Energia säilyy: haarojen tehot ovat yhteensä yhtä suuret kuin reaktorin teho."
+      ],
+      "figure": "fy3-15/sankey-nuclear"
+    },
+    {
+      "id": "fy3-15-L2-12",
+      "level": 2,
+      "text": "Kunta polttaa vuodessa $5000$ tonnia haketta. Hake on pieniksi paloiksi hakattua puuta. Sen lämpöarvo on $9{,}0\\,\\text{MJ/kg}$. Lauhdevoimalaitoksena laitos muuttaisi polttoaineen energiasta $38\\,\\%$ sähköksi. Yhteistuotantolaitoksena se muuttaisi $27\\,\\%$ sähköksi ja $63\\,\\%$ kaukolämmöksi (esimerkkiarvot). Kuinka monta gigawattituntia enemmän energiaa saadaan vuodessa hyötykäyttöön yhteistuotannossa? Selitä, mistä ero johtuu.",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": 6.5,
+      "unit": "GWh",
+      "tolerance": 0.02,
+      "hints": [
+        "Laske ensin polttoaineen energia gigawattitunteina. $1\\,\\text{GWh} = 3{,}6 \\cdot 10^{12}\\,\\text{J}$."
       ]
     }
   ],

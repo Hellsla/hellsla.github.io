@@ -228,3 +228,13 @@ Väite 3 on epätosi: $60\,\text{J}$ on työ, ja lämpö on nolla. Väite 4 on e
 **Sijoitus:** $W = \dfrac{200\,\text{N} + 400\,\text{N}}{2} \cdot 0{,}20\,\text{m} = 300\,\text{N} \cdot 0{,}20\,\text{m} = 60\,\text{J}$, joten $\Delta U = 0 + 60\,\text{J} = 60\,\text{J}$
 **Vastaus:** $60\,\text{J}$, kaksi merkitsevää numeroa kuten tiedossa $0{,}20\,\text{m}$. Kuvaajan arvot luetaan tarkasti ruudukosta, joten hyväksytään $58{,}2\ldots61{,}8\,\text{J}$.
 **Järkevyys:** Keskimääräinen voima on $300\,\text{N}$, joka on alku- ja loppuvoiman $200\,\text{N}$ ja $400\,\text{N}$ välissä. Koska lämpö ei karkaa, koko työ jää ilman sisäenergiaksi ja ilma lämpenee. Tulos on positiivinen, koska ilmaan tehdään työtä.
+
+## fy3-5-L1-11
+**Kysytty:** oikea fysiikan ilmaus käsien lämpenemiselle
+**Periaate:** Lämpö on lämpötilaeron takia siirtyvää energiaa. Kitkaa vastaan tehty työ kasvattaa kappaleiden sisäenergiaa.
+**Mallivastaus:** Käsiä hierottaessa tehdään työtä kitkaa vastaan, ja ihon sisäenergia kasvaa. Lämpöä ei tuoda ulkoa, eikä uutta energiaa synny.
+
+## fy3-5-L2-09
+**Kysytty:** lause, jossa ”lämpö” tarkoittaa fysiikan lämpöä
+**Periaate:** Lämpö on energian siirtymistä lämpötilaeron takia. Kappaleeseen varastoitunut energia on sisäenergiaa.
+**Mallivastaus:** Vain kahvia koskevassa lauseessa energiaa siirtyy lämpötilaeron takia. Muissa lauseissa kappaleen sisäenergiaa tai työn tekemää muutosta kutsutaan virheellisesti lämmöksi.

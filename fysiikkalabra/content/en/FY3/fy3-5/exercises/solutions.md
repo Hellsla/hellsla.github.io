@@ -232,3 +232,13 @@ Statement 3 is false: $60\,\text{J}$ is work, and the heat is zero. Statement 4 
 **Substitution:** $W = \dfrac{200\,\text{N} + 400\,\text{N}}{2} \cdot 0.20\,\text{m} = 300\,\text{N} \cdot 0.20\,\text{m} = 60\,\text{J}$, so $\Delta U = 0 + 60\,\text{J} = 60\,\text{J}$
 **Answer:** $60\,\text{J}$, two significant figures, like the data $0.20\,\text{m}$. The values of the graph are read accurately from the grid, so $58.2\ldots61.8\,\text{J}$ is accepted.
 **Reasonableness:** The mean force is $300\,\text{N}$, which lies between the initial and final forces $200\,\text{N}$ and $400\,\text{N}$. Because no heat escapes, all the work stays as internal energy of the air and the air warms up. The result is positive, because work is done on the air.
+
+## fy3-5-L1-11
+**Find:** the correct physics expression for the warming of the hands
+**Principle:** Heat is energy transferred because of a temperature difference. Work done against friction increases the internal energy of the objects.
+**Model answer:** When the hands are rubbed, work is done against friction, and the internal energy of the skin increases. No heat is brought from outside, and no new energy is created.
+
+## fy3-5-L2-09
+**Find:** the sentence in which “heat” means heat as physics uses it
+**Principle:** Heat is the transfer of energy because of a temperature difference. Energy stored in an object is internal energy.
+**Model answer:** Only in the sentence about the coffee is energy transferred because of a temperature difference. In the other sentences the internal energy of an object, or a change caused by work, is wrongly called heat.

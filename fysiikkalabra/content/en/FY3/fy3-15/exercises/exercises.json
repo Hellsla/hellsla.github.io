@@ -106,6 +106,22 @@
       "hints": [
         "The value is in the MAFY table *Ominaislämpökapasiteetteja: Nesteet* (specific heat capacities: liquids)."
       ]
+    },
+    {
+      "id": "fy3-15-L1-10",
+      "level": 1,
+      "text": "The figure shows the energy flow diagram of a condensing power plant. The fuel power is $800\\,\\text{MW}$. Read the losses from the diagram. a) Where is the loss largest? b) How large a share of the fuel power is lost there? Give the answer as a percentage and write the number of part b) in the answer field.",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0.02,
+      "hints": [
+        "Compare the losses with the fuel power, not with the electric power."
+      ],
+      "figure": "fy3-15/sankey-coal"
     }
   ],
   "level2": [
@@ -321,6 +337,36 @@
           "text": "The result $1.7 \\cdot 10^{6}\\,\\text{kg}$ has the order of magnitude $10^{7}\\,\\text{kg}$, because a number is always rounded up.",
           "feedback": "The next larger power of ten is chosen only when the factor is greater than $3$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
         }
+      ]
+    },
+    {
+      "id": "fy3-15-L2-11",
+      "level": 2,
+      "text": "A nuclear power plant is also a condensing power plant. The figure shows its energy flow diagram. The thermal power of the reactor is $3000\\,\\text{MW}$, the electric power $1030\\,\\text{MW}$ and the loss in the generator and transformer $40\\,\\text{MW}$. No number is marked on the condenser branch, and no other losses are taken into account. A student claims: “The most is lost in the generator, because that is where the electricity is made.” Use the diagram to determine the loss in the condenser and calculate its share of the reactor power. Is the student right?",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": 1930,
+      "unit": "MW",
+      "tolerance": 0.02,
+      "hints": [
+        "Energy is conserved: the powers of the branches add up to the power of the reactor."
+      ],
+      "figure": "fy3-15/sankey-nuclear"
+    },
+    {
+      "id": "fy3-15-L2-12",
+      "level": 2,
+      "text": "A municipality burns $5000$ tonnes of wood chips a year, with a heating value of $9.0\\,\\text{MJ/kg}$. As a condensing power plant, the plant would convert $38\\,\\%$ of the energy of the fuel into electricity. As a combined heat and power plant, it would convert $27\\,\\%$ into electricity and $63\\,\\%$ into district heat (example values). How many gigawatt-hours more energy is put to use in a year with combined heat and power? Explain where the difference comes from.",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": 6.5,
+      "unit": "GWh",
+      "tolerance": 0.02,
+      "hints": [
+        "First calculate the energy of the fuel in gigawatt-hours. $1\\,\\text{GWh} = 3.6 \\cdot 10^{12}\\,\\text{J}$."
       ]
     }
   ],

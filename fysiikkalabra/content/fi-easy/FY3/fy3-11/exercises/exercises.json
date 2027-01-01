@@ -125,6 +125,39 @@
       "hints": [
         "Arvo on MAFY-taulukon taulukossa *Yksikkömuunnoksia*."
       ]
+    },
+    {
+      "id": "fy3-11-L1-10",
+      "level": 1,
+      "text": "Lämpövoimakoneessa kaasu laajenee ja työntää mäntää. Miksi kaasu kannattaa jäähdyttää ennen kuin mäntä painetaan takaisin? Mitä se tarkoittaa lämmölle, jonka kone saa?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Männän palauttaminen vaatii silloin vähemmän työtä kuin laajenemisesta saatiin. Osa lämmöstä siirtyy kuitenkin ympäristöön.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Männän palauttaminen vaatii silloin vähemmän työtä kuin laajenemisesta saatiin. Osa lämmöstä siirtyy kuitenkin ympäristöön.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Jäähdytystä tarvitaan vain kitkan synnyttämän lämmön poistamiseen, ja muu lämpö muuttuu työksi.",
+          "feedback": "Jäähdytystä tarvittaisiin myös koneessa, jossa ei ole kitkaa. Silloin mäntä saadaan takaisin vähemmällä työllä."
+        },
+        {
+          "text": "Jäähdytetty kaasu vie vähemmän tilaa, joten mäntä palaa itsestään eikä lämpöä mene hukkaan.",
+          "feedback": "Jäähdytyksessä kaasusta siirtyy lämpöä ympäristöön. Siksi kaikkea lämpöä ei saada työksi."
+        },
+        {
+          "text": "Jäähdytys nopeuttaa konetta, mutta ei vaikuta siihen, kuinka suuri osa lämmöstä saadaan työksi.",
+          "feedback": "Kun kaasu jäähtyy, se luovuttaa eli antaa lämpöä ympäristöön. Tätä osaa ei saada työksi."
+        }
+      ],
+      "hints": [
+        "Mäntä palaa alkuun. Paljonko työtä palauttaminen vie, jos paine on sama kuin laajenemisessa?"
+      ]
     }
   ],
   "level2": [
@@ -343,6 +376,40 @@
       "answer": 7.5,
       "unit": "kWh",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy3-11-L2-11",
+      "level": 2,
+      "text": "Keksijä ehdottaa laivaan uutta moottoria. Moottori ottaisi lämpöä merivedestä ja muuttaisi sen kokonaan liikkeeksi. Kylmempää paikkaa ei käytettäisi. Keksijä perustelee: ”Energiaa ei synny eikä häviä.” Miksi moottori ei silti voi toimia?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Lämpövoimakone voi muuttaa lämpöä työksi vain, jos osa lämmöstä siirtyy kylmempään ympäristöön.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Lämpövoimakone voi muuttaa lämpöä työksi vain, jos osa lämmöstä siirtyy kylmempään ympäristöön.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Moottori ei voi toimia, koska merivedestä lämmön ottaminen rikkoisi energian säilymislakia.",
+          "feedback": "Energia vain muuttuisi muodosta toiseen. Siksi energian säilymislaki ei rikkoutuisi."
+        },
+        {
+          "text": "Merivesi on liian kylmää: lämpimästä merestä kaikki lämpö voitaisiin muuttaa liikkeeksi.",
+          "feedback": "Myöskään lämpimästä merestä otettua lämpöä ei voi muuttaa kokonaan työksi."
+        },
+        {
+          "text": "Kylmempi paikka tarvitaan vain moottorin osien jäähdyttämiseen, jotta ne eivät sulaisi.",
+          "feedback": "Osa lämmöstä on siirrettävä kylmempään paikkaan, jotta kone voi toistaa liikkeensä."
+        }
+      ],
+      "hints": [
+        "Mitä koneen täytyy tehdä, jotta se voi toistaa liikkeensä yhä uudelleen?"
+      ]
     }
   ],
   "level3": [
