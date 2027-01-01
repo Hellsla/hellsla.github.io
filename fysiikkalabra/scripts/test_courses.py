@@ -31,7 +31,7 @@ if KEEP: shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True)
 for f in ("curriculum.json", "competencies.json", "glossary.json", "example-names.json", "CLAUDE.md", "NOTES.md"): shutil.copy(SRC / f, T / f)
 shutil.copytree(SRC / "itsearvio", T / "itsearvio")   # the goal statements of Itsearvio (2026-11-06)
 if (SRC / "palautukset.json").is_file(): shutil.copy(SRC / "palautukset.json", T / "palautukset.json")   # the submission links (build.py FORMS, #350), so fy3-2 builds as the real site has it
-for d in ("scripts", "templates", "content/_gold", "lang", "kortit", "yo"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
+for d in ("scripts", "templates", "content/_gold", "lang", "kortit", "kemia", "yo"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
 (T / "tavoitteet").mkdir(); _m = json.loads((SRC / "tavoitteet/fy3.json").read_text()); _m["goals"] = [g for g in _m["goals"] if g["id"].startswith(("fy3-1-", "fy3-2-"))]; (T / "tavoitteet/fy3.json").write_text(json.dumps(_m, ensure_ascii=False))   # the goal map of the chapters this copy has (the whole map breaks the build): fy3-2 carries the guidance as on the real site
 shutil.copytree(SRC / "assets", T / "assets", ignore=shutil.ignore_patterns("fy4"))   # FY4 starts from scratch here, whatever the real project has
 c0 = json.loads((T / "curriculum.json").read_text()); c0["FY4"].pop("initialized", None)

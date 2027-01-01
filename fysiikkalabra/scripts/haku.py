@@ -305,7 +305,7 @@ def gather(lang, out, modules, built, kaava_mods, sim_mods, local, units, pages,
         example[cid] = ex_l.get(cid) or ex.get("fi", {}).get(cid, "")
         meta = folder / "meta.json"
         gloss[cid] = list(json.loads(meta.read_text(encoding="utf-8")).get("glossary") or []) if meta.is_file() else []
-    cards = [c for code in concept_cards.modules(concept_cards.data_lang(lang)) for c in concept_cards.cards_of(code, lang)]
+    cards = [c for code, _ in modules for c in concept_cards.cards_of(code, lang)]   # of the modules given: physics or chemistry
     glossary = json.loads((ROOT / "glossary.json").read_text(encoding="utf-8")) if lang != "en" else []
     return {"labels": labels, "type_words": type_words, "modules": mods,
             "local": [(c, t, f"{c}.html") for c, t in local.items() if (out / f"{c}.html").is_file()],

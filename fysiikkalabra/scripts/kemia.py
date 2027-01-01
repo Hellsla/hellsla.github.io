@@ -4,7 +4,8 @@
 
 Step 1 of the chemistry section (plan `docs/KEMIA_PLAN.md`): the pages look and work like the physics front page and
 module pages (the same `templates/page.html`, tiles, chapter cards and style), and every chapter is still "tulossa".
-No chemistry lesson is published here; the lesson pipeline comes to chemistry in later steps of the plan.
+A chapter page is written by write_lesson() (build.py renders it like a physics one). Once a chemistry module has concept
+cards (kortit/<module>.json), its module page has the review deck and ke/kasitteet.html is the chemistry card page.
 
 `kemia/curriculum.json` is the one source, in the shape of `curriculum.json`:
 
@@ -27,7 +28,7 @@ Tietosuoja, …) points one folder up, to the same language's page. The folder i
 import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
-import module_icons, haku, inquiry
+import module_icons, haku, inquiry, concept_cards, cardgrid
 
 FILE = ROOT / "kemia/curriculum.json"
 FOLDER = "ke"                       # site/ke/, site/<lang>/ke/
@@ -103,11 +104,18 @@ def _with_mhchem(html):
                   lambda m: f'{m.group(0)}<script src="{m.group(1)}{MHCHEM}"></script>', html, count=1)
 
 
-def _own(d):
+def _cards(lang):
+    """The chemistry modules with concept cards in this language (scripts/concept_cards.py)."""
+    dl = concept_cards.data_lang(lang)
+    return [c for c in concept_cards.modules(dl, chem=True) if concept_cards.cards_of(c, lang)]
+
+
+def _own(d, lang):
     """The pages of site/ke/: the front page, the module pages and every planned chapter's page name (a link to a chapter is
-    made only when its page is built)."""
+    made only when its page is built), and the concept card page once a chemistry module has cards (without one the menu
+    keeps leading to the physics page)."""
     mods = modules(d)
-    return {"index.html", "haku.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
+    return ({concept_cards.APP} if _cards(lang) else set()) | {"index.html", "haku.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
 
 
 def write_lesson(b, site, name, html):
@@ -118,7 +126,7 @@ def write_lesson(b, site, name, html):
     b.UP, b.URL = up + "../", url + FOLDER + "/"
     try: html = b.rebase(html.replace(f'"{url}{name}"', f'"{b.URL}{name}"'))   # canonical and og:url
     finally: b.UP, b.URL = up, url
-    (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
+    (out / name).write_text(_with_mhchem(_local(html, _own(d, b.T.lang), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
 
 
 def build(b, site, lang="fi", built=None, cards=None):
@@ -139,7 +147,7 @@ def build(b, site, lang="fi", built=None, cards=None):
         mods = [(code, dict(b.course_text(code, m), **{k: b.COURSES.get(code, {}).get(k, m.get(k)) for k in ("question", "keskeiset_sisallot") if k in m}))
                 for code, m in mods]
     several = any(TR_SITE in json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "content").glob("*/courses.json"))
-    own = _own(d)
+    own = _own(d, lang)
     built_ids = {m["id"] for ms in (built or {}).values() for m in ms}
     legacy_ids = {m["id"] for ms in (built or {}).values() for m in ms if m["state"] == "legacy"}
     up, url = b.UP, b.URL
@@ -169,6 +177,8 @@ def build(b, site, lang="fi", built=None, cards=None):
                     f'<p class="mod-status">{" · ".join(x for x in b.availability(sum(l["id"] in built_ids for l in slots), len(slots)) if x)}</p>'
                     + progress + (b.resume_box(chem=True) if chapters else "")
                     + f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
+                    # "Kertauspakkasi", as on a physics module page; nothing for a module without cards
+                    + cardgrid.grid(concept_cards.module_section(code, T, lang, b.chapter_titles(code, built_ids), b.end_img("deck")), ' id="moduulin-loppu"')
                     + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{esc(s["goals_lead"]) if "goals_lead" in s else T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
                     + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else "")
                     + ('<script src="jatka.js"></script>' if chapters else ""))
@@ -184,13 +194,20 @@ def build(b, site, lang="fi", built=None, cards=None):
                                                   full_title=f'{T("site.name")} — {s["subtitle"]}')))
         write("haku.html", b.page(T("haku.title"), f'<h1>{esc(T("haku.title"))}</h1>{b.search_box(lang, autofocus=True)}',
                                   home_crumb + f'<a href="index.html">{esc(s["label"])}</a> › {esc(T("haku.title"))}', "haku.html", T("haku.placeholder"), main_class="reading haku-page"))
+        app = []
+        if _cards(lang):   # the chemistry concept card page (work queue 125.2), the physics page's parts
+            names = {c: dict(mods)[c]["title"] for c in _cards(lang)}
+            body = concept_cards.app_page_body(T, lang, names, {k: v for c in names for k, v in b.chapter_titles(c).items()}, chem=True)
+            write(concept_cards.APP, b.page(T("cards.app_title"), body, f'{home_crumb}<a href="index.html">{esc(s["label"])}</a> › {T("cards.app_title")}',
+                                            concept_cards.APP, T("cards.app_description_ke"), main_class="reading kc-app-page"))
+            app = [concept_cards.APP]
         # the chemistry section's own index (scripts/haku.py): chapters and modules only, so the physics search stays as it is (B 1153)
-        search = haku.write(lang, out, modules=mods, built=built_ids, kaava_mods=[], sim_mods=[], local={}, units=[], pages=[],
-                            labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()}, type_words={"s": "", "f": "", "k": ""})
+        search = haku.write(lang, out, modules=mods, built=built_ids, kaava_mods=[], sim_mods=[], local={}, units=[], pages=[(T("cards.app_title"), f) for f in app],
+                            labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()}, type_words={"s": "", "f": "", "k": T("cards.app_title") if app else ""})
         b.chapter_nav(out, mods, built_ids, set())
     finally:
         b.UP, b.URL = up, url
-    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html", "haku.html", search] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
+    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html", "haku.html", search] + app + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
 
 
 if __name__ == "__main__":
