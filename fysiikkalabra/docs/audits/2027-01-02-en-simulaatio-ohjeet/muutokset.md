@@ -52,7 +52,7 @@ Koordinaattorin kielipaketti (B 910, B 1192). Vain englanninkieliset tekstit; ar
 ### `content/en/FY4/fy4-6/inquiry.json`
 
 - Ennen: `The starting state selects the wood-on-wood surfaces and the angle $35^\circ$, at which the box slides.`
-- Jälkeen: `Press *Set up*: the surfaces are wood on wood and the angle is $35^\circ$, at which the box slides.`
+- Jälkeen: `Press *Set up*: the surfaces are wood on wood and the angle is $35^\circ$, so the box slides.`
 
 ### `content/en/FY4/fy4-8/inquiry.json`
 
@@ -72,7 +72,7 @@ Koordinaattorin kielipaketti (B 910, B 1192). Vain englanninkieliset tekstit; ar
 ### `content/en/FY4/fy4-9/inquiry.json`
 
 - Ennen: `The starting state chooses a $1.0\,\text{kg}$ cart, an initial velocity of $2.0\,\text{m/s}$ and a deformable bumper that the cart stops against.`
-- Jälkeen: `Press *Set up*: the mass of the cart is $1.0\,\text{kg}$, its initial velocity is $2.0\,\text{m/s}$ and the bumper is deformable, so the cart stops against it.`
+- Jälkeen: `Press *Set up*: the mass of the cart is $1.0\,\text{kg}$, its initial velocity is $2.0\,\text{m/s}$ and the bumper is deformable. The cart stops against it.`
 
 ### `content/en/FY4/fy4-9/inquiry.json`
 
@@ -117,12 +117,12 @@ Koordinaattorin kielipaketti (B 910, B 1192). Vain englanninkieliset tekstit; ar
 ### `content/en/FY5/fy5-1/inquiry.json`
 
 - Ennen: `The initial state selects the tight nut and the angle $\alpha = 90^\circ$.`
-- Jälkeen: `Press *Set up*: the nut is the tight one and the angle is $\alpha = 90^\circ$.`
+- Jälkeen: `Press *Set up*: the tight nut is selected and the angle is $\alpha = 90^\circ$.`
 
 ### `content/en/FY5/fy5-1/inquiry.json`
 
 - Ennen: `The initial state selects the rusted nut, the force $F = 200\,\text{N}$ and the point of application $d = 0.40\,\text{m}$.`
-- Jälkeen: `Press *Set up*: the nut is the rusted one, the force is $F = 200\,\text{N}$ and the point of application is at $d = 0.40\,\text{m}$.`
+- Jälkeen: `Press *Set up*: the rusted nut is selected, the force is $F = 200\,\text{N}$ and it acts at $d = 0.40\,\text{m}$.`
 
 ### `content/en/FY5/fy5-4/inquiry.json`
 
@@ -227,7 +227,7 @@ Painikkeen nimi suomeksi ja selkosuomeksi on **Alkutila**. Arvot pysyvät. Selko
 ### `fy5-1`, koe 2 (suomi)
 
 - Ennen: `Alkutila valitsee ruosteessa olevan mutterin, voiman $F = 200\,\text{N}$ ja otekohdan $d = 0{,}40\,\text{m}$.`
-- Jälkeen: `Paina *Alkutila*: mutteri on ruosteessa, voima on $F = 200\,\text{N}$ ja otekohta on kohdassa $d = 0{,}40\,\text{m}$.`
+- Jälkeen: `Paina *Alkutila*: mutteri on ruosteessa, voima on $F = 200\,\text{N}$ ja se vaikuttaa kohdassa $d = 0{,}40\,\text{m}$.`
 - Äänitallenne: ei. Oppituntikalvo: ei.
 
 ### `fy5-4`, koe 1 (suomi)
@@ -239,7 +239,7 @@ Painikkeen nimi suomeksi ja selkosuomeksi on **Alkutila**. Arvot pysyvät. Selko
 ### `fy5-4`, koe 2 (suomi)
 
 - Ennen: `Alkutila valitsee säteen $50\,\text{m}$, kuivan asfaltin ja nopeuden $19\,\text{m/s}$, joka on lähellä rajaa.`
-- Jälkeen: `Paina *Alkutila*: säde on $50\,\text{m}$, asfaltti on kuiva ja nopeus on $19\,\text{m/s}$, joka on lähellä rajaa.`
+- Jälkeen: `Paina *Alkutila*: säde on $50\,\text{m}$, asfaltti on kuiva ja nopeus on $19\,\text{m/s}$ eli lähellä rajaa.`
 - Äänitallenne: ei. Oppituntikalvo: ei.
 
 ### `fy5-8`, koe 1 (suomi ja selkosuomi)
@@ -260,4 +260,10 @@ Painikkeen nimi suomeksi ja selkosuomeksi on **Alkutila**. Arvot pysyvät. Selko
 - Jälkeen: `Paina *Alkutila*: kärry on kohdassa $x = 0{,}10\,\text{m}$.`
 - Äänitallenne: ei. Oppituntikalvo: ei.
 
-Lisäksi FY7:ssä (ei mukana yllä): `fy7-1`, koe 2, "Alkutila poistaa Maan kentän, jolloin …" → "Paina *Alkutila*: Maan kenttä on poissa, joten …" (ei tallennetta, ei kalvoa; selkosuomessa ei tätä muotoa).
+### `fy7-1`, koe 2 (suomi; kahdeksas kohta)
+
+- Ennen: `Alkutila poistaa Maan kentän, jolloin neula näyttää`
+- Jälkeen: `Paina *Alkutila*: Maan kenttä poistuu, joten neula näyttää`
+- Äänitallenne: ei. Oppituntikalvo: ei.
+
+Koordinaattori hyväksyi ryhmät 1–5 ja fy7-1:n näillä sanamuodoilla (B 910/B 1192, rivi B 1262).
