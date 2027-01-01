@@ -133,7 +133,7 @@ Li, O, F, Na, Mg, Al, S, Cl, K, Fe, Cu, Zn (ionit $\ce{Li+}$, $\ce{O^2-}$, $\ce{
 
 **Malliratkaisu (symbolit).**
 
-- **Annettu ja kysytty.** Annettu: $Z$ ja ionin varaus $q$. Kysytty: elektronien lukumäärä $N_\text{e}$.
+- **Annettu ja kysytty.** Annettu: $Z$ ja ionin varausluku $q$. Kysytty: elektronien lukumäärä $N_\text{e}$.
 - **Periaate.** Ioni syntyy, kun atomi luovuttaa tai vastaanottaa elektroneja. Neutraalissa atomissa on $Z$ elektronia.
 - **Kaava.** $N_\text{e} = Z - q$, missä $q$ on varausluku merkkeineen.
 - **Muunnokset.** Ei muunnoksia.
@@ -152,14 +152,14 @@ Li, O, F, Na, Mg, Al, S, Cl, K, Fe, Cu, Zn (ionit $\ce{Li+}$, $\ce{O^2-}$, $\ce{
 
 Magnesiumin järjestysluku on $12$. Magnesiumatomi muodostaa ionin $\ce{Mg^{2+}}$. Kuinka monta elektronia ionissa on?
 
-Ionin varaus on $q = +2$, joten atomi on luovuttanut $2$ elektronia. $N_\text{e} = Z - q = 12 - (+2) = 10$.
+Ionin varausluku on $q = +2$, joten atomi on luovuttanut $2$ elektronia. $N_\text{e} = Z - q = 12 - (+2) = 10$.
 
 
 **Esimerkki 2.**
 
 Kloorin järjestysluku on $17$. Klooriatomi muodostaa ionin $\ce{Cl^{-}}$. Kuinka monta elektronia ionissa on?
 
-Ionin varaus on $q = -1$, joten atomi on vastaanottanut $1$ elektronin. $N_\text{e} = Z - q = 17 - (-1) = 18$.
+Ionin varausluku on $q = -1$, joten atomi on vastaanottanut $1$ elektronin. $N_\text{e} = Z - q = 17 - (-1) = 18$.
 
 ## 4. Tyypillisen ionin varaus (`ke1-r-ionin-varaus`)
 
@@ -420,7 +420,7 @@ Aine: $\ce{Na2CO3.10H2O}$, $\ce{MgSO4.7H2O}$, $\ce{CaCl2.2H2O}$, $\ce{BaCl2.2H2O
 | Virhe | Väärä arvo | Palaute |
 |---|---|---|
 | A: veden määrä unohtui | $m / M(\text{hydraatti})$ | Tämä on kidevettä sisältävän aineen ainemäärä. Yhtä moolia kohti kidevettä sisältävää ainetta on useampi mooli vettä. |
-| A: koko massa vetenä | $m / M(\ce{H2O})$ | Laskit kuin koko näyte olisi vettä. Laske ensin aineen ainemäärä kidevettä sisältävän aineen moolimassalla. |
+| A: koko massa vetenä | $m / M(\ce{H2O})$ | Laskit niin kuin koko näyte olisi vettä. Laske ensin aineen ainemäärä kidevettä sisältävän aineen moolimassalla. |
 | B: veden määrä unohtui | $m / M(\text{hydraatti}) \cdot M(\ce{H2O})$ | Yhtä kaavayksikköä kohti vesimolekyylejä on useampi. Kerro ainemäärä niiden lukumäärällä. |
 | B: kidevesi pois moolimassasta | $x \cdot m / M(\text{suola}) \cdot M(\ce{H2O})$ | Kidevesi kuuluu aineen moolimassaan. |
 

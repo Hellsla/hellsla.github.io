@@ -31,41 +31,51 @@ Vain ehdotus: sisältöön, skripteihin, sivupohjiin, `lang/`-tiedostoihin ja ty
 | Testit | `test_rutiini.py`, `test_rutiini_selain.py`, `rutiini.py check`, `rutiini_sivu.py check`, `check_i18n.py` |
 | Työskentelyohje | `.claude/commands/rutiinit.md`, `docs/rutiinit.md` |
 
-## 2. Mitä `ke/`-sivut tarvitsevat
+## 2. Mitä `ke/`-sivut tarvitsevat: yhteinen muutos rakennusjärjestyksessä
 
-Nykyisellään KE1:lle ei synny sivua, vaikka pohjat olisivat olemassa.
+Nykyisellään KE1:lle ei synny sivua, vaikka pohjat olisivat olemassa. Muutos on oma PR ennen pohjia ja ajetaan yksin. Koodia ei ole vielä kirjoitettu.
 
-### Yhteinen muutos (oma PR ennen pohjia, ajetaan yksin)
+### 2.1 Generaattori (`scripts/rutiini.py`)
+1. Yksiköt `l` ja `ml` generaattorin omiin yksiköihin. `yksikot.json`:iin ja `VERSION`-numeroon **ei kosketa**: ne ovat sormenjäljessä, ja kaikki fysiikan katselmoinnit vanhenisivat.
+2. Kontekstikohtaiset `vakiot` (nimi, arvo, yksikkö), käytössä kaavassa, ehdoissa ja tekstin `{{…}}`-kohdissa: isotoopin Z ja A, aineen M, N_A. Nyt yhden muuttujan kaikilla arvoilla on oltava sama merkitsevien numeroiden määrä, eikä moolimassoilla ole (18,016; 58,44; 342,296). Myös muuttujaton lukutehtävä sallitaan.
+3. Pyöristämätön vastaus (`sn: "tarkka-luku"`): moolimassa sekä protonien, neutronien ja elektronien lukumäärät.
 
-**Generaattori (`scripts/rutiini.py`)**
-- Kontekstikohtaiset `vakiot` (nimi, arvo, yksikkö), käytössä kaavassa, ehdoissa ja tekstin `{{…}}`-kohdissa: isotoopin Z ja A, aineen M, N_A. Nyt yhden muuttujan kaikilla arvoilla on oltava sama merkitsevien numeroiden määrä, eikä moolimassoilla ole (18,016; 58,44; 342,296). Myös muuttujaton lukutehtävä sallitaan.
-- Pyöristämätön vastaus (`sn: "tarkka-luku"`): moolimassa sekä protonien, neutronien ja elektronien lukumäärät. Nykyinen generaattori pyöristää vastauksen annettuun numeromäärään.
-- Yksikkö `l` (ja `ml`) generaattorin omiin yksiköihin. `yksikot.json`:iin ja `VERSION`-numeroon **ei kosketa**: ne ovat sormenjäljessä, ja kaikki fysiikan katselmoinnit vanhenisivat. Testi varmistaa, että fysiikan taulukot pysyvät tavulleen samoina.
+Ennen seuraavaa vaihetta: fysiikan taulukot ovat tavulleen samat kuin ennen.
 
-**Sivu (`rutiini_sivu.py`, `templates/rutiini.js`)**
-- Ratkaisuvaiheet ja kysymys kontekstikohtaisesti (nyt vain tilanne): jokaisella aineella on oma näkyvä moolimassakaavansa.
-- Moolimassakaava (`aligned`) mahtumaan 360 px:n leveyteen.
-- Litra näkyy pienenä l:nä (`\textsf{l}`) kuten luvuissa.
-- Kymmenpotenssivastaukselle (pohja 7 A) tavallinen näppäimistö: nyt kentässä on `inputmode="decimal"`, jonka numeronäppäimistöllä ei voi kirjoittaa e-kirjainta (esim. 4,50e20).
+### 2.2 Sivu (`scripts/rutiini_sivu.py`, `templates/rutiini.js`)
+1. Ratkaisuvaiheet ja kysymys kontekstikohtaisesti (nyt vain tilanne): jokaisella aineella on oma näkyvä moolimassakaavansa.
+2. Tavallinen näppäimistö kymmenpotenssikentälle (pohja 7 A): nyt kentässä on `inputmode="decimal"`, jonka numeronäppäimistöllä ei voi kirjoittaa e-kirjainta (esim. 4,50e20).
+3. `\ce{…}` (mhchem) sivun teksteissä ja selaimen piirtämissä kohdissa; litra pienenä l:nä (`\textsf{l}`).
+4. Moolimassakaava (`aligned`) mahtumaan 360 px:n leveyteen.
 
-**Rakennus (`build.py`, `kemia.py`)**
-- KE-kurssit rutiinisivujen silmukkaan; sivu `site/ke/KE1-rutiinit.html` (myös en ja fi-easy) mhchemin kanssa; `kemia._own()` tuntee sivun; laatta KE1:n moduulisivulle; kuvat kopioidaan.
-- Lukusivujen linkkirivi kuten fysiikassa: KE1:n luvut, jotka julkaistut pohjat nimeävät (`LINK_LUVUT`).
+### 2.3 Rakennus (`build.py`, `kemia.py`)
+1. KE-kurssit rutiinisivujen silmukkaan (nyt vain `curriculum.json` ja paikalliset kurssit): sivu `site/ke/KE1-rutiinit.html`, myös en ja fi-easy, vain hyväksytysti katselmoiduista pohjista.
+2. `kemia.py` tuntee sivun omakseen (`_own()` ja sivulista); laatta KE1:n moduulisivulle; kuvat kopioidaan.
+3. Lukusivujen linkkirivi kuten fysiikassa: KE1:n luvut, jotka julkaistut pohjat nimeävät (`LINK_LUVUT`).
+4. `ci_scope.py`: rivi `site/ke/…-rutiinit.html`-sivulle; `ci_durations.json` uusille pohjille.
+5. `.claude/commands/rutiinit.md`: KE-pohjien tiedekatselmoija on `chemistry-reviewer` (raportti samaan `science.md`-tiedostoon), ohjeena `docs/chemistry-guardrails.md`.
 
-**Muut**
-- `ci_scope.py`: rivi `site/ke/…-rutiinit.html`-sivulle; `ci_durations.json` uusille pohjille.
-- `.claude/commands/rutiinit.md`: KE-pohjien tiedekatselmoija on `chemistry-reviewer` (raportti samaan `science.md`-tiedostoon), ohjeena `docs/chemistry-guardrails.md`.
+### 2.4 Haku
+Ei muutosta. Fysiikan hakemistossa rutiinisivuja ei ole erikseen, ja kemian haku sisältää vain luvut ja moduulit (B 1153).
 
-### Testit
-- `test_rutiini.py`: vakiot, pyöristämätön vastaus, `l`/`ml`, fysiikan taulukot ennallaan.
-- `test_kemia.py`: KE1-rutiinisivu syntyy vain, kun pohjia on; mhchem ja linkit oikein.
-- `test_rutiini_selain.py`: KE-esimerkkipohja (tarkka vastaus, monivalinta, litra, kontekstin ratkaisu, `\ce{…}`).
-- `check_layout.py` KE-sivulle leveyksillä 360, 390, 768 ja 1280 ratkaisut auki.
-- `check_i18n.py` toimii jo KE-kansioille. `check_latex.py` ei lue rutiinitekstejä; KaTeX-virheet tarkistetaan selaintestissä.
+### 2.5 Tietosuoja ja nollausavaimet
+Uutta avainta ei tule: sivu tallentaa `ruukkilabra:ke1-rutiinit` samassa muodossa kuin fysiikka. Koodista luettuna:
+- *Poista kaikki oppimistietoni* (`poista.js`, sääntö `^ruukkilabra:`) kattaa avaimen.
+- Edistymisen siirto (`edistyminen.js`) ja koko työn tiedosto (`kaikki.js`) tunnistavat jo `ke`-moduulit; `test_kaikki.py`:ssä on `ke1-rutiinit`.
+- Sivun painike *Tyhjennä rutiiniharjoitusten tiedot* poistaa sivun oman avaimen.
+- Tietosuojasivun teksti kuvaa laskurit yleisesti, joten sitä ei tarvitse muuttaa.
+
+### 2.6 Testit
+1. `test_rutiini.py`: `l`/`ml`, vakiot, pyöristämätön vastaus, fysiikan taulukot ennallaan.
+2. `test_rutiini_selain.py`: KE-esimerkkipohja (tarkka vastaus, monivalinta, litra, kontekstin ratkaisu, `\ce{…}`, e-muotoinen vastaus puhelimen leveydellä).
+3. `test_kemia.py`: KE1-rutiinisivu syntyy vain, kun pohjia on; linkit ja laatta oikein.
+4. `test_poista.py`: KE-avain poistuu.
+5. `check_layout.py` KE-sivulle leveyksillä 360, 390, 768 ja 1280 ratkaisut auki.
+6. `check_i18n.py` toimii jo KE-kansioille. `check_latex.py` ei lue rutiinitekstejä; KaTeX-virheet tarkistetaan selaintestissä.
 
 ## 3. Työjärjestys
 1. Opettaja hyväksyy pohjien valinnan.
-2. Yhteinen PR (generaattori, sivu, rakennus, testit, ohje).
+2. Yhteinen PR (kohta 2).
 3. Pohjat kolmessa erässä, yksi PR erää kohti: (a) pohjat 5–8, (b) 9–11, (c) 1–4 ja 12. Jokaisessa käsin lasketut testit sekä kemian, pedagogiikan ja ulkoasun katselmointi.
 4. Suomenkieliset tekstit opettajalle (hyväksyntä B), sen jälkeen en ja selkosuomi.
 

@@ -161,12 +161,12 @@ def ion_ex(gen, name, s, Z, ch):
     ne = Z - ch
     lab = (str(abs(ch)) if abs(ch) > 1 else "") + ("+" if ch > 0 else "-")
     return [f"{gen} järjestysluku on ${Z}$. {name.capitalize()}atomi muodostaa ionin $\\ce{{{s}^{{{lab}}}}}$. Kuinka monta elektronia ionissa on?",
-            f"Ionin varaus on $q = {('+' if ch>0 else '-')}{abs(ch)}$, joten atomi on {'luovuttanut' if ch>0 else 'vastaanottanut'} ${abs(ch)}$ {'elektronin' if abs(ch)==1 else 'elektronia'}. $N_\\text{{e}} = Z - q = {Z} - ({('+' if ch>0 else '-')}{abs(ch)}) = {ne}$."]
+            f"Ionin varausluku on $q = {('+' if ch>0 else '-')}{abs(ch)}$, joten atomi on {'luovuttanut' if ch>0 else 'vastaanottanut'} ${abs(ch)}$ {'elektronin' if abs(ch)==1 else 'elektronia'}. $N_\\text{{e}} = Z - q = {Z} - ({('+' if ch>0 else '-')}{abs(ch)}) = {ne}$."]
 template(3, "ke1-r-ionin-elektronit", "Ionin elektronien lukumäärä", "Opiskelija laskee ionin elektronien lukumäärän järjestysluvusta ja varauksesta.",
  "*Alkuaineen järjestysluku on $Z$. Atomi muodostaa ionin X.* Kysymys: *Kuinka monta elektronia ionissa on?*",
  "Li, O, F, Na, Mg, Al, S, Cl, K, Fe, Cu, Zn (ionit $\\ce{Li+}$, $\\ce{O^2-}$, $\\ce{F-}$, $\\ce{Na+}$, $\\ce{Mg^2+}$, $\\ce{Al^3+}$, $\\ce{S^2-}$, $\\ce{Cl-}$, $\\ce{K+}$, $\\ce{Fe^2+}$, $\\ce{Fe^3+}$, $\\ce{Cu^2+}$, $\\ce{Zn^2+}$); vastaukset 2–28. $\\ce{Br-}$ ja $\\ce{Ba^2+}$ eivät ole mukana, koska järjestysluku on niissä 5 %:n sisällä vastauksesta.",
  "Kokonaisluku, ei yksikköä, vain tarkka arvo kelpaa.",
- ["**Annettu ja kysytty.** Annettu: $Z$ ja ionin varaus $q$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+ ["**Annettu ja kysytty.** Annettu: $Z$ ja ionin varausluku $q$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
   "**Periaate.** Ioni syntyy, kun atomi luovuttaa tai vastaanottaa elektroneja. Neutraalissa atomissa on $Z$ elektronia.",
   "**Kaava.** $N_\\text{e} = Z - q$, missä $q$ on varausluku merkkeineen.",
   "**Muunnokset.** Ei muunnoksia.", "**Sijoitus.** Luvut kaavaan.", "**Vastaus.** Lukumäärä on tarkka.",
@@ -298,7 +298,7 @@ template(8, "ke1-r-kidevesi", "Kidevesi", "Opiskelija lukee kaavasta kidevesimol
   "**Kaava.** A: $n(\\ce{H2O}) = x \\cdot \\dfrac{m}{M}$. B: $m(\\ce{H2O}) = x \\cdot \\dfrac{m}{M} \\cdot M(\\ce{H2O})$, missä $M$ on kidevettä sisältävän aineen moolimassa.", "**Moolimassat.** Suolan, veden ja kidevettä sisältävän aineen moolimassat omina kaavoinaan.",
   "**Sijoitus.** Suureyhtälö, sitten luvut yksiköineen.", "**Vastaus.** 3 mn.", "**Järkevyys.** Kideveden massa on pienempi kuin näytteen massa."],
  [["A: veden määrä unohtui", "$m / M(\\text{hydraatti})$", "Tämä on kidevettä sisältävän aineen ainemäärä. Yhtä moolia kohti kidevettä sisältävää ainetta on useampi mooli vettä."],
-  ["A: koko massa vetenä", "$m / M(\\ce{H2O})$", "Laskit kuin koko näyte olisi vettä. Laske ensin aineen ainemäärä kidevettä sisältävän aineen moolimassalla."],
+  ["A: koko massa vetenä", "$m / M(\\ce{H2O})$", "Laskit niin kuin koko näyte olisi vettä. Laske ensin aineen ainemäärä kidevettä sisältävän aineen moolimassalla."],
   ["B: veden määrä unohtui", "$m / M(\\text{hydraatti}) \\cdot M(\\ce{H2O})$", "Yhtä kaavayksikköä kohti vesimolekyylejä on useampi. Kerro ainemäärä niiden lukumäärällä."],
   ["B: kidevesi pois moolimassasta", "$x \\cdot m / M(\\text{suola}) \\cdot M(\\ce{H2O})$", "Kidevesi kuuluu aineen moolimassaan."]],
  [kw_ex("Na2CO3", 10, "7.50"), kw_ex2("MgSO4", 7, "18.5")])
