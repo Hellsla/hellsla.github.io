@@ -402,9 +402,9 @@ The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The fact
 **Find:** the loss in the condenser, its share and an evaluation of the student's claim
 **Principle:** Energy is conserved, so the reactor power is divided into the electric power and the losses.
 **Reading the graph:** The condenser branch is the widest loss branch in the diagram.
-**Formula:** $P_\text{l} = P_\text{r} - P_\text{s} - P_\text{g}$ and $x = \dfrac{P_\text{l}}{P_\text{r}}$
+**Formula:** $P_\text{L} = P_\text{r} - P_\text{s} - P_\text{g}$ and $x = \dfrac{P_\text{L}}{P_\text{r}}$
 **Conversions:** All the powers are in megawatts.
-**Substitution:** $P_\text{l} = (3000 - 1030 - 40)\,\text{MW} = 1930\,\text{MW}$, $x = \dfrac{1930\,\text{MW}}{3000\,\text{MW}} = 0.643$
+**Substitution:** $P_\text{L} = (3000 - 1030 - 40)\,\text{MW} = 1930\,\text{MW}$, $x = \dfrac{1930\,\text{MW}}{3000\,\text{MW}} = 0.643$
 **Answer:** $1930\,\text{MW}$, that is $64\,\%$. The student is wrong: the largest loss is in the condenser, where heat is transferred to the cooling water.
 **Reasonableness:** The electric power is about a third of the reactor power, as is usual in nuclear power plants, and most of the rest is transferred to the sea.
 
@@ -412,7 +412,7 @@ The mass is about $1.7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. The fact
 **Given:** $m = 5000\,\text{t}$, $H = 9.0\,\text{MJ/kg}$, condensing plant: electricity $38\,\%$, combined heat and power: electricity $27\,\%$ and heat $63\,\%$
 **Find:** the difference in useful energy in gigawatt-hours and an explanation
 **Principle:** The energy of the fuel is the mass times the heating value. The useful part is obtained from the efficiency.
-**Formula:** $E = m H$ and $\Delta E = (\eta_\text{y} - \eta_\text{l}) E$, where $\eta_\text{y} = 0.27 + 0.63$ and $\eta_\text{l} = 0.38$
+**Formula:** $E = m H$ and $\Delta E = (\eta_\text{y} - \eta_\text{cond}) E$, where $\eta_\text{y} = 0.27 + 0.63$ and $\eta_\text{cond} = 0.38$
 **Conversions:** $5000\,\text{t} = 5.0 \cdot 10^{6}\,\text{kg}$, $1\,\text{GWh} = 3.6 \cdot 10^{12}\,\text{J}$
 **Substitution:** $E = 5.0 \cdot 10^{6}\,\text{kg} \cdot 9.0 \cdot 10^{6}\,\tfrac{\text{J}}{\text{kg}} = 4.5 \cdot 10^{13}\,\text{J} = 12.5\,\text{GWh}$, $\Delta E = (0.90 - 0.38) \cdot 12.5\,\text{GWh} = 6.5\,\text{GWh}$
 **Answer:** $6.5\,\text{GWh}$. In a condensing power plant the heat from the condenser is transferred to the surroundings and wasted, but in combined heat and power it is used for district heating. Clearly less electricity is obtained ($3.4\,\text{GWh}$ rather than $4.8\,\text{GWh}$), but $7.9\,\text{GWh}$ of district heat is obtained.

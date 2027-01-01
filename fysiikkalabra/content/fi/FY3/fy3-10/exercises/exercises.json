@@ -129,7 +129,7 @@
     {
       "id": "fy3-10-L1-10",
       "level": 1,
-      "text": "Suljetussa jäykässä laatikossa on kaasua tasaisessa lämpötilassa. Yhden seinän pinta-ala on kaksinkertainen toiseen seinään verrattuna. Miten kaasun paine näillä seinillä ja seiniin kohdistuva voima eroavat, ja miksi?",
+      "text": "Suljetussa jäykässä laatikossa on kaasua tasaisessa lämpötilassa. Yhden seinän pinta-ala on kaksi kertaa niin suuri kuin toisen. Miten kaasun paine näillä seinillä ja seiniin kohdistuva voima eroavat, ja miksi?",
       "kind": [
         "concept"
       ],
@@ -439,12 +439,12 @@
         "concept",
         "reasoning"
       ],
-      "answer": "Pallon ulkopintaan osuu harvempia hiukkasia kuin sisäpintaan, joten sisäpuolen törmäykset työntävät kalvoa ulospäin.",
+      "answer": "Pallon ulkopintaan osuu vähemmän hiukkasia kuin sisäpintaan, joten sisäpuolen törmäykset työntävät kalvoa ulospäin.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Pallon ulkopintaan osuu harvempia hiukkasia kuin sisäpintaan, joten sisäpuolen törmäykset työntävät kalvoa ulospäin.",
+          "text": "Pallon ulkopintaan osuu vähemmän hiukkasia kuin sisäpintaan, joten sisäpuolen törmäykset työntävät kalvoa ulospäin.",
           "correct": true,
           "feedback": "Oikein."
         },

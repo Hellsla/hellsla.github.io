@@ -342,7 +342,7 @@
     {
       "id": "fy3-15-L2-11",
       "level": 2,
-      "text": "A nuclear power plant is also a condensing power plant. The figure shows its energy flow diagram. The thermal power of the reactor is $3000\\,\\text{MW}$, the electric power $1030\\,\\text{MW}$ and the loss in the generator and transformer $40\\,\\text{MW}$. No number is marked on the condenser branch, and no other losses are taken into account. A student claims: “The most is lost in the generator, because that is where the electricity is made.” Use the diagram to determine the loss in the condenser and calculate its share of the reactor power. Is the student right?",
+      "text": "A nuclear power plant is also a condensing power plant. The figure shows its energy flow diagram. The thermal power of the reactor is $3000\\,\\text{MW}$, the electric power $1030\\,\\text{MW}$ and the loss in the generator and transformer $40\\,\\text{MW}$. No number is marked on the condenser branch, and no other losses are taken into account. A student claims: “The most is lost in the generator, because that is where the electricity is made.” Use the diagram to determine the loss in the condenser and calculate its share of the reactor power. Is the student right? Write the condenser loss in megawatts in the answer field.",
       "kind": [
         "data",
         "reasoning"

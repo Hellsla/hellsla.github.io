@@ -342,7 +342,7 @@
     {
       "id": "fy3-15-L2-11",
       "level": 2,
-      "text": "Ydinvoimala on myös lauhdevoimalaitos. Kuvassa on sen energiavirtakaavio. Reaktorin lämpöteho on $3000\\,\\text{MW}$, sähköteho $1030\\,\\text{MW}$ ja generaattorin ja muuntajan häviö $40\\,\\text{MW}$. Lauhduttimen haaraan ei ole merkitty lukua, eikä muita häviöitä oteta huomioon. Opiskelija väittää: ”Eniten häviää generaattorissa, koska sähkö tehdään siellä.” Määritä lauhduttimen häviö kaavion avulla ja laske sen osuus reaktorin tehosta. Onko opiskelija oikeassa?",
+      "text": "Ydinvoimala on myös lauhdevoimalaitos. Kuvassa on sen energiavirtakaavio. Reaktorin lämpöteho on $3000\\,\\text{MW}$, sähköteho $1030\\,\\text{MW}$ ja generaattorin ja muuntajan häviö $40\\,\\text{MW}$. Lauhduttimen haaraan ei ole merkitty lukua, eikä muita häviöitä oteta huomioon. Opiskelija väittää: ”Eniten häviää generaattorissa, koska sähkö tehdään siellä.” Määritä lauhduttimen häviö kaavion avulla ja laske sen osuus reaktorin tehosta. Onko opiskelija oikeassa? Kirjoita vastauskenttään lauhduttimen häviö megawatteina.",
       "kind": [
         "data",
         "reasoning"
