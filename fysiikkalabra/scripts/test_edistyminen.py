@@ -9,7 +9,7 @@ a task; conflicting self-assessments (the later wins, the student can switch per
 viimeisin tuonti; Korvaa only with the confirmation; a task brought from another device stays done on the module page
 (ruukkilabra:tuotu); a broken, foreign, old-checksum, newer, malicious or too large file changes nothing; the file names no
 storage key; the golden coach row is the format of valmentaja.js. Exit status 1 on any failure."""
-import functools, http.server, json, pathlib, re, sys, tempfile, threading, hashlib
+import base64, functools, http.server, json, pathlib, re, sys, tempfile, threading, hashlib, zlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
@@ -272,6 +272,26 @@ def frames_of(page, all_=False):
     return out
 
 
+def qr_content(texts):
+    """The JSON text the codes carry (templates/qr-siirto.js: the parts in order; 'Z' + base64url of raw deflate, or 'J' + plain)."""
+    payload = "".join(t.split(".", 4)[4] for t in sorted(texts, key=lambda t: int(t.split(".")[2])))
+    raw = base64.urlsafe_b64decode(payload[1:] + "=" * (-len(payload[1:]) % 4))
+    return payload[0], (zlib.decompress(raw, -15) if payload[0] == "Z" else raw).decode()
+
+
+def qr_faults(texts):
+    """What the codes must not give away: readable (unpacked) progress, and the browser storage's own keys. Looked for in the
+    decoded content: the base64 text of a code can spell any short word by chance (115.D)."""
+    kind, content = qr_content(texts)
+    return ([] if kind == "Z" else ["not packed"]) + [k for k in ("ruukkilabra:", *NOISE) if k in content]
+
+
+def qr_forged(content, kind="Z"):
+    c = zlib.compressobj(wbits=-15); raw = content.encode()
+    raw = c.compress(raw) + c.flush() if kind == "Z" else raw
+    return ["RL1.00000000.1.1." + kind + base64.urlsafe_b64encode(raw).decode().rstrip("=")]
+
+
 with sync_playwright() as pw:
     b = launch(pw)
     ca = b.new_context(); ca.set_default_timeout(15000); a = ca.new_page(); reqs = []
@@ -284,7 +304,10 @@ with sync_playwright() as pw:
     a.add_script_tag(url=BASE + "vendor/qr/jsQR.js")
     texts = a.evaluate("""async (urls) => { const out = []; for (const u of urls) { const im = new Image(); im.src = u; await im.decode(); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height;
       const x = c.getContext('2d'); x.drawImage(im, 0, 0); const r = window.jsQR(x.getImageData(0, 0, c.width, c.height).data, c.width, c.height); out.push(r && r.data); } return out; }""", fr)
-    expect("QR: every code decodes to a frame RL1.<id>.<i>.<n>.<part>, no progress in the clear, none in an address", all(t and re.fullmatch(r"RL1\.[0-9a-f]{8}\.\d+\.\d+\.[A-Za-z0-9_-]+", t) for t in texts) and not any("fy3" in t for t in texts) and "#" not in a.url and "?" not in a.url, texts[:1])
+    expect("QR: every code decodes to a frame RL1.<id>.<i>.<n>.<part>, no progress in the clear, none in an address", all(t and re.fullmatch(r"RL1\.[0-9a-f]{8}\.\d+\.\d+\.[A-Za-z0-9_-]+", t) for t in texts) and "#" not in a.url and "?" not in a.url, texts[:1])
+    expect("QR: the codes carry the progress packed, with no name of a browser storage key", "fy3-4" in qr_content(texts)[1] and not qr_faults(texts), (qr_faults(texts), qr_content(texts)[1][:200]))
+    expect("QR: that check does find a storage key name, and a code that is not packed", qr_faults(qr_forged('{"ruukkilabra:vastaukset:fy3-4":1}')) == ["ruukkilabra:", "ruukkilabra:vastaukset:fy3-4"]
+           and qr_faults(qr_forged('{"stages":{"fy3-4":1}}', "J")) == ["not packed"] and not qr_faults(qr_forged('{"stages":{"fy3-4":1}}')))
     a.get_by_role("button", name="Sulje").click()
     expect("QR: Sulje closes the codes", a.locator(".siirto-qr").is_hidden())
 
