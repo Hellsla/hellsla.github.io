@@ -392,6 +392,38 @@ with sync_playwright() as pw:
         page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(900)
         seen = page.evaluate("() => { const h = document.getElementById(location.hash.slice(1)).closest('h3,h4'), b = h.getBoundingClientRect(); return [Math.round(b.top), h.contains(document.elementFromPoint(b.left + 5, b.top + 5))]; }")
         expect(f"390 px: {url} shows the whole heading", seen[1] and seen[0] >= 0, seen)
+    # every "Lue teoria" mark of every mapped chapter, in the three languages: its landing place is below the stage bar
+    # (a mark that ends up in a heading has no scroll margin and the text opens under the bar)
+    low, marks = [], 0
+    for d in ("", "en/", "fi-easy/"):
+        for ch in sorted(chapters):
+            if not (SITE / f"{d}{ch}.html").is_file() or 'id="teoria-t' not in (SITE / f"{d}{ch}.html").read_text(): continue
+            page.goto(PAGE.replace("fy4-1.html", f"{d}{ch}.html"), wait_until="domcontentloaded")
+            got = page.evaluate("() => { const bar = document.querySelector('nav.toc').offsetHeight; return [...document.querySelectorAll('[id^=\"teoria-t\"]')].map((s) => [s.id, parseFloat(getComputedStyle(s).scrollMarginTop), bar]); }")
+            marks += len(got)
+            low += [(d + ch, i, margin, bar) for i, margin, bar in got if margin < bar]
+    expect("every theory mark lands below the stage bar", marks and not low, (marks, low[:5]))
+    # a chapter title with a formula ("$pV = nRT$") is typeset in the panel, a plain one stays as it was
+    def with_formula_title(route):
+        response = route.fetch()
+
+        def titled(m):
+            data = json.loads(m.group(2))
+            data["chapters"]["fy4-7"]["title"] = "Luku 7 · Paino $G = mg$"
+            return m.group(1) + json.dumps(data).replace("</", "<\\/") + m.group(3)
+
+        route.fulfill(response=response, body=re.sub(r'(<script[^>]*id="fl-ohjaus"[^>]*>)(.*?)(</script>)', titled, response.text(), count=1, flags=re.S))
+
+    page.route("**/FY4.html*", with_formula_title)
+    seed({}, MOD)
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    page.click('.oh-col[data-ch="fy4-7"]')
+    title = page.locator("#oh-goal-h")
+    expect("a formula in a chapter title is typeset", title.locator(".katex").count() == 1 and "$" not in title.inner_text(), title.inner_text())
+    page.click('.oh-col[data-ch="fy4-4"]')
+    plain = json.loads(re.search(r'<script[^>]*id="fl-ohjaus"[^>]*>(.*?)</script>', (SITE / "FY4.html").read_text(), flags=re.S).group(1))["chapters"]["fy4-4"]["title"]
+    expect("a plain chapter title is unchanged", title.text_content() == plain and title.locator("*").count() == 0, (title.text_content(), plain))
+    page.unroute("**/FY4.html*", with_formula_title)
     page.set_viewport_size({"width": 1280, "height": 900})
     seed({}, PAGE.replace("fy4-1.html", "fy4-9.html"))
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] label[data-level="d"]')
