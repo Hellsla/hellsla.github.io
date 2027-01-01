@@ -192,7 +192,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: kentän suunta magneetin ympärillä",
-      "intro": "Alkutila poistaa Maan kentän, jolloin neula näyttää pelkän magneetin kentän suunnan. Kompassi on $14\\,\\text{cm}$:n päässä magneetin keskeltä. Siirrä kompassia magneetin ympäri muuttamalla suuntaa $\\varphi$ ja kirjaa neulan suunta. Kirjaa ainakin suunnat $0^\\circ$, $45^\\circ$, $90^\\circ$, $135^\\circ$ ja $180^\\circ$. Kenttäviivat kannattaa pitää näkyvissä.",
+      "intro": "Paina *Alkutila*: Maan kenttä poistuu, joten neula näyttää pelkän magneetin kentän suunnan. Kompassi on $14\\,\\text{cm}$:n päässä magneetin keskeltä. Siirrä kompassia magneetin ympäri muuttamalla suuntaa $\\varphi$ ja kirjaa neulan suunta. Kirjaa ainakin suunnat $0^\\circ$, $45^\\circ$, $90^\\circ$, $135^\\circ$ ja $180^\\circ$. Kenttäviivat kannattaa pitää näkyvissä.",
       "initial": {
         "r": 14,
         "magneetti": "ita",

@@ -149,7 +149,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: speed and stopping distance",
-      "intro": "Test prediction 1. The starting state chooses a reaction time of $1.0\\,\\text{s}$, a dry road and no obstacle. Change only the driving speed. Press *Start* and record the measurement when the car has stopped. Try at least the speeds $50\\,\\text{km/h}$ and $100\\,\\text{km/h}$, and also, for example, $30\\,\\text{km/h}$ and $60\\,\\text{km/h}$.",
+      "intro": "Test prediction 1. Press *Set up*: the reaction time is $1.0\\,\\text{s}$, the road is dry and there is no obstacle. Change only the driving speed. Press *Start* and record the measurement when the car has stopped. Try at least the speeds $50\\,\\text{km/h}$ and $100\\,\\text{km/h}$, and also, for example, $30\\,\\text{km/h}$ and $60\\,\\text{km/h}$.",
       "initial": {
         "v0": "50",
         "tr": "1",
@@ -226,7 +226,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: does the car stop in time?",
-      "intro": "Test prediction 2. The starting state chooses a reaction time of $1.0\\,\\text{s}$, a dry road and a stopped car $25\\,\\text{m}$ ahead. Change only the driving speed. First drive at $50\\,\\text{km/h}$ and then at $60\\,\\text{km/h}$, and record both runs. Also try $40\\,\\text{km/h}$ and $80\\,\\text{km/h}$.",
+      "intro": "Test prediction 2. Press *Set up*: the reaction time is $1.0\\,\\text{s}$, the road is dry and a stopped car is $25\\,\\text{m}$ ahead. Change only the driving speed. First drive at $50\\,\\text{km/h}$ and then at $60\\,\\text{km/h}$, and record both runs. Also try $40\\,\\text{km/h}$ and $80\\,\\text{km/h}$.",
       "initial": {
         "v0": "50",
         "tr": "1",
@@ -296,7 +296,7 @@
       "type": "experiment",
       "title": "Experiment 3: road conditions",
       "optional": true,
-      "intro": "Investigate the effect of the road conditions. The starting state chooses a speed of $80\\,\\text{km/h}$, a reaction time of $1.0\\,\\text{s}$ and no obstacle. Change only the road conditions and record every run. How many times as long is the braking distance on an icy road compared with a dry road?",
+      "intro": "Investigate the effect of the road conditions. Press *Set up*: the speed is $80\\,\\text{km/h}$, the reaction time is $1.0\\,\\text{s}$ and there is no obstacle. Change only the road conditions and record every run. How many times as long is the braking distance on an icy road compared with a dry road?",
       "initial": {
         "v0": "80",
         "tr": "1",

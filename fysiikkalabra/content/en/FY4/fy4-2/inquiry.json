@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: distances in successive seconds",
-      "intro": "Test prediction 1. The starting state sets $v_0 = 0$ and $a = 2.0\\,\\text{m/s}^2$ and locks them. First press *Start* and watch the faint carts. Then record the position and velocity at $t = 1.0\\,\\text{s}$, $2.0\\,\\text{s}$ and $3.0\\,\\text{s}$ by dragging the *Time $t$* slider.",
+      "intro": "Test prediction 1. Press *Set up*: $v_0 = 0$ and $a = 2.0\\,\\text{m/s}^2$, and they cannot be changed in this experiment. First press *Start* and watch the faint carts. Then record the position and velocity at $t = 1.0\\,\\text{s}$, $2.0\\,\\text{s}$ and $3.0\\,\\text{s}$ by dragging the *Time $t$* slider.",
       "initial": {
         "v0": 0,
         "a": 2,
@@ -182,7 +182,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: braking and turning round",
-      "intro": "Test prediction 2. The starting state sets $v_0 = 6\\,\\text{m/s}$ and $a = -2.0\\,\\text{m/s}^2$ and locks them. Press *Start* and follow the arrows. Then record the position and velocity at $t = 2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$.",
+      "intro": "Test prediction 2. Press *Set up*: $v_0 = 6\\,\\text{m/s}$ and $a = -2.0\\,\\text{m/s}^2$, and they cannot be changed in this experiment. Press *Start* and follow the arrows. Then record the position and velocity at $t = 2.0\\,\\text{s}$, $3.0\\,\\text{s}$ and $4.0\\,\\text{s}$.",
       "initial": {
         "v0": 6,
         "a": -2,
@@ -243,7 +243,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: the tangent and instantaneous velocity",
-      "intro": "The starting state sets $v_0 = 0$, $a = 2.0\\,\\text{m/s}^2$ and the moment $t = 3.0\\,\\text{s}$. The blue dashed line in the $(t,x)$ graph is the tangent of the curve at the cart's present point. Record a measurement at $3.0\\,\\text{s}$, then drag the *Time $t$* slider to $5.0\\,\\text{s}$ and record a second measurement. Finally set the time back to $3.0\\,\\text{s}$ and read two points far apart on the tangent.",
+      "intro": "Press *Set up*: $v_0 = 0$, $a = 2.0\\,\\text{m/s}^2$ and $t = 3.0\\,\\text{s}$. The blue dashed line in the $(t,x)$ graph is the tangent of the curve at the cart's present point. Record a measurement at $3.0\\,\\text{s}$, then drag the *Time $t$* slider to $5.0\\,\\text{s}$ and record a second measurement. Finally set the time back to $3.0\\,\\text{s}$ and read two points far apart on the tangent.",
       "initial": {
         "v0": 0,
         "a": 2,

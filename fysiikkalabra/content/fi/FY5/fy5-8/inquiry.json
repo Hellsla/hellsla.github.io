@@ -146,7 +146,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: voiman suunta ja suuruus",
-      "intro": "Testaa ennusteet 1 ja 2. Alkutila valitsee jousen B. Muuta vain kärryn paikkaa $x$ ja kirjaa mittaus ensin puristetulla jousella kohdissa $-0{,}10$ ja $-0{,}05\\,\\text{m}$, sitten venytetyllä kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$. Katso jokaisessa kohdassa, mihin suuntaan voimanuolet osoittavat.",
+      "intro": "Testaa ennusteet 1 ja 2. Paina *Alkutila*: valittuna on jousi B. Muuta vain kärryn paikkaa $x$ ja kirjaa mittaus ensin puristetulla jousella kohdissa $-0{,}10$ ja $-0{,}05\\,\\text{m}$, sitten venytetyllä kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$. Katso jokaisessa kohdassa, mihin suuntaan voimanuolet osoittavat.",
       "initial": {
         "jousi": "B",
         "x": 0
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: jousen energia",
-      "intro": "Testaa ennuste 3. Alkutila valitsee jousen B. Kirjaa mittaus kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$ ja katso joka kerta kuvaajan väritettyä kolmiota. Kirjaa lopuksi vielä kohta $-0{,}10\\,\\text{m}$ ja vertaa energiaa kohtaan $0{,}10\\,\\text{m}$.",
+      "intro": "Testaa ennuste 3. Paina *Alkutila*: valittuna on jousi B. Kirjaa mittaus kohdissa $0{,}05$, $0{,}10$ ja $0{,}20\\,\\text{m}$ ja katso joka kerta kuvaajan väritettyä kolmiota. Kirjaa lopuksi vielä kohta $-0{,}10\\,\\text{m}$ ja vertaa energiaa kohtaan $0{,}10\\,\\text{m}$.",
       "initial": {
         "jousi": "B",
         "x": 0
@@ -227,7 +227,7 @@
       "type": "experiment",
       "title": "Koe 3: jäykkä ja pehmeä jousi",
       "optional": true,
-      "intro": "Alkutila asettaa kärryn kohtaan $x = 0{,}10\\,\\text{m}$. Muuta vain jousta ja kirjaa mittaus jousilla A, B ja C. Vertaa lopuksi voimia: millä jousella voima on samalla venymällä suurin?",
+      "intro": "Paina *Alkutila*: kärry on kohdassa $x = 0{,}10\\,\\text{m}$. Muuta vain jousta ja kirjaa mittaus jousilla A, B ja C. Vertaa lopuksi voimia: millä jousella voima on samalla venymällä suurin?",
       "initial": {
         "x": 0.1,
         "jousi": "A"

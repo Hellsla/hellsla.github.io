@@ -182,7 +182,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: only the frequency changes",
-      "intro": "Test prediction 2. The rope and its tension stay the same; change only the frequency of the source. Start the wave, wait until at least two crests are visible in the rope, and record the measurement at least at the frequencies $1.0\\,\\text{Hz}$ and $2.0\\,\\text{Hz}$, and if you like also at $0.5\\,\\text{Hz}$ (then $\\lambda = 4.0\\,\\text{m}$ and two crests fit in the picture only at times, so the reading of the wavelength is enough). Check the wavelength also with the ruler.",
+      "intro": "Test prediction 2. The rope and its tension stay the same; change only the frequency of the source. Start the wave and wait until at least two crests are visible in the rope. Record the measurement at least at the frequencies $1.0\\,\\text{Hz}$ and $2.0\\,\\text{Hz}$. If you like, you can also record it at $0.5\\,\\text{Hz}$. Then $\\lambda = 4.0\\,\\text{m}$ and two crests fit in the picture only at times, so the reading of the wavelength is enough. Check the wavelength also with the ruler.",
       "initial": {
         "aalto": "poik",
         "lahde": "jatkuva",

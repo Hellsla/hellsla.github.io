@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: hardness of the bumper",
-      "intro": "Test the first prediction. The starting state chooses a $1.0\\,\\text{kg}$ cart, an initial velocity of $2.0\\,\\text{m/s}$ and a deformable bumper that the cart stops against. Change only the hardness of the bumper: hard, medium and soft. Press *Start* each time and record the measurement when the cart has stopped.",
+      "intro": "Test the first prediction. Press *Set up*: the mass of the cart is $1.0\\,\\text{kg}$, its initial velocity is $2.0\\,\\text{m/s}$ and the bumper is deformable. The cart stops against it. Change only the hardness of the bumper: hard, medium and soft. Press *Start* each time and record the measurement when the cart has stopped.",
       "initial": {
         "m": "1",
         "v1": 2,
@@ -188,7 +188,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: stopping and rebounding",
-      "intro": "Test the second prediction. The starting state chooses a $1.0\\,\\text{kg}$ cart, an initial velocity of $2.0\\,\\text{m/s}$ and a medium-hard bumper. Change only the type of collision: first the cart stops, then it rebounds. Record a measurement of each when the cart has stopped or returned to its starting place. Compare the columns $I$ and $\\Delta p$.",
+      "intro": "Test the second prediction. Press *Set up*: the mass of the cart is $1.0\\,\\text{kg}$, its initial velocity is $2.0\\,\\text{m/s}$ and the bumper is medium-hard. Change only the type of collision: first the cart stops, then it rebounds. Record a measurement of each when the cart has stopped or returned to its starting place. Compare the columns $I$ and $\\Delta p$.",
       "initial": {
         "m": "1",
         "v1": 2,
@@ -268,7 +268,7 @@
       "type": "experiment",
       "title": "Experiment 3: mass of the cart",
       "optional": true,
-      "intro": "Next, investigate the effect of mass. The starting state chooses an initial velocity of $2.0\\,\\text{m/s}$, a medium-hard bumper and a cart that stops. Change only the mass of the cart. Press *Start* each time and record the measurement when the cart has stopped. How does the impulse depend on the mass when the velocity stays the same?",
+      "intro": "Next, investigate the effect of mass. Press *Set up*: the initial velocity is $2.0\\,\\text{m/s}$, the bumper is medium-hard and the cart stops against it. Change only the mass of the cart. Press *Start* each time and record the measurement when the cart has stopped. How does the impulse depend on the mass when the velocity stays the same?",
       "initial": {
         "v1": 2,
         "puskuri": "keski",

@@ -396,7 +396,7 @@
     {
       "id": "fy5-12-L3-03",
       "level": 3,
-      "text": "A harbour breakwater has two narrow gaps, $16.0\\,\\text{m}$ apart.\n\nAt sea the waves come straight towards the breakwater, so that the wave crests are parallel to it. The waves coming through the gaps spread into the harbour.\n\nA boat is anchored $30.0\\,\\text{m}$ from one gap, directly in front of it perpendicular to the breakwater, and the boat is on the nodal line nearest to the perpendicular bisector of the gaps, where the water is almost calm.\n\nJustify why the gaps act like two sources in phase, and calculate the wavelength of the waves. Give the answer in metres.",
+      "text": "A harbour breakwater has two narrow gaps, $16.0\\,\\text{m}$ apart.\n\nAt sea the waves come straight towards the breakwater, so that the wave crests are parallel to it. The waves coming through the gaps spread into the harbour.\n\nA boat is anchored $30.0\\,\\text{m}$ from one gap, directly in front of it perpendicular to the breakwater. The boat is on the nodal line nearest to the perpendicular bisector of the gaps, where the water is almost calm.\n\nJustify why the gaps act like two sources in phase, and calculate the wavelength of the waves. Give the answer in metres.",
       "answer": 8.0,
       "unit": "m",
       "tolerance": 0.02,

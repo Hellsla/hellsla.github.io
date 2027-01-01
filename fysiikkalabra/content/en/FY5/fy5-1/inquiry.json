@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the smallest force that loosens the nut",
-      "intro": "The initial state selects the tight nut and the angle $\\alpha = 90^\\circ$. Choose the point of application $d$, adjust the force $F$ and press *Turn* until you find the smallest force that loosens the nut. Record a measurement only then. Repeat at least at the distances $0.10\\,\\text{m}$, $0.15\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.30\\,\\text{m}$.",
+      "intro": "Press *Set up*: the tight nut is selected and the angle is $\\alpha = 90^\\circ$. Choose the point of application $d$, adjust the force $F$ and press *Turn* until you find the smallest force that loosens the nut. Record a measurement only then. Repeat at least at the distances $0.10\\,\\text{m}$, $0.15\\,\\text{m}$, $0.20\\,\\text{m}$ and $0.30\\,\\text{m}$.",
       "initial": {
         "mutteri": "tiukka",
         "alpha": 90,
@@ -185,7 +185,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the angle of the pull changes",
-      "intro": "The initial state selects the rusted nut, the force $F = 200\\,\\text{N}$ and the point of application $d = 0.40\\,\\text{m}$. Change only the angle $\\alpha$ and press *Turn* at each angle. Record a measurement at least at the angles $90^\\circ$, $60^\\circ$, $45^\\circ$, $30^\\circ$ and $150^\\circ$.",
+      "intro": "Press *Set up*: the rusted nut is selected, the force is $F = 200\\,\\text{N}$ and it acts at $d = 0.40\\,\\text{m}$. Change only the angle $\\alpha$ and press *Turn* at each angle. Record a measurement at least at the angles $90^\\circ$, $60^\\circ$, $45^\\circ$, $30^\\circ$ and $150^\\circ$.",
       "initial": {
         "mutteri": "ruoste",
         "F": 200,

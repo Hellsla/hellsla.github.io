@@ -146,7 +146,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: direction and magnitude of the force",
-      "intro": "Test predictions 1 and 2. The initial state chooses spring B. Change only the position $x$ of the trolley and record a measurement first with the spring compressed at $-0.10$ and $-0.05\\,\\text{m}$, then stretched at $0.05$, $0.10$ and $0.20\\,\\text{m}$. At each position look at which way the arrows point.",
+      "intro": "Test predictions 1 and 2. Press *Set up*: spring B is selected. Change only the position $x$ of the trolley and record a measurement first with the spring compressed at $-0.10$ and $-0.05\\,\\text{m}$, then stretched at $0.05$, $0.10$ and $0.20\\,\\text{m}$. At each position look at which way the arrows point.",
       "initial": {
         "jousi": "B",
         "x": 0
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: energy of the spring",
-      "intro": "Test prediction 3. The initial state chooses spring B. Record a measurement at $0.05$, $0.10$ and $0.20\\,\\text{m}$ and each time look at the coloured triangle of the graph. Finally record the position $-0.10\\,\\text{m}$ as well and compare the energy with that at $0.10\\,\\text{m}$.",
+      "intro": "Test prediction 3. Press *Set up*: spring B is selected. Record a measurement at $0.05$, $0.10$ and $0.20\\,\\text{m}$ and each time look at the coloured triangle of the graph. Finally record the position $-0.10\\,\\text{m}$ as well and compare the energy with that at $0.10\\,\\text{m}$.",
       "initial": {
         "jousi": "B",
         "x": 0
@@ -227,7 +227,7 @@
       "type": "experiment",
       "title": "Experiment 3: a stiff and a soft spring",
       "optional": true,
-      "intro": "The initial state puts the trolley at $x = 0.10\\,\\text{m}$. Change only the spring and record a measurement with springs A, B and C. Finally compare which spring has the largest force at the same extension.",
+      "intro": "Press *Set up*: the trolley is at $x = 0.10\\,\\text{m}$. Change only the spring and record a measurement with springs A, B and C. Finally compare which spring has the largest force at the same extension.",
       "initial": {
         "x": 0.1,
         "jousi": "A"

@@ -116,7 +116,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: charge before and after the lamp",
-      "intro": "The initial state selects one lamp and a closed switch. Choose the number of batteries, press *Measure* and wait until the measurement is complete. Record the measurement only then. Repeat with one, two and three batteries.",
+      "intro": "Press *Set up*: the circuit has one lamp, and the switch is closed. Choose the number of batteries, press *Measure* and wait until the measurement is complete. Record the measurement only then. Repeat with one, two and three batteries.",
       "initial": {
         "paristot": 1,
         "lamput": 1,
@@ -177,7 +177,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: a second lamp",
-      "intro": "The initial state selects two batteries and a closed switch. Measure first with one lamp and then with two lamps: each time press *Measure*, wait until the measurement is complete, and record the measurement. Also look at how brightly the lamps shine.",
+      "intro": "Press *Set up*: the circuit has two batteries, and the switch is closed. Measure first with one lamp and then with two lamps: each time press *Measure*, wait until the measurement is complete, and record the measurement. Also look at how brightly the lamps shine.",
       "initial": {
         "paristot": 2,
         "lamput": 1,
