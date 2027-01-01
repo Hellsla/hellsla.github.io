@@ -7,7 +7,13 @@
       "answer": 44.01,
       "unit": "g/mol",
       "tolerance": 0.005,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 28.01,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-02",
@@ -51,6 +57,20 @@
       "figure": "ke1-7/folio",
       "hints": [
         "Read the mass from the display. The molar mass of aluminium is in the table."
+      ],
+      "mistakes": [
+        {
+          "value": 1456.9,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 0.49963,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 4.1538,
+          "feedback": "The numerical value of the molar mass is the element's atomic mass, not its atomic number. Check which number you read from the periodic table."
+        }
       ]
     },
     {
@@ -59,7 +79,21 @@
       "text": "You need $0.250\\,\\text{mol}$ of calcium carbonate $\\ce{CaCO3}$. How many grams do you weigh out?",
       "answer": 25.0,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 400.36,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 0.0024978,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 17.023,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-05",
@@ -68,7 +102,21 @@
       "answer": 1.8e+23,
       "unit": "",
       "tolerance": 0.03,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 4.9817e-25,
+          "feedback": "Check how you used the Avogadro constant: should there be more particles or fewer than moles?"
+        },
+        {
+          "value": 2.0073e+24,
+          "feedback": "Compare the amount of substance with one mole: should there be more or fewer molecules than in one mole?"
+        },
+        {
+          "value": 5.4198e+23,
+          "feedback": "Check which particles are asked for: molecules, atoms or formula units."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-06",
@@ -76,7 +124,17 @@
       "text": "The formula of sucrose is $\\ce{C12H22O11}$. How many atoms are in one sucrose molecule?",
       "answer": 45,
       "unit": "",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "A subscript tells how many of that atom there are in the molecule."
+        },
+        {
+          "value": 23.0,
+          "feedback": "The question asks for the total number of atoms in one molecule. Check that you have counted the atoms of every element."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-07",
@@ -151,6 +209,28 @@
       "core": true,
       "hints": [
         "First find the amount of substance from the number of molecules, then the mass."
+      ],
+      "mistakes": [
+        {
+          "value": 1.9927,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 2.1619e+25,
+          "feedback": "First turn the number of particles into an amount of substance, and only then into a mass."
+        },
+        {
+          "value": 1.3019e+49,
+          "feedback": "Check how you used the Avogadro constant: should there be more particles or fewer than moles?"
+        },
+        {
+          "value": 33.892,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        },
+        {
+          "value": 0.11061,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        }
       ]
     },
     {
@@ -163,6 +243,28 @@
       "core": true,
       "hints": [
         "First convert the mass to grams."
+      ],
+      "mistakes": [
+        {
+          "value": 8.548e+23,
+          "feedback": "Check the unit of the mass before you use the molar mass."
+        },
+        {
+          "value": 0.0014195,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 1.5055e+23,
+          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First turn the mass into an amount of substance."
+        },
+        {
+          "value": 2.3571e-27,
+          "feedback": "Check how you used the Avogadro constant: should there be more particles or fewer than moles?"
+        },
+        {
+          "value": 1.7096e+22,
+          "feedback": "Check which particles are asked for: molecules, atoms or formula units."
+        }
       ]
     },
     {
@@ -179,6 +281,24 @@
       "figure": "ke1-7/kaksi-vaakaa",
       "hints": [
         "When the masses are the same, the ratio of the amounts of substance depends only on the molar masses."
+      ],
+      "mistakes": [
+        {
+          "value": 0.40936,
+          "feedback": "Check which sample is compared with which."
+        },
+        {
+          "value": 1.0,
+          "feedback": "The masses are the same, but the molar masses of the substances are not. Compare the amounts of substance in the samples."
+        },
+        {
+          "value": 2.5876,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        },
+        {
+          "value": 1.5547,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
       ]
     },
     {
@@ -192,6 +312,28 @@
       "figure": "ke1-7/caoh2",
       "hints": [
         "Count from the ions in the picture how many oxygen atoms one formula unit contains."
+      ],
+      "mistakes": [
+        {
+          "value": 1.2028e+23,
+          "feedback": "How many oxygen atoms are there in one formula unit? Look at the subscript after the brackets."
+        },
+        {
+          "value": 3.1224e+23,
+          "feedback": "Check that the molar mass of every atom in the formula is included as many times as there are atoms. A subscript after brackets applies to all the atoms inside the brackets."
+        },
+        {
+          "value": 1.5612e+23,
+          "feedback": "Check that the molar mass of every atom in the formula is included as many times as there are atoms. A subscript after brackets applies to all the atoms inside the brackets."
+        },
+        {
+          "value": 0.39948,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 6.0142e+23,
+          "feedback": "Check which particles are asked for: molecules, atoms or formula units."
+        }
       ]
     },
     {
@@ -204,6 +346,28 @@
       "core": true,
       "hints": [
         "There are five water molecules per formula unit, and their mass is part of the molar mass."
+      ],
+      "mistakes": [
+        {
+          "value": 0.050062,
+          "feedback": "Check which particles are asked for. How many water molecules are there in one formula unit?"
+        },
+        {
+          "value": 0.39158,
+          "feedback": "Check the molar mass: the mass of the sample also includes all of the water of crystallisation."
+        },
+        {
+          "value": 0.078316,
+          "feedback": "Check the molar mass: the mass of the sample also includes all of the water of crystallisation."
+        },
+        {
+          "value": 0.69383,
+          "feedback": "Not all of the sample is water. What else is there in the formula unit?"
+        },
+        {
+          "value": 0.35186,
+          "feedback": "Check the molar mass: the mass of the sample also includes all of the water of crystallisation."
+        }
       ]
     },
     {
@@ -220,6 +384,28 @@
       "figure": "ke1-7/suolapakkaus",
       "hints": [
         "First calculate how many grams of salt one portion contains."
+      ],
+      "mistakes": [
+        {
+          "value": 0.020534,
+          "feedback": "Check what amount of food the mass of salt is given for on the package, and how big the portion is."
+        },
+        {
+          "value": 1.8,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 30.801,
+          "feedback": "Check the unit of the mass before you use the molar mass."
+        },
+        {
+          "value": 2.5667,
+          "feedback": "The question asks for the amount of substance of salt. How large a part of the portion is salt?"
+        },
+        {
+          "value": 105.19,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        }
       ]
     },
     {
@@ -235,6 +421,24 @@
       "core": true,
       "hints": [
         "The subscript after the brackets applies to all the atoms inside them."
+      ],
+      "mistakes": [
+        {
+          "value": 150.02,
+          "feedback": "This is the same result as in the faulty calculation of the task. Find which part of it is wrong."
+        },
+        {
+          "value": 214.14,
+          "feedback": "Check that the molar mass of every atom in the formula is included as many times as there are atoms. A subscript after brackets applies to all the atoms inside the brackets."
+        },
+        {
+          "value": 278.02,
+          "feedback": "Check that the molar mass of every atom in the formula is included as many times as there are atoms. A subscript after brackets applies to all the atoms inside the brackets."
+        },
+        {
+          "value": 315.16,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
       ]
     }
   ],
@@ -251,6 +455,20 @@
       ],
       "hints": [
         "Work out the mass of one mole and find the element with that value."
+      ],
+      "mistakes": [
+        {
+          "value": 1.257,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 0.0179,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+        },
+        {
+          "value": 26.0,
+          "feedback": "The numerical value of the molar mass is the element's atomic mass, not its atomic number. Check which number you read from the periodic table."
+        }
       ]
     },
     {
@@ -266,6 +484,24 @@
       ],
       "hints": [
         "One mole of grains is $N_\\mathrm{A}$ grains."
+      ],
+      "mistakes": [
+        {
+          "value": 1.5055e+25,
+          "feedback": "Check the unit conversion of the mass. Which unit is the answer asked for in?"
+        },
+        {
+          "value": 1.5055e+22,
+          "feedback": "Check the unit conversion of the mass. Which unit is the answer asked for in?"
+        },
+        {
+          "value": 4.1514e-29,
+          "feedback": "Check how you used the Avogadro constant: should there be more particles or fewer than moles?"
+        },
+        {
+          "value": 6.022e+23,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        }
       ]
     },
     {
@@ -281,6 +517,20 @@
       ],
       "hints": [
         "Think about how small a mass the scales can show."
+      ],
+      "mistakes": [
+        {
+          "value": 1.5042e+23,
+          "feedback": "The question asks for the molecules in one drop. Check how many drops the mass you used is for."
+        },
+        {
+          "value": 0.0024978,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 2.7099e+22,
+          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First turn the mass into an amount of substance."
+        }
       ]
     },
     {
@@ -297,6 +547,16 @@
       ],
       "hints": [
         "The slope $\\Delta m/\\Delta n$ of the line is the molar mass."
+      ],
+      "mistakes": [
+        {
+          "value": 10.0,
+          "feedback": "Check which quantity is on the vertical axis of the graph and which on the horizontal axis."
+        },
+        {
+          "value": 0.016,
+          "feedback": "Check which quantity is on the vertical axis of the graph and which on the horizontal axis."
+        }
       ]
     },
     {
@@ -332,6 +592,24 @@
       },
       "hints": [
         "One mole of either compound contains one mole of iron."
+      ],
+      "mistakes": [
+        {
+          "value": 32.871,
+          "feedback": "Calculate the mass of iron for both supplements and check which one is asked for."
+        },
+        {
+          "value": 100.0,
+          "feedback": "The question asks for the mass of iron, not the mass of the whole compound."
+        },
+        {
+          "value": 0.65828,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        },
+        {
+          "value": 0.36765,
+          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+        }
       ]
     }
   ]
