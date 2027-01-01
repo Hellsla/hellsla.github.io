@@ -856,9 +856,19 @@ def keys(pg, lid, k):
     (ctl.first if ctl.count() else fr.locator("#sim-root :is(canvas, svg)").first).click(); pg.wait_for_timeout(200)
     pg.keyboard.press("PageDown")
     check(f"{lid}: after a click in the simulation Page Down moves the deck", moved(pg, before), before)
+    # 115.E: a click on a menu opens it, and an open menu takes the key for itself. On a loaded machine the key can be
+    # there before a timer has run, so focus must be back when the click is over: here the frame's timers are made late
+    pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)
+    frame = pg.query_selector(".slide.cur iframe").content_frame()
+    frame.evaluate("() => { const real = window.setTimeout.bind(window); window.realTimeout = real; window.setTimeout = (f, ms, ...a) => real(f, (ms || 0) + 2000, ...a); }")
+    before = pg.evaluate("location.hash")
+    (ctl.first if ctl.count() else fr.locator("#sim-root :is(canvas, svg)").first).click()
+    pg.keyboard.press("PageDown")
+    check(f"{lid}: Page Down right after a click in the simulation moves the deck, the frame's timers late", moved(pg, before), before)
+    frame.evaluate("() => { window.setTimeout = window.realTimeout; }")
+    pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)     # back: the frame is found on the current slide only
     field = fr.locator("#sim-root .controls :is(input[type=range], select)")
     if field.count():
-        pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)
         field.first.focus(); before = pg.evaluate("location.hash")
         pg.keyboard.press("PageDown")
         check(f"{lid}: Page Down from a focused control moves the deck", moved(pg, before), before)
