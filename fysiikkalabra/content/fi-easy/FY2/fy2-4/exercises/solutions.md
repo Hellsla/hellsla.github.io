@@ -309,8 +309,8 @@ Arvioi vastauksesi: (1) sanot, että kokonaisenergia säilyy, (2) perustelet lä
 ## fy2-4-L2-11
 **Annettu:** $E_\text{o} = 400\,\text{MJ}$; leveydet kuvasta: koko nuoli $20$ ruutua, pakokaasut $7$, jäähdytys $6$
 **Kysytty:** pakokaasujen ja jäähdytyksen mukana lähtevä energia $E_\text{h}$ sekä hyöty- ja häviönuolet
-**Periaate:** Nuolen leveys on verrannollinen energiaan. Energia säilyy, joten haarojen leveydet yhteensä ovat sama kuin tulevan nuolen leveys.
-**Kuvaajan lukeminen:** Tuleva nuoli on $20$ ruutua, pakokaasut $7$ ruutua ja jäähdytys $6$ ruutua. Hyötyä on nuoli ”auton liikuttaminen”.
+**Periaate:** Nuolen leveys on verrannollinen energiaan. Energia säilyy, joten haarojen yhteenlaskettu leveys on sama kuin tulevan nuolen leveys.
+**Kuvaajan lukeminen:** Tuleva nuoli on $20$ ruutua, pakokaasut $7$ ruutua ja jäähdytys $6$ ruutua. Hyötyä kuvaa nuoli ”auton liikuttaminen”.
 **Kaava:** $E_\text{h} = \dfrac{n_\text{h}}{n}\, E_\text{o}$, missä $n_\text{h}$ on kysyttyjen haarojen leveys ja $n$ tulevan nuolen leveys
 **Muunnokset:** Ruutujen suhteella ei ole yksikköä, ja energia on valmiiksi megajouleina, joten muunnoksia ei tarvita.
 **Sijoitus:** $E_\text{h} = \dfrac{7 + 6}{20} \cdot 400\,\text{MJ} = 260\,\text{MJ}$

@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9313b045c23a4bc1
+CONTENT-HASH: ee7e641907dab43c
+SCOPE: delta added-exercise from 1a8501e3a3205455 base 1570e6eddaa6
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:98 — the answer key of L1-07 is 9.0 kJ, while the solution now gives 9 kJ, to the nearest kilojoule — 9, if the key is shown to the student.
-- solutions.md:130 — carried over: E_o cancels from the share saved, so 240 J does not limit the result — name the 90 % efficiency as the limiting datum.
+- content/en/FY2/fy2-4/exercises/solutions.md, L2-10 — "it cannot be used" is stronger than the principle of L1-10 — "is of no use for the wanted purpose" (C).
 
 ## Checked
-- Delta judged: the mistake values of 18 tasks, four changed solutions and one reworded task (L3-04, "overall efficiency").
-- Every mistake value recomputed from its task with the error its feedback names; all agree, e.g. 0.60 · 100 / 5 = 12 W, 9.0 · 0.050 : 0.30 = 1.5 W, 15 · 0.25 = 3.75 kW, 192 : 17 = 11.3, 2.7 : 2.8 = 0.964.
-- No mistake value lies inside the tolerance of its answer.
-- L1-07: 36 − 27 = 9 kJ; decimal places decide in a subtraction, so the new reason is right.
-- L1-01: reading at least two significant digits in 400 J and 340 J is stated and fits the house rule.
-- L2-05: "greatest light power" is more exact than "most light".
-- Boiler: 80 : (40.6 · 2.5) = 0.788, that is 79 %.
-- L3-03: 1 − 0.25 : 0.90 = 72.2 %; subtraction of the efficiencies gives 65.
-- No capture was opened. Hash the same at the start and the end.
+- Delta judged: L1-10, L2-10, L2-11; figures motor-thermal and car-sankey opened in English.
+- L2-11 recomputed: 13/20 x 400 = 260 MJ; moving the car 5/20 x 400 = 100 MJ. Key and answers.py agree.
+- car-sankey is to scale: 5 + 7 + 6 + 2 = 20 squares in the drawing; a one-square misreading (240 or 280 MJ) falls outside the tolerance.
+- L2-10: 0.80 : 1.0 = 80 %; 55 and 70 °C against 21 °C support the loss as heat; the figure gives all data and not the answer.
+- L1-10: one correct option; the current is not used up, and the feedback says so correctly.
+- Every self-assessment criterion asks only what the task gives. Hash the same at the start and the end.

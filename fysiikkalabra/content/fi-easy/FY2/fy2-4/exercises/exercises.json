@@ -138,7 +138,7 @@
       "choices": [
         {
           "text": "Se katoaa, koska moottori on vanha.",
-          "feedback": "Energia ei voi kadota, vaikka moottori on vanha tai uusi."
+          "feedback": "Energia ei voi kadota, olipa moottori vanha tai uusi."
         },
         {
           "text": "Se muuttuu lämpöenergiaksi esimerkiksi johtimissa, joissa kulkee virta, ja laakereissa, joissa on kitkaa.",
