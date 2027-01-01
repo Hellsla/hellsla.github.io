@@ -220,15 +220,7 @@ def theory_anchors(course, lid, md_text, folder):
     module page's "Lue teoria". The map names it in Finnish; a translation is found by place (tavoitteet.place)."""
     wanted = [g for g in goal_map(course) if g["id"].startswith(lid + "-t") and g["theory"]]
     if not wanted: return md_text
-    fi = tavoitteet.layout((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8"))
-    own = tavoitteet.layout(md_text)
-    marks = {}                                              # two goals may name the same place
-    for g in wanted:
-        at = tavoitteet.place(fi, own, g["theory"])
-        if at: marks[at] = marks.get(at, "") + f'<span id="teoria-t{g["id"].rsplit("-t", 1)[1]}"></span>'
-    for (i, kind), spans in sorted(marks.items(), reverse=True):
-        md_text = md_text[:i] + (" " if kind == "head" else "") + spans + md_text[i:]
-    return md_text
+    return tavoitteet.anchored((courses.ROOT / "content" / i18n.SOURCE / course / lid / "lesson.md").read_text(encoding="utf-8"), md_text, wanted)
 
 
 def course_block(course, lang, only_ids=None):
