@@ -30,7 +30,7 @@ Vihje lisätään tehtävän `mistakes`-kenttään (sama tapa kuin ke1-8 L3-03:s
 | V03 | ”Tarkista, mitä hiukkasia kysytään. Montako vesimolekyyliä yhdessä kaavayksikössä on?” | 1 |
 | V04 | ”Tarkista moolimassa: näytteen massassa on mukana myös kidevesi, koko määrä.” | 3 |
 | V05 | ”Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö.” | 10 |
-| V06 | ”Moolimassa on lukuarvoltaan sama kuin alkuaineen atomimassa, ei järjestysluku. Tarkista, minkä luvun luit jaksollisesta järjestelmästä.” | 2 |
+| V06 | ”Moolimassan lukuarvo on alkuaineen atomimassa, ei järjestysluku. Tarkista, minkä luvun luit jaksollisesta järjestelmästä.” | 2 |
 | V07 | ”Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?” | 4 |
 | V08 | ”Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä.” | 3 |
 | V09 | ”Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään.” | 10 |

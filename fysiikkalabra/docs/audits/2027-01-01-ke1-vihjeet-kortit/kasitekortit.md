@@ -1,6 +1,6 @@
 # KE1: käsitekortit (ehdotus 125.2, 2027-01-01)
 
-Mitään ei ole vielä lisätty sivuille. Opettaja hyväksyy tekstit ensin. Yhteensä 60 korttia.
+Mitään ei ole vielä lisätty sivuille. Opettaja hyväksyy tekstit ensin. Yhteensä 58 korttia.
 
 Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kanssa niiden pitää olla samaa mieltä. Tunnus (`id`) on pysyvä, kun kortit on julkaistu, koska opiskelijan oma kertauspakka tallentuu sen alle. Englanninkieliset kortit (`kortit/en/ke1.json`) tehdään suomenkielisten hyväksynnän jälkeen.
 
@@ -16,14 +16,12 @@ Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kans
 | LD50-arvo | Annos kehon massakiloa kohti, johon puolet koe-eläimistä kuolee. Mitä pienempi arvo, sitä akuutisti myrkyllisempi aine, kun eläinlaji ja antotapa ovat samat. |  |  | `ke1-ld50-arvo` |
 | ADI-arvo | Hyväksyttävä päivittäinen saanti: määrä kehon massakiloa kohti, jonka ihminen voi arvion mukaan saada joka päivä koko elämänsä ajan ilman merkittävää terveyshaittaa. | $m(\text{aine}) = \text{ADI} \cdot m(\text{ihminen})$ | aineen massa on A D I kertaa ihmisen massa | `ke1-adi-arvo` |
 
-## ke1-2 · Kemia työssä ja opinnoissa (5 korttia)
+## ke1-2 · Kemia työssä ja opinnoissa (3 korttia)
 
 | Käsite | Määritelmä | Kaava | Kaava luettuna | Tunnus |
 |---|---|---|---|---|
 | Tuotteen elinkaari | Vaiheet raaka-aineista materiaaleiksi ja tuotteeksi, käyttöön ja lopuksi kierrätykseen tai jätteeksi. |  |  | `ke1-tuotteen-elinkaari` |
 | Kiertotalous | Tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään: niitä korjataan, käytetään uudelleen ja lopuksi kierrätetään. |  |  | `ke1-kiertotalous` |
-| Laborantti | Ottaa näytteitä, valmistaa liuoksia ja analysoi niitä esimerkiksi teollisuuden laadunvalvonnassa tai tutkimuksessa. |  |  | `ke1-laborantti` |
-| Prosessinhoitaja | Huolehtii siitä, että tehtaan valmistus sujuu oikein ja turvallisesti. |  |  | `ke1-prosessinhoitaja` |
 | Lähteen arviointi | Kysytään, kuka julkaisee, miksi, milloin se on päivitetty ja löytyykö sama tieto muualta. |  |  | `ke1-lahteen-arviointi` |
 
 ## ke1-3 · Atomin rakenne (8 korttia)
@@ -45,7 +43,7 @@ Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kans
 |---|---|---|---|---|
 | Jakso | Jaksollisen järjestelmän vaakarivi. Jakson numero kertoo, kuinka monella kuorella atomilla on elektroneja. |  |  | `ke1-jakso` |
 | Ryhmä | Jaksollisen järjestelmän pystysarake. Saman ryhmän alkuaineilla on samanlaisia ominaisuuksia. |  |  | `ke1-ryhma` |
-| Ulkoelektroni | Uloimman kuoren elektroni. Ulkoelektronit ratkaisevat suurimman osan atomin reaktioista. |  |  | `ke1-ulkoelektroni` |
+| Ulkoelektroni | Uloimman kuoren elektroni. Ulkoelektronit määräävät pääosin, miten atomi reagoi. |  |  | `ke1-ulkoelektroni` |
 | Alkalimetalli | Ryhmän 1 alkuaine vetyä lukuun ottamatta; luovuttaa tyypillisesti yhden elektronin. |  |  | `ke1-alkalimetalli` |
 | Maa-alkalimetalli | Ryhmän 2 alkuaine; luovuttaa tyypillisesti kaksi elektronia. |  |  | `ke1-maa-alkalimetalli` |
 | Halogeeni | Ryhmän 17 alkuaine; vastaanottaa tyypillisesti yhden elektronin. |  |  | `ke1-halogeeni` |
@@ -57,7 +55,7 @@ Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kans
 | Käsite | Määritelmä | Kaava | Kaava luettuna | Tunnus |
 |---|---|---|---|---|
 | Puhdas aine | Näyte, jossa on vain yhtä ainetta: alkuainetta tai yhdistettä. |  |  | `ke1-puhdas-aine` |
-| Alkuaine | Aine, jossa on vain yhden alkuaineen atomeja. |  |  | `ke1-alkuaine` |
+| Alkuaine | Aine, jonka kaikilla atomeilla on sama järjestysluku. |  |  | `ke1-alkuaine` |
 | Yhdiste | Aine, jossa eri alkuaineiden atomit ovat liittyneet toisiinsa kemiallisin sidoksin aina samassa suhteessa. |  |  | `ke1-yhdiste` |
 | Seos | Vähintään kaksi ainetta, jotka ovat sekoittuneet keskenään mutta eivät ole reagoineet. |  |  | `ke1-seos` |
 | Homogeeninen seos | Seos, jonka koostumus on sama joka kohdassa. |  |  | `ke1-homogeeninen-seos` |
@@ -75,7 +73,7 @@ Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kans
 | Suodos | Suodattimen läpi valunut neste. |  |  | `ke1-suodos` |
 | Dekantointi | Kirkas neste kaadetaan varovasti pois pohjalle laskeutuneen aineen päältä. |  |  | `ke1-dekantointi` |
 | Sentrifugointi | Näyteputkia pyöritetään nopeasti, jolloin kiinteä aine painuu putken pohjalle. |  |  | `ke1-sentrifugointi` |
-| Uutto | Liuotin ottaa seoksesta mukaansa siihen liukenevia aineita. |  |  | `ke1-uutto` |
+| Uutto | Aine siirretään seoksesta liuottimeen, johon se liukenee. |  |  | `ke1-uutto` |
 | Haihdutus | Liuotin höyrystetään ja liuennut kiinteä aine jää jäljelle. |  |  | `ke1-haihdutus` |
 | Tislaus | Seoksen aineet erotetaan höyrystymislämpötilojen eron avulla, ja höyry tiivistetään takaisin nesteeksi. |  |  | `ke1-tislaus` |
 | $R_\mathrm{f}$-arvo | Kromatografiassa aineen kulkema matka jaettuna liuottimen kulkemalla matkalla. | $R_\mathrm{f} = \frac{s_\text{aine}}{s_\text{liuotin}}$ | R f on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla | `ke1-rf-arvo` |
@@ -106,7 +104,7 @@ Määritelmät on otettu julkaistuista luvuista, ja sanaston määritelmien kans
 
 ## Sanasto
 
-Sanastosta (`glossary.json`) ei löytynyt näiden korttien käsitteitä: kemikaali, laborantti, prosessinhoitaja, lähteen arviointi, sentrifugointi, $R_\mathrm{f}$-arvo, yhdisteen moolimassa, kidevesi, tilavuusprosentti ja ppm. Ne lisätään sanastoon korttien kanssa samassa erässä.
+Sanastosta (`glossary.json`) ei löytynyt näiden korttien käsitteitä: kemikaali, lähteen arviointi, sentrifugointi, $R_\mathrm{f}$-arvo, yhdisteen moolimassa, kidevesi, tilavuusprosentti ja ppm. Ne lisätään sanastoon korttien kanssa samassa erässä.
 
 ## Opettajalle päätettävää
 
