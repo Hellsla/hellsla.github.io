@@ -205,6 +205,7 @@ REUSE = {
     "opt-conv": "safe: one option of Tarkista 2 (a curved air flow from fire to face), no verdict",
     "opt-rad": "safe: one option of Tarkista 2 (straight rays from fire to face), no verdict",
     "opt-radair": "safe: one option of Tarkista 2 (rays absorbed by the air and passed on to the face), no verdict",
+    "pot-modes": "safe: a pot on a hot plate with the places A (handle), B (water) and C (hand), no mechanism named",
 }
 
 
@@ -311,6 +312,54 @@ def balance():
     return f.svg()
 
 
+
+def pot_modes():
+    """Task figure (fy3-12-L1-10, no lesson.md block): a pot of water on a hot plate with three places to ask about:
+    A the metal handle (not touching the plate), B the circulating water, C a hand beside the plate. No heat arrows at A
+    or C, and no name of a transfer mechanism."""
+    f = Fig("fy312-pot", 416, "Kaavakuva: kattilallinen vettä kuumalla levyllä. Kohta A on kattilan metallikahva, joka ei "
+            "kosketa levyä. Kohta B on vesi kattilassa: nuolet näyttävät, että lämmin vesi nousee keskeltä ja viileämpi "
+            "vesi laskeutuu reunoilta. Kohta C on käsi kuuman levyn vieressä sivulla.")
+    f.defs_add(f'<linearGradient id="fy312p-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WATER_LIGHT}"/><stop offset="1" stop-color="{WATER}"/></linearGradient>')
+    # stove and hot plate
+    f.rect(140, 320, 330, 60, ALUMINIUM, INK, 2.5, 6)
+    f.rect(180, 300, 250, 20, HOT, INK, 2.5, 4)
+    f.rect(205, 306, 200, 7, HEAT_LIGHT, None, 0, 3)
+    # the pot: water, walls, handle
+    f.path("M204,140 V280 Q204,298 222,298 H388 Q406,298 406,280 V140 Z", fill="url(#fy312p-water)")
+    f.line(204, 140, 406, 140, WATER, 3)
+    f.path("M204,120 V280 Q204,298 222,298 H388 Q406,298 406,280 V120", stroke=INK, w=5)
+    f.path("M406,150 H500 Q518,150 518,164 Q518,178 500,178 H406 Z", IRON, INK, 2.5)
+    # B: circulation, warm up in the middle, cooler down at the sides
+    for cx_up, cx_dn, s in ((316, 378, 1), (294, 232, -1)):
+        f.path(f"M{cx_up},270 V200 Q{cx_up},168 {cx_up + s * 24},168 H{cx_dn - s * 24} Q{cx_dn},168 {cx_dn},200 V236", stroke=INK, w=5)
+        f.path(f"M{cx_up},270 V200 Q{cx_up},168 {cx_up + s * 24},168", stroke=HEAT, w=4)
+        f.path(f"M{cx_up + s * 24},168 H{cx_dn - s * 24} Q{cx_dn},168 {cx_dn},200 V236", stroke=WHITE, w=4)
+        head(f, cx_up, 214, "up", HEAT, 20)
+        head(f, cx_dn, 256, "down", WHITE, 20)
+    # C: an open hand beside the plate, palm towards it: drawn as round strokes, ink first, skin on top
+    f.path("M22,388 L64,350", stroke=INK, w=40)
+    f.path("M24,386 L62,352", stroke=COLD, w=35)
+    strokes = (("M80,332 L90,316", 46), ("M68,316 L70,270", 14), ("M83,310 L86,256", 14), ("M98,310 L104,260", 14),
+               ("M111,316 L120,276", 13), ("M94,336 L130,308", 15))
+    for d, w in strokes:
+        f.path(d, stroke=INK, w=w + 5, extra='stroke-linecap="round"')
+    for d, w in strokes:
+        f.path(d, stroke=SAND_LIGHT, w=w, extra='stroke-linecap="round"')
+    # letters on white discs with leaders
+    def mark(x, y, t, to):
+        f.line(x, y, to[0], to[1], INK, 1.5)
+        f.circle(to[0], to[1], 4, INK)
+        f.circle(x, y, 22, WHITE, INK, 2.5)
+        f.tex(x, y, r"\textbf{" + t + "}", "middle", size=30)
+    mark(520, 84, "A", (500, 152))
+    mark(150, 70, "B", (236, 170))
+    mark(40, 190, "C", (80, 296))
+    f.tex(520, 40, r"\text{metallikahva}", "middle", size=28)
+    f.tex(305, 396, r"\text{kuuma levy}", "middle", size=28)
+    return f.svg()
+
+
 FIGURES = {"balance": balance, "hero": hero, "scene": scene, "heat-transfer": heat_transfer, "energy-balance": energy_balance, "wall-temperature": wall_temperature, "earth-flows": earth_flows,
            "pick-wall-cold": pick_wall_cold, "pick-wall-equal": pick_wall_equal, "pick-wall-net": pick_wall_net, "pick-wall-hole": pick_wall_hole,
-           "opt-cond": opt_cond, "opt-conv": opt_conv, "opt-rad": opt_rad, "opt-radair": opt_radair}
+           "opt-cond": opt_cond, "opt-conv": opt_conv, "opt-rad": opt_rad, "opt-radair": opt_radair, "pot-modes": pot_modes}

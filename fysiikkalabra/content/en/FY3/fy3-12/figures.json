@@ -38,5 +38,8 @@
  "ilmakehän kanssa": "with an atmosphere",
  "alas": "down",
  "ylös": "up",
- "yksinkertaisen mallin esimerkkiarvot": "example values of a simple model"
+ "yksinkertaisen mallin esimerkkiarvot": "example values of a simple model",
+ "Kaavakuva: kattilallinen vettä kuumalla levyllä. Kohta A on kattilan metallikahva, joka ei kosketa levyä. Kohta B on vesi kattilassa: nuolet näyttävät, että lämmin vesi nousee keskeltä ja viileämpi vesi laskeutuu reunoilta. Kohta C on käsi kuuman levyn vieressä sivulla.": "Schematic drawing: a pot of water on a hot plate. Point A is the metal handle of the pot, which does not touch the plate. Point B is the water in the pot: arrows show that warm water rises in the middle and cooler water sinks at the sides. Point C is a hand beside the hot plate.",
+ "metallikahva": "metal handle",
+ "kuuma levy": "hot plate"
 }

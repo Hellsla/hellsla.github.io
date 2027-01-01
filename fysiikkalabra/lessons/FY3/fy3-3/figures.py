@@ -1,4 +1,5 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy3-3` writes them into lesson.md."""
+import math
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, GLASS, COLD, HOT, HEAT, WATER, ALUMINIUM, METAL_EDGE, IRON, fi, bounce_speed)
 import herolib as H
 
@@ -208,7 +209,31 @@ def extrapolation_points():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "system": system, "micro-model": micro_model, "kelvin-scale": kelvin_scale, "extrapolation": extrapolation, "extrapolation-points": extrapolation_points}
+
+def two_vessels():
+    """Task figure (fy3-3-L1-11, no lesson.md block): two equal rigid vessels with the same number of particles of the
+    same gas; the speed arrows (to scale: length = speed) are on average longer in B. One particle colour, no pressure or
+    temperature shown."""
+    f = Fig("fy33-vessels", 300, "Kaavakuva, hiukkaset suurennettuina: kaksi samanlaista jäykkää astiaa A ja B, joissa on "
+            "kummassakin kahdeksan saman kaasun hiukkasta. Nuolet näyttävät hiukkasten nopeudet: astiassa B nuolet ovat "
+            "keskimäärin pidemmät kuin astiassa A.")
+    pos = [(60, 70), (145, 60), (205, 95), (100, 125), (180, 170), (52, 180), (130, 200), (215, 215)]
+    ang = [20, 150, 250, 300, 190, 340, 165, 215]
+    la = [18, 28, 14, 24, 20, 30, 16, 22]
+    lb = [46, 30, 54, 38, 60, 34, 50, 42]
+    for x0, name, lengths in ((20, "A", la), (330, "B", lb)):
+        f.tex(x0 + 125, 22, r"\text{" + name + "}", "middle", size=30)
+        f.rect(x0, 40, 250, 220, GLASS, INK, 6, 8)
+        for (x, y), a, L in zip(pos, ang, lengths):
+            cx, cy = x0 + x - 5, y + 10
+            c, s = math.cos(math.radians(a)), math.sin(math.radians(a))
+            f.circle(cx, cy, 8, WATER, WHITE, 1.5)
+            f.arrow(cx + c * 10, cy + s * 10, cx + c * (10 + L), cy + s * (10 + L), INK, 2.5, 10)
+    f.tex(300, 284, r"\text{nuoli: hiukkasen nopeus}", "middle", MUTED, size=26)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "scene": scene, "system": system, "micro-model": micro_model, "kelvin-scale": kelvin_scale, "extrapolation": extrapolation, "extrapolation-points": extrapolation_points, "two-vessels": two_vessels}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "system": "safe: a gas as a system and its state variables",
@@ -216,4 +241,5 @@ REUSE = {
     "kelvin-scale": "reveals: the K–°C conversions",
     "extrapolation": "reveals: the zero-pressure temperature about −270 °C",
     "extrapolation-points": "safe: five (θ, p) points of a gas at constant volume without the line or its extension; the description lists the points",
+    "two-vessels": "safe: two equal vessels with equally many particles, longer speed arrows in B, no pressure or temperature",
 }

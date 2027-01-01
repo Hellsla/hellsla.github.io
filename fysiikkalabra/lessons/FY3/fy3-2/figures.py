@@ -218,8 +218,72 @@ def pull_steps():
     return f.svg()
 
 
+
+def work_cases():
+    """Task figure (fy3-2-L1-10, no lesson.md block): four situations A–D. The named force is red (it touches the body it
+    acts on, B 820), the motion arrow muted. A: the barbell is held still, B: a satellite on a circular orbit, C: a sled
+    sliding to the right on ice, friction against it, D: a lift car going up, the cable force."""
+    f = Fig("fy32-work-cases", 640, "Neljä piirrosta. A: painonnostaja pitää tankoa paikallaan pään yläpuolella; käsien "
+            "kannatteleva voima F osoittaa ylöspäin tankoa vasten. B: satelliitti kiertää Maata ympyräradalla; Maan painovoima "
+            "F osoittaa satelliitista kohti Maata ja liike radan suuntaan. C: kelkka liukuu jäällä oikealle; jään kelkkaan "
+            "kohdistama kitkavoima F osoittaa vasemmalle. D: hissikori nousee ylöspäin; vaijerin voima F osoittaa koriin "
+            "kiinnitetystä vaijerista ylöspäin.")
+    f.line(300, 12, 300, 628, RULE, 2, "6 6")
+    f.line(12, 320, 588, 320, RULE, 2, "6 6")
+    for x, y, t in ((14, 30, "A"), (314, 30, "B"), (14, 352, "C"), (314, 352, "D")):
+        f.tex(x, y, r"\textbf{" + t + "}", "start", size=32)
+    # A: the bar held still above the head
+    H.person(f, 150, 278, sc=0.6, arms="up")
+    bar = 278 - 334 * 0.6 - 10                               # just above the hands
+    f.line(40, bar, 260, bar, INK, 6, cap="round")
+    for x in (44, 232):
+        f.rect(x, bar - 30, 14, 60, IRON, INK, 2, 3)
+    for x in (108, 192):                                    # beside each hand, where it pushes the bar up
+        f.arrow(x, bar + 74, x, bar + 3, HOT, 5, 20)
+    f.tex(96, bar + 52, "F", "end", HOT)
+    f.tex(204, bar + 52, "F", "start", HOT)
+    f.tex(150, 300, r"\text{paikallaan}", "middle", size=26)
+    # B: the satellite at the top of its orbit
+    H.earth(f, "fy32wc", 450, 202, 44)
+    f.circle(450, 202, 110, "none", MUTED, 2)
+    f.add(f'<circle cx="450" cy="202" r="110" fill="none" stroke="{WHITE}" stroke-width="3" stroke-dasharray="9 8"/>')
+    sy = 92
+    f.rect(440, sy - 10, 20, 20, ALUMINIUM, INK, 2, 3)
+    for x in (412, 464):
+        f.rect(x, sy - 7, 24, 14, COLD if False else WATER, INK, 2)
+    f.arrow(450, sy + 10, 450, sy + 60, HOT, 5, 20)
+    f.tex(464, sy + 42, "F", "start", HOT)
+    f.arrow(496, sy - 22, 568, sy - 22, MUTED, 3, 16)
+    f.tex(532, sy - 44, r"\text{liike}", "middle", size=26)
+    # C: the sled on ice; friction comes from outside, its tip touches the front of the runner
+    ice = 520
+    f.rect(20, ice, 260, 34, WATER_LIGHT)
+    f.line(20, ice, 280, ice, WATER, 3)
+    f.path(f"M50,{ice - 3} H170 Q194,{ice - 4} 192,{ice - 30}", stroke=INK, w=5, extra='stroke-linecap="round"')
+    for x in (70, 150):
+        f.line(x, ice - 5, x, ice - 38, INK, 4)
+    f.rect(46, ice - 52, 130, 16, SAND, INK, 2.5, 4)
+    f.arrow(274, ice - 3, 193, ice - 3, HOT, 5, 20)
+    f.tex(240, ice - 30, "F", "middle", HOT)
+    f.arrow(60, ice - 96, 180, ice - 96, MUTED, 3, 18)
+    f.tex(120, ice - 122, r"\text{liike}", "middle", size=26)
+    f.tex(150, ice + 60, r"\text{jää}", "middle", size=26)
+    # D: the lift car; the cable force starts at the car's roof and runs along the cable
+    f.line(401, 360, 401, 626, MUTED, 3)
+    f.line(509, 360, 509, 626, MUTED, 3)
+    f.line(455, 356, 455, 500, INK, 2)
+    f.rect(405, 500, 100, 100, ALUMINIUM, INK, 3, 4)
+    f.line(455, 506, 455, 594, INK, 2)
+    f.rect(450, 494, 10, 8, IRON, INK, 2)
+    f.arrow(455, 494, 455, 408, HOT, 5, 20)
+    f.tex(470, 440, "F", "start", HOT)
+    f.arrow(552, 590, 552, 496, MUTED, 3, 18)
+    f.tex(552, 476, r"\text{liike}", "middle", size=26)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "carry-lift": carry_lift, "joule": joule, "work-graphs": work_graphs, "spring-work": spring_work,
-           "lift-work": lift_work, "pull-steps": pull_steps}
+           "lift-work": lift_work, "pull-steps": pull_steps, "work-cases": work_cases}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "carry-lift": "reveals: carrying horizontally does no work",
@@ -228,4 +292,5 @@ REUSE = {
     "spring-work": "reveals: the triangle area under F = 0–40 N over 0,20 m",
     "lift-work": "reveals: W = Gh at constant speed",
     "pull-steps": "safe: a force of 25 N over 6 m then 10 N to 10 m, no work values; the description lists the levels",
+    "work-cases": "safe: four situations with the named force and the motion, no verdict",
 }

@@ -180,11 +180,45 @@ def pt_lines():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "mole-masses": mole_masses, "helium-ilma": helium_air, "paine-ja-tekijat": pressure_factors, "pt-suorat": pt_lines}
+
+def vacuum_balloon():
+    """Task figure (fy3-10-L2-11, no lesson.md block): a slack balloon under a vacuum bell jar while air is pumped out.
+    Many particles inside the balloon, few in the jar around it; all speed arrows equally long (same temperature), so the
+    figure does not suggest faster particles inside. The density difference is drawn large for clarity."""
+    f = Fig("fy310-vacuum", 420, "Havainnekuva, hiukkaset suurennettuina: ilmapallo on tyhjiökuvun alla, ja pumppu poistaa "
+            "ilmaa kuvusta. Pallon sisällä on paljon hiukkasia, kuvun sisällä pallon ulkopuolella vain vähän. Kaikkien "
+            "hiukkasten nopeusnuolet ovat yhtä pitkät.")
+    glass(f, "fy310-bell")
+    # the bell jar on its plate, and the hose to the pump
+    f.path("M96,350 V160 Q96,28 250,28 Q404,28 404,160 V350 Z", "url(#fy310-bell)", INK, 3)
+    f.circle(250, 22, 10, ALUMINIUM, INK, 2.5)
+    f.rect(70, 350, 360, 22, ALUMINIUM, INK, 2.5, 5)
+    f.path("M250,372 V398 H474", stroke=IRON, w=12)
+    f.rect(474, 366, 100, 44, IRON, INK, 2.5, 6)
+    f.circle(500, 388, 11, ALUMINIUM, INK, 2)
+    f.tex(524, 346, r"\text{pumppu}", "middle", size=28)
+    # the balloon
+    bx, by, rx, ry = 250, 196, 98, 104
+    f.add(f'<ellipse cx="{bx}" cy="{by}" rx="{rx}" ry="{ry}" fill="#f2a69c" fill-opacity="0.35" stroke="{INK}" stroke-width="3"/>')
+    f.path(f"M{bx - 10},{by + ry + 14} L{bx + 10},{by + ry + 14} L{bx},{by + ry} Z", INK, INK, 2)
+    inside = scatter(4, 20, lambda x, y: (bx + x * (rx - 22), by + y * (ry - 22)) if math.hypot(x, y) < 1 else None, 24)
+    for k, (x, y) in enumerate(inside):
+        particle(f, x, y, 6, AIR, k * 2.399, 13, lambda a, b: math.hypot((a - bx) / (rx - 5), (b - by) / (ry - 5)) < 1)
+    for k, (x, y) in enumerate(((128, 130), (372, 118), (124, 300), (372, 290), (170, 66))):
+        particle(f, x, y, 6, AIR, (0.4, 2.2, 5.6, 4.0, 0.2)[k], 13)
+    f.tex(588, 30, r"\text{tyhjiökupu}", "end", size=28)
+    f.line(450, 46, 370, 81, MUTED, 1.5); f.circle(369, 81, 3.5, MUTED)
+    f.tex(566, 214, r"\text{ilmapallo}", "end", size=28)
+    f.line(428, 214, 346, 206, MUTED, 1.5); f.circle(346, 206, 3.5, MUTED)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "scene": scene, "mole-masses": mole_masses, "helium-ilma": helium_air, "paine-ja-tekijat": pressure_factors, "pt-suorat": pt_lines, "vacuum-balloon": vacuum_balloon}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "mole-masses": "reveals: the molar masses of He, air and CO2",
     "helium-ilma": "reveals: n = 0,21 mol and the masses 0,83 g and 6,0 g",
     "paine-ja-tekijat": "reveals: the pressure doubles with 2N, 2T or V/2",
     "pt-suorat": "safe: two p(T) lines of equal rigid vessels as read points on gridlines; the amounts of substance are not shown",
+    "vacuum-balloon": "safe: a balloon in a vacuum jar, many particles inside and few outside, no arrows on the membrane",
 }
