@@ -275,3 +275,13 @@ Whatever turns the coil, for example a turbine, has to do work against this forc
 **Reasonableness:** The units agree: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. The ratio of the voltages is $2.0\,\text{mV} : 0.50\,\text{mV} = 4$, the same as the ratio of the times $2.0\,\text{s} : 0.50\,\text{s} = 4$, as inverse proportionality requires.
 
 Millivolts are a plausible order of magnitude for a coil of four turns. A generator's coil has hundreds of turns and its flux changes tens of times per second, so its voltage is volts or more.
+
+## fy7-7-L1-10
+**Find:** why the sign of the voltage changes
+**Principle:** By the law of induction the voltage depends on the rate of change of the flux, and the direction of the change determines the sign of the voltage.
+**Model answer:** In the rotating coil the flux varies between the values $BA$ and $-BA$. For half a turn it changes in one direction and for the next half back again, so the sign of the voltage changes every half turn. The slip rings lead this alternating voltage to the external circuit as it is.
+
+## fy7-7-L2-09
+**Find:** why the voltage is greatest when the flux is zero
+**Principle:** The induced voltage depends on the rate of change of the flux. The voltage of a moving conductor is affected by the component of the velocity perpendicular to the field.
+**Model answer:** When the plane of the coil is parallel to the field, the sides perpendicular to the field move at that moment perpendicularly across the field lines: one side in one direction and the other in the opposite direction. The flux is then changing fastest, and the voltage is at its peak value $e_0$, although the flux is zero at that moment.

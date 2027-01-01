@@ -378,12 +378,62 @@ def task_two_wires():
     return f.svg()
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def tip(f, x, y, ang, color, s=13):
+    """A filled arrowhead with its tip at (x, y), pointing at ang (radians, screen coordinates)."""
+    c, s_, hw = math.cos(ang), math.sin(ang), s * 0.45
+    bx, by = x - c * s, y - s_ * s
+    f.path(f"M{n(x)},{n(y)} L{n(bx - s_ * hw)},{n(by + c * hw)} L{n(bx + s_ * hw)},{n(by - c * hw)} Z", color)
+
+
+def wire_below():
+    f = Fig("fy73-wire-below-task", 340, "Periaatekuva: pitkä vaakasuora johdin pöydän yläpuolella etelä–pohjois-suunnassa. Virta kulkee "
+            "pohjoiseen. Piste P on suoraan johtimen alapuolella. Kuvassa on ilmansuuntaristi: pohjoinen oikealle, itä "
+            "viistosti katsojaa kohti ja ylös ylöspäin.")
+    f.path("M40,300 L150,190 H585 L475,300 Z", SAND_LIGHT, SAND_DARK, 1.5)
+    f.line(90, 110, 545, 110, COPPER, 9, cap="round")
+    f.arrow(250, 84, 360, 84, CURRENT, 3.5, 14); f.tex(372, 84, "I", "start", CURRENT)
+    f.line(310, 116, 310, 245, MUTED, 1.5, "5 4")
+    f.circle(310, 245, 6, INK); f.tex(325, 245, "P", "start")
+    ox, oy = 470, 246
+    f.arrow(ox, oy, ox + 90, oy, INK, 2.5, 12); words(f, 580, 270, "pohjoinen", "end", 120)
+    f.arrow(ox, oy, ox - 38, oy + 38, INK, 2.5, 12); words(f, ox - 44, oy + 56, "itä", "middle", 50)
+    f.arrow(ox, oy, ox, oy - 60, INK, 2.5, 12); words(f, ox + 12, oy - 56, "ylös", "start", 60)
+    return f.svg()
+
+
+def coil_side_view():
+    f = Fig("fy73-coil-side-task", 320, "Periaatekuva käämistä etelästä katsottuna. Akseli on itä–länsi-suuntainen: länsi on vasemmalla ja "
+            "itä oikealla. Käämin näkyvällä etupuolella virta kulkee jokaisessa kierroksessa alaspäin.")
+    x0, dx, cy, rx, ry = 170, 44, 150, 16, 70
+    for k in range(7):
+        x = x0 + k * dx
+        f.path(f"M{x},{cy - ry} A{rx},{ry} 0 0 1 {x},{cy + ry}", stroke=METAL_EDGE, w=2.5)   # far half
+    for k in range(7):
+        x = x0 + k * dx
+        f.path(f"M{x},{cy - ry} A{rx},{ry} 0 0 0 {x},{cy + ry}", stroke=COPPER, w=5)        # near half
+        tip(f, x - rx, cy + 12, math.pi / 2, CURRENT, 20)
+    f.tex(x0 - rx - 26, cy + 12, "I", "middle", CURRENT)
+    f.line(x0, cy - ry, x0 - 50, cy - ry - 30, COPPER, 4); f.line(x0 + 6 * dx, cy - ry, x0 + 6 * dx + 50, cy - ry - 30, COPPER, 4)
+    f.arrow(300, 275, 100, 275, INK, 2.5, 12); f.arrow(300, 275, 500, 275, INK, 2.5, 12)
+    words(f, 100, 298, "länsi", "middle", 80); words(f, 500, 298, "itä", "middle", 80)
+    return f.svg()
+
+
 FIGURES = {"opt-wire-ccw": opt_wire_ccw, "opt-wire-cw": opt_wire_cw, "opt-wire-out": opt_wire_out, "opt-wire-same": opt_wire_same, "opt-axis-flat": opt_axis_flat, "opt-axis-half": opt_axis_half, "opt-axis-zero": opt_axis_zero, "opt-axis-up": opt_axis_up,
            "hero": hero, "wire-field": wire_field, "coil-field": coil_field, "electromagnet": electromagnet,
            "wire-graph": wire_graph, "coil-dims": coil_dims, "coil-fit": coil_fit,
-           "wire-graph-task": wire_graph_task, "task-two-wires": task_two_wires}
+           "wire-graph-task": wire_graph_task, "task-two-wires": task_two_wires,
+           "wire-below-task": wire_below, "coil-side-task": coil_side_view}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "wire-below-task": "safe: figure of task fy7-3-L1-10, does not show the answer",
+    "coil-side-task": "safe: figure of task fy7-3-L2-11, does not show the answer",
     "opt-wire-ccw": "safe: one option of Tarkistus 1 (needles tangent counterclockwise), no verdict",
     "opt-wire-cw": "safe: one option of Tarkistus 1 (needles tangent clockwise), no verdict",
     "opt-wire-out": "safe: one option of Tarkistus 1 (needles radially outward), no verdict",

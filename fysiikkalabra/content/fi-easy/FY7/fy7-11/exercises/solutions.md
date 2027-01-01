@@ -237,3 +237,8 @@ $42^\circ - 45^\circ = -3^\circ$
 eli horisontin alapuolella. Kaarta ei siis näe tasaisella maalla.
 
 Vastaus: väitteet 2, 4 ja 5 ovat tosia, ja väitteet 1, 3 ja 6 ovat epätosia.
+
+## fy7-11-L2-08
+**Kysytty:** prismasta tuleva valo, kun taitekerroin ei riipu aallonpituudesta
+**Periaate:** Prisma hajottaa valon, koska taitekerroin riippuu aallonpituudesta. Jokainen väri noudattaa taittumislakia omalla taitekertoimellaan.
+**Mallivastaus:** Kaikilla väreillä on sama taitekerroin ja sama tulokulma, joten ne kulkevat samalla tavalla kummassakin pinnassa. Kimppu taittuu ja poikkeaa alkuperäisestä suunnastaan, mutta pysyy valkoisena.

@@ -60,4 +60,7 @@ a["fy7-16-L2-09"] = 4.2 * 4 / 6                      # e0 = 4,2 V · 4 / 6 = 2,8
 # L2-10: figure graph-curve; the power halves at 10 km (read), A = 10 dB · lg 2 = 3,01 dB; a = A / L = 0,301 dB/km
 a_read = 10 * log10(2) / 10                          # 0,301 dB/km
 a["fy7-16-L2-10"] = 100 * 10 ** (-(a_read * 70) / 10)  # A = 21,07 dB for 70 km (beyond the 40 km graph); P : P0 = 0,78 %
+# Work queue 115.B (learning guidance): fy7-16-L1-09, fy7-16-L2-11, fy7-16-L1-10 multiple choice (answer text, not computed here)
+# 16-L2-12: peak voltage e0 = N · 2πf · Φ0 = 12 · 2π · 130 kHz · 0,090 µWb = 0,882 V -> 0,88 V
+a["fy7-16-L2-12"] = 12 * 2 * math.pi * 130e3 * 0.090e-6
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

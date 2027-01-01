@@ -138,6 +138,39 @@
           "feedback": "Huippuarvo $7{,}1\\,\\text{V}$ on oikein, mutta jaksonajaksi on luettu taajuuden lukuarvo millisekunteina. Jaksonaika on $T = 1 : f$, eli $25\\,\\text{ms}$."
         }
       ]
+    },
+    {
+     "id": "fy7-7-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Käämi pyörii tasaisesti samaan suuntaan homogeenisessa magneettikentässä. Käämin päät on kytketty liukurenkaisiin. Pyörimisakseli on kohtisuorassa kenttää vastaan. Miksi käämin jännite vaihtaa merkkiään puolen kierroksen välein?",
+     "answer": "Käämin läpi kulkevan magneettivuon muutoksen suunta kääntyy puolen kierroksen välein, joten myös induktiojännitteen suunta kääntyy.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Käämin läpi kulkevan magneettivuon muutoksen suunta kääntyy puolen kierroksen välein, joten myös induktiojännitteen suunta kääntyy.",
+       "correct": true,
+       "feedback": "Oikein. Jännitteen suunta riippuu siitä, kumpaan suuntaan vuo on muuttumassa."
+      },
+      {
+       "text": "Liukurenkaat kääntävät puolen kierroksen välein sen, kumpi käämin pää on yhteydessä kumpaankin harjaan.",
+       "feedback": "Kumpikin liukurengas on koko ajan kytketty samaan käämin päähän. Tasavirtamoottorin kommutaattori vaihtaa yhteyden, mutta liukurenkaat eivät vaihda."
+      },
+      {
+       "text": "Magneetin navat vaihtavat paikkaa aina, kun käämi on kääntynyt puoli kierrosta.",
+       "feedback": "Magneetti on paikallaan, ja kentän suunta pysyy samana. Käämi kääntyy, joten kenttä kulkee käämin läpi vuorotellen käämin eri puolilta."
+      },
+      {
+       "text": "Käämiin kertynyt varaus purkautuu puolen kierroksen välein takaisin päinvastaiseen suuntaan.",
+       "feedback": "Jännite ei synny varauksen kertymisestä ja purkautumisesta. Se syntyy vuon muuttumisesta. Kun muutoksen suunta kääntyy, jännitekin kääntyy."
+      }
+     ],
+     "hints": [
+      "Seuraa, miten vuo käämin läpi muuttuu yhden kierroksen aikana."
+     ]
     }
   ],
   "level2": [
@@ -324,6 +357,40 @@
       "mistakes": [
         {"value": 0.5, "feedback": "Tarkista aika ja kierrosten määrä. Kysytään koko käämin jännitettä, kun työntö kestää $0{,}50\\,\\text{s}$."}
       ]
+    },
+    {
+     "id": "fy7-7-L2-09",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Käämi pyörii tasaisesti homogeenisessa magneettikentässä. Pyörimisakseli on kohtisuorassa kenttää vastaan. Kun käämin taso on kentän suuntainen, käämin läpi kulkeva magneettivuo on nolla, mutta jännite on suurimmillaan. Mikä selittää tämän?",
+     "answer": "Vuo muuttuu juuri silloin nopeimmin, koska käämin sivut liikkuvat kohtisuoraan kenttäviivojen poikki.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vuo muuttuu juuri silloin nopeimmin, koska käämin sivut liikkuvat kohtisuoraan kenttäviivojen poikki.",
+       "correct": true,
+       "feedback": "Oikein. Jännite riippuu vuon muutosnopeudesta eikä vuon suuruudesta."
+      },
+      {
+       "text": "Vuo on silloin nolla, koska se on kokonaan muuttunut käämin jännitteeksi.",
+       "feedback": "Vuo ei muutu jännitteeksi eikä kulu. Jännite syntyy siitä, että vuo on muuttumassa. Jännitteen suuruus riippuu muutosnopeudesta."
+      },
+      {
+       "text": "Käämi pyörii tässä asennossa nopeimmin, joten myös sen jännite on suurin.",
+       "feedback": "Käämi pyörii tasaisesti, joten sen pyörimisnopeus on sama kaikissa asennoissa. Asennosta riippuu, kuinka nopeasti vuo muuttuu."
+      },
+      {
+       "text": "Käämin sivut liikkuvat silloin kenttäviivojen suuntaisesti, jolloin kenttä vaikuttaa niihin pisimpään.",
+       "feedback": "Kun käämin taso on kentän suuntainen, sivut liikkuvat kohtisuoraan kenttää vastaan. Sivut liikkuvat kenttäviivojen suuntaisesti silloin, kun vuo on suurin ja jännite on nolla."
+      }
+     ],
+     "hints": [
+      "Vertaa sivujen nopeuden suuntaa kentän suuntaan."
+     ],
+     "figure": "fy7-7/coil-end-task"
     }
   ],
   "level3": [

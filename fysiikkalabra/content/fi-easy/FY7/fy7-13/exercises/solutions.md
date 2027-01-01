@@ -298,3 +298,13 @@ x &= 1{,}00\,\text{m} \\
 &= 10{,}1\,\text{cm}
 \end{aligned}
 $$. Kuvassa sisäreuna on noin $10\,\text{cm}$:n kohdalla. Hila, jossa on $250$ viivaa millimetrillä, on tavallinen koulun hila.
+
+## fy7-13-L1-11
+**Kysytty:** miten sivumaksimi syntyy
+**Periaate:** Diffraktiossa valo leviää kapeasta raosta. Maksimi syntyy suuntaan, jossa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia.
+**Mallivastaus:** Jokainen rako levittää valoa diffraktion vuoksi moneen suuntaan, joten eri rakojen aallot menevät päällekkäin. Pisteen suunnassa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Siksi aallot ovat samassa vaiheessa ja vahvistavat toisiaan.
+
+## fy7-13-L2-11
+**Kysytty:** miksi hilan maksimit ovat kapeita
+**Periaate:** Maksimin suunnassa kaikkien rakojen aallot ovat samassa vaiheessa. Muissa suunnissa aallot ovat eri vaiheissa.
+**Mallivastaus:** Maksimin suunnassa jokaisen raon aalto saapuu samassa vaiheessa. Jo vähän sivummalla eri rakojen aallot ovat eri vaiheissa. Kun rakoja on satoja, aallot kumoavat toisensa lähes kokonaan. Siksi maksimit ovat kapeita ja niiden välit lähes pimeitä.

@@ -319,3 +319,13 @@ Of two neighbouring extremes, the shorter wavelength fits into the path differen
 **Substitution:** $k = \dfrac{621\,\text{nm}}{2 \cdot (621\,\text{nm} - 466\,\text{nm})} = \dfrac{621}{310} = 2.003 \approx 2$, so $d = \dfrac{2 \cdot 466\,\text{nm}}{2 \cdot 1.33} = 350.4\,\text{nm}$
 **Answer:** $k = 2$ and $d \approx 350\,\text{nm}$, three significant figures like the refractive index $1.33$. The order must be a whole number, so it is rounded, and a reading error affects the thickness only a little.
 **Reasonableness:** Check: the maximum $(2 - \tfrac{1}{2}) \cdot 621\,\text{nm} = 931\,\text{nm} = 2 \cdot 466\,\text{nm}$ and $2nd = 2 \cdot 1.33 \cdot 350\,\text{nm} = 931\,\text{nm}$. The value $k = 1$ would put the minimum at $931\,\text{nm}$, in the infrared, so in the visible range the minimum is exactly $k = 2$. The thickness is below a micrometre, as for a thin film.
+
+## fy7-14-L1-10
+**Find:** why a very thin film looks black
+**Principle:** A reflected wave is inverted when the material behind the boundary has a greater refractive index. Both the path difference and the inversions affect the interference.
+**Model answer:** At the upper surface, light arriving from air is reflected from the surface of the film, and the refractive index of the film is greater than that of air, so the wave is inverted. At the lower surface, light travelling in the film is reflected from the boundary with air, and the refractive index of air is smaller, so the wave is not inverted. The path difference is almost zero, so the waves are in opposite phase and cancel each other.
+
+## fy7-14-L2-10
+**Find:** why moving coloured stripes are seen in the film
+**Principle:** The path difference of the waves reflected from the two surfaces of the film is $2nd$. It determines which wavelengths are strengthened and which weakened.
+**Model answer:** Gravity makes the water drain downwards, so the film is thinner at the top than at the bottom. At each thickness $d$ different wavelengths are strengthened, so points of equal thickness appear as a horizontal stripe of the same colour. As water drains away and evaporates, the film becomes thinner. A given thickness is then found ever lower down, so the stripe moves downwards.

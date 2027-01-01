@@ -55,4 +55,5 @@ def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 ref = b / 310; lo = b / 313; hi = b / 303               # 9,35 / 9,26 / 9,56 µm
 assert decade(lo) == decade(ref) == decade(hi) == -5 and not 2.5 <= mant(ref) < 3.5
 assert decade(b / 37) == -4 and decade(b * 310) == 0 and decade(ref / 1000) == -8   # wrong options: Celsius, b·T, µm read as nm
+# Work queue 115.B (learning guidance): fy7-9-L1-11, fy7-9-L2-12 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -104,6 +104,72 @@
       "mistakes": [
         {"value": 30.1, "feedback": "You used the factor 20 in the decibel formula. It applies to amplitudes: which factor goes with a ratio of powers?"}
       ]
+    },
+    {
+     "id": "fy7-16-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "How does a wireless charger produce a voltage in the receiver coil of a phone, although there is no wire between the coils?",
+     "answer": "The alternating current of the transmitter coil produces a changing magnetic field, and the changing flux induces a voltage in the receiver coil.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The alternating current of the transmitter coil produces a changing magnetic field, and the changing flux induces a voltage in the receiver coil.",
+       "correct": true,
+       "feedback": "Correct: the alternating current changes the flux all the time, and the change in flux induces a voltage in the receiver coil."
+      },
+      {
+       "text": "The direct current of the transmitter coil produces a steady magnetic field, and the strong flux induces a voltage in the receiver coil.",
+       "feedback": "The flux from a steady current does not change, so no voltage is induced, however strong the field is."
+      },
+      {
+       "text": "The electrons of the transmitter coil pass across the thin air gap and the plastic into the receiver coil and travel from there to the battery.",
+       "feedback": "Air and plastic do not conduct current in this device, and no electrons move from one coil to the other."
+      },
+      {
+       "text": "The transmitter coil gets warm, and its thermal radiation turns into electricity in the coil under the back cover of the phone.",
+       "feedback": "The warming is a loss of the charger. The energy is transferred by a changing magnetic field."
+      }
+     ],
+     "hints": [
+      "Think about what must happen to the magnetic flux for a voltage to be induced in a coil."
+     ]
+    },
+    {
+     "id": "fy7-16-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A phone is on a wireless charger, but it is moved to the side so that only part of the receiver coil is over the transmitter coil. The height, current and frequency stay the same. Why does charging become weaker?",
+     "answer": "The flux through the receiver coil is smaller, so the induced voltage is also smaller.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The flux through the receiver coil is smaller, so the induced voltage is also smaller.",
+       "correct": true,
+       "feedback": "Correct: fewer field lines of the transmitter coil pass through a coil that has been moved to the side."
+      },
+      {
+       "text": "The frequency of the field is lower at the edge of the coil, so the flux changes more slowly there.",
+       "feedback": "The frequency is the same everywhere as the frequency of the current in the transmitter coil."
+      },
+      {
+       "text": "The coils are no longer in contact, so the electrons cannot move across.",
+       "feedback": "Electrons do not move from one coil to the other in any position. The energy is transferred by a changing magnetic field."
+      },
+      {
+       "text": "Only the turns that are over the charger are still part of the phone's circuit.",
+       "feedback": "The whole coil is still connected to the circuit. What has changed is the flux through it."
+      }
+     ],
+     "hints": [
+      "Think about how many field lines of the transmitter coil now pass through the receiver coil."
+     ]
     }
   ],
   "level2": [
@@ -315,6 +381,64 @@
         "graph",
         "data"
       ]
+    },
+    {
+     "id": "fy7-16-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "An inventor feeds a steady direct current into the coil of an induction hob. There is water in the pan, and its base is of ferromagnetic steel. Does the base of the pan heat up by induction once the current has settled?",
+     "answer": "The base does not heat up by induction, because the flux does not change and so no eddy currents arise in the base.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The base does not heat up by induction, because the flux does not change and so no eddy currents arise in the base.",
+       "correct": true,
+       "feedback": "Correct: eddy currents arise only when the flux through the base changes."
+      },
+      {
+       "text": "The base heats up as before, because the magnetic field of the coil passes through the glass into the base of the pan.",
+       "feedback": "The existence of a field is not enough. Induction requires that the flux changes."
+      },
+      {
+       "text": "The base heats up more strongly, because the field produced by direct current points in the same direction all the time.",
+       "feedback": "An unchanging flux induces no voltage in the base, so no eddy currents arise."
+      },
+      {
+       "text": "The base heats up, because steel is ferromagnetic and is magnetised in the field of the coil.",
+       "feedback": "The steel is magnetised, but an unchanging flux induces no voltage and no eddy currents in the base."
+      }
+     ],
+     "hints": [
+      "Think about the condition on which a voltage is induced in the base."
+     ]
+    },
+    {
+     "id": "fy7-16-L2-12",
+     "level": 2,
+     "text": "The receiver coil of a phone has $12$ turns, and the frequency of the charger is $130\\,\\text{kHz}$. The flux through one turn varies sinusoidally. Its peak value is $0.60\\,\\mu\\text{Wb}$ when the phone is $4.0\\,\\text{mm}$ from the charger, and $0.090\\,\\mu\\text{Wb}$ when the distance is $16\\,\\text{mm}$. The phone charges if the peak value of the voltage is at least $1.0\\,\\text{V}$. How large is the peak value of the voltage at a distance of $16\\,\\text{mm}$? Give the answer in volts. Also deduce whether the phone charges there. Finally, think about why the voltage changes with distance.",
+     "answer": 0.88,
+     "unit": "V",
+     "tolerance": 0.02,
+     "mistakes": [
+      {
+       "value": 5.9,
+       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+      },
+      {
+       "value": 0.074,
+       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+      },
+      {
+       "value": 0.14,
+       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+      }
+     ],
+     "hints": [
+      "Use the formula for the peak value of an alternating voltage and choose the flux for the right distance."
+     ]
     }
   ],
   "level3": [

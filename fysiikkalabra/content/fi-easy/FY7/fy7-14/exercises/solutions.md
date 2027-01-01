@@ -277,3 +277,13 @@ c) Matkalle $L$ mahtuu raitoja yhteensä $\dfrac{L}{\Delta x}$, ja jokaista rait
 **Sijoitus:** $k = \dfrac{621\,\text{nm}}{2 \cdot (621\,\text{nm} - 466\,\text{nm})} = \dfrac{621}{310} = 2{,}003 \approx 2$, joten $d = \dfrac{2 \cdot 466\,\text{nm}}{2 \cdot 1{,}33} = 350{,}4\,\text{nm}$
 **Vastaus:** $k = 2$ ja $d \approx 350\,\text{nm}$. Vastauksessa on kolme merkitsevää numeroa kuten taitekertoimessa $1{,}33$. Kertaluvun pitää olla kokonaisluku, joten se pyöristetään. Siksi pieni lukuvirhe vaikuttaa paksuuteen vain vähän.
 **Järkevyys:** Tarkistus: huippu $(2 - \tfrac{1}{2}) \cdot 621\,\text{nm} = 931\,\text{nm} = 2 \cdot 466\,\text{nm}$ ja $2nd = 2 \cdot 1{,}33 \cdot 350\,\text{nm} = 931\,\text{nm}$. Jos olisi $k = 1$, pohja olisi aallonpituudella $931\,\text{nm}$. Se on infrapunaa, joten näkyvällä alueella pohja on juuri $k = 2$. Paksuus on alle mikrometrin, ja se sopii ohuelle kalvolle.
+
+## fy7-14-L1-10
+**Kysytty:** miksi hyvin ohut kalvo näyttää mustalta
+**Periaate:** Heijastunut aalto kääntyy, kun rajapinnan takana on aine, jonka taitekerroin on suurempi. Interferenssiin vaikuttavat sekä matkaero että käännökset.
+**Mallivastaus:** Yläpinnassa ilmasta tuleva valo heijastuu kalvon pinnasta. Kalvon taitekerroin on suurempi kuin ilman, joten aalto kääntyy. Alapinnassa kalvossa kulkeva valo heijastuu ilman rajapinnasta. Ilman taitekerroin on pienempi, joten aalto ei käänny. Matkaero on lähes nolla, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.
+
+## fy7-14-L2-10
+**Kysytty:** miksi kalvossa näkyy liikkuvia värillisiä raitoja
+**Periaate:** Kalvon kahdesta pinnasta heijastuneiden aaltojen matkaero on $2nd$. Matkaero ratkaisee, mitkä aallonpituudet vahvistuvat ja mitkä heikentyvät.
+**Mallivastaus:** Painovoima valuttaa vettä alaspäin, joten kalvo on ylhäällä ohuempi kuin alhaalla. Jokaisella paksuudella $d$ vahvistuvat eri aallonpituudet. Siksi kohdat, joissa paksuus on sama, näkyvät samanvärisenä vaakasuorana raitana. Kun vettä valuu pois ja haihtuu, kalvo ohenee. Tietty paksuus löytyy silloin yhä alempaa, joten raita siirtyy alaspäin.

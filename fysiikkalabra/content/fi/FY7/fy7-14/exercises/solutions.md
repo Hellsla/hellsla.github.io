@@ -275,3 +275,13 @@ c) Raitoja mahtuu matkalle $L$ yhteensä $\dfrac{L}{\Delta x}$, ja jokaista koht
 **Sijoitus:** $k = \dfrac{621\,\text{nm}}{2 \cdot (621\,\text{nm} - 466\,\text{nm})} = \dfrac{621}{310} = 2{,}003 \approx 2$, joten $d = \dfrac{2 \cdot 466\,\text{nm}}{2 \cdot 1{,}33} = 350{,}4\,\text{nm}$
 **Vastaus:** $k = 2$ ja $d \approx 350\,\text{nm}$, kolme merkitsevää numeroa kuten taitekerroin $1{,}33$. Kertaluvun on oltava kokonaisluku, joten se pyöristetään, ja lukemavirhe vaikuttaa paksuuteen vain vähän.
 **Järkevyys:** Tarkistus: huippu $(2 - \tfrac{1}{2}) \cdot 621\,\text{nm} = 931\,\text{nm} = 2 \cdot 466\,\text{nm}$ ja $2nd = 2 \cdot 1{,}33 \cdot 350\,\text{nm} = 931\,\text{nm}$. Arvo $k = 1$ antaisi pohjan aallonpituudella $931\,\text{nm}$ eli infrapunassa, joten näkyvällä alueella pohja on juuri $k = 2$. Paksuus on alle mikrometrin kuten ohuella kalvolla.
+
+## fy7-14-L1-10
+**Kysytty:** miksi hyvin ohut kalvo näyttää mustalta
+**Periaate:** Heijastunut aalto kääntyy, kun rajapinnan takana on suuremman taitekertoimen aine. Interferenssiin vaikuttavat sekä matkaero että käännökset.
+**Mallivastaus:** Yläpinnassa ilmasta tuleva valo heijastuu kalvon pinnasta, ja kalvon taitekerroin on suurempi kuin ilman, joten aalto kääntyy. Alapinnassa kalvossa kulkeva valo heijastuu ilman rajapinnasta, ja ilman taitekerroin on pienempi, joten aalto ei käänny. Matkaero on lähes nolla, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.
+
+## fy7-14-L2-10
+**Kysytty:** miksi kalvossa näkyy liikkuvia värillisiä raitoja
+**Periaate:** Kalvon kahdesta pinnasta heijastuneiden aaltojen matkaero on $2nd$. Se ratkaisee, mitkä aallonpituudet vahvistuvat ja mitkä heikentyvät.
+**Mallivastaus:** Painovoima valuttaa vettä alaspäin, joten kalvo on ylhäällä ohuempi kuin alhaalla. Kullakin paksuudella $d$ vahvistuvat eri aallonpituudet, joten samanpaksuiset kohdat näkyvät samanvärisenä vaakasuorana raitana. Kun vettä valuu pois ja haihtuu, kalvo ohenee. Tietty paksuus löytyy silloin yhä alempaa, joten raita siirtyy alaspäin.

@@ -222,3 +222,23 @@ On totta, ettei kupari ole ferromagneettista, mutta se selittää vain, miksi ma
 **Sijoitus:** $B = \dfrac{0{,}45\,\text{N}}{6{,}0\,\text{A} \cdot 0{,}25\,\text{m}} = \dfrac{0{,}45\,\text{N}}{1{,}5\,\text{A}\cdot\text{m}} = 0{,}30\,\text{T}$
 **Vastaus:** $0{,}30\,\text{T}$, kaksi merkitsevää numeroa kuten virrassa $6{,}0\,\text{A}$.
 **Järkevyys:** Tarkistus toisella pisteellä: kulmalla $30^\circ$ käyrä antaa noin $0{,}225\,\text{N}$, ja $$\begin{aligned} &0{,}225\,\text{N} \\ &: (6{,}0\,\text{A} \cdot 0{,}25\,\text{m} \cdot \sin 30^\circ) \\ &= 0{,}30\,\text{T} \end{aligned}$$. Arvo on magneetin raossa tavallinen.
+
+## fy7-4-L2-10
+**Kysytty:** keskimmäiseen johtimeen kohdistuvan kokonaisvoiman suunta
+**Periaate:** Rinnakkaiset samansuuntaiset virrat vetävät toisiaan puoleensa ja vastakkaissuuntaiset hylkivät. Kokonaisvoima on voimien vektorisumma.
+**Mallivastaus:** Vasemmassa ja keskimmäisessä johtimessa virrat ovat samansuuntaiset, joten vasen johdin vetää keskimmäistä vasemmalle. Oikeassa johtimessa virta on vastakkainen, joten se hylkii keskimmäistä eli työntää sitä vasemmalle. Voimat ovat samansuuntaiset, joten kokonaisvoima osoittaa vasemmalle.
+
+## fy7-4-L1-09
+**Kysytty:** syy siihen, että virtasilmukka alkaa pyöriä
+**Periaate:** Magneettikenttä kohdistaa virtajohtimeen voiman, jonka suunta kääntyy, kun virran suunta kääntyy. Kahdella vastakkaissuuntaisella voimalla, jotka eivät ole samalla suoralla, on vääntövaikutus.
+**Mallivastaus:** Sivuissa virta kulkee vastakkaisiin suuntiin, joten niihin kohdistuu vastakkaissuuntaiset voimat. Voimat vaikuttavat eri suorilla akselin eri puolilla, joten ne kääntävät silmukkaa.
+
+## fy7-4-L1-10
+**Kysytty:** kartion liikesuunta ja sen syy
+**Periaate:** Kaiuttimen puhekela on magneetin kentässä. Kelaan kohdistuva voima on kohtisuorassa virtaa ja kenttää vastaan, ja sen suunta kääntyy, kun virran suunta kääntyy.
+**Mallivastaus:** Kun paristo kytketään toisin päin, virta kulkee kelassa vastakkaiseen suuntaan. Magneetin kenttä ei muutu, joten voiman suunta kääntyy ja kartio siirtyy sisäänpäin.
+
+## fy7-4-L2-11
+**Kysytty:** keino, joka kääntää moottorin pyörimissuunnan
+**Periaate:** Silmukan sivuun kohdistuvan voiman suunta kääntyy, kun virran tai kentän suunta kääntyy. Jos molemmat käännetään, voiman suunta ei muutu.
+**Mallivastaus:** Kun johdot kytketään toisin päin, virran suunta kääntyy, mutta kenttä pysyy samana. Voimat ja niiden vääntövaikutus kääntyvät, joten moottori pyörii vastakkaiseen suuntaan. Kommutaattori vaihtaa edelleen silmukan virran suunnan joka puolikierroksella, joten pyöriminen jatkuu.

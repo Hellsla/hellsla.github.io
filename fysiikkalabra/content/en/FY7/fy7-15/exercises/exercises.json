@@ -175,6 +175,74 @@
         "mistakes": [
           {"value": 33.34, "feedback": "This angle is measured from the surface, or the ratio is inverted. Write Brewster's law and check which material the light comes from."}
         ]
+    },
+    {
+     "id": "fy7-15-L1-12",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A rope is shaken so that a transverse wave arises in it. The rope passes through a narrow vertical slit. A student shakes the rope first vertically and then horizontally. The slit corresponds to a polariser. What is observed behind the slit?",
+     "answer": "The vertical oscillation gets through, but the horizontal one stops at the slit.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The vertical oscillation gets through, but the horizontal one stops at the slit.",
+       "correct": true,
+       "feedback": "Correct: the slit lets through only one direction of oscillation. This is possible because the wave is transverse."
+      },
+      {
+       "text": "Both get through, because in both cases the wave travels towards the slit.",
+       "feedback": "What matters is not the direction of travel but the direction in which the rope oscillates."
+      },
+      {
+       "text": "The horizontal oscillation gets through, but the vertical one stops at the slit.",
+       "feedback": "Think about the direction in which the rope has room to move in a vertical slit."
+      },
+      {
+       "text": "Neither gets through, because a narrow slit stops all oscillations of the rope.",
+       "feedback": "The slit restricts the motion of the rope only sideways. The rope can oscillate along the slit."
+      }
+     ],
+     "hints": [
+      "In which direction can the rope move in the slit?"
+     ],
+     "figure": "fy7-15/rope-slit-task"
+    },
+    {
+     "id": "fy7-15-L1-13",
+     "level": 1,
+     "kind": [
+      "concept",
+      "reasoning"
+     ],
+     "text": "A student assumes for a moment that light is a longitudinal wave. The light of a lamp passes through two polarising films, and one of the films is rotated. What should be seen according to this assumption, and what is actually seen?",
+     "answer": "According to the assumption the brightness would not change, but in reality it does, so the assumption is wrong.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "According to the assumption the brightness would not change, but in reality it does, so the assumption is wrong.",
+       "correct": true,
+       "feedback": "Correct: a longitudinal wave would have no direction of oscillation that depends on the orientation of the film. The observed change shows that light is transverse."
+      },
+      {
+       "text": "According to the assumption the brightness would change, and that is also what is seen, so the assumption holds.",
+       "feedback": "The oscillation of a longitudinal wave is always in the direction of travel, so rotating the film would not affect it."
+      },
+      {
+       "text": "According to the assumption no light would get through at all, but in reality the brightness always stays the same.",
+       "feedback": "The brightness seen through the two films does not stay the same; it changes when one film is rotated."
+      },
+      {
+       "text": "According to the assumption the colour of the light would change, but in reality the colour stays the same, so the assumption is wrong.",
+       "feedback": "The assumption of a longitudinal wave does not predict a change of colour. What matters is whether the brightness changes when the film is rotated."
+      }
+     ],
+     "hints": [
+      "In which direction does a longitudinal wave oscillate? Does anything change for it when the film is rotated?"
+     ]
     }
   ],
   "level2": [
@@ -381,6 +449,39 @@
       "answer": "Light reflected from glass is partly polarised parallel to the surface of the glass. When the transmission direction of the filter is perpendicular to this direction of oscillation, the filter absorbs most of the reflection. The light from the goods is unpolarised, so the filter lets about half of it through whatever its position. After a quarter turn the transmission direction is parallel to the oscillation of the reflection, and the reflection passes again.",
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-15-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Four observations about light. Which of them shows specifically that light is a transverse wave?",
+     "answer": "When two polarising films one after the other are rotated relative to each other, the light coming through changes from bright to dark.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "When two polarising films one after the other are rotated relative to each other, the light coming through changes from bright to dark.",
+       "correct": true,
+       "feedback": "Correct: the orientation of a film matters only if the oscillation of light has a direction perpendicular to the direction of travel."
+      },
+      {
+       "text": "When laser light passes through two narrow slits, alternating bright and dark fringes form on the screen.",
+       "feedback": "This shows that light is a wave motion, but longitudinal waves, such as sound, also interfere."
+      },
+      {
+       "text": "When light passes through a very narrow slit, it spreads behind the slit also into directions that would be left in shadow.",
+       "feedback": "Diffraction shows wave motion, but it happens for both transverse and longitudinal waves."
+      },
+      {
+       "text": "When light passes from air into water, part of it is reflected from the surface and part is refracted into the water and changes direction.",
+       "feedback": "Reflection and refraction happen for longitudinal waves too, so the observation does not settle the type of wave."
+      }
+     ],
+     "hints": [
+      "Which of the observations could not happen for sound, which is a longitudinal wave?"
+     ]
     }
   ],
   "level3": [

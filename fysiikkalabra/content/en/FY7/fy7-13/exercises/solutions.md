@@ -322,3 +322,13 @@ x &= 1.00\,\text{m} \\
 &= 10.1\,\text{cm}
 \end{aligned}
 $$, and in the figure the inner edge is at about $10\,\text{cm}$. A grating with $250$ lines per millimetre is a common school grating.
+
+## fy7-13-L1-11
+**Find:** how a side maximum arises
+**Principle:** In diffraction light spreads from a narrow slit. A maximum arises in a direction where the path difference of neighbouring slits is a whole number of wavelengths.
+**Model answer:** Each slit spreads light in many directions because of diffraction, so the waves from different slits overlap. In the direction of the spot the path difference of neighbouring slits is a whole number of wavelengths, so the waves are in phase and reinforce each other.
+
+## fy7-13-L2-11
+**Find:** why the maxima of a grating are narrow
+**Principle:** In the direction of a maximum the waves from all the slits are in phase. In other directions the waves are out of phase.
+**Model answer:** In the direction of a maximum the wave from every slit arrives in phase. Even a little to the side the waves from different slits are out of phase, and when there are hundreds of slits, they cancel each other almost completely. Therefore the maxima are narrow and the spaces between them almost dark.

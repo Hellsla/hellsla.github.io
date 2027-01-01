@@ -325,6 +325,40 @@
       "answer": 52.2,
       "unit": "µT",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-1-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "The picture shows the field lines of a bar magnet, but the poles of the magnet are not marked. Point $P$ is near the right end of the magnet and point $Q$ is above the middle of the magnet. The magnetic field of the Earth is ignored. Which of the following statements is correct?",
+     "answer": "The right end is the north pole, and the field is stronger at point $P$ than at point $Q$.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The right end is the north pole, and the field is stronger at point $P$ than at point $Q$.",
+       "correct": true,
+       "feedback": "Correct: outside the magnet the lines leave the north pole, and densely packed lines show a strong field."
+      },
+      {
+       "text": "The left end is the north pole, and the field is stronger at point $P$ than at point $Q$.",
+       "feedback": "Look at the arrowheads to see from which end the lines come out. Outside the magnet they leave the north pole."
+      },
+      {
+       "text": "The right end is the north pole, and the field is stronger at point $Q$ than at point $P$.",
+       "feedback": "The poles are right. Now compare how densely the lines are packed at the two points."
+      },
+      {
+       "text": "The left end is the north pole, and the field is stronger at point $Q$ than at point $P$.",
+       "feedback": "Check both the direction of the arrows and the density of the lines. They tell different things: the poles and the strength of the field."
+      }
+     ],
+     "hints": [
+      "From which pole do the field lines leave outside the magnet, and what does the density of the lines tell you?"
+     ],
+     "figure": "fy7-1/magnet-unmarked"
     }
   ],
   "level3": [

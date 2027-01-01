@@ -122,6 +122,73 @@
       "mistakes": [
         {"value": 0.05, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."}
       ]
+    },
+    {
+     "id": "fy7-6-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Sauvamagneettia työnnetään ensin kohti ehjää kuparirengasta. Sitten sitä työnnetään samalla tavalla kohti rengasta, jossa on katkos. Ehjä rengas vastustaa magneetin liikettä, mutta katkaistu rengas ei vastusta. Mikä selittää eron?",
+     "answer": "Vain ehjässä renkaassa voi kiertää induktiovirta, jonka synnyttämiseen kuluu työntäjän tekemää työtä.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vain ehjässä renkaassa voi kiertää induktiovirta, jonka synnyttämiseen kuluu työntäjän tekemää työtä.",
+       "correct": true,
+       "feedback": "Oikein. Virta kulkee vain, jos sillä on suljettu reitti. Ilman suljettua virtatietä vastustavaa voimaa ei synny eikä energiaa siirry renkaaseen."
+      },
+      {
+       "text": "Katkaistun renkaan läpi kulkeva magneettivuo ei muutu, koska vuo pääsee ulos katkoksen kautta.",
+       "feedback": "Vuo renkaan rajaaman alueen läpi muuttuu kummassakin tapauksessa. Katkaistusta renkaasta puuttuu suljettu reitti, jota pitkin virta voisi kulkea."
+      },
+      {
+       "text": "Vain ehjä kuparirengas on ferromagneettinen, joten magneetti ja rengas vaikuttavat toisiinsa.",
+       "feedback": "Kupari ei ole ferromagneettista, oli rengas ehjä tai katkaistu. Voima syntyy renkaassa kulkevasta induktiovirrasta."
+      },
+      {
+       "text": "Ehjän renkaan induktiovirta vetää magneettia lähemmäs, joten työntäjä joutuu jarruttamaan sitä.",
+       "feedback": "Jos virta auttaisi liikettä, magneetti kiihtyisi itsestään. Silloin virta kasvaisi ilman energialähdettä. Lenzin lain mukaan virta vastustaa muutosta. Siksi rengas hylkii lähestyvää magneettia."
+      }
+     ],
+     "hints": [
+      "Kummassa renkaassa virta voi kiertää? Mistä virran energia on peräisin?"
+     ],
+     "figure": "fy7-6/two-rings-task"
+    },
+    {
+     "id": "fy7-6-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Minkä seuraavan laitteen toiminnassa hyödynnetään pyörrevirtoja?",
+     "answer": "Kuntopyörä, jonka vastus syntyy, kun pyörivä alumiinikiekko kulkee magneettien välistä.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Kuntopyörä, jonka vastus syntyy, kun pyörivä alumiinikiekko kulkee magneettien välistä.",
+       "correct": true,
+       "feedback": "Oikein. Liikkuvaan kiekkoon syntyy pyörrevirtoja. Ne vastustavat pyörimistä, eikä hankaavia jarrupaloja tarvita."
+      },
+      {
+       "text": "Jääkaapin ovi, jonka magneettinen tiiviste pitää oven kiinni.",
+       "feedback": "Tiivisteen magneetti vetää teräksistä runkoa puoleensa myös silloin, kun mikään ei liiku. Pyörrevirtoja syntyy vain, kun magneettivuo metallissa muuttuu."
+      },
+      {
+       "text": "Vedenkeitin, jonka pohjassa oleva vastus lämpenee, kun sen läpi johdetaan verkkovirta.",
+       "feedback": "Vastuksen virta johdetaan vastukseen johtimia pitkin. Pyörrevirrat ovat virtoja, jotka muuttuva magneettivuo indusoi eli synnyttää metallikappaleeseen. Näin käy esimerkiksi induktioliedellä kattilan pohjassa."
+      },
+      {
+       "text": "Kompassi, jonka magnetoitu neula kääntyy Maan magneettikentän suuntaan.",
+       "feedback": "Neula kääntyy, koska magneettikenttä vaikuttaa magnetoituun kappaleeseen. Kompassin toiminta ei vaadi indusoituvia virtoja."
+      }
+     ],
+     "hints": [
+      "Missä laitteessa metallikappaleen läpi kulkeva magneettivuo muuttuu?"
+     ]
     }
   ],
   "level2": [
@@ -326,6 +393,40 @@
       "answer": 100,
       "unit": "mW",
       "tolerance": 0.04
+    },
+    {
+     "id": "fy7-6-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Sauvamagneetti pudotetaan pystyasennossa vaakasuoran kuparirenkaan läpi. Rengas on kiinnitetty paikalleen. Ilmanvastusta ei oteta huomioon. Vertaa magneetin vauhtia renkaan alapuolella siihen vauhtiin, joka magneetilla olisi samassa kohdassa ilman rengasta. Miten vauhti eroaa, ja miksi?",
+     "answer": "Vauhti on pienempi, koska rengas jarruttaa magneettia sekä sen lähestyessä että loitotessa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vauhti on pienempi, koska rengas jarruttaa magneettia sekä sen lähestyessä että loitotessa.",
+       "correct": true,
+       "feedback": "Oikein. Rengas hylkii lähestyvää magneettia ja vetää loittonevaa eli poispäin menevää magneettia. Siksi voima on kummassakin vaiheessa ylöspäin."
+      },
+      {
+       "text": "Vauhti on sama, koska rengas hidastaa lähestyvää magneettia ja antaa saman vauhdin takaisin loittonevalle.",
+       "feedback": "Rengas vetää loittonevaa magneettia takaisinpäin eli ylöspäin, joten se ei anna vauhtia takaisin. Renkaan lämpeneminen vaatii energiaa. Tämä energia on pois magneetin liike-energiasta."
+      },
+      {
+       "text": "Vauhti on suurempi, koska loittonevaa magneettia rengas työntää alaspäin voimakkaammin kuin se ensin jarrutti.",
+       "feedback": "Lenzin lain mukaan induktiovirta vastustaa muutosta. Siksi rengas vetää loittonevaa magneettia puoleensa eikä työnnä sitä pois. Lisävauhti ja renkaan virta vaatisivat energiaa tyhjästä."
+      },
+      {
+       "text": "Vauhti on sama, koska kupari ei ole ferromagneettista eikä siksi vaikuta putoavaan magneettiin.",
+       "feedback": "Voima ei vaadi ferromagneettista ainetta. Putoava magneetti muuttaa renkaan läpi kulkevaa vuota. Silloin johtavaan renkaaseen syntyy induktiovirta."
+      }
+     ],
+     "hints": [
+      "Mieti voiman suunta erikseen renkaan ylä- ja alapuolella. Mieti sitten, mihin potentiaalienergia muuttuu."
+     ],
+     "figure": "fy7-6/falling-magnet-task"
     }
   ],
   "level3": [

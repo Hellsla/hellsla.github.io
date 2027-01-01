@@ -239,3 +239,13 @@ The correct angle of refraction is $\alpha_2 \approx 49.5^\circ$, three signific
 **Substitution:** $k = \dfrac{0.90 - 0.30}{0.60 - 0.20} = \dfrac{0.60}{0.40} = 1.50$, so $n_2 = 1.50 \cdot 1.00 = 1.50$. Then $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 35.0^\circ}{1.50} = \dfrac{0.5736}{1.50} = 0.3824$, so $\alpha_2 = 22.5^\circ$
 **Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.5^\circ$.
 **Reasonableness:** The refractive index is close to the table value of acrylic, $1.49$, and the $1.50$ read from the graph is within reading accuracy. The angle of refraction is smaller than the angle of incidence $35.0^\circ$, as it must be when entering a denser medium.
+
+## fy7-10-L1-10
+**Find:** why the direction of travel of light changes at the boundary between glass and air
+**Principle:** Refraction is caused by the change in the speed of light at the boundary.
+**Model answer:** One end of a wavefront arriving at a slant reaches the air before the other. In air it travels faster while the other end is still travelling more slowly in glass. Therefore the front turns, and the ray is refracted away from the normal.
+
+## fy7-10-L2-10
+**Find:** the path of the ray when the glass and the liquid have the same refractive index
+**Principle:** Refraction is caused by the change in the speed of light, and the speed in a material is $v = \tfrac{c}{n}$.
+**Model answer:** The speed of light in both the liquid and the glass is $v = \dfrac{3.00 \cdot 10^{8}\,\text{m/s}}{1.47} \approx 2.04 \cdot 10^{8}\,\text{m/s}$. The speed does not change, so the ray continues straight on. The law of refraction gives the same result: when $n_1 = n_2$, the angle of refraction is equal to the angle of incidence.

@@ -265,3 +265,28 @@ In a base that conducts very well (aluminium, copper) the field of the eddy curr
 **Substitution:** $a = \dfrac{10\,\text{dB} \cdot 0.301}{10\,\text{km}} = 0.301\,\text{dB/km}$. At the length $70\,\text{km}$: $A = 0.301\,\text{dB/km} \cdot 70\,\text{km} = 21.07\,\text{dB}$ and $\dfrac{P}{P_0} = 10^{-21.07 / 10} = 0.00782 = 0.78\,\%$.
 **Answer:** $0.78\,\%$, two significant figures; the attenuation coefficient is about $0.30\,\text{dB/km}$.
 **Reasonableness:** The length $70\,\text{km}$ is $7$ halving distances, so the power is $0.5^{7} = 0.0078$, that is $0.78\,\%$. The graph ends at $40\,\text{km}$, where about $6\,\%$ remains, so a smaller value at $70\,\text{km}$ is right.
+
+## fy7-16-L1-09
+**Find:** how a voltage arises without a wire
+**Principle:** A changing magnetic flux induces a voltage in a conducting loop.
+**Model answer:** An alternating current flows in the transmitter coil and produces an alternating magnetic field. Part of its flux passes through the receiver coil. Because the flux changes all the time, an alternating voltage is induced in the receiver coil.
+
+## fy7-16-L2-11
+**Find:** what a coil running on direct current does to the base of the pan
+**Principle:** In induction a voltage arises when the flux changes. Eddy currents change electrical energy into internal energy of the base.
+**Model answer:** The magnetic field and flux of a steady direct current stay constant. No voltage is induced in the base and no eddy currents arise, so the base does not heat up by induction. That is why the hob uses a rapidly alternating current.
+
+## fy7-16-L1-10
+**Find:** why charging becomes weaker when the phone is moved to the side
+**Principle:** The peak value of the voltage of the receiver coil is $e_0 = N \cdot 2\pi f \cdot \Phi_0$. When $N$ and $f$ stay the same, the voltage depends on the peak value of the flux $\Phi_0$.
+**Model answer:** The field of the transmitter coil is strongest over the coil. When only part of the receiver coil is over it, the flux through the coil is smaller. Then $\Phi_0$ and with it the voltage $e_0$ decrease.
+
+## fy7-16-L2-12
+**Given:** $N = 12$, $f = 130\,\text{kHz}$, $\Phi_0 = 0.090\,\mu\text{Wb}$ at a distance of $16\,\text{mm}$ (at a distance of $4.0\,\text{mm}$ $0.60\,\mu\text{Wb}$), limit $1.0\,\text{V}$
+**Find:** peak value of the voltage $e_0$ at a distance of $16\,\text{mm}$, whether the phone charges, and an explanation
+**Principle:** A changing flux induces a voltage in the receiver coil. For a sinusoidally varying flux the peak value is proportional to the peak value of the flux.
+**Formula:** $e_0 = N \cdot 2\pi f \cdot \Phi_0$
+**Conversions:** $f = 1.30 \cdot 10^{5}\,\text{Hz}$, $\Phi_0 = 9.0 \cdot 10^{-8}\,\text{Wb}$
+**Substitution:** $e_0 = 12 \cdot 2\pi \cdot 1.30 \cdot 10^{5}\,\text{Hz} \cdot 9.0 \cdot 10^{-8}\,\text{Wb} = 0.882\,\text{V}$
+**Answer:** $e_0 \approx 0.88\,\text{V}$. The phone does not charge, because the voltage is below $1.0\,\text{V}$. Farther away fewer field lines pass through the receiver coil, so the flux and the voltage are smaller.
+**Reasonableness:** The flux at $16\,\text{mm}$ is $15\,\%$ of the flux at $4.0\,\text{mm}$. So the voltage must be $15\,\%$ of the voltage obtained at $4.0\,\text{mm}$ ($5.9\,\text{V}$), that is, about $0.88\,\text{V}$.

@@ -175,6 +175,74 @@
         "mistakes": [
           {"value": 33.34, "feedback": "Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee."}
         ]
+    },
+    {
+     "id": "fy7-15-L1-12",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Köyttä heilutetaan niin, että siihen syntyy poikittainen aalto. Köysi kulkee kapean pystysuoran raon läpi. Opiskelija heiluttaa köyttä ensin pystysuunnassa ja sitten vaakasuunnassa. Rako vastaa polarisaattoria. Mitä raon takana havaitaan?",
+     "answer": "Pystysuuntainen värähtely pääsee läpi, mutta vaakasuuntainen pysähtyy rakoon.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Pystysuuntainen värähtely pääsee läpi, mutta vaakasuuntainen pysähtyy rakoon.",
+       "correct": true,
+       "feedback": "Oikein: rako päästää läpi vain yhden värähtelysuunnan. Tämä on mahdollista, koska aalto on poikittainen."
+      },
+      {
+       "text": "Molemmat pääsevät läpi, koska aalto etenee kummassakin tapauksessa raon suuntaan.",
+       "feedback": "Ratkaisevaa ei ole etenemissuunta vaan se, mihin suuntaan köysi värähtelee."
+      },
+      {
+       "text": "Vaakasuuntainen värähtely pääsee läpi, mutta pystysuuntainen pysähtyy rakoon.",
+       "feedback": "Mieti, mihin suuntaan köysi mahtuu liikkumaan pystysuorassa raossa."
+      },
+      {
+       "text": "Kumpikaan ei pääse läpi, koska kapea rako pysäyttää kaikki köyden värähtelyt.",
+       "feedback": "Rako rajoittaa köyden liikettä vain sivusuunnassa. Raon suuntaan köysi voi värähdellä."
+      }
+     ],
+     "hints": [
+      "Mihin suuntaan köysi voi liikkua raossa?"
+     ],
+     "figure": "fy7-15/rope-slit-task"
+    },
+    {
+     "id": "fy7-15-L1-13",
+     "level": 1,
+     "kind": [
+      "concept",
+      "reasoning"
+     ],
+     "text": "Opiskelija olettaa hetkeksi, että valo olisi pitkittäistä aaltoa. Lampun valo kulkee kahden polarisaattorikalvon läpi, ja toista kalvoa kierretään. Mitä tämän oletuksen mukaan pitäisi nähdä, ja mitä todellisuudessa nähdään?",
+     "answer": "Oletuksen mukaan kirkkaus ei muuttuisi, mutta todellisuudessa se muuttuu, joten oletus on väärä.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Oletuksen mukaan kirkkaus ei muuttuisi, mutta todellisuudessa se muuttuu, joten oletus on väärä.",
+       "correct": true,
+       "feedback": "Oikein: pitkittäisellä aallolla ei olisi kalvon asennosta riippuvaa värähtelysuuntaa. Havaittu muutos osoittaa valon poikittaiseksi."
+      },
+      {
+       "text": "Oletuksen mukaan kirkkaus muuttuisi, ja niin myös nähdään, joten oletus pitää paikkansa.",
+       "feedback": "Pitkittäisen aallon värähtely on aina etenemissuunnassa, joten kalvon kiertäminen ei vaikuttaisi siihen."
+      },
+      {
+       "text": "Oletuksen mukaan valo ei pääsisi lainkaan läpi, mutta todellisuudessa kirkkaus pysyy aina samana.",
+       "feedback": "Kahden kalvon läpi näkyvä kirkkaus ei pysy samana, vaan se muuttuu, kun toista kalvoa kierretään."
+      },
+      {
+       "text": "Oletuksen mukaan valon väri muuttuisi, mutta todellisuudessa väri pysyy samana, joten oletus on väärä.",
+       "feedback": "Pitkittäisen aallon oletus ei ennusta värin muutosta. Ratkaisevaa on, muuttuuko kirkkaus, kun kalvoa kierretään."
+      }
+     ],
+     "hints": [
+      "Mihin suuntaan pitkittäinen aalto värähtelee? Muuttuuko mikään sen kannalta, kun kalvoa kierretään?"
+     ]
     }
   ],
   "level2": [
@@ -381,6 +449,39 @@
       "answer": "Lasista heijastunut valo on osittain polarisoitunutta lasin pinnan suuntaisesti. Kun suodattimen läpäisysuunta on kohtisuorassa tätä värähtelysuuntaa vastaan, suodatin absorboi suurimman osan heijastuksesta. Tavaroista tuleva valo on polarisoimatonta, joten suodatin päästää siitä noin puolet läpi asennosta riippumatta. Neljänneskierroksen jälkeen läpäisysuunta on heijastuksen värähtelysuunnan suuntainen, ja heijastus pääsee taas läpi.",
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-15-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Neljä havaintoa valosta. Mikä niistä osoittaa nimenomaan, että valo on poikittaista aaltoa?",
+     "answer": "Kun kahta peräkkäistä polarisaattorikalvoa kierretään toisiinsa nähden, läpi tuleva valo muuttuu kirkkaasta pimeäksi.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Kun kahta peräkkäistä polarisaattorikalvoa kierretään toisiinsa nähden, läpi tuleva valo muuttuu kirkkaasta pimeäksi.",
+       "correct": true,
+       "feedback": "Oikein: kalvon asennolla on merkitystä vain, jos valon värähtelyllä on suunta etenemissuuntaa vastaan kohtisuorassa."
+      },
+      {
+       "text": "Kun laservalo kulkee kahden kapean raon läpi, varjostimelle syntyy vuorotellen kirkkaita ja tummia juovia.",
+       "feedback": "Tämä osoittaa valon aaltoliikkeeksi, mutta myös pitkittäiset aallot, kuten ääni, interferoivat."
+      },
+      {
+       "text": "Kun valo kulkee hyvin kapean raon läpi, se leviää raon taakse myös suuntiin, jotka jäisivät varjoon.",
+       "feedback": "Diffraktio osoittaa aaltoliikkeen, mutta sitä tapahtuu sekä poikittaisille että pitkittäisille aalloille."
+      },
+      {
+       "text": "Kun valo tulee ilmasta veteen, osa siitä heijastuu pinnasta ja osa taittuu veteen ja muuttaa suuntaa.",
+       "feedback": "Heijastumista ja taittumista tapahtuu myös pitkittäisille aalloille, joten havainto ei ratkaise aallon tyyppiä."
+      }
+     ],
+     "hints": [
+      "Mikä havainnoista ei voisi toteutua äänelle, joka on pitkittäistä aaltoa?"
+     ]
     }
   ],
   "level3": [

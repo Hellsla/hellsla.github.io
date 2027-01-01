@@ -217,3 +217,18 @@ Jos induktiovirta vahvistaisi vuon kasvua, rengas ja käämi vetäisivät toisia
 **Sijoitus:** $mg = 0{,}045\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}44145\,\text{N}$ ja $v = \dfrac{0{,}44145\,\text{N}}{1{,}6\,\text{N}\cdot\text{s/m}} = 0{,}2759\,\text{m/s}$
 **Vastaus:** $0{,}28\,\text{m/s}$, kaksi merkitsevää numeroa kuten massassa $45\,\text{g}$.
 **Järkevyys:** Tarkistus kuvaajasta: paino $0{,}44\,\text{N}$ on suoralla kohdassa, jossa vauhti on hieman alle $0{,}30\,\text{m/s}$, kuten pitääkin. Kevyempi $20\,\text{g}$:n magneetti putoaisi hitaammin: $v = 0{,}1962\,\text{N} : 1{,}6\,\text{N}\cdot\text{s/m} = 0{,}12\,\text{m/s}$. Painavampi magneetti putoaa nopeammin, koska tasaiseen vauhtiin tarvitaan silloin suurempi jarruttava voima.
+
+## fy7-6-L1-09
+**Kysytty:** miksi vain ehjä rengas vastustaa magneetin liikettä
+**Periaate:** Lenzin lain mukaan induktiovirta vastustaa muutosta, joka sen synnyttää. Energia säilyy, joten virran energian on tultava tehdystä työstä.
+**Mallivastaus:** Ehjässä renkaassa on suljettu virtatie, ja vuon muutos synnyttää virran, jonka magneettikenttä vastustaa magneetin liikettä. Työntäjä tekee työtä tätä voimaa vastaan, ja työ muuttuu virran kautta renkaan sisäenergiaksi. Katkaistussa renkaassa virta ei pääse kiertämään, joten voimaa ei synny.
+
+## fy7-6-L2-10
+**Kysytty:** vauhdin ero renkaan alapuolella ja sen syy
+**Periaate:** Induktiovirta vastustaa vuon muutosta, ja energia säilyy.
+**Mallivastaus:** Lähestyvä magneetti kasvattaa renkaan läpi kulkevaa vuota, ja rengas hylkii sitä. Loittoneva magneetti pienentää vuota, ja rengas vetää sitä. Molemmat voimat ovat ylöspäin. Osa potentiaalienergian vähenemisestä muuttuu induktiovirran kautta renkaan sisäenergiaksi, joten liike-energiaa jää vähemmän kuin ilman rengasta.
+
+## fy7-6-L1-10
+**Kysytty:** laite, joka hyödyntää pyörrevirtoja
+**Periaate:** Pyörrevirtoja syntyy metallikappaleeseen, kun sen läpi kulkeva magneettivuo muuttuu.
+**Mallivastaus:** Kuntopyörän pyörivä alumiinikiekko liikkuu magneettien ohi, joten kiekon kohdissa vuo muuttuu koko ajan. Syntyvät pyörrevirrat jarruttavat kiekkoa, kuten induktiojarrussa.

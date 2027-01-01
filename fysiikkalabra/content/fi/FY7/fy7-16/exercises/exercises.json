@@ -104,6 +104,72 @@
       "mistakes": [
         {"value": 30.1, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteeseen?"}
       ]
+    },
+    {
+     "id": "fy7-16-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Miten langaton laturi saa aikaan jännitteen puhelimen vastaanotinkäämiin, vaikka käämien välillä ei ole johdinta?",
+     "answer": "Lähetinkäämin vaihtovirta synnyttää muuttuvan magneettikentän, ja muuttuva vuo indusoi jännitteen vastaanotinkäämiin.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Lähetinkäämin vaihtovirta synnyttää muuttuvan magneettikentän, ja muuttuva vuo indusoi jännitteen vastaanotinkäämiin.",
+       "correct": true,
+       "feedback": "Oikein: vaihtovirta muuttaa vuota koko ajan, ja vuon muutos indusoi vastaanotinkäämiin jännitteen."
+      },
+      {
+       "text": "Lähetinkäämin tasavirta synnyttää tasaisen magneettikentän, ja voimakas vuo indusoi jännitteen vastaanotinkäämiin.",
+       "feedback": "Tasaisesta virrasta syntyvä vuo ei muutu, joten jännitettä ei indusoidu, olipa kenttä kuinka voimakas tahansa."
+      },
+      {
+       "text": "Lähetinkäämin elektronit siirtyvät ohuen ilmaraon ja muovin yli vastaanotinkäämiin ja kulkevat siitä akkuun.",
+       "feedback": "Ilma ja muovi eivät johda virtaa tässä laitteessa, eikä elektroneja siirry käämistä toiseen."
+      },
+      {
+       "text": "Lähetinkäämi lämpenee, ja sen lämpösäteily muuttuu puhelimen takakuoren alla olevassa käämissä sähköksi.",
+       "feedback": "Lämpeneminen on laturin hukkaa. Energia siirtyy muuttuvan magneettikentän välityksellä."
+      }
+     ],
+     "hints": [
+      "Mieti, mitä magneettivuolle on tapahduttava, jotta käämiin indusoituu jännite."
+     ]
+    },
+    {
+     "id": "fy7-16-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Puhelin on langattoman laturin päällä, mutta se siirretään sivuun niin, että vain osa vastaanotinkäämistä on lähetinkäämin kohdalla. Korkeus, virta ja taajuus pysyvät samoina. Miksi lataus heikkenee?",
+     "answer": "Vastaanotinkäämin läpi kulkeva vuo on pienempi, joten myös indusoituva jännite on pienempi.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vastaanotinkäämin läpi kulkeva vuo on pienempi, joten myös indusoituva jännite on pienempi.",
+       "correct": true,
+       "feedback": "Oikein: sivuun siirretyn käämin läpi kulkee vähemmän lähetinkäämin kenttäviivoja."
+      },
+      {
+       "text": "Kentän taajuus on käämin reunalla pienempi, joten vuo muuttuu siellä hitaammin.",
+       "feedback": "Taajuus on joka kohdassa sama kuin lähetinkäämin virran taajuus."
+      },
+      {
+       "text": "Käämien välillä ei ole enää kosketusta, joten elektronit eivät pääse siirtymään.",
+       "feedback": "Elektroneja ei siirry käämistä toiseen missään asennossa. Energia siirtyy muuttuvan magneettikentän välityksellä."
+      },
+      {
+       "text": "Vain laturin kohdalla olevat kierrokset ovat enää osa puhelimen virtapiiriä.",
+       "feedback": "Käämi on edelleen kokonaan kytketty piiriin. Muuttunut on sen läpi kulkeva vuo."
+      }
+     ],
+     "hints": [
+      "Mieti, kuinka moni lähetinkäämin kenttäviiva kulkee nyt vastaanotinkäämin läpi."
+     ]
     }
   ],
   "level2": [
@@ -315,6 +381,64 @@
         "graph",
         "data"
       ]
+    },
+    {
+     "id": "fy7-16-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Keksijä syöttää induktiolieden kelaan tasaista tasavirtaa. Kattilassa on vettä, ja sen pohja on ferromagneettista terästä. Lämpeneekö kattilan pohja induktion avulla, kun virta on tasaantunut?",
+     "answer": "Pohja ei lämpene induktiolla, koska vuo ei muutu eikä pohjaan siksi synny pyörrevirtoja.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Pohja ei lämpene induktiolla, koska vuo ei muutu eikä pohjaan siksi synny pyörrevirtoja.",
+       "correct": true,
+       "feedback": "Oikein: pyörrevirrat syntyvät vain, kun pohjan läpi kulkeva vuo muuttuu."
+      },
+      {
+       "text": "Pohja lämpenee kuten ennenkin, koska kelan magneettikenttä kulkee lasin läpi kattilan pohjaan.",
+       "feedback": "Kentän olemassaolo ei riitä. Induktio vaatii, että vuo muuttuu."
+      },
+      {
+       "text": "Pohja lämpenee voimakkaammin, koska tasavirran synnyttämä kenttä osoittaa koko ajan samaan suuntaan.",
+       "feedback": "Muuttumaton vuo ei indusoi jännitettä pohjaan, joten pyörrevirtoja ei synny."
+      },
+      {
+       "text": "Pohja lämpenee, koska teräs on ferromagneettista ja magnetoituu kelan kentässä.",
+       "feedback": "Teräs magnetoituu, mutta muuttumaton vuo ei indusoi pohjaan jännitettä eikä pyörrevirtoja."
+      }
+     ],
+     "hints": [
+      "Mieti, millä ehdolla pohjaan indusoituu jännite."
+     ]
+    },
+    {
+     "id": "fy7-16-L2-12",
+     "level": 2,
+     "text": "Puhelimen vastaanotinkäämissä on $12$ kierrosta, ja laturin taajuus on $130\\,\\text{kHz}$. Yhden kierroksen läpi kulkeva vuo vaihtelee sinimuotoisesti. Sen huippuarvo on $0{,}60\\,\\mu\\text{Wb}$, kun puhelin on $4{,}0\\,\\text{mm}$:n päässä laturista, ja $0{,}090\\,\\mu\\text{Wb}$, kun etäisyys on $16\\,\\text{mm}$. Puhelin latautuu, jos jännitteen huippuarvo on vähintään $1{,}0\\,\\text{V}$. Kuinka suuri jännitteen huippuarvo on $16\\,\\text{mm}$:n päässä? Anna vastaus voltteina. Päättele myös, latautuuko puhelin siellä. Mieti lopuksi, miksi jännite muuttuu etäisyyden mukana.",
+     "answer": 0.88,
+     "unit": "V",
+     "tolerance": 0.02,
+     "mistakes": [
+      {
+       "value": 5.9,
+       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+      },
+      {
+       "value": 0.074,
+       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+      },
+      {
+       "value": 0.14,
+       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+      }
+     ],
+     "hints": [
+      "Käytä vaihtojännitteen huippuarvon kaavaa ja valitse oikean etäisyyden vuo."
+     ]
     }
   ],
   "level3": [

@@ -252,3 +252,23 @@ The electrons do move upwards, but their negative charge turns the force back, s
 **Substitution:** $B = \dfrac{0.45\,\text{N}}{6.0\,\text{A} \cdot 0.25\,\text{m}} = \dfrac{0.45\,\text{N}}{1.5\,\text{A}\cdot\text{m}} = 0.30\,\text{T}$
 **Answer:** $0.30\,\text{T}$, two significant figures like the current $6.0\,\text{A}$.
 **Reasonableness:** Check with another point: at $30^\circ$ the curve gives about $0.225\,\text{N}$, and $$\begin{aligned} &0.225\,\text{N} \\ &: (6.0\,\text{A} \cdot 0.25\,\text{m} \cdot \sin 30^\circ) \\ &= 0.30\,\text{T} \end{aligned}$$. The value is common in the gap of a magnet.
+
+## fy7-4-L2-10
+**Find:** the direction of the total force on the middle wire
+**Principle:** Parallel currents in the same direction attract each other and currents in opposite directions repel. The total force is the vector sum of the forces.
+**Model answer:** The currents in the left and middle wires are in the same direction, so the left wire pulls the middle one to the left. The current in the right wire is in the opposite direction, so it repels the middle one, that is, pushes it to the left. The forces are in the same direction, so the total force points to the left.
+
+## fy7-4-L1-09
+**Find:** the reason why the current loop starts to rotate
+**Principle:** A magnetic field exerts on a current-carrying wire a force whose direction is reversed when the direction of the current is reversed. Two forces in opposite directions that do not act along the same line have a turning effect.
+**Model answer:** The current flows in opposite directions in the sides, so forces in opposite directions act on them. The forces act along different lines on different sides of the axle, so they turn the loop.
+
+## fy7-4-L1-10
+**Find:** the direction of motion of the cone and its cause
+**Principle:** The voice coil of a loudspeaker is in the field of a magnet. The force on the coil is perpendicular to the current and the field, and its direction is reversed when the direction of the current is reversed.
+**Model answer:** When the battery is connected the other way round, the current in the coil flows in the opposite direction. The field of the magnet does not change, so the direction of the force is reversed and the cone moves inwards.
+
+## fy7-4-L2-11
+**Find:** a method that reverses the direction of rotation of the motor
+**Principle:** The direction of the force on a side of the loop is reversed when the direction of the current or of the field is reversed. If both are reversed, the direction of the force does not change.
+**Model answer:** When the leads are connected the other way round, the direction of the current is reversed but the field stays the same. The forces and their turning effect are reversed, so the motor rotates in the opposite direction. The commutator still reverses the direction of the current in the loop every half turn, so the rotation continues.

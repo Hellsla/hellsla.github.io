@@ -154,6 +154,39 @@
           "feedback": "Here the wavelength has been assumed to become longer in the film. Light slows down in the film to the speed $c : n$ and the frequency stays the same, so the wavelength becomes shorter, $\\lambda : n$."
         }
       ]
+    },
+    {
+     "id": "fy7-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A soap film in air is much thinner than the wavelength of visible light, and light strikes it at normal incidence. Why does the film look almost black in reflected light, although the path difference of the reflected waves is almost zero?",
+     "answer": "Only the wave reflected from the upper surface is inverted, so the waves are in opposite phase and cancel each other.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Only the wave reflected from the upper surface is inverted, so the waves are in opposite phase and cancel each other.",
+       "correct": true,
+       "feedback": "Correct: one reflection inverts the wave, and because the path difference is almost zero, the waves cancel each other."
+      },
+      {
+       "text": "Both reflected waves are inverted, and the two inversions together make the waves cancel each other.",
+       "feedback": "Two inversions would bring the waves into the same phase. Besides, the wave is not inverted at the lower surface, because behind the surface is air, whose refractive index is smaller."
+      },
+      {
+       "text": "A film this thin absorbs all the light that arrives at it, so nothing is reflected from either surface.",
+       "feedback": "A soap film absorbs hardly any visible light. Both surfaces reflect a small part of the light, but the reflected waves cancel each other and the light goes through the film."
+      },
+      {
+       "text": "Because of the almost zero path difference the waves reinforce each other, but the eye cannot see light reflected from such a thin film.",
+       "feedback": "The eye sees light regardless of the thickness of the film. Check whether the waves really are in the same phase when the inversions on reflection are taken into account."
+      }
+     ],
+     "hints": [
+      "Check for each surface separately whether the material behind it has a greater or a smaller refractive index."
+     ]
     }
   ],
   "level2": [
@@ -381,6 +414,39 @@
           "feedback": "The answer is asked in metres, so nanometres are converted: $99.6\\,\\text{nm} = 99.6\\cdot10^{-9}\\,\\text{m}$ and $99.6\\cdot10^{-9}\\,\\text{m} = 9.96\\cdot10^{-8}\\,\\text{m}$."
         }
       ]
+    },
+    {
+     "id": "fy7-14-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A soap film in a vertical frame shows horizontal coloured stripes in white light, and the stripes move slowly downwards. What explains the stripes and their motion?",
+     "answer": "The thickness of the film varies with height, each thickness reinforces different colours, and the thickness changes as the water drains.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The thickness of the film varies with height, each thickness reinforces different colours, and the thickness changes as the water drains.",
+       "correct": true,
+       "feedback": "Correct: a stripe runs along the points where the thickness is the same, and it moves as the soapy water drains and evaporates."
+      },
+      {
+       "text": "The film refracts different colours in different directions like a prism, and the stripes move as the viewing direction gradually changes.",
+       "feedback": "The colours arise from the interference of reflections from the two surfaces of the film, not from refraction in different directions."
+      },
+      {
+       "text": "The soapy water contains coloured substances that sink because of their weight and take the colours with them.",
+       "feedback": "Soapy water is colourless. The colours arise when some wavelengths of light are strengthened and others weakened."
+      },
+      {
+       "text": "The film is equally thick everywhere, but its refractive index increases downwards as soap collects in the lower part of the film.",
+       "feedback": "Gravity makes the water drain downwards, so the thickness of the film is not the same everywhere. The stripes arise from differences in thickness."
+      }
+     ],
+     "hints": [
+      "Think about what gravity does to the soapy water and which quantity the reinforced wavelength depends on."
+     ]
     }
   ],
   "level3": [

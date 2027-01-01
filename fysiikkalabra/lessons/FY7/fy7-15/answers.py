@@ -48,4 +48,5 @@ _mx, _my = sum(_X) / 7, sum(_Y) / 7
 _b = sum((u - _mx) * (v - _my) for u, v in zip(_X, _Y)) / sum((u - _mx) ** 2 for u in _X); _a0 = _my - _b * _mx
 a["fy7-15-L2-08"] = degrees(acos(sqrt((200 - _a0) / _b)))
 # L2-09 (words, core; teacher 2026-11-16): a polarising filter dims the partly polarised reflection from window glass; light from the goods is unpolarised, so about half passes in every position; a quarter turn lets the reflection through again
+# Work queue 115.B (learning guidance): fy7-15-L1-12, fy7-15-L1-13, fy7-15-L2-10 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
