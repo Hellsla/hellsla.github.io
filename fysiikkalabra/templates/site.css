@@ -1740,10 +1740,12 @@ strong.kc-ready{font-weight:inherit}
 .kc-pick{width:48px;padding:0!important;border:2px solid var(--line);background:var(--surface);color:transparent;border-radius:999px!important}
 .kc-pick[aria-pressed="true"]{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
 .kc-topic.is-chosen .kc-topic-main{border-color:var(--accent-deep)}
-.kc-startbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 0}
+/* the start row and the hint share one cell, so nothing below moves when a topic is picked (115.F) */
+.kc-startslot{display:grid;align-items:start}.kc-startslot>*{grid-area:1/1}
+.kc-startbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 0}.kc-startbar[hidden]{visibility:hidden}
 .kc-start{border:1px solid var(--accent-deep);background:var(--accent-deep);color:#fff}
 .kc-clear{border:1px solid var(--line);background:var(--surface);color:var(--ink-2)}
-.kc-tip{font-size:var(--fs-small);color:var(--ink-2);margin:.8rem 0 0}
+.kc-tip{font-size:var(--fs-small);color:var(--ink-2);margin:.8rem 0 0}.kc-tip[hidden]{display:block;visibility:hidden}
 .kc-mode{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 0}
 .kc-mode button{border:1px solid var(--line);background:var(--surface);color:var(--ink-2)}
 .kc-mode button[aria-pressed="true"]{border-color:var(--accent-deep);background:var(--accent-soft);color:var(--accent-deep)}

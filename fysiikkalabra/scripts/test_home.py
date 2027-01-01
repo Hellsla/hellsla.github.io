@@ -593,6 +593,22 @@ with sync_playwright() as pw:
         expect(f"Käsitetakomo: {what}", pg.evaluate(f"!!document.querySelector('{sel}') && document.querySelector('.kc-static').hidden"), q)
     found = pg.evaluate(JS); expect("Käsitetakomo at 360 px: no sideways scroll, header on one row", not found, found)
     pg.close()
+    # 115.F: the start row of combined topics shows only when a topic is selected, and nothing under it moves
+    shown = "[...document.querySelectorAll('.kc-start, .kc-clear')].filter(e => e.checkVisibility({visibilityProperty: true})).length"
+    place = "Math.round(document.querySelector('.kc-mode').getBoundingClientRect().top + scrollY)"
+    on_pick = "document.activeElement === document.querySelector('.kc-pick')"
+    for page in [("" if l == i18n.SOURCE else l + "/") + "kasitteet.html" for l in i18n.languages()] + ["ke/kasitteet.html"]:
+        if not (SITE / page).is_file(): continue
+        for w in (390, 1280):
+            pg = b.new_page(viewport={"width": w, "height": 900}); pg.goto(URL + page); pg.wait_for_timeout(250)
+            pg.click(".kc-tile:not([disabled]) >> nth=0"); pg.wait_for_selector(".kc-pick")
+            at = pg.evaluate(place); none = pg.evaluate(shown)
+            pg.click(".kc-pick >> nth=0"); one = pg.evaluate(shown), pg.evaluate(place)
+            pg.click(".kc-pick >> nth=0"); again = pg.evaluate(shown)
+            expect(f"{page} at {w} px: Aloita and Tyhjennä show only with a topic selected, and what is under them does not move", (none, one, again) == (0, (2, at), 0), (none, one, again, at))
+            pg.click(".kc-pick >> nth=0"); pg.focus(".kc-clear"); pg.keyboard.press("Enter")
+            expect(f"{page} at {w} px: Tyhjennä with the keyboard clears the choice and leaves the focus on the topic that was chosen", pg.evaluate(shown) == 0 and pg.evaluate(on_pick) and pg.get_attribute(".kc-pick >> nth=0", "aria-pressed") == "false", pg.evaluate("document.activeElement.className"))
+            pg.close()
     # work queue 8d: a long concept-card title breaks only at a syllable, with a hyphen, and the card's lang matches its text
     BREAKS = """() => { const bad = []; const doc = document;
       for (const f of doc.querySelectorAll('.kc-study .kc-card .kc-front, .kc-topic-label, .kc-tile-name, .kc-dl dt')) {

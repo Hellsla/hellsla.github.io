@@ -400,9 +400,12 @@
         const cs = m.kortit.filter((c) => chosen.has(c.aihe));
         study(code, cs, ids.length === 1 ? m.aiheet.find((a) => a.id === ids[0]).nimi : t('topics_n', { n: ids.length }), { moduuli: code, aihe: ids.join(',') });
       });
-      clr.addEventListener('click', () => { chosen.clear(); list.querySelectorAll('.kc-pick').forEach((p) => p.setAttribute('aria-pressed', 'false'));
+      clr.addEventListener('click', (e) => {   // the row hides with the button pressed: the focus goes to the first topic that was chosen
+        const first = list.querySelector('.kc-pick[aria-pressed="true"]'); if (first) first.focus({ preventScroll: e.detail > 0 });
+        chosen.clear(); list.querySelectorAll('.kc-pick').forEach((p) => p.setAttribute('aria-pressed', 'false'));
         list.querySelectorAll('.is-chosen').forEach((r) => r.classList.remove('is-chosen')); sync(); });
-      screen.append(list, bar, tip, modeGroup()); maths(list); sync();
+      const slot = el('div', 'kc-startslot'); slot.append(bar, tip);
+      screen.append(list, slot, modeGroup()); maths(list); sync();
       return { chosen, list, start, sync };
     };
 
