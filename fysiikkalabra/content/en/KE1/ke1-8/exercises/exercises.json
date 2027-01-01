@@ -76,11 +76,11 @@
       "mistakes": [
         {
           "value": 0.05,
-          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Write in the units."
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
         },
         {
           "value": 20.0,
-          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Write in the units."
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
         }
       ]
     },
@@ -261,11 +261,11 @@
         },
         {
           "value": 4.383,
-          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Write in the units."
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
         },
         {
           "value": 0.0051335,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 6.897,
@@ -315,7 +315,7 @@
       "mistakes": [
         {
           "value": 87.66,
-          "feedback": "Check for which amount of solution the substance is asked for."
+          "feedback": "Check how much of the solution the question is about."
         },
         {
           "value": 5844.0,
@@ -331,7 +331,7 @@
         },
         {
           "value": 0.0017112,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         }
       ]
     },
@@ -395,7 +395,7 @@
         },
         {
           "value": 450.0,
-          "feedback": "Check which unit the volume is asked for in."
+          "feedback": "Check the unit in which the volume should be given."
         }
       ]
     },
@@ -416,7 +416,7 @@
       "mistakes": [
         {
           "value": 11.111,
-          "feedback": "This is the same result as in the faulty calculation of the task. Find which part of it is wrong."
+          "feedback": "This is the same result as in the incorrect calculation in the task. Find the mistake in it."
         },
         {
           "value": 0.1,
@@ -565,7 +565,7 @@
       "mistakes": [
         {
           "value": 0.027754,
-          "feedback": "Check for which amount of solution the label gives the mass of sugar."
+          "feedback": "Check which amount of solution the mass of sugar on the label refers to."
         },
         {
           "value": 95.0,

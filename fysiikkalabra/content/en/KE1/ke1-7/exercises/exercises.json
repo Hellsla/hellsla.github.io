@@ -61,11 +61,11 @@
       "mistakes": [
         {
           "value": 1456.9,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 0.49963,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 4.1538,
@@ -83,11 +83,11 @@
       "mistakes": [
         {
           "value": 400.36,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 0.0024978,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 17.023,
@@ -217,7 +217,7 @@
         },
         {
           "value": 2.1619e+25,
-          "feedback": "First turn the number of particles into an amount of substance, and only then into a mass."
+          "feedback": "First convert the number of particles into an amount of substance, and only then into a mass."
         },
         {
           "value": 1.3019e+49,
@@ -229,7 +229,7 @@
         },
         {
           "value": 0.11061,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         }
       ]
     },
@@ -255,7 +255,7 @@
         },
         {
           "value": 1.5055e+23,
-          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First turn the mass into an amount of substance."
+          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First convert the mass into an amount of substance."
         },
         {
           "value": 2.3571e-27,
@@ -388,7 +388,7 @@
       "mistakes": [
         {
           "value": 0.020534,
-          "feedback": "Check what amount of food the mass of salt is given for on the package, and how big the portion is."
+          "feedback": "Check which amount of food the mass of salt on the package refers to, and how big the portion is."
         },
         {
           "value": 1.8,
@@ -400,11 +400,11 @@
         },
         {
           "value": 2.5667,
-          "feedback": "The question asks for the amount of substance of salt. How large a part of the portion is salt?"
+          "feedback": "The question asks for the amount of substance of salt. How much of the portion is salt?"
         },
         {
           "value": 105.19,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         }
       ]
     },
@@ -425,7 +425,7 @@
       "mistakes": [
         {
           "value": 150.02,
-          "feedback": "This is the same result as in the faulty calculation of the task. Find which part of it is wrong."
+          "feedback": "This is the same result as in the incorrect calculation in the task. Find the mistake in it."
         },
         {
           "value": 214.14,
@@ -459,11 +459,11 @@
       "mistakes": [
         {
           "value": 1.257,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 0.0179,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Write in the units and see whether the result gets the unit of the quantity asked for."
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 26.0,
@@ -488,11 +488,11 @@
       "mistakes": [
         {
           "value": 1.5055e+25,
-          "feedback": "Check the unit conversion of the mass. Which unit is the answer asked for in?"
+          "feedback": "Check the unit conversion of the mass. In which unit should the answer be given?"
         },
         {
           "value": 1.5055e+22,
-          "feedback": "Check the unit conversion of the mass. Which unit is the answer asked for in?"
+          "feedback": "Check the unit conversion of the mass. In which unit should the answer be given?"
         },
         {
           "value": 4.1514e-29,
@@ -521,7 +521,7 @@
       "mistakes": [
         {
           "value": 1.5042e+23,
-          "feedback": "The question asks for the molecules in one drop. Check how many drops the mass you used is for."
+          "feedback": "The question asks for the molecules in one drop. Check how many drops have the mass you used."
         },
         {
           "value": 0.0024978,
@@ -529,7 +529,7 @@
         },
         {
           "value": 2.7099e+22,
-          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First turn the mass into an amount of substance."
+          "feedback": "The Avogadro constant is multiplied by the amount of substance, not by the mass. First convert the mass into an amount of substance."
         }
       ]
     },

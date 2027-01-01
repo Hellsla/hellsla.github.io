@@ -488,11 +488,11 @@
       "mistakes": [
         {
           "value": 1.5055e+25,
-          "feedback": "Tarkista massan yksikönmuunnos. Missä yksikössä vastaus pyydetään?"
+          "feedback": "Tarkista massan yksikkömuunnos. Missä yksikössä vastaus pyydetään?"
         },
         {
           "value": 1.5055e+22,
-          "feedback": "Tarkista massan yksikönmuunnos. Missä yksikössä vastaus pyydetään?"
+          "feedback": "Tarkista massan yksikkömuunnos. Missä yksikössä vastaus pyydetään?"
         },
         {
           "value": 4.1514e-29,
