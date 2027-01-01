@@ -136,6 +136,74 @@
       "hints": [
         "The value is in the MAFY tables, table *Luonnonvakiot* (natural constants)."
       ]
+    },
+    {
+     "id": "fy6-10-L1-10",
+     "level": 1,
+     "text": "The figure shows the field lines of a point charge. What is the sign of the charge, and in which direction does the force on a small positive test charge nearby point?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "The charge is negative, and the force points towards the charge.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The charge is negative, and the force points towards the charge.",
+       "feedback": "Correct: field lines come into a negative charge, and the force on a positive test charge is along the line.",
+       "correct": true
+      },
+      {
+       "text": "The charge is positive, and the force points towards the charge.",
+       "feedback": "A positive charge repels a positive test charge, so the lines of a positive charge point outwards from it."
+      },
+      {
+       "text": "The charge is negative, and the force points away from the charge.",
+       "feedback": "The sign is right, but the force on a positive test charge points in the direction of the arrows, that is, towards the charge."
+      },
+      {
+       "text": "The charge is positive, and the force points away from the charge.",
+       "feedback": "The arrows of a positive charge would point outwards. In the figure they point towards the charge."
+      }
+     ],
+     "hints": [
+      "Recall on what kind of charges field lines start and on what kind they end."
+     ],
+     "figure": "fy6-10/task-field-unsigned"
+    },
+    {
+     "id": "fy6-10-L1-11",
+     "level": 1,
+     "text": "The figure shows field lines of a positive point charge. The point P is between two neighbouring lines. What kind of electric force acts on a small positive test charge brought to the point P?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "A force acts on it, pointing straight away from the point charge.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "A force acts on it, pointing straight away from the point charge.",
+       "feedback": "Correct: there is a field at every point, and the field of a point charge is radial. Only some of the lines are drawn.",
+       "correct": true
+      },
+      {
+       "text": "No force acts on it, because no field line has been drawn through the point P.",
+       "feedback": "There is a field also between the lines. The lines are only a way of illustrating the field."
+      },
+      {
+       "text": "A force acts on it, pointing towards the nearest field line that has been drawn.",
+       "feedback": "Field lines do not attract charges. The direction of the force is the direction of the field at the point P."
+      },
+      {
+       "text": "A force acts on it, pointing straight towards the point charge.",
+       "feedback": "The force would point towards the point charge if the point charge were negative. Here it is positive."
+      }
+     ],
+     "hints": [
+      "Would a line be drawn through P if there were more lines?"
+     ],
+     "figure": "fy6-10/task-field-p"
     }
   ],
   "level2": [
@@ -403,6 +471,40 @@
           "feedback": "The charge of the proton and the electron is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$, not $1\\,\\text{C}$. With $1\\,\\text{C}$ each the force would be $3.2 \\cdot 10^{30}\\,\\text{N}$."
         }
       ]
+    },
+    {
+     "id": "fy6-10-L2-12",
+     "level": 2,
+     "text": "The figure shows equal point charges $+Q$ and $-Q$ and their field lines. A small negative test charge is brought to the point halfway between the charges. In which direction does the electric force on it point?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Towards the charge $+Q$, because the force on a negative charge is opposite to the direction of the field.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Towards the charge $+Q$, because the force on a negative charge is opposite to the direction of the field.",
+       "feedback": "Correct: halfway between the charges the field line goes from $+Q$ towards $-Q$, and the force on a negative charge is opposite to it.",
+       "correct": true
+      },
+      {
+       "text": "Towards the charge $-Q$, because the electric force always points in the direction of the field line.",
+       "feedback": "The direction of a line is the direction of the force on a positive test charge. For a negative charge the direction is the opposite."
+      },
+      {
+       "text": "There is no force, because halfway between them the effects of the equal charges cancel each other.",
+       "feedback": "The charges have opposite signs: $+Q$ attracts the negative test charge and $-Q$ repels it in the same direction. The effects strengthen each other."
+      },
+      {
+       "text": "At right angles to the straight line joining the charges, because the charges are equal.",
+       "feedback": "The force of each charge is along the straight line joining the charges, so there is no perpendicular part."
+      }
+     ],
+     "hints": [
+      "First find out the direction of the field line halfway between the charges."
+     ],
+     "figure": "fy6-10/task-dipole"
     }
   ],
   "level3": [

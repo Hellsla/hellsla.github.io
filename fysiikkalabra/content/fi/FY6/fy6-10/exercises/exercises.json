@@ -136,6 +136,74 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Luonnonvakiot*."
       ]
+    },
+    {
+     "id": "fy6-10-L1-10",
+     "level": 1,
+     "text": "Kuvassa on pistevarauksen kenttäviivat. Mikä on varauksen merkki, ja mihin suuntaan lähellä olevaan pieneen positiiviseen testivaraukseen kohdistuva voima osoittaa?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Varaus on negatiivinen, ja voima osoittaa varausta kohti.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Varaus on negatiivinen, ja voima osoittaa varausta kohti.",
+       "feedback": "Oikein: kenttäviivat tulevat negatiiviseen varaukseen, ja positiiviseen testivaraukseen kohdistuva voima on viivan suuntainen.",
+       "correct": true
+      },
+      {
+       "text": "Varaus on positiivinen, ja voima osoittaa varausta kohti.",
+       "feedback": "Positiivinen varaus hylkii positiivista testivarausta, joten positiivisen varauksen viivat suuntautuvat siitä ulospäin."
+      },
+      {
+       "text": "Varaus on negatiivinen, ja voima osoittaa varauksesta poispäin.",
+       "feedback": "Merkki on oikein, mutta voima positiiviseen testivaraukseen osoittaa nuolten suuntaan eli varausta kohti."
+      },
+      {
+       "text": "Varaus on positiivinen, ja voima osoittaa varauksesta poispäin.",
+       "feedback": "Positiivisen varauksen nuolet osoittaisivat ulospäin. Kuvassa ne osoittavat varausta kohti."
+      }
+     ],
+     "hints": [
+      "Palauta mieleen, millaisista varauksista kenttäviivat alkavat ja millaisiin ne päättyvät."
+     ],
+     "figure": "fy6-10/task-field-unsigned"
+    },
+    {
+     "id": "fy6-10-L1-11",
+     "level": 1,
+     "text": "Kuvassa on positiivisen pistevarauksen kenttäviivoja. Piste P on kahden vierekkäisen viivan välissä. Millainen sähköinen voima kohdistuu pisteeseen P tuotuun pieneen positiiviseen testivaraukseen?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Siihen vaikuttaa voima, joka osoittaa suoraan poispäin pistevarauksesta.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Siihen vaikuttaa voima, joka osoittaa suoraan poispäin pistevarauksesta.",
+       "feedback": "Oikein: kenttä on joka kohdassa, ja pistevarauksen kenttä on säteittäinen. Viivoja piirretään vain osa.",
+       "correct": true
+      },
+      {
+       "text": "Siihen ei vaikuta voimaa, koska pisteen P kautta ei ole piirretty kenttäviivaa.",
+       "feedback": "Kenttä on olemassa myös viivojen välissä. Viivat ovat vain tapa havainnollistaa kenttää."
+      },
+      {
+       "text": "Siihen vaikuttaa voima, joka osoittaa kohti lähintä piirrettyä kenttäviivaa.",
+       "feedback": "Kenttäviivat eivät vedä varauksia puoleensa. Voiman suunta on kentän suunta pisteessä P."
+      },
+      {
+       "text": "Siihen vaikuttaa voima, joka osoittaa suoraan pistevarausta kohti.",
+       "feedback": "Voima osoittaisi pistevarausta kohti, jos pistevaraus olisi negatiivinen. Tässä se on positiivinen."
+      }
+     ],
+     "hints": [
+      "Piirrettäisiinkö P:n kautta viiva, jos viivoja olisi enemmän?"
+     ],
+     "figure": "fy6-10/task-field-p"
     }
   ],
   "level2": [
@@ -403,6 +471,40 @@
           "feedback": "Protonin ja elektronin varaus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, ei $1\\,\\text{C}$. Kummallakin $1\\,\\text{C}$:n varauksella voima olisi $3{,}2 \\cdot 10^{30}\\,\\text{N}$."
         }
       ]
+    },
+    {
+     "id": "fy6-10-L2-12",
+     "level": 2,
+     "text": "Kuvassa ovat yhtä suuret pistevaraukset $+Q$ ja $-Q$ ja niiden kenttäviivat. Varausten puoliväliin tuodaan pieni negatiivinen testivaraus. Mihin suuntaan siihen kohdistuva sähköinen voima osoittaa?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Varausta $+Q$ kohti, koska negatiiviseen varaukseen kohdistuvan voiman suunta on vastakkainen kentän suunnalle.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Varausta $+Q$ kohti, koska negatiiviseen varaukseen kohdistuvan voiman suunta on vastakkainen kentän suunnalle.",
+       "feedback": "Oikein: kenttäviiva kulkee puolivälissä $+Q$:sta kohti $-Q$:ta, ja negatiiviseen varaukseen kohdistuva voima on vastakkainen.",
+       "correct": true
+      },
+      {
+       "text": "Varausta $-Q$ kohti, koska sähköinen voima osoittaa aina kenttäviivan suuntaan.",
+       "feedback": "Viivan suunta on positiiviseen testivaraukseen kohdistuvan voiman suunta. Negatiivisella varauksella suunta on päinvastainen."
+      },
+      {
+       "text": "Voimaa ei ole, koska puolivälissä yhtä suurten varausten vaikutukset kumoavat toisensa.",
+       "feedback": "Varaukset ovat vastakkaismerkkiset: $+Q$ vetää negatiivista testivarausta ja $-Q$ hylkii sitä samaan suuntaan. Vaikutukset vahvistavat toisiaan."
+      },
+      {
+       "text": "Kohtisuoraan varauksia yhdistävää suoraa vastaan, koska varaukset ovat yhtä suuret.",
+       "feedback": "Kummankin varauksen voima on varauksia yhdistävän suoran suuntainen, joten kohtisuoraa osaa ei ole."
+      }
+     ],
+     "hints": [
+      "Selvitä ensin kenttäviivan suunta puolivälissä."
+     ],
+     "figure": "fy6-10/task-dipole"
     }
   ],
   "level3": [

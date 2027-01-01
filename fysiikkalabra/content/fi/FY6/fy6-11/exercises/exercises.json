@@ -343,6 +343,39 @@
           "feedback": "Tässä paino on jätetty pois, kuten elektronin tapauksessa tehdään. Hiukkasen paino $mg \\approx 9{,}8 \\cdot 10^{-12}\\,\\text{N}$ on kuitenkin noin puolet sähköisestä voimasta $2{,}0 \\cdot 10^{-11}\\,\\text{N}$, joten sitä ei voi jättää huomiotta."
         }
       ]
+    },
+    {
+     "id": "fy6-11-L2-09",
+     "level": 2,
+     "text": "Pientä varattua palloa siirretään kahden laajan, vastakkaismerkkisesti varatun levyn välissä lähemmäs positiivista levyä kaukana levyjen reunoista. Miksi palloon kohdistuva sähköinen voima ei juuri muutu?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Lähimmät varaukset vaikuttavat nyt voimakkaammin, mutta yhä useamman varauksen voima osoittaa lähes sivulle, ja sivuttaiset osat kumoavat toisensa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Lähimmät varaukset vaikuttavat nyt voimakkaammin, mutta yhä useamman varauksen voima osoittaa lähes sivulle, ja sivuttaiset osat kumoavat toisensa.",
+       "feedback": "Oikein: lähimpien varausten vaikutus kasvaa, mutta samalla yhä useamman varauksen voimasta suurempi osa suuntautuu sivulle ja kumoutuu. Laajalla levyllä nämä muutokset tasapainottavat toisensa.",
+       "correct": true
+      },
+      {
+       "text": "Positiivisen levyn voima kasvaa yhtä paljon kuin negatiivisen levyn voima pienenee, joten summa ei muutu.",
+       "feedback": "Kummankaan laajan levyn aiheuttama voima ei juuri riipu etäisyydestä, joten korvattavaa muutosta ei ole."
+      },
+      {
+       "text": "Kentän suunta on levyjen välissä kaikkialla sama, joten myös voiman suuruus on sama kaikkialla.",
+       "feedback": "Sama suunta ei vielä takaa samaa suuruutta. Mieti, miten levyn eri varausten voimat muuttuvat etäisyyden mukana."
+      },
+      {
+       "text": "Kauempana levyn varaukset eivät vaikuta palloon ollenkaan, joten vain lähimmät määräävät voiman.",
+       "feedback": "Myös kauempana olevat varaukset vaikuttavat, ja niiden voimat ovat mukana kentässä."
+      }
+     ],
+     "hints": [
+      "Mieti, vaikuttaako palloon vain yksi levyn varaus vai monta eri suunnista."
+     ]
     }
   ],
   "level3": [

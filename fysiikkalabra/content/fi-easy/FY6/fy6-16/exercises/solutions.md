@@ -257,3 +257,12 @@ c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104
 **Sijoitus:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1{,}0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ ja $K = 0{,}16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2{,}72\,\text{€}$
 **Vastaus:** $2{,}7\,\text{€}$. Vastauksessa on kaksi merkitsevää numeroa, kuten energiassa $17\,\text{kWh}$ ja hinnassa $16\,\text{snt/kWh}$.
 **Järkevyys:** Keskiteho on $17\,\text{kWh} : 4{,}0\,\text{h} \approx 4{,}3\,\text{kW}$. Se on kuvaajan pienimmän ja suurimman tehon välissä. Neljä tuntia noin $4\,\text{kW}$:n teholla on noin $17\,\text{kWh}$, ja se maksaa noin $17 \cdot 0{,}16\,\text{€} \approx 2{,}7\,\text{€}$.
+
+## fy6-16-L2-10
+**Annettu:** kosketusresistanssi $R_\text{k} = 0{,}20\,\Omega$, virta $I = 8{,}0\,\text{A}$
+**Kysytty:** miksi liitos kuumenee vaarallisesti
+**Periaate:** Liitos on pieni vastus, jonka läpi kulkee koko latausvirta.
+**Kaava:** $P = R_\text{k} I^2$
+**Sijoitus:** $P = 0{,}20\,\Omega \cdot (8{,}0\,\text{A})^2 = 12{,}8\,\text{W}$
+**Vastaus:** Teho on noin $13\,\text{W}$. Teho keskittyy pieneen kohtaan, josta lämpö siirtyy huonosti pois, ja lataus kestää tunteja. Siksi liitos voi kuumentua niin paljon, että eriste vaurioituu tai syttyy tulipalo.
+**Järkevyys:** Liitoksen jännite on vain $R_\text{k} I = 1{,}6\,\text{V}$. Laturi toimii siis lähes normaalisti, eikä vikaa huomaa ennen kuin pistorasia kuumenee.

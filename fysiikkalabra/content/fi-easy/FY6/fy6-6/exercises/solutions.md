@@ -144,6 +144,11 @@
 **Vastaus:** $7{,}2\,\text{W}$. Vastaus on annettu kahdella merkitsevällä numerolla kuten lähtötiedoissa.
 **Järkevyys:** Jännite kolminkertaistui, joten teho yhdeksänkertaistuu: $9 \cdot 0{,}80\,\text{W} = 7{,}2\,\text{W}$. Virta on $6{,}0\,\text{V} : 5{,}0\,\Omega = 1{,}2\,\text{A}$. Tulo $6{,}0\,\text{V} \cdot 1{,}2\,\text{A} = 7{,}2\,\text{W}$ antaa saman tehon.
 
+## fy6-6-L1-09
+**Kysytty:** syy siihen, että lämpötila lakkaa nousemasta
+**Periaate:** Vastukseen tulee sähköenergiaa teholla $P$. Mitä lämpimämpi vastus on ympäristöön verrattuna, sitä enemmän lämpöä siirtyy ympäristöön joka sekunti.
+**Mallivastaus:** Aluksi vastus on yhtä lämmin kuin ympäristö, ja lähes koko teho kasvattaa vastuksen sisäenergiaa. Kun lämpötila nousee, yhä suurempi osa energiasta siirtyy lämpönä ympäristöön. Lämpötila lakkaa nousemasta, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin vastukseen tulee sähköenergiaa.
+
 ## fy6-6-L2-05
 **Annettu:** ilman lämpötila $22{,}0\,{}^\circ\text{C}$ ja taulukon mittaukset $(U;\ I;\ T)$: $(3{,}0\,\text{V};\ 0{,}064\,\text{A};\ 24{,}4\,{}^\circ\text{C})$, $(6{,}0\,\text{V};\ 0{,}127\,\text{A};\ 31{,}0\,{}^\circ\text{C})$, $(9{,}0\,\text{V};\ 0{,}192\,\text{A};\ 42{,}6\,{}^\circ\text{C})$, $(12{,}0\,\text{V};\ 0{,}254\,\text{A};\ 58{,}9\,{}^\circ\text{C})$ ja $(15{,}0\,\text{V};\ 0{,}320\,\text{A};\ 80{,}2\,{}^\circ\text{C})$
 **Kysytty:** sovitetun suoran kulmakerroin $k$ eli lämpötilan nousu yhtä wattia kohti yksikössä K/W
@@ -232,3 +237,9 @@ Tehojen suhde on $\tfrac{1{,}5\,\text{W}}{6{,}0\,\text{W}} = \tfrac{1}{4}$, eli 
 **Sijoitus:** $$\begin{aligned} E &= 2000\,\text{W} \cdot 180\,\text{s} \\ &+ 1000\,\text{W} \cdot 300\,\text{s} \\ &+ 500\,\text{W} \cdot 240\,\text{s} \\ &= 360\,\text{kJ} + 300\,\text{kJ} + 120\,\text{kJ} \\ &= 780\,\text{kJ} \end{aligned}$$
 **Vastaus:** $780\,\text{kJ}$, kolme merkitsevää numeroa, koska vaiheiden arvot luetaan tarkasti ruudukkoviivoilta.
 **Järkevyys:** Keskiteho on $780\,\text{kJ} : 720\,\text{s} \approx 1{,}08\,\text{kW}$, mikä on suurimman ja pienimmän tehon välissä ($0{,}5$–$2{,}0\,\text{kW}$). Energia on myös kuvaajan viivan alle jäävä pinta-ala.
+
+## fy6-6-L2-10
+**Annettu:** teho $P = 0{,}50\,\text{W}$, lämpötila hetkillä $t = 600\,\text{s}$ ja $t = 900\,\text{s}$ on $56\,{}^\circ\text{C}$
+**Kysytty:** teho, jolla vastuksesta siirtyy lämpöä ympäristöön
+**Periaate:** Kun lämpötila ei muutu, vastuksen sisäenergia ei muutu. Silloin energiaa lähtee vastuksesta yhtä nopeasti kuin sitä tulee vastukseen.
+**Mallivastaus:** Lämpötila ei enää muutu. Siksi ympäristöön siirtyvä teho on yhtä suuri kuin sähköteho, $0{,}50\,\text{W}$.

@@ -423,11 +423,25 @@ def task_switch():
     return f.svg()
 
 
+# --- task figure (work queue 115.B, B 1267) ------------------------------------------------------------
+def task_loop():
+    f = Fig("fy61-task-loop", 250, "Kytkentäkaavio, yksi suorakulmainen silmukka. Vasemmalla sivulla on paristo, yläsivulla kytkin, "
+            "oikealla sivulla suorakulmion muotoinen komponentti ja alasivulla ympyrä, jonka sisällä on risti.", width=360)
+    L, R, T, B = 60, 300, 60, 200
+    wire(f, [(L, T), (R, T), (R, B), (L, B), (L, T)])
+    cell(f, L, 130)
+    switch(f, 150, 210, T)
+    resistor(f, R, 130, vertical=True)
+    lamp(f, 180, B)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "piiri": piiri, "johdin": johdin, "symbolit": symbolit, "kaavio": kaavio, "virta": virta, "jannite": jannite,
            "virta-kuvaaja": virta_kuvaaja, "kaavio-malli": kaavio_malli, "virhe-kaavio": virhe_kaavio, "lataus-kuvaaja": lataus_kuvaaja,
-           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c, "task-switch": task_switch}
+           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c, "task-switch": task_switch, "task-loop": task_loop}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "task-loop": "safe",
     "hero": "decorative",
     "piiri": "reveals: the parts of a closed circuit and the conventional current direction (a theory figure)",
     "johdin": "reveals: electrons drift opposite to the conventional current (a theory figure)",

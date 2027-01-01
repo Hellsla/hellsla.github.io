@@ -180,6 +180,40 @@
           "feedback": "This corresponds to a current of $1.0\\,\\text{A}$: then $Q = 1.0\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{18}$, so one coulomb is about $6.2\\cdot10^{18}$ electrons. The LED's current is only a hundredth of an ampere, $0.010\\,\\text{A}$, so there are a hundred times fewer electrons."
         }
       ]
+    },
+    {
+     "id": "fy6-1-L1-11",
+     "level": 1,
+     "text": "The circuit diagram in the figure has one loop. Which description matches the diagram?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "The circuit has a battery, an open switch, a resistor and a lamp in the same loop, and the lamp is not lit.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The circuit has a battery, an open switch, a resistor and a lamp in the same loop, and the lamp is not lit.",
+       "feedback": "Correct: the rectangle is a resistor, the circle with a cross is a lamp, and the lever of the open switch is lifted off. No current flows, because the loop is broken.",
+       "correct": true
+      },
+      {
+       "text": "The circuit has a battery, a closed switch, a resistor and a lamp in the same loop, and the lamp is lit.",
+       "feedback": "Look at the lever of the switch. It is lifted off, so the switch is open and no current flows."
+      },
+      {
+       "text": "The circuit has a battery, an open switch, an ammeter and a lamp in the same loop, and the lamp is not lit.",
+       "feedback": "The rectangle is the symbol of a resistor. An ammeter is drawn as a circle with an A inside."
+      },
+      {
+       "text": "The circuit has a battery, a closed switch, an ammeter and a lamp in the same loop, and the lamp is lit.",
+       "feedback": "The lever of the switch is lifted off, so the switch is open. The rectangle is the symbol of a resistor, not of an ammeter."
+      }
+     ],
+     "hints": [
+      "First identify each symbol and then see whether the loop is closed."
+     ],
+     "figure": "fy6-1/task-loop"
     }
   ],
   "level2": [

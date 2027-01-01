@@ -229,6 +229,16 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Vastaus:** $0{,}22\,\text{mN}$. Vastauksessa on kaksi merkitsevää numeroa, koska varaukset ja etäisyys on annettu kahdella numerolla. Voima on hylkivä, koska molemmat varaukset ovat positiivisia. Vastaus hyväksytään, vaikka vakio olisi taulukossasi pyöristetty vähän eri tavalla.
 **Järkevyys:** Arvio: $$\begin{aligned} &9 \cdot 10^{9} \cdot 40 \cdot 10^{-18} \\ &: 1{,}6 \cdot 10^{-3}\,\text{N} \\ &\approx 2{,}3 \cdot 10^{-4}\,\text{N} \end{aligned}$$. Se on lähes sama luku. Voima on pieni, kuten nanocoulombin varauksilla kuuluukin olla.
 
+## fy6-10-L1-10
+**Kysytty:** varauksen merkki ja voiman suunta
+**Periaate:** Kenttäviivan suunta on se suunta, johon pieneen positiiviseen testivaraukseen kohdistuva voima osoittaa. Viivat tulevat negatiivisiin varauksiin.
+**Mallivastaus:** Nuolet osoittavat varausta kohti, joten varaus on negatiivinen. Positiiviseen testivaraukseen kohdistuva voima osoittaa nuolten suuntaan eli varausta kohti.
+
+## fy6-10-L1-11
+**Kysytty:** testivaraukseen kohdistuva voima pisteessä P
+**Periaate:** Sähkökenttä on joka kohdassa, ei vain piirrettyjen viivojen kohdalla. Positiivisen pistevarauksen kenttä osoittaa säteittäin siitä poispäin.
+**Mallivastaus:** Pisteessä P on kenttä, vaikka sen kautta ei ole piirretty viivaa. Testivaraukseen kohdistuva voima osoittaa suoraan poispäin pistevarauksesta.
+
 ## fy6-10-L2-09
 **Annettu:** kuvaaja kahden samanlaisen pallon välisestä voimasta $F$ etäisyyden $r$ mukaan, $r = 4{,}0\,\text{cm}$; pallojen varaukset ovat yhtä suuret; $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
 **Kysytty:** kummankin pallon varaus $q$ nanocoulombeina
@@ -261,3 +271,8 @@ c) Sähköiset voimat ovat voima ja vastavoima, joten ne ovat yhtä suuret, vaik
 **Tarkempi lasku.** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{(1{,}602 \cdot 10^{-19}\,\text{C})^2}{(5{,}3 \cdot 10^{-11}\,\text{m})^2} \\ &= 8{,}2 \cdot 10^{-8}\,\text{N} \end{aligned}$$
 **Vastaus:** $10^{-7}\,\text{N}$. Perustelu: $F = k e^2 : r^2$, kumpikin varaus $e$ ja etäisyys metreinä neliöitynä.
 **Järkevyys:** Etäisyys $0{,}50 \ldots 0{,}60 \cdot 10^{-10}\,\text{m}$ antaa $6{,}4 \ldots 9{,}2 \cdot 10^{-8}\,\text{N}$, aina suuruusluokkaa $10^{-7}\,\text{N}$. Voima on newtoneina pieni. Mutta elektronin massalla $9{,}1 \cdot 10^{-31}\,\text{kg}$ se antaa kiihtyvyyden $a = F : m \approx 9 \cdot 10^{22}\,\text{m/s}^2$, siis noin $10^{23}\,\text{m/s}^2$. Hiukkasten välinen painovoima on mitätön, joten sähköinen voima määrää atomin.
+
+## fy6-10-L2-12
+**Kysytty:** negatiiviseen testivaraukseen kohdistuvan voiman suunta
+**Periaate:** Kenttäviivat kulkevat positiivisesta varauksesta negatiiviseen. Negatiiviseen varaukseen kohdistuvan voiman suunta on vastakkainen kentän suunnalle.
+**Mallivastaus:** Puolivälissä kenttä osoittaa varauksesta $+Q$ varausta $-Q$ kohti. Negatiiviseen testivaraukseen kohdistuva voima osoittaa vastakkaiseen suuntaan eli varausta $+Q$ kohti.

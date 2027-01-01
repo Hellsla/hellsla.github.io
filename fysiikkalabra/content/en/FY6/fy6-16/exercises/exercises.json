@@ -298,6 +298,39 @@
       "mistakes": [
         {"value": 17, "feedback": "This is the energy in kilowatt-hours. The question asks for the cost."}
       ]
+    },
+    {
+     "id": "fy6-16-L2-10",
+     "level": 2,
+     "text": "The contact resistance of a loose joint in an old socket is $0.20\\,\\Omega$. A car is charged from the socket with a current of $8.0\\,\\text{A}$. Why can the joint heat up dangerously?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "In the small joint, electrical energy is converted into internal energy at a power of about $13\\,\\text{W}$, and charging takes hours.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "In the small joint, electrical energy is converted into internal energy at a power of about $13\\,\\text{W}$, and charging takes hours.",
+       "feedback": "Correct: $P = R_\\text{c} I^2 = 0.20\\,\\Omega \\cdot (8.0\\,\\text{A})^2 \\approx 13\\,\\text{W}$, and the power is concentrated in a small spot for a long time.",
+       "correct": true
+      },
+      {
+       "text": "The resistance of the joint makes the current larger, so the cable and the socket heat up.",
+       "feedback": "According to the task the current is $8.0\\,\\text{A}$, and its size is set by the charger of the car. The resistance of the joint does not increase the current. The joint heats up because it receives the power $R_\\text{c} I^2$."
+      },
+      {
+       "text": "The joint receives only about $1.6\\,\\text{W}$, but it accumulates in the same spot during charging.",
+       "feedback": "You get $1.6\\,\\text{W}$ if the product $R_\\text{c} I$ is mistaken for the power. It is a voltage, $1.6\\,\\text{V}$. The power is $R_\\text{c} I^2$."
+      },
+      {
+       "text": "The whole voltage of $230\\,\\text{V}$ is left across the joint, so it receives a power of about $1.8\\,\\text{kW}$.",
+       "feedback": "Only $R_\\text{c} I = 1.6\\,\\text{V}$ is across the joint, because its resistance is very small. Almost the whole voltage of $230\\,\\text{V}$ is left for the charger."
+      }
+     ],
+     "hints": [
+      "Calculate the power of the joint with Joule's law. Use the resistance of the joint itself."
+     ]
     }
   ],
   "level3": [

@@ -266,3 +266,8 @@ $E = UQ = 3.0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **More exact calculation.** $Q = 0.010\,\text{A}\cdot1.0\,\text{s} = 0.010\,\text{C}$ and $N = Q : e = 6.2\cdot10^{16}$. The limit between orders of magnitude is about $3$ (more exactly $\sqrt{10} \approx 3.2$; chapter *Physics as a science and the scales of the universe*). The factor $6.2$ is above the limit, so the order of magnitude is $10^{17}$.
 **Answer:** $10^{17}$.
 **Reasonableness:** With a current of $9.5\ldots10.5\,\text{mA}$ the number is $5.9\cdot10^{16}\ldots6.6\cdot10^{16}$, always the same order of magnitude. The number is huge: that is why current is measured in amperes, not in electrons, and one $\text{A}$ is already about $6.2\cdot10^{18}$ electrons per second.
+
+## fy6-1-L1-11
+**Find:** the description that matches the circuit diagram
+**Principle:** In a circuit diagram each component has its own symbol. A current flows only in a closed loop.
+**Model answer:** The diagram has a battery, a resistor (rectangle), a lamp (circle with a cross inside) and an open switch. Because the switch is open, the loop is broken, no current flows and the lamp is not lit.
