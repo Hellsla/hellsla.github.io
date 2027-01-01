@@ -53,10 +53,13 @@ def magnet_field():
     for pts in ([(cx + hw, cy), (586, cy)], [(14, cy), (cx - hw, cy)]):
         L1.polyline(f, pts); L1.head_on(f, pts, 0.55 if pts[0][0] > cx else 0.45)
     L1.bar(f, cx - hw, cy - hh, 2 * hw, 2 * hh, plain=True)
-    # Q: above the middle, on the sparse part of the pattern; P: beside the right end, between the dense lines
-    for x, y, name, dx, dy in ((cx + hw + 12, cy - 17, "P", 14, -20), (cx, cy - 105, "Q", 0, -24)):
-        f.circle(x, y, 6, INK)
-        f.tex(x + dx, y + dy, name, "middle", bg=True)
+    # Q: above the middle, on the sparse part of the pattern; P: 8 units clear of the right end, on the axis line in the dense
+    # bundle, its label up in a free spot with a leader
+    f.circle(cx + hw + 14, cy, 6, INK)
+    f.line(cx + hw + 16, cy - 6, cx + hw + 40, cy - 46, INK, 1.2)
+    f.tex(cx + hw + 43, cy - 57, "P", "middle")
+    f.circle(cx, cy - 105, 6, INK)
+    f.tex(cx, cy - 129, "Q", "middle")
     return f.svg()
 
 
@@ -158,8 +161,10 @@ def moving_rod():
 
 
 def ring(f, cx, cy, broken):
-    if broken:   # the gap on the near side of the ring
-        f.path(f"M{cx + 10},{cy + 69} A22,70 0 0 0 {cx},{cy - 70} A22,70 0 0 0 {cx - 20},{cy + 30}", stroke=COPPER, w=8)
+    """The same ellipse whole or cut: the cut leaves out the angles 15–60 degrees (clockwise from +x), at the lower front."""
+    if broken:
+        at = lambda deg: f"{n(cx + 22 * math.cos(math.radians(deg)))},{n(cy + 70 * math.sin(math.radians(deg)))}"
+        f.path(f"M{at(60)} A22,70 0 1 1 {at(15)}", stroke=COPPER, w=8)
     else:
         f.add(f'<ellipse cx="{cx}" cy="{cy}" rx="22" ry="70" fill="none" stroke="{COPPER}" stroke-width="8"/>')
 

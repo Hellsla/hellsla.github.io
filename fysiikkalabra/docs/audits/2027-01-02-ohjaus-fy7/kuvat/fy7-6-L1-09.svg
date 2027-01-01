@@ -15,6 +15,6 @@
   <line x1="255" y1="310" x2="331" y2="310" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
   <path d="M345,310 L330,317 L330,303 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="283.5" y="271.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{v}$</div></foreignObject>
-  <path d="M450,379 A22,70 0 0 0 440,240 A22,70 0 0 0 420,340" fill="none" stroke="#b8622d" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M451,370.5 A22,70 0 1 1 461.5,328" fill="none" stroke="#b8622d" stroke-width="8" stroke-linejoin="round"/>
   <foreignObject x="330" y="393.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{katkaistu rengas}$</div></foreignObject>
 </svg>
