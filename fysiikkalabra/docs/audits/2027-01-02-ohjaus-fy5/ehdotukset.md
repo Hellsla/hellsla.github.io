@@ -1,6 +1,7 @@
 # FY5: ehdotukset uusiksi päätehtäviksi (luonnos opettajalle)
 
-Nämä ovat luonnoksia. Niitä ei ole lisätty sisältötiedostoihin, niitä ei ole käännetty, eikä kuvia ole piirretty.
+Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija lukivat ne kerran, ja huomiot on korjattu; korjattuja
+tekstejä he eivät ole lukeneet uudestaan. Luonnoksia ei ole lisätty sisältötiedostoihin, niitä ei ole käännetty, eikä kuvia ole piirretty.
 Tehtäviä on 22. Niiden jälkeen jokaisella 13 ohuella tavoitteella olisi kolme päätehtävää. Vaikeustaso ja tunnus
 ovat ehdotuksia.
 
@@ -31,7 +32,7 @@ ovat esimerkkiarvoja.
 | fy5-12-L1-10 | fy5-12-t3 | 1 | monivalinta | kyllä |
 | fy5-12-L2-11 | fy5-12-t3 | 2 | monivalinta | – |
 | fy5-16-L1-10 | fy5-16-t3 | 1 | monivalinta | – |
-| fy5-16-L2-11 | fy5-16-t3 | 2 | lasku | – |
+| fy5-16-L2-11 | fy5-16-t3 | 2 | monivalinta | – |
 
 ## fy5-2-L1-09
 
@@ -76,14 +77,14 @@ pitää korjata?
 **Vaihtoehdot:**
 a) Nopeus on vektori, ja sen suunta kääntyy koko ajan, joten nopeus muuttuu, vaikka vauhti pysyy samana. (oikea)
 b) Väite on oikein: kun nopeuden suuruus pysyy samana, nopeus ei voi muuttua.
-c) Nopeus muuttuu, koska vauhti kasvaa aina, kun lapsi on karusellin ulkoreunalla.
-d) Nopeus muuttuu, koska se osoittaa aina karusellin keskipisteeseen ja keskipiste liikkuu lapsen mukana.
+c) Nopeus muuttuu, koska vauhti vaihtelee hieman kierroksen eri kohdissa.
+d) Nopeus ei muutu, koska se osoittaa koko ajan kohti karusellin keskipistettä.
 
 **Palaute:**
 - a) Oikein. Nopeudella on suuruus ja suunta. Ympyräradalla suunta on radan tangentin suunta, ja se kääntyy koko ajan.
 - b) Suuruus on vain toinen nopeuden ominaisuuksista. Nopeus muuttuu myös silloin, kun pelkkä suunta muuttuu.
 - c) Tehtävässä vauhti on koko ajan sama. Nopeus muuttuu, koska sen suunta kääntyy.
-- d) Nopeus osoittaa radan tangentin suuntaan, ei keskipisteeseen. Karusellin keskipiste ei liiku.
+- d) Nopeus on radan tangentin suuntainen. Lisäksi suunta keskipisteeseen kääntyy, kun lapsi liikkuu.
 
 **Vihje:** Mitä kaksi asiaa nopeusvektori kertoo?
 
@@ -97,30 +98,30 @@ tangentin suuntainen. Kun lapsi kiertää ympyrää, tangentin suunta kääntyy,
 
 **Tavoite:** fy5-3-t2 · **Taso:** 1
 
-**Tehtävä:** Moukarinheittäjä pyörittää moukaria ympyrärataa pitkin ja päästää kahvasta irti kuvan kohdassa P. Mihin
-suuntaan moukari lähtee heti irti päästämisen jälkeen, kun liikettä katsotaan ylhäältä?
+**Tehtävä:** Pieni kiekko liukuu vaakasuoralla pöydällä kaarevaa reunaa pitkin. Reuna muodostaa kolme neljäsosaa
+ympyrästä ja päättyy kohtaan P. Miten kiekko liikkuu heti kohdan P jälkeen, kun kitka jätetään huomiotta?
 
 **Vaihtoehdot:**
-a) Radan tangentin suuntaan kohdassa P. (oikea)
-b) Suoraan poispäin radan keskipisteestä.
-c) Kohti radan keskipistettä.
-d) Jatkaa kaartaen ympyrärataa pitkin.
+a) Suoraan, radan tangentin suuntaan. (oikea)
+b) Suoraan poispäin kaaren keskipisteestä.
+c) Suoraan kohti kaaren keskipistettä.
+d) Kaartaen edelleen samaa ympyrää pitkin.
 
 **Palaute:**
-- a) Oikein. Kun ketju ei enää vedä, vaakasuoraa voimaa ei ole (ilmanvastus jätetään huomiotta), joten moukari jatkaa vaakasuunnassa sillä nopeudella, joka sillä oli irrotushetkellä.
-- b) Mikään voima ei työnnä moukaria ulospäin. Irti päästetty moukari jatkaa siihen suuntaan, johon se liikkui.
-- c) Keskipisteeseen päin vaikutti ketjun veto. Kun veto lakkaa, mikään ei ohjaa moukaria sinne.
-- d) Kaartaminen vaatii voimaa kohti keskipistettä. Ilman ketjun vetoa rata ei enää kaarra vaakasuunnassa.
+- a) Oikein. Kun reuna ei enää paina kiekkoa, vaakasuoraa voimaa ei ole, ja kiekko jatkaa sen hetkisen nopeutensa suuntaan.
+- b) Mikään voima ei työnnä kiekkoa ulospäin. Se jatkaa siihen suuntaan, johon se oli liikkumassa.
+- c) Reuna painoi kiekkoa keskipisteeseen päin. Reunan päätyttyä mikään ei enää ohjaa kiekkoa sinne.
+- d) Kaartaminen vaatii voimaa kohti keskipistettä. Reunan päätyttyä sellaista voimaa ei ole.
 
-**Vihje:** Mikä vaakasuora voima moukariin vaikuttaa irti päästämisen jälkeen?
+**Vihje:** Mikä vaakasuora voima kiekkoon vaikuttaa kohdan P jälkeen?
 
 **Ratkaisu**
-**Kysytty:** moukarin liikesuunta irrottamisen jälkeen
-**Periaate:** Newtonin ensimmäinen laki: kun kokonaisvoima on vaakasuunnassa nolla, kappale jatkaa samaan suuntaan.
-**Mallivastaus:** Moukari lähtee kohdasta P radan tangentin suuntaan. Pystysuunnassa painovoima kaartaa sen
-rataa alaspäin, mutta ylhäältä katsottuna se etenee suoraan.
+**Kysytty:** kiekon liike kohdan P jälkeen
+**Periaate:** Newtonin ensimmäinen laki: kun kokonaisvoima on nolla, kappaleen nopeus ei muutu.
+**Mallivastaus:** Reuna painaa kiekkoa vain niin kauan kuin kiekko koskettaa sitä. Kohdan P jälkeen kiekko
+jatkaa suoraan radan tangentin suuntaan.
 
-**Kuva:** ympyrärata ylhäältä, moukari kohdassa P, neljä suuntanuolta A–D (tangentti, ulospäin, keskelle, kaari).
+**Kuva:** pöytä ylhäältä, kaareva reuna (kolme neljäsosaa ympyrästä), päätepiste P ja kiekko. Suuntanuolta ei piirretä.
 
 ## fy5-3-L2-09
 
@@ -140,7 +141,7 @@ d) Suoraan alaspäin, kohti pyörän akselia.
 - a) Oikein. Ylimmässä kohdassa renkaan reuna liikkuu vaakasuoraan oikealle, ja pisara jatkaa siihen suuntaan.
 - b) Suoraan ylöspäin osoittaa säde poispäin akselista. Pisara ei lennä säteen suuntaan, vaan tangentin suuntaan.
 - c) Myötäpäivään pyörivän renkaan yläreuna liikkuu oikealle, ei vasemmalle.
-- d) Kun pisara on irronnut, mikään voima ei vedä sitä kohti akselia. Aluksi se jatkaa renkaan reunan nopeudella.
+- d) Painovoima vetää pisaraa alaspäin, mutta se muuttaa nopeuden suuntaa vasta vähitellen. Irtoamishetkellä pisaralla on renkaan reunan nopeus, joka on vaakasuora.
 
 **Vihje:** Mihin suuntaan renkaan ylin kohta liikkuu juuri sillä hetkellä?
 
@@ -160,10 +161,10 @@ oikealle. Sen jälkeen painovoima kaartaa sen rataa alaspäin.
 oikeassa reunassa, ja se ajaa sillä hetkellä kohti kuvan yläreunaa. Mihin suuntaan auton normaalikiihtyvyys osoittaa?
 
 **Vaihtoehdot:**
-a) Vasemmalle, kohti ympyrän keskipistettä. (oikea)
-b) Ylöspäin, auton liikkeen suuntaan.
-c) Oikealle, poispäin keskipisteestä.
-d) Alaspäin, liikettä vastaan.
+a) Vasemmalle. (oikea)
+b) Ylöspäin.
+c) Oikealle.
+d) Alaspäin.
 
 **Palaute:**
 - a) Oikein. Normaalikiihtyvyys osoittaa aina kohti radan keskipistettä.
@@ -200,7 +201,7 @@ d) Kiihtyvyys on nolla kummassakin kohdassa, koska vauhti ei muutu.
 - c) Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia. Normaalikiihtyvyys on kohtisuorassa liikettä vastaan.
 - d) Vauhti pysyy samana, mutta nopeuden suunta muuttuu, joten kuula kiihtyy.
 
-**Vihje:** Piirrä kummastakin kohdasta nuoli kohti radan keskipistettä.
+**Vihje:** Missä suunnassa radan keskipiste on kummastakin kohdasta katsottuna?
 
 **Ratkaisu**
 **Kysytty:** kiihtyvyyksien ero kohdissa A ja B
@@ -213,54 +214,56 @@ katsottuna päinvastaisessa suunnassa kuin B:stä, joten kiihtyvyydet osoittavat
 **Tavoite:** fy5-5-t1 · **Taso:** 1
 
 **Tehtävä:** Kaukana avaruudessa luotain, jonka massa on $500\,\text{kg}$, ohittaa asteroidin, jonka massa on
-$5{,}0 \cdot 10^{10}\,\text{kg}$. Mikä väite niiden välisestä gravitaatiovoimasta pitää paikkansa?
+$5{,}0 \cdot 10^{10}\,\text{kg}$. Opiskelija väittää: ”Asteroidi vetää luotainta suuremmalla voimalla, koska sen
+massa on suurempi.” Mikä perustelu on oikein?
 
 **Vaihtoehdot:**
-a) Luotain ja asteroidi vetävät toisiaan yhtä suurilla, vastakkaissuuntaisilla voimilla. (oikea)
-b) Asteroidi vetää luotainta $1{,}0 \cdot 10^{8}$ kertaa niin suurella voimalla kuin luotain asteroidia.
-c) Vain asteroidi vetää luotainta, koska luotaimen massa on liian pieni vetääkseen mitään.
-d) Voimat ovat yhtä suuret vain, jos luotain ja asteroidi ovat levossa toistensa suhteen.
+a) Voimat ovat saman vuorovaikutuksen voima ja vastavoima, joten ne ovat yhtä suuret. (oikea)
+b) Voimat ovat yhtä suuret, koska ne kumoavat toisensa ja kappaleet ovat tasapainossa.
+c) Voimat ovat yhtä suuret, koska luotain ja asteroidi saavat saman kiihtyvyyden.
+d) Väite pitää paikkansa, koska suurempi massa aiheuttaa toiseen suuremman voiman.
 
 **Palaute:**
-- a) Oikein. Gravitaatio on vuorovaikutus, joten Newtonin kolmas laki pätee: voimat ovat yhtä suuret ja vastakkaiset.
-- b) Massojen suhde näkyy kiihtyvyyksissä, ei voimissa. Kappale, jonka massa on pienempi, kiihtyy enemmän.
-- c) Jokainen massallinen kappale vetää muita. Pienikin massa aiheuttaa yhtä suuren voiman toiseen kappaleeseen kuin siihen itseensä kohdistuu.
-- d) Newtonin kolmas laki pätee myös liikkuville kappaleille.
+- a) Oikein. Newtonin kolmannen lain mukaan voimat ovat yhtä suuret ja vastakkaissuuntaiset.
+- b) Voimat vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan.
+- c) Yhtä suuri voima antaa pienemmälle massalle suuremman kiihtyvyyden.
+- d) Gravitaatiolaissa on molempien massojen tulo, joten yhtä suuri voima kohdistuu kumpaankin.
 
 **Vihje:** Montako vuorovaikutusta kappaleiden välillä on, ja mitä kolmas laki sanoo vuorovaikutuksesta?
 
 **Ratkaisu**
-**Kysytty:** mikä väite voimista pitää paikkansa
-**Periaate:** Newtonin kolmas laki: kahden kappaleen vuorovaikutus antaa kummallekin yhtä suuren ja vastakkaisen voiman.
-**Mallivastaus:** Luotain vetää asteroidia yhtä suurella voimalla kuin asteroidi luotainta. Koska $a = \tfrac{F}{m}$,
-sama voima antaa luotaimelle $1{,}0 \cdot 10^{8}$ kertaa niin suuren kiihtyvyyden kuin asteroidille.
+**Kysytty:** mikä perustelu on oikein
+**Periaate:** Newtonin kolmas laki: kahden kappaleen vuorovaikutus antaa kummallekin yhtä suuren ja vastakkaissuuntaisen voiman.
+**Mallivastaus:** Väite on väärä. Luotain vetää asteroidia yhtä suurella voimalla kuin asteroidi luotainta. Koska
+$a = \tfrac{F}{m}$, sama voima antaa luotaimelle $1{,}0 \cdot 10^{8}$ kertaa niin suuren kiihtyvyyden kuin asteroidille.
 
 ## fy5-5-L1-11
 
 **Tavoite:** fy5-5-t3 · **Taso:** 1
 
-**Tehtävä:** Sähköiset voimat ovat paljon voimakkaampia kuin gravitaatio. Miksi juuri gravitaatio kuitenkin kokoaa
-kaasupilvet tähdiksi ja tähdet galakseiksi?
+**Tehtävä:** Kaasupilvessä on tihentymä, jonka massa on $M$, ja sen ulkopuolella kaasuhiukkanen etäisyydellä $r$
+tihentymän keskipisteestä. Tihentymään kertyy ainetta, kunnes sen massa on $2M$. Hiukkasen etäisyys ei muutu.
+Mitä hiukkaseen kohdistuvalle gravitaatiovoimalle tapahtuu?
 
 **Vaihtoehdot:**
-a) Gravitaatio on aina vetävä, eikä mikään kumoa sitä, kun taas positiiviset ja negatiiviset varaukset kumoavat toisensa suurissa kappaleissa. (oikea)
-b) Gravitaatio on perusvuorovaikutuksista voimakkain, kun etäisyydet ovat suuria.
-c) Sähköiset voimat eivät ulotu avaruuteen, koska siellä ei ole ilmaa.
-d) Tähtien ja galaksien massat kumoavat sähköiset voimat.
+a) Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä tehokkaammin. (oikea)
+b) Voima ei muutu, koska hiukkasen oma massa pysyy samana.
+c) Voima puolittuu, koska se jakautuu suuremmalle ainemäärälle.
+d) Voima nelinkertaistuu, koska massa vaikuttaa siihen neliöllisesti.
 
 **Palaute:**
-- a) Oikein. Jokainen massa lisää vetoa. Vastakkaiset varaukset taas kumoavat toistensa vaikutukset, joten suuret kappaleet ovat lähes neutraaleja.
-- b) Gravitaatio on perusvuorovaikutuksista heikoin. Se on suurissa mittakaavoissa ratkaiseva siksi, ettei mikään kumoa sitä.
-- c) Sähköinen vuorovaikutus ei tarvitse väliainetta, joten se toimii myös tyhjiössä.
-- d) Massa ei kumoa sähköisiä voimia. Neutraaliuden syy on, että positiivisia ja negatiivisia varauksia on yhtä paljon.
+- a) Oikein. Gravitaatiovoima on suoraan verrannollinen tihentymän massaan.
+- b) Voima riippuu kummankin massasta, ja tihentymän massa kasvaa.
+- c) Voima ei jakaannu. Jokainen massan lisäys kasvattaa hiukkaseen kohdistuvaa voimaa.
+- d) Neliöllinen riippuvuus koskee etäisyyttä. Massaan voima on suoraan verrannollinen.
 
-**Vihje:** Mieti, voiko gravitaatio työntää kappaleita erilleen.
+**Vihje:** Mistä suureista gravitaatiolaissa voima riippuu?
 
 **Ratkaisu**
-**Kysytty:** miksi gravitaatio hallitsee suurissa mittakaavoissa
-**Periaate:** Gravitaatio on vain vetävää, sähköiset voimat voivat olla vetäviä tai hylkiviä.
-**Mallivastaus:** Suurissa kappaleissa positiivisia ja negatiivisia varauksia on lähes yhtä paljon, joten sähköiset
-vaikutukset kumoutuvat. Massa ei kumoudu, ja gravitaation vaikutus ulottuu kauas.
+**Kysytty:** miten hiukkaseen kohdistuva voima muuttuu
+**Periaate:** Gravitaatiolaki $F = G\dfrac{m_1 m_2}{r^2}$: voima on suoraan verrannollinen kumpaankin massaan.
+**Mallivastaus:** Etäisyys ja hiukkasen massa pysyvät samoina, ja tihentymän massa kaksinkertaistuu, joten voima
+kaksinkertaistuu. Mitä enemmän ainetta tihentymään kertyy, sitä voimakkaammin se vetää lisää ainetta.
 
 ## fy5-5-L1-12
 
@@ -293,40 +296,40 @@ Aine kertyy tihentymään, joka kasvaa edelleen.
 
 **Tavoite:** fy5-5-t3 · **Taso:** 2
 
-**Tehtävä:** Missä järjestyksessä tähti ja sen planeetat syntyvät kaasupilvestä?
+**Tehtävä:** Missä järjestyksessä tähti syntyy kaasupilvestä?
 
 **Vaihtoehdot:**
-a) Pilven tihentymä kasvaa – keskiosa luhistuu oman painonsa alla – kaasu tiivistyy ja kuumenee – ydinreaktiot käynnistyvät – kiekkoon jäänyt aine kasautuu planeetoiksi. (oikea)
-b) Ydinreaktiot käynnistyvät – pilvi tihenee – keskiosa luhistuu – kaasu kuumenee – planeetat kasautuvat.
-c) Planeetat kasautuvat ensin, ja niiden yhteinen gravitaatio sytyttää keskelle tähden.
-d) Kaasu kuumenee – pilvi laajenee – aine jakautuu tasaisesti – gravitaatio kerää siitä tähden.
+a) Tihentymä kasvaa → keskiosa luhistuu → kaasu kuumenee → ydinreaktiot alkavat (oikea)
+b) Tihentymä kasvaa → ydinreaktiot alkavat → keskiosa luhistuu → kaasu kuumenee
+c) Tihentymä kasvaa → planeetat kasautuvat → planeetat yhtyvät keskellä → ydinreaktiot alkavat
+d) Tihentymä laajenee → aine jakautuu tasaisesti → kaasu kuumenee → ydinreaktiot alkavat
 
 **Palaute:**
 - a) Oikein. Gravitaatio kerää aineen yhteen, ja luhistuminen kuumentaa kaasun niin kuumaksi, että ydinreaktiot voivat alkaa.
 - b) Ydinreaktiot vaativat hyvin kuuman ja tiheän keskustan. Se syntyy vasta, kun gravitaatio on puristanut kaasun kokoon.
-- c) Planeetat muodostuvat tähden ympärille jääneestä kiekosta, ja tähden massa on paljon suurempi kuin planeettojen.
-- d) Gravitaatio puristaa pilveä kokoon. Laajeneva pilvi, jonka aine on jakautunut tasaisesti, ei muodosta tähteä.
+- c) Tähti syntyy pilven keskiosan luhistuessa oman painonsa alla, eivätkä planeetat muodosta sitä. Planeetat kasautuvat tähteä ympäröivän kiekon aineesta, ja niiden massa on paljon pienempi kuin tähden.
+- d) Gravitaatio puristaa pilveä kokoon. Laajeneva pilvi, jonka aine jakautuu tasaisesti, ei muodosta tähteä.
 
-**Vihje:** Mitä pitää tapahtua kaasulle ennen kuin ydinreaktiot voivat alkaa?
+**Vihje:** Mitä kaasulle pitää tapahtua ennen kuin ydinreaktiot voivat alkaa?
 
 **Ratkaisu**
-**Kysytty:** tähden ja planeettojen syntyjärjestys
+**Kysytty:** tähden synnyn vaiheiden järjestys
 **Periaate:** Gravitaatio tihentää ainetta, ja tiivistyvä kaasu kuumenee.
 **Mallivastaus:** Tihentymä kasvaa kaasupilveksi, jonka keskiosa luhistuu oman painonsa alla. Kaasu tiivistyy ja
-kuumenee, ja keskustassa käynnistyvät ydinreaktiot: syntyy tähti. Tähteä ympäröivään kiekkoon jäänyt aine
-kasautuu planeetoiksi.
+kuumenee, ja keskustassa käynnistyvät ydinreaktiot: syntyy tähti. Planeetat kasautuvat kehittyvää tähteä
+ympäröivän kiekon aineesta.
 
 ## fy5-6-L2-10
 
 **Tavoite:** fy5-6-t3 · **Taso:** 2
 
 **Tehtävä:** Kaukaisen tähden ympärillä kiertää kaksi kappaletta. Kappaleen X etäisyys tähdestä vaihtelee välillä
-$98\text{–}102\,\text{milj. km}$ ja kappaleen Y etäisyys välillä $40\text{–}360\,\text{milj. km}$. Kumman rataan
-ympyrärata sopii mallina paremmin, ja miksi?
+$98\text{–}102\,\text{milj. km}$ ja kappaleen Y etäisyys välillä $40\text{–}360\,\text{milj. km}$. Kumman kappaleen
+rataa ympyrämalli kuvaa paremmin, ja miksi?
 
 **Vaihtoehdot:**
 a) X:n, koska sen etäisyys tähdestä vaihtelee vain muutaman prosentin keskietäisyydestä. (oikea)
-b) Y:n, koska sen etäisyys tähdestä on välillä paljon pienempi kuin X:n.
+b) Y:n, koska se käy paljon lähempänä tähteä kuin X.
 c) Y:n, koska sen etäisyys tähdestä vaihtelee paljon, joten radasta saadaan enemmän mittauksia.
 d) Kummankin yhtä hyvin, koska kumpikin kiertää samaa tähteä.
 
@@ -362,13 +365,13 @@ Mikä sinimalli sopii mittauksiin parhaiten?
 a) $x = 3{,}0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{1{,}2\,\text{s}}\right)$ (oikea)
 b) $x = 2{,}6\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{1{,}2\,\text{s}}\right)$
 c) $x = 3{,}0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{0{,}60\,\text{s}}\right)$
-d) $x = 3{,}0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{2{,}4\,\text{s}}\right)$
+d) $x = 2{,}6\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{2{,}4\,\text{s}}\right)$
 
 **Palaute:**
 - a) Oikein. Jakso on $1{,}2\,\text{s}$, ja hetkellä $0{,}20\,\text{s}$ malli antaa $3{,}0\,\text{cm} \cdot \sin 60^\circ \approx 2{,}6\,\text{cm}$, mikä vastaa mittausta.
 - b) Taulukon suurin arvo ei välttämättä ole amplitudi, koska mittaushetki ei osu huippuun. Kokeile mallia hetkellä $0{,}20\,\text{s}$: se antaa vain noin $2{,}3\,\text{cm}$.
-- c) Jaksonaika $0{,}60\,\text{s}$ on puolet oikeasta. Tämä malli antaisi poikkeaman nolla hetkellä $0{,}30\,\text{s}$, vaikka mittauksessa punnus on silloin lähellä ylintä kohtaa.
-- d) Jaksonaika $2{,}4\,\text{s}$ on kaksi kertaa liian pitkä. Punnus palaa tasapainoasemaan ylöspäin jo hetkellä $1{,}2\,\text{s}$.
+- c) Jaksonaika $0{,}60\,\text{s}$ on puolet oikeasta. Hetkellä $0{,}40\,\text{s}$ tämä malli antaa noin $-2{,}6\,\text{cm}$, vaikka mitattu poikkeama on $+2{,}6\,\text{cm}$.
+- d) Jakso on $1{,}2\,\text{s}$, koska punnus ohittaa tasapainoaseman ylöspäin uudelleen jo silloin. Hetkellä $0{,}20\,\text{s}$ tämä malli antaisi vain $1{,}3\,\text{cm}$.
 
 **Vihje:** Etsi ensin, milloin punnus ohittaa tasapainoaseman samaan suuntaan. Tarkista sitten amplitudi yhdellä mittauspisteellä.
 
@@ -466,26 +469,26 @@ Todellisessa veden pinta-aallossa voi lisäksi olla pientä kuljetusta aallon su
 
 **Tavoite:** fy5-10-t2 · **Taso:** 1
 
-**Tehtävä:** Missä seuraavista aalto on pitkittäinen?
+**Tehtävä:** Missä seuraavista tilanteista aalto on pitkittäinen?
 
 **Vaihtoehdot:**
-a) Ääni etenee ilmassa: ilman molekyylit värähtelevät äänen etenemissuunnassa. (oikea)
-b) Kitaran kieli näppäillään: kielen kohdat värähtelevät kohtisuoraan kieltä pitkin etenevää aaltoa vastaan.
-c) Narun päätä heilautetaan ylös ja alas, ja pulssi etenee vaakasuoraan.
-d) Pitkän kierrejousen päätä heilautetaan sivulle, ja pulssi etenee jousta pitkin.
+a) Kaiuttimen ääni etenee ilmassa. (oikea)
+b) Näppäillyssä kitaran kielessä etenee aalto.
+c) Narun päätä heilautetaan ylös ja alas.
+d) Pitkän kierrejousen päätä heilautetaan sivulle.
 
 **Palaute:**
-- a) Oikein. Tihentymät ja harventumat etenevät, ja hiukkaset värähtelevät etenemissuunnassa.
-- b) Värähtely on kohtisuorassa etenemissuuntaa vastaan, joten aalto on poikittainen.
+- a) Oikein. Ilman molekyylit värähtelevät äänen etenemissuunnassa, ja tihentymät ja harventumat etenevät.
+- b) Kielen kohdat värähtelevät kohtisuoraan kieltä pitkin etenevää aaltoa vastaan, joten aalto on poikittainen.
 - c) Naru liikkuu pystysuoraan ja aalto etenee vaakasuoraan, joten aalto on poikittainen.
 - d) Sivulle suuntautuva liike on kohtisuorassa etenemissuuntaa vastaan. Sama jousi voisi kuljettaa pitkittäisen aallon, jos päätä työnnettäisiin jousen suunnassa.
 
 **Vihje:** Vertaa väliaineen värähtelyn suuntaa aallon etenemissuuntaan.
 
 **Ratkaisu**
-**Kysytty:** missä aalto on pitkittäinen
+**Kysytty:** missä tilanteessa aalto on pitkittäinen
 **Periaate:** Pitkittäisessä aallossa hiukkaset värähtelevät etenemissuunnassa, poikittaisessa kohtisuoraan sitä vastaan.
-**Mallivastaus:** Ääni ilmassa on pitkittäinen aalto. Muissa kohdissa väliaine liikkuu kohtisuoraan aallon
+**Mallivastaus:** Ääni ilmassa on pitkittäinen aalto. Muissa tilanteissa väliaine liikkuu kohtisuoraan aallon
 etenemissuuntaa vastaan, joten aalto on poikittainen.
 
 ## fy5-10-L2-10
@@ -519,46 +522,47 @@ hiukkaset värähtelevät siis etenemissuunnassa, ja ääni on pitkittäinen aal
 
 **Tavoite:** fy5-12-t3 · **Taso:** 1
 
-**Tehtävä:** Mitä Fourier-muunnos tekee äänen analysoinnissa?
+**Tehtävä:** Missä seuraavista Fourier-muunnoksesta on hyötyä?
 
 **Vaihtoehdot:**
-a) Etsii äänisignaalista siniaaltojen taajuudet ja amplitudit. (oikea)
-b) Vahvistaa äänen haluttuja taajuuksia kaiuttimessa.
-c) Muuttaa äänen taajuuden toiseksi ilman, että amplitudi muuttuu.
-d) Mittaa äänen nopeuden väliaineessa.
+a) Selvitetään, miksi piano ja viulu kuulostavat erilaisilta. (oikea)
+b) Selvitetään, kuinka kaukana salama iski.
+c) Selvitetään, kuinka nopeasti ääni kulkee vedessä.
+d) Selvitetään, kuinka kauan kaiku kuuluu hallissa.
 
 **Palaute:**
-- a) Oikein. Tulos esitetään spektrinä: vaaka-akselilla on taajuus ja pystyakselilla amplitudi.
-- b) Fourier-muunnos on laskentamenetelmä, joka analysoi signaalin. Se ei yksin vahvista ääntä.
-- c) Muunnos ei muuta ääntä. Se kertoo, mistä taajuuksista ääni koostuu.
-- d) Äänen nopeus riippuu väliaineesta, eikä sitä saada selville Fourier-muunnoksella.
+- a) Oikein. Spektristä näkee, mitä taajuuksia kummankin soittimen äänessä on ja kuinka voimakkaita ne ovat.
+- b) Etäisyys saadaan äänen nopeudesta ja viiveestä.
+- c) Nopeus saadaan kuljetusta matkasta ja ajasta.
+- d) Kaiun kesto saadaan mittaamalla aika, jossa äänitaso laskee, ei taajuuksia erottelemalla.
 
-**Vihje:** Mieti, mitä spektrin akseleilla on.
+**Vihje:** Mitä Fourier-muunnos kertoo äänestä?
 
 **Ratkaisu**
-**Kysytty:** mitä Fourier-muunnos tekee
-**Periaate:** Jokainen jaksollinen signaali voidaan esittää siniaaltojen summana.
-**Mallivastaus:** Fourier-muunnos jakaa signaalin siniaaltoihin ja kertoo niiden taajuudet ja amplitudit.
-Tuloksena on spektri.
+**Kysytty:** missä Fourier-muunnosta käytetään
+**Periaate:** Fourier-muunnos etsii signaalista siniaaltojen taajuudet ja amplitudit.
+**Mallivastaus:** Pianon ja viulun äänen spektrit eroavat, vaikka soittimet soittavat saman sävelen. Spektristä näkee
+syyn: taajuuksien voimakkuudet ovat erilaiset.
 
 ## fy5-12-L1-10
 
 **Tavoite:** fy5-12-t3 · **Taso:** 1
 
-**Tehtävä:** Kuvan spektrissä on kolme pylvästä: taajuudella $200\,\text{Hz}$ korkein, taajuudella $400\,\text{Hz}$ sitä
-matalampi ja taajuudella $600\,\text{Hz}$ matalin. Mikä seuraavista kuvaa spektrin esittämää ääntä?
+**Tehtävä:** Ääni soi tasaisena eikä muutu mittauksen aikana. Sen spektrissä on kolme pylvästä: taajuudella
+$200\,\text{Hz}$ korkein, taajuudella $400\,\text{Hz}$ sitä matalampi ja taajuudella $600\,\text{Hz}$ matalin. Mikä
+seuraavista kuvaa ääntä?
 
 **Vaihtoehdot:**
-a) Ääni on kolmen siniaallon summa. Niiden taajuudet ovat $200\,\text{Hz}$, $400\,\text{Hz}$ ja $600\,\text{Hz}$, ja $200\,\text{Hz}$:n aallolla on suurin amplitudi. (oikea)
-b) Ääni on yksi siniaalto, jonka taajuus on $200\,\text{Hz} + 400\,\text{Hz} + 600\,\text{Hz}$.
-c) Ääni soi ensin taajuudella $200\,\text{Hz}$, sitten $400\,\text{Hz}$ ja lopuksi $600\,\text{Hz}$.
-d) Äänen amplitudi kasvaa, kun taajuus kasvaa.
+a) Kolme siniaaltoa soi yhtä aikaa, ja $200\,\text{Hz}$:n aalto on voimakkain. (oikea)
+b) Kolme siniaaltoa soi yhtä aikaa, ja $600\,\text{Hz}$:n aalto on voimakkain.
+c) Kolme siniaaltoa soi peräkkäin, ja $200\,\text{Hz}$:n aalto soi ensin.
+d) Yksi siniaalto soi, ja sen taajuus on $1\,200\,\text{Hz}$.
 
 **Palaute:**
 - a) Oikein. Jokainen pylväs on yksi siniaalto, ja pylvään korkeus on sen amplitudi.
-- b) Spektri näyttää kolme erillistä taajuutta. Niitä ei lasketa yhteen yhdeksi taajuudeksi.
-- c) Spektri kertoo, mitä taajuuksia signaalissa on, ei niiden aikajärjestystä. Tässä ne soivat yhtä aikaa.
-- d) Pylväät madaltuvat taajuuden kasvaessa, joten korkeamman taajuuden amplitudi on pienempi.
+- b) $600\,\text{Hz}$:n pylväs on matalin, joten sen amplitudi on pienin.
+- c) Tehtävän mukaan ääni ei muutu mittauksen aikana, joten kaikki kolme taajuutta soivat koko ajan yhtä aikaa. Spektri ei itsessään kerro aikajärjestystä.
+- d) Spektri näyttää kolme erillistä taajuutta. Niitä ei lasketa yhteen yhdeksi taajuudeksi.
 
 **Vihje:** Mitä pylvään paikka vaaka-akselilla ja pylvään korkeus kertovat?
 
@@ -607,13 +611,13 @@ ja vaimennus voidaan kohdistaa niihin.
 a) Äänen paineenvaihtelut liikuttavat kalvoa, ja kalvon mukana liikkuvaan kelaan syntyy magneetin vaikutuksesta vaihtojännite. (oikea)
 b) Vaihtovirta kulkee kelassa, ja magneetti liikuttaa kelaa, joka tiivistää ja harventaa ilmaa.
 c) Ääni lämmittää kelaa, ja lämpötilan vaihtelu muuttuu jännitteeksi.
-d) Ilma työntää magneettia, joka siirtyy kauemmas kelasta ja jää sinne.
+d) Kalvo liikuttaa magneettia paikallaan olevan kelan sisään, ja kelaan syntyy tasajännite.
 
 **Palaute:**
 - a) Oikein. Jännite vaihtelee samassa tahdissa kuin ääni, joten signaali kuvaa ääntä.
 - b) Tämä on kaiuttimen toimintaperiaate. Mikrofoni toimii päinvastoin.
 - c) Mikrofonin toiminta perustuu kalvon ja kelan liikkeeseen, ei lämpenemiseen.
-- d) Magneetti pysyy paikallaan, ja kalvo kuljettaa kelaa edestakaisin.
+- d) Dynaamisessa mikrofonissa kela liikkuu ja magneetti pysyy paikallaan. Jännite vaihtelee äänen tahdissa.
 
 **Vihje:** Mikä osa liikkuu, kun ääni osuu mikrofoniin?
 
@@ -626,24 +630,24 @@ d) Ilma työntää magneettia, joka siirtyy kauemmas kelasta ja jää sinne.
 
 **Tavoite:** fy5-16-t3 · **Taso:** 2
 
-**Tehtävä:** Kaiuttimen hyötysuhde on $1{,}5\,\%$. Se saa vahvistimelta sähköisen tehon $40\,\text{W}$. Kuinka suuri
-on kaiuttimen tuottama ääniteho? Anna vastaus watteina.
+**Tehtävä:** Kaiuttimen kelaan kytketään vahvistimen sijasta paristo, ja kytkentä jätetään päälle. Mitä kartiolle tapahtuu?
 
-**Vastaus:** $0{,}60\,\text{W}$ (sallittu poikkeama $5\,\%$)
+**Vaihtoehdot:**
+a) Se siirtyy yhteen suuntaan ja pysyy siinä, joten jatkuvaa ääntä ei synny. (oikea)
+b) Se värähtelee tasaisesti, joten kaiuttimesta kuuluu jatkuva matala ääni.
+c) Se ei liiku lainkaan, koska magneetti ei vaikuta pariston virtaan.
+d) Se liikkuu edestakaisin yhä nopeammin, joten äänen korkeus nousee.
 
-**Palaute (tavalliset virheet):**
-- $60$: Muunna prosentit desimaaliluvuksi: $1{,}5\,\% = 0{,}015$.
-- $39{,}4$: Tämä on teho, joka muuttuu pääosin kelan sisäenergiaksi. Tehtävässä kysytään äänitehoa.
-- $26{,}7$: Jaoit tehon hyötysuhdeluvulla $1{,}5$. Ääniteho on hyötysuhteen osuus sähköisestä tehosta.
+**Palaute:**
+- a) Oikein. Tasavirralla voiman suunta ei vaihdu, joten kartio ei värähtele.
+- b) Värähtely vaatii, että voiman suunta vaihtuu. Paristosta tuleva virta kulkee koko ajan samaan suuntaan.
+- c) Magneetti vaikuttaa virralliseen kelaan myös silloin, kun virta on tasavirtaa.
+- d) Kartio värähtelee samalla taajuudella kuin virta vaihtelee, ja tasavirta ei vaihtele.
 
-**Vihje:** Hyötysuhde kertoo, kuinka suuri osa sähköisestä tehosta muuttuu ääneksi.
+**Vihje:** Vaihtuuko paristosta tulevan virran suunta?
 
 **Ratkaisu**
-**Annettu:** hyötysuhde $\eta = 1{,}5\,\%$, sähköinen teho $P_\text{s} = 40\,\text{W}$
-**Kysytty:** ääniteho $P$
-**Periaate:** Hyötysuhde on hyötytehon ja otetun tehon suhde: $\eta = \dfrac{P}{P_\text{s}}$.
-**Kaava:** $P = \eta P_\text{s}$
-**Muunnokset:** $1{,}5\,\% = 0{,}015$
-**Sijoitus:** $P = 0{,}015 \cdot 40\,\text{W} = 0{,}60\,\text{W}$
-**Vastaus:** $P \approx 0{,}60\,\text{W}$, kaksi merkitsevää numeroa kuten lähtöarvoissa.
-**Järkevyys:** Suurin osa tehosta ($39{,}4\,\text{W}$) muuttuu kelan sisäenergiaksi, mikä sopii kaiuttimen pieneen hyötysuhteeseen.
+**Kysytty:** kartion liike, kun kelassa kulkee tasavirta
+**Periaate:** Magneetti kohdistaa virralliseen kelaan voiman, jonka suunta riippuu virran suunnasta.
+**Mallivastaus:** Vahvistimen vaihtovirta vaihtaa voiman suuntaa, ja siksi kartio värähtelee. Pariston virta ei
+vaihda suuntaa, joten kartio siirtyy kerran sivuun ja pysyy paikallaan. Kytkettäessä voi kuulua vain napsahdus.
