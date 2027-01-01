@@ -1,6 +1,6 @@
 # FY6: ehdotukset uusiksi päätehtäviksi (luonnos opettajalle)
 
-Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija ovat lukeneet ne kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Niitä ei ole lisätty sisältötiedostoihin, eikä niitä ole käännetty. Kuvia ei ole vielä piirretty.
+Nämä ovat luonnoksia. Fysiikan ja pedagogiikan katselmoija ovat lukeneet ne kerran, ja huomiot on korjattu; korjattuja tekstejä ne eivät ole lukeneet uudestaan. Niitä ei ole lisätty sisältötiedostoihin, eikä niitä ole käännetty. Neljän tehtävän kuvaluonnokset ovat [kuvat/](kuvat/)-kansiossa.
 Tehtäviä on 10, ja niiden jälkeen jokaisella seitsemällä ohuella tavoitteella olisi vähintään kolme päätehtävää. Vaikeustaso ja tunnus ovat ehdotuksia.
 
 Vaihtoehdot sekoitetaan sivulla, joten ratkaisut viittaavat niiden sisältöön eivätkä järjestykseen. Oikea vaihtoehto on merkitty (oikea), ja jokaisella vaihtoehdolla on palaute.
@@ -115,7 +115,7 @@ Mistään tehtävästä ei tarvitse hakea arvoja taulukoista. Luvut ovat esimerk
 - Virta on pieni, koska jännite on vain $1{,}6\,\text{V}$, joten vain ohut metalli voisi kuumentua.
 
 **Palautteet:**
-- Oikein: $I_\text{k} = E : R_\text{s} = 8{,}0\,\text{A}$. Pariston antama energia muuttuu sisäenergiaksi pääosin pariston sisällä, ja kuuma paristo lämmittää myös avaimia. Todellisessa tilanteessa myös kosketuskohdat lämpenevät.
+- Oikein: $I_\text{k} = \tfrac{E}{R_\text{s}} = 8{,}0\,\text{A}$. Pariston antama energia muuttuu sisäenergiaksi pääosin pariston sisällä, ja kuuma paristo lämmittää myös avaimia. Todellisessa tilanteessa myös kosketuskohdat lämpenevät.
 - Oikosulussa napajännite on lähes nolla, ei suuri. Vaara tulee suuresta virrasta.
 - Ihon resistanssi on suuri, joten $1{,}6\,\text{V}$ ei saa aikaan vaarallista virtaa kehossa. Vaara on johtimen ja pariston kuumenemisessa.
 - Virran suuruus riippuu myös resistanssista. Kun piirin ainoa resistanssi on pariston sisäinen resistanssi, virta on suuri.
@@ -144,7 +144,7 @@ Mistään tehtävästä ei tarvitse hakea arvoja taulukoista. Luvut ovat esimerk
 - Virta pienenee $1{,}4\,\text{A}$:sta $0{,}40\,\text{A}$:iin, koska täyttyvään akkuun mahtuu yhä vähemmän varausta.
 
 **Palautteet:**
-- Oikein: $I = (U_\text{lat} - E) : (R + R_\text{s})$, ja erotus pienenee arvosta $0{,}70\,\text{V}$ arvoon $0{,}20\,\text{V}$.
+- Oikein: $I = \tfrac{U_\text{lat} - E}{R + R_\text{s}}$, ja erotus pienenee arvosta $0{,}70\,\text{V}$ arvoon $0{,}20\,\text{V}$.
 - Akun lähdejännite vastustaa latausvirtaa. Virtaa ajaa vain laturin jännitteen ja lähdejännitteen erotus.
 - Latauksessa akun lähdejännite toimii laturia vastaan, joten sen kasvu pienentää virtaa.
 - Virran arvot ovat oikein, mutta syy ei ole tilan loppuminen. Akun lähdejännite kasvaa, joten virtaa ajava jännitteiden erotus pienenee.
@@ -264,7 +264,7 @@ Mistään tehtävästä ei tarvitse hakea arvoja taulukoista. Luvut ovat esimerk
 **Ratkaisu**
 **Kysytty:** miksi voima ei juuri muutu
 **Periaate:** Levyn jokainen varaus vaikuttaa palloon. Voimien suunta ja suuruus riippuvat etäisyydestä ja sijainnista.
-**Mallivastaus:** Lähellä levyä lähimmät varaukset vaikuttavat voimakkaasti, mutta useimmat varaukset ovat sivuilla, ja niiden voimien sivuttaiset osat kumoavat toisensa. Kauempana jokainen varaus vaikuttaa heikommin, mutta yhä useamman voima on lähes kohtisuorassa levyä vastaan. Laajalla levyllä nämä tasapainottavat toisensa, joten levyn aiheuttama voima ei riipu etäisyydestä. Sama päättely koskee negatiivista levyä. Siksi kenttä levyjen välissä on homogeeninen levyjen päistä kaukana.
+**Mallivastaus:** Lähellä levyä lähimmät varaukset vaikuttavat voimakkaasti, mutta useimmat varaukset ovat sivuilla, ja niiden voimien sivuttaiset osat kumoavat toisensa. Kauempana jokainen varaus vaikuttaa heikommin, mutta yhä useamman voima on lähes kohtisuorassa levyä vastaan. Laajalla levyllä nämä tasapainottavat toisensa, joten levyn aiheuttama voima ei riipu etäisyydestä. Sama päättely koskee negatiivista levyä. Siksi kenttä levyjen välissä on homogeeninen kaukana levyjen reunoista.
 
 ## fy6-16-L2-10
 

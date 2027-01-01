@@ -5,13 +5,13 @@ Uusi tiedosto on `tavoitteet/fy6.json`: 48 tavoitetta 16 luvussa, ja jokainen lu
 - [linkit.md](linkit.md): mihin kunkin tavoitteen linkit vievät.
 - [ohuet.md](ohuet.md): 7 tavoitetta, joilla on alle 3 päätehtävää.
 - [nimet.md](nimet.md): paneelin lyhyiden nimien ehdotukset fi, selkosuomi ja en (odottaa opettajan hyväksyntää, ei `lang/`-tiedostoissa).
-- [ehdotukset.md](ehdotukset.md): 10 uuden tehtävän luonnokset (odottaa opettajan hyväksyntää). Tiede- ja pedagogiikka-arvioijat lukivat ne kerran; korjattuja tekstejä ei ole luettu uudelleen. Kuvia ei ole piirretty.
+- [ehdotukset.md](ehdotukset.md): 10 uuden tehtävän luonnokset (odottaa opettajan hyväksyntää). Tiede- ja pedagogiikka-arvioijat lukivat ne kerran; korjattuja tekstejä ei ole luettu uudelleen. Neljän tehtävän kuvaluonnokset ovat [kuvat/](kuvat/)-kansiossa (PNG 390 px:n näytölle, SVG ja lähde `kuvat.py`).
 
 ## Huomioitavaa
 
 - Nimet puuttuvat `lang/`-tiedostoista, joten paneeli näyttää toistaiseksi itsearvion väitteet kokonaisina.
-- Tavoitteella fy6-8-t3 ei ole esimerkkilinkkiä: luvun esimerkki laskee vain oikosulkuvirran.
-- Tavoitteen fy6-16-t3 nykyiset päätehtävät koskevat johdon lämpenemistä, eivät löysää liitosta.
+- Myöhempään pakettiin: tavoitteella fy6-8-t3 ei ole esimerkkilinkkiä, koska luvun esimerkki laskee vain oikosulkuvirran.
+- Myöhempään pakettiin: tavoitteen fy6-16-t3 nykyiset päätehtävät koskevat johdon lämpenemistä, eivät löysää liitosta. Luonnos fy6-16-L2-10 koskee liitosta.
 
 ## Tarkistukset (paikallinen koonti)
 
