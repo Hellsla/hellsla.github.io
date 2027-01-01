@@ -34,7 +34,7 @@ Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä ta
 
 **Perustelu:** Sama aine on molemmissa, mutta laimeampi liuos ärsyttää ja väkevämpi syövyttää. Siksi merkit ja huomiosana ovat erilaiset. Myös *Varoitus* kertoo vaarasta, joten suojaimet valitaan etiketin mukaan.
 
-**c)** (luku 2) Vesilaitoksen työntekijä ottaa näytteen ja määrittää, kuinka paljon veteen on liuennut erästä suolaa. Mitä kemian käyttötapaa työ kuvaa parhaiten?
+**c)** (luku 2) Vesilaitoksen työntekijä ottaa näytteen ja määrittää, kuinka paljon veteen on liuennut erästä suolaa. Mitä kemian käyttötapaa työ parhaiten edustaa?
 - aineiden valmistamista
 - tuotteiden käsittelemistä
 - **mittaamista ja tutkimista** (oikea)
@@ -58,7 +58,7 @@ Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä ta
 
 **Perustelu:** Protonien lukumäärä $9$ määrää alkuaineen fluoriksi, ja massaluku on $9 + 10 = 19$. Neonilla olisi $10$ protonia, vaikka elektroneja on yhtä monta.
 
-**f)** (luku 4) Mitkä kaksi alkuainetta käyttäytyvät kemiallisesti samankaltaisimmin?
+**f)** (luku 4) Mitkä kaksi alkuainetta muistuttavat kemiallisesti eniten toisiaan?
 - natrium ja magnesium
 - **kloori ja bromi** (oikea)
 - neon ja natrium
@@ -104,7 +104,7 @@ Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä ta
 
 ## 2. Meriakvaarion suolapitoisuus (15 p, luvut 6 ja 8)
 
-Akvaarioharrastajan meriakvaarion veden ohjearvo on $35\,\text{g}$ suolaa litrassa akvaariovettä. Akvaarioharrastaja toi kouluun vettä meriakvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä, haihdutti niistä veden ja punnitsi jäljelle jääneen aineen (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on suolaa.
+Meriakvaarion veteen suositellaan $35\,\text{g}$ suolaa litraa kohti. Harrastaja toi kouluun vettä omasta akvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä, haihdutti niistä veden ja punnitsi jäljelle jääneen aineen (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on suolaa.
 
 | Näytteen tilavuus $(\textsf{ml})$ | $10{,}0$ | $20{,}0$ | $30{,}0$ | $40{,}0$ | $50{,}0$ |
 |---|---|---|---|---|---|

@@ -54,3 +54,5 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 5. **Turvallisuusvirkkeet** T1–T10 (`sovella.md`) ja kokeen K-virkkeet (`koe.md`) hyväksytään yksitellen.
 
 **Monivalintojen palaute (koe.md):** kuten FY-kokeissa, jokaisella monivalinnalla on yksi *Perustelu*. Vaihtoehtokohtaista palautetta ei ole eikä uutta kenttää tarvita.
+
+**Kuvaluonnokset (`kuvat/`):** Sovellan tehtävien 1, 6 ja 7 kuvat SVG:nä ja PNG-esikatseluina; `kuvat/figures.py` piirtää ne `scripts/figlib.py`:llä. Opettaja ei ole hyväksynyt niitä.

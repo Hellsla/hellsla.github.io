@@ -1,0 +1,46 @@
+<svg viewBox="0 0 600 590" role="img" aria-label="Kulhossa on sekaisin rautaniittejä ja muovipaloja A, B ja C. Vieressä on magneetti sekä kaksi astiaa: vettä, tiheys 1,00 g/cm³, ja kylläistä suolaliuosta, tiheys 1,20 g/cm³." style="max-width:100%;font-size:24px">
+  <path d="M30,40 H400 Q392,240 215,240 Q38,240 30,40 Z" fill="#eef5f9" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="80" cy="80" r="22" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="65" y="65.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <rect x="125" y="125" width="40" height="40" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="130" y="130.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
+  <path d="M205,56 L229,98 L181,98 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="190" y="70.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{C}$</div></foreignObject>
+  <circle cx="275" cy="145" r="22" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="260" y="130.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <rect x="315" y="60" width="40" height="40" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="320" y="65.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
+  <path d="M210,176 L234,218 L186,218 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="195" y="190.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{C}$</div></foreignObject>
+  <path d="M140,51 L164,93 L116,93 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="125" y="65.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{C}$</div></foreignObject>
+  <rect x="255" y="55" width="40" height="40" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="260" y="60.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{B}$</div></foreignObject>
+  <circle cx="95" cy="145" r="22" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="80" y="130.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <path d="M183,150 V134 H207 V150" fill="none" stroke="#6c757d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M328,150 V134 H352 V150" fill="none" stroke="#6c757d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M138,205 V189 H162 V205" fill="none" stroke="#6c757d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M263,205 V189 H287 V205" fill="none" stroke="#6c757d" stroke-width="5" stroke-linejoin="round"/>
+  <foreignObject x="15" y="257.5" width="400" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{niitit ja muovit A, B, C}$</div></foreignObject>
+  <path d="M450,70 V150 Q450,205 500,205 Q550,205 550,150 V70 H520 V148 Q520,172 500,172 Q480,172 480,148 V70 Z" fill="#c92a2a" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="450" y="70" width="30" height="30" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="520" y="70" width="30" height="30" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="420" y="257.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{magneetti}$</div></foreignObject>
+  <path d="M70,310 L70,468 Q70,480 82,480 L218,480 Q230,480 230,468 L230,310 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M72,360 L228,360 L228,468 Q228,478 218,478 L82,478 Q72,478 72,468 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <line x1="72" y1="360" x2="228" y2="360" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M70,310 L70,468 Q70,480 82,480 L218,480 Q230,480 230,468 L230,310" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="63" y1="310" x2="74" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="226" y1="310" x2="237" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="10" y="500.5" width="280" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vesi}$</div></foreignObject>
+  <foreignObject x="50" y="540.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}00\,\text{g/cm}^3$</div></foreignObject>
+  <path d="M370,310 L370,468 Q370,480 382,480 L518,480 Q530,480 530,468 L530,310 Z" fill="#eef5f9" stroke-linejoin="round"/>
+  <path d="M372,360 L528,360 L528,468 Q528,478 518,478 L382,478 Q372,478 372,468 Z" fill="#a9d1f0" stroke-linejoin="round"/>
+  <line x1="372" y1="360" x2="528" y2="360" stroke="#2f74b5" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M370,310 L370,468 Q370,480 382,480 L518,480 Q530,480 530,468 L530,310" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="363" y1="310" x2="374" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="526" y1="310" x2="537" y2="310" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="310" y="500.5" width="280" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kylläinen suolaliuos}$</div></foreignObject>
+  <foreignObject x="350" y="540.5" width="200" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}20\,\text{g/cm}^3$</div></foreignObject>
+</svg>
