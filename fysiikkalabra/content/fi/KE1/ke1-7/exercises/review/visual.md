@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d95c5428c8cb82b2
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, kidevesihuti (three hints) — "…myös kidevesi, koko määrä" has a tacked-on tail — "Tarkista moolimassa: myös kaiken kideveden pitää olla siinä mukana." (B 1256 wording; change needs the teacher)
-- [Minor] exercises.json, "Koko näyte ei ole vettä" — can be read as "none of it is water" — "Näyte ei ole kokonaan vettä. Mitä muuta kaavayksikössä on?"
+- none
 
 ## Checked
-- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
-- ke1-7-stage-exercises-390-1: task cards intact, no clipping.
-- Hints are not in the captures; their rendering was judged from the shared feedback component (probed on ke1-8).
+- Delta from ed08cf7642: every changed `mistakes` hint read in the git diff against its task text (language, terms, notation).
+- Rendered at 360 px: ke1-7-L1-04, wrong value 400,36 (KaTeX without errors, fraction readable, no overflow); screenshot opened: fi.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

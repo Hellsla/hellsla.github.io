@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 852a35546270ffff
+CONTENT-HASH: 5947bf20f4aa5670
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, "Read which quantity is asked for" (intermediate-step hints) — slightly unidiomatic — "Check which quantity the question asks for."
+- none
 
 ## Checked
-- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
-- ke1-7-stage-exercises-390-1: task cards intact, no clipping.
-- Hints are not in the captures; their rendering was judged from the shared feedback component (probed on ke1-8).
+- Delta from ed08cf7642: every changed `mistakes` hint read in the git diff against its task text (language, terms, notation).
+- Rendered at 360 px: ke1-7-L1-04, wrong value 400,36 (text as in the diff, no KaTeX errors, no overflow; page text checked, screenshot of fi only).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4

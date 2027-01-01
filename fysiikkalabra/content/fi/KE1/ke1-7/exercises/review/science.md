@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d95c5428c8cb82b2
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 
 ## Polish
-- `exercises.json:334` (L2-04, arvo 6,0142 · 10^23) — opiskelija laski kaavayksikön kaikki viisi atomia, eli hiukkaslaji (atomit) on jo oikein; palaute "molekyylejä, atomeja vai kaavayksiköitä" ei osu virheeseen — esim. "Kysytään vain happiatomeja. Montako niitä yhdessä kaavayksikössä on?"
-- `exercises.json:553` (L3-04, arvo 10,0) — arvo on tulo m · n (25,4 · 0,40 = 10,2), ei akselien sekaannus; palaute akseleista osuu vain arvoon 0,016 — esim. "Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä."
 
 ## Checked
-- Vain muutokset arvioitu; muut tehtävät ovat aiempien katselmointien varassa.
-- Kaikki virhearvot ja niiden tehtävien vastaukset laskettu itse yhdessä skriptissä: arvot täsmäävät (L3-04:n kaksi arvoa on pyöristetty, toleranssin sisällä).
-- Yksikään virhearvo ei osu oikean vastauksen toleranssiin, eivätkä saman tehtävän virhearvot mene päällekkäin.
-- L2-05: 0,392 mol (kidevesi puuttuu moolimassasta), 0,352 mol (vain yksi H2O) ja 0,694 mol (koko näyte vettä): palautteet vastaavat virhettä.
-- L2-04 ja L2-07: sulkujen alaindeksin virheet (57,088; 214,14; 278,02 g/mol) vastaavat palautetta.
-- L1-03 ja L3-01: 54,0/13 ja 26 ovat järjestysluvun käyttöä; palaute oikein.
-- L3-05: 32,871 mg on valmiste B; 0,65828 mmol ja osuus 0,36765 ovat välivaiheita.
-- `solutions.md` (L2-04): alaindeksi 2 matematiikkatilaan, sisältö ennallaan.
+- Vain muuttuneet palautteet arvioitu; muut tehtävät ovat aiempien katselmointien varassa. Virhearvot laskettu uudelleen omassa skriptissä.
+- L1-04: 400,36 = M/n ja 0,0024978 = n/M; palaute ohjaa ratkaisemaan massan kaavasta n = m/M eikä anna tulosta.
+- L2-04: 6,0142 · 10^23 on kaavayksikön kaikki viisi atomia; palaute ohjaa happiatomeihin eikä kerro niiden määrää.
+- L2-05: 0,39158 ja 0,078316 (moolimassa ilman kidevettä) sekä 0,35186 (vain yksi H2O): "kaikki kidevesi" sopii kaikkiin kolmeen.
+- L2-05: 0,69383 (koko näyte vettä): "Vain osa näytteestä on vettä" on oikein ja osuu virheeseen.
+- L3-04: 10,0 vastaa tuloa m · n (25,4 · 0,40 = 10,2, toleranssissa); palaute osamäärästä osuu virheeseen. Arvon 0,016 palaute akseleista on ennallaan ja oikein.
+- en ja fi-easy: samojen palautteiden merkitys on sama.

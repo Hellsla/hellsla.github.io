@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d95c5428c8cb82b2
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 
 ## Polish
-- `content/fi/KE1/ke1-7/exercises/exercises.json:554` — L3-04, value 10 comes from multiplying the two readings (m · n), but the hint only asks about the axes — add what to do with them: "Tarkista, mikä suure on kummallakin akselilla ja kumpi jaetaan kummalla."
-- `content/fi/KE1/ke1-7/exercises/exercises.json:86` — L1-04 needs a multiplication (m = n · M), but the hint asks what is divided by what and may push the student to divide again — "Tarkista, miten massa, ainemäärä ja moolimassa liittyvät toisiinsa. Kirjoita yksiköt mukaan."
-- `content/fi/KE1/ke1-7/exercises/exercises.json:357` (same text twice more in L2-05) — "kidevesi, koko määrä" is clumsy Finnish — "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
 
 ## Checked
-- Delta only: the added `mistakes` hints, matched against each task's wrong values.
-- Hints point to the error and give neither the answer nor the correct value.
-- Apart from the Polish items, the hint wording suits the level and fits the error it is attached to.
+- Delta only: the reworded `mistakes[].feedback` hints, matched against their tasks and wrong values.
+- Each hint points to the error without giving the answer.
+- The new L1-04, L2-04 and L3-04 hints fit the errors behind their values; the earlier L1-04 and L3-04 remarks are resolved.

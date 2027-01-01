@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3c0fe97a54edb588
+CONTENT-HASH: 91204f5217c3d668
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, "Koko näyte ei ole vettä" — can be read as "none of it is water" — "Näytteessä on muutakin kuin vettä. Mitä muuta kaavayksikössä on?"
+- none
 
 ## Checked
-- Delta: the new `mistakes` hint texts read in the packet diff (language, terms, typography).
-- ke1-7-stage-exercises-390-1: task cards intact, no clipping.
-- Hints are not in the captures; their rendering was judged from the shared feedback component (probed on ke1-8).
+- Delta from ed08cf7642: every changed `mistakes` hint read in the git diff against its task text (language, terms, notation).
+- Rendered at 360 px: ke1-7-L1-04, wrong value 400,36 (text as in the diff, no KaTeX errors, no overflow; page text checked, screenshot of fi only).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
