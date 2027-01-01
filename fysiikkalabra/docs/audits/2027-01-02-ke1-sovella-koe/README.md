@@ -50,7 +50,7 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 1. **Laajuus.** `/practice` sanoo, että tehtäviä on niin paljon kuin moduuli tarvitsee, 12–20 p, ei oletusarvoisesti useaa. Toimeksiannon mukaan luonnoksessa on 8 tehtävää (12–13 p, yhteensä noin 98 p). Haluatko kaikki kahdeksan vai karsitun joukon?
 2. **Oman tutkimuksen arviointi** (FY1:n kolmas tehtävä) ei ole KE1:ssä mukana. Lisätäänkö?
 3. **Moolimassojen taulukkoarvot.** MAOL:n kemian taulukko ei ole repossa. Käytössä ovat lukujen arvot sekä $M(\ce{Li}) = 6{,}94\,\text{g/mol}$, joka on vahvistettava taulukosta.
-4. **CLP-sanamuodot** tehtävässä 1 ovat muistista (asetusta ei ole avattu). Etiketti on keksitty.
+4. **CLP-sanamuodot** tehtävässä 1 ovat Työterveyslaitoksen sivulta [CLP-merkinnät](https://ova.ttl.fi/varoitusmerkit-clp) (H314 ja P280 ovat samat kuin luvun 1 etiketissä). Sivu luettiin hakutyökalulla, joten kirjoitusasu kannattaa verrata sivuun. EUR-Lexin asetustekstiä ei saatu auki. Etiketti on keksitty.
 5. **Turvallisuusvirkkeet** T1–T10 (`sovella.md`) ja kokeen K-virkkeet (`koe.md`) hyväksytään yksitellen.
 
 **Monivalintojen palaute (koe.md):** tehtävänanto pyytää palautteen jokaiselle vaihtoehdolle. FY-kokeissa monivalinnalla on vain yksi *Perustelu*, ja `scripts/practice.py` tuntee vaihtoehdoista vain tekstin ja oikean numeron. Vaihtoehtokohtainen palaute vaatii siis uuden kentän ja sen näyttämisen jaettuihin skripteihin (sama PR kuin muut ke-sivujen muutokset). Opettaja voi myös päättää, että pelkkä *Perustelu* riittää, kuten fysiikassa.
