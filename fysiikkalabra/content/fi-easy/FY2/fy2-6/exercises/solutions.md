@@ -448,5 +448,5 @@ $$. Luvun mallin mukaan tuulivoimalan keskiteho on noin kolmasosa nimellistehost
 ## fy2-6-L2-11
 **Kysytty:** kuvaajien voimaloiden ryhmät.
 **Periaate:** Säästä riippuvan voimalan teho vaihtelee sään mukaan. Säädettävän voimalan tehoa muutetaan tarpeen mukaan. Perusvoiman teho on lähes sama koko ajan.
-**Kuvaajan lukeminen:** Käyrä 1 on vaakasuora. Käyrä 2 seuraa päivänvaloa. Käyrä 3 kasvaa kulutushuippujen aikaan. Käyrä 4 heiluu ilman säännöllistä kuviota.
 **Mallivastaus:** Voimalan 2 teho on yöllä nolla ja keskipäivällä suurin. Siksi se sopii aurinkovoimaan, jonka teho riippuu auringonvalosta ja pilvistä. Voimalan 4 teho vaihtelee epäsäännöllisesti kuten tuulivoiman, joten sekin riippuu säästä. Voimalan 3 teho kasvaa kulutushuippujen aikaan, joten kuvaaja sopii säädettävään voimalaan (esimerkiksi vesivoima). Voimalan 1 teho pysyy samana, joten se sopii perusvoimaan (esimerkiksi ydinvoima).
+**Kuvaajan lukeminen:** Käyrä 1 on vaakasuora. Käyrä 2 seuraa päivänvaloa. Käyrä 3 kasvaa kulutushuippujen aikaan. Käyrä 4 heiluu ilman säännöllistä kuviota.

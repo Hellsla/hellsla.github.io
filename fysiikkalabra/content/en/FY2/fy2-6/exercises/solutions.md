@@ -448,5 +448,5 @@ $$. By the chapter's model a wind turbine's average power is about a third of it
 ## fy2-6-L2-11
 **Find:** the groups of the power plants in the graphs.
 **Principle:** The power of a weather-dependent plant varies with the weather, the power of an adjustable plant is changed according to need, and the power of base load is almost constant.
-**Reading the graph:** Curve 1 is horizontal, curve 2 follows daylight, curve 3 grows at the times of consumption peaks and curve 4 swings without a regular pattern.
 **Model answer:** The power of plant 2 is zero at night and largest at midday, so it fits solar power, whose power depends on sunlight and cloudiness. The power of plant 4 varies irregularly like wind power, so it too depends on the weather. The power of plant 3 grows at the times of consumption peaks, so the graph fits an adjustable plant (for example hydropower). The power of plant 1 stays constant, so it fits base load (for example nuclear power).
+**Reading the graph:** Curve 1 is horizontal, curve 2 follows daylight, curve 3 grows at the times of consumption peaks and curve 4 swings without a regular pattern.

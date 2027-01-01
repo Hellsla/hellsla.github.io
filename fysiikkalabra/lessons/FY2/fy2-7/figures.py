@@ -363,8 +363,8 @@ def grid_errors():
     box(L, 322, 112, r"\text{muuntajat}", r"\text{laskevat jännitteen}", r"\text{vaiheittain}"); down(L, 434, 462)
     box(L, 462, 70, r"\text{koti } 230\,\text{V}", fill=SAND_LIGHT)
     box(R, 46, 54, r"\text{lämpölaitos}")
-    f.arrow(R, 100, R, 462, HOT, 7, 24)
-    f.tex(R + 12, 260, r"\text{putki}", "start", w=120, size=22); f.tex(R + 12, 292, r"\text{kuuma vesi}", "start", w=150, size=22)
+    f.arrow(R - 40, 100, R - 40, 462, HOT, 7, 24)
+    f.tex(R - 28, 260, r"\text{putki}", "start", w=150, size=22); f.tex(R - 28, 292, r"\text{kuuma vesi}", "start", w=160, size=22)
     box(R, 462, 70, r"\text{koti}", fill=SAND_LIGHT)
     return f.svg()
 
