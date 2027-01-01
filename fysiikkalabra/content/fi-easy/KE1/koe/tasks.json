@@ -1,0 +1,999 @@
+{
+  "intro": "Kokeessa on asioita koko moduulista (kurssista): turvallisuus ja tiedonlähteet, kemia työelämässä, atomin rakenne ja jaksollinen järjestelmä, puhtaat aineet, seokset ja erotusmenetelmät sekä ainemäärä ja pitoisuus. Sama virhe vähentää pisteitä vain kerran. Välitulos on laskun kesken saatu tulos. Jos välituloksesi on väärä mutta jatkat sillä oikein, saat myöhemmistä vaiheista pisteet. Saat myös rubriikin (pisteytysohjeen) *Sain*-kohdan pisteen, kun olet laskenut tuloksen oikein omasta välituloksestasi. Moolimassat saat jaksollisen järjestelmän atomimassoista. Avogadron vakio on $6{,}022 \\cdot 10^{23}\\,\\text{1/mol}$. Aikaa on 120 minuuttia.",
+  "minutes": 120,
+  "max_points": 70,
+  "sections": [
+    {
+      "title": "Osa 1: Perusosaaminen",
+      "tasks": [
+        "ke1-k1"
+      ]
+    },
+    {
+      "title": "Osa 2: Perustehtävät",
+      "choose": 2,
+      "tasks": [
+        "ke1-k2",
+        "ke1-k3",
+        "ke1-k4",
+        "ke1-k5"
+      ]
+    },
+    {
+      "title": "Osa 3: Soveltavat tehtävät",
+      "choose": 1,
+      "tasks": [
+        "ke1-k6",
+        "ke1-k7"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "ke1-k1",
+      "title": "Monivalinnat",
+      "text": "Valitse jokaisessa kohdassa yksi vaihtoehto. Oikeasta vastauksesta saa $2$ p. Väärästä tai puuttuvasta vastauksesta saa $0$ p.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "choice",
+          "points": 2,
+          "text": "Kolmen keksityn aineen $\\text{LD50}$-arvot ovat: aine P $500\\,\\text{mg/kg}$ (rotta, suun kautta), aine Q $50\\,\\text{mg/kg}$ (rotta, suun kautta) ja aine R $20\\,\\text{mg/kg}$ (kani, iholle). Akuutti myrkyllisyys tarkoittaa haittaa, joka tulee pian yhdestä annoksesta. Mikä päätelmä on perusteltu eli mikä voidaan sanoa näiden tietojen avulla?",
+          "options": [
+            "R on näistä kolmesta aineesta myrkyllisin.",
+            "Suun kautta annettuna Q on rotalle akuutisti myrkyllisempi kuin P.",
+            "P:tä voi niellä turvallisesti alle $500\\,\\text{mg}$ massakiloa kohti.",
+            "Q aiheuttaa pitkäaikaisessa käytössä enemmän haittaa kuin P."
+          ],
+          "correct": 1,
+          "tag": "concept"
+        },
+        {
+          "id": "b",
+          "kind": "choice",
+          "points": 2,
+          "text": "Kahdessa eri puhdistusaineessa on natriumhydroksidia. Aineessa K massaprosentti on $5\\,\\%$, ja etiketissä on syövyttävyyden merkki ja sana *Vaara*. Aineessa L massaprosentti on $1\\,\\%$, ja etiketissä on huutomerkki ja sana *Varoitus*. Pitoisuus kertoo, kuinka väkevä aine on. Mikä päätelmä on perusteltu eli mikä voidaan sanoa näiden tietojen avulla?",
+          "options": [
+            "Aineen vaarallisuus riippuu myös sen pitoisuudesta.",
+            "Aineessa L on eri ainetta kuin aineessa K, koska merkit ovat erilaiset.",
+            "Ainetta L voi käsitellä ilman suojaimia.",
+            "Huutomerkki varoittaa vakavammasta vaarasta kuin syövyttävyyden merkki."
+          ],
+          "correct": 0,
+          "tag": "concept"
+        },
+        {
+          "id": "c",
+          "kind": "choice",
+          "points": 2,
+          "text": "Vesilaitoksen työntekijä ottaa näytteen. Hän selvittää, kuinka paljon yhtä suolaa on liuennut veteen. Mikä kemian käyttötapa kuvaa tätä työtä parhaiten?",
+          "options": [
+            "aineiden valmistamista",
+            "tuotteiden käsittelemistä",
+            "mittaamista ja tutkimista",
+            "työntekijän suojautumista"
+          ],
+          "correct": 2,
+          "tag": "concept"
+        },
+        {
+          "id": "d",
+          "kind": "choice",
+          "points": 2,
+          "text": "Valmistaja mainostaa omilla verkkosivuillaan näin: *”Uusi pakkauksemme on sataprosenttisesti kierrätettävä.”* Muita tietoja sivulla ei ole. Mikä päätelmä on perusteltu eli mikä voidaan sanoa näiden tietojen avulla?",
+          "options": [
+            "Pakkaus on valmistettu kierrätetystä materiaalista.",
+            "Pakkauksen valmistaminen ei rasita ympäristöä.",
+            "Väite ei kerro, kuinka moni pakkaus todella kierrätetään.",
+            "Pakkaus on ympäristön kannalta parempi kuin mikään muu pakkaus."
+          ],
+          "correct": 2,
+          "tag": "concept"
+        },
+        {
+          "id": "e",
+          "kind": "choice",
+          "points": 2,
+          "text": "Hiukkasessa on $9$ protonia, $10$ neutronia ja $10$ elektronia. Mikä se on?",
+          "options": [
+            "fluoridi-ioni $\\ce{F-}$, massaluku $19$",
+            "neonatomi, massaluku $19$",
+            "fluoridi-ioni $\\ce{F-}$, massaluku $9$",
+            "natriumioni $\\ce{Na+}$, massaluku $19$"
+          ],
+          "correct": 0,
+          "tag": "concept"
+        },
+        {
+          "id": "f",
+          "kind": "choice",
+          "points": 2,
+          "text": "Mitkä kaksi alkuainetta muistuttavat kemiallisesti eniten toisiaan?",
+          "options": [
+            "natrium ja magnesium",
+            "kloori ja bromi",
+            "neon ja natrium",
+            "hiili ja typpi"
+          ],
+          "correct": 1,
+          "tag": "concept"
+        },
+        {
+          "id": "g",
+          "kind": "choice",
+          "points": 2,
+          "text": "Hiukkasmalli on piirros tai kuvaus näytteen hiukkasista. Yhdessä näytteessä on kahden atomin molekyylejä, joissa molemmat atomit ovat samanlaisia. Lisäksi näytteessä on yksittäisiä atomeja. Ne ovat keskenään samanlaisia mutta erilaisia kuin molekyylien atomit. Mikä näyte on?",
+          "options": [
+            "yhdiste",
+            "puhdas alkuaine",
+            "alkuaineen ja yhdisteen seos",
+            "kahden alkuaineen seos"
+          ],
+          "correct": 3,
+          "tag": "concept"
+        },
+        {
+          "id": "h",
+          "kind": "choice",
+          "points": 2,
+          "text": "Astiassa on öljyä ja vettä. Ne eivät sekoitu keskenään. Millä laitteella tai menetelmällä ne saa erilleen?",
+          "options": [
+            "erotussuppilolla",
+            "suodattamalla",
+            "magneetilla",
+            "siivilöimällä"
+          ],
+          "correct": 0,
+          "tag": "concept"
+        },
+        {
+          "id": "i",
+          "kind": "choice",
+          "points": 2,
+          "text": "Neljässä näytteessä on kussakin $1{,}0\\,\\text{mol}$ molekyylejä. Missä näytteessä on eniten atomeja?",
+          "options": [
+            "vettä $\\ce{H2O}$",
+            "metaania $\\ce{CH4}$",
+            "hiilidioksidia $\\ce{CO2}$",
+            "happea $\\ce{O2}$"
+          ],
+          "correct": 1,
+          "tag": "concept"
+        },
+        {
+          "id": "j",
+          "kind": "choice",
+          "points": 2,
+          "text": "Mittapullossa on $1{,}0\\,\\textsf{l}$ liuosta. Sen konsentraatio on $0{,}40\\,\\text{mol/}\\textsf{l}$. Puolet liuoksesta kaadetaan pois. Jäljelle jääneeseen liuokseen lisätään vettä, kunnes tilavuus on taas $1{,}0\\,\\textsf{l}$. Mikä on uusi konsentraatio?",
+          "options": [
+            "$0{,}40\\,\\text{mol/}\\textsf{l}$",
+            "$0{,}80\\,\\text{mol/}\\textsf{l}$",
+            "$0{,}20\\,\\text{mol/}\\textsf{l}$",
+            "$0{,}10\\,\\text{mol/}\\textsf{l}$"
+          ],
+          "correct": 2,
+          "tag": "concept"
+        }
+      ],
+      "links": {
+        "concept": "ke1-1"
+      }
+    },
+    {
+      "id": "ke1-k2",
+      "rasti": true,
+      "title": "Meriakvaarion suolapitoisuus",
+      "text": "Meriakvaarion vedessä pitää olla $35\\,\\text{g}$ suolaa litrassa. Tämä on ohjearvo eli suositus. Harrastaja toi kouluun vettä omasta akvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä. Ryhmä haihdutti näytteistä veden ja punnitsi aineen, joka jäi jäljelle (keksityt esimerkkitiedot). Oleta, että jäljelle jäänyt aine on suolaa.\n\n| Näytteen tilavuus $(\\textsf{ml})$ | $10{,}0$ | $20{,}0$ | $30{,}0$ | $40{,}0$ | $50{,}0$ |\n|---|---|---|---|---|---|\n| Jäljelle jääneen aineen massa $(\\text{g})$ | $0{,}35$ | $0{,}69$ | $1{,}06$ | $1{,}39$ | $1{,}96$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 3,
+          "text": "Miksi suolan saa erilleen vedestä haihduttamalla?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että vesi höyrystyy.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että suola jää jäljelle.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että menetelmä perustuu kiehumispisteiden eroon.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "graph",
+          "points": 4,
+          "text": "Piirrä kuvaaja, jossa jäljelle jääneen aineen massa on näytteen tilavuuden funktiona (tilavuus vaaka-akselilla). Sovita pisteisiin suora, joka kulkee origon (nollapisteen) kautta. Yksi piste poikkeaa selvästi muista. Älä ota sitä mukaan, kun sovitat suoran.",
+          "criteria": [
+            {
+              "text": "Merkitsin akseleille suureet ja yksiköt.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Piirsin viisi mittauspistettä.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Sovitin suoran neljään pisteeseen.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Piirsin suoran kulkemaan origon kautta.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Yksi mittaus on erilainen kuin muut. Mikä se on? Mikä voisi olla syynä?",
+          "criteria": [
+            {
+              "text": "Valitsin $50{,}0\\,\\textsf{ml}$:n mittauksen.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että sen massa on suoraan verrattuna liian suuri.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Ehdotin syytä, joka kasvattaa massaa, esimerkiksi että näytteeseen jäi vettä tai näytettä oli enemmän kuin $50{,}0\\,\\textsf{ml}$.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 5,
+          "text": "Määritä suoran avulla, kuinka monta grammaa suolaa on litrassa akvaariovettä. Vertaa tulosta ohjearvoon. Merkitse suoralta lukemasi arvo kuvaajaan.",
+          "criteria": [
+            {
+              "text": "Luin suoralta massan ja sitä vastaavan tilavuuden.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin lukeman kuvaajaan.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Laskin suolan massan litraa kohti.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $34$–$36\\,\\text{g}$ litrassa.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Vertasin tulosta ohjearvoon.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "ke1-6",
+        "graph": "ke1-8",
+        "experiment": "ke1-6",
+        "math": "ke1-8",
+        "communication": "ke1-8"
+      },
+      "skills": [
+        "ke1-6",
+        "ke1-8"
+      ]
+    },
+    {
+      "id": "ke1-k3",
+      "rasti": true,
+      "title": "Ruokasooda",
+      "text": "Ruokasooda on ainetta nimeltä natriumvetykarbonaatti, $\\ce{NaHCO3}$. Leipuri punnitsee sitä $4{,}20\\,\\text{g}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Laske ruokasoodan moolimassa.",
+          "criteria": [
+            {
+              "text": "Kirjoitin moolimassan kaavan kertoimineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sijoitin atomimassat yksiköineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $84{,}008\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 84.008,
+            "unit": "g/mol"
+          }
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka suuri on ruokasoodan ainemäärä?",
+          "criteria": [
+            {
+              "text": "Kirjoitin yhtälön $n = m/M$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sijoitin massan ja moolimassan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $0{,}0500\\,\\text{mol}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 0.05,
+            "unit": "mol"
+          }
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 5,
+          "text": "Kuinka monta natriumionia ja kuinka monta happiatomia on punnitussa ruokasoodassa?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että kaavayksikössä on yksi $\\ce{Na+}$-ioni.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kerroin ainemäärän Avogadron vakiolla.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $3{,}01 \\cdot 10^{22}$ natriumionia.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kerroin happiatomien lukumäärän kolmella.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $9{,}03 \\cdot 10^{22}$ happiatomia.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Leipuri punnitsee saman massan ruokasuolaa $\\ce{NaCl}$. Kummassa näytteessä on enemmän natriumioneja? Perustele vastauksesi laskun avulla.",
+          "criteria": [
+            {
+              "text": "Laskin $M(\\ce{NaCl})$:ksi $58{,}44\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin ruokasuolan ainemäärän.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Vertasin ainemääriä.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Valitsin ruokasuolan.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "math": "ke1-7",
+        "concept": "ke1-3"
+      },
+      "skills": [
+        "ke1-7",
+        "ke1-3"
+      ]
+    },
+    {
+      "id": "ke1-k4",
+      "rasti": true,
+      "title": "Neljä hiukkasta",
+      "text": "Taulukossa on neljä hiukkasta, A–D.\n\n| Hiukkanen | Protonit | Neutronit | Elektronit |\n|---|---|---|---|\n| A | $20$ | $20$ | $18$ |\n| B | $8$ | $8$ | $10$ |\n| C | $18$ | $22$ | $18$ |\n| D | $19$ | $20$ | $19$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 4,
+          "text": "Nimeä, mitä alkuainetta kukin hiukkanen on. Onko hiukkanen atomi vai ioni? Mikä on sen varaus?",
+          "criteria": [
+            {
+              "text": "Nimesin A:n kalsiumioniksi $\\ce{Ca^2+}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Nimesin B:n oksidi-ioniksi $\\ce{O^2-}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Nimesin C:n argonatomiksi.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Nimesin D:n kaliumatomiksi.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 4,
+          "text": "Kerro jokaisesta hiukkasesta, kuinka monta elektronia on milläkin kuorella.",
+          "criteria": [
+            {
+              "text": "Kirjoitin A:n kuoriksi $2$, $8$, $8$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin B:n kuoriksi $2$, $8$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin C:n kuoriksi $2$, $8$, $8$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin D:n kuoriksi $2$, $8$, $8$, $1$.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Missä ryhmässä ja jaksossa kukin alkuaine on jaksollisessa järjestelmässä?",
+          "criteria": [
+            {
+              "text": "Merkitsin kalsiumin ryhmään $2$ ja jaksoon $4$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin hapen ryhmään $16$ ja jaksoon $2$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin argonin ryhmään $18$ ja jaksoon $3$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin kaliumin ryhmään $1$ ja jaksoon $4$.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Hiukkasen C alkuaine ei juuri reagoi. Hiukkasen D alkuaine reagoi helposti. Selitä ero kuorimallin avulla.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että argonin uloimmalla kuorella on kahdeksan elektronia ja rakenne on pysyvä.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että kaliumilla on yksi ulkoelektroni.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että kalium luovuttaa sen helposti ja argon ei juuri luovuta eikä vastaanota elektroneja.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "ke1-4"
+      },
+      "skills": [
+        "ke1-3",
+        "ke1-4"
+      ]
+    },
+    {
+      "id": "ke1-k5",
+      "rasti": true,
+      "title": "Kuplaliuos tiivisteestä",
+      "text": "Kuplaliuos on liuos, jolla puhalletaan kuplia. Kuplaliuostiivisteessä (väkevässä kuplaliuoksessa) on glyserolia $\\ce{C3H8O3}$. Glyserolin massaprosentti tiivisteessä on $45{,}0\\,\\%$. Liuos tehdään sekoittamalla $200{,}0\\,\\text{g}$ tiivistettä ja $800{,}0\\,\\text{g}$ vettä. Valmiin liuoksen tiheys on $1{,}02\\,\\text{g/}\\textsf{ml}$ (keksityt esimerkkitiedot). Tiheys saadaan, kun massa jaetaan tilavuudella.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 5,
+          "text": "Mikä on glyserolin massaprosentti valmiissa liuoksessa?",
+          "criteria": [
+            {
+              "text": "Laskin tiivisteen glyserolin massan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $90{,}0\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Lisäsin veden massan tiivisteen massaan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin massaprosentin yhtälön.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $9{,}00\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 9.0,
+            "unit": "%"
+          }
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 6,
+          "text": "Mikä on glyserolin konsentraatio valmiissa liuoksessa?",
+          "criteria": [
+            {
+              "text": "Laskin liuoksen tilavuuden tiheydestä.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Muunsin tilavuuden litroiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin $M(\\ce{C3H8O3})$:n kaavan kertoimineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $92{,}094\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin ainemäärän tai käytin yhtälöä $c = m/(MV)$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $0{,}997\\,\\text{mol/}\\textsf{l}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 0.997,
+            "unit": "mol/l"
+          }
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Toiseen liuoserään on joutunut hiekkaa. Onko se nyt homogeeninen (tasainen) vai heterogeeninen (osat erottuvat) seos? Millä menetelmällä hiekan saa pois? Perustele.",
+          "criteria": [
+            {
+              "text": "Valitsin heterogeenisen seoksen.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin syyksi, että hiekka näkyy erillisenä.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Ehdotin suodatusta tai dekantointia.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että suodatus perustuu hiukkaskokoon tai dekantointi tiheyseroon.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "math": "ke1-8",
+        "concept": "ke1-5",
+        "experiment": "ke1-6"
+      },
+      "skills": [
+        "ke1-8",
+        "ke1-5",
+        "ke1-6"
+      ]
+    },
+    {
+      "id": "ke1-k6",
+      "rasti": true,
+      "title": "Kuinka paljon sokeria juomassa on?",
+      "text": "Ryhmä selvitti punnitsemalla, kuinka paljon sokeria juomassa on. Ensin ryhmä valmisti viisi sakkaroosiliuosta (sakkaroosi on tavallista sokeria). Ryhmä punnitsi jokaisesta liuoksesta $50{,}0\\,\\textsf{ml}$. Sitten ryhmä punnitsi $50{,}0\\,\\textsf{ml}$ juomaa. Hiilidioksidi (kuplat) oli poistettu juomasta sekoittamalla. Oleta, että juomassa on vain sakkaroosia $\\ce{C12H22O11}$ ja vettä (keksityt esimerkkitiedot). Laboratoriossa tutkittua juomaa ei juoda.\n\n| Sakkaroosin konsentraatio $(\\text{mol/}\\textsf{l})$ | $0{,}100$ | $0{,}200$ | $0{,}300$ | $0{,}400$ | $0{,}500$ |\n|---|---|---|---|---|---|\n| $50{,}0\\,\\textsf{ml}$:n massa $(\\text{g})$ | $50{,}57$ | $51{,}19$ | $51{,}90$ | $52{,}53$ | $53{,}21$ |\n\nJuomasta $50{,}0\\,\\textsf{ml}$:n massa oli $52{,}17\\,\\text{g}$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "graph",
+          "points": 4,
+          "text": "Piirrä kuvaaja, jossa massa on konsentraation funktiona (konsentraatio vaaka-akselilla). Sovita pisteisiin suora.",
+          "criteria": [
+            {
+              "text": "Merkitsin akseleille suureet ja yksiköt.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Piirsin viisi pistettä.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Sovitin pisteisiin suoran.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Valitsin akselin asteikot niin, että massan muutos näkyy.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 4,
+          "text": "Määritä kuvaajan avulla juoman sakkaroosin konsentraatio. Merkitse lukema kuvaajaan. Anna tulos kahden merkitsevän numeron tarkkuudella.",
+          "criteria": [
+            {
+              "text": "Luin suoralta massaa $52{,}17\\,\\text{g}$ vastaavan konsentraation.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin lukeman kuvaajaan.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Ilmoitin tuloksen kahdella merkitsevällä numerolla.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $0{,}33$–$0{,}35\\,\\text{mol/}\\textsf{l}$.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 5,
+          "text": "Kuinka paljon sakkaroosia on $0{,}33\\,\\textsf{l}$:n tölkissä?",
+          "criteria": [
+            {
+              "text": "Kirjoitin yhtälön $m = cVM$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin $M(\\ce{C12H22O11})$:n kaavan kertoimineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sijoitin arvot yksiköineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain omalla lukemallani $37$–$40\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Pyöristin tuloksen kahteen merkitsevään numeroon.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 4,
+          "text": "Mikä on sakkaroosin massaprosentti juomassa?",
+          "criteria": [
+            {
+              "text": "Muunsin näytteen tilavuuden litroiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin näytteen sakkaroosin massan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Jaoin sen näytteen massalla.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain noin $11\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 3,
+          "text": "Nimeä kaksi oletusta tai virhelähdettä (asiaa, joka voi tehdä tuloksesta väärän). Kerro yhdestä niistä, tekeekö se tuloksesta liian suuren vai liian pienen.",
+          "criteria": [
+            {
+              "text": "Nimesin ensimmäisen oletuksen tai virhelähteen.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Nimesin toisen.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, mihin suuntaan toinen niistä vaikuttaa.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "ke1-8",
+        "math": "ke1-7",
+        "experiment": "ke1-8"
+      },
+      "skills": [
+        "ke1-8",
+        "ke1-7"
+      ]
+    },
+    {
+      "id": "ke1-k7",
+      "rasti": true,
+      "title": "Tiesuolan valinta",
+      "text": "Kunta vertailee kahta ainetta, joilla estetään teiden liukkautta: natriumkloridia $\\ce{NaCl}$ ja kalsiumkloridia $\\ce{CaCl2}$. Myyjä väittää verkkosivullaan: *”Kalsiumkloridi on ympäristöystävällisempi, koska sitä tarvitaan vähemmän.”* Sivulla ei kerrota, mistä tieto on peräisin. Tiesuolasta on haittaa ympäristölle erityisesti kloridin takia. Oleta, että aineet ovat puhtaita eikä niissä ole vettä.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 7,
+          "text": "Laske kummankin aineen moolimassa ja kloridi-ionien ainemäärä $1{,}00\\,\\text{kg}$:ssa ainetta.",
+          "criteria": [
+            {
+              "text": "Kirjoitin $M(\\ce{NaCl})$:n ja $M(\\ce{CaCl2})$:n kaavat kertoimineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $58{,}44\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $110{,}98\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Muunsin kilogramman grammoiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $\\ce{NaCl}$:n kloridin ainemääräksi $17{,}1\\,\\text{mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kerroin $\\ce{CaCl2}$:n ainemäärän kahdella.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $18{,}0\\,\\text{mol}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 6,
+          "text": "Kunta valmistaa kalsiumkloridiliuosta. Liuosta on $1{,}00\\,\\textsf{l}$. Liuoksen massa on $1{,}18\\,\\text{kg}$. Kalsiumkloridin massaprosentti on $20{,}0\\,\\%$. Mikä on kalsiumkloridin konsentraatio liuoksessa?",
+          "criteria": [
+            {
+              "text": "Muunsin liuoksen massan grammoiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin suolan massan massaprosentista.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $236\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin yhtälön $c = m/(MV)$ tai $c = n/V$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sijoitin arvot yksiköineen.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain $2{,}13\\,\\text{mol/}\\textsf{l}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 2.13,
+            "unit": "mol/l"
+          }
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 4,
+          "text": "Arvioi a-kohdan tulosten avulla, onko myyjän väite perusteltu. Mieti myös, mitä sivulla kerrotaan lähteestä. Mitä tietoa tarvittaisiin ennen kuin kunta päättää?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että väitteeltä puuttuu lähde tai että myyjällä on oma etu.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Vertasin kloridin ainemääriä.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että tarvitaan tieto kulutuksesta.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että tarvitaan riippumaton lähde ympäristövaikutuksista.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Nimeä yksi ammatti, jossa työntekijä voi joutua tekemään tällaisen valinnan. Mistä kahdesta lähteestä työntekijä tarkistaa aineen vaarat ja suojautumisen?",
+          "criteria": [
+            {
+              "text": "Nimesin ammatin.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin etiketin.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin käyttöturvallisuustiedotteen.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "math": "ke1-7",
+        "communication": "ke1-1",
+        "concept": "ke1-8",
+        "transfer": "ke1-2"
+      },
+      "skills": [
+        "ke1-7",
+        "ke1-8",
+        "ke1-1"
+      ]
+    }
+  ]
+}

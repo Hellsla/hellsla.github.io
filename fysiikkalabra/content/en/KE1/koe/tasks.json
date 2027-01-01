@@ -1,0 +1,999 @@
+{
+ "intro": "The exam covers the whole module: safety and sources of information, chemistry in working life, atomic structure and the periodic table, pure substances, mixtures and separation methods, and amount of substance and concentration. The same mistake loses points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. You also get an *I got* item of the rubric when the result has been calculated correctly from your own intermediate result. You get molar masses from the atomic masses in the periodic table. The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\text{1/mol}$. The time allowed is 120 minutes.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic skills",
+   "tasks": [
+    "ke1-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Basic tasks",
+   "choose": 2,
+   "tasks": [
+    "ke1-k2",
+    "ke1-k3",
+    "ke1-k4",
+    "ke1-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Applied tasks",
+   "choose": 1,
+   "tasks": [
+    "ke1-k6",
+    "ke1-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "ke1-k1",
+   "title": "Multiple choice",
+   "text": "Choose one option in each item. A correct answer is worth $2$ p, a wrong or missing one $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "The $\\text{LD50}$ values of three invented substances are: substance P $500\\,\\text{mg/kg}$ (rat, oral), substance Q $50\\,\\text{mg/kg}$ (rat, oral) and substance R $20\\,\\text{mg/kg}$ (rabbit, on the skin). Which conclusion is justified?",
+     "options": [
+      "R is the most toxic of these three substances.",
+      "Given orally, Q is acutely more toxic to rats than P.",
+      "You can safely swallow less than $500\\,\\text{mg}$ of P per kilogram of body mass.",
+      "In long-term use Q causes more harm than P."
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "Two cleaning agents contain sodium hydroxide. In agent K its mass percentage is $5\\,\\%$, and the label has the corrosive pictogram and the word *Danger*. In agent L the mass percentage is $1\\,\\%$, and the label has an exclamation mark and the word *Warning*. Which conclusion is justified?",
+     "options": [
+      "How hazardous a substance is also depends on its concentration.",
+      "Agent L contains a different substance from agent K because the pictograms are different.",
+      "Agent L can be handled without protective equipment.",
+      "The exclamation mark warns of a more serious hazard than the corrosive pictogram."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "A waterworks employee takes a sample and determines how much of a certain salt is dissolved in the water. Which use of chemistry does the work best represent?",
+     "options": [
+      "manufacturing substances",
+      "handling products",
+      "measuring and investigating",
+      "the employee protecting themselves"
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "A manufacturer advertises on its own website: *”Our new packaging is one hundred per cent recyclable.”* The page gives no other information. Which conclusion is justified?",
+     "options": [
+      "The packaging has been made from recycled material.",
+      "Manufacturing the packaging does not burden the environment.",
+      "The claim does not say how many packages are actually recycled.",
+      "The packaging is better for the environment than any other packaging."
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "A particle has $9$ protons, $10$ neutrons and $10$ electrons. What is it?",
+     "options": [
+      "fluoride ion $\\ce{F-}$, mass number $19$",
+      "neon atom, mass number $19$",
+      "fluoride ion $\\ce{F-}$, mass number $9$",
+      "sodium ion $\\ce{Na+}$, mass number $19$"
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "Which two elements are chemically most alike?",
+     "options": [
+      "sodium and magnesium",
+      "chlorine and bromine",
+      "neon and sodium",
+      "carbon and nitrogen"
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "A particle model of a sample contains diatomic molecules whose two atoms are alike, and single atoms of a different kind. What is the sample?",
+     "options": [
+      "a compound",
+      "a pure element",
+      "a mixture of an element and a compound",
+      "a mixture of two elements"
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "A vessel contains oil and water, which do not mix. With which apparatus or method can they be separated?",
+     "options": [
+      "with a separating funnel",
+      "by filtering",
+      "with a magnet",
+      "by sieving"
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "Four samples each contain $1.0\\,\\text{mol}$ of molecules. Which sample has the most atoms?",
+     "options": [
+      "water $\\ce{H2O}$",
+      "methane $\\ce{CH4}$",
+      "carbon dioxide $\\ce{CO2}$",
+      "oxygen $\\ce{O2}$"
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "A volumetric flask contains $1.0\\,\\textsf{l}$ of a solution whose concentration is $0.40\\,\\text{mol/}\\textsf{l}$. Half of the solution is poured away, and water is added to the rest until the volume is $1.0\\,\\textsf{l}$ again. What is the new concentration?",
+     "options": [
+      "$0.40\\,\\text{mol/}\\textsf{l}$",
+      "$0.80\\,\\text{mol/}\\textsf{l}$",
+      "$0.20\\,\\text{mol/}\\textsf{l}$",
+      "$0.10\\,\\text{mol/}\\textsf{l}$"
+     ],
+     "correct": 2,
+     "tag": "concept"
+    }
+   ],
+   "links": {
+    "concept": "ke1-1"
+   }
+  },
+  {
+   "id": "ke1-k2",
+   "rasti": true,
+   "title": "The salinity of a marine aquarium",
+   "text": "The guideline value for the salinity of marine aquarium water is $35\\,\\text{g}$ of salt per litre. A hobbyist brought water from their own aquarium to school. A group measured out five samples of different sizes from the water, evaporated the water from them and weighed the remaining substance (example data). Assume that the remaining substance is salt.\n\n| Volume of sample $(\\textsf{ml})$ | $10.0$ | $20.0$ | $30.0$ | $40.0$ | $50.0$ |\n|---|---|---|---|---|---|\n| Mass of remaining substance $(\\text{g})$ | $0.35$ | $0.69$ | $1.06$ | $1.39$ | $1.96$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "Why can the salt be separated from the water by evaporation?",
+     "criteria": [
+      {
+       "text": "I wrote that the water vaporises.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the salt is left behind.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the method is based on the difference in boiling points.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "graph",
+     "points": 4,
+     "text": "Draw the mass of the remaining substance as a function of the volume of the sample. Fit to the points a straight line through the origin and leave the clearly deviating point out of the fit.",
+     "criteria": [
+      {
+       "text": "I marked the quantities and units on the axes.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I plotted five measurement points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I fitted a straight line to four points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew the line through the origin.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "One measurement deviates from the others. Which is it, and what could explain the deviation?",
+     "criteria": [
+      {
+       "text": "I chose the $50.0\\,\\textsf{ml}$ measurement.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I wrote that its mass is too large compared with the line.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I suggested a reason that increases the mass, for example that water was left in the sample or that there was more than $50.0\\,\\textsf{ml}$ of sample.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 5,
+     "text": "Use the line to determine how many grams of salt there are in a litre of aquarium water, and compare the result with the guideline value. Mark the reading on the graph.",
+     "criteria": [
+      {
+       "text": "I read from the line a mass and the corresponding volume.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I marked the reading on the graph.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass of salt per litre.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $34$–$36\\,\\text{g}$ per litre.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I compared the result with the guideline value.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "ke1-6",
+    "graph": "ke1-8",
+    "experiment": "ke1-6",
+    "math": "ke1-8",
+    "communication": "ke1-8"
+   },
+   "skills": [
+    "ke1-6",
+    "ke1-8"
+   ]
+  },
+  {
+   "id": "ke1-k3",
+   "rasti": true,
+   "title": "Baking soda",
+   "text": "Baking soda is sodium hydrogen carbonate $\\ce{NaHCO3}$. A baker weighs out $4.20\\,\\text{g}$ of it.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Calculate the molar mass of baking soda.",
+     "criteria": [
+      {
+       "text": "I wrote the molar mass formula with its coefficients.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I substituted the atomic masses with their units.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $84.008\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 84.008,
+      "unit": "g/mol"
+     }
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "What is the amount of substance of the baking soda?",
+     "criteria": [
+      {
+       "text": "I wrote the equation $n = m/M$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I substituted the mass and the molar mass.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $0.0500\\,\\text{mol}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 0.05,
+      "unit": "mol"
+     }
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "How many sodium ions and how many oxygen atoms are there in the weighed baking soda?",
+     "criteria": [
+      {
+       "text": "I wrote that there is one $\\ce{Na+}$ ion in a formula unit.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I multiplied the amount of substance by the Avogadro constant.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $3.01 \\cdot 10^{22}$ sodium ions.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I multiplied the number of oxygen atoms by three.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $9.03 \\cdot 10^{22}$ oxygen atoms.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "The baker weighs out the same mass of table salt $\\ce{NaCl}$. Which sample contains more sodium ions? Justify your answer with a calculation.",
+     "criteria": [
+      {
+       "text": "I calculated $M(\\ce{NaCl})$ as $58.44\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the amount of substance of the table salt.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I compared the amounts of substance.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I chose the table salt.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "math": "ke1-7",
+    "concept": "ke1-3"
+   },
+   "skills": [
+    "ke1-7",
+    "ke1-3"
+   ]
+  },
+  {
+   "id": "ke1-k4",
+   "rasti": true,
+   "title": "Four particles",
+   "text": "The table shows four particles, A–D.\n\n| Particle | Protons | Neutrons | Electrons |\n|---|---|---|---|\n| A | $20$ | $20$ | $18$ |\n| B | $8$ | $8$ | $10$ |\n| C | $18$ | $22$ | $18$ |\n| D | $19$ | $20$ | $19$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 4,
+     "text": "Name the element of each particle. Is it an atom or an ion, and what is its charge?",
+     "criteria": [
+      {
+       "text": "I named A as the calcium ion $\\ce{Ca^2+}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I named B as the oxide ion $\\ce{O^2-}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I named C as an argon atom.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I named D as a potassium atom.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 4,
+     "text": "Give the distribution of the electrons of each particle in the shells.",
+     "criteria": [
+      {
+       "text": "I wrote the shells of A as $2$, $8$, $8$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote the shells of B as $2$, $8$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote the shells of C as $2$, $8$, $8$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote the shells of D as $2$, $8$, $8$, $1$.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 4,
+     "text": "In which group and period is the element of each?",
+     "criteria": [
+      {
+       "text": "I placed calcium in group $2$ and period $4$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I placed oxygen in group $16$ and period $2$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I placed argon in group $18$ and period $3$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I placed potassium in group $1$ and period $4$.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "The element of C hardly reacts at all, but the element of D reacts readily. Explain the difference using the shell model.",
+     "criteria": [
+      {
+       "text": "I wrote that the outermost shell of argon has eight electrons and the structure is stable.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that potassium has one outer electron.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that potassium gives it up easily and argon hardly gives up or accepts electrons at all.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "ke1-4"
+   },
+   "skills": [
+    "ke1-3",
+    "ke1-4"
+   ]
+  },
+  {
+   "id": "ke1-k5",
+   "rasti": true,
+   "title": "Bubble solution from concentrate",
+   "text": "A bubble solution concentrate contains glycerol $\\ce{C3H8O3}$, and the mass percentage of glycerol in the concentrate is $45.0\\,\\%$. The solution is made by mixing $200.0\\,\\text{g}$ of concentrate and $800.0\\,\\text{g}$ of water. The density of the finished solution is $1.02\\,\\text{g/}\\textsf{ml}$ (example data). Density is mass divided by volume.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "What is the mass percentage of glycerol in the finished solution?",
+     "criteria": [
+      {
+       "text": "I calculated the mass of glycerol in the concentrate.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $90.0\\,\\text{g}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I added the mass of the water to the mass of the concentrate.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the mass percentage equation.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $9.00\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 9.0,
+      "unit": "%"
+     }
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "What is the concentration of glycerol in the finished solution?",
+     "criteria": [
+      {
+       "text": "I calculated the volume of the solution from the density.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I converted the volume into litres.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the formula for $M(\\ce{C3H8O3})$ with its coefficients.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $92.094\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the amount of substance or used the equation $c = m/(MV)$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $0.997\\,\\text{mol/}\\textsf{l}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 0.997,
+      "unit": "mol/l"
+     }
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 4,
+     "text": "Sand has got into another batch of solution. Is it a homogeneous or a heterogeneous mixture, and by what method can the sand be removed? Justify your answer.",
+     "criteria": [
+      {
+       "text": "I chose a heterogeneous mixture.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "As the reason I wrote that the sand can be seen as separate.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I suggested filtration or decanting.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote that filtration is based on particle size or decanting on the difference in density.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "math": "ke1-8",
+    "concept": "ke1-5",
+    "experiment": "ke1-6"
+   },
+   "skills": [
+    "ke1-8",
+    "ke1-5",
+    "ke1-6"
+   ]
+  },
+  {
+   "id": "ke1-k6",
+   "rasti": true,
+   "title": "How much sugar is there in a drink?",
+   "text": "A group determined the sugar content of a drink by weighing. First the group prepared five sucrose solutions and weighed $50.0\\,\\textsf{ml}$ of each. Then the group weighed $50.0\\,\\textsf{ml}$ of the drink, from which the carbon dioxide had been removed by stirring. Assume that the drink contains only sucrose $\\ce{C12H22O11}$ and water (example data). A drink that has been examined in a laboratory is not drunk.\n\n| Concentration of sucrose $(\\text{mol/}\\textsf{l})$ | $0.100$ | $0.200$ | $0.300$ | $0.400$ | $0.500$ |\n|---|---|---|---|---|---|\n| Mass of $50.0\\,\\textsf{ml}$ $(\\text{g})$ | $50.57$ | $51.19$ | $51.90$ | $52.53$ | $53.21$ |\n\nThe mass of $50.0\\,\\textsf{ml}$ of the drink was $52.17\\,\\text{g}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 4,
+     "text": "Draw the mass as a function of the concentration and fit a straight line to the points.",
+     "criteria": [
+      {
+       "text": "I marked the quantities and units on the axes.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I plotted five points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I fitted a straight line to the points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I chose the axis scales so that the change in mass can be seen.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 4,
+     "text": "Use the graph to determine the concentration of sucrose in the drink. Mark the reading on the graph and give the result to two significant figures.",
+     "criteria": [
+      {
+       "text": "I read from the line the concentration corresponding to the mass $52.17\\,\\text{g}$.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I marked the reading on the graph.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I gave the result to two significant figures.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $0.33$–$0.35\\,\\text{mol/}\\textsf{l}$.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "How much sucrose is there in a $0.33\\,\\textsf{l}$ can?",
+     "criteria": [
+      {
+       "text": "I wrote the equation $m = cVM$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the formula for $M(\\ce{C12H22O11})$ with its coefficients.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I substituted the values with their units.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $37$–$40\\,\\text{g}$ with my own reading.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I rounded the result to two significant figures.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "What is the mass percentage of sucrose in the drink?",
+     "criteria": [
+      {
+       "text": "I converted the volume of the sample into litres.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass of sucrose in the sample.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I divided it by the mass of the sample.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got about $11\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 3,
+     "text": "Name two assumptions or sources of error and say for one of them in which direction it affects the result.",
+     "criteria": [
+      {
+       "text": "I named the first assumption or source of error.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I named the second.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote in which direction one of them has an effect.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "graph": "ke1-8",
+    "math": "ke1-7",
+    "experiment": "ke1-8"
+   },
+   "skills": [
+    "ke1-8",
+    "ke1-7"
+   ]
+  },
+  {
+   "id": "ke1-k7",
+   "rasti": true,
+   "title": "Choosing a road salt",
+   "text": "A municipality is comparing two de-icing agents: sodium chloride $\\ce{NaCl}$ and calcium chloride $\\ce{CaCl2}$. A seller claims on their website: *”Calcium chloride is more environmentally friendly because less of it is needed.”* The page mentions no source. The environmental harm of road salt is connected especially with chloride. Assume that the substances are pure and anhydrous.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 7,
+     "text": "Calculate the molar mass of each substance and the amount of substance of chloride ions in $1.00\\,\\text{kg}$ of the substance.",
+     "criteria": [
+      {
+       "text": "I wrote the formulas for $M(\\ce{NaCl})$ and $M(\\ce{CaCl2})$ with their coefficients.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $58.44\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $110.98\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I converted the kilogram into grams.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $17.1\\,\\text{mol}$ as the amount of substance of chloride in $\\ce{NaCl}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I multiplied the amount of substance of $\\ce{CaCl2}$ by two.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $18.0\\,\\text{mol}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "The municipality makes a calcium chloride solution. There is $1.00\\,\\textsf{l}$ of solution, and its mass is $1.18\\,\\text{kg}$. The mass percentage of calcium chloride is $20.0\\,\\%$. What is the concentration of calcium chloride in the solution?",
+     "criteria": [
+      {
+       "text": "I converted the mass of the solution into grams.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass of the salt from the mass percentage.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $236\\,\\text{g}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the equation $c = m/(MV)$ or $c = n/V$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I substituted the values with their units.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $2.13\\,\\text{mol/}\\textsf{l}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 2.13,
+      "unit": "mol/l"
+     }
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 4,
+     "text": "Assess the seller's claim using the results of part a. Also take into account what the page says about its source. What information would be needed before a decision?",
+     "criteria": [
+      {
+       "text": "I wrote that the claim lacks a source or that the seller has an interest of their own.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I compared the amounts of substance of chloride.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that information about consumption is needed.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that an independent source on the environmental effects is needed.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "Name one occupation in which a worker may have to make a choice like this. From which two sources does the worker check the hazards of a substance and how to protect against them?",
+     "criteria": [
+      {
+       "text": "I named an occupation.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "I wrote the label.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote the safety data sheet.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "math": "ke1-7",
+    "communication": "ke1-1",
+    "concept": "ke1-8",
+    "transfer": "ke1-2"
+   },
+   "skills": [
+    "ke1-7",
+    "ke1-8",
+    "ke1-1"
+   ]
+  }
+ ]
+}
