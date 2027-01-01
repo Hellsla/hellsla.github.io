@@ -54,8 +54,8 @@ PHOTO, IMAGE = (".jpg", ".jpeg", ".webp", ".avif"), (".png", ".svg", ".gif")
 def owners():
     """[(owner id, code folder, text folders of the source language)] of every figures.py, in a stable order."""
     out = []
-    for code in courses.codes():
-        for folder in courses.lessons(code):
+    for code in courses.all_codes():
+        for folder in courses.lessons(code) if code in courses.codes() else []:   # a chemistry chapter has no figures.py of its own kind
             out.append((folder.name, courses.code_dir(folder), folder))
         sov = ROOT / "lessons" / code / "sovella"
         if (sov / "figures.py").is_file(): out.append((f"{courses.slug(code)}-sovella", sov, ROOT / "content" / i18n.SOURCE / code / "sovella"))

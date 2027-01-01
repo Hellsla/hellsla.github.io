@@ -182,7 +182,7 @@ def set_deps():
     language, so the Finnish texts decide."""
     out = {}
     for d in sorted((courses.ROOT / "content" / courses.SOURCE_LANG).glob("*/*")):
-        if d.name not in ("sovella", "koe") or d.parent.name not in courses.codes(): continue
+        if d.name not in ("sovella", "koe") or d.parent.name not in courses.all_codes(): continue
         texts = [(d / n).read_text() for n in ("tasks.json", "solutions.md") if (d / n).is_file()]
         for r in courses.pic_refs_in(texts): out.setdefault(r, []).append(page_of(d.parent.name, d.name))
     for d in sorted((courses.ROOT / "content").glob("*/units/*")) + sorted((courses.ROOT / "content").glob("*/tutkimukset/*")):   # a unit's or an investigation's figures drawn on pictures (scripts/figimage.py): the unit page
@@ -256,7 +256,7 @@ def scope(base, built, main=False):
             continue
         m = re.fullmatch(r"tests/sims/([^/]+)\.json", n)
         if m: add(m.group(1), n); continue
-        m = re.fullmatch(rf"site/(?:{LANG}/)?([^/]+)\.html", n) or re.fullmatch(r"site/([^/]+)-sim\.js", n)
+        m = re.fullmatch(rf"site/(?:{LANG}/)?(?:ke/)?([^/]+)\.html", n) or re.fullmatch(r"site/([^/]+)-sim\.js", n)
         if m: rendered.setdefault(m.group(1), []).append(n); continue   # counted below, unless a shared change re-rendered every page
         m = re.fullmatch(r"assets/((?:sims/[^/]+|shared/sims)/[^/]+)/.+", n) or re.fullmatch(r"assets/((?:pics/[^/]+|shared/pics)/[^/]+)", n)
         if m:

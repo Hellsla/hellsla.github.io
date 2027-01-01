@@ -16,7 +16,7 @@ def expect(name, cond, detail=""):
 
 mapping = json.loads(practice.KERTAUS.read_text()) if practice.KERTAUS.is_file() else {}
 items = {}
-for f in sorted(ROOT.glob("content/fi/FY*/koe/tasks.json")):
+for f in sorted(ROOT.glob("content/fi/[FK][YE]*/koe/tasks.json")):
     code = f.parts[-3]
     for t in json.loads(f.read_text())["tasks"]:
         for p in t["parts"]:

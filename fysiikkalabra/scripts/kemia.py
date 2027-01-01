@@ -107,7 +107,7 @@ def _own(d):
     """The pages of site/ke/: the front page, the module pages and every planned chapter's page name (a link to a chapter is
     made only when its page is built)."""
     mods = modules(d)
-    return {"index.html", "haku.html"} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
+    return {"index.html", "haku.html"} | {f"{code}-{kind}.html" for code, _ in mods for kind in ("sovella", "koe", "rutiinit")} | {f"{code}.html" for code, _ in mods} | {f'{l["id"]}.html' for _, m in mods for l in m.get("lessons", [])}
 
 
 def write_lesson(b, site, name, html):
@@ -121,10 +121,11 @@ def write_lesson(b, site, name, html):
     (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
 
 
-def build(b, site, lang="fi", built=None, cards=None):
+def build(b, site, lang="fi", built=None, cards=None, exams=None, practices=None, rutiinit=(), rutiini_links=None):
     """Write the chemistry front and module pages of `lang` with the build module `b`, set to that language (its page(),
     home_tile(), chapter_cards(), course_text() and chapter_nav()); `built` = {KE module: [meta]} of the chapter pages
-    already written there, `cards` their module-page cards. Returns the files written, relative to `site`."""
+    already written there, `cards` their module-page cards; `exams`, `practices` = {KE module: count line} and `rutiinit` = the
+    modules whose example exam, module-end tasks and routine page are already written there. Returns the files written, relative to `site`."""
     if not FILE.is_file():   # a test's small copy of the project; scripts/test_kemia.py requires the pages in the real one
         print(f"WARNING no chemistry pages: {FILE} is missing", file=sys.stderr); return []
     d = load()
@@ -139,7 +140,9 @@ def build(b, site, lang="fi", built=None, cards=None):
         mods = [(code, dict(b.course_text(code, m), **{k: b.COURSES.get(code, {}).get(k, m.get(k)) for k in ("question", "keskeiset_sisallot") if k in m}))
                 for code, m in mods]
     several = any(TR_SITE in json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "content").glob("*/courses.json"))
-    own = _own(d)
+    own = _own(d); exams = exams or {}; practices = practices or {}
+    # the module pages a language lacks but Finnish has: a language link from the Finnish page lands on the note for it
+    written = {(c, kind) for c, _ in mods for kind, rel in (("sovella", f"{c}/sovella/tasks.json"), ("koe", f"{c}/koe/tasks.json"), ("rutiinit", f"{c}/rutiinit")) if (ROOT / "content/fi" / rel).exists()}
     built_ids = {m["id"] for ms in (built or {}).values() for m in ms}
     legacy_ids = {m["id"] for ms in (built or {}).values() for m in ms if m["state"] == "legacy"}
     up, url = b.UP, b.URL
@@ -164,11 +167,14 @@ def build(b, site, lang="fi", built=None, cards=None):
             # a language link from a chapter page this language lacks lands here (build.link_languages)
             notes = "".join(f'<p class="unavailable" id="unavailable-{l["id"]}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(l["title"]))}</p>'
                             for l in slots if l["id"] not in built_ids) if several else ""
+            if several: notes += "".join(f'<p class="unavailable" id="unavailable-{code}-{kind}" role="note" tabindex="-1">{T("site.unavailable_note", title=esc(title))}</p>'
+                                         for kind, have, title in (("sovella", practices, T("practice.title")), ("koe", exams, T("exam.title")), ("rutiinit", rutiinit, T("rutiini.title"))) if code not in have and (code, kind) in written)
             body = (notes + f'<div class="mod-head">{module_icons.img(code, 56, "mod-head-icon")}<div><span class="eyebrow">{eyebrow}</span><h1>{esc(m["title"])}</h1></div></div>'
                     f'<p class="lead">{esc(m["question"])}</p>'
                     f'<p class="mod-status">{" · ".join(x for x in b.availability(sum(l["id"] in built_ids for l in slots), len(slots)) if x)}</p>'
                     + progress + (b.resume_box(chem=True) if chapters else "")
                     + f'<h2>{T("site.course_lessons")}</h2>{b.chapter_cards(code, m, slots, built_ids, legacy_ids, cards or {})}'
+                    + (b.end_tiles(code, dict(m, tavoitteet=[]), T, lang, built_ids, exams, practices, rutiinit, deck=False) if code in exams or code in practices or code in rutiinit else "")
                     + (f'<h2 id="tavoitteet">{T("site.course_goals")}</h2><p>{esc(s["goals_lead"]) if "goals_lead" in s else T("site.course_goals_lead")}</p><ul>{goals}</ul>' if goals else "")
                     + (f'<h2 id="sisallot">{esc(s["contents"])}</h2><ul>{contents}</ul>' if contents else "")
                     + ('<script src="jatka.js"></script>' if chapters else ""))
@@ -187,10 +193,11 @@ def build(b, site, lang="fi", built=None, cards=None):
         # the chemistry section's own index (scripts/haku.py): chapters and modules only, so the physics search stays as it is (B 1153)
         search = haku.write(lang, out, modules=mods, built=built_ids, kaava_mods=[], sim_mods=[], local={}, units=[], pages=[],
                             labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()}, type_words={"s": "", "f": "", "k": ""})
-        b.chapter_nav(out, mods, built_ids, set())
+        b.chapter_nav(out, mods, built_ids, practices, exams, rutiini_links)
     finally:
         b.UP, b.URL = up, url
-    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html", "haku.html", search] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids])
+    return sorted((out / n).relative_to(site).as_posix() for n in ["index.html", "haku.html", search] + [f"{code}.html" for code, _ in mods] + [f"{i}.html" for i in built_ids]
+                  + [f"{c}-sovella.html" for c in practices] + [f"{c}-koe.html" for c in exams] + [f"{c}-rutiinit.html" for c in rutiinit])
 
 
 if __name__ == "__main__":
