@@ -387,6 +387,15 @@ Malli olettaa tasaisen tehon koko neljän tunnin ajan ja saman markkinahinnan jo
 **Periaate:** Lasku riippuu kulutetusta energiasta, ja energia riippuu sekä tehosta että ajasta.
 **Kaava:** $E = P t$ ja hinta $H = E k$, joten erotus $\Delta H = (P_1 t_1 - P_2 t_2)\, k$, missä $k$ on sähkön yksikköhinta
 **Muunnokset:** $P_1 = 0{,}050\,\text{kW}$, $t_1 = 30 \cdot 12\,\text{h} = 360\,\text{h}$, $t_2 = 30 \cdot 6{,}0\,\text{min} = 180\,\text{min} = 3{,}0\,\text{h}$, $k = 0{,}15\,€/\text{kWh}$
-**Sijoitus:** $\Delta H = (0{,}050\,\text{kW} \cdot 360\,\text{h} - 2{,}0\,\text{kW} \cdot 3{,}0\,\text{h}) \cdot 0{,}15\,€/\text{kWh} = (18\,\text{kWh} - 6{,}0\,\text{kWh}) \cdot 0{,}15\,€/\text{kWh} = 1{,}8\,€$
+**Sijoitus:** $$
+\begin{aligned}
+\Delta H &= (0{,}050\,\text{kW} \cdot 360\,\text{h} \\
+&\quad - 2{,}0\,\text{kW} \cdot 3{,}0\,\text{h}) \\
+&\quad \cdot 0{,}15\,€/\text{kWh} \\
+&= (18\,\text{kWh} - 6{,}0\,\text{kWh}) \\
+&\quad \cdot 0{,}15\,€/\text{kWh} \\
+&= 1{,}8\,€
+\end{aligned}
+$$
 **Vastaus:** Lämmittimen käyttö maksaa $1{,}8\,€$ enemmän. Lämmittimen teho on vain neljäskymmenesosa keittimen tehosta, mutta se on päällä $120$ kertaa niin kauan, joten se kuluttaa energiaa $18\,\text{kWh}$ ja keitin vain $6{,}0\,\text{kWh}$.
 **Järkevyys:** Lämmitin kuluttaa kolme kertaa niin paljon kuin keitin, koska $120 : 40 = 3$.
