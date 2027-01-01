@@ -32,6 +32,7 @@ for f in ("curriculum.json", "competencies.json", "glossary.json", "example-name
 shutil.copytree(SRC / "itsearvio", T / "itsearvio")   # the goal statements of Itsearvio (2026-11-06)
 if (SRC / "palautukset.json").is_file(): shutil.copy(SRC / "palautukset.json", T / "palautukset.json")   # the submission links (build.py FORMS, #350), so fy3-2 builds as the real site has it
 for d in ("scripts", "templates", "content/_gold", "lang", "kortit", "yo"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
+(T / "tavoitteet").mkdir(); _m = json.loads((SRC / "tavoitteet/fy3.json").read_text()); _m["goals"] = [g for g in _m["goals"] if g["id"].startswith(("fy3-1-", "fy3-2-"))]; (T / "tavoitteet/fy3.json").write_text(json.dumps(_m, ensure_ascii=False))   # the goal map of the chapters this copy has (the whole map breaks the build): fy3-2 carries the guidance as on the real site
 shutil.copytree(SRC / "assets", T / "assets", ignore=shutil.ignore_patterns("fy4"))   # FY4 starts from scratch here, whatever the real project has
 c0 = json.loads((T / "curriculum.json").read_text()); c0["FY4"].pop("initialized", None)
 (T / "curriculum.json").write_text(json.dumps(c0, ensure_ascii=False, indent=2) + "\n")
@@ -179,7 +180,7 @@ code, out = run("build.py")
 site = T / "site"
 expect("site build publishes fy4-1 with its assets", code == 0 and (site / "fy4-1.html").is_file() and all((site / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")), out)
 expect("FY4.html links fy4-1 and lists the other FY4 slots as coming; FY3.html does not list it",
-       'href="fy4-1.html"' in (site / "FY4.html").read_text() and "tulossa" in (site / "FY4.html").read_text() and "fy4-1" not in (site / "FY3.html").read_text())
+       'href="fy4-1.html"' in (site / "FY4.html").read_text() and "tulossa" in (site / "FY4.html").read_text() and "fy4-1.html" not in (site / "FY3.html").read_text())   # a link, not the text: the guidance strings of FY3.html hold the names g_fy4-1*-*
 nolang = lambda f: re.sub(r'<details class="lang-menu">.*?</details>|<nav class="chapter-nav".*?</nav>|<nav class="crumbs".*?</nav>|<script id="fl-course"[^>]*>.*?</script>|<li><a href="tyokalut\.html">[^<]*</a></li>|<a (?:class="nav-teacher" )?href="tyokalut\.html">[^<]*</a>', "", f.read_text(), flags=re.S)   # the real site has its translations and neighbouring chapters to link to (also in the path's chapter menu and the course's task list), and the footer's Työkalut link, which needs the grading file (palautus/) this copy has not
 # a Pohjatiedot row links to its chapter only where that chapter is built: fy1-5 (Tasainen liike) is on the real site, not in this copy (B 590)
 _plain = nolang; nolang = lambda f: re.sub(r'<a class="prior-link" href="fy1-5\.html">([^<]*)</a>', r"\1", _plain(f))
