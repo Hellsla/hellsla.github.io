@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 12dddaca4b53577b
+CONTENT-HASH: ddea5e0953b2e560
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md, 13-20 Closer calculation: "The limit is about $3$" does not say which limit, and the chapter name runs into the sentence unmarked — "The rounding limit between two powers of ten is $\sqrt{10} \approx 3.2$ (see the FY1 chapter *Physics as a science and the scales of the universe*)."
+None.
 
 ## Checked
-- Delta, own 390 px element captures of preview/en/fy4-15.html with solutions open: 13-2 (L1-02), 13-20 (L2-11), 13-24 (L3-04).
-- The three changed sentences (tens of megawatts, checking a doubling, rounding limit) render and read in place.
-- No .katex-error, no horizontal overflow; 1280 px not re-captured.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-10 and L2-12 (both rewritten sentences correct); tolerance change read in the diff. No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+(Finnish score refers to the English editorial quality.)

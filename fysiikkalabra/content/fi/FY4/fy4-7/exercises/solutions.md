@@ -380,3 +380,23 @@ Aineistosta ei voi päätellä, kuinka paljon nopeus lisää onnettomuuksia, kos
 Aineisto ei kerro esimerkiksi näistä tekijöistä: sää ja tien pinta (kitka), näkyvyys ja pimeys, liikenteen määrä ja turvavälit, kuljettajan vireys ja reaktioaika, ajoneuvon kunto, renkaat ja turvalaitteet, jalankulkijat ja pyöräilijät, kadut, taajamat ja pienemmät tiet (aineisto kattaa vain pääteitä eli valta- ja kantateitä), vaihtuvien rajoitusten tiet sekä talvikausi, jolloin rajoitukset ja nopeudet ovat toiset. Myös kohdan c malli on yksinkertaistus: kaikilla kuljettajilla ja autoilla ei ole samaa reaktioaikaa eikä hidastuvuutta.
 **Vastaus:** $13\,\text{m}$, kaksi merkitsevää numeroa kuten nopeuksissa, reaktioajassa $1{,}0\,\text{s}$ ja hidastuvuudessa $8{,}0\,\text{m/s}^2$.
 **Järkevyys:** Eron voi arvioida osissa. Reaktioaikana nopeampi auto kulkee $12\,\text{km/h} \cdot 1{,}0\,\text{s} \approx 3{,}3\,\text{m/s} \cdot 1{,}0\,\text{s} \approx 3\,\text{m}$ pidemmälle. Jarrutusmatka kasvaa samassa suhteessa kuin liike-energia eli noin $32\,\%$, mikä on $0{,}32 \cdot 30{,}9\,\text{m} \approx 10\,\text{m}$. Yhteensä ero on noin $13\,\text{m}$ eli noin kolmen henkilöauton pituus.
+
+## fy4-7-L1-10
+**Kysytty:** mikä voimista on konservatiivinen.
+**Periaate:** Voima on konservatiivinen, jos sen tekemä työ riippuu vain alku- ja loppukohdasta.
+**Mallivastaus:** Paino on konservatiivinen voima. Kun kappale nostetaan alhaalta ylös mitä tahansa reittiä, painon työ on sama. Liukukitkan ja ilmanvastuksen työn suuruus kasvaa reitin pituuden mukana.
+
+## fy4-7-L2-11
+**Kysytty:** neljän väitteen totuusarvo.
+**Periaate:** Konservatiivisen voiman työ riippuu vain alku- ja loppukohdasta, joten suljetulla reitillä se on nolla.
+**Mallivastaus:** Painon työ riippuu vain korkeuserosta, joten väitteet 1 ja 3 ovat tosia. Kitka vastustaa liikettä koko matkan, joten väite 2 on tosi. Työn tekeminen ei yksin riitä potentiaalienergiaan, joten väite 4 on epätosi.
+
+## fy4-7-L2-12
+**Annettu:** $F_\mu = 12\,\text{N}$, $s_1 = 3{,}0\,\text{m}$ ja $s_2 = 5{,}0\,\text{m}$
+**Kysytty:** kuinka paljon enemmän mekaanista energiaa muuttuu sisäenergiaksi, $\Delta E$, yksikössä $\text{J}$
+**Periaate:** Kitka vastustaa liikettä ja tekee työn, jonka suuruus on $F_\mu s$. Tämän verran mekaanista energiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
+**Kaava:** $\Delta E = F_\mu s_2 - F_\mu s_1$, joten $\Delta E = F_\mu (s_2 - s_1)$
+**Muunnokset:** Kaikki arvot ovat SI-yksiköissä. Muunnoksia ei tarvita.
+**Sijoitus:** $$\begin{aligned} &\Delta E = 12\,\text{N} \cdot (5{,}0\,\text{m} - 3{,}0\,\text{m}) \\ &= 24\,\text{J} \end{aligned}$$
+**Vastaus:** $24\,\text{J}$, kaksi merkitsevää numeroa kuten annetuissa arvoissa. Vaikka alku- ja loppukohta ovat samat, kitkan työ on eri reiteillä erisuuri, joten kitka ei ole konservatiivinen voima eikä siihen liity potentiaalienergiaa.
+**Järkevyys:** Pidemmällä reitillä energiaa muuttuu enemmän, kuten pitääkin: reitti on $2{,}0\,\text{m}$ pidempi, ja $12\,\text{N} \cdot 2{,}0\,\text{m} = 24\,\text{J}$.

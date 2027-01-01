@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b3c39d3b61a55dbe
+CONTENT-HASH: 36bb40faffa0ec28
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-delta review, B 1220: fy4-10 [fi-easy] exercises: törmäysratkaisut L3-01 ja L3-04: säilymisoletus ja kitkatyön itseisarvo ovat selkeitä ja sopivat yhtälöihin. Luettu fi-easy-muutos; merkitys on sama kuin suomessa.
+- L1-09 wording is easier; the inelastic collision is now glossed correctly.
+- Delta diff only; no captures opened.

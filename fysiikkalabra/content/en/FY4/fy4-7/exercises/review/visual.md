@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 179665f3bd5537e8
+CONTENT-HASH: e2cd8e2c7757e9f4
+SCOPE: delta added-exercise from 179665f3bd5537e8 base 9922ac031838
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] for science: 11-14 substitution (open-exercises-L2) — the rows show $0.241\,\text{J} + 0.760\,\text{J} = 1.002\,\text{J}$; from the shown values the sum is $1.001$ (presumably unrounded values) — say so or show one more decimal in the terms.
+- [Minor] fy4-7-L2-12 solution, Answer: "The same starting and end points give different work" — "The work differs between two routes with the same starting and end points".
+- [Minor] L2-12 figure: "5.0 m" sits apart from the winding path.
 
 ## Checked
-- Delta. open-exercises 1280 px: 11-14 (substitution rows, value table with 1.002, sum 7.062 and mean) and the Fintraffic task's Given block with the reworded raw-data sentence and links, with the surrounding cards.
-- Rows aligned, table intact, nothing clipped. No 390 px capture of the changed solutions.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L2-12 with its figure (Reasonableness sentence fixed). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+(Finnish score refers to the English editorial quality.)

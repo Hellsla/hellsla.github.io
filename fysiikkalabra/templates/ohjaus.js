@@ -1,20 +1,14 @@
-/* Learning guidance, step 4 (work queue 115, B 1152, B 1166), a pilot behind the trial switch of harjoittelu.js
-   (?ohjaus=1; ?ohjaus=0 switches it off): on the module page of a goal map, a chapter's column of the Oma itsearvio grid
+/* Learning guidance, step 4 (work queue 115, B 1152, B 1166) (open to students since B 1243): on the module page of a goal map, a chapter's column of the Oma itsearvio grid
    opens its goals (own rating in words, what practice shows, one sentence of advice, links, the next task), and Oma
    eteneminen gets a closed box Harjoittelun tulokset.
    Step 5, only inside Näytä edistyminen: Tänään sinulle (goals with difficulties, and ones rated unsure) and the closed box
-   Muistatko vielä? (goals whose revision is due), together at most three tasks a day, one per goal, no backlog. Without the switch the page is as before. Reads only what this
+   Muistatko vielä? (goals whose revision is due), together at most three tasks a day, one per goal, no backlog. Reads only what this
    browser holds (the self-assessment and harjoittelu records) and writes only the day's choice and skips into the latter
    (plan: {d, g: [goal ids]}, skip: {d, g: [goal ids]}); nothing is sent. build.py puts the goal map,
    the task numbers and the texts into #fl-ohjaus; the statements and level names are the page's own. */
 (() => {
-  const SWITCH = 'ruukkilabra:ohjaus-kokeilu', KEY = 'ruukkilabra:harjoittelu';
-  try {
-    const q = new URLSearchParams(location.search).get('ohjaus');
-    if (q === '1') localStorage.setItem(SWITCH, '1');
-    if (q === '0') localStorage.removeItem(SWITCH);
-    if (localStorage.getItem(SWITCH) !== '1') return;
-  } catch (e) { return; }
+  const KEY = 'ruukkilabra:harjoittelu';
+  try { localStorage.removeItem('ruukkilabra:ohjaus-kokeilu'); } catch (e) { /* the trial's old switch */ }
   const json = (id) => { try { return JSON.parse(document.getElementById(id).textContent); } catch (e) { return null; } };
   const D = json('fl-ohjaus'), C = json('fl-course'), L = (json('fl-strings') || {}).js || {};
   const box = document.getElementById('oma-itsearvio');
@@ -35,10 +29,16 @@
   const outcome = (r) => (obj(r) && /^(own|hint|sol|todo|saved)$/.test(r.c) ? r.c : '');
 
   const count = (ids, all) => { const n = { own: 0, hint: 0, sol: 0, todo: 0, saved: 0 }; ids.forEach((id) => { const c = outcome(all[id]); if (c) n[c]++; }); return n; };
-  const advice = (lv, goal, all) => {
+  // anything saved of a chapter: a rating, a task counted done or imported as done, a saved solution, a practice record
+  const started = (ch, all) => {
+    const mine = (v) => obj(v) && Object.keys(v).some((id) => id.startsWith(ch + '-'));
+    const rated = read('ruukkilabra:itsearvio:' + ch), items = rated && obj(rated.items) ? Object.values(rated.items) : [], im = read('ruukkilabra:tuotu');
+    return items.some((it) => it && /^[abcdx]$/.test(it.level)) || mine(all) || mine(read('ruukkilabra:tarkistettu')) || mine(read('ruukkilabra:ratkaistu')) || mine(im && im.done);
+  };
+  const advice = (lv, goal, all, ch) => {
     const n = count(goal.main, all), known = n.own + n.hint + n.sol + n.todo, hard = n.todo + n.sol >= REPEATED, knows = lv === 'a' || lv === 'b';
     if (!goal.main.length) return 'rec_thin';          // no task measures this goal yet
-    if (!known) return 'rec_start';
+    if (!known) return started(ch, all) ? 'rec_few' : 'rec_start';   // never "start with the lesson" to one who has begun it
     if (hard) return knows ? 'rec_check' : 'rec_revise';
     if (goal.main.length < THIN) return 'rec_thin';
     if (n.own >= SEVERAL) return knows ? 'rec_move_on' : 'rec_one_more';
@@ -69,7 +69,7 @@
     const n = count(goal.main, all);   // the first part carries the verb the later ones share ("1 ratkaistu vihjeen avulla", then "1 ratkaisun avulla")
     const parts = ['own', 'hint', 'sol', 'todo'].filter((c) => n[c]).map((c, i) => S('mx_' + c + (!i && (c === 'hint' || c === 'sol') ? '_first' : '_n'), { n: n[c] }));
     line(S('mx_practice'), parts.join(', ') || S('mx_no_data'));
-    body.append(el('p', 'oh-rec', S(advice(lv, goal, all))));
+    body.append(el('p', 'oh-rec', S(advice(lv, goal, all, ch.id))));
     const links = el('p', 'oh-links'), link = (key, hash, cls, v) => { const a = el('a', cls, S(key, v)); a.href = ch.id + '.html#' + hash; return a; };
     links.append(link('mx_theory', goal.theory ? 'teoria-t' + k : 'selita'));
     if (goal.sim) links.append(link('mx_sim', goal.sim));
@@ -243,7 +243,7 @@
 
   let focused = '';
   document.addEventListener('focusin', (e) => { focused = /^oh-(col|goal)-/.test(e.target.id || '') ? e.target.id : ''; });
-  // with the trial on, the panel is a row of its own under the two cards (class oh-on lays them out, site.css)
+  // the panel is a row of its own under the two cards (class oh-on lays them out, site.css)
   const draw = () => { upgrade(); const row = document.querySelector('#omat-tiedot > .my-row');
     if (row) { row.parentElement.classList.add('oh-on'); if (panel.previousElementSibling !== row) row.after(panel); }
     drawPanel(); drawResults(); drawToday();

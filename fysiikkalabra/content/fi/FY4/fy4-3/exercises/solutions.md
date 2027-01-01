@@ -331,3 +331,8 @@ Tarkistus: jos henkilöauton voima olisi pienempi, vuorovaikutuksella olisi kaks
 **Sijoitus:** $\Delta t = 0{,}15\,\text{s} - 0{,}05\,\text{s} = 0{,}10\,\text{s}$
 **Vastaus:** $0{,}10\,\text{s}$, kuvaajan mittauspisteiden väli on $0{,}01\,\text{s}$, joten aika luetaan noin sadasosasekunnin tarkkuudella.
 **Järkevyys:** Kärryjen törmäys kestää murto-osan sekunnista, ja voima kasvaa huippuunsa ($4{,}0\,\text{N}$) kosketuksen puolivälissä hetkellä $0{,}10\,\text{s}$, mikä on keskellä väliä $0{,}05\,\text{s}\ldots 0{,}15\,\text{s}$. Kummallakin kärryllä aika on sama, koska voimat ovat kolmannen lain pari.
+
+## fy4-3-L1-10
+**Kysytty:** miksi seisova matkustaja kallistuu eteenpäin, kun bussi jarruttaa.
+**Periaate:** Newtonin ensimmäisen lain mukaan kappaleen nopeus muuttuu vain, jos siihen vaikuttava kokonaisvoima ei ole nolla.
+**Mallivastaus:** Lattian kitka ja mahdollinen ote kaiteesta hidastavat matkustajaa, mutta voima kohdistuu ensin jalkoihin tai käsiin. Yläruumis jatkaa hetken aiemmalla nopeudellaan, joten se liikkuu jalkoja edelle ja matkustaja kallistuu eteenpäin.

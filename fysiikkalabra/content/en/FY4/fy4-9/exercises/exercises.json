@@ -124,6 +124,39 @@
      "feedback": "This wrong value comes out when the mass is substituted in grams as the number $20$ instead of in kilograms as $0.020\\,\\text{kg}$. The unit of momentum is $\\text{kg}\\cdot\\text{m/s}$, so the mass is converted to kilograms, and the force is a thousandth of this."
     }
    ]
+  },
+  {
+   "id": "fy4-9-L1-10",
+   "level": 1,
+   "kind": [
+    "concept"
+   ],
+   "text": "A climber falls, and a dynamic climbing rope stretches as it stops the fall. Assume that with both the stretching rope and a rope that barely stretches, the climber has the same speed when the rope starts to tighten, and that the climber ends at rest.\n\nWhy is the average force of the stretching rope on the climber smaller?",
+   "answer": "Stopping takes longer, so the same change in momentum happens with a smaller net force.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Stopping takes longer, so the same change in momentum happens with a smaller net force.",
+     "feedback": "Correct: by the impulse principle $\\overline{F}_\\text{net}\\,\\Delta t = \\Delta \\overline{p}$. When the change is the same and the time is longer, the net force is smaller. Since the weight is the same, the rope force is smaller too.",
+     "correct": true
+    },
+    {
+     "text": "The change in the climber's momentum is smaller, because the stretching rope takes part of it for itself.",
+     "feedback": "In both cases the climber has the same speed at the start and then stops. So the change in momentum is the same."
+    },
+    {
+     "text": "The impulse of the net force is smaller, because the stretching rope pulls the climber with a smaller force.",
+     "feedback": "Impulse is force times time, and it equals the change in momentum. A smaller force acts for a longer time, so the total impulse is the same."
+    },
+    {
+     "text": "Stopping takes longer, so the climber's momentum has time to change less.",
+     "feedback": "The initial and final velocities are the same with both ropes, so the change in momentum is the same. A longer time makes the force smaller, not the change."
+    }
+   ],
+   "hints": [
+    "What stays the same and what changes when the rope stretches?"
+   ]
   }
  ],
  "level2": [
@@ -372,6 +405,23 @@
      "text": "The stopping time does not affect the force, because the speed is the same however fast you stop.",
      "feedback": "The time matters: the same momentum $310\\,\\text{kg}\\cdot\\text{m/s}$ stops in $0.5\\,\\text{s}$ with a force of $620\\,\\text{N}$ but in $0.05\\,\\text{s}$ with a force of $6.2\\cdot10^{3}\\,\\text{N}$. That is why bending the knees protects you."
     }
+   ]
+  },
+  {
+   "id": "fy4-9-L2-11",
+   "level": 2,
+   "text": "An egg with a mass of $60\\,\\text{g}$ hits the floor at $4.0\\,\\text{m/s}$ and stops without bouncing. A hard floor stops it in $2.0\\,\\text{ms}$ and a foam mat in $80\\,\\text{ms}$.\n\nHow many times larger is the average net force on the hard floor than on the foam mat?",
+   "answer": 40,
+   "unit": "",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.025,
+     "feedback": "The question asks how many times larger the force is on the hard floor. A shorter time gives a larger force."
+    }
+   ],
+   "hints": [
+    "Write the impulse principle for each case and form the ratio of the forces."
    ]
   }
  ],

@@ -22,5 +22,14 @@
  "Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla (t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.": "A ball thrown upwards at three instants, and its graphs. At the top the ball is shown rising, at the highest point and falling. The velocity arrow points up while the ball rises, the velocity is zero at the highest point, and while the ball falls the arrow points down and is as long as when rising. The acceleration arrow points down in all three and is equally long. In the middle, a (t, v) graph: a falling straight line from 10 m/s to −10 m/s that crosses the time axis at the instant of the highest point, 1.02 s. At the bottom, a (t, a) graph: a horizontal line at −9.81 m/s² during the whole flight, also at the highest point. In the graphs, up is the positive direction.",
  "nousu": "rising",
  "lakipiste": "highest point",
- "lasku": "falling"
+ "lasku": "falling",
+ "Hissi kulkee alaspäin kolmessa vaiheessa. Vasemmalla on akseli, jonka positiivinen suunta on ylös. Ensimmäisessä vaiheessa nopeus on alussa nolla ja lopussa nopeusnuoli osoittaa alas. Toisessa vaiheessa nopeusnuoli osoittaa alas ja on alussa ja lopussa yhtä pitkä. Kolmannessa vaiheessa nopeusnuoli osoittaa alussa alas ja lopussa nopeus on nolla.": "A lift moves downwards in three phases. On the left is an axis whose positive direction is up. In the first phase the velocity is zero at the start, and at the end the velocity arrow points down. In the second phase the velocity arrow points down and is equally long at the start and at the end. In the third phase the velocity arrow points down at the start, and at the end the velocity is zero.",
+ "vaihe 1": "phase 1",
+ "alussa": "start",
+ "lopussa": "end",
+ "vaihe 2": "phase 2",
+ "vaihe 3": "phase 3",
+ "Kaksi nopeusnuolta samassa mittakaavassa, molemmat länteen eli vasemmalle. Alussa nopeus on 6,0 m/s ja 4,0 sekuntia myöhemmin 2,0 m/s. Alla on akseli, jonka positiivinen suunta on itään.": "Two velocity arrows on the same scale, both pointing west, that is, to the left. At the start the speed is 6.0 m/s and 4.0 seconds later 2.0 m/s. Below is an axis whose positive direction is east.",
+ "myöhemmin": "later",
+ "Teräskuula pudotetaan levosta. Ylempi valoportti on kuulan lähtökohdassa ja alempi valoportti 1,20 metriä sen alapuolella. Portit on kiinnitetty pystytankoon.": "A steel ball is dropped from rest. The upper photogate is at the starting point of the ball and the lower photogate 1.20 metres below it. The gates are fixed to a vertical rod."
 }

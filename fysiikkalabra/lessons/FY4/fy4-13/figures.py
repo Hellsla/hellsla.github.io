@@ -321,6 +321,10 @@ REUSE = {
     "malli-atwood": "reveals: the model diagrams of two bodies of 0,40 kg and 0,80 kg over a pulley (shown after the drawing attempt)",
     "karry-vt-points": "safe: (t, v) points of a cart accelerating from rest, no line drawn and no mass or acceleration given; the tasks read the acceleration off the points",
     "malli-ketju": "reveals: the model diagrams of two crates hanging one under the other and lifted with acceleration (shown in the solution)",
+    "taka-t": "safe: one option of task fy4-13-L1-09 (a force diagram of the rear crate), no verdict",
+    "taka-f": "safe: one option of task fy4-13-L1-09 (a force diagram of the rear crate), no verdict",
+    "taka-tf": "safe: one option of task fy4-13-L1-09 (a force diagram of the rear crate), no verdict",
+    "taka-g": "safe: one option of task fy4-13-L1-09 (a force diagram of the rear crate), no verdict",
 }
 
 
@@ -394,4 +398,36 @@ def pulkat():
     return f.svg()
 
 
-FIGURES = {"pulkat": pulkat, "hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut}
+
+# Option figures of exercise L1-09: force diagrams of the rear crate. One correct, three wrong.
+def _taka(name, desc, extra=None, wrong=None, tension=True):
+    f = Fig(f"fy413-taka-{name}", 250, desc, width=300, size=30)
+    FBD(f, 1).motion(r"\overline{v}", (1, 0), (112, 34), 70)
+    cx, cy, w, h = 140, 140, 70, 48
+    d = FBD(f, 1, body=(cx, cy, w, h), wrong=wrong)
+    d.force("G", (0, -76), (cx, cy), "gravity", lab=(-22, -4) if extra == "G_etu" else (24, -6))
+    d.force("N", (0, 76), (cx - 22, cy + h / 2), "normal", surface=0, lab=(-22, 4))
+    d.force("F_mu", (-62, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, tex=r"\overline{F}_\mu", lab=(-4, 24))
+    if extra == "F":
+        d.force("F", (92, 0), (cx + w / 2, cy), "applied", tex=r"\overline{F}", lab=(20, -4))
+    elif extra == "TF":
+        d.force("T", (64, 0), (cx + w / 2, cy - 14), "tension", rope=(1, 0), lab=(14, -18))
+        d.force("F", (94, 0), (cx + w / 2, cy + 14), "applied", tex=r"\overline{F}", lab=(18, 14))
+    elif extra == "G_etu":
+        d.force("G_etu", (0, -62), (cx + 26, cy), "other", tex=r"\overline{G}_\text{etu}", lab=(36, -6))
+    if tension and extra is None:
+        d.force("T", (80, 0), (cx + w / 2, cy), "tension", rope=(1, 0), lab=(14, -22))
+    d.draw()
+    return f.svg()
+
+
+_TK = "Takimmaisen laatikon voimakuvio, laatikko suorakulmiona, liike oikealle. Paino G alas, tukivoima N ylös ja kitkavoima F_mu vasemmalle"
+
+
+def taka_t(): return _taka("t", _TK + " sekä narun jännitysvoima T oikealle.")
+def taka_f(): return _taka("f", _TK + " sekä voima F oikealle.", extra="F", wrong="the pull F acts on the front crate, not on the rear one", tension=False)
+def taka_tf(): return _taka("tf", _TK + " sekä jännitysvoima T ja voima F oikealle.", extra="TF", wrong="the pull F acts on the front crate, not on the rear one")
+def taka_g(): return _taka("g", _TK + " sekä etummaisen laatikon paino G alas.", extra="G_etu", wrong="the weight of the front crate acts on the front crate, and the string is missing")
+
+
+FIGURES = {"pulkat": pulkat, "hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut, "taka-t": taka_t, "taka-f": taka_f, "taka-tf": taka_tf, "taka-g": taka_g}

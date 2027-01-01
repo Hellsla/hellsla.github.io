@@ -386,9 +386,69 @@ def heitto():
     return f.svg()
 
 
+
+# Task figures of the added exercises (L1-11, L1-12, L2-09): the data only, never the acceleration.
+def hissi():
+    """Exercise L1-11: a lift going down in three phases, the velocity at the start and at the end of each."""
+    f = Fig("fy42-hissi", 440, "Hissi kulkee alaspäin kolmessa vaiheessa. Vasemmalla on akseli, jonka positiivinen suunta on ylös. "
+            "Ensimmäisessä vaiheessa nopeus on alussa nolla ja lopussa nopeusnuoli osoittaa alas. Toisessa vaiheessa nopeusnuoli "
+            "osoittaa alas ja on alussa ja lopussa yhtä pitkä. Kolmannessa vaiheessa nopeusnuoli osoittaa alussa alas ja "
+            "lopussa nopeus on nolla.")
+    f.arrow(30, 300, 30, 70, INK, 2.5, 13); f.tex(46, 76, "+", "start")
+    for y, when in ((110, "alussa"), (290, "lopussa")):
+        f.tex(104, y, r"\text{%s}" % when, "middle", MUTED)
+    f.line(60, 208, 590, 208, RULE, 1.5, "6 6")
+    for i, (x, v1, v2) in enumerate(((225, 0, 84), (370, 84, 84), (515, 84, 0))):
+        f.tex(x, 26, r"\text{vaihe %d}" % (i + 1), "middle")
+        for top, v in ((66, v1), (246, v2)):
+            cx = x - 14
+            f.line(cx, top - 16, cx, top, IRON, 2)
+            f.rect(cx - 25, top, 50, 54, ALUMINIUM, INK, 2.5, 3)
+            f.line(cx, top + 4, cx, top + 50, METAL_EDGE, 1.5)
+            if v:
+                f.arrow(cx + 46, top + 8, cx + 46, top + 8 + v, V_COL, 3.5, 13)
+                f.tex(cx + 60, top + 8 + v / 2, r"\overline{v}", "start", V_COL)
+            else:
+                f.circle(cx, top + 72, 5, V_COL, INK, 1.5)
+                f.tex(cx, top + 102, r"\overline{v} = \overline{0}", "middle", V_COL, w=80)
+    return f.svg()
+
+
+def pyorailija():
+    """Exercise L2-09: the two velocity vectors of a cyclist riding west, to scale, the positive axis east."""
+    f = Fig("fy42-pyorailija", 230, "Kaksi nopeusnuolta samassa mittakaavassa, molemmat länteen eli vasemmalle. Alussa nopeus on "
+            "6,0 m/s ja 4,0 sekuntia myöhemmin 2,0 m/s. Alla on akseli, jonka positiivinen suunta on itään.")
+    k = 40.0
+    for y, v, lab, when in ((60, 6.0, r"\overline{v}_1", r"\text{alussa}"), (130, 2.0, r"\overline{v}_2", r"4{,}0\,\text{s}\ \text{myöhemmin}")):
+        f.tex(30, y, when, "start", MUTED)
+        x0 = 530
+        f.arrow(x0, y, x0 - v * k, y, V_COL, 4, 15)
+        f.tex(x0 - v * k / 2, y - 22, lab, "middle", V_COL)
+        f.circle(x0, y, 5, INK)
+    f.arrow(150, 190, 530, 190, INK, 2.5, 13); f.tex(548, 180, "+", "start")
+    f.tex(150, 212, r"\text{länsi}", "middle", MUTED); f.tex(490, 214, r"\text{itä}", "middle", MUTED)
+    return f.svg()
+
+
+def kuula_portit():
+    """Exercise L1-12: a steel ball dropped between two photogates 1,20 m apart."""
+    f = Fig("fy42-kuula", 340, "Teräskuula pudotetaan levosta. Ylempi valoportti on kuulan lähtökohdassa ja alempi valoportti "
+            "1,20 metriä sen alapuolella. Portit on kiinnitetty pystytankoon.")
+    f.line(160, 20, 160, 312, METAL_EDGE, 7); f.line(120, 314, 440, 314, INK, 3)
+    for y in (70, 280):
+        f.line(160, y, 228, y, IRON, 5)
+        f.rect(228, y - 14, 16, 28, IRON, INK, 2, 3); f.rect(316, y - 14, 16, 28, IRON, INK, 2, 3)
+        f.line(244, y + 9, 316, y + 9, HOT, 2, "5 4")
+    f.circle(280, 66, 13, ALUMINIUM, INK, 2.5); f.circle(276, 62, 4, WHITE)
+    f.arrow(390, 175, 390, 70, INK, 2, 11); f.arrow(390, 175, 390, 280, INK, 2, 11)
+    f.line(336, 70, 402, 70, MUTED, 1.5, "6 5"); f.line(336, 280, 402, 280, MUTED, 1.5, "6 5")
+    f.tex(406, 175, r"h = 1{,}20\,\text{m}", "start")
+    return f.svg()
+
+
 FIGURES = {"heitto": heitto, "hero": hero, "strobe": strobe, "tv-graph": tv_graph, "tangent": tangent, "area": area,
            "fall-points": fall_points, "ex-tv": ex_tv, "ex-tangent": ex_tangent, "check-tv": check_tv,
-           "pick-west": pick_west, "pick-east": pick_east, "pick-zero": pick_zero, "pick-up": pick_up}
+           "pick-west": pick_west, "pick-east": pick_east, "pick-zero": pick_zero, "pick-up": pick_up, "hissi": hissi, "pyorailija": pyorailija, "kuula-portit": kuula_portit}
 
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
@@ -405,4 +465,7 @@ REUSE = {
     "pick-east": "safe: one option of task fy4-2-L1-06 (acceleration arrow to the east), no verdict",
     "pick-zero": "safe: one option of task fy4-2-L1-06 (no acceleration arrow, a = 0), no verdict",
     "pick-up": "safe: one option of task fy4-2-L1-06 (acceleration arrow upwards), no verdict",
+    "hissi": "safe: the velocities of a lift going down at the start and end of three phases, no acceleration drawn",
+    "pyorailija": "safe: the two velocity vectors of a cyclist to scale and the positive axis; no acceleration drawn",
+    "kuula-portit": "safe: a ball and two photogates 1,20 m apart, no result",
 }

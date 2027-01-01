@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9e8c52aaefe92389
+CONTENT-HASH: b6e02b29bf10e668
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review, round 3: fy4-7 [fi] exercises: muutos 1: kappaleen jälkeinen "Opiskelija/Opiskelijan" taipuu oikein, eikä tehtävässä muuttunut muuta.
+- L2-11 rewording and feedback are clear; truth values and reasoning unchanged.
+- Delta diff only; no captures opened.

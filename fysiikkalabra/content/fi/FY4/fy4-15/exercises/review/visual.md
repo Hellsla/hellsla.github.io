@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7758ac9b8dfdeeca
+CONTENT-HASH: 0a7d666fbdb9c86e
+SCOPE: delta added-exercise from 7758ac9b8dfdeeca base 9521a3754458
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] fy4-15-L2-12 model answer — statements explained in the order 1, 3, 2, 4 ("Väite 3 on tosi … Väite 2 on epätosi …") — explain them in the order 1, 2, 3, 4.
 
 ## Checked
-- batch delta review: rows 482-513 read for language and typography; reveal-and-measure for raw LaTeX and overflow on the built page where the text is in the DOM.
-- Opened: 390 px crops fy4-15-fi-ex row 491 (mont5.png), fy4-15-fi-ex row 509 (mont5.png).
+- Own captures of the added cards fy4-15-L1-10, L2-12 at 360 and 1280 px, hints and solutions open (360 read in full, 1280 upper part: task, figure, options); no horizontal overflow.
+- Feedback of the unselected options read from exercises.json.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

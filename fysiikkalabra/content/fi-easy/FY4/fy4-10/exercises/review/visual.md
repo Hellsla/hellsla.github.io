@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b3c39d3b61a55dbe
+CONTENT-HASH: 36bb40faffa0ec28
+SCOPE: delta added-exercise from b3c39d3b61a55dbe base 9922ac031838
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] fy4-10-L1-09 correct option: "joten muutokset kumoavat toisensa" — "joten liikemäärien muutokset kumoavat toisensa".
 
 ## Checked
-- delta review, B 1220: item 38-39 (solutions.md Periaate and Kaava) and the two "cannot be assumed to be conserved" sentences: language, meaning against the other languages, typography.
-- Opened the changed text from the rebuilt preview at 390 and 1280 px (scratchpad/kv/m5-390b.png, m5-1280.png): renders fully, no raw LaTeX, KaTeX error or overflow.
+- Delta, round 2. Own element captures at 360 px, hints and solutions open: L1-09 (all three rewritten sentences correct). No .katex-error, no horizontal overflow; packet captures not opened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

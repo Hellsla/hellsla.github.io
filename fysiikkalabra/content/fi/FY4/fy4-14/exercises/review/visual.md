@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 903a5f396259ed4a
+CONTENT-HASH: 5125a652ad440d59
+SCOPE: delta added-exercise from 903a5f396259ed4a base 9521a3754458
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- batch delta review, round 3: the Opiskelija/Opiskelijan line (crop fy4-14-0); opened at 390 px from the rebuilt page (scratchpad/kv/r3m.png): correct, no raw LaTeX or overflow.
+- Own captures of the added cards fy4-14-L1-10 and its four force diagrams at 360 and 1280 px, hints and solutions open (360 read in full, 1280 upper part: task, figure, options); no horizontal overflow.
+- Feedback of the unselected options read from exercises.json.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -3,20 +3,22 @@ Usage: python scripts/test_harjoittelu.py [site]   (default: site, else preview 
 
 Static:  the script is on the goal map's chapters only and makes no network call
 In a browser on fy4-1:
-  - without the trial switch: nothing is recorded or marked, even with old saved work; old keys stay byte for byte
-  - with it (?ohjaus=1): old saved work gives no mark; right alone, after a hint, after the solution, wrong, own solution;
+  - open without any switch (B 1243): old saved work gives no mark, nothing is recorded before work, old keys stay byte for byte; the
+    trial's old link (?ohjaus=1, ?ohjaus=0) raises nothing and its key is removed
+  -  right alone, after a hint, after the solution, wrong, own solution;
     a reload keeps the mark and the day's hint; a later day can turn an aided success into an own one; a choice missed
-    today is not solved by the next pick; a damaged store is left alone; ?ohjaus=0 switches it off
-  - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page; none of
-    it, and no sentence about it there, without the switch
+    today is not solved by the next pick; a damaged store is left alone
+  - the records in the backup file, the QR packet and the whole-work file, and merged back, on the privacy page
   - the module page's goals panel and practice results, and the task link under a chapter-end rating
   - Tänään sinulle and Muistatko vielä?: the revision days, the limit of three, the skip for one day
+  - a student with saved work and no practice data; the keyboard, axe, and the three languages at 390 and 1280 px
 Exit status 1 on any failure."""
 import datetime, tempfile, functools, http.server, json, pathlib, re, sys, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
 from playwright.sync_api import sync_playwright
+from axe_playwright_python.sync_playwright import Axe
 
 args = sys.argv[1:]
 SITE = ROOT / (args[0] if args and (ROOT / args[0]).is_dir() else ("site" if (ROOT / "site" / "fy4-1.html").is_file() else "preview"))
@@ -89,13 +91,13 @@ with sync_playwright() as pw:
         return page.get_attribute(f"#{tid} form.check", "data-answer").replace(".", ",")
 
     seed(OLD)
-    before = page.evaluate(ALL)
-    check("fy4-1-L1-03", "1")
-    expect("switch off: no record, no mark, old keys unchanged", page.evaluate(f"() => localStorage.getItem('{KEY}')") is None and not page.query_selector(".pr-chip")
-           and all(page.evaluate(ALL).get(k) == OLD[k] for k in ("ruukkilabra:ratkaistu", "ruukkilabra:itsearvio:fy4-1")))
-
-    seed(OLD, PAGE + "?ohjaus=1")
-    expect("switch on: old saved work gets no mark", not page.query_selector(".pr-chip"))
+    expect("no switch needed: nothing recorded before work, old saved work gets no mark, old keys unchanged",
+           page.evaluate(f"() => localStorage.getItem('{KEY}')") is None and not page.query_selector(".pr-chip")
+           and all(page.evaluate(ALL).get(k) == v for k, v in OLD.items()))
+    for old in ("1", "0"):
+        seed({**OLD, "ruukkilabra:ohjaus-kokeilu": "1"}, PAGE + "?ohjaus=" + old)
+        expect(f"the old link ?ohjaus={old} works and the old switch key is removed",
+               page.evaluate("() => localStorage.getItem('ruukkilabra:ohjaus-kokeilu')") is None and not page.query_selector(".pr-chip") and not errors, errors[:2])
     check("fy4-1-L1-03", answer_of("fy4-1-L1-03"))
     expect("right alone", mark("fy4-1-L1-03") == "own", record("fy4-1-L1-03"))
     opened("fy4-1-L1-03", "details.solution")
@@ -136,38 +138,34 @@ with sync_playwright() as pw:
     check("fy4-1-L1-03", "1")
     expect("a damaged store is left alone", page.evaluate(f"() => localStorage.getItem('{KEY}')") == "{broken" and not page.query_selector(".pr-chip"))
     # ---- what the review found: looking is not practising ----
-    ON = {"ruukkilabra:ohjaus-kokeilu": "1"}
-    seed(ON)
+    seed({})
     page.evaluate("() => document.getElementById('fy4-1-L1-05').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
     opened("fy4-1-L1-05", "details.solution")
     check("fy4-1-L1-05", answer_of("fy4-1-L1-05"))
     expect("a solution looked at after starting an own one: not 'on your own'", mark("fy4-1-L1-05") == "sol", (mark("fy4-1-L1-05"), record("fy4-1-L1-05")))
     old_rec = {"c": "own", "last": "2026-12-01", "d": [["2026-12-01", "own"]]}
-    seed({**ON, KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": old_rec}})})
+    seed({KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": old_rec}})})
     opened("fy4-1-L1-02", "details.solution")
     page.evaluate("() => document.getElementById('fy4-1-L1-02').dispatchEvent(new CustomEvent('fl:written', { bubbles: true }))")
     r = record("fy4-1-L1-02")
     expect("looking later moves neither the day last practised nor the history", r["last"] == "2026-12-01" and r["d"] == old_rec["d"] and r["c"] == "own", r)
-    seed(ON)
+    seed({})
     page.evaluate("() => { window.dispatchEvent(new Event('beforeprint')); document.querySelectorAll('#exercises details').forEach((d) => { d.open = true; }); }")
     page.wait_for_timeout(200); page.evaluate("() => window.dispatchEvent(new Event('afterprint'))"); page.wait_for_timeout(700)
     expect("printing records nothing", page.evaluate(f"() => localStorage.getItem('{KEY}')") is None, page.evaluate(f"() => localStorage.getItem('{KEY}')"))
 
-    # ---- step 3: the records move with the backup, the QR packet and the whole-work file; only where the trial is on ----
+    # ---- step 3: the records move with the backup, the QR packet and the whole-work file; open to all ----
     REC = {"v": 1, "tasks": {"fy4-1-L1-01": {"c": "own", "w": 1, "last": "2026-12-01", "d": [["2026-12-01", "own"]], "day": {"d": "2026-12-01", "h": 1}}}}
     PRIV = PAGE.replace("fy4-1.html", "tietosuoja.html")
     COLLECT = "(c) => (window.flTransfer.collect(null, c) || {}).practice || null"
-    shown = "() => [...document.querySelectorAll('.ohjaus-vain')].map((n) => n.hidden)"
-    seed({KEY: json.dumps(REC)}, PRIV)
-    expect("switch off: no privacy sentence, nothing in a backup or a QR packet",
-           page.evaluate(shown) == [True, True, True] and page.evaluate(COLLECT, False) is None and page.evaluate(COLLECT, True) is None,
-           (page.evaluate(shown), page.evaluate(COLLECT, False)))
+    seed({}, PRIV)
+    expect("the privacy page says what is stored; nothing to carry without records",
+           "harjoittelutiedot" in page.inner_text("main") and page.evaluate(COLLECT, False) is None and page.evaluate(COLLECT, True) is None, page.evaluate(COLLECT, False))
     with page.expect_download() as dl:
         page.click("#kaikki-tyo button")
     doc = json.loads(pathlib.Path(dl.value.path()).read_text())
-    expect("switch off: not in the whole-work file", KEY not in doc["site"] and "practice" not in doc)
-    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
-    expect("switch on: the privacy sentences show", page.evaluate(shown) == [False, False, False], page.evaluate(shown))
+    expect("no records: not in the whole-work file", KEY not in doc["site"] and "practice" not in doc)
+    seed({KEY: json.dumps(REC)}, PRIV)
     full, compact = page.evaluate(COLLECT, False), page.evaluate(COLLECT, True)
     expect("a backup has outcome, days and history, not today's notes",
            full["tasks"]["fy4-1-L1-01"] == {k: v for k, v in REC["tasks"]["fy4-1-L1-01"].items() if k != "day"}, full)
@@ -175,7 +173,7 @@ with sync_playwright() as pw:
     with page.expect_download() as dl:
         page.click("#kaikki-tyo button")
     doc = json.loads(pathlib.Path(dl.value.path()).read_text())
-    expect("switch on: in the whole-work file, outside the checksummed parts", json.loads(doc["practice"]) == REC and KEY not in doc["site"])
+    expect("in the whole-work file, outside the checksummed parts", json.loads(doc["practice"]) == REC and KEY not in doc["site"])
     def open_work(changes):
         f = pathlib.Path(tempfile.mkdtemp()) / "kaikki.json"
         f.write_text(json.dumps({**doc, **changes}))
@@ -187,15 +185,15 @@ with sync_playwright() as pw:
     expect("the whole-work file brings the records back", got is not None and json.loads(got) == REC, got)
     got, said = open_work({"practice": "{broken"})
     expect("a broken practice entry is left out, the file still opens", got is None and "vioitt" not in said, (got, said))
-    seed({KEY: "{broken", "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    seed({KEY: "{broken"}, PRIV)
     with page.expect_download() as dl:
         page.click("#kaikki-tyo button")
     expect("a damaged store is not put in the file", "practice" not in json.loads(pathlib.Path(dl.value.path()).read_text()))
-    seed({KEY: json.dumps(REC), "ruukkilabra:ohjaus-kokeilu": "1"}, PRIV)
+    seed({KEY: json.dumps(REC)}, PRIV)
     with page.expect_download() as dl:
         page.click(".siirto .work-row button")
     backup = dl.value.path()
-    seed({"ruukkilabra:ohjaus-kokeilu": "1", KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": {"c": "todo", "last": "2026-12-02"}}})}, PRIV)
+    seed({KEY: json.dumps({"v": 1, "tasks": {"fy4-1-L1-02": {"c": "todo", "last": "2026-12-02"}}})}, PRIV)
     page.set_input_files(".siirto input[type=file]", backup)
     page.wait_for_selector(".siirto-preview button")
     page.click(".siirto-preview .work-row button")
@@ -218,9 +216,26 @@ with sync_playwright() as pw:
     seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c"})}, MOD)
     page.click(".my-toggle")
     page.wait_for_selector(".sm-grid")
-    expect("switch off: the grid is one picture, no buttons, panel or results",
-           page.evaluate("() => document.querySelector('.sm-grid').getAttribute('role')") == "img" and not page.query_selector(".oh-col, .oh-panel, .oh-res"))
-    seed({"ruukkilabra:ohjaus-kokeilu": "1", "ruukkilabra:itsearvio:fy4-1": rate({1: "c", 2: "b"}),
+    page.evaluate("(v) => { for (const k in v) localStorage.setItem(k, v[k]); }", OLD)
+    page.reload(); page.wait_for_load_state("load"); page.click(".my-toggle"); page.wait_for_selector(".oh-col")
+    page.click('.oh-col[data-ch="fy4-1"]')
+    page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
+    old = [page.locator(".oh-goal").nth(i).inner_text().replace("\xa0", " ") for i in range(3)]
+    expect("saved work but no practice data: each goal says nothing is known yet and offers a task",
+           all("ei vielä tietoa" in g for g in old) and page.locator(".oh-go").count() >= 3 and not page.query_selector(".oh-res"), old)
+    expect("and the saved work is kept", all(page.evaluate(ALL).get(k) == v for k, v in OLD.items()))
+    def advised(values, ch="fy4-1"):   # the advice of the chapter's first goal
+        seed(values, MOD); page.click(".my-toggle"); page.wait_for_selector(".oh-col"); page.click(f'.oh-col[data-ch="{ch}"]')
+        page.click(".oh-goal summary")
+        return page.inner_text(".oh-goal .oh-rec")
+    few, start = "Tee vielä tehtävä tai kaksi", "Voit aloittaa oppitunnista"
+    for name, saved in (("a task counted done", "ruukkilabra:tarkistettu"), ("a saved solution", "ruukkilabra:ratkaistu"), ("a self-assessment", "ruukkilabra:itsearvio:fy4-1")):
+        got = advised({saved: OLD[saved]})
+        expect(f"{name} in the chapter, no practice data: not 'start with the lesson'", few in got and start not in got, got)
+    for name, values in (("nothing saved", {}), ("work of another chapter only (fy4-1 is not fy4-11)", OLD)):
+        got = advised(values, "fy4-5" if not values else "fy4-11")
+        expect(f"{name}: start with the lesson", start in got, got)
+    seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c", 2: "b"}),
           KEY: done(fy4_1_L1_05="own", fy4_1_L1_09="own", fy4_1_L2_04="own", fy4_1_L1_01="todo", fy4_1_L1_02="sol", fy4_1_L1_04="hint")}, MOD)
     page.click(".my-toggle")
     page.wait_for_selector(".oh-col")
@@ -280,7 +295,7 @@ with sync_playwright() as pw:
     expect("390 px: the goals one under another, no horizontal scroll", len(set(tops)) == 3 and page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth"), tops)
     page.set_viewport_size({"width": 1280, "height": 900})
     # each goal's own theory place, simulation and example: every link lands where its target is in view, a closed box opened
-    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, MOD)
+    seed({}, MOD)
     page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     hrefs = {}
     for ch in [f"fy4-{n}" for n in range(1, 18)]:
@@ -307,14 +322,10 @@ with sync_playwright() as pw:
         return (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
     def hist(**c):   # task -> (outcome, days ago)
         return {i.replace("_", "-"): {"c": v, "last": ago(n), "d": [[ago(n), v]]} for i, (v, n) in c.items()}
-    on = "ruukkilabra:ohjaus-kokeilu"
     def plan(tasks, self_=None, **extra):
-        seed({on: "1", KEY: json.dumps({"v": 1, "tasks": tasks, **extra}), **({"ruukkilabra:itsearvio:fy4-3": rate(self_)} if self_ else {})}, MOD)
+        seed({KEY: json.dumps({"v": 1, "tasks": tasks, **extra}), **({"ruukkilabra:itsearvio:fy4-3": rate(self_)} if self_ else {})}, MOD)
         page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     texts = lambda sel: page.eval_on_selector_all(sel, "(l) => l.map((x) => x.textContent)")
-    seed({KEY: json.dumps({"v": 1, "tasks": hist(fy4_1_L1_01=("todo", 2))})}, MOD)
-    page.click(".my-toggle"); page.wait_for_selector(".sm-grid")
-    expect("switch off: no boxes for today", not page.query_selector("#oh-tanaan"))
     plan({})
     expect("nothing to revise: no box", page.inner_text("#oh-tanaan").strip() == "")
     plan(hist(fy4_1_L1_01=("todo", 2), fy4_1_L1_05=("own", 1), fy4_1_L1_04=("own", 0)), {1: "d"})
@@ -345,7 +356,7 @@ with sync_playwright() as pw:
     page.set_viewport_size({"width": 1280, "height": 900})
 
     # ---- chapters 4-17: the whole module is mapped (a later chapter, a shared theory heading, a chapter without statements) ----
-    seed({on: "1", "ruukkilabra:itsearvio:fy4-9": rate({2: "c"}), KEY: json.dumps({"v": 1, "tasks": hist(fy4_9_L2_07=("todo", 3))})}, MOD)
+    seed({"ruukkilabra:itsearvio:fy4-9": rate({2: "c"}), KEY: json.dumps({"v": 1, "tasks": hist(fy4_9_L2_07=("todo", 3))})}, MOD)
     page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     today = [t.replace("\xa0", " ") for t in texts(".oh-today li")]
     expect("a later chapter's difficulty is offered today", any("impulssi kuvaajan pinta-alasta" in t for t in today), today)
@@ -356,30 +367,61 @@ with sync_playwright() as pw:
         text = (SITE / f"{ch}.html").read_text()
         missing = [h for h in hrefs if f'id="{h.split("#")[1]}"' not in text]
         expect(f"{ch}: three goals, every link leads to a place on the chapter", page.locator(".oh-goal").count() == 3 and hrefs and not missing, missing)
+    none = [g["id"] for g in json.loads((ROOT / "tavoitteet/fy4.json").read_text())["goals"] if not g["main"]]
+    expect("every FY4 goal has a task to offer", not none, none)
+    def with_unmeasured_goal(route):   # every fy4 goal has tasks now: the test empties one goal's tasks in the page's data
+        response = route.fetch()
+
+        def empty(m):
+            data = json.loads(m.group(2))
+            data["chapters"]["fy4-7"]["goals"][2]["main"] = []
+            return m.group(1) + json.dumps(data).replace("</", "<\\/") + m.group(3)
+
+        route.fulfill(response=response, body=re.sub(r'(<script[^>]*id="fl-ohjaus"[^>]*>)(.*?)(</script>)', empty, response.text(), count=1, flags=re.S))
+
+    page.route("**/FY4.html*", with_unmeasured_goal)
+    page.reload(); page.wait_for_load_state("load")
+    page.click(".my-toggle"); page.wait_for_selector(".oh-col")
     page.click('.oh-col[data-ch="fy4-7"]')
     page.evaluate("() => document.querySelectorAll('.oh-goal').forEach((d) => { d.open = true; })")
     none = page.locator(".oh-goal").nth(2)
     expect("a goal no task measures: theory and example, no task offered", "Kertaa teoria ja esimerkki" in none.inner_text() and none.locator(".oh-go").count() == 0, none.inner_text())
+    page.unroute("**/FY4.html*", with_unmeasured_goal)
     page.set_viewport_size({"width": 390, "height": 800})
     for url in ("fy4-2.html#teoria-t1", "fy4-4.html#teoria-t2"):   # "Lue teoria": the heading is not left under the sticky stage bar
         page.goto("about:blank"); page.goto(PAGE.replace("fy4-1.html", url)); page.wait_for_load_state("load"); page.wait_for_timeout(900)
         seen = page.evaluate("() => { const h = document.getElementById(location.hash.slice(1)).closest('h3,h4'), b = h.getBoundingClientRect(); return [Math.round(b.top), h.contains(document.elementFromPoint(b.left + 5, b.top + 5))]; }")
         expect(f"390 px: {url} shows the whole heading", seen[1] and seen[0] >= 0, seen)
     page.set_viewport_size({"width": 1280, "height": 900})
-    seed({on: "1"}, PAGE.replace("fy4-1.html", "fy4-9.html"))
+    seed({}, PAGE.replace("fy4-1.html", "fy4-9.html"))
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] label[data-level="d"]')
     go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-1"] .pr-go')
     expect("fy4-9: a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href").startswith("#fy4-9-L"), go and go.get_attribute("href"))
 
-    seed({"ruukkilabra:ohjaus-kokeilu": "1"}, PAGE)
+    seed({}, PAGE)
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="d"]')
     go = page.query_selector('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] .pr-go')
     expect("a goal rated 'harjoittelen vielä' offers a task", go is not None and go.get_attribute("href") == "#fy4-1-L1-01" and "1-1" in go.inner_text())
     page.click('#itsearvio-tavoitteet fieldset[data-sa="tavoite-2"] label[data-level="a"]')
     expect("a goal rated 'osaan opettaa' offers none", page.query_selector('#itsearvio-tavoitteet .pr-go') is None)
 
-    page.goto(PAGE + "?ohjaus=0")
-    expect("?ohjaus=0 switches it off", page.evaluate("() => localStorage.getItem('ruukkilabra:ohjaus-kokeilu')") is None)
+    # ---- keyboard, axe and the three languages at phone and laptop width ----
+    axe = Axe()
+    for d in ("", "en/", "fi-easy/"):
+        for width in (390, 1280):
+            page.set_viewport_size({"width": width, "height": 900})
+            seed({"ruukkilabra:itsearvio:fy4-1": rate({1: "c"}), KEY: json.dumps({"v": 1, "tasks": hist(fy4_1_L1_01=("todo", 2))})}, MOD.replace("FY4.html", d + "FY4.html"))
+            page.focus(".my-toggle"); page.keyboard.press("Enter"); page.wait_for_selector(".oh-col")
+            page.focus("#oh-col-fy4-1"); page.keyboard.press("Enter")
+            page.keyboard.press("Tab"); page.keyboard.press("Tab"); page.keyboard.press("Enter")   # the close button, then the first goal
+            seen = page.evaluate("() => [!document.getElementById('oh-paneeli').hidden, document.querySelector('.oh-goal').open, !!document.querySelector('.oh-today li'), document.documentElement.scrollWidth <= innerWidth]")
+            expect(f"{d or 'fi/'}FY4 {width} px: opened by keyboard, today's box, no horizontal scroll", seen == [True, True, True, True], seen)
+            page.wait_for_timeout(700)
+            bad = axe.run(page, context="#omat-tiedot", options={"runOnly": {"type": "tag", "values": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]}}).response["violations"]
+            expect(f"{d or 'fi/'}FY4 {width} px: axe finds nothing in the progress part", not bad, [(v["id"], v["nodes"][0]["target"]) for v in bad])
+            seed({KEY: json.dumps({"v": 1, "tasks": hist(fy4_1_L1_01=("todo", 2))})}, PAGE.replace("fy4-1.html", d + "fy4-1.html"))
+            expect(f"{d or 'fi/'}fy4-1 {width} px: the mark shows, no horizontal scroll", mark("fy4-1-L1-01") == "todo" and page.evaluate("() => document.documentElement.scrollWidth <= innerWidth"))
+    page.set_viewport_size({"width": 1280, "height": 900})
     expect("no page errors", not errors, errors[:3])
     browser.close()
 srv.shutdown()

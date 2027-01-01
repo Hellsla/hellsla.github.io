@@ -115,6 +115,44 @@
           "feedback": "Liikkeellä ei ole omaa voimaa. Liike-energia on energiaa, ei voima. Voimakuvioon piirretään vain voimat, jotka syntyvät kappaleiden vuorovaikutuksesta, kuten jännitysvoima."
         }
       ]
+    },
+    {
+      "id": "fy4-13-L1-09",
+      "level": 1,
+      "kind": [
+        "concept"
+      ],
+      "text": "Kaksi laatikkoa on sidottu toisiinsa kevyellä narulla vaakasuoralla lattialla. Etummaista laatikkoa vedetään eteenpäin vaakasuoralla voimalla $F$, ja laatikoiden vauhti kasvaa. Molempiin vaikuttaa kitka. Ilmanvastusta ei oteta huomioon.\n\nMikä vaihtoehdoista on takimmaisen laatikon voimakuvio (kuva kappaleeseen vaikuttavista voimista)?",
+      "answer": "Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima ja narun jännitysvoima eteenpäin.",
+          "figure": "fy4-13/taka-t",
+          "feedback": "Oikein. Voimakuvioon tulevat vain tähän kappaleeseen vaikuttavat voimat. Voima $F$ vaikuttaa etummaiseen laatikkoon, ja naru välittää vaikutuksen.",
+          "correct": true
+        },
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima ja vetävä voima $F$ eteenpäin.",
+          "figure": "fy4-13/taka-f",
+          "feedback": "Voima $F$ ei vaikuta takimmaiseen laatikkoon. Eteenpäin sitä vetää vain narun jännitysvoima."
+        },
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima, narun jännitysvoima ja voima $F$ eteenpäin.",
+          "figure": "fy4-13/taka-tf",
+          "feedback": "Voima $F$ kuuluu etummaisen laatikon kuvioon. Takimmaista laatikkoa vetää eteenpäin vain naru. Narun jännitysvoima on pienempi kuin $F$."
+        },
+        {
+          "text": "Paino, lattian tukivoima, lattian kitkavoima ja etummaisen laatikon paino.",
+          "figure": "fy4-13/taka-g",
+          "feedback": "Etummaisen laatikon paino vaikuttaa etummaiseen laatikkoon, ei takimmaiseen. Lisäksi narun jännitysvoima puuttuu."
+        }
+      ],
+      "hints": [
+        "Kysy jokaisesta voimasta, mikä kappale kohdistaa sen juuri takimmaiseen laatikkoon."
+      ],
+      "fbd": "select"
     }
   ],
   "level2": [

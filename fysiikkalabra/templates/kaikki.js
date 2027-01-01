@@ -6,7 +6,7 @@
        modules: { "FY3": { store: { local: { key: text }, solutions: [padstore record] } }, ... },   (modules with work only)
        progress: padstore readDone() { v: 1, done: { id: ISO }, log: [[id, ISO, 1|0]] } | null,
        site: { "ruukkilabra:kortit": text, "ruukkilabra:kortit-suunta": text, "ruukkilabra:viimeisin": text } }   (keys present only)
-     and, only where the guidance trial is on, practice: text (ruukkilabra:harjoittelu; outside the checksum, so that a page
+     and, where there is one, practice: text (ruukkilabra:harjoittelu; outside the checksum, so that a page
      without the trial opens the file as before)
    Each module's store is exactly the one of the module's work file ("ruukkilabra-tyo" v1; padstore.js work()), so both
    files read and write a module with the same code and the same merge rule: what this browser lacks is added, and where
@@ -51,8 +51,8 @@
     const site = {};
     SITE_KEYS.forEach((k) => { const v = getItem(k); if (typeof v === 'string') site[k] = v; });
     const body = { modules, progress: ps.readDone(), site };
-    // the guidance trial's practice records (work queue 115): a field of its own, only where the trial is on and the store is sound
-    const practice = getItem('ruukkilabra:ohjaus-kokeilu') === '1' && practiceOk(getItem(PRACTICE)) ? { practice: getItem(PRACTICE) } : {};
+    // the guidance's practice records (work queue 115): a field of its own, only where the store is sound
+    const practice = practiceOk(getItem(PRACTICE)) ? { practice: getItem(PRACTICE) } : {};
     const now = new Date();
     const text = JSON.stringify(Object.assign({ format: FORMAT, version: VERSION, lang: (document.documentElement.lang || 'fi').slice(0, 2), created: now.toISOString(), content_sha256: await sha256(JSON.stringify(body)) }, body, practice));
     return { text, name: fileName(now) };

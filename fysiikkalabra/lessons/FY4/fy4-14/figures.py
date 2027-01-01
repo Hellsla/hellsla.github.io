@@ -380,11 +380,39 @@ def check_more(): return _steady("more", SKY + ", ja ilmanvastus F_v osoittaa yl
 def check_extra(): return _steady("extra", SKY + ", ilmanvastus F_v alhaalta ylös alapintaan asti yhtä pitkänä kuin paino, ja lisäksi voima F alapinnasta alas, noin kuusikymmentä prosenttia painon pituudesta.", "extra")
 
 
+
+# Option figures of exercise L1-10: a ball thrown straight up, while rising.
+_TOP = "Vasemmalla nouseva pallo, oikealla pallon voimakuvio, pallo suorakulmiona"
+
+
+def _laki(name, desc, mode, wrong=None):
+    m = 0.27; G = m * g; Fv = 1.2
+    f = Fig(f"fy414-laki-{name}", 300, desc, width=300, size=30)
+    ball(f, 62, 150, 26, f"fy414-lb-{name}")
+    f.line(144, 20, 144, 280, RULE, 1.5, "6 6")
+    cx, cy, w, h = 214, 160, 56, 40
+    d = FBD(f, 26.0, body=(cx, cy, w, h), a_dir=None if wrong else (0, -1), wrong=wrong)
+    if mode != "none": d.force("G", (0, -G), (cx, cy), "gravity", lab=(24, -2))
+    if mode == "up": d.force("F_v", (0, Fv), (cx - 16, cy + h / 2), "drag", tex=r"\overline{F}_\text{v}", lab=(-28, 0), push=True)
+    if mode == "down": d.force("F_v", (0, -Fv), (cx - 16, cy - h / 2), "drag", tex=r"\overline{F}_\text{v}", lab=(-28, 0), push=True)
+    if mode == "throw":
+        d.force("F_v", (0, -Fv), (cx - 16, cy - h / 2), "drag", tex=r"\overline{F}_\text{v}", lab=(-28, 0), push=True)
+        d.force("F", (0, Fv * 1.6), (cx - 18, cy + h / 2), "applied", tex=r"\overline{F}", lab=(-24, 6), push=True)
+    d.draw()
+    return f.svg()
+
+
+def laki_paino(): return _laki("paino", _TOP + ": vain paino G alas.", "weight", "air resistance on a moving ball")
+def laki_ylos(): return _laki("ylos", _TOP + ": paino G alas ja ilmanvastus F_v alhaalta ylös.", "up", "air resistance upwards on a rising ball")
+def laki_alas(): return _laki("alas", _TOP + ": paino G alas ja ilmanvastus F_v ylhäältä alas.", "down")
+def laki_heitto(): return _laki("heitto", _TOP + ": paino G ja ilmanvastus F_v alas sekä voima F ylös.", "throw", "a force of the throw after the ball has left the hand")
+
+
 FIGURES = {"hero": hero, "pudotus": pudotus, "vt": vt, "ylos": ylos, "varjo": varjo, "esimerkki": esimerkki,
            "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "pred-levels": pred_levels, "pred-line": pred_line, "pred-peak": pred_peak, "pred-flat": pred_flat,
            "check-equal": check_equal, "check-weight": check_weight, "check-more": check_more, "check-extra": check_extra,
-           "malli-alas": malli_alas, "ex-tangentti": ex_tangentti, "hyppy-vt-points": hyppy_vt_points}
+           "malli-alas": malli_alas, "ex-tangentti": ex_tangentti, "hyppy-vt-points": hyppy_vt_points, "laki-paino": laki_paino, "laki-ylos": laki_ylos, "laki-alas": laki_alas, "laki-heitto": laki_heitto}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "pudotus": "reveals: the force diagrams of a skydiver just after the jump, speeding up and at the terminal speed",
@@ -407,4 +435,8 @@ REUSE = {
     "check-more": "safe: one option of Tarkista 1 (air resistance longer than the weight), no verdict",
     "check-extra": "safe: one option of Tarkista 1 (weight, equal air resistance and an extra downward force), no verdict",
     "ex-tangentti": "safe: a (t, v) curve with a tangent on a grid; the slope is not given",
+    "laki-paino": "safe: one option of task fy4-14-L1-10 (forces on a rising ball), no verdict",
+    "laki-ylos": "safe: one option of task fy4-14-L1-10 (forces on a rising ball), no verdict",
+    "laki-alas": "safe: one option of task fy4-14-L1-10 (forces on a rising ball), no verdict",
+    "laki-heitto": "safe: one option of task fy4-14-L1-10 (forces on a rising ball), no verdict",
 }
