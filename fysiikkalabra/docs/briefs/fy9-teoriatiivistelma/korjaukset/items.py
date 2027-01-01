@@ -47,9 +47,10 @@ p.write(c,base(a),'Suorakulmion leveys on aika ja korkeus teho.','R',a.vs,col(a)
 repl(p,['Vertaa tehoja'],['Vertaa tehoja samalla aikavälillä.'])
 # ---------- p6: wind card gets a third text line; CO2 label
 p=P(6)
-for o in span(p,2129,2192): p.move(o,dy=-3)
-for o in span(p,2249,2312): p.move(o,dy=-6)
-for n,d in (('tuuli',-3),('aurinko',-6)):
+water=p.find(394,145,431,165,kind='path',layer='D')
+for objs,c,d in ((water,155.85,0),(span(p,2129,2192),174.15,-3),(span(p,2249,2312),192.5,-6)):
+    for o in objs: p.move(o,sy=0.84,about=(412.5,c),dy=d)   # a clear gap between the three labels
+for n,d in (('vesi',0),('tuuli',-3),('aurinko',-6)):
     o=[x for x in p.objs if x.kind=='text' and x.text==n and x.layer=='D' and x.n>20000][0]; shift_text(p,o,dy=d)
 for n,d in (('tuuli – roottori',-3),('säteily – kenno',-6)): shift_text(p,p.text(n),dy=d)
 white=at(p,361,'O'); p.move(white,sy=(192.0-144.2)/(200.0-144.2),about=(434.2,144.2))
@@ -86,24 +87,27 @@ shift_text(p,p.text('Kevyt lanka vetää'),dy=2.5)
 # connected bodies: equal tension arrows, the weight of m2
 cart=span(p,11124,11903); pulley=span(p,11752,11827)
 T=12.5
+D=6.0
+p.move(at(p,11903),sx=(133.9+D-90.4)/(133.9-90.4),sy=1,about=(90.4,561.6))   # (first: the tension arrow goes on top)
+for n in (11752,11827,12576,12676): p.move(at(p,n),dx=D)
 th=at(p,12287); hh=at(p,12323)
 p.move(th,sx=(T-5.7)/(105.3-90.4),sy=1,about=(90.4,561.6)); p.move(hh,dx=(90.4+T)-111.0)
 up=-4.0
-mv(p,span(p,11946,11946),dy=0)
-thread=at(p,11946); p.move(thread,sx=1,sy=(589.4+up-567.4)/22.0,about=(139.7,567.4))
-for o in span(p,11982,12208): p.move(o,dy=up)
-for o in span(p,12717,12870): p.move(o,dy=up)
+thread=at(p,11946); p.move(thread,sx=1,sy=(589.4+up-567.4)/22.0,about=(139.7,567.4),dx=D)
+for o in span(p,11982,12208): p.move(o,dx=D,dy=up)
+for o in span(p,12717,12870): p.move(o,dx=D,dy=up)
 tv,tvh=at(p,12368),at(p,12404)
 bottom=589.4+up
 p.delete(tv,tvh)
 red=col(tvh)
-p.poly([(139.7,bottom),(139.7,bottom-T+5)],stroke=red,w=1.85,L='O')
-p.poly([(139.7,bottom-T),(142.1,bottom-T+5.8),(137.3,bottom-T+5.8)],fill=red,L='O')
-b2=607.9+up; tip=b2+18.0
-p.poly([(139.7,b2),(139.7,tip-5)],stroke=red,w=1.85,L='O')
-p.poly([(139.7,tip),(137.3,tip-6),(142.1,tip-6)],fill=red,L='O')
+x=139.7+D
+p.poly([(x,bottom),(x,bottom-T+5)],stroke=red,w=1.85,L='O')
+p.poly([(x,bottom-T),(x+2.4,bottom-T+5.8),(x-2.4,bottom-T+5.8)],fill=red,L='O')
+b2=607.9+up; tip=b2+14.5       # longer than T, and clear of the text under it
+p.poly([(x,b2),(x,tip-5)],stroke=red,w=1.85,L='O')
+p.poly([(x,tip),(x-2.4,tip-6),(x+2.4,tip-6)],fill=red,L='O')
 G=at(p,10741); bar=at(p,10843)
-gx,gy=143.6,612.6
+gx,gy=144.9+D,607.6
 for o in (G,bar): p.clone(o,dx=gx-G.bbox[0],dy=gy-(H-G.bbox[3]),L='O')
 two=at(p,12208)
 p.clone(two,dx=gx+6.5-two.bbox[0],dy=(gy+4.6)-(H-two.bbox[3]),color=red,L='O')
@@ -113,7 +117,7 @@ for n in ('Kitkaton taso ja kevyt','suuruus ja sama'):
 rf,rs,bf,bs=at(p,13830),at(p,13862),at(p,13919),at(p,13982)
 front1,front2=338.7,445.2
 mid=front1+(front2-front1)*(355.8-306.8)/(445.2-306.8)
-y0,y1=589.9,597.4
+y0,y1=588.2,599.5
 p.delete(rf,rs,bf,bs)
 for x0,x1,f,s_ in ((front1,mid,rf,rs),(mid,front2,bf,bs)):
     p.rrect(x0,y0,x1,y1,1.5,fill=col(f),stroke=s_.sc if len(s_.sc)==3 else s_.sc*3,w=1.1)
@@ -178,13 +182,14 @@ p=P(15)
 scale(p,[at(p,22736)],0.74,(499.15,202.55))
 p.move(at(p,22868),sx=0.74,about=(499.15,202.55),dy=-1.0)   # the 1 of 1/k, off the fraction bar
 p.delete(at(p,39011))
-p.delete(at(p,10119))   # a hidden red line that the deleted white ground covered
+p.delete(at(p,10119),at(p,10155))   # a hidden red arrow under the blue one
+mv(p,[at(p,n) for n in (39017,39026,39570,39581,39607)],dy=-3.0)
 # "v_y = 0": the zero comes from the "E_p = 0" label of p13
 p=P(15)
 zero=at(P(13),1087); k=1.25
 p.clone(zero,source=P(13),sx=k,about=(zero.bbox[0],H-zero.bbox[1]),
-        dx=305.9-zero.bbox[0],dy=405.1-(H-zero.bbox[1]),L='D')
-mv(p,[at(p,9886),at(p,9960),at(p,10013)],dx=-3.5)
+        dx=305.9-zero.bbox[0],dy=403.6-(H-zero.bbox[1]),L='D')
+mv(p,[at(p,9886),at(p,9960),at(p,10013)],dx=-3.5,dy=-1.5)
 # ---------- p16: I0 and 10 I0 above the white ground that cut them
 p=P(16)
 p.lift(*[at(p,n) for n in (8432,8456)],dx=1.0)
@@ -202,6 +207,10 @@ scale(p,arcs,1.0,(459.7,630.5),sy=0.68)
 p=P(18)
 mv(p,[at(p,7641)],dx=12.0)
 p.line(279.8,297,564,join=3.5)
+p.line(195.35,30,290); p.line(200.39,297,564)
+p.move(at(p,14825),dy=-5.0)
+p.poly([(331.3,233.2),(331.3,235.2)],stroke=(0.098,0.184,0.22),w=at(p,14816).lw,L='O')
+mv(p,[at(p,16200)],dy=-3.0)
 # ---------- p20: potential readings; charging sentence
 p=P(20)
 white=at(p,162,'O'); edge=H-white.bbox[3]
@@ -239,8 +248,9 @@ shift_text(p,k45,dx=22.5,dy=3.6)
 lam=[o for o in p.find(71,611,92,622,kind='path',layer='D') if o.bbox[2]-o.bbox[0]<12 and o.fill.startswith('0.07 0.41')]
 assert len(lam)>=3
 x0=min(o.bbox[0] for o in lam); top=min(H-o.bbox[3] for o in lam); w=max(o.bbox[2] for o in lam)-x0
-scale(p,[at(p,n) for n in (13432,13554,13665)],1.0,(88.9,644.1),sy=0.82)
-for o in lam: p.move(o,dx=(89.2-w/2)-x0,dy=614.6-top)
+scale(p,[at(p,n) for n in (13432,13554,13665)],1.0,(88.9,644.1),sy=0.68)
+p.move(at(p,13348),dy=3.0)    # the I of the axis off the title
+for o in lam: p.move(o,dx=(89.2-w/2)-x0,dy=615.4-top)
 shift_text(p,p.text('punainen'),dy=-6.0)
 # ---------- p23: minus and plus above the wires
 p=P(23)
@@ -263,5 +273,7 @@ g1,g2=p.text('vaikuttaa:'),p.text('massa (ja energia)')
 p.delete(g1,g2)
 p.write(g1.base[0],base(first),'kohteet:','R',first.vs,col(first),hr=first.hr)
 p.write(g2.base[0],base(second),g2.text,'R',second.vs,col(second),hr=second.hr)
+o=[x for x in p.objs if x.kind=='text' and x.text=='ääretön' and x.base[0]>g1.base[0]-5][0]
+p.delete(o); p.write(o.base[0],base(o),'ääretön','R',second.vs,col(o),hr=second.hr)
 o=p.text('Sähkömagneettinen'); c=centre(o)
 p.write(c,base(o)+10.6,'vuorovaikutus','B' if o.font=='/C1' else 'R',o.vs,col(o),'c',hr=o.hr)

@@ -72,6 +72,7 @@ class Page:
         """translate (dx right, dy down) and scale about a top-left point"""
         sy=sx if sy is None else sy
         assert o.kind!='text'
+        assert (o.layer,o.i0) not in s.gone(),('moved or deleted already',s.n,o.n)
         if o.layer=='D':
             s.clone(o,dx,dy,sx,sy,about,L='O'); s.delete(o); return
         l=s.layer[o.layer]

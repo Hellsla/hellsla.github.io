@@ -17,8 +17,8 @@ Alkuperäinen v9.2 säilyy kansiossa `docs/briefs/fy9-teoriatiivistelma/`, ja ko
 | [5](vertailu-05-s11-s14.jpg) | 11–14 |
 | [6](vertailu-06-s14-s17.jpg) | 14–17 |
 | [7](vertailu-07-s18-s21.jpg) | 18–21 |
-| [8](vertailu-08-s21-s24.jpg) | 21–24 |
-| [9](vertailu-09-s25-s25.jpg) | 25 |
+| [8](vertailu-08-s21-s23.jpg) | 21–23 |
+| [9](vertailu-09-s24-s25.jpg) | 24–25 |
 
 ## A. Virheet
 
@@ -57,16 +57,28 @@ Alkuperäinen v9.2 säilyy kansiossa `docs/briefs/fy9-teoriatiivistelma/`, ja ko
 | 14 | Kahden alimman kortin alareuna | tehty |
 | 8, 9 | "Kaasun työ" ja "Kaasun prosessit" vihreiksi | tehty |
 
+## Viimeistely koordinaattorin tarkastuksen jälkeen
+
+| Sivu | Kohta | Tila |
+|---|---|---|
+| 6 | Vesi-, tuuli- ja aurinkolaput eivät kosketa toisiaan | tehty |
+| 10 | Väkipyörä, lanka ja punnus irti pöydän kulmasta; G₂ irti nuolesta ja tekstistä | tehty |
+| 10 | "v²/(2a)" mahtuu palkin sisään (palkit korkeammat) | tehty |
+| 15 | v̄ₓ-nuoli hiukan lentoradan yläpuolella | tehty |
+| 18 | Välit "ΔQ kulkee", "ajassa Δt", "ρ riippuu" (ei alkuperäisellä listalla) | tehty |
+| 18 | Napajännite: U-akselin nuolenkärki näkyviin (ei alkuperäisellä listalla) | tehty |
+| 22 | λ_max irti käyrästä ja I irti otsikosta (käyrät hieman matalammat) | tehty |
+| 25 | Gravitaatio: "ääretön" tavallisella kirjasimella | tehty |
+
 ## Tilan tekemiseksi muutettu
 
 - s. 4 ja s. 13: heilurikuvia ja potentiaalienergian kuvaa pienennettiin, jotta pidempi teksti mahtuu.
 - s. 6: tuulikortin nimilaput ja kaava siirtyivät ylemmäs.
 - s. 15: 1/k-murtoluku on hieman pienempi. Valkoisen pohjan alta paljastunut ylimääräinen punainen viiva poistettiin.
 - s. 17: ääniraudan kaaret ovat matalammat.
+- s. 10: punnuksen paino G₂ on hieman pidempi kuin T.
 - s. 22: "4500 K" on siirretty oikealle ja värjätty oranssiksi kuten käyränsä.
 
 ## Huomattu, ei korjattu (ei listalla)
 
 - Kannessa lukee edelleen "24 kuvakarttana" (rajattu pois tehtävästä).
-- s. 18: lauseiden sisäisissä kaavoissa puuttuu välejä muuallakin ("ΔQ kulkee", "ajassa Δt", "ρ riippuu").
-- s. 25, Gravitaatio-kortti: "ääretön" on lihavoitu, muissa korteissa ei.
