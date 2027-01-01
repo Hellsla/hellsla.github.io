@@ -39,7 +39,6 @@ out("s8 lisättävä suola kg", (0.180 * 38.5 - w * 38.5) / (1 - 0.180))
 out("s8 tiheys g/ml", 27.9 / 25.0)
 
 print("--- Koe")
-for s in (2.4, 5.6, 6.8): out(f"k2 Rf {s}", s / 8.0)
 msoda = M["Na"] + M["H"] + M["C"] + 3 * M["O"]; out("k3 M(NaHCO3)", msoda)
 n = 4.20 / msoda; out("k3 n", n); out("k3 N(Na+)", n * NA); out("k3 N(O)", 3 * n * NA)
 out("k3 n(NaCl) 4,20 g", 4.20 / mnacl)
@@ -59,3 +58,7 @@ out("k7 CaCl2 g / 1,00 l", 0.200 * 1180); out("k7 c(CaCl2) liemi", 0.200 * 1180 
 print("--- Sovella 2 b")
 out("s2 muovia g, 6 toimitusta", 6 * 20)
 out("s2 lasi/muovi-raja toimituksia", 150 / 20)
+print("--- Koe 2")
+xs = [10.0, 20.0, 30.0, 40.0]; ys = [0.35, 0.69, 1.06, 1.39]
+a = sum(x * y for x, y in zip(xs, ys)) / sum(x * x for x in xs)
+out("k2 kulmakerroin g/ml (origon kautta)", a); out("k2 suolaa g/l", a * 1000); out("k2 ennuste 50 ml g", a * 50)

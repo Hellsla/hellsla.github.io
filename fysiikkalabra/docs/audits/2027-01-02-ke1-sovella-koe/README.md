@@ -53,4 +53,4 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 4. **CLP-sanamuodot** tehtävässä 1 ovat Työterveyslaitoksen sivulta [CLP-merkinnät](https://ova.ttl.fi/varoitusmerkit-clp) (H314 ja P280 ovat samat kuin luvun 1 etiketissä). Sivu luettiin hakutyökalulla, joten kirjoitusasu kannattaa verrata sivuun. EUR-Lexin asetustekstiä ei saatu auki. Etiketti on keksitty.
 5. **Turvallisuusvirkkeet** T1–T10 (`sovella.md`) ja kokeen K-virkkeet (`koe.md`) hyväksytään yksitellen.
 
-**Monivalintojen palaute (koe.md):** tehtävänanto pyytää palautteen jokaiselle vaihtoehdolle. FY-kokeissa monivalinnalla on vain yksi *Perustelu*, ja `scripts/practice.py` tuntee vaihtoehdoista vain tekstin ja oikean numeron. Vaihtoehtokohtainen palaute vaatii siis uuden kentän ja sen näyttämisen jaettuihin skripteihin (sama PR kuin muut ke-sivujen muutokset). Opettaja voi myös päättää, että pelkkä *Perustelu* riittää, kuten fysiikassa.
+**Monivalintojen palaute (koe.md):** kuten FY-kokeissa, jokaisella monivalinnalla on yksi *Perustelu*. Vaihtoehtokohtaista palautetta ei ole eikä uutta kenttää tarvita.

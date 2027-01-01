@@ -18,125 +18,83 @@ Yhteensä enintään 70 p. Tehtäviä on tarjolla 120 p:n edestä.
 
 Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä tai puuttuva $0$ p.
 
-*Palaute* näkyy oppijalle valitun vaihtoehdon kohdalla, kun vastaukset tarkistetaan.
-
 **a)** (luku 1) Kolmen keksityn aineen $\text{LD50}$-arvot ovat: aine P $500\,\text{mg/kg}$ (rotta, suun kautta), aine Q $50\,\text{mg/kg}$ (rotta, suun kautta) ja aine R $20\,\text{mg/kg}$ (kani, iholle). Mikä päätelmä on perusteltu?
 - R on näistä kolmesta aineesta myrkyllisin.
-  - *Palaute:* R:n arvo on mitattu kanin iholta, joten sitä ei voi verrata suoraan rotalle suun kautta saatuihin arvoihin.
 - **Suun kautta annettuna Q on rotalle akuutisti myrkyllisempi kuin P.** (oikea)
-  - *Palaute:* Aivan. Laji ja antotapa ovat samat, ja Q:n $\text{LD50}$-arvo on pienempi.
 - P:tä voi niellä turvallisesti alle $500\,\text{mg}$ massakiloa kohti.
-  - *Palaute:* $\text{LD50}$ on annos, johon puolet koe-eläimistä kuolee. Se ei ole turvallisen annoksen raja.
 - Q aiheuttaa pitkäaikaisessa käytössä enemmän haittaa kuin P.
-  - *Palaute:* $\text{LD50}$ kuvaa akuuttia myrkyllisyyttä. Pitkäaikaisista haitoista se ei kerro.
 
 **Perustelu:** Arvoja voi verrata, kun laji ja antotapa ovat samat, ja pienempi arvo tarkoittaa suurempaa akuuttia myrkyllisyyttä. Kanin ihokoetta ei voi verrata rotan suun kautta saatuun arvoon, eikä $\text{LD50}$ kerro turvallista annosta tai pitkäaikaisia haittoja.
 
-**b)** (luku 2) Vesilaitoksen työntekijä ottaa näytteen ja määrittää, kuinka paljon veteen on liuennut erästä suolaa. Mitä kemian käyttötapaa työ kuvaa parhaiten?
+**b)** (luku 1) Kahdessa puhdistusaineessa on natriumhydroksidia. Aineessa K massaprosentti on $5\,\%$, ja etiketissä on syövyttävyyden merkki ja sana *Vaara*. Aineessa L massaprosentti on $1\,\%$, ja etiketissä on huutomerkki ja sana *Varoitus*. Mikä päätelmä on perusteltu?
+- **Aineen vaarallisuus riippuu myös sen pitoisuudesta.** (oikea)
+- Aineessa L on eri ainetta kuin aineessa K, koska merkit ovat erilaiset.
+- Ainetta L voi käsitellä ilman suojaimia.
+- Huutomerkki varoittaa vakavammasta vaarasta kuin syövyttävyyden merkki.
+
+**Perustelu:** Sama aine on molemmissa, mutta laimeampi liuos ärsyttää ja väkevämpi syövyttää. Siksi merkit ja huomiosana ovat erilaiset. Myös *Varoitus* kertoo vaarasta, joten suojaimet valitaan etiketin mukaan.
+
+**c)** (luku 2) Vesilaitoksen työntekijä ottaa näytteen ja määrittää, kuinka paljon veteen on liuennut erästä suolaa. Mitä kemian käyttötapaa työ kuvaa parhaiten?
 - aineiden valmistamista
-  - *Palaute:* Työntekijä ei valmista uutta ainetta, vaan selvittää, mitä vedessä on.
 - tuotteiden käsittelemistä
-  - *Palaute:* Näytteen ottaminen kuuluu työhön, mutta tuotteen käyttöä tai käsittelyä tässä ei kuvata.
 - **mittaamista ja tutkimista** (oikea)
-  - *Palaute:* Aivan. Näytteestä määritetään aineen määrä.
 - työntekijän suojautumista
-  - *Palaute:* Suojautuminen voi kuulua työhön, mutta se ei ole se, mitä määrittäminen kuvaa.
 
 **Perustelu:** Näytteestä selvitetään, mitä siinä on ja kuinka paljon. Uutta tuotetta ei valmisteta.
 
-**c)** (luku 3) Hiukkasessa on $9$ protonia, $10$ neutronia ja $10$ elektronia. Mikä se on?
+**d)** (luku 2) Valmistaja mainostaa omilla verkkosivuillaan: *”Uusi pakkauksemme on sataprosenttisesti kierrätettävä.”* Muita tietoja sivulla ei ole. Mikä päätelmä on perusteltu?
+- Pakkaus on valmistettu kierrätetystä materiaalista.
+- Pakkauksen valmistaminen ei kuormita ympäristöä.
+- **Väite ei kerro, kuinka moni pakkaus todella kierrätetään.** (oikea)
+- Pakkaus on ympäristön kannalta parempi kuin mikään muu pakkaus.
+
+**Perustelu:** *Kierrätettävä* tarkoittaa, että pakkaus voidaan kierrättää. Se ei kerro, mistä pakkaus on tehty, kuinka moni sen lajittelee tai mitä vaikutuksia elinkaaren muilla vaiheilla on. Lisäksi julkaisijalla on oma etu: halu myydä.
+
+**e)** (luku 3) Hiukkasessa on $9$ protonia, $10$ neutronia ja $10$ elektronia. Mikä se on?
 - **fluoridi-ioni $\ce{F-}$, massaluku $19$** (oikea)
-  - *Palaute:* Aivan. Protoneja on $9$, joten alkuaine on fluori, ja elektroneja on yksi enemmän kuin protoneja.
 - neonatomi, massaluku $19$
-  - *Palaute:* Alkuaineen määräävät protonit, ei elektronit. Neonilla on $10$ protonia.
 - fluoridi-ioni $\ce{F-}$, massaluku $9$
-  - *Palaute:* Massaluku on protonien ja neutronien yhteismäärä, ei pelkkä protonien määrä.
 - natriumioni $\ce{Na+}$, massaluku $19$
-  - *Palaute:* Natriumilla on $11$ protonia. Tässä protoneja on $9$.
 
 **Perustelu:** Protonien lukumäärä $9$ määrää alkuaineen fluoriksi, ja massaluku on $9 + 10 = 19$. Neonilla olisi $10$ protonia, vaikka elektroneja on yhtä monta.
 
-**d)** (luku 3) Miksi alkuaineen atomien lähettämässä valossa näkyy spektroskoopilla erillisiä viivoja?
-- Liekin lämpötila vaihtelee, joten väri vaihtuu hyppäyksittäin.
-  - *Palaute:* Liekin lämpötila ei määrää viivojen paikkoja. Ne riippuvat atomin energiatasoista.
-- Elektronit kiertävät ydintä ympyräratoja pitkin eri nopeuksilla.
-  - *Palaute:* Viivat eivät synny elektronien nopeudesta, vaan siirtymistä energiatasolta toiselle.
-- Atomin ydin lähettää eri aallonpituuksia sen mukaan, montako neutronia siinä on.
-  - *Palaute:* Näkyvän valon viivat syntyvät elektronien siirtymistä, eivät ytimestä.
-- **Atomin energiatasojen erot ovat tiettyjä, joten vapautuvilla fotoneilla on tietyt energiat.** (oikea)
-  - *Palaute:* Aivan. Jokaista siirtymää vastaa tietty energiaero ja siten tietty aallonpituus.
-
-**Perustelu:** Kun elektroni palaa alemmalle energiatasolle, energiaero vapautuu fotonina. Tasojen välit ovat tiettyjä, joten valossa on vain tiettyjä aallonpituuksia. Liekki vain antaa atomille energiaa.
-
-**e)** (luku 4) Mitkä kaksi alkuainetta käyttäytyvät kemiallisesti samankaltaisimmin?
+**f)** (luku 4) Mitkä kaksi alkuainetta käyttäytyvät kemiallisesti samankaltaisimmin?
 - natrium ja magnesium
-  - *Palaute:* Natrium ja magnesium ovat samassa jaksossa mutta eri ryhmissä, joten ulkoelektronien määrä on eri.
 - **kloori ja bromi** (oikea)
-  - *Palaute:* Aivan. Molemmat ovat ryhmässä $17$.
 - neon ja natrium
-  - *Palaute:* Neon on jalokaasu, jonka uloin kuori on täysi. Natrium luovuttaa helposti elektronin.
 - hiili ja typpi
-  - *Palaute:* Hiili ja typpi ovat vierekkäisissä ryhmissä, joten ulkoelektronien määrä on eri.
 
 **Perustelu:** Kloori ja bromi ovat samassa ryhmässä $17$, ja niillä on sama määrä ulkoelektroneja. Saman jakson naapurit eivät käyttäydy yhtä samankaltaisesti.
 
-**f)** (luku 4) Alkuaineen atomi on jaksossa $3$, ja se muodostaa tyypillisesti ionin $\ce{X^2-}$. Mikä alkuaine X on?
-- happi
-  - *Palaute:* Happi muodostaa ionin $\ce{O^2-}$, mutta se on jaksossa $2$.
-- magnesium
-  - *Palaute:* Magnesium on jaksossa $3$, mutta se muodostaa ionin $\ce{Mg^2+}$.
-- **rikki** (oikea)
-  - *Palaute:* Aivan. Rikki on jakson $3$ ryhmässä $16$.
-- argon
-  - *Palaute:* Argon on jaksossa $3$, mutta jalokaasuna se ei yleensä muodosta ioneja.
-
-**Perustelu:** Ioni $\ce{X^2-}$ syntyy, kun ryhmän $16$ atomi vastaanottaa kaksi elektronia. Jakson $3$ ryhmässä $16$ on rikki. Happi on jaksossa $2$, ja magnesium muodostaa ionin $\ce{Mg^2+}$.
-
 **g)** (luku 5) Näytteen hiukkasmallissa on kaksiatomisia molekyylejä, joiden molemmat atomit ovat samanlaisia, sekä yksittäisiä, toisenlaisia atomeja. Mikä näyte on?
 - yhdiste
-  - *Palaute:* Yhdisteessä eri alkuaineiden atomit ovat sitoutuneet toisiinsa. Tässä eri alkuaineiden atomit eivät ole.
 - puhdas alkuaine
-  - *Palaute:* Puhtaassa alkuaineessa on vain yhtä alkuainetta. Tässä atomeja on kahta lajia.
 - alkuaineen ja yhdisteen seos
-  - *Palaute:* Molekyyleissä on vain yhtä alkuainetta, joten näytteessä ei ole yhdistettä.
 - **kahden alkuaineen seos** (oikea)
-  - *Palaute:* Aivan. Näytteessä on kahta alkuainetta, eivätkä ne ole sitoutuneet toisiinsa.
 
 **Perustelu:** Molekyyleissä on vain yhtä alkuainetta, joten ne eivät ole yhdisteitä. Näytteessä on kahta erilaista hiukkasta, jotka eivät ole sitoutuneet toisiinsa.
 
 **h)** (luku 6) Astiassa on öljyä ja vettä, jotka eivät sekoitu. Millä laitteella tai menetelmällä ne saa erilleen?
 - **erotussuppilolla** (oikea)
-  - *Palaute:* Aivan. Kerrokset lasketaan erilleen hanasta.
 - suodattamalla
-  - *Palaute:* Suodattamalla erotetaan kiinteä aine nesteestä. Tässä molemmat ovat nesteitä.
 - magneetilla
-  - *Palaute:* Öljy ja vesi eivät erotu magneetilla, koska ne eivät ole magneettisia.
 - siivilöimällä
-  - *Palaute:* Siivilä pysäyttää kiinteät palat mutta päästää molemmat nesteet läpi.
 
 **Perustelu:** Nesteet muodostavat kerrokset, ja erotussuppilon hanasta ne lasketaan ulos kerros kerrallaan. Suodatinpaperi ja siivilä erottavat kiinteitä aineita.
 
 **i)** (luku 7) Neljässä näytteessä on kussakin $1{,}0\,\text{mol}$ molekyylejä. Missä näytteessä on eniten atomeja?
 - vettä $\ce{H2O}$
-  - *Palaute:* Vesimolekyylissä on kolme atomia ja metaanimolekyylissä viisi.
 - **metaania $\ce{CH4}$** (oikea)
-  - *Palaute:* Aivan. Yhdessä metaanimolekyylissä on viisi atomia, enemmän kuin muiden näytteiden molekyyleissä.
 - hiilidioksidia $\ce{CO2}$
-  - *Palaute:* Sama molekyylien määrä ei tarkoita samaa atomien määrää: hiilidioksidimolekyylissä on kolme atomia, metaanimolekyylissä viisi.
 - happea $\ce{O2}$
-  - *Palaute:* Happimolekyylissä on vain kaksi atomia, metaanimolekyylissä viisi.
 
 **Perustelu:** Yhdessä $\ce{CH4}$-molekyylissä on viisi atomia, vedessä ja hiilidioksidissa kolme ja hapessa kaksi. Molekyylien lukumäärä on kaikissa sama.
 
 **j)** (luku 8) Mittapullossa on $1{,}0\,\textsf{l}$ liuosta, jonka konsentraatio on $0{,}40\,\text{mol/}\textsf{l}$. Puolet liuoksesta kaadetaan pois, ja jäljelle jäävään lisätään vettä, kunnes tilavuus on taas $1{,}0\,\textsf{l}$. Mikä on uusi konsentraatio?
 - $0{,}40\,\text{mol/}\textsf{l}$
-  - *Palaute:* Liuokseen lisätään vettä, joten konsentraatio muuttuu: ainetta on enää puolet samassa tilavuudessa.
 - $0{,}80\,\text{mol/}\textsf{l}$
-  - *Palaute:* Liuos laimenee, joten konsentraatio ei voi kasvaa.
 - **$0{,}20\,\text{mol/}\textsf{l}$** (oikea)
-  - *Palaute:* Aivan. Ainemäärä puolittuu, ja tilavuus on sama kuin alussa.
 - $0{,}10\,\text{mol/}\textsf{l}$
-  - *Palaute:* Ainemäärä puolittuu vain kerran. Vettä lisätään takaisin alkuperäiseen tilavuuteen eikä kaksinkertaiseen.
 
 **Perustelu:** Kun puolet kaadetaan pois, ainemäärä puolittuu, ja lopputilavuus on sama kuin alussa. Siksi $c = n/V$ puolittuu. Pelkkä pois kaataminen ei olisi muuttanut konsentraatiota.
 
@@ -144,58 +102,49 @@ Valitse jokaisessa kohdassa yksi vaihtoehto. Oikea vastaus on $2$ p, väärä ta
 
 # Osa 2: Perustehtävät (valitse kaksi)
 
-## 2. Kenen tussi? (15 p, luku 6)
+## 2. Meriakvaarion suolapitoisuus (15 p, luvut 6 ja 8)
 
-Ilmoitustaululle on kirjoitettu viesti mustalla tussilla. Epäiltynä on kolme tussia. Viestin väriä liuotettiin näytteeksi. Näyte ja tussien 1–3 värit tutkittiin samalla paperilla paperikromatografialla (esimerkkiaineisto). Liuotin nousi lähtöviivasta $8{,}0\,\text{cm}$.
+Akvaarioharrastajan meriakvaarion veden ohjearvo on $35\,\text{g}$ suolaa litrassa akvaariovettä. Akvaarioharrastaja toi kouluun vettä meriakvaariostaan. Ryhmä mittasi vedestä viisi erikokoista näytettä, haihdutti niistä veden ja punnitsi jäljelle jääneen aineen (esimerkkiaineisto). Oleta, että jäljelle jäänyt aine on suolaa.
 
-| Näyte | Täplien etäisyys lähtöviivasta $(\text{cm})$ |
-|---|---|
-| viestin väri | $2{,}4$ ja $5{,}6$ |
-| tussi 1 | $2{,}4$ ja $6{,}8$ |
-| tussi 2 | $2{,}4$ ja $5{,}6$ |
-| tussi 3 | $5{,}6$ |
+| Näytteen tilavuus $(\textsf{ml})$ | $10{,}0$ | $20{,}0$ | $30{,}0$ | $40{,}0$ | $50{,}0$ |
+|---|---|---|---|---|---|
+| Jäljelle jääneen aineen massa $(\text{g})$ | $0{,}35$ | $0{,}69$ | $1{,}06$ | $1{,}39$ | $1{,}96$ |
 
-- **a)** Miksi lähtöviivan pitää olla liuottimen pinnan yläpuolella, ja mitä tapahtuisi, jos se olisi pinnan alapuolella? (3 p)
-- **b)** Laske viestin värin ja tussin 2 täplien $R_\mathrm{f}$-arvot. (4 p)
-- **c)** Millä tussilla viesti on voitu kirjoittaa? Millä ei? Perustele. (5 p)
-- **d)** Miksi kromatografia ei yksin todista, että viesti on kirjoitettu juuri sillä tussilla? Nimeä kaksi syytä ja ehdota, miten tulosta voisi varmistaa. (3 p)
+- **a)** Miksi suola saadaan erilleen vedestä haihduttamalla? (3 p)
+- **b)** Piirrä jäljelle jääneen aineen massa näytteen tilavuuden funktiona. Sovita pisteisiin origon kautta kulkeva suora ja jätä selvästi poikkeava piste sovituksen ulkopuolelle. (4 p)
+- **c)** Yksi mittaus poikkeaa muista. Mikä se on, ja mikä voisi selittää poikkeaman? (3 p)
+- **d)** Määritä suoralta, kuinka monta grammaa suolaa on litrassa akvaariovettä, ja vertaa tulosta ohjearvoon. Merkitse lukema kuvaajaan. (5 p)
 
 ### a) Ratkaisu
-**Kysytty:** lähtöviivan paikan syy.
-**Periaate:** Liuotin vie väriaineet mukanaan noustessaan paperia pitkin.
-**Mallivastaus:** Jos piste olisi pinnan alapuolella, väriaineet liukenisivat suoraan astian liuottimeen eivätkä kulkisi paperia pitkin, joten täpliä ei saataisi.
+**Kysytty:** haihdutuksen toimintaperuste.
+**Periaate:** Erotusmenetelmä perustuu aineiden ominaisuuksien eroon.
+**Mallivastaus:** Veden kiehumispiste on paljon alempi kuin suolan, joten vesi höyrystyy ja suola jää jäljelle kiinteänä aineena. **[K3]** Haihdutus tehdään koulussa opettajan ohjeen mukaan, ja suojalaseja käytetään koko työn ajan.
 
 ### b) Ratkaisu
-**Annettu:** $s_\text{liuotin} = 8{,}0\,\text{cm}$, täplien etäisyydet $2{,}4\,\text{cm}$ ja $5{,}6\,\text{cm}$.
-**Kysytty:** $R_\mathrm{f}$-arvot.
-**Periaate:** $R_\mathrm{f}$ on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla.
-**Kaava:** $R_\mathrm{f} = \dfrac{s_\text{aine}}{s_\text{liuotin}}$.
-**Muunnokset:** Ei tarvita.
-**Sijoitus:** Ensin alempi, sitten ylempi täplä.
-$$\begin{aligned} R_\mathrm{f} &= \frac{s_\text{aine}}{s_\text{liuotin}} = \frac{2{,}4\,\text{cm}}{8{,}0\,\text{cm}} = 0{,}30 \\ R_\mathrm{f} &= \frac{s_\text{aine}}{s_\text{liuotin}} = \frac{5{,}6\,\text{cm}}{8{,}0\,\text{cm}} = 0{,}70 \end{aligned}$$
-**Vastaus:** Sekä viestin värillä että tussilla 2 on $R_\mathrm{f}$-arvot $0{,}30$ ja $0{,}70$.
-**Järkevyys:** Arvot ovat välillä $0$–$1$.
+**Kysytty:** kuvaaja ja sovitus.
+**Kuvaaja:** Vaaka-akseli on näytteen tilavuus $V$ $(\textsf{ml})$, pystyakseli massa $m$ $(\text{g})$. Suora sovitetaan origon kautta neljään ensimmäiseen pisteeseen.
+**Mallivastaus:** Neljä ensimmäistä pistettä ovat lähes samalla suoralla. Viides piste on suoran yläpuolella.
 
 ### c) Ratkaisu
-**Kysytty:** mahdollinen ja poissuljettu tussi.
-**Periaate:** Samassa kokeessa samalla paperilla sama väriaine kulkee yhtä pitkälle.
-**Mallivastaus:** Tussi 2 on mahdollinen, koska sen täplät ovat samoilla korkeuksilla kuin viestin värin. Tussi 1 ei ole: siinä on täplä $6{,}8\,\text{cm}$:ssa, jota viestissä ei ole, ja viestin täplä $5{,}6\,\text{cm}$:ssa puuttuu. Tussi 3 ei ole, koska siitä puuttuu täplä $2{,}4\,\text{cm}$:ssa.
+**Kysytty:** poikkeava mittaus ja selitys.
+**Periaate:** Tilavuuden kasvaessa suolan massan pitäisi kasvaa samassa suhteessa.
+**Mallivastaus:** $50{,}0\,\textsf{ml}$:n näytteen massa $1{,}96\,\text{g}$ on liian suuri: suoralta luettuna sen pitäisi olla noin $1{,}7\,\text{g}$. Näytteeseen on voinut jäädä vettä, jos haihdutus lopetettiin liian aikaisin.
 
 ### d) Ratkaisu
-**Kysytty:** todistuksen rajat.
-**Periaate:** Sama $R_\mathrm{f}$ samassa kokeessa viittaa samaan aineeseen mutta ei todista sitä.
-**Mallivastaus:** Toisella valmistajalla tai samanlaisella tussilla voi olla samat väriaineet. Kaksi eri ainetta voi myös kulkea yhtä pitkälle juuri tällä paperilla ja liuottimella. Lisäksi koe tehtiin vain kerran. Tulosta voi varmistaa toistamalla kokeen toisella liuottimella.
+**Kysytty:** suolan massa litrassa akvaariovettä ja vertailu.
+**Periaate:** Suoran kulmakerroin kertoo, kuinka paljon suolaa on yhdessä millilitrassa.
+**Mallivastaus:** Kun $V = 40{,}0\,\textsf{ml}$, suoralta luetaan $m = 1{,}40\,\text{g}$. Litrassa eli $1000\,\textsf{ml}$:ssa suolaa on $\dfrac{1000\,\textsf{ml}}{40{,}0\,\textsf{ml}} \cdot 1{,}40\,\text{g} = 35\,\text{g}$. Tulos vastaa ohjearvoa $35\,\text{g}$ litrassa (lukemat $34$–$36\,\text{g}$ hyväksytään).
 
 ### Rubriikki
-a) Kirjoitin, että liuottimen pitää nousta pisteen läpi ja kuljettaa väriaineet paperia pitkin. · Kirjoitin, että pinnan alla väriaine liukenisi astian liuottimeen. · Kirjoitin, että silloin paperille ei saataisi täpliä.
-b) Kirjoitin $R_\mathrm{f}$:n kaavan. · Sain $R_\mathrm{f}$-arvoksi $0{,}30$. · Sain $R_\mathrm{f}$-arvoksi $0{,}70$. · Kirjoitin, että tussin 2 arvot ovat samat kuin viestin.
-c) Valitsin tussin 2. · Vertasin tussin 2 kumpaakin täplää viestiin. · Hylkäsin tussin 1, koska sen täplää $6{,}8\,\text{cm}$:ssa ei ole viestissä. · Kirjoitin, että tussilta 1 puuttuu viestin täplä $5{,}6\,\text{cm}$:ssa. · Hylkäsin tussin 3, koska siitä puuttuu toinen täplä.
-d) Kirjoitin, että samat väriaineet voivat olla toisessakin tussissa. · Kirjoitin, että eri aineet voivat kulkea yhtä pitkälle. · Ehdotin keinoa tuloksen varmistamiseen.
+a) Kirjoitin, että vesi höyrystyy. · Kirjoitin, että suola jää jäljelle. · Kirjoitin, että menetelmä perustuu kiehumispisteiden eroon.
+b) Merkitsin akseleille suureet ja yksiköt. · Piirsin viisi mittauspistettä. · Sovitin suoran neljään pisteeseen. · Piirsin suoran kulkemaan origon kautta.
+c) Valitsin $50{,}0\,\textsf{ml}$:n mittauksen. · Kirjoitin, että sen massa on suoraan verrattuna liian suuri. · Ehdotin syytä, joka kasvattaa massaa, esimerkiksi että näytteeseen jäi vettä tai näytettä oli enemmän kuin $50{,}0\,\textsf{ml}$.
+d) Luin suoralta massan ja sitä vastaavan tilavuuden. · Merkitsin lukeman kuvaajaan. · Laskin suolan massan litraa kohti. · Sain $34$–$36\,\text{g}$ litrassa. · Vertasin tulosta ohjearvoon.
 
 ### Yleisiä virheitä
-$R_\mathrm{f}$ lasketaan väärin päin: liuottimen matka jaetaan aineen matkalla. Päätellään, että tussi on ”varmasti” syyllinen.
+Suora piirretään poikkeavankin pisteen kautta tai pisteet yhdistetään murtoviivaksi. Tilavuutta ei muunneta litraa vastaavaksi.
 
-**Kertaa:** *Erotusmenetelmät*.
+**Kertaa:** *Erotusmenetelmät*, *Pitoisuus: massaprosentti ja konsentraatio*.
 
 ---
 
@@ -502,3 +451,4 @@ Kloridin ainemäärää ei kerrota kahdella. Massaprosentti lasketaan $1\,\texts
 |---|---|---|---|
 | K1 | Työntekijä tarkistaa aineen vaarat ja suojavarusteet etiketistä ja käyttöturvallisuustiedotteesta. | Tehtävä 7 d, ratkaisu | Luku 1 |
 | K2 | Laboratoriossa tutkittua juomaa ei juoda. | Tehtävä 6, tehtävänanto | Uusi virke |
+| K3 | Haihdutus tehdään koulussa opettajan ohjeen mukaan, ja suojalaseja käytetään koko työn ajan. | Tehtävä 2 a, ratkaisu | Sama virke kuin Sovellan T10 |
