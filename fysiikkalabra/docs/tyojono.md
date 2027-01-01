@@ -149,6 +149,8 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
   - 115.C FY3: 18 uutta tehtävää (B 1249; tekstit `docs/audits/2027-01-01-ohjaus-fy3/ehdotukset.md`, commit 90b92005c0): kuvat opettajalle, käännökset, katselmoinnit ja tavoitekartan päivitys. **Varattu: claude/115-tehtavat-fy3**
   - 115.C FY1:n, FY2:n ja FY3:n 44 uutta tehtävää (B 1249): kuvat opettajalle, käännökset, katselmoinnit ja tavoitekartan päivitys; yksi työntekijä opintojaksoa kohti, yhdistetään saman opintojakson ohjauksen jälkeen.
   - 115.D `test_edistyminen.py`: QR-tarkistus etsii tekstiä "fy3" raa’asta base64-merkkijonosta ja voi epäonnistua sattumalta (ajo 53159112283, checks-5). Tarkistus tehdään puretusta sisällöstä. Jaettu muutos.
+  - 115.E Kalvotesti fy2-8-en-fi "after a click in the simulation Page Down moves the deck" kaatui kerran satunnaisesti (ajo 53188422659, checks-17 8/12). Syy selvitetään ja testi korjataan; testiä ei ohiteta. Jaettu muutos.
+  - 115.F Käsitetakomo (fysiikka ja kemia, `templates/kortit.js`): "Aloita · 0 aihetta" ja "Tyhjennä" näkyvät, vaikka aihetta ei ole valittu. Jaettu muutos.
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
