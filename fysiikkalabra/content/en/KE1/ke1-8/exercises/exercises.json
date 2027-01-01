@@ -227,7 +227,7 @@
         },
         {
           "value": 0.099913,
-          "feedback": "This is the amount of substance. Read which quantity is asked for."
+          "feedback": "This is the amount of substance. Check which quantity is asked for."
         },
         {
           "value": 0.039965,
@@ -253,7 +253,7 @@
       "mistakes": [
         {
           "value": 0.3,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 8.766,
@@ -323,7 +323,7 @@
         },
         {
           "value": 0.1,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 29.22,
@@ -365,7 +365,7 @@
         },
         {
           "value": 6.0,
-          "feedback": "This is the percentage on the label. Read which quantity is asked for."
+          "feedback": "This is the percentage on the label. Check which quantity is asked for."
         }
       ]
     },
@@ -387,7 +387,7 @@
         },
         {
           "value": 1.05,
-          "feedback": "Check whether the amount of the solute or of the solvent is asked for."
+          "feedback": "Check whether the question asks for the amount of pure juice or of the rest of the drink."
         },
         {
           "value": 5.0,
@@ -479,7 +479,7 @@
       "mistakes": [
         {
           "value": 0.096,
-          "feedback": "Check which quantity is on the vertical axis of the graph and which on the horizontal axis."
+          "feedback": "The slope is a quotient. Check what is divided by what."
         },
         {
           "value": 1.6667,

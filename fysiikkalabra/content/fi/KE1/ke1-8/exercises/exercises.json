@@ -315,7 +315,7 @@
    "mistakes": [
     {
      "value": 87.66,
-     "feedback": "Tarkista, minkä liuosmäärän ainetta kysytään."
+     "feedback": "Tarkista, kuinka suurta liuosmäärää kysymys koskee."
     },
     {
      "value": 5844.0,
@@ -387,7 +387,7 @@
     },
     {
      "value": 1.05,
-     "feedback": "Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää."
+     "feedback": "Tarkista, kysytäänkö täysmehun vai muun juoman määrää."
     },
     {
      "value": 5.0,
@@ -479,7 +479,7 @@
    "mistakes": [
     {
      "value": 0.096,
-     "feedback": "Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla."
+     "feedback": "Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä."
     },
     {
      "value": 1.6667,

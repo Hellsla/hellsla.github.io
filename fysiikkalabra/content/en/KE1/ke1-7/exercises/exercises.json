@@ -83,11 +83,11 @@
       "mistakes": [
         {
           "value": 400.36,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
+          "feedback": "First solve the formula $n = \\frac{m}{M}$ for the mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 0.0024978,
-          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
+          "feedback": "First solve the formula $n = \\frac{m}{M}$ for the mass. Include the units and see whether the result has the unit of the quantity asked for."
         },
         {
           "value": 17.023,
@@ -213,7 +213,7 @@
       "mistakes": [
         {
           "value": 1.9927,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 2.1619e+25,
@@ -251,7 +251,7 @@
         },
         {
           "value": 0.0014195,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 1.5055e+23,
@@ -328,11 +328,11 @@
         },
         {
           "value": 0.39948,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 6.0142e+23,
-          "feedback": "Check which particles are asked for: molecules, atoms or formula units."
+          "feedback": "Only oxygen atoms are asked for. How many of them are there in one formula unit?"
         }
       ]
     },
@@ -362,7 +362,7 @@
         },
         {
           "value": 0.69383,
-          "feedback": "Not all of the sample is water. What else is there in the formula unit?"
+          "feedback": "Only part of the sample is water. What else is there in the formula unit?"
         },
         {
           "value": 0.35186,
@@ -392,7 +392,7 @@
         },
         {
           "value": 1.8,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 30.801,
@@ -500,7 +500,7 @@
         },
         {
           "value": 6.022e+23,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         }
       ]
     },
@@ -525,7 +525,7 @@
         },
         {
           "value": 0.0024978,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 2.7099e+22,
@@ -551,7 +551,7 @@
       "mistakes": [
         {
           "value": 10.0,
-          "feedback": "Check which quantity is on the vertical axis of the graph and which on the horizontal axis."
+          "feedback": "The slope is a quotient. Check what is divided by what."
         },
         {
           "value": 0.016,
@@ -604,11 +604,11 @@
         },
         {
           "value": 0.65828,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         },
         {
           "value": 0.36765,
-          "feedback": "This looks like the result of an intermediate step. Read which quantity is asked for."
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
         }
       ]
     }

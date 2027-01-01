@@ -27,13 +27,13 @@
   "task": "ke1-7-L1-04",
   "mistake": "kaanteinen-mn",
   "value": 400.36,
-  "hint": "V05"
+  "hint": "V49"
  },
  {
   "task": "ke1-7-L1-04",
   "mistake": "nM-jako",
   "value": 0.0024978,
-  "hint": "V05"
+  "hint": "V49"
  },
  {
   "task": "ke1-7-L1-04",
@@ -183,7 +183,7 @@
   "task": "ke1-7-L2-04",
   "mistake": "kaikki-atomit",
   "value": 6.0142e+23,
-  "hint": "V08"
+  "hint": "V46"
  },
  {
   "task": "ke1-7-L2-05",
@@ -333,7 +333,7 @@
   "task": "ke1-7-L3-04",
   "mistake": "kertolasku",
   "value": 10.0,
-  "hint": "V19"
+  "hint": "V47"
  },
  {
   "task": "ke1-7-L3-04",
@@ -591,7 +591,7 @@
   "task": "ke1-8-L2-06",
   "mistake": "vesi",
   "value": 1.05,
-  "hint": "V23"
+  "hint": "V48"
  },
  {
   "task": "ke1-8-L2-06",
@@ -627,7 +627,7 @@
   "task": "ke1-8-L3-02",
   "mistake": "kertolasku",
   "value": 0.096,
-  "hint": "V19"
+  "hint": "V47"
  },
  {
   "task": "ke1-8-L3-02",

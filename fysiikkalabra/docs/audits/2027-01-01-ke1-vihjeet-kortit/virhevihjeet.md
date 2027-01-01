@@ -28,11 +28,11 @@ Vihje lisätään tehtävän `mistakes`-kenttään (sama tapa kuin ke1-8 L3-03:s
 | V01 | ”Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on.” | 8 |
 | V02 | ”Tarkista, että kaavan jokaisen atomin moolimassa on mukana niin monta kertaa kuin atomeja on. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.” | 4 |
 | V03 | ”Tarkista, mitä hiukkasia kysytään. Montako vesimolekyyliä yhdessä kaavayksikössä on?” | 1 |
-| V04 | ”Tarkista moolimassa: näytteen massassa on mukana myös kidevesi, koko määrä.” | 3 |
-| V05 | ”Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö.” | 10 |
+| V04 | ”Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi.” | 3 |
+| V05 | ”Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö.” | 8 |
 | V06 | ”Moolimassan lukuarvo on alkuaineen atomimassa, ei järjestysluku. Tarkista, minkä luvun luit jaksollisesta järjestelmästä.” | 2 |
 | V07 | ”Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?” | 4 |
-| V08 | ”Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä.” | 3 |
+| V08 | ”Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä.” | 2 |
 | V09 | ”Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään.” | 10 |
 | V10 | ”Tarkista massan yksikkö ennen kuin käytät moolimassaa.” | 2 |
 | V11 | ”Muuta ensin hiukkasten lukumäärä ainemääräksi ja vasta sitten massaksi.” | 1 |
@@ -43,15 +43,15 @@ Vihje lisätään tehtävän `mistakes`-kenttään (sama tapa kuin ke1-8 L3-03:s
 | V16 | ”Kysytään yhden pisaran molekyylejä. Tarkista, monenko pisaran massaa käytit.” | 1 |
 | V17 | ”Kysytään raudan massaa, ei koko yhdisteen massaa.” | 1 |
 | V18 | ”Laske raudan massa kummallekin valmisteelle ja tarkista, kumpaa kysytään.” | 1 |
-| V19 | ”Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla.” | 4 |
+| V19 | ”Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla.” | 2 |
 | V20 | ”Tarkista nimittäjä: minkä kaiken massa siihen kuuluu?” | 4 |
 | V21 | ”Vastaus pyydetään prosentteina. Tarkista, onko suhde muutettu prosenteiksi.” | 4 |
 | V22 | ”Tarkista, miten prosenttiluku muutetaan osuudeksi.” | 5 |
-| V23 | ”Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää.” | 5 |
+| V23 | ”Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää.” | 4 |
 | V24 | ”Tarkista, kumpi jaetaan kummalla. Yksikkö mol/l kertoo, mikä on osoittajassa ja mikä nimittäjässä.” | 8 |
 | V25 | ”Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra.” | 5 |
 | V26 | ”Tarkista, miten ainemäärä saadaan konsentraatiosta ja tilavuudesta. Kirjoita yksiköt mukaan.” | 3 |
-| V27 | ”Tarkista, minkä liuosmäärän ainetta kysytään.” | 1 |
+| V27 | ”Tarkista, kuinka suurta liuosmäärää kysymys koskee.” | 1 |
 | V28 | ”Tarkista, että liuoksen tilavuus on mukana laskussa.” | 2 |
 | V29 | ”Konsentraatiossa tarvitaan ainemäärä, ei massa.” | 2 |
 | V30 | ”Tämä on ainemäärä. Lue, mitä suuretta kysytään.” | 1 |
@@ -66,10 +66,14 @@ Vihje lisätään tehtävän `mistakes`-kenttään (sama tapa kuin ke1-8 L3-03:s
 | V39 | ”Tarkista massan yksikkömuunnos. Missä yksikössä vastaus pyydetään?” | 2 |
 | V40 | ”Montako happiatomia yhdessä kaavayksikössä on? Katso sulkujen jälkeistä alaindeksiä.” | 1 |
 | V41 | ”Vertaa ainemäärää yhteen mooliin: pitäisikö molekyylejä olla enemmän vai vähemmän kuin yhdessä moolissa?” | 1 |
-| V42 | ”Koko näyte ei ole vettä. Mitä muuta kaavayksikössä on?” | 1 |
+| V42 | ”Vain osa näytteestä on vettä. Mitä muuta kaavayksikössä on?” | 1 |
 | V43 | ”Avogadron vakio kerrotaan ainemäärällä, ei massalla. Muuta massa ensin ainemääräksi.” | 2 |
 | V44 | ”Kysytään suolan ainemäärää. Kuinka suuri osa annoksesta on suolaa?” | 1 |
 | V45 | ”Alaindeksi kertoo, montako kyseistä atomia molekyylissä on.” | 1 |
+| V46 | ”Kysytään vain happiatomeja. Montako niitä yhdessä kaavayksikössä on?” | 1 |
+| V47 | ”Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä.” | 2 |
+| V48 | ”Tarkista, kysytäänkö täysmehun vai muun juoman määrää.” | 1 |
+| V49 | ”Ratkaise ensin massa kaavasta $n = \frac{m}{M}$. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö.” | 2 |
 
 ## 4. Tehtävittäin
 
@@ -83,8 +87,8 @@ Sarake ”Väärä luku” on tarkoitettu vain opettajalle. Tehtävät, joita ta
 | L1-03 | 2 mol | n = m · M | 1460 | Y | V05 |
 |  |  | n = M/m | 0,5 | Y | V05 |
 |  |  | moolimassana järjestysluku 13 | 4,15 | Y | V06 |
-| L1-04 | 25 g | m = M/n | 400 | Y | V05 |
-|  |  | m = n/M | 0,0025 | M | V05 |
+| L1-04 | 25 g | m = M/n | 400 | Y | V49 |
+|  |  | m = n/M | 0,0025 | M | V49 |
 |  |  | M(CaCO₃):n alaindeksi 3 unohtuu | 17 | Y | V01 |
 | L1-05 | 1,80 · 10^23 | N = n/N_A | 4,98 · 10^-25 | S | V07 |
 |  |  | N = N_A/n | 2,01 · 10^24 | Y | V41 |
@@ -109,7 +113,7 @@ Sarake ”Väärä luku” on tarkoitettu vain opettajalle. Tehtävät, joita ta
 |  |  | M(CaOH): sulkujen alaindeksi vain moolimassasta, ×2 | 3,12 · 10^23 | Y | V02 |
 |  |  | sama ilman ×2 | 1,56 · 10^23 | Y | V02 |
 |  |  | vain happiatomien ainemäärä | 0,399 | S | V09 |
-|  |  | kaikki atomit (×5) | 6,01 · 10^23 | Y | V08 |
+|  |  | kaikki atomit (×5) | 6,01 · 10^23 | Y | V46 |
 | L2-05 | 0,25 mol | kideveden kerroin 5 unohtuu | 0,0501 | Y | V03 |
 |  |  | moolimassa ilman kidevettä | 0,392 | Y | V04 |
 |  |  | vedetön M, ei kerrointa | 0,0783 | Y | V04 |
@@ -134,7 +138,7 @@ Sarake ”Väärä luku” on tarkoitettu vain opettajalle. Tehtävät, joita ta
 | L3-03 | 1,50 · 10^21 | 100 pisaran molekyylit | 1,50 · 10^23 | M | V16 |
 |  |  | vain ainemäärä | 0,0025 | S | V09 |
 |  |  | moolimassa unohtuu | 2,71 · 10^22 | Y | V43 |
-| L3-04 | 63 g/mol | m · n kuvaajasta | 10 | Y | V19 |
+| L3-04 | 63 g/mol | m · n kuvaajasta | 10 | Y | V47 |
 |  |  | n/m | 0,016 | S | V19 |
 | L3-05 | 36,8 mg | valmiste B:n massa | 32,9 | Y | V18 |
 |  |  | yhdisteen massa | 100 | Y | V17 |
@@ -182,13 +186,13 @@ Sarake ”Väärä luku” on tarkoitettu vain opettajalle. Tehtävät, joita ta
 |  |  | veden massa | 705 | Y | V23 |
 |  |  | vastauksena 6 (prosenttiluku) | 6 | Y | V38 |
 | L2-06 | 0,45 l | 30 · 1,5 | 45 | M | V22 |
-|  |  | muun osan tilavuus | 1,05 | Y | V23 |
+|  |  | muun osan tilavuus | 1,05 | Y | V48 |
 |  |  | 1,5 : 0,30 | 5 | Y | V36 |
 |  |  | ml litroina | 450 | M | V35 |
 | L2-07 | 10 % | tehtävän virheellinen tulos | 11,1 | Y | V31 |
 |  |  | suhde desimaalilukuna | 0,1 | M | V21 |
 |  |  | veden massaprosentti | 90 | Y | V23 |
-| L3-02 | 0,6 mol/l | n · V kuvaajasta | 0,096 | Y | V19 |
+| L3-02 | 0,6 mol/l | n · V kuvaajasta | 0,096 | Y | V47 |
 |  |  | V/n | 1,67 | Y | V19 |
 | L3-03 | 4,9 % | nimittäjänä 1000 g (tehtävässä on jo oma vihje, korvattaisiin) | 5 | L | V20 |
 |  |  | liuoksen massa kilogrammoina | 49 | M | V32 |

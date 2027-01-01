@@ -83,11 +83,11 @@
       "mistakes": [
         {
           "value": 400.36,
-          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+          "feedback": "Ratkaise ensin massa kaavasta $n = \\frac{m}{M}$. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
         },
         {
           "value": 0.0024978,
-          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+          "feedback": "Ratkaise ensin massa kaavasta $n = \\frac{m}{M}$. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
         },
         {
           "value": 17.023,
@@ -332,7 +332,7 @@
         },
         {
           "value": 6.0142e+23,
-          "feedback": "Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä."
+          "feedback": "Kysytään vain happiatomeja. Montako niitä yhdessä kaavayksikössä on?"
         }
       ]
     },
@@ -354,19 +354,19 @@
         },
         {
           "value": 0.39158,
-          "feedback": "Tarkista moolimassa: näytteen massassa on mukana myös kidevesi, koko määrä."
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
         },
         {
           "value": 0.078316,
-          "feedback": "Tarkista moolimassa: näytteen massassa on mukana myös kidevesi, koko määrä."
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
         },
         {
           "value": 0.69383,
-          "feedback": "Koko näyte ei ole vettä. Mitä muuta kaavayksikössä on?"
+          "feedback": "Vain osa näytteestä on vettä. Mitä muuta kaavayksikössä on?"
         },
         {
           "value": 0.35186,
-          "feedback": "Tarkista moolimassa: näytteen massassa on mukana myös kidevesi, koko määrä."
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
         }
       ]
     },
@@ -551,7 +551,7 @@
       "mistakes": [
         {
           "value": 10.0,
-          "feedback": "Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla."
+          "feedback": "Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä."
         },
         {
           "value": 0.016,
