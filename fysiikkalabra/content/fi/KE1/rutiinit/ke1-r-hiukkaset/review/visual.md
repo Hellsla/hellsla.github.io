@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fc410c81c75fe865
+CONTENT-HASH: fdb5c5b026430598
 
 ## Blocking
 - none
@@ -9,4 +9,4 @@ CONTENT-HASH: fc410c81c75fe865
 - [Minor] fi-easy lukumaara Järkevyys: "Jos se on alle" -> "Jos ainemäärä on alle $1\,\text{mol}$".
 
 ## Checked
-- Delta: new captures fi-, en-, fi-easy-ke1-r-hiukkaset.png (360 px, solutions open, one random variant each); changed source strings in all three. The 10^23 split is fixed; also a particles-to-moles card rendered in fi, en, fi-easy.
+- Delta (Kaava step): 360 px cards in fi, en, fi-easy, both variants, rendered from current texts into the scratchpad because the supplied captures still showed the old layout. Stacked equations break cleanly.

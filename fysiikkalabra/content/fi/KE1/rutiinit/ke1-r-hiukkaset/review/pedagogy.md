@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fc410c81c75fe865
+CONTENT-HASH: fdb5c5b026430598
 
 ## Blocking
 - None.
 
 ## Polish
-- fi capture: the formula row breaks between $n(\ce{H2O})\cdot$ and $N_\text{A}$.
+- Kaava: the rearranged row follows the starting equation with no arrow or word, so the step between them is only implied.
 
 ## Checked
-Delta review: substitution now aligned and unbroken, starting from the equation.
+Delta review of the Kaava layout. Rests on the current fi, en and fi-easy JSON texts and my own 360 px render of them (scratchpad copy of the preview with the new solution steps inserted); the captures in scratchpad/cards/ are stale and were not used for this step. The rearranged variant is readable with no clipping.

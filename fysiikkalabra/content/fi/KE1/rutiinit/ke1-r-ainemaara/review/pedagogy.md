@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8ea23a8daff52c8f
+CONTENT-HASH: 848045c5f356dd34
 
 ## Blocking
 - None.
 
 ## Polish
-- None.
+- Kaava: the rearranged row follows the starting equation with no arrow or word, so the step between them is only implied.
 
 ## Checked
-Delta review: molar-mass substitution from symbols with coefficients; reasonableness wording (en).
+Delta review of the Kaava layout. Rests on the current fi, en and fi-easy JSON texts and my own 360 px render of them (scratchpad copy of the preview with the new solution steps inserted); the captures in scratchpad/cards/ are stale and were not used for this step. The rearranged variant is readable with no clipping.
