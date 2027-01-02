@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: aefcaf54d36845ab
-SCOPE: delta added-exercise from ad2b6453aa28a6cb base 9c37f44451b9
+CONTENT-HASH: 149b26c6230aa20e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-10-L1-11 stem — the task ends in an instruction after the question — "... lehti nousee ja laskee paikallaan. Tarkastele ideaalista aaltomallia. Mitä aalto kuljettaa lehden ohi rantaan?"
+- [Minor] fy5-10-L2-09, feedback of the 10^{-1} m option — for science: the quotient is written as "≈ 0,058" without a unit, although Hz divided by m/s is 1/m (unchanged by this fix) — consider writing the unit 1/m.
 
 ## Checked
-- Delta, L1-11, L1-12, L2-10: own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
-- Previous Major (L1-11 Mallivastaus) is fixed: "vesi voi lisäksi kulkeutua hieman aallon etenemissuuntaan".
-- Packet captures open-exercises-1280-10, L2-1280-10 for the surrounding layout.
+- Delta (L2-09 two feedbacks): own element captures of the built preview at 360 and 390 px with the 10^{-1} m option and the loudness reason chosen; 360 px opened for this language, plus 390 px.
+- The stacked fraction is legible, nothing clipped, no overflow or KaTeX error (also measured at both widths).
+- Packet capture open-exercises-L2-1280-9 for the reason feedback and the surrounding layout.
+- The new wording ("wavelength does not depend on loudness") is clear, natural and consistent with the glossary.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

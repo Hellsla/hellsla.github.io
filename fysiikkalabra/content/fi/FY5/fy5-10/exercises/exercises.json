@@ -385,7 +385,7 @@
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "Tulos syntyy, kun taajuus jaetaan nopeudella: $20\\,\\text{Hz} : 343{,}4\\,\\text{m/s} \\approx 0{,}058$. Tämä on väärin päin, eikä sen yksikkö ole metri. Aallonpituus on nopeus jaettuna taajuudella."
+          "feedback": "Tulos syntyy, kun taajuus jaetaan nopeudella: $\\dfrac{20\\,\\text{Hz}}{343{,}4\\,\\text{m/s}} \\approx 0{,}058$. Tämä on väärin päin, eikä sen yksikkö ole metri. Aallonpituus on nopeus jaettuna taajuudella."
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
@@ -410,7 +410,7 @@
         },
         {
           "text": "Matala ääni on hiljainen ja pieni, joten sen aalto on lyhyt.",
-          "feedback": "Sävelkorkeus ja voimakkuus ovat eri asioita, ja aallon koko ei riipu voimakkuudesta. Aallonpituuden määrää suhde $v/f$, ja matalalla taajuudella se on pitkä."
+          "feedback": "Sävelkorkeus ja voimakkuus ovat eri asioita, ja aallonpituus ei riipu voimakkuudesta. Aallonpituuden määrää suhde $v/f$, ja matalalla taajuudella se on pitkä."
         },
         {
           "text": "Ilmassa ääni etenee aina yhtä nopeasti, joten kaikilla taajuuksilla aallonpituus on sama.",

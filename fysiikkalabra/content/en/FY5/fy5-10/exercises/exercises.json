@@ -423,7 +423,7 @@
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "This comes from dividing the frequency by the speed: $20\\,\\text{Hz} : 343.4\\,\\text{m/s} \\approx 0.058$. It is the wrong way round, and its unit is not the metre. The wavelength is the speed divided by the frequency."
+          "feedback": "This comes from dividing the frequency by the speed: $\\dfrac{20\\,\\text{Hz}}{343.4\\,\\text{m/s}} \\approx 0.058$. It is the wrong way round, and its unit is not the metre. The wavelength is the speed divided by the frequency."
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
@@ -448,7 +448,7 @@
         },
         {
           "text": "A low sound is quiet and small, so its wave is short.",
-          "feedback": "Pitch and loudness are different things, and the size of a wave does not depend on loudness. The wavelength is set by the ratio $v/f$, and at a low frequency it is long."
+          "feedback": "Pitch and loudness are different things, and the wavelength does not depend on loudness. The wavelength is set by the ratio $v/f$, and at a low frequency it is long."
         },
         {
           "text": "Sound always travels at the same speed in air, so the wavelength is the same at every frequency.",

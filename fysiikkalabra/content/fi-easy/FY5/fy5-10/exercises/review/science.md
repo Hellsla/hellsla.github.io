@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 83f249b6a916a37a
+CONTENT-HASH: 5960316e3cf31cd5
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:451 (L2-09, third reason) — "aallon koko ei riipu voimakkuudesta" is imprecise: the amplitude does depend on loudness, only the wavelength does not (the next sentence does name the wavelength) — "aallonpituus ei riipu voimakkuudesta". Same sentence in fi and en.
-- exercises.json:239 (L1-12, third option) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "Vaakasuoran narun päätä heilautetaan ylös ja alas."
+- exercises.json:426 (L2-09, second option) — the quotient 0,058 is shown without its unit although the next sentence speaks of the unit — "≈ 0,058 1/m" would show the student why it is not a length.
+- exercises.json:239 (L1-12, third option; carried over, outside this diff) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "Vaakasuoran narun päätä heilautetaan ylös ja alas."
 
 ## Checked
-- Common mistakes: each value comes from the error its feedback names (5.333, 1.283, 9, 10, 4; 0.4, 5; 0.9333, 25.2; 0.75, 0.1738; 0.33; 2; 3, 6.667; 2550; 22); none lies inside the right answer's tolerance.
-- L2-07: the slope in $(t, d)$ is 1.50 m / 4.4 ms = 341 m/s, so 3.4·10² m/s; row quotients 333, 345, 341, 339 m/s; table, points and symbols agree.
-- L2-09: 17.2 m, order 10¹ m; distractors follow from the named errors; 16.6–21.5 m in the check; the definition of suuruusluokka fits; one correct option and one correct reason.
-- L1-11, L1-12, L2-10: one correct option each, feedback right; the drift sentence of L1-11 is right and matches the Finnish.
-- L2-02 with 1.50 Hz, L1-06 (kierrokset), L2-05, L3-04 and L3-05 wording: physics unchanged.
-- answers.py runs; answers, units, tolerances, mistake values and option order equal the Finnish set (script comparison).
-- New figure descriptions: physics right, same content as the Finnish.
+- The diff is two feedback sentences of L2-09; task, options, correct answers and solution are unchanged.
+- Third reason: "aallonpituus ei riipu voimakkuudesta" is right (loudness goes with amplitude; λ = v/f) and removes the earlier imprecision; same sentence as the Finnish.
+- Second option: the fraction 20 Hz / 343,4 m/s = 0,0582, unit 1/m, so "not the metre" is right; nearest power of ten 10⁻¹, the option's value. Only the division sign changed.
+- L2-09 recomputed: v/f = 17,2 m (order 10¹ m), vf = 6868 (6,9·10³), 20 kHz gives 1,7·10⁻² m; exactly one correct option and one correct reason.
 - Hash the same at the start and the end.
