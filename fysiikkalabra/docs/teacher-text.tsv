@@ -3794,3 +3794,5 @@ date	lang	id	file	before	after	source
 2026-12-31	fi-easy	ke1-2	content/fi-easy/KE1/ke1-2/exercises/exercises.json	e3b0c44298fc1c14	cd20e4f9d6145ef3	Opettaja 2026-12-31 (hyvaksynnat.md B 1234: "Hyväksyn luvun 2 käännökset"), käännökset en ja fi-easy ja julkaisu kolmella kielellä
 2026-12-31	fi-easy	ke1-2	content/fi-easy/KE1/ke1-2/exercises/solutions.md	e3b0c44298fc1c14	9e918ba6aba86e93	Opettaja 2026-12-31 (hyvaksynnat.md B 1234: "Hyväksyn luvun 2 käännökset"), käännökset en ja fi-easy ja julkaisu kolmella kielellä
 2026-12-31	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/exercises/solutions.md	366b227badd35eac	c8f2a76ae6299fc2	Hyväksytty B 1244 (hyvaksynnat.md, valtuutus B 910; koordinaattori 2026-12-31, kerrottu opettajalle): selko fy4-7-L2-12 "erisuuri" → "eri suuri"
+2027-01-02	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	bc1ad54aadb5d1e1	1a316e9102cc84e6	opettaja, hyvaksynnat.md B 1268 (tehtävät) ja B 1274 (fy7-16-L2-12:n palautteet), 2027-01-02
+2027-01-02	fi	fy7-16	content/fi/FY7/fy7-16/exercises/solutions.md	e5065ca44e6f3895	7307efcb29e84d52	opettaja, hyvaksynnat.md B 1268 (tehtävät) ja B 1274 (fy7-16-L2-12:n palautteet), 2027-01-02
