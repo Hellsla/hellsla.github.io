@@ -22,3 +22,7 @@ Uusi tiedosto on `tavoitteet/fy6.json`: 48 tavoitetta 16 luvussa, ja jokainen lu
 ![Luvun paneeli 1280 px](paneeli-1280.png)
 
 ![Luvun paneeli 390 px](paneeli-390.png)
+
+## Uudet tehtävät sivulla
+
+[sivut/](sivut/): kuvakaappaukset 390 px:n näytöllä (kuvalliset ja taulukollinen tehtävä, kolme muuta, yksi ratkaisu auki, yksi en ja yksi selkosuomi). Katselmointien jälkeen odottavat korjaukset eivät vielä näy kuvissa.
