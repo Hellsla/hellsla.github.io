@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "nimi": "Charge of the typical ion",
+ "variantit": {
+  "ryhma1": {
+   "tilanne": {
+    "li": "Lithium is in group $1$.",
+    "na": "Sodium is in group $1$.",
+    "k": "Potassium is in group $1$."
+   },
+   "kysymys": {
+    "li": "Which ion does a lithium atom typically form?",
+    "na": "Which ion does a sodium atom typically form?",
+    "k": "Which ion does a potassium atom typically form?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Given and asked.** Given: the element is in group $1$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $1$ and $2$ the number of outer electrons equals the group number: $1$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gives away one electron, it gets the electron structure of helium.",
+     "**Answer.** The ion is $\\ce{Li+}$.",
+     "**Reasonableness.** A metal forms a positive ion."
+    ],
+    "na": [
+     "**Given and asked.** Given: the element is in group $1$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $1$ and $2$ the number of outer electrons equals the group number: $1$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gives away one electron, it gets the electron structure of neon.",
+     "**Answer.** The ion is $\\ce{Na+}$.",
+     "**Reasonableness.** A metal forms a positive ion."
+    ],
+    "k": [
+     "**Given and asked.** Given: the element is in group $1$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $1$ and $2$ the number of outer electrons equals the group number: $1$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gives away one electron, it gets the electron structure of argon.",
+     "**Answer.** The ion is $\\ce{K+}$.",
+     "**Reasonableness.** A metal forms a positive ion."
+    ]
+   }
+  },
+  "ryhma2": {
+   "tilanne": {
+    "mg": "Magnesium is in group $2$."
+   },
+   "kysymys": {
+    "mg": "Which ion does a magnesium atom typically form?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "mg": [
+     "**Given and asked.** Given: the element is in group $2$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $1$ and $2$ the number of outer electrons equals the group number: $2$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gives away $2$ electrons, it gets the electron structure of neon.",
+     "**Answer.** The ion is $\\ce{Mg^{2+}}$.",
+     "**Reasonableness.** A metal forms a positive ion."
+    ]
+   }
+  },
+  "ryhma13": {
+   "tilanne": {
+    "al": "Aluminium is in group $13$."
+   },
+   "kysymys": {
+    "al": "Which ion does an aluminium atom typically form?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "al": [
+     "**Given and asked.** Given: the element is in group $13$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $13$–$17$ the number of outer electrons is the group number minus $10$: $13-10=3$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gives away $3$ electrons, it gets the electron structure of neon.",
+     "**Answer.** The ion is $\\ce{Al^{3+}}$.",
+     "**Reasonableness.** A metal forms a positive ion."
+    ]
+   }
+  },
+  "ryhma16": {
+   "tilanne": {
+    "o": "Oxygen is in group $16$."
+   },
+   "kysymys": {
+    "o": "Which ion does an oxygen atom typically form?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "o": [
+     "**Given and asked.** Given: the element is in group $16$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $13$–$17$ the number of outer electrons is the group number minus $10$: $16-10=6$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gains $2$ electrons, it gets the electron structure of neon.",
+     "**Answer.** The ion is $\\ce{O^{2-}}$.",
+     "**Reasonableness.** A non-metal forms a negative ion."
+    ]
+   }
+  },
+  "ryhma17": {
+   "tilanne": {
+    "f": "Fluorine is in group $17$.",
+    "cl": "Chlorine is in group $17$."
+   },
+   "kysymys": {
+    "f": "Which ion does a fluorine atom typically form?",
+    "cl": "Which ion does a chlorine atom typically form?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "f": [
+     "**Given and asked.** Given: the element is in group $17$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $13$–$17$ the number of outer electrons is the group number minus $10$: $17-10=7$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gains one electron, it gets the electron structure of neon.",
+     "**Answer.** The ion is $\\ce{F^{-}}$.",
+     "**Reasonableness.** A non-metal forms a negative ion."
+    ],
+    "cl": [
+     "**Given and asked.** Given: the element is in group $17$. Asked: the typical ion of the atom.",
+     "**Principle.** A main-group atom often gives away or gains electrons so that it gets the electron structure of the nearest noble gas.",
+     "**Formula.** In groups $13$–$17$ the number of outer electrons is the group number minus $10$: $17-10=7$.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** When the atom gains one electron, it gets the electron structure of argon.",
+     "**Answer.** The ion is $\\ce{Cl^{-}}$.",
+     "**Reasonableness.** A non-metal forms a negative ion."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "merkki": "Check whether the atom gives away or gains electrons when it gets the structure of the nearest noble gas.",
+  "suuruus": "Count how many electrons the atom has to give away or gain to get the structure of the nearest noble gas."
+ }
+}

@@ -9,6 +9,8 @@ Files: `content/fi/<COURSE>/koe/{tasks.json,solutions.md,review/}`, `lessons/<CO
 page `site/<COURSE>-koe.html` (scripts/practice.py, the Sovella itsenäisesti format plus `sections`, `max_points` and
 parts of kind `choice`). Command: `/exam <COURSE>`.
 
+**Chemistry modules** (KE1–KE7) follow this guide with chemistry read for physics; `docs/chemistry-guardrails.md` is the chemistry reference and `chemistry-reviewer` the science reviewer.
+
 ## Confidentiality (overrides everything below)
 
 - A teacher's own exams are private input. They never enter the repository, a commit, a PR, a log, a packet, a review,

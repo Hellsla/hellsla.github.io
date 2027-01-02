@@ -1,0 +1,224 @@
+{
+ "v": 1,
+ "id": "ke1-r-moolimassa",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-7"
+ ],
+ "taito": "moolimassa",
+ "siemen": 20270105,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ilman-sulkuja",
+   "tyyppi": "numero",
+   "paino": 2,
+   "muuttujat": {},
+   "vakiot": {
+    "M": "g/mol",
+    "Myksi": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "h2o",
+     "vakiot": {
+      "M": "18.016",
+      "Myksi": "17.008"
+     }
+    },
+    {
+     "id": "nh3",
+     "vakiot": {
+      "M": "17.034",
+      "Myksi": "15.018"
+     }
+    },
+    {
+     "id": "ch4",
+     "vakiot": {
+      "M": "16.042",
+      "Myksi": "13.018"
+     }
+    },
+    {
+     "id": "etanoli",
+     "vakiot": {
+      "M": "46.068",
+      "Myksi": "29.018"
+     }
+    },
+    {
+     "id": "askorbiini",
+     "vakiot": {
+      "M": "176.124",
+      "Myksi": "29.018"
+     }
+    },
+    {
+     "id": "nahco3",
+     "vakiot": {
+      "M": "84.008",
+      "Myksi": "52.008"
+     }
+    },
+    {
+     "id": "kno3",
+     "vakiot": {
+      "M": "101.11",
+      "Myksi": "69.11"
+     }
+    },
+    {
+     "id": "mgcl2",
+     "vakiot": {
+      "M": "95.21",
+      "Myksi": "59.76"
+     }
+    },
+    {
+     "id": "na2so4",
+     "vakiot": {
+      "M": "142.04",
+      "Myksi": "71.05"
+     }
+    },
+    {
+     "id": "kofeiini",
+     "vakiot": {
+      "M": "194.200",
+      "Myksi": "43.028"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "M",
+    "yksikko": "g/mol",
+    "sn": "tarkka-luku",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "alaindeksit",
+     "kaava": "Myksi"
+    }
+   ]
+  },
+  {
+   "id": "sulut",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "M": "g/mol",
+    "Myksi": "g/mol",
+    "Msulku": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "cano3",
+     "vakiot": {
+      "M": "164.10",
+      "Myksi": "70.09",
+      "Msulku": "116.10"
+     }
+    },
+    {
+     "id": "mgno3",
+     "vakiot": {
+      "M": "148.33",
+      "Myksi": "54.32",
+      "Msulku": "100.33"
+     }
+    },
+    {
+     "id": "alno3",
+     "vakiot": {
+      "M": "213.01",
+      "Myksi": "56.99",
+      "Msulku": "117.01"
+     }
+    },
+    {
+     "id": "fe2so4",
+     "vakiot": {
+      "M": "399.88",
+      "Myksi": "103.91",
+      "Msulku": "271.88"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "M",
+    "yksikko": "g/mol",
+    "sn": "tarkka-luku",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "alaindeksit",
+     "kaava": "Myksi"
+    },
+    {
+     "id": "sulut",
+     "kaava": "Msulku"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ilman-sulkuja",
+   "konteksti": "etanoli",
+   "syote": {},
+   "vastaus": "46.068"
+  },
+  {
+   "variantti": "ilman-sulkuja",
+   "konteksti": "h2o",
+   "syote": {},
+   "vastaus": "18.016"
+  },
+  {
+   "variantti": "ilman-sulkuja",
+   "konteksti": "nahco3",
+   "syote": {},
+   "vastaus": "84.008"
+  },
+  {
+   "variantti": "ilman-sulkuja",
+   "konteksti": "kno3",
+   "syote": {},
+   "vastaus": "101.11"
+  },
+  {
+   "variantti": "ilman-sulkuja",
+   "konteksti": "kofeiini",
+   "syote": {},
+   "vastaus": "194.200"
+  },
+  {
+   "variantti": "sulut",
+   "konteksti": "cano3",
+   "syote": {},
+   "vastaus": "164.10"
+  },
+  {
+   "variantti": "sulut",
+   "konteksti": "mgno3",
+   "syote": {},
+   "vastaus": "148.33"
+  },
+  {
+   "variantti": "sulut",
+   "konteksti": "alno3",
+   "syote": {},
+   "vastaus": "213.01"
+  },
+  {
+   "variantti": "sulut",
+   "konteksti": "fe2so4",
+   "syote": {},
+   "vastaus": "399.88"
+  }
+ ]
+}

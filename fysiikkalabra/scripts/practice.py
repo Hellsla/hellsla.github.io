@@ -128,12 +128,12 @@ def figure_texts_file(code, lang):
 
 def courses_with(lang=i18n.SOURCE):
     """The courses that have module-end tasks in this language."""
-    return [c for c in courses.codes() if (folder(c, lang) / "tasks.json").is_file()]
+    return [c for c in courses.all_codes() if (folder(c, lang) / "tasks.json").is_file()]
 
 
 def exams(lang=i18n.SOURCE):
     """The keys ("<COURSE>/koe") of the courses that have an example exam in this language."""
-    return [c + EXAM for c in courses.codes() if (folder(c + EXAM, lang) / "tasks.json").is_file()]
+    return [c + EXAM for c in courses.all_codes() if (folder(c + EXAM, lang) / "tasks.json").is_file()]
 
 
 def max_points(data):
@@ -351,14 +351,14 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
         if not isinstance(skills, list) or not all(isinstance(x, str) for x in skills): W("skills: a list of lesson ids (the chapters whose skills the task uses)")
         else:
             for lid in skills:
-                if not any(l["id"] == lid for c in courses.codes() for l in courses.course(c).get("lessons", [])): W(f"skills: {lid!r} is not a lesson of curriculum.json")
+                if not any(l["id"] == lid for c in courses.all_codes() for l in courses.entry(c).get("lessons", [])): W(f"skills: {lid!r} is not a lesson of curriculum.json")
                 elif not (ROOT / "content" / i18n.SOURCE / courses.course_of(lid) / lid / "meta.json").is_file(): W(f"skills: lesson {lid} has no folder yet")
         links = task.get("links") or {}
         for tag in used - set(links):
             if tag in tags: W(f"no link for the competency {tag!r}: links names the chapter to practise it in")
         for tag, lid in links.items():
             if tag not in tags: W(f"links: unknown competency {tag!r}")
-            elif not any(l["id"] == lid for c in courses.codes() for l in courses.course(c).get("lessons", [])): W(f"links.{tag}: {lid!r} is not a lesson of curriculum.json")
+            elif not any(l["id"] == lid for c in courses.all_codes() for l in courses.entry(c).get("lessons", [])): W(f"links.{tag}: {lid!r} is not a lesson of curriculum.json")
             elif not (ROOT / "content" / i18n.SOURCE / courses.course_of(lid) / lid / "meta.json").is_file(): W(f"links.{tag}: lesson {lid} has no folder yet")
     if is_exam(code):                                  # sections and selection rules (docs/exam-guidelines.md)
         secs = data.get("sections")
@@ -474,7 +474,8 @@ def rubric_html(task, md, parts=None, lead=None, technique=""):
     links = "".join(f'<li data-tag="{tag}" hidden>{T("competency." + tag)}: <a href="{lid}.html">{esc(chapter(lid))}</a></li>'
                     for tag, lid in task.get("links", {}).items())
     mx = total(task)
-    lead = lead or T("practice.rasti_lead" if rasti else "practice.rubric_lead")
+    chem = "_chem" if re.match(r"ke\d+-", tid) else ""     # a chemistry module's task: "chemically correct", not "physically" (work queue 125.3)
+    lead = lead or T(("practice.rasti_lead" if rasti else "practice.rubric_lead") + chem)
     return (f'<div class="rubric" data-id="{tid}" data-max="{mx}"' + (' data-rasti="1"' if rasti else "") + f'><p class="rubric-lead">{lead}</p>{rows}'
             f'<p class="rubric-total" aria-live="polite">{T("js.rubric_start", max=mx)}</p>'
             f'<p class="rubric-note">{T("practice.rubric_note")}</p>'
@@ -628,7 +629,7 @@ def render(code, lang, md, solution_html, title, embedded=False, prefix=None):
             f'<p class="lead">{T("practice.lead")}</p>' + (md(data["intro"]) if data.get("intro") else "")
             + f'<p class="howto">{T("practice.howto")}</p></header>')
     toc = ""
-    technique = "" if embedded else technique_href(lang)
+    technique = "" if embedded or courses.is_chemistry(course_of(code)) else technique_href(lang)
     for n, task in enumerate(data["tasks"], 1):
         tid = task["id"]
         badge, situation, parts, reveal, pts = _card(task, sols, md, solution_html, code, technique)
@@ -701,6 +702,10 @@ def packet(code, role, lang=i18n.SOURCE):
     lines += ["Chapters (link targets, by id): " + "; ".join(f"{l['id']} {l['title']}" for l in c.get("lessons", [])), "",
               "## Framework (competencies.json, NOTES.md §9)"] + [f"- {k}: {v} ({T('competency.' + k)})" for k, v in fw["competencies"].items()]
     lines += ["", "## Shared criteria (lang \"criteria\"; use the key, add `detail` for the task's specifics)"] + [f"- {k} [{t}]: {T('criteria.' + k)}" for k, t in fw["criteria"].items()]
+    chem = courses.is_chemistry(course_of(code))
+    if chem and role in ("science", "developer"):
+        import review_packet
+        lines.append(review_packet.guardrails(course_of(code)))
     errs = check(code, lang)
     lines += ["", "## Deterministic checks", "\n".join(errs) if errs else "practice.py check: OK"]
     got, err = answers(code)
@@ -712,7 +717,7 @@ def packet(code, role, lang=i18n.SOURCE):
                   "Run `python scripts/practice.py figures " + code + "` and `python scripts/practice.py check " + code + "` until OK, then "
                   "`python scripts/build.py " + pid + "` and `python scripts/check_layout.py " + pid + " --width 360` (and 768, 1280)."]
     else:
-        lines += ["", "## Your job", f"Judge the files below as the {role} reviewer (.claude/agents/{role}-reviewer.md, \"Sovella itsenäisesti\"). "
+        lines += ["", "## Your job", f"Judge the files below as the {role} reviewer (.claude/agents/{'chemistry' if chem and role == 'science' else role}-reviewer.md, \"Sovella itsenäisesti\"). "
                   f"Write {(folder(code, lang) / 'review' / (role + '.md')).relative_to(ROOT)}: line 1 `VERDICT: PASS|FAIL`, line 2 `CONTENT-HASH: {st['hash']}`, then Blocking, Polish, Checked (under 400 words)."]
     for name, path in files(code, lang):
         if path.is_file():

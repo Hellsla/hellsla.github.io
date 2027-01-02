@@ -1,0 +1,379 @@
+{
+ "v": 1,
+ "nimi": "Electrons on shells",
+ "variantit": {
+  "ulkoelektronit": {
+   "tilanne": {
+    "li": "The atomic number of lithium is ${{Z}}$.",
+    "b": "The atomic number of boron is ${{Z}}$.",
+    "c": "The atomic number of carbon is ${{Z}}$.",
+    "n": "The atomic number of nitrogen is ${{Z}}$.",
+    "o": "The atomic number of oxygen is ${{Z}}$.",
+    "f": "The atomic number of fluorine is ${{Z}}$.",
+    "ne": "The atomic number of neon is ${{Z}}$.",
+    "na": "The atomic number of sodium is ${{Z}}$.",
+    "mg": "The atomic number of magnesium is ${{Z}}$.",
+    "si": "The atomic number of silicon is ${{Z}}$.",
+    "p": "The atomic number of phosphorus is ${{Z}}$.",
+    "s": "The atomic number of sulfur is ${{Z}}$.",
+    "cl": "The atomic number of chlorine is ${{Z}}$.",
+    "ar": "The atomic number of argon is ${{Z}}$.",
+    "k": "The atomic number of potassium is ${{Z}}$.",
+    "ca": "The atomic number of calcium is ${{Z}}$."
+   },
+   "kysymys": {
+    "li": "How many outer electrons does a neutral lithium atom have?",
+    "b": "How many outer electrons does a neutral boron atom have?",
+    "c": "How many outer electrons does a neutral carbon atom have?",
+    "n": "How many outer electrons does a neutral nitrogen atom have?",
+    "o": "How many outer electrons does a neutral oxygen atom have?",
+    "f": "How many outer electrons does a neutral fluorine atom have?",
+    "ne": "How many outer electrons does a neutral neon atom have?",
+    "na": "How many outer electrons does a neutral sodium atom have?",
+    "mg": "How many outer electrons does a neutral magnesium atom have?",
+    "si": "How many outer electrons does a neutral silicon atom have?",
+    "p": "How many outer electrons does a neutral phosphorus atom have?",
+    "s": "How many outer electrons does a neutral sulfur atom have?",
+    "cl": "How many outer electrons does a neutral chlorine atom have?",
+    "ar": "How many outer electrons does a neutral argon atom have?",
+    "k": "How many outer electrons does a neutral potassium atom have?",
+    "ca": "How many outer electrons does a neutral calcium atom have?"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $1$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+1={{Z}}$."
+    ],
+    "b": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $3$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+3={{Z}}$."
+    ],
+    "c": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $4$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+4={{Z}}$."
+    ],
+    "n": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $5$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+5={{Z}}$."
+    ],
+    "o": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $6$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+6={{Z}}$."
+    ],
+    "f": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $7$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+7={{Z}}$."
+    ],
+    "ne": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8={{Z}}$."
+    ],
+    "na": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $1$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+1={{Z}}$."
+    ],
+    "mg": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $2$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+2={{Z}}$."
+    ],
+    "si": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $4$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+4={{Z}}$."
+    ],
+    "p": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $5$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+5={{Z}}$."
+    ],
+    "s": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $6$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+6={{Z}}$."
+    ],
+    "cl": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $7$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+7={{Z}}$."
+    ],
+    "ar": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8={{Z}}$."
+    ],
+    "k": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell. When there are $8$ electrons on the M shell, the rest go to the N shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$, N $1$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8+1={{Z}}$."
+    ],
+    "ca": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of outer electrons.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell. When there are $8$ electrons on the M shell, the rest go to the N shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$, N $2$.",
+     "**Answer.** The outermost shell has ${{a}}$ electrons, so there are ${{a}}$ outer electrons.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8+2={{Z}}$."
+    ]
+   }
+  },
+  "kuoret": {
+   "tilanne": {
+    "li": "The atomic number of lithium is ${{Z}}$.",
+    "b": "The atomic number of boron is ${{Z}}$.",
+    "c": "The atomic number of carbon is ${{Z}}$.",
+    "n": "The atomic number of nitrogen is ${{Z}}$.",
+    "o": "The atomic number of oxygen is ${{Z}}$.",
+    "f": "The atomic number of fluorine is ${{Z}}$.",
+    "ne": "The atomic number of neon is ${{Z}}$.",
+    "na": "The atomic number of sodium is ${{Z}}$.",
+    "mg": "The atomic number of magnesium is ${{Z}}$.",
+    "si": "The atomic number of silicon is ${{Z}}$.",
+    "p": "The atomic number of phosphorus is ${{Z}}$.",
+    "s": "The atomic number of sulfur is ${{Z}}$.",
+    "cl": "The atomic number of chlorine is ${{Z}}$.",
+    "ar": "The atomic number of argon is ${{Z}}$.",
+    "k": "The atomic number of potassium is ${{Z}}$.",
+    "ca": "The atomic number of calcium is ${{Z}}$."
+   },
+   "kysymys": {
+    "li": "On how many electron shells does a neutral lithium atom have electrons?",
+    "b": "On how many electron shells does a neutral boron atom have electrons?",
+    "c": "On how many electron shells does a neutral carbon atom have electrons?",
+    "n": "On how many electron shells does a neutral nitrogen atom have electrons?",
+    "o": "On how many electron shells does a neutral oxygen atom have electrons?",
+    "f": "On how many electron shells does a neutral fluorine atom have electrons?",
+    "ne": "On how many electron shells does a neutral neon atom have electrons?",
+    "na": "On how many electron shells does a neutral sodium atom have electrons?",
+    "mg": "On how many electron shells does a neutral magnesium atom have electrons?",
+    "si": "On how many electron shells does a neutral silicon atom have electrons?",
+    "p": "On how many electron shells does a neutral phosphorus atom have electrons?",
+    "s": "On how many electron shells does a neutral sulfur atom have electrons?",
+    "cl": "On how many electron shells does a neutral chlorine atom have electrons?",
+    "ar": "On how many electron shells does a neutral argon atom have electrons?",
+    "k": "On how many electron shells does a neutral potassium atom have electrons?",
+    "ca": "On how many electron shells does a neutral calcium atom have electrons?"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $1$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+1={{Z}}$."
+    ],
+    "b": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $3$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+3={{Z}}$."
+    ],
+    "c": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $4$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+4={{Z}}$."
+    ],
+    "n": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $5$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+5={{Z}}$."
+    ],
+    "o": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $6$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+6={{Z}}$."
+    ],
+    "f": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $7$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+7={{Z}}$."
+    ],
+    "ne": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8={{Z}}$."
+    ],
+    "na": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $1$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+1={{Z}}$."
+    ],
+    "mg": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $2$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+2={{Z}}$."
+    ],
+    "si": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $4$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+4={{Z}}$."
+    ],
+    "p": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $5$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+5={{Z}}$."
+    ],
+    "s": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $6$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+6={{Z}}$."
+    ],
+    "cl": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $7$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+7={{Z}}$."
+    ],
+    "ar": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8={{Z}}$."
+    ],
+    "k": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell. When there are $8$ electrons on the M shell, the rest go to the N shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$, N $1$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8+1={{Z}}$."
+    ],
+    "ca": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$. Asked: the number of electron shells.",
+     "**Principle.** A neutral atom has $Z={{Z}}$ electrons. They settle on the shells where their energy is lowest.",
+     "**Formula.** The K shell fills first (at most $2$ electrons), then the L shell (at most $8$). Here at most $8$ go to the M shell. When there are $8$ electrons on the M shell, the rest go to the N shell.",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** The shell distribution is K $2$, L $8$, M $8$, N $2$.",
+     "**Answer.** ${{a}}$ shells have electrons, so the element is in period ${{a}}$.",
+     "**Reasonableness.** The electrons on the shells add up to $2+8+8+2={{Z}}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "kaikki": "You answered the total number of electrons. Only the electrons on the outermost shell are outer electrons.",
+  "kuorien-maara": "This is the number of shells. Count how many electrons the outermost shell has.",
+  "ulko": "This is the number of electrons on the outermost shell. The question asks for the number of shells."
+ }
+}

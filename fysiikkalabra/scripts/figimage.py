@@ -80,7 +80,7 @@ def code_of(fid):
     owner = (fid or "").split("/")[0]
     m = re.match(r"^([a-z]+)(\d+)-(?:[0-9][0-9a-z]*|koe|sovella)$", owner)   # a lesson, the exam or the Sovella set of a module (not a unit or an investigation)
     code = f"{m.group(1).upper()}{m.group(2)}" if m else None
-    if code in courses.curriculum(): return code
+    if code and courses.entry(code): return code
     m = re.match(r"^(fy\d+)-[a-z]", owner)                # a figure of a unit (fy14-plasma/x) or of a unit's task set (fy14-plasma-sovella/x)
     return m.group(1).upper() if m and m.group(1).upper() in unit_codes() else None
 

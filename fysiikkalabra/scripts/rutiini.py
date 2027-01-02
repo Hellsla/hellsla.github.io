@@ -325,6 +325,8 @@ EXTRA_UNITS = {
     "€":   {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "1"},
     "snt": {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "0.01"},
     "pc":  {"dim": [0, 1, 0, 0, 0, 0], "kerroin": "3.085677581491367e16"},
+    # work queue 125.3: the litre (chemistry; "ml" is prefix m + this)
+    "l":   {"dim": [0, 3, 0, 0, 0, 0], "kerroin": "0.001"},
 }
 
 
@@ -513,6 +515,32 @@ def picture(var, course):
     return {"src": ref, "w": w, "h": h}
 
 
+# ---- constants of a context (125.3): variant "vakiot": {name: unit}, context "vakiot": {name: decimal string} -------------------
+# Values that belong to the context (a molar mass, an atomic number, Avogadro's constant): used like variables in the formulas, the
+# constraints and the texts, but not drawn from a grid, so their digits are their own.
+CONST_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*$")
+UNROUNDED = "tarkka-luku"      # vastaus.sn: the answer is the exact value, never rounded (a molar mass, a count of particles)
+
+
+def constants(variant, ctx_id):
+    """{name: decimal string} of the context's constants; {} for a variant without them."""
+    if not variant.get("vakiot"): return {}
+    ctx = next((c for c in variant["kontekstit"] if c["id"] == ctx_id), None)
+    if ctx is None: raise Fail(f"{variant['id']}: konteksti {ctx_id!r} puuttuu (variantilla on vakioita)")
+    return dict(ctx.get("vakiot") or {})
+
+
+def decimals_of(s):
+    return max(0, -Decimal(s).as_tuple().exponent)
+
+
+def exact_string(x, places):
+    """The Fraction x written with exactly `places` decimals; Fail when that would round it."""
+    q = x * 10 ** places
+    if q.denominator != 1: raise Fail(f"tarkka-luku: {float(x)} ei ole tarkka {places} desimaalilla")
+    return format(Decimal(q.numerator).scaleb(-places), "f")
+
+
 # ---- template shape ----------------------------------------------------------------------------------------------------
 def variant_var_ranges(variant, ctx):
     out = {}
@@ -548,40 +576,49 @@ def validate(tpl, units):
             if not (isinstance(var.get("paino"), int) and var["paino"] >= 1): raise Fail("paino on kokonaisluku ≥ 1")
             mv = var.get("muuttujat") or {}
             choice = var["tyyppi"] == "valinta"
-            if not mv and not choice: raise Fail("ei muuttujia")
+            kv = var.get("vakiot") or {}
+            if not mv and not kv and not choice: raise Fail("ei muuttujia")
+            if set(kv) & set(mv) or "vastaus" in kv or not all(CONST_RE.match(n) for n in kv): raise Fail("vakion nimi on jo käytössä tai virheellinen")
             dims = {}
             for name, spec in mv.items():
                 if not NAME_RE.match(name): raise Fail(f"muuttujan nimi {name!r}")
                 sns = sn_list(spec.get("sn")) if choice and isinstance(spec.get("sn"), (int, list)) else [spec.get("sn")]
                 if not (sns and all(isinstance(x, int) and 1 <= x <= 6 for x in sns)): raise Fail(f"{name}: sn 1…6" + (" (tai luettelo)" if choice else ""))
                 dims[name] = units.dim(spec["yksikko"])
+            for name, unit in kv.items(): dims[name] = units.dim(unit)
+            if var.get("nappaimisto") not in (None, "teksti"): raise Fail("nappaimisto on teksti tai puuttuu")
             ctxs = var.get("kontekstit") or []
             if not ctxs: raise Fail("ei konteksteja")
             if len({c["id"] for c in ctxs}) != len(ctxs): raise Fail("kontekstin tunnus kahdesti")
             for c in ctxs:
                 for name, rng in variant_var_ranges(var, c).items():
                     choice_grid(rng[0], rng[1], sn_list(mv[name]["sn"]))
+            for c in ctxs:
+                have = c.get("vakiot") or {}
+                if set(have) != set(kv): raise Fail(f"kontekstin {c['id']} vakiot {sorted(have)}, variantin {sorted(kv)}")
+                if not all(isinstance(x, str) and re.match(r"^-?\d+(\.\d+)?([eE]-?\d+)?$", x) for x in have.values()): raise Fail(f"kontekstin {c['id']} vakio on desimaaliluku merkkijonona")
             picture(var, tpl["kurssi"])
             if choice:
-                validate_choice(var, mv)
+                validate_choice(var, {**mv, **kv})
                 continue
             ans = var.get("vastaus") or {}
             if ans.get("tarkistus") not in ("tavallinen", "tarkka"): raise Fail("vastaus.tarkistus on tavallinen tai tarkka")
             f = parse_expr(ans["kaava"])
-            if not names_of(f) <= set(mv): raise Fail(f"kaavassa tuntemattomia nimiä {sorted(names_of(f) - set(mv))}")
+            known = set(mv) | set(kv)
+            if not names_of(f) <= known: raise Fail(f"kaavassa tuntemattomia nimiä {sorted(names_of(f) - known)}")
             got, want = evaluate(f, dims, lambda s: Dim([0] * len(units.names))), units.dim(ans["yksikko"])
             if got != want:
                 raise Fail(f"dimensiotarkistus: kaava on {dimension_name(got, units.names)}, vastausyksikkö {ans['yksikko']} on {dimension_name(want, units.names)}")
             sns = ans.get("sn")
-            if not (isinstance(sns, int) or isinstance(sns, str) and sns in mv or isinstance(sns, list) and sns and all(s in mv for s in sns)):
+            if not (isinstance(sns, int) or sns == UNROUNDED or isinstance(sns, str) and sns in mv or isinstance(sns, list) and sns and all(s in mv for s in sns)):
                 raise Fail("vastaus.sn on kokonaisluku, muuttujan nimi tai luettelo nimiä")
             for r in var.get("rajoitteet") or []:
                 _, a, b = parse_constraint(r)
-                if not (names_of(a) | names_of(b)) <= set(mv) | {"vastaus"}: raise Fail(f"rajoite '{r}': tuntematon nimi")
+                if not (names_of(a) | names_of(b)) <= known | {"vastaus"}: raise Fail(f"rajoite '{r}': tuntematon nimi")
             ids = [e.get("id") for e in var.get("virheet") or []]
             if len(set(ids)) != len(ids) or not all(ids): raise Fail("virheiden tunnukset puuttuvat tai toistuvat")
             for e in var.get("virheet") or []:
-                if not names_of(parse_expr(e["kaava"])) <= set(mv): raise Fail(f"virhe {e['id']}: tuntemattomia nimiä")
+                if not names_of(parse_expr(e["kaava"])) <= known: raise Fail(f"virhe {e['id']}: tuntemattomia nimiä")
         except (Fail, KeyError, TypeError) as ex:
             bad(f"{tag}: {ex if isinstance(ex, Fail) else 'kenttä puuttuu tai on väärän tyyppinen: ' + repr(ex)}")
     variants = {v.get("id") for v in tpl["varianttia"]}
@@ -629,6 +666,8 @@ def make_choice(variant, values, ctx_id=None):
         if not n: return None, "monitulkintainen-lahtoarvo"
         if n not in sn_list(spec["sn"]) or round_sn(Decimal(s), n)[0] != s: raise Fail(f"{name} = {s}: ei ole sallittu luku ({sn_list(spec['sn'])} merkitsevää numeroa)")
         p[name], env[name], env[f"sn_{name}"] = s, Fraction(s), Fraction(n)
+    for name, s in constants(variant, ctx_id).items():
+        p[name], env[name] = s, Fraction(s)
     for r in variant.get("rajoitteet") or []:
         op, a, b = parse_constraint(r)
         try: ok = COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction))
@@ -660,27 +699,36 @@ def make_instance(units, variant, values, ctx_id=None):
         if canon != s: raise Fail(f"{name} = {s}: ei ole {spec['sn']} merkitsevän numeron luku (odotettiin {canon})")
         if ulp_exp > 0 and not (powers and abs(Decimal(s)) >= LARGE): return None, "monitulkintainen-lahtoarvo"
         p[name] = s
+    kv, consts = variant.get("vakiot") or {}, constants(variant, ctx_id)
+    units_of = {**{n: mv[n]["yksikko"] for n in mv}, **kv}
+    given_s = {**p, **consts}
     ans = variant["vastaus"]
     formula = parse_expr(ans["kaava"])
-    sn = sn_of(ans["sn"], svars)
+    unrounded = ans["sn"] == UNROUNDED
+    sn = 0 if unrounded else sn_of(ans["sn"], svars)
     # first way: exact rationals
-    env_f = {n: Fraction(p[n]) * units.factor(mv[n]["yksikko"], Fraction) for n in mv}
+    env_f = {n: Fraction(v) * units.factor(units_of[n], Fraction) for n, v in given_s.items()}
     try: x = evaluate(formula, env_f, Fraction) / units.factor(ans["yksikko"], Fraction)
     except NegativeRoot: return None, "juuri-negatiivisesta"
     except OutOfDomain: return None, "maarittelyjoukko"
     if x <= 0: return None, "ei-positiivinen"
-    # second way: Decimal
-    with localcontext() as c:
-        c.prec = 28
-        env_d = {n: Decimal(p[n]) * units.factor(mv[n]["yksikko"], Decimal) for n in mv}
-        xd = evaluate(formula, env_d, Decimal) / units.factor(ans["yksikko"], Decimal)
-    rs, rq, ulp_exp = round_sn(xd, sn)
-    rf, ulp, frac = round_fraction(x, sn)
-    if abs(frac - Fraction(1, 2)) < TIE: return None, "tasapeli"
-    if Fraction(rs) != rf: raise Fail(f"laskentatavat eroavat: Decimal {rs}, Fraction {to_decimal(rf)} ({p})")
-    if ulp_exp > 0 and not (variant.get("kymmenpotenssit") and abs(rf) >= LARGE): return None, "monitulkintainen-vastaus"
-    if any(Fraction(v) == rf for v in p.values()): return None, "sama-kuin-lahtoarvo"
-    given = {n: Fraction(v) for n, v in p.items()}
+    if unrounded:   # the exact value, with as many decimals as the most precise number the formula uses
+        places = max([decimals_of(given_s[n]) for n in names_of(formula)] or [0])
+        rs = exact_string(x, places)
+        rf, ulp, frac = x, Fraction(1, 10 ** places), Fraction(0)
+    else:
+        # second way: Decimal
+        with localcontext() as c:
+            c.prec = 28
+            env_d = {n: Decimal(v) * units.factor(units_of[n], Decimal) for n, v in given_s.items()}
+            xd = evaluate(formula, env_d, Decimal) / units.factor(ans["yksikko"], Decimal)
+        rs, rq, ulp_exp = round_sn(xd, sn)
+        rf, ulp, frac = round_fraction(x, sn)
+        if abs(frac - Fraction(1, 2)) < TIE: return None, "tasapeli"
+        if Fraction(rs) != rf: raise Fail(f"laskentatavat eroavat: Decimal {rs}, Fraction {to_decimal(rf)} ({p})")
+        if ulp_exp > 0 and not (variant.get("kymmenpotenssit") and abs(rf) >= LARGE): return None, "monitulkintainen-vastaus"
+        if any(Fraction(v) == rf for v in p.values()): return None, "sama-kuin-lahtoarvo"
+    given = {n: Fraction(v) for n, v in given_s.items()}
     for r in variant.get("rajoitteet") or []:
         op, a, b = parse_constraint(r)
         env = {**given, "vastaus": rf}
@@ -688,6 +736,8 @@ def make_instance(units, variant, values, ctx_id=None):
     # dimension round trip: the rounded answer in its own unit is the SI quantity divided by the unit's factor
     if evaluate(formula, env_f, Fraction) != x * units.factor(ans["yksikko"], Fraction): raise Fail("paluumuunnos ei täsmää")
     accept = ulp / 2 if ans["tarkistus"] == "tarkka" else max(Fraction(2, 100) * rf, ulp / 2)
+    # a count (unrounded and checked exactly) has no acceptance window: a wrong value only has to be more than 5 % off (B 1263's constraint)
+    count = unrounded and ans["tarkistus"] == "tarkka"
     mist = []
     for e in variant.get("virheet") or []:
         try:
@@ -695,12 +745,12 @@ def make_instance(units, variant, values, ctx_id=None):
         except Fail:
             return None, "virhe-maarittelematon"
         if ev <= 0: return None, "virhe-maarittelematon"
-        es, eq, _ = round_sn(to_decimal(ev), sn)
+        es = exact_string(ev, places) if unrounded else round_sn(to_decimal(ev), sn)[0]
         mist.append((e["id"], es, Fraction(es)))
     for i, (_, _, a) in enumerate(mist):
-        if abs(a - rf) <= SEPARATION * accept: return None, "virhe-lahella-oikeaa"
-        if any(abs(a - b) <= max(accept, Fraction(2, 100) * max(a, b)) for _, _, b in mist[:i]): return None, "virheet-eivat-erotu"   # the page gives a mistake 2 % of its own value (rutiini.js)
-    inst = {"k": ctx_id, "p": p, "a": rs, "sn": sn, "m": [{"id": i, "a": s} for i, s, _ in mist]}
+        if abs(a - rf) <= (Fraction(5, 100) * rf if count else SEPARATION * accept): return None, "virhe-lahella-oikeaa"
+        if any(abs(a - b) <= max(0 if count else accept, Fraction(2, 100) * max(a, b)) for _, _, b in mist[:i]): return None, "virheet-eivat-erotu"   # the page gives a mistake 2 % of its own value (rutiini.js)
+    inst = {"k": ctx_id, "p": given_s, "a": rs, "sn": sn, "m": [{"id": i, "a": s} for i, s, _ in mist]}
     inst["_tie"] = float(abs(frac - Fraction(1, 2)))     # build-time only (selection); removed before output
     inst["_x"] = rf
     return inst, None
@@ -780,9 +830,9 @@ def generate_variant(units, tpl, variant):
         row = {"id": f"{tpl['id']}#{variant['id']}#{i:04d}", **{k: v for k, v in inst.items() if not k.startswith("_")}}
         if variant.get("kymmenpotenssit"):
             mv = variant["muuttujat"]
-            row["p"] = {k: shown(v, mv[k]["sn"] if isinstance(mv[k]["sn"], int) else count_sn(v) or 1) for k, v in row["p"].items()}
+            row["p"] = {k: shown(v, mv[k]["sn"] if isinstance(mv[k]["sn"], int) else count_sn(v) or 1) if k in mv else v for k, v in row["p"].items()}
             if variant["tyyppi"] != "valinta":
-                row["a"] = shown(row["a"], row["sn"])
+                if row["sn"]: row["a"] = shown(row["a"], row["sn"])
                 row["m"] = [{**m, "a": shown(m["a"], row["sn"])} for m in row["m"]]
         out.append(row)
     report = {"variantti": variant["id"], "ruudukko": grid_total, "jai": survivors, "valittu": len(out), "pudotettu": dropped,
@@ -803,6 +853,7 @@ def build(tpl, units):
             entry = {"variantti": variant["id"], "paino": variant["paino"], "tarkistus": variant["vastaus"]["tarkistus"], "yksikko": variant["vastaus"]["yksikko"], "ilmentymat": rows}
         pic = picture(variant, tpl["kurssi"])
         if pic: entry["kuva"] = pic
+        if variant.get("nappaimisto"): entry["nappaimisto"] = variant["nappaimisto"]
         table.append(entry)
         reports.append(rep)
     check_tests(tpl, units)
@@ -815,7 +866,7 @@ def check_tests(tpl, units):
     for t in tpl["testit"]:
         variant = by[t["variantti"]]
         if set(t["syote"]) != set(variant["muuttujat"]): raise Fail(f"testi {t['syote']}: muuttujat eivät täsmää")
-        inst, why = make_instance(units, variant, t["syote"])
+        inst, why = make_instance(units, variant, t["syote"], t.get("konteksti"))
         if not inst: raise Fail(f"testi {t['variantti']} {t['syote']}: ilmentymä pudotettiin ({why})")
         if inst["a"] != t["vastaus"]: raise Fail(f"testi {t['variantti']} {t['syote']}: generaattori antoi {inst['a']}, käsin laskettu {t['vastaus']}")
 

@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "nimi": "Amount of substance and number of particles",
+ "variantit": {
+  "lukumaara": {
+   "tilanne": {
+    "h2o": "A sample contains ${{n}}\\,\\text{mol}$ of water $\\ce{H2O}$.",
+    "co2": "A sample contains ${{n}}\\,\\text{mol}$ of carbon dioxide $\\ce{CO2}$.",
+    "nh3": "A sample contains ${{n}}\\,\\text{mol}$ of ammonia $\\ce{NH3}$.",
+    "fe": "A sample contains ${{n}}\\,\\text{mol}$ of iron $\\ce{Fe}$.",
+    "cu": "A sample contains ${{n}}\\,\\text{mol}$ of copper $\\ce{Cu}$."
+   },
+   "kysymys": {
+    "h2o": "How many molecules are there in it? Write the power of ten with the letter e: for example, $4.50\\cdot 10^{20}$ is written 4.50e20.",
+    "co2": "How many molecules are there in it? Write the power of ten with the letter e: for example, $4.50\\cdot 10^{20}$ is written 4.50e20.",
+    "nh3": "How many molecules are there in it? Write the power of ten with the letter e: for example, $4.50\\cdot 10^{20}$ is written 4.50e20.",
+    "fe": "How many atoms are there in it? Write the power of ten with the letter e: for example, $4.50\\cdot 10^{20}$ is written 4.50e20.",
+    "cu": "How many atoms are there in it? Write the power of ten with the letter e: for example, $4.50\\cdot 10^{20}$ is written 4.50e20."
+   },
+   "ratkaisu": {
+    "h2o": [
+     "**Given and asked.** Given: $n(\\ce{H2O})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{H2O})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}} \\\\[6pt] & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
+     "**Answer.** $N(\\ce{H2O})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** One mole has $6.022\\cdot 10^{23}$ particles. The count has to be larger than that exactly when the amount is over $1\\,\\text{mol}$."
+    ],
+    "co2": [
+     "**Given and asked.** Given: $n(\\ce{CO2})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{CO2})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}} \\\\[6pt] & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
+     "**Answer.** $N(\\ce{CO2})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** One mole has $6.022\\cdot 10^{23}$ particles. The count has to be larger than that exactly when the amount is over $1\\,\\text{mol}$."
+    ],
+    "nh3": [
+     "**Given and asked.** Given: $n(\\ce{NH3})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{NH3})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}} \\\\[6pt] & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
+     "**Answer.** $N(\\ce{NH3})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** One mole has $6.022\\cdot 10^{23}$ particles. The count has to be larger than that exactly when the amount is over $1\\,\\text{mol}$."
+    ],
+    "fe": [
+     "**Given and asked.** Given: $n(\\ce{Fe})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{Fe})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
+     "**Answer.** $N(\\ce{Fe})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** One mole has $6.022\\cdot 10^{23}$ particles. The count has to be larger than that exactly when the amount is over $1\\,\\text{mol}$."
+    ],
+    "cu": [
+     "**Given and asked.** Given: $n(\\ce{Cu})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{Cu})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
+     "**Answer.** $N(\\ce{Cu})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** One mole has $6.022\\cdot 10^{23}$ particles. The count has to be larger than that exactly when the amount is over $1\\,\\text{mol}$."
+    ]
+   }
+  },
+  "ainemaara": {
+   "tilanne": {
+    "h2o": "A sample contains ${{N}}$ water molecules.",
+    "co2": "A sample contains ${{N}}$ carbon dioxide molecules.",
+    "nh3": "A sample contains ${{N}}$ ammonia molecules.",
+    "fe": "A sample contains ${{N}}$ iron atoms.",
+    "cu": "A sample contains ${{N}}$ copper atoms."
+   },
+   "kysymys": {
+    "h2o": "How many moles of water are there in the sample?",
+    "co2": "How many moles of carbon dioxide are there in the sample?",
+    "nh3": "How many moles of ammonia are there in the sample?",
+    "fe": "How many moles of iron are there in the sample?",
+    "cu": "How many moles of copper are there in the sample?"
+   },
+   "ratkaisu": {
+    "h2o": [
+     "**Given and asked.** Given: $N(\\ce{H2O})={{N}}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the amount of substance $n(\\ce{H2O})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}}$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}}=\\dfrac{ {{N}} }{ 6.022\\cdot 10^{23}\\,\\text{1/mol} }$",
+     "**Answer.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** If there are fewer particles than the Avogadro constant's number, the amount is under $1\\,\\text{mol}$, otherwise over."
+    ],
+    "co2": [
+     "**Given and asked.** Given: $N(\\ce{CO2})={{N}}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the amount of substance $n(\\ce{CO2})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}}$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}}=\\dfrac{ {{N}} }{ 6.022\\cdot 10^{23}\\,\\text{1/mol} }$",
+     "**Answer.** $n(\\ce{CO2})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** If there are fewer particles than the Avogadro constant's number, the amount is under $1\\,\\text{mol}$, otherwise over."
+    ],
+    "nh3": [
+     "**Given and asked.** Given: $N(\\ce{NH3})={{N}}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the amount of substance $n(\\ce{NH3})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}}$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}}=\\dfrac{ {{N}} }{ 6.022\\cdot 10^{23}\\,\\text{1/mol} }$",
+     "**Answer.** $n(\\ce{NH3})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** If there are fewer particles than the Avogadro constant's number, the amount is under $1\\,\\text{mol}$, otherwise over."
+    ],
+    "fe": [
+     "**Given and asked.** Given: $N(\\ce{Fe})={{N}}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the amount of substance $n(\\ce{Fe})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}}$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}}=\\dfrac{ {{N}} }{ 6.022\\cdot 10^{23}\\,\\text{1/mol} }$",
+     "**Answer.** $n(\\ce{Fe})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** If there are fewer particles than the Avogadro constant's number, the amount is under $1\\,\\text{mol}$, otherwise over."
+    ],
+    "cu": [
+     "**Given and asked.** Given: $N(\\ce{Cu})={{N}}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the amount of substance $n(\\ce{Cu})$.",
+     "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
+     "**Formula.** $n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}}$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}}=\\dfrac{ {{N}} }{ 6.022\\cdot 10^{23}\\,\\text{1/mol} }$",
+     "**Answer.** $n(\\ce{Cu})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures, so the answer has $3$ too.",
+     "**Reasonableness.** If there are fewer particles than the Avogadro constant's number, the amount is under $1\\,\\text{mol}$, otherwise over."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "jako": "You divided the amount of substance by the Avogadro constant. The number of particles is found by multiplying.",
+  "kerto": "You multiplied the number by the Avogadro constant. The amount of substance is the number divided by the Avogadro constant."
+ }
+}
