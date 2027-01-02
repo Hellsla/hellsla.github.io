@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e63d43007f11d512
+CONTENT-HASH: 993b53b8ce2a6710
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: the changed intro of the prediction-1 experiment. The distance travelled and the greatest displacement of P are what the measure list records (xFront, dyMax, dxMax); frequency and tension stay constant.
+batch delta review: the split sentences keep the instruction; the wave speed in the sim is 2.0 m/s at high tension, so λ = 4.0 m at 0.5 Hz.

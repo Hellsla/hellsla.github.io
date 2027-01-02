@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a313dcf3de6207f6
+CONTENT-HASH: 93593b988ec40c19
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] inquiry.json, experiment 2 — the term "otekohta" dropped out ("se vaikuttaa kohdassa d") — "voima on F = 200 N ja otekohta d = 0,40 m".
 
 ## Checked
-- Batch delta review: inquiry.json L272, "saman mutterin ... avausyritykset": precise and idiomatic.
+batch delta review: both/all experiment cards at 390 px (exp-*-390-1): changed Finnish natural, wraps cleanly, "Paina Alkutila" matches the visible button.

@@ -184,3 +184,9 @@ Uudet tehtävät, tekstit ja turvallisuusohjeet opettajalle ennen julkaisua. Ryh
 ## 124. CI:n `plan`-työn nopeutus (koordinaattori 2026-12-30)
 Varattu: claude/124-ci-plan-nopeutus
 `plan` rakentaa pään ja vertailukohdan sivuston rinnakkain samalla koneella (ajo 52794511456: noin 48 min), ja muut työt odottavat sitä. Lyhennetään poistamatta yhtään testiä tai tarkistusta. Jaettu muutos, yhdistetään yksin. Ensimmäinen korjaus (#2259): `build.py` 2237 s → 706 s istunnossa. Jäljellä: seuraavat hitaat kohdat, sitten tarvittaessa töiden jako; docs-ohitusehdotus odottaa opettajaa (`docs/audits/2026-12-30-124-ci-plan/README.md`).
+
+## 125. KE1:n puuttuvat osat (opettaja 2027-01-01; järjestys `docs/audits/2026-12-31-ke-edistyminen/puuttuva-sisalto.md`)
+Ensin ehdotukset opettajalle (`docs/audits/2027-01-01-ke1-vihjeet-kortit/`); mitään opiskelijoille näkyvää ei julkaista eikä yhdistetä ennen opettajan hyväksyntää.
+- 125.3 Rutiiniharjoitukset (ei aloitettu).
+- 125.4 Sovella itsenäisesti (ei aloitettu).
+- 125.5 Esimerkkikoe (ei aloitettu).

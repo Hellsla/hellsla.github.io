@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0946f97a299b9b9c
+CONTENT-HASH: c8b36334469a0d0c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: "Both fields are on the same line" and "Using your tables" are right: the values come from the model, so the old "measured" and "measurements" were wrong. The ratio 30.0 : 2.9 = 10.3 and the answer about 10 are unchanged and right. Teacher-approved text and figures were not judged. Hash identical at the start and the end.
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked.

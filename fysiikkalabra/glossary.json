@@ -6396,5 +6396,77 @@
     ],
     "see_also": [],
     "locked": false
+  },
+  {
+    "term": "kemikaali",
+    "definition": "Mikä tahansa aine tai seos. Sana ei tarkoita, että aine olisi myrkyllinen.",
+    "lessons": [
+      "ke1-1"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "lähteen arviointi",
+    "definition": "Kysytään, kuka julkaisee, miksi, milloin se on päivitetty ja löytyykö sama tieto muualta.",
+    "lessons": [
+      "ke1-2"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "sentrifugointi",
+    "definition": "Näyteputkia pyöritetään nopeasti, jolloin kiinteä aine painuu putken pohjalle.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "$R_\\mathrm{f}$-arvo",
+    "definition": "Kromatografiassa aineen kulkema matka jaettuna liuottimen kulkemalla matkalla.",
+    "lessons": [
+      "ke1-6"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "yhdisteen moolimassa",
+    "definition": "Kaavan atomien moolimassojen summa; alaindeksit ja sulut huomioidaan.",
+    "lessons": [
+      "ke1-7"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "kidevesi",
+    "definition": "Yhdisteen rakenteeseen sitoutuneet vesimolekyylit, jotka lasketaan mukaan moolimassaan.",
+    "lessons": [
+      "ke1-7"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "tilavuusprosentti",
+    "definition": "Kertoo, kuinka monta prosenttia liuoksen tilavuudesta on liuennutta ainetta.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [],
+    "locked": false
+  },
+  {
+    "term": "ppm",
+    "definition": "Miljoonasosa: massoista laskettuna 1 mg ainetta yhdessä kilogrammassa seosta.",
+    "lessons": [
+      "ke1-8"
+    ],
+    "see_also": [],
+    "locked": false
   }
 ]

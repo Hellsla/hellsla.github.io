@@ -106,7 +106,8 @@
     const all = records();
     const head = el('div', 'oh-head'), h = el('h3', null, map.title), x = el('button', 'oh-close'), goals = el('div', 'oh-goals');
     x.innerHTML = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-    h.id = 'oh-goal-h'; h.tabIndex = -1; x.type = 'button'; x.id = 'oh-goal-close'; x.setAttribute('aria-label', String(L.siirto_qr_close || '')); x.addEventListener('click', close);   // the id: a redraw gives the focus back
+    h.id = 'oh-goal-h'; h.tabIndex = -1; x.id = 'oh-goal-close'; x.type = 'button';   // an id on both: a redraw gives the focus back (focusin below)
+    x.setAttribute('aria-label', String(L.siirto_qr_close || '')); x.addEventListener('click', close);
     panel.setAttribute('role', 'region'); panel.setAttribute('aria-labelledby', h.id);
     head.append(h, x); goals.append(...ch.goals.slice(0, map.goals.length).map((text, i) => goalRow(ch, map, i + 1, text, all)));
     panel.replaceChildren(head, goals);

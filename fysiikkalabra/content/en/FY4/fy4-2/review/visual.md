@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 791360b9a2f1f229
+CONTENT-HASH: 7c40a38acce57db0
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] figure 3 (two carts), 390 and 1280 px: the dashed divider runs through the tops of the letters of "decelerating motion, frames 1 s apart"; move the lower heading or the rule a few units.
+- [Minor] inquiry.json, experiment 1 — two sentences in a row now start with "Then" — "Afterwards, record the position and velocity …".
 
 ## Checked
-batch delta review: sim-390, fig-1–6, 8–12, 15, fig-row-1280, open Predict, opened conclusion and runway solution at 390 px.
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button; figure captures (fig-*-390) for the changed figures and labels: legible, English labels, nothing clipped. Update: "Then press Start" wording fix judged from git diff.

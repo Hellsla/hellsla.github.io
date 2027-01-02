@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 137319501fc5b081
+CONTENT-HASH: e5ef273a4f324c0c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: lesson.md L117, "jousituksessa ... jousessa": natural, parallel forms.
+batch delta review: both/all experiment cards at 390 px (exp-*-390-1): changed Finnish natural, wraps cleanly, "Paina Alkutila" matches the visible button.
