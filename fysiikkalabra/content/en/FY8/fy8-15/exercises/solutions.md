@@ -507,4 +507,4 @@ $$, so the kinetic energy of the pion pays for the mass of the new particles.
 
 **Principle:** In beta plus decay a proton of the nucleus changes into a neutron, and charge is conserved.
 
-**Model answer:** A proton $uud$ changes into a neutron $udd$, so one $u$ quark changes into a $d$ quark. The mediator particle is a $W^+$ boson, which changes into a positron and a neutrino. The atomic number of the nucleus decreases by one.
+**Model answer:** A proton $uud$ changes into a neutron $udd$, so one $u$ quark changes into a $d$ quark. The charge of the quark changes from $+\tfrac{2}{3}e$ to $-\tfrac{1}{3}e$, that is, it decreases by $e$. Charge is conserved, so the charge of the mediator particle is $+e$. The mediator particle is a $W^+$ boson, which changes into a positron and a neutrino. The atomic number of the nucleus decreases by one.

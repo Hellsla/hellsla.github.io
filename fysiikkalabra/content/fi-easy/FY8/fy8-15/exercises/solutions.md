@@ -475,4 +475,4 @@ $$. Pionin liike-energia siis maksaa uusien hiukkasten massan.
 
 **Periaate:** Beeta plus -hajoamisessa ytimen protoni muuttuu neutroniksi, ja varaus säilyy.
 
-**Mallivastaus:** Protoni $uud$ muuttuu neutroniksi $udd$, joten yksi $u$-kvarkki muuttuu $d$-kvarkiksi. Välittäjähiukkanen on $W^+$-bosoni, joka muuttuu positroniksi ja neutriinoksi. Ytimen järjestysluku pienenee yhdellä.
+**Mallivastaus:** Protoni $uud$ muuttuu neutroniksi $udd$, joten yksi $u$-kvarkki muuttuu $d$-kvarkiksi. Kvarkin varaus muuttuu $+\tfrac{2}{3}e$:stä $-\tfrac{1}{3}e$:hen eli pienenee $e$:n verran. Varaus säilyy, joten välittäjähiukkasen varaus on $+e$. Välittäjähiukkanen on $W^+$-bosoni, joka muuttuu positroniksi ja neutriinoksi. Ytimen järjestysluku pienenee yhdellä.
