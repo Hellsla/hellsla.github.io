@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e46984f7592e893e
+CONTENT-HASH: 9274e8896f007af4
 
 ## Blocking
 
@@ -7,5 +7,5 @@ CONTENT-HASH: e46984f7592e893e
 - None.
 
 ## Checked
-- fy8-11-L2-10 mallivastaus: ketju alkaa suureesta "osuus", yksiköt mukana; 12/820 = 1,5 %.
-- Uusi johdantolause on luontevaa ja selkeää suomea.
+- Diff only: "kivihiilivoiman päästöistä" is consistent in the answer, the correct choice and the model answer.
+- Numbers unchanged; wording clear for an S2 reader.

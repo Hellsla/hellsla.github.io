@@ -525,6 +525,6 @@ $$
 
 **Substitution:** $d_\text{B} = 80\,\text{cm} - 22\,\text{cm} = 58\,\text{cm}$ and $\Delta t = \tfrac{58\,\text{cm} - 22\,\text{cm}}{30\,\text{cm/ns}} = 1.2\,\text{ns}$.
 
-**Answer:** detector A detects its photon about $1.2\,\text{ns}$ earlier, two significant figures like the distances $80\,\text{cm}$ and $22\,\text{cm}$.
+**Answer:** detector A detects its photon about $1.2\,\text{ns}$ earlier, two significant figures like the two given distances.
 
 **Reasonableness:** A is closer to the source, so its photon arrives first. The whole $80\,\text{cm}$ takes only about $2.7\,\text{ns}$, and the difference is smaller than that.
