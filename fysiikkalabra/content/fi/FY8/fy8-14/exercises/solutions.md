@@ -492,7 +492,7 @@ $$
 
 **Periaate:** Annihilaation fotonit lähtevät lähes vastakkaisiin suuntiin, joten ne määräävät suoran, jolla annihilaatio tapahtui.
 
-**Mallivastaus:** Laite päättelee, että annihilaatio tapahtui jossakin ilmaisimien välisellä janalla. Koska aikaeroa ei mitata, kohtaa janalla ei saada. Tarvitaan paljon havaintolinjoja eri suunnista, jotta kuva voidaan laskea.
+**Mallivastaus:** Laite päättelee, että annihilaatio tapahtui jossakin ilmaisimien välisellä janalla. Koska aikaeroa ei mitata, annihilaatiokohtaa janalla ei saada selville. Tarvitaan paljon havaintolinjoja eri suunnista, jotta kuva voidaan laskea.
 
 ## fy8-14-L2-10
 **Annettu:** ilmaisimien väli $L = 80\,\text{cm}$, etäisyys ilmaisimesta A $d_\text{A} = 22\,\text{cm}$, valon nopeus $c = 30\,\tfrac{\text{cm}}{\text{ns}}$

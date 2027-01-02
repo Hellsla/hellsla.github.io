@@ -1,14 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 86d1f1fd7d151d28
+VERDICT: FAIL
+CONTENT-HASH: 4f4a5ca4a389d976
 
 ## Blocking
-(none)
+- [Major] task 15-11 (fy8-15-L1-11), hint — "Miksi yhden kvarkin on täytynyt muuttua?" reads as "Why must one quark have changed?" (the Finnish source asks which: "Mikä …") — the hint asks the wrong thing — "Minkä kvarkin on täytynyt muuttua, ja miksi kvarkiksi?"
 
 ## Polish
-- [Minor] 15-22 and 15-23 solutions, open-exercises-L3-1280 (text not in this diff): after the boxed answer the explanation starts on its own line with a semicolon ("; vähennys …") — write the explanation as a sentence of its own: "**Vastaus:** $0{,}797\,\text{MeV}$. Vähennys …".
+- [Minor] task 15-11, feedback — "Miinus-hajoamisessa" — "Beeta miinus -hajoamisessa".
 
 ## Checked
-- Delta: all L2 and L3 open-exercise captures at 1280 (37,841 MeV answer, Omegabaryoni, vety-ytimeen, antileptoni, particle table); figure description diff read.
+- Delta: own element captures of the built preview (fi-easy) at 360 px, hints, feedback, answer and solution open: fy8-15-L1-11, fy8-15-L2-09.
+- No KaTeX errors, card overflow or horizontal page overflow. No 1280 px capture.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 3 · accessibility 5

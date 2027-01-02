@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 86d1f1fd7d151d28
+CONTENT-HASH: 4f4a5ca4a389d976
+SCOPE: delta added-exercise from 86d1f1fd7d151d28 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta: the $\Lambda^0$ answer $37{,}841\,\text{MeV}$ agrees with the data, the solution and the stated precision.
-- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct.
-- Approved figure descriptions read in plain Finnish and give no task answer.
+- fy8-15-L1-11 and L2-09: charges, options, feedback, model answers.
+- Fit with the set: no repeat of the worked example.
+- 1280 px capture of the added task(s): nothing clipped.

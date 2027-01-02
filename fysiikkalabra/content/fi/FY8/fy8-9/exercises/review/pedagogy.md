@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: f31230ed19977a8b
+CONTENT-HASH: 46675d2712afc4af
+SCOPE: delta added-exercise from f31230ed19977a8b base 9c37f44451b9
 
 ## Blocking
 
@@ -7,4 +8,5 @@ CONTENT-HASH: f31230ed19977a8b
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+- L1-10 and L2-12: taught in Kaava and misconception, distractors are real misconceptions, no repeat of L1-06.
+- Levels, solutions, Finnish, captures.

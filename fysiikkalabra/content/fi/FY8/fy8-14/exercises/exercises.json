@@ -153,12 +153,12 @@
         },
         {
           "text": "Annihilaatiokohdan paikka selviää täsmälleen, koska fotonit lähtevät vastakkaisiin suuntiin.",
-          "feedback": "Suunnat kertovat linjan, eivät kohtaa linjalla."
+          "feedback": "Suunnista selviää linja, mutta ei se, missä kohdassa linjaa annihilaatio tapahtui."
         }
       ],
       "figure": "fy8-14/koinsidenssi",
       "hints": [
-        "Piirrä kaksi vastakkaisiin suuntiin lähtevää fotonia eri kohdista samalta suoralta."
+        "Piirrä suora. Valitse siltä useita kohtia ja piirrä jokaisesta kaksi vastakkaisiin suuntiin lähtevää fotonia."
       ]
     }
   ],
@@ -341,7 +341,7 @@
         },
         {
           "value": 0.6,
-          "feedback": "Otit mukaan vain lähteen etäisyyden janan keskipisteestä. Kuinka paljon pidemmän matkan B:n fotoni kulkee kuin A:n fotoni?"
+          "feedback": "Käytit matkaerona vain annihilaatiokohdan etäisyyttä janan keskipisteestä. Kuinka paljon pidemmän matkan B:n fotoni kulkee kuin A:n fotoni?"
         }
       ],
       "figure": "fy8-14/saapumisero",

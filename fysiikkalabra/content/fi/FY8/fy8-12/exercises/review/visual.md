@@ -1,11 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 2a00d19539cd444c
+VERDICT: FAIL
+CONTENT-HASH: cf60920b9d3e3b63
 
 ## Blocking
-(none)
+- [Major] fy8-12-L2-10, third option (open-exercises-L2-1280-12) — "DNA säteilee itse itseään myöhemmin" is ungrammatical ("säteillä" takes no such object) — clumsy Finnish in an answer option is a finding — write "Gammasäteily tekee DNA:sta radioaktiivista, ja DNA säteilyttää myöhemmin itse itseään." (meaning of the approved text unchanged).
 
 ## Polish
-(none)
 
 ## Checked
-batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography. Model answer c) covers the new request.
+- open-exercises-L2-1280-12, -13 (fy8-12-L2-10: task, options, feedback, hint, answer, solution).
+- The 360 px layout rests on the packet's clean check_layout result.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

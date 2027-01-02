@@ -652,4 +652,4 @@ This nuclide would be safe in a couple of days, but the half-life of plutonium-2
 
 **Principle:** A claim about emissions is checked by comparing life-cycle emissions per kilowatt-hour produced.
 
-**Model answer:** $$\tfrac{12}{820} \approx 0.015 = 1.5\,\%$$ The emissions of nuclear power are therefore about $1.5\,\%$ of the emissions of coal, so the claim is wrong. Nuclear power has other risks, such as spent fuel and rare serious accidents, but they are a different matter from climate emissions.
+**Model answer:** Let us calculate the emissions of nuclear power as a share of those of coal power: $$\text{share} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0.015 = 1.5\,\%$$ The emissions of nuclear power are therefore about $1.5\,\%$ of the emissions of coal, so the claim is wrong. Nuclear power has other risks, such as spent fuel and rare serious accidents, but they are a different matter from climate emissions.

@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 64d94b2934288daa
-
-Round: 1
+CONTENT-HASH: eb589278c6be998e
+SCOPE: delta added-exercise from 64d94b2934288daa base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, L2-08 and L2-09: the wider tolerances (±0,18 cm; ±16 min) fit the stated reading precision of the graphs and do not admit a listed mistake value.
-- Delta, mammography count-rate solution: the recalculated intermediate values lead to the same 12,11 mm.
-- Delta, FDG answer: two significant figures, justified by the reading precision, can be followed.
-- Hash identical at start and end.
+- Delta fy8-14-L1-10: distinct from L1-06 (why a positron); figure shows only the two detectors, no line or source.
+- Delta fy8-14-L2-10: figure gives 22 cm and 80 cm, no times; 1.2 ns correct; mistake values 0.73, 1.9 and 0.6 ns have matching feedback.
+- Solutions followable; both captures legible and unclipped.
