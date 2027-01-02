@@ -1,15 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 6f2d625689de5102
+VERDICT: PASS
+CONTENT-HASH: 9be482cabc71f89a
+SCOPE: delta added-exercise from 0f15c47d7aeac2c2 base 9c37f44451b9
 
 ## Blocking
-- [Major] fy5-9-L2-10, task question — "How many periods must the student measure at least in one go?" has "at least" in a non-English position (a word-for-word translation) — the question must read naturally — "What is the minimum number of periods the student must time in one go?"
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta, added L1-11, L2-10 only: own 360 px element captures of the current preview/en cards (hints, answers, solutions and all choice feedback open); no clipping, overflow or KaTeX error.
-- Numeric mistake feedback (fy5-9) judged from the packet text. Packet contact sheets not opened; whole-set reading judged from level and order.
+- Delta, L1-11 and L2-10: own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
+- Previous Major (L2-10 question wording) is fixed: "What is the smallest number of periods the student must time in one go?"
+- Packet captures open-exercises-1280-9, L2-1280-11 for the surrounding layout.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 (English text) · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3324d1825226a2b8
-SCOPE: delta added-exercise from ce9e915ff2029046 base 9c37f44451b9
+CONTENT-HASH: 4b0865cee5d71dcf
 
 ## Blocking
 none
@@ -9,6 +8,4 @@ none
 none
 
 ## Checked
-- L2-08: amplitude 3.0 cm, period 1.20 s and all distractor values recomputed, correct.
-- Solution followable; level 2 data/model task fits, no repeat in the set list.
-- Judged from the packet; no capture opened.
+- Reworded feedback and reasonableness check: same numbers, clearer, followable.

@@ -1,15 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: efb2eeae7efe6e40
+VERDICT: PASS
+CONTENT-HASH: aefcaf54d36845ab
+SCOPE: delta added-exercise from ad2b6453aa28a6cb base 9c37f44451b9
 
 ## Blocking
-- [Major] fy5-10-L1-11, solutions.md Mallivastaus — "Todellisessa veden pinta-aallossa voi lisäksi olla pientä kuljetusta aallon suuntaan." is translated-sounding and does not say what is transported, right after "Aalto kuljettaa energiaa, ei ainetta" — a student cannot tell whether water or energy is meant — "Todellisessa veden pinta-aallossa vesi voi lisäksi kulkeutua hieman aallon etenemissuuntaan."
+- none
 
 ## Polish
-- [Minor] fy5-10-L1-11 stem — the task ends in an instruction, not the question — "... lehti nousee ja laskee paikallaan. Tarkastele ideaalista aaltomallia. Mitä aalto kuljettaa lehden ohi rantaan?"
+- [Minor] fy5-10-L1-11 stem — the task ends in an instruction after the question — "... lehti nousee ja laskee paikallaan. Tarkastele ideaalista aaltomallia. Mitä aalto kuljettaa lehden ohi rantaan?"
 
 ## Checked
-- fy5-10-L1-11, L1-12 and L2-10 rendered at 360 px from the preview page, hints, solutions and all feedbacks forced open (own captures).
-- open-exercises-1280-10, -11 and L2-1280-10, -11: new cards beside their neighbours; layout and typography fine, the set reads as one.
+- Delta, L1-11, L1-12, L2-10: own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
+- Previous Major (L1-11 Mallivastaus) is fixed: "vesi voi lisäksi kulkeutua hieman aallon etenemissuuntaan".
+- Packet captures open-exercises-1280-10, L2-1280-10 for the surrounding layout.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

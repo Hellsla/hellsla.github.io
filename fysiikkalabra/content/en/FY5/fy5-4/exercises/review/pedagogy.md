@@ -1,13 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 6110eb428e237ba9
+VERDICT: PASS
+CONTENT-HASH: 8617625dd9161f29
+SCOPE: delta added-exercise from 30cf0c8f89b6a45c base 9c37f44451b9
 
 ## Blocking
-- content/en/FY5/fy5-4/exercises/exercises.json:136 and content/en/FY5/fy5-4/exercises/exercises.json:365 — the new tasks say "normal acceleration" (also content/en/FY5/fy5-4/exercises/solutions.md:381, content/en/FY5/fy5-4/exercises/solutions.md:386), but the chapter and the other exercises say "centripetal acceleration"; the student meets an unexplained second term — use "centripetal acceleration" in stems, feedback and solutions.
+none
 
 ## Polish
-- content/en/FY5/fy5-4/exercises/exercises.json:136 — "Upwards/Downwards" in a top view can be read as towards the sky — "Towards the top of the figure" / "Towards the bottom of the figure".
-- content/en/FY5/fy5-4/exercises/exercises.json:136 — close to L1-07 (direction of acceleration in a bend); acceptable as the figure version.
+- content/en/FY5/fy5-4/exercises/exercises.json (fy5-4-L1-09) — "Upwards./Downwards." in a top view can be read as towards the sky — "Towards the top of the figure." / "Towards the bottom of the figure."
 
 ## Checked
-- L1-09 and L2-10: physics, feedback and solutions correct; levels acceptable.
-- ex-ympyra: legible, velocity only, no acceleration disclosed.
+- Earlier Blocking fixed: both tasks and solutions say "centripetal acceleration".
+- L1-09, L2-10: physics, feedback and solutions correct; levels and progression fit.
+- Judged from the packet; no capture opened.

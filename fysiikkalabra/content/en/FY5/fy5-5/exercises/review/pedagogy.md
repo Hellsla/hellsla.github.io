@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: a1eabb6e70838762
+VERDICT: PASS
+CONTENT-HASH: f59cd196e31f14ca
+SCOPE: delta added-exercise from 4a4f68e5a2952f41 base 9c37f44451b9
 
 ## Blocking
-- content/en/FY5/fy5-5/exercises/solutions.md:440 — the law is written F = G m1 m2 / r^2; this chapter writes the gravitational constant γ and uses G for weight (G = mg), so the student reads G as a weight — write $F = \gamma\dfrac{m_1 m_2}{r^2}$.
+none
 
 ## Polish
-- content/en/FY5/fy5-5/exercises/exercises.json:169 — close to L1-06 (equal forces); the error format justifies it only partly.
-- content/en/FY5/fy5-5/exercises/exercises.json:203 — a simpler form of L1-07 (mass doubled).
-- content/en/FY5/fy5-5/exercises/exercises.json:543 — recalling an order is level 1, not level 2 — make it level 1.
+- content/en/FY5/fy5-5/exercises/exercises.json (fy5-5-L2-11) — mainly recall of an order — would sit better at level 1.
+- content/en/FY5/fy5-5/exercises/exercises.json (fy5-5-L1-11, L1-12) — both turn on the same idea, a condensation gathering more matter — vary one later.
 
 ## Checked
-- L1-10: mass ratio 1.0e8 correct; feedbacks repair the misconceptions.
-- L1-12, L2-11: physics correct; star-formation detail not checked against the lesson text (not in the packet).
+- Earlier Blocking fixed: the L1-11 solution writes the law of gravitation with γ.
+- L1-10 to L1-12, L2-11: correct options, feedback and solutions agree; acceleration ratio 1.0e8 holds.
+- No repeat of the worked example; judged from the packet.

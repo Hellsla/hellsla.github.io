@@ -329,7 +329,7 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 ## fy5-10-L1-11
 **Find:** what the wave carries
 **Principle:** A mechanical wave is a disturbance travelling in a medium. The particles of the medium oscillate about their equilibrium positions.
-**Model answer:** A wave carries energy, not matter. The motion of the leaf shows that the water swings back and forth in place. In a real water surface wave there can also be a little transport in the direction of the wave.
+**Model answer:** A wave carries energy, not matter. The motion of the leaf shows that the water swings back and forth in place. In a real water surface wave the water can also drift slightly in the direction in which the wave travels.
 
 ## fy5-10-L1-12
 **Find:** in which situation the wave is longitudinal

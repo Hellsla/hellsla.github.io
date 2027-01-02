@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: efb2eeae7efe6e40
-SCOPE: delta added-exercise from ad2b6453aa28a6cb base 9c37f44451b9
+CONTENT-HASH: aefcaf54d36845ab
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json:178 (L1-12, third option) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "Vaakasuoran narun päätä heilautetaan ylös ja alas." (approved text: teacher's decision).
+- exercises.json:413 (L2-09, third reason; outside this diff) — "aallon koko ei riipu voimakkuudesta" is imprecise: the amplitude does depend on loudness, only the wavelength does not — "aallonpituus ei riipu voimakkuudesta". Same sentence in en and fi-easy.
+- exercises.json:201 (L1-12, third option; carried over) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "Vaakasuoran narun päätä heilautetaan ylös ja alas."
 
 ## Checked
-- L1-11: the ideal wave model is stated in the task; energy but no matter agrees with the lesson; the solution names the small real drift of surface waves. One correct option.
-- L1-12: sound in air is longitudinal; string, shaken rope and sideways-shaken spring are transverse; feedback right, also the spring's longitudinal case.
-- L2-10: the flame follows the air's to-and-fro motion along the direction of propagation, so the wave is longitudinal; steady flow and heating are rightly rejected.
-- No numeric answers among the added tasks.
+- The diff is one sentence, solutions.md L1-11: water in a real surface wave can also drift slightly in the direction of propagation. Right (a small net drift), and it now names the water as what drifts.
+- It agrees with the ideal model stated in the task, the option feedback and the lesson's summary ("ideaalinen aalto kuljettaa energiaa mutta ei ainetta").
+- No number, answer or condition changed.
+- Hash the same at the start and the end.

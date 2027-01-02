@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 78597faa95b052fc
+CONTENT-HASH: eee022fad7d9c969
+SCOPE: delta added-exercise from 78597faa95b052fc base 9c37f44451b9
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- exercises.json:404 (L3-03) — "quiet point" is a sound word, the task has water waves — "on a nodal line" (carried over).
+- exercises.json (L3-03) — "quiet point" is a sound word, the task has water waves — "on a nodal line" (carried over, not re-read).
 
 ## Checked
-- Delta, round 1: the packet's diff judged in the context of its task (L3-04); unchanged solutions were not read again.
-- L3-04 c: λ = 2.00 m at 170 Hz, so Δs = 1.00 m = λ/2 only there; at 510 Hz λ = 0.667 m and Δs = 1.5λ, destructive. The old sentence called the odd multiples "half a wavelength"; the new one is right.
-- L3-04 b: 340 Hz gives λ = 1.00 m = Δs, constructive; it is the lowest such frequency above 170 Hz.
-- L3-04 answer, tolerance and unit agree with answers.py and the Finnish set; numeric answers and tolerances of the whole set equal the Finnish ones (script comparison).
+- L1-09: the spectrum explains the difference in timbre; lightning distance, speed of sound and echo duration come from times and levels, so the distractors are wrong. One correct option.
+- L1-10: the steady sound is stated in the task, so "at the same time" is justified; bar height is amplitude; frequencies are not added to 1 200 Hz. One correct option.
+- L1-10 figure (read from its code and description): bars at 200, 400 and 600 Hz with falling heights, as in the task; the English description gives the same information.
+- L2-11: damping depends on frequency, so the dominant frequencies guide the choice; a spectrum at one point gives neither the panels' attenuation nor the source's position.
+- All three are marked Optional, as the scope note on the Fourier transform requires.
+- No numeric answers among the added tasks; answers.py runs.
 - Hash the same at the start and the end.

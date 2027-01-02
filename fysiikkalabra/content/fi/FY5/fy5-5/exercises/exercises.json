@@ -168,7 +168,7 @@
   {
    "id": "fy5-5-L1-10",
    "level": 1,
-   "text": "Kaukana avaruudessa luotain, jonka massa on $500\\,\\text{kg}$, ohittaa asteroidin, jonka massa on $5{,}0 \\cdot 10^{10}\\,\\text{kg}$. Opiskelija väittää: ”Asteroidi vetää luotainta suuremmalla voimalla, koska sen massa on suurempi.” Mikä perustelu on oikein?",
+   "text": "Kaukana avaruudessa luotain, jonka massa on $500\\,\\text{kg}$, ohittaa asteroidin, jonka massa on $5{,}0 \\cdot 10^{10}\\,\\text{kg}$. Opiskelija väittää: ”Asteroidi vetää luotainta suuremmalla voimalla, koska sen massa on suurempi.” Pitääkö väite paikkansa, ja millä perusteella?",
    "kind": [
     "concept",
     "error"
@@ -542,7 +542,7 @@
   {
    "id": "fy5-5-L2-11",
    "level": 2,
-   "text": "Missä järjestyksessä tähti syntyy kaasupilvestä?",
+   "text": "Tähti syntyy kaasupilvestä. Missä järjestyksessä vaiheet etenevät?",
    "kind": [
     "concept"
    ],

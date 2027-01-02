@@ -22,3 +22,16 @@ Kartta on tiedostossa `tavoitteet/fy5.json` (17 lukua, 51 tavoitetta, jokainen t
 
 Ilman `harjoittelu.g_fy5-*`-nimiä `lang/*.json`-tiedostoissa paneeli näyttää nimien kohdalla tyhjää. Kartta yhdistetään
 siksi vasta nimien kanssa tai niiden jälkeen.
+
+## Neljä muutosta hyväksyttyyn tekstiin (rivi B 1272, valtuutus B 910)
+
+Katselmointien löydökset. Sama merkitys on viety englantiin ja selkosuomeen.
+
+| Tehtävä | NYT | UUSI |
+|---|---|---|
+| 5-5-L1-11, Periaate | $F = G\dfrac{m_1 m_2}{r^2}$ | $F = \gamma\dfrac{m_1 m_2}{r^2}$ |
+| 5-5-L1-10, kysymys | Mikä perustelu on oikein? | Pitääkö väite paikkansa, ja millä perusteella? |
+| 5-5-L1-10, Kysytty | mikä perustelu on oikein | pitääkö väite paikkansa ja miksi |
+| 5-5-L2-11, kysymys | Missä järjestyksessä tähti syntyy kaasupilvestä? | Tähti syntyy kaasupilvestä. Missä järjestyksessä vaiheet etenevät? |
+| 5-5-L2-11, mallivastaus | Tihentymä kasvaa kaasupilveksi, jonka keskiosa luhistuu oman painonsa alla. | Kaasupilven tihentymä kasvaa, ja sen keskiosa luhistuu oman painonsa alla. |
+| 5-10-L1-11, mallivastaus | Todellisessa veden pinta-aallossa voi lisäksi olla pientä kuljetusta aallon suuntaan. | Todellisessa veden pinta-aallossa vesi voi lisäksi kulkeutua hieman aallon etenemissuuntaan. |

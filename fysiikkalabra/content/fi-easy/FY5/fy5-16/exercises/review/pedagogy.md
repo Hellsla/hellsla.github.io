@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1e7032febbd6506c
-SCOPE: delta added-exercise from 29daf9d00b03ad56 base 9c37f44451b9
+CONTENT-HASH: 2aebe6f1acbf12bc
 
 ## Blocking
-- none
+none
 
 ## Polish
-- none
+none
 
 ## Checked
-- fy5-16-L1-10: dynamic microphone, a counterpart to L1-08 (loudspeaker); the reversed-operation distractor is useful.
-- fy5-16-L2-11: battery instead of amplifier; requires reasoning about current direction.
-- Feedback repairs each misconception; solutions are followable.
-- No repeat of the worked example; wording is clear.
+- Solution now says the cone moves one way and stays there; agrees with the L2-11 correct option and feedback.

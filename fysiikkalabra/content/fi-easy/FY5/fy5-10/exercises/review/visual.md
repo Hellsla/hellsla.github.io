@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e005c5092728beed
+CONTENT-HASH: 83f249b6a916a37a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-10-L1-11 third option — in "Vettä ja lehden, jonka se vie mukanaan rantaan" the "se" is unclear — "Vettä, joka vie lehden mukanaan rantaan."
-- [Minor] solutions.md wavelength order of magnitude, Järkevyys (still open) — ranges with a bare ellipsis ("16 Hz…20 Hz") read cramped — use an en dash.
+- [Minor] fy5-10-L1-11, option "Vettä ja lehden, jonka se vie mukanaan rantaan" — "se" is unclear — "Vettä, joka vie lehden mukanaan rantaan."
 
 ## Checked
-- open-exercises-1280-10, -11 and L2-1280-10, -11 (10-11, 10-12, 10-22, solutions open).
-- Own 360 px captures of the three added exercises, everything open: no overflow or clipping.
-- "Miten päättelit vastauksesi?" judged from the diff (natural).
+- Delta (L1-11 Mallivastaus, wording): own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
+- "aallon etenemissuuntaan" is clear and matches the term used elsewhere.
+- Packet captures open-exercises-1280-10, L2-1280-10 for the surrounding layout.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

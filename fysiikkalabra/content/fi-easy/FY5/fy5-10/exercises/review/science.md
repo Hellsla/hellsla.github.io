@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7ce144fd54e2f55c
+CONTENT-HASH: 83f249b6a916a37a
 
 ## Blocking
+- none
 
 ## Polish
+- exercises.json:451 (L2-09, third reason) — "aallon koko ei riipu voimakkuudesta" is imprecise: the amplitude does depend on loudness, only the wavelength does not (the next sentence does name the wavelength) — "aallonpituus ei riipu voimakkuudesta". Same sentence in fi and en.
+- exercises.json:239 (L1-12, third option) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "Vaakasuoran narun päätä heilautetaan ylös ja alas."
 
 ## Checked
-- L1-06: `answer` ja oikean vaihtoehdon `text` yhä identtiset ("… tihentymiä ja harventumia"); palaute ja mallivastaus fysiikaltaan oikein ja sama termi kuin sanastossa.
-- Uusi L1-10: $\lambda = v/f = 5120\,\text{m/s} / 1000\,\text{Hz} = 5{,}12\,\text{m}$ (MAFY, rauta, sama arvo kuin fi-versiossa); kolme merkitsevää numeroa perusteltu; järkevyys $343/1000 = 0{,}34\,\text{m}$, suhde $\approx 15$ oikein; `lookup: MAFY` ja vihje taulukkoon.
-- Uusi L2-08: kuva `fy5-10/valokuva` (harjat 0,5, 2,0, 3,5 m) antaa $\lambda = 1{,}5\,\text{m}$; $T = \lambda/v = 0{,}50\,\text{s}$; kuva ei paljasta vastausta; tarkistus $f\lambda = 3{,}0\,\text{m/s}$ oikein.
-- L3-04: $C$ pyöristetyistä nopeuksista 21,6 / 22,5 / 22,3 / 21,5 (omalla laskulla 21,63 / 22,50 / 22,26 / 21,46), keskiarvo 22,0, $\lambda = 5{,}1\,\text{m}$.
-- Kaava-vaiheet tasattuina lohkoina: jokainen johto algebrallisesti oikein (L3-02 $\Delta t = t_\text{i} - t_\text{t}$ positiivinen).
-- Kuvatekstien "(esimerkkiaineisto)" poisto ei muuta lukuja.
-- Kaikki vastaukset laskettu uudelleen yhdellä skriptillä: sama kuin answers.py ja Sijoitus-rivit.
-- Hash 7ce144fd54e2f55c alussa ja lopussa.
+- Common mistakes: each value comes from the error its feedback names (5.333, 1.283, 9, 10, 4; 0.4, 5; 0.9333, 25.2; 0.75, 0.1738; 0.33; 2; 3, 6.667; 2550; 22); none lies inside the right answer's tolerance.
+- L2-07: the slope in $(t, d)$ is 1.50 m / 4.4 ms = 341 m/s, so 3.4·10² m/s; row quotients 333, 345, 341, 339 m/s; table, points and symbols agree.
+- L2-09: 17.2 m, order 10¹ m; distractors follow from the named errors; 16.6–21.5 m in the check; the definition of suuruusluokka fits; one correct option and one correct reason.
+- L1-11, L1-12, L2-10: one correct option each, feedback right; the drift sentence of L1-11 is right and matches the Finnish.
+- L2-02 with 1.50 Hz, L1-06 (kierrokset), L2-05, L3-04 and L3-05 wording: physics unchanged.
+- answers.py runs; answers, units, tolerances, mistake values and option order equal the Finnish set (script comparison).
+- New figure descriptions: physics right, same content as the Finnish.
+- Hash the same at the start and the end.

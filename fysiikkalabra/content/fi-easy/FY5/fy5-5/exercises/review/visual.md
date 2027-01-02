@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 5bbe1d42358fa092
+VERDICT: PASS
+CONTENT-HASH: eb019e61e9a35712
 
 ## Blocking
-- [Major] exercises/solutions.md, fy5-5-L1-11 Periaate — writes "Gravitaatiolaki $F = G\dfrac{m_1 m_2}{r^2}$", but the lesson, its formula name and the rest of this set write the constant as $\gamma$ (MAFY) — two symbols for one constant in one chapter; $G$ also reads as weight, used elsewhere in FY5 — write $F = \gamma\dfrac{m_1 m_2}{r^2}$.
+(none)
 
 ## Polish
-- [Minor] fy5-5-L2-11 question: "Missä järjestyksessä tämä tapahtuu?" Fix: "Missä järjestyksessä tähden synnyn vaiheet tapahtuvat?"
-- [Minor] for science: fy5-5-L2-11 Mallivastaus "Tihentymä kasvaa kaasupilveksi", although the question says the star is born from a gas cloud. Check; perhaps "Kaasupilven tihentymä kasvaa, ja sen keskiosa luhistuu oman painonsa alla."
+(none)
 
 ## Checked
-- Own captures at 360 px from preview/fi-easy/fy5-5.html, cards opened: L1-10, L1-11, L1-12, L2-11, and L2-10 (changed reason prompt).
-- review/shots/fy5-5-open-exercises-{1280-8, 1280-10, L2-1280-14, L2-1280-15}.png (side by side): new cards, figures, neighbouring layout.
-- Delta only: other exercises not re-reviewed.
+- Delta: own element captures at 360 px from preview (hint, answer, solution open; one option selected): tasks 5-10, 5-11, 5-12, 5-23 and L2-10 (new reason prompt).
+- open-exercises-1280-9: task 5-11 with feedback and neighbour.
+- Previous Blocking fixed (γ in L1-11 Periaate); L2-11 question and model answer fixed. No overflow or KaTeX error.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

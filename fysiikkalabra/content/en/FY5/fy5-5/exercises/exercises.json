@@ -168,7 +168,7 @@
     {
       "id": "fy5-5-L1-10",
       "level": 1,
-      "text": "Far out in space a probe with a mass of $500\\,\\text{kg}$ passes an asteroid with a mass of $5.0 \\cdot 10^{10}\\,\\text{kg}$. A student claims: “The asteroid pulls the probe with a greater force, because its mass is greater.” Which justification is correct?",
+      "text": "Far out in space a probe with a mass of $500\\,\\text{kg}$ passes an asteroid with a mass of $5.0 \\cdot 10^{10}\\,\\text{kg}$. A student claims: “The asteroid pulls the probe with a greater force, because its mass is greater.” Is the claim right, and on what grounds?",
       "kind": [
         "concept",
         "error"
@@ -542,7 +542,7 @@
     {
       "id": "fy5-5-L2-11",
       "level": 2,
-      "text": "A star is born from a gas cloud. In what order does this happen?",
+      "text": "A star is born from a gas cloud. In what order do the stages proceed?",
       "kind": [
         "concept"
       ],

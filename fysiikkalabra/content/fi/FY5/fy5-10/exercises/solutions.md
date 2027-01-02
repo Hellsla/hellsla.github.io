@@ -303,7 +303,7 @@ $v = f\lambda = 1{,}5\,\text{Hz} \cdot 1{,}2\,\text{m}$, eli $v = 1{,}8\,\text{m
 ## fy5-10-L1-11
 **Kysytty:** mitä aalto kuljettaa
 **Periaate:** Mekaaninen aalto on häiriön etenemistä väliaineessa. Väliaineen hiukkaset värähtelevät tasapainoasemansa ympärillä.
-**Mallivastaus:** Aalto kuljettaa energiaa, ei ainetta. Lehden liike paljastaa, että vesi heilahtelee paikallaan. Todellisessa veden pinta-aallossa voi lisäksi olla pientä kuljetusta aallon suuntaan.
+**Mallivastaus:** Aalto kuljettaa energiaa, ei ainetta. Lehden liike paljastaa, että vesi heilahtelee paikallaan. Todellisessa veden pinta-aallossa vesi voi lisäksi kulkeutua hieman aallon etenemissuuntaan.
 
 ## fy5-10-L1-12
 **Kysytty:** missä tilanteessa aalto on pitkittäinen

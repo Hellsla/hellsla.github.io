@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0a1de73bbe7016a9
+CONTENT-HASH: 8fbda739f760b64e
 
 ## Blocking
+- none
 
 ## Polish
+- exercises.json:451 (L2-09, third reason) — "the size of a wave does not depend on loudness" is imprecise: the amplitude does depend on loudness, only the wavelength does not (the next sentence does name the wavelength) — "the wavelength does not depend on loudness". Same sentence in fi and fi-easy.
+- exercises.json:239 (L1-12, third option) — the feedback says the wave travels horizontally, but the option does not say how the rope lies — "The end of a horizontal rope is waved up and down."
 
 ## Checked
-- Formula steps now aligned blocks (L1-02, L1-03, L1-05, L2-02, L2-03, L3-01, L3-02, L3-03, L1-10, L2-08): each starts from $v = f\lambda$, $v = \lambda/T$, $f = N/t$, $v = \Delta x/\Delta t$ or the two travel times, and every rearrangement is algebraically right and ends at the form the Substitution uses.
-- L3-02: $\Delta t = t_\text{a} - t_\text{s} = d(1/v_\text{a} - 1/v_\text{s})$, positive since air is slower; $d = 182.1\,\text{m}$.
-- L2-03: added first row $v_\text{a} = f\lambda_\text{a}$; frequency common to both media, as the principle says.
-- Paragraph splits (L3-01, L3-02, L3-03, L1-06, L1-07, L2-05/L2-07, L3-04, L3-05, L1-09) change no wording or number.
-- One script recomputed: L1-02 0.7795 m, L1-03 4.0 Hz, L1-05 0.25 s, L2-02 2.10 m/s, L2-03 3.236 m, L3-01 2.5 Hz, L3-02 182.1 m, L3-03 40 s, L1-10 5.12 m, L2-08 0.50 s, L3-04 5.1 m ($C$ from rounded speeds 21.6, 22.5, 22.3, 21.5, mean 22.0), L3-05 4.9 s; all equal answers.py and the Substitution lines.
-- Hash 0a1de73bbe7016a9 at start and end.
+- Common mistakes: each value comes from the error its feedback names (5.333, 1.283, 9, 10, 4; 0.4, 5; 0.9333, 25.2; 0.75, 0.1738; 0.33; 2; 3, 6.667; 2550; 22); none lies inside the right answer's tolerance.
+- L2-07: the slope in $(t, d)$ is 1.50 m / 4.4 ms = 341 m/s, so 3.4·10² m/s; row quotients 333, 345, 341, 339 m/s; table, points and symbols agree.
+- L2-09: 17.2 m, order 10¹ m; the distractors 1.7·10⁻² m, 0.058 and 6.9·10³ follow from the named errors; 16.6–21.5 m in the check; one correct option and one correct reason.
+- L1-11, L1-12, L2-10: one correct option each, feedback right; the drift sentence of L1-11 is right and matches the Finnish.
+- L2-02 with 1.50 Hz, L2-05 wording, and L3-04 and L3-05 without "Example data": physics unchanged.
+- answers.py runs; answers, units, tolerances, mistake values and option order equal the Finnish set (script comparison).
+- New figure descriptions: a wave travels a quarter wavelength per quarter period; right.
+- Hash the same at the start and the end.
