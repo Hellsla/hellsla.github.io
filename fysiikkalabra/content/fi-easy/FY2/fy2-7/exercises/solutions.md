@@ -384,3 +384,29 @@ Malli olettaa, että teho pysyy tunnin samana. Kulutus kuitenkin muuttuu koko aj
 **Vastaus:** $10^{10}\,\text{J}$.
 
 **Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii suureen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa kertyy parikymmentä gigajoulea (noin $16\,\text{GJ}$).
+
+## fy2-7-L1-10
+**Kysytty:** sähkön reitin osat oikeassa järjestyksessä.
+**Periaate:** Sähkö siirretään pitkä matka korkealla jännitteellä. Jännitettä muutetaan muuntajilla.
+**Mallivastaus:** Voimalaitoksen jälkeen muuntaja nostaa jännitteen. Sähkö kulkee pitkän matkan kantaverkon voimalinjoissa. Lähempänä käyttäjää muuntajat laskevat jännitettä, lopulta pistorasian $230\,\text{V}$:iin.
+
+## fy2-7-L2-12
+**Kysytty:** kaavio sähkön ja lämmön reiteistä.
+**Periaate:** Sähköenergia siirtyy sähköverkossa. Lämpöenergia siirtyy kuumana vetenä kaukolämpöverkossa. Kummassakin osa energiasta siirtyy matkalla lämpönä ympäristöön.
+**Mallivastaus:** Sähkön reitti: laitos → jännitettä nostava muuntaja → voimalinja → jännitettä laskevat muuntajat → kodin pistorasia. Lämmön reitti: laitos → kaukolämmön menoputki (kuuma vesi) → kodin lämmönvaihdin tai lämmitysjärjestelmä → paluuputki (jäähtynyt vesi) → laitos. Lämpöä siirtyy ympäristöön voimalinjoista, muuntajista ja putkista. Voit myös merkitä, että lämpöä siirtyy ympäristöön laitoksella, esimerkiksi savukaasujen mukana. Sekin on oikein.
+
+Arvioi vastauksesi: (1) sähkölle ja lämmölle on omat reitit, (2) muuntajat ovat oikeassa järjestyksessä, (3) vesi palaa paluuputkessa laitokselle, (4) häviöt on merkitty molempiin reitteihin.
+
+## fy2-7-L2-13
+**Kysytty:** kaavion virheet ja niiden korjaus.
+**Periaate:** Jännite nostetaan ennen pitkää siirtomatkaa. Kaukolämpövesi kiertää suljetussa verkossa.
+**Mallivastaus:** Ensimmäinen virhe: voimalaitoksen jälkeisen muuntajan pitää nostaa jännite. Silloin sähkö voidaan siirtää pitkä matka korkealla jännitteellä. Toinen virhe: kodista pitää mennä paluuputki lämpölaitokselle. Sitä pitkin jäähtynyt vesi virtaa takaisin lämmitettäväksi.
+
+Arvioi vastauksesi: (1) löysit molemmat virheet, (2) ehdotit kumpaankin korjauksen, (3) perustelit korjaukset.
+
+## fy2-7-L2-14
+**Kysytty:** perustelu korkealle siirtojännitteelle ja sille, miksi jännitettä lasketaan ennen koteja.
+**Periaate:** Samalla teholla virta on sitä pienempi, mitä korkeampi jännite on. Johdin lämpenee sitä enemmän, mitä suurempi virta siinä kulkee.
+**Mallivastaus:** Jos sama teho siirretään $20\,\text{kV}$:n jännitteellä, virran pitää olla paljon suurempi kuin esimerkiksi $110\,\text{kV}$:n jännitteellä. Suuri virta lämmittää samanlaisia johtoja paljon enemmän. Siksi paljon suurempi osa energiasta siirtyy lämpönä ympäristöön kuin korkealla jännitteellä. Korkealla jännitteellä virta ja häviöt jäävät pienemmiksi. Kodin laitteet on suunniteltu $230\,\text{V}$:n jännitteelle. Sekin voi olla hengenvaarallinen. Kymmenien tai satojen kilovolttien jännite vaatisi kotiin kuitenkin paljon paksummat eristeet ja pitkät suojaetäisyydet. Siksi jännitettä lasketaan muuntajilla ennen käyttäjää.
+
+Arvioi vastauksesi: (1) korkea jännite tarkoittaa samalla teholla pienempää virtaa, (2) pienempi virta lämmittää johtoja vähemmän, (3) perustelet, miksi kotiin tuodaan matala jännite.

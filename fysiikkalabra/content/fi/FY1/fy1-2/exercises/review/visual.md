@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1039f24cb339b94a
+CONTENT-HASH: b11293f0dcb94ca9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json L1-05 mistake feedback — "sen on oltava kuvassa yhtä pikseliä leveämpi" reads awkwardly — "sen on oltava kuvassa leveämpi kuin yksi pikseli".
+- none
 
 ## Checked
-- Own 390 px element renders of the current preview build, every solution open: L1-05, L2-08 (BIPM text, corrected "Kilogramman"), L2-09 (Sijoitus 1,2949), L3-02 (new limit-of-3 sentence), L3-05 (Järkevyys): aligned, nothing clipped.
-- New mistake feedback read in source.
+- Delta, new tasks only: own 390 px element renders of the current preview build, cards 2-11, 2-21, every hint, answer, solution and choice feedback open; figures judged there; no KaTeX errors or card overflow.
+- 1280 px: fy1-2-open-exercises-L2-1280-11 (figure and layout survived). Other captures and contact sheets not opened (scope).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

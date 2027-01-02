@@ -339,6 +339,41 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-6-L2-11",
+      "level": 2,
+      "text": "Kuvassa on neljän voimalan teho ja sähkön kulutus yhden kesävuorokauden aikana. Mikä seuraavista luokitteluista sopii kuvaajiin parhaiten?",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "figure": "fy2-6/day-power",
+      "choices": [
+        {
+          "text": "Sääriippuvaisia ovat 2 ja 4, säädettävä on 3 ja perusvoimaa on 1.",
+          "feedback": "Oikein.",
+          "correct": true
+        },
+        {
+          "text": "Sääriippuvaisia ovat 3 ja 4, säädettävä on 2 ja perusvoimaa on 1.",
+          "feedback": "Voimalan 3 teho seuraa kulutusta, ei säätä."
+        },
+        {
+          "text": "Sääriippuvaisia ovat 2 ja 4, säädettävä on 1 ja perusvoimaa on 3.",
+          "feedback": "Vakiona pysyvää tehoa ei säädetä kulutuksen mukaan."
+        },
+        {
+          "text": "Sääriippuvainen on vain 4, säädettäviä ovat 2 ja 3, koska niiden teho nousee päivällä, ja perusvoimaa on 1.",
+          "feedback": "Voimalan 2 teho nousee päivällä, koska aurinko paistaa, ei siksi, että käyttäjä päättäisi niin."
+        }
+      ],
+      "answer": "Sääriippuvaisia ovat 2 ja 4, säädettävä on 3 ja perusvoimaa on 1.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mieti jokaisen käyrän kohdalla, mikä saa tehon muuttumaan ja voiko voimalan käyttäjä päättää siitä."
+      ]
     }
   ],
   "level3": [

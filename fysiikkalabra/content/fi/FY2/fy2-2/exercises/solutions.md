@@ -281,3 +281,18 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Vastaus:** $10^{7}\,\text{J}$.
 
 **Järkevyys:** Eri oletuksilla ($1800\ldots2500\,\text{kcal}$) tulos on $7{,}5\cdot10^{6}\ldots1{,}05\cdot10^{7}\,\text{J}$ eli aina sama suuruusluokka. Luku on järkevä: se on noin $8\,\text{MJ}$, ja tämän luvun mukaan päivän ruoka on noin $10\,\text{MJ}$.
+
+## fy2-2-L1-13
+**Kysytty:** energian muodot järjestyksessä järven vedestä saunaan.
+**Periaate:** Energia ei katoa, vaan se muuttaa muotoa ketjun joka vaiheessa. Jokaiselle vaiheelle nimetään muoto, jossa energia silloin on.
+**Mallivastaus:** Järvessä korkealla olevalla vedellä on potentiaalienergiaa. Kun vesi virtaa alas, potentiaalienergia muuttuu veden liike-energiaksi, joka pyörittää turbiinia. Generaattori muuttaa liike-energian sähköenergiaksi, ja kiuas muuttaa sähköenergian lämpöenergiaksi.
+
+## fy2-2-L1-14
+**Annettu:** veden potentiaalienergian pieneneminen $E_\text{p} = 0{,}500\,\text{GJ}$ sekä lämpöenergiaksi muuttuvat osat $Q_1 = 40\,\text{MJ}$, $Q_2 = 20\,\text{MJ}$ ja $Q_3 = 25\,\text{MJ}$
+**Kysytty:** käyttäjien saama sähköenergia $E$
+**Periaate:** Energia säilyy. Ketjun alussa oleva energia on yhtä suuri kuin käyttäjille päätyvä sähköenergia ja matkalla lämpöenergiaksi muuttuneet osat yhteensä.
+**Kaava:** $E_\text{p} = E + Q_1 + Q_2 + Q_3$, josta $E = E_\text{p} - Q_1 - Q_2 - Q_3$
+**Muunnokset:** $E_\text{p} = 0{,}500\,\text{GJ} = 500\,\text{MJ}$
+**Sijoitus:** $E = 500\,\text{MJ} - 40\,\text{MJ} - 20\,\text{MJ} - 25\,\text{MJ} = 415\,\text{MJ}$
+**Vastaus:** Käyttäjät saavat sähköenergiaa $415\,\text{MJ}$.
+**Järkevyys:** Tulos on pienempi kuin alkuperäinen $500\,\text{MJ}$ mutta selvästi suurin osa siitä. Vesivoimassa häviöt ovat pienet, joten tulos on uskottava.

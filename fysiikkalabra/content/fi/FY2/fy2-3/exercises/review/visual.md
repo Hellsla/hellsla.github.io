@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 328c47bb70e95856
+CONTENT-HASH: dd770bbfaa4c379b
+SCOPE: delta added-exercise from 328c47bb70e95856 base 1570e6eddaa6
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: 1 changed item(s) judged in their paragraph (language, typography, Vastaus start); no captures.
+- Delta: L2-10 (3-20): review/shots/fy2-3-open-exercises-L2-1280-7, -8.
+- Own 360 px element capture of the built page with all details open: Sijoitus chain wraps without clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

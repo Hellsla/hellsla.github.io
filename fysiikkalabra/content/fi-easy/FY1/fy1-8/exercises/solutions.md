@@ -205,3 +205,13 @@ Käyrät piirretään samaan kuvaajaan. Niitä verrataan alun kulmakertoimilla (
 **Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
 **Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio. Se annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy.
 **Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$. Käsin ajanotolla matkan täytyy siis olla pitkä.
+
+## fy1-8-L2-08
+**Kysytty:** mikä kysymyksessä on vikana, uusi tutkimuskysymys ja hypoteesi
+**Periaate:** Tutkimuskysymykseen voi vastata mittaamalla. Hypoteesi on perusteltu ennuste. Mittaus voi näyttää, että ennuste on väärä.
+**Mallivastaus:** Sana ”hyvä” ei kerro, mitä mitataan. Parempi kysymys on esimerkiksi: ”Kuinka monta prosenttiyksikköä puhelimen akun varaus kasvaa $30$ minuutissa pikalaturilla? Entä kuinka monta tavallisella laturilla?” Muutettava muuttuja eli se, mitä muutat, on laturi. Mitattava muuttuja on varauksen kasvu. Hypoteesi: ”Pikalaturilla varaus kasvaa $30$ minuutissa enemmän kuin tavallisella laturilla. Syy on se, että pikalatausta tukeva puhelin ottaa pikalaturista suuremman tehon.” Hypoteesi on väärä, jos varaus kasvaa pikalaturilla yhtä paljon tai vähemmän. Puhelin, latausjohto, puhelimen käyttö latauksen aikana ja lähtövaraus pidetään samoina.
+
+## fy1-8-L3-06
+**Kysytty:** tutkimuskysymys, hypoteesi ja tulos, joka kumoaisi hypoteesin
+**Periaate:** Tutkimuskysymys yhdistää muutettavan ja mitattavan suureen. Hypoteesista seuraa jotain, mitä voi mitata. Mittaus voi näyttää, että hypoteesi on väärä.
+**Mallivastaus:** Tutkimuskysymys: ”Miten kumilenkin lennon pituus $d$ riippuu venytyksestä $x$, kun lenkki, ampumakorkeus ja suunta pidetään samoina?” Hypoteesi: ”Mitä suurempi venytys $x$ on, sitä pidemmälle lenkki lentää. Enemmän venytetty kumi vetää voimakkaammin, joten lenkki lähtee nopeammin.” Hypoteesi olisi väärä, jos $d$ ei kasvaisi, kun $x$ kasvaa, tai jos $d$ pienenisi. Eron pitää olla selvästi mittausepävarmuutta suurempi. Myös muu perusteltu hypoteesi kelpaa, jos mittaus voi kumota sen.

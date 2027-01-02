@@ -380,3 +380,22 @@ Malli olettaa tasaisen tehon koko neljän tunnin ajan ja saman markkinahinnan jo
 **Vastaus:** $10^{2}\,\text{W}$.
 
 **Järkevyys:** Eri oletuksilla ($\Delta E = 8\ldots12\,\text{MJ}$) teho on $93\ldots139\,\text{W}$ eli aina sama suuruusluokka. Tulos on järkevä: ihmisen lämpöteho on suunnilleen sama kuin yhden kirkkaan hehkulampun, ja siksi täysi luokkahuone lämpenee.
+
+## fy2-3-L2-10
+**Annettu:** lämmitin $P_1 = 50\,\text{W}$, $t_1 = 12\,\text{h}$ vuorokaudessa; keitin $P_2 = 2{,}0\,\text{kW}$, $t_2 = 6{,}0\,\text{min}$ vuorokaudessa; $30$ vuorokautta; hinta $15\,\text{snt/kWh}$
+**Kysytty:** kustannusten erotus euroina ja selitys
+**Periaate:** Lasku riippuu kulutetusta energiasta, ja energia riippuu sekä tehosta että ajasta.
+**Kaava:** $E = P t$ ja hinta $H = E k$, joten erotus $\Delta H = (P_1 t_1 - P_2 t_2)\, k$, missä $k$ on sähkön yksikköhinta
+**Muunnokset:** $P_1 = 0{,}050\,\text{kW}$, $t_1 = 30 \cdot 12\,\text{h} = 360\,\text{h}$, $t_2 = 30 \cdot 6{,}0\,\text{min} = 180\,\text{min} = 3{,}0\,\text{h}$, $k = 0{,}15\,€/\text{kWh}$
+**Sijoitus:** $$
+\begin{aligned}
+\Delta H &= (0{,}050\,\text{kW} \cdot 360\,\text{h} \\
+&\quad - 2{,}0\,\text{kW} \cdot 3{,}0\,\text{h}) \\
+&\quad \cdot 0{,}15\,€/\text{kWh} \\
+&= (18\,\text{kWh} - 6{,}0\,\text{kWh}) \\
+&\quad \cdot 0{,}15\,€/\text{kWh} \\
+&= 1{,}8\,€
+\end{aligned}
+$$
+**Vastaus:** Lämmittimen käyttö maksaa $1{,}8\,€$ enemmän. Lämmittimen teho on vain neljäskymmenesosa keittimen tehosta, mutta se on päällä $120$ kertaa niin kauan, joten se kuluttaa energiaa $18\,\text{kWh}$ ja keitin vain $6{,}0\,\text{kWh}$.
+**Järkevyys:** Lämmitin kuluttaa kolme kertaa niin paljon kuin keitin, koska $120 : 40 = 3$.

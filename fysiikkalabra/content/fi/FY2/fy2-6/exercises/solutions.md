@@ -444,3 +444,9 @@ $$, ja $289\,080 : 876\,000 = 0{,}33$.
 &\approx 20\,200\,\text{GWh}
 \end{aligned}
 $$. Luvun mallin mukaan tuulivoimalan keskiteho on noin kolmasosa nimellistehosta, joten yhteenlaskettu nimellisteho on noin $3 \cdot 2{,}30\,\text{GW} \approx 6{,}9\,\text{GW}$. Se vastaa noin $1400$:aa voimalaa, joiden nimellisteho on $5\,\text{MW}$, eli tuhansien voimaloiden suuruusluokkaa.
+
+## fy2-6-L2-11
+**Kysytty:** kuvaajien voimaloiden ryhmät.
+**Periaate:** Sääriippuvaisen voimalan teho vaihtelee sään mukaan, säädettävän tehoa muutetaan tarpeen mukaan, ja perusvoiman teho on lähes vakio.
+**Mallivastaus:** Voimalan 2 teho on nolla yöllä ja suurimmillaan keskipäivällä, joten se sopii aurinkovoimaan, jonka teho riippuu auringonvalosta ja pilvisyydestä. Voimalan 4 teho vaihtelee epäsäännöllisesti kuten tuulivoiman, joten sekin on sääriippuvainen. Voimalan 3 teho kasvaa kulutushuippujen aikaan, joten kuvaaja sopii säädettävään voimalaan (esimerkiksi vesivoima). Voimalan 1 teho pysyy vakiona, joten se sopii perusvoimaan (esimerkiksi ydinvoima).
+**Kuvaajan lukeminen:** Käyrä 1 on vaakasuora, käyrä 2 seuraa päivänvaloa, käyrä 3 kasvaa kulutushuippujen aikaan ja käyrä 4 heilahtelee ilman säännöllistä kuviota.

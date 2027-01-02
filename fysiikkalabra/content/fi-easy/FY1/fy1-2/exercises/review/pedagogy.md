@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 90f6c71dc591cbe9
+CONTENT-HASH: 6fbe90922480eaec
 
 ## Blocking
-- none
 
 ## Polish
-- exercises/exercises.json:330 — "Virhe: ... Virhe on, että ..." repeats "virhe" and is heavy for S2 — write "Tulosta ei muutettu kilometreistä metreiksi."
+- content/fi-easy/FY1/fy1-2/exercises/exercises.json:404 (task fy1-2-L2-10, "text") — "niin monella numerolla" drops the term "merkitsevä", so an S2 reader might count all digits — "Anna vastaus niin monella merkitsevällä numerolla."
 
 ## Checked
-- New mistake feedbacks match their wrong values and name the error without the answer.
-- L2-09: the factor-3 rule is consistent in task and solution and agrees with the lesson.
-- L3-02 and L3-05 solution wording changes are followable.
-- Delta only; captures not reopened; hash (--lang fi-easy) unchanged from start to end.
+- The corrected instruction is natural, short-sentence Finnish; the incomplete phrase from the previous Polish is gone.
+- It leaves the choice of significant figures to the student and does not disclose the count or the answer.
+- The solution (solutions.md, fy1-2-L2-10) justifies the three figures, which matches the instruction.
+- Delta only: this sentence and its task; no captures opened.

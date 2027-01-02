@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9103e27acba3096a
+CONTENT-HASH: 38b69b3f54bde8ca
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: item 13, part c instruction about Sunday matches part b and the model answer.
+- L2-11: "mihin ryhmään kukin kuvaajan voimala kuuluu" on selkeämpi kuin aiempi ilmaus.
+- "kuten tuulivoimalan teho" vertaa tehoa tehoon; mallivastauksen perustelut ennallaan.

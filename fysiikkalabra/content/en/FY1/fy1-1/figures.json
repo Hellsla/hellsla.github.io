@@ -57,5 +57,10 @@
  "Kymmenpotenssien väli 10^3–10^4 suurennettuna kymmenpotenssiakselilla, jossa akselin puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen suuruusluokka on 10^3 ja oikealla puolella olevien 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein.": "The interval 10^3–10^4 enlarged on an axis of powers of ten, where the middle of the axis is at the number 3.2 · 10^3 (about 3 · 10^3). The order of magnitude of the numbers to the left of the middle is 10^3 and of those to the right 10^4. For example, 8.8 · 10^3 is on the right side, so its order of magnitude is 10^4. The axis is to scale: the factors 2, 3, …, 9 are not evenly spaced.",
  "akselin puoliväli": "middle of the axis",
  "lähin: ": "nearest: ",
- "suuruusluokka ": "order of magnitude "
+ "suuruusluokka ": "order of magnitude ",
+ "Kaavakuva heliumatomista, ei mittakaavassa. Keskellä on neljä hiukkasta yhdessä: kaksi plusmerkkistä ja kaksi merkitöntä. Kauempana on kaksi pientä miinusmerkkistä hiukkasta. Nuoli A osoittaa koko keskellä olevaan ryppääseen, nuoli B yhteen miinusmerkkiseen hiukkaseen ja nuoli C yhteen ryppään plusmerkkiseen hiukkaseen. C:stä on suurennos, jossa on kolme pienempää osaa; nuoli D osoittaa yhteen niistä.": "Schematic drawing of a helium atom, not to scale. In the middle there are four particles together: two with a plus sign and two without a sign. Farther out there are two small particles with a minus sign. Arrow A points to the whole cluster in the middle, arrow B to one particle with a minus sign and arrow C to one particle with a plus sign in the cluster. There is a magnification of C with three smaller parts; arrow D points to one of them.",
+ "A": "A",
+ "B": "B",
+ "C": "C",
+ "D": "D"
 }

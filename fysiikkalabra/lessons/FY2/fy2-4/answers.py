@@ -29,4 +29,5 @@ a["fy2-4-L3-05"] = (1510 / 2160) * (2160 / 240) * (3.0 * 365) / 1000   # led: P_
 # Inquiry tasks (not in exercises.json) are in lesson-answers.py
 a["fy2-4-L1-09"] = 80 / (40.6 * 2.5) * 100         # E_o = Hm = 40,6 MJ/kg · 2,5 kg = 101,5 MJ (MAFY); eta = 80 : 101,5 = 78,8 %
 a["fy2-4-L2-09"] = 2 / 8 * 100                    # read off fy2-4/grid: useful arrow 2 squares, incoming 8 squares -> eta = 25 %
+a["fy2-4-L2-11"] = (7 + 6) / 20 * 400                    # read off fy2-4/car-sankey: 13 of 20 squares of 400 MJ = 260 MJ
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

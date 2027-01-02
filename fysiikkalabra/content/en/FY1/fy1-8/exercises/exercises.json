@@ -367,6 +367,20 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-8-L2-08",
+      "level": 2,
+      "text": "A student wants to investigate how their phone charges and writes this research question: “Is the fast charger good?” Why can the question not be answered by measuring? Formulate a better research question and a testable hypothesis for it, with reasons.",
+      "kind": [
+        "experiment"
+      ],
+      "answer": "The word “good” does not say what is measured. A better question is, for example: “By how many percentage points does the charge of the phone battery rise in $30$ minutes with a fast charger, and by how many with an ordinary charger?” Hypothesis: “With a fast charger the charge rises more in $30$ minutes than with an ordinary charger, because a phone that supports fast charging draws more power from it.”",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What do you change, and what do you measure?"
+      ]
     }
   ],
   "level3": [
@@ -482,6 +496,21 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-8-L3-06",
+      "level": 3,
+      "text": "The picture shows an experimental set-up in which a rubber band is shot off the end of a ruler. Write a research question that can be answered with this set-up, and a hypothesis for it with reasons. Finally, say what kind of measurement result would show your hypothesis to be false.",
+      "kind": [
+        "experiment"
+      ],
+      "figure": "fy1-8/rubber-band",
+      "answer": "Research question: “How does the flight distance $d$ of the rubber band depend on the stretch $x$, when the band, the launch height and the direction are kept the same?” Hypothesis: “The larger the stretch $x$, the farther the band flies, because rubber that is stretched more pulls harder, so the band leaves at a higher speed.” The hypothesis would turn out to be false if $d$ did not increase when $x$ increases, or if it decreased, and the difference was clearly larger than the measurement uncertainty.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Two lengths are marked in the picture. Which one can you choose yourself?"
+      ]
     }
   ]
 }
