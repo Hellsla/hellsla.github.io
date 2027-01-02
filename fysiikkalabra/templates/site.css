@@ -1729,6 +1729,7 @@ strong.kc-ready{font-weight:inherit}
 .kc-tile-name{font:600 var(--fs-ui)/1.35 var(--sans)}
 .kc-tile-count{margin-top:auto;font:500 var(--fs-small) var(--sans);color:var(--ink-2)}
 .kc-back-btn{border:1px solid var(--line);background:var(--surface);color:var(--accent-deep)}
+.kc-screen>.kc-back-btn{margin-top:1rem}   /* clear of the links above it (115.F) */
 .kc-topics{display:grid;gap:.45rem}
 .kc-topic{display:flex;gap:.45rem;align-items:stretch}
 .kc-topic-main{flex:1;display:flex;align-items:center;gap:.6rem;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px!important;min-height:48px!important}

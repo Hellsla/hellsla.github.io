@@ -14,12 +14,9 @@
     if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     deck.focus();
   }, true);
-  function give() { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); deck.focus(); }
-  function back() { setTimeout(give, 0); }
+  function back() { setTimeout(function () { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); deck.focus(); }, 0); }
   document.addEventListener('pointerup', back, true);
   document.addEventListener('change', back, true);
-  // at once too: a click opens a menu, and an open menu takes the next key for itself; a timer can be late (115.E)
-  document.addEventListener('mouseup', give, true);
 })();
 /* More controls than the frame is tall: their type shrinks, and if that is not enough they stand in two columns, until everything is in sight. */
 (function () {
