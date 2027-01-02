@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a33da60d8000106a
-SCOPE: delta added-exercise from 25879aa4f73d8514 base 9c37f44451b9
+CONTENT-HASH: 6735a9e0edaefce9
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-14/exercises/exercises.json:132 (L1-10) — the ring figure supports the situation but is not needed to answer. — Keep.
+- none
 
 ## Checked
-- L1-10: taught (coincidence line), figure legible and non-revealing.
-- L2-10: all values in text and figure, mistake feedback numbers correct (0,73; 1,9; 0,6), solution complete.
-- Captures unclipped.
+- Diff only: choice feedback now says clearly that the directions give the line, not the point on it.
+- Hint is a followable drawing instruction and does not state the answer.
+- Mistake feedback (0,6) names the error (distance from midpoint used as path difference) and asks the repairing question.
+- Model answer wording "annihilaatiokohtaa janalla ei saada selville" is correct and clear.

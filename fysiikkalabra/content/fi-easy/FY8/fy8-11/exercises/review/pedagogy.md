@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0be934883595d633
-SCOPE: delta added-exercise from 386da83b254b834b base 9c37f44451b9
+CONTENT-HASH: e46984f7592e893e
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY8/fy8-11/exercises/exercises.json:341 — "hiilidioksidiekvivalentteja" is not explained for an S2 reader. — "Luvut ovat hiilidioksidiekvivalentteja: kaikki kasvihuonekaasut on muutettu vastaavaksi määräksi hiilidioksidia."
+- None.
 
 ## Checked
-- fy8-11-L2-10: ratio 1,5 %, options, model answer.
-- Fit with the set: no repeat of the worked example.
-- 1280 px capture of the added task(s): nothing clipped.
+- fy8-11-L2-10 mallivastaus: ketju alkaa suureesta "osuus", yksiköt mukana; 12/820 = 1,5 %.
+- Uusi johdantolause on luontevaa ja selkeää suomea.

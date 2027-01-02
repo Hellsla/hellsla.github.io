@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 29c3ab1618754203
-SCOPE: delta added-exercise from d19af66d212be419 base 9c37f44451b9
+CONTENT-HASH: ef950d1ca83f60ee
 
 ## Blocking
 
@@ -8,5 +7,4 @@ SCOPE: delta added-exercise from d19af66d212be419 base 9c37f44451b9
 - none
 
 ## Checked
-- L1-11 and L2-09: taught in Kaava; distractors and feedback fit; levels rise (what, then why).
-- Solutions, Finnish case endings, captures.
+- Diff only: "Kasvaako vai pieneneekö protonien määrä ytimessä" is natural Finnish, asks the same thing and does not give the answer.

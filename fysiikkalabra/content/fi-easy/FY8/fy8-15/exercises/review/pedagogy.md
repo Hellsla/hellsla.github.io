@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4f4a5ca4a389d976
-SCOPE: delta added-exercise from 86d1f1fd7d151d28 base 9c37f44451b9
+CONTENT-HASH: 560350bbfb87e203
 
 ## Blocking
 
 ## Polish
-- None.
+- content/fi-easy/FY8/fy8-15/exercises/exercises.json:233 — S2-lukija voi lukea sanan "miksi" kysymyssanaksi "minkä takia". — "Neutroni on $udd$ ja protoni $uud$. Minkä kvarkin on täytynyt muuttua, ja millaiseksi kvarkiksi?"
 
 ## Checked
-- fy8-15-L1-11 and L2-09: charges, options, feedback, model answers.
-- Fit with the set: no repeat of the worked example.
-- 1280 px capture of the added task(s): nothing clipped.
+- fy8-15-L1-11 vihje: kysyy sekä muuttuvan kvarkin että lopputuloksen, eli ohjaa hylkäämään väärän suunnan paljastamatta vastausta.

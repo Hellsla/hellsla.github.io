@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 58f82f94a3386f46
+VERDICT: PASS
+CONTENT-HASH: 2cd0f9ad2596f928
+SCOPE: delta added-exercise from 78122281348a7743 base 9c37f44451b9
 
 ## Blocking
-- [Major] fy8-11-L2-10 solution (open-exercises-L2-1280-11) — the model answer opens with a bare, unitless "12/820 ≈ 0,015 = 1,5 %" — house rules require a chain to start from the quantity and the substitution to carry units; a student first sees numbers with no meaning — write before it "Lasketaan ydinvoiman päästöjen osuus kivihiilivoiman päästöistä:" and the chain as $\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$ (meaning of the approved text unchanged).
 
 ## Polish
-- [Minor] fy8-11-L2-10 — the correct option, its feedback-free Vastaus and the model answer say "kivihiilen päästöistä", the other options "kivihiilivoiman päästöistä" — use "kivihiilivoiman" throughout (same meaning; approved wording changes).
+- [Minor] fy8-11-L2-10 correct option, Vastaus, model answer — "kivihiilen päästöistä" while the task and other options say "kivihiilivoiman" — use "kivihiilivoiman" throughout.
 
 ## Checked
-- open-exercises-L2-1280-10, -11 (fy8-11-L2-10: task, options, feedback, hint, answer, solution).
+- open-exercises-L2-1280-10, -11 (fy8-11-L2-10: task, options, feedback, hint, answer, solution). The round 1 finding is fixed: the chain starts from "osuus", carries units and has its lead sentence.
 - The 360 px layout rests on the packet's clean check_layout result.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

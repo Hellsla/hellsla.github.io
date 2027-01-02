@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 58f82f94a3386f46
-SCOPE: delta added-exercise from 78122281348a7743 base 9c37f44451b9
+CONTENT-HASH: 2cd0f9ad2596f928
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-11/exercises/exercises.json:341 (L2-10) — the IPCC figures have no source link (CLAUDE.md "Values and terms"). — Link the IPCC 2014 source (adds a link, wording unchanged).
-- content/fi/FY8/fy8-11/exercises/exercises.json:350 (L2-10) — the right option says "kivihiilen päästöistä", the others "kivihiilivoiman". — "kivihiilivoiman päästöistä" (also in "answer"; meaning unchanged).
+- content/fi/FY8/fy8-11/exercises/solutions.md:627 — the new first sentence says "kivihiilivoiman päästöistä", the conclusion "kivihiilen päästöistä" (also exercises.json:345 and 350). — "noin $1{,}5\,\%$ kivihiilivoiman päästöistä".
 
 ## Checked
-- L2-10: data in the task, one right option, feedback repairs, model answer justified.
-- Capture unclipped; fits the slot (nuclear power).
+- Diff only: the model answer now names what is computed and shows the ratio with units before the result; a student can follow it.
+- Finnish; numbers unchanged; layout checks in the packet pass.

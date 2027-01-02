@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cf60920b9d3e3b63
-SCOPE: delta added-exercise from 2a00d19539cd444c base 9c37f44451b9
+CONTENT-HASH: 7868d1168a05d7f2
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-12/exercises/exercises.json:365 (L2-10) — recall of one summary sentence, closer to level 1 than to Soveltava. — No text change; teacher may keep the level.
+- none
 
 ## Checked
-- L2-10: matches the summary (radicals), one right option, feedback and solution followable.
-- Finnish; capture unclipped.
+- Diff only: "säteilyttää myöhemmin itse itseään" is natural Finnish; the distractor keeps the same misconception and its feedback still fits.

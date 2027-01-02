@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f41b08c888438c97
-SCOPE: delta added-exercise from 864b3a639899e41d base 9c37f44451b9
+CONTENT-HASH: f30515ce79c75d23
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta fy8-11-L2-10: data given with source and year; 12/820 = 1.5 % correct.
-- Distractors cover life-cycle stages, order-of-magnitude slip and zero emissions; feedback repairs each.
-- Model answer separates climate emissions from other risks; capture unclipped.
+- fy8-11-L2-10 model answer: the chain now starts with the quantity "share", with units; 12/820 = 1.5 %.
+- The added lead-in sentence says what is computed; verdict and other-risks remark unchanged.
