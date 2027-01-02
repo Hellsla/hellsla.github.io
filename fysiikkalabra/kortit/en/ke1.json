@@ -1,0 +1,522 @@
+{
+ "moduuli": "KE1",
+ "nimi": "Chemistry and I",
+ "aiheet": [
+  {
+   "id": "ke1-turvallisuus",
+   "nimi": "Chemistry in your own life and the safety of everyday substances"
+  },
+  {
+   "id": "ke1-tyossa-ja-opinnoissa",
+   "nimi": "Chemistry in working life and further studies"
+  },
+  {
+   "id": "ke1-atomin-rakenne",
+   "nimi": "The structure of the atom and the electron shell model"
+  },
+  {
+   "id": "ke1-jaksollinen-jarjestelma",
+   "nimi": "The periodic table as a tool for chemical reasoning"
+  },
+  {
+   "id": "ke1-aineiden-luokittelu",
+   "nimi": "Pure substances and mixtures"
+  },
+  {
+   "id": "ke1-erotusmenetelmat",
+   "nimi": "Separation techniques"
+  },
+  {
+   "id": "ke1-ainemaara",
+   "nimi": "Amount of substance and molar mass"
+  },
+  {
+   "id": "ke1-pitoisuus",
+   "nimi": "Concentration: mass percentage and molar concentration"
+  }
+ ],
+ "kortit": [
+  {
+   "id": "ke1-kemikaali",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Chemical",
+   "maaritelma": "Any substance or mixture. The word does not mean that the substance is poisonous."
+  },
+  {
+   "id": "ke1-varoitusmerkki",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Hazard pictogram",
+   "maaritelma": "A red-bordered square standing on a corner, with a black symbol inside that tells the nature of the hazard (CLP Regulation)."
+  },
+  {
+   "id": "ke1-huomiosana",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Signal word",
+   "maaritelma": "The word Danger or Warning on a package. Danger indicates a more serious hazard."
+  },
+  {
+   "id": "ke1-vaaralauseke",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Hazard statement",
+   "maaritelma": "A sentence that tells what kind of harm the product can cause."
+  },
+  {
+   "id": "ke1-turvalauseke",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Precautionary statement",
+   "maaritelma": "A sentence that tells how to avoid the hazard or what to do in an accident."
+  },
+  {
+   "id": "ke1-ld50-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "LD50 value",
+   "maaritelma": "The dose per kilogram of body mass at which half of the test animals die. The smaller the value, the more acutely toxic the substance, when the animal species and the route of administration are the same."
+  },
+  {
+   "id": "ke1-adi-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "ADI value",
+   "maaritelma": "Acceptable daily intake: the amount per kilogram of body mass that a person is estimated to be able to take every day throughout life without significant harm to health.",
+   "kaava": "m(\\text{substance}) = \\text{ADI} \\cdot m(\\text{person})",
+   "kaava_puhe": "the mass of the substance is A D I times the mass of the person"
+  },
+  {
+   "id": "ke1-tuotteen-elinkaari",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Life cycle of a product",
+   "maaritelma": "The stages from raw materials to materials and a product, to use and finally to recycling or waste."
+  },
+  {
+   "id": "ke1-kiertotalous",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Circular economy",
+   "maaritelma": "Products and materials are kept in use for as long as possible: they are repaired, reused and finally recycled."
+  },
+  {
+   "id": "ke1-lahteen-arviointi",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Evaluating a source",
+   "maaritelma": "You ask who publishes it, why, when it was updated and whether the same information can be found elsewhere."
+  },
+  {
+   "id": "ke1-protoni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Proton",
+   "maaritelma": "A particle in the nucleus that has a positive charge."
+  },
+  {
+   "id": "ke1-neutroni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Neutron",
+   "maaritelma": "A particle in the nucleus that has no charge."
+  },
+  {
+   "id": "ke1-elektroni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Electron",
+   "maaritelma": "A particle around the nucleus that has a negative charge and a very small mass."
+  },
+  {
+   "id": "ke1-jarjestysluku",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Atomic number",
+   "maaritelma": "The number of protons $Z$ in the nucleus. It determines which element the atom is."
+  },
+  {
+   "id": "ke1-massaluku",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Mass number",
+   "maaritelma": "The total number $A$ of protons and neutrons in the nucleus ($N$ is the number of neutrons).",
+   "kaava": "A = Z + N",
+   "kaava_puhe": "the mass number is the sum of the numbers of protons and neutrons"
+  },
+  {
+   "id": "ke1-isotooppi",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Isotope",
+   "maaritelma": "An atom of the same element with a different number of neutrons in its nucleus."
+  },
+  {
+   "id": "ke1-elektronikuori",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Electron shell",
+   "maaritelma": "An energy level that an electron occupies; shell $n$ holds at most $2n^2$ electrons.",
+   "kaava": "N_\\text{max} = 2n^2",
+   "kaava_puhe": "a shell holds at most two times n squared electrons"
+  },
+  {
+   "id": "ke1-ioni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Ion",
+   "maaritelma": "A charged atom or group of atoms. An ion forms when an atom gives up or gains electrons."
+  },
+  {
+   "id": "ke1-jakso",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Period",
+   "maaritelma": "A horizontal row of the periodic table. The period number tells how many shells of the atom have electrons."
+  },
+  {
+   "id": "ke1-ryhma",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Group",
+   "maaritelma": "A vertical column of the periodic table. Elements in the same group have similar properties."
+  },
+  {
+   "id": "ke1-ulkoelektroni",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Outer electron",
+   "maaritelma": "An electron in the outermost shell. The outer electrons mainly determine how the atom reacts."
+  },
+  {
+   "id": "ke1-alkalimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Alkali metal",
+   "maaritelma": "An element of group 1, hydrogen excluded; typically gives up one electron."
+  },
+  {
+   "id": "ke1-maa-alkalimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Alkaline earth metal",
+   "maaritelma": "An element of group 2; typically gives up two electrons."
+  },
+  {
+   "id": "ke1-halogeeni",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Halogen",
+   "maaritelma": "An element of group 17; typically gains one electron."
+  },
+  {
+   "id": "ke1-jalokaasu",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Noble gas",
+   "maaritelma": "An element of group 18 whose electron structure is stable."
+  },
+  {
+   "id": "ke1-puolimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Semimetal",
+   "maaritelma": "An element on the border between the metals and the non-metals, for example boron or silicon."
+  },
+  {
+   "id": "ke1-puhdas-aine",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Pure substance",
+   "maaritelma": "A sample that contains only one substance: an element or a compound."
+  },
+  {
+   "id": "ke1-alkuaine",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Element",
+   "maaritelma": "A substance whose atoms all have the same atomic number."
+  },
+  {
+   "id": "ke1-yhdiste",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Compound",
+   "maaritelma": "A substance in which atoms of different elements are joined to each other by chemical bonds, always in the same ratio."
+  },
+  {
+   "id": "ke1-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Mixture",
+   "maaritelma": "At least two substances that are mixed with each other but have not reacted."
+  },
+  {
+   "id": "ke1-homogeeninen-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Homogeneous mixture",
+   "maaritelma": "A mixture whose composition is the same everywhere."
+  },
+  {
+   "id": "ke1-heterogeeninen-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Heterogeneous mixture",
+   "maaritelma": "A mixture whose different parts can be told apart by eye or with a microscope."
+  },
+  {
+   "id": "ke1-liuos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Solution",
+   "maaritelma": "A homogeneous mixture that has a solvent and a solute."
+  },
+  {
+   "id": "ke1-suspensio",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Suspension",
+   "maaritelma": "A heterogeneous mixture in which a liquid contains solid grains."
+  },
+  {
+   "id": "ke1-emulsio",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Emulsion",
+   "maaritelma": "A heterogeneous mixture in which a liquid contains small droplets of another liquid."
+  },
+  {
+   "id": "ke1-suodatus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Filtration",
+   "maaritelma": "An undissolved solid is separated from a liquid with filter paper."
+  },
+  {
+   "id": "ke1-sakka",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Residue",
+   "maaritelma": "An undissolved solid that stays on the filter or settles to the bottom of the vessel."
+  },
+  {
+   "id": "ke1-suodos",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Filtrate",
+   "maaritelma": "The liquid that has run through the filter."
+  },
+  {
+   "id": "ke1-dekantointi",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Decanting",
+   "maaritelma": "The clear liquid is carefully poured off the substance that has settled to the bottom."
+  },
+  {
+   "id": "ke1-sentrifugointi",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Centrifugation",
+   "maaritelma": "Sample tubes are spun fast, so that the solid is pressed to the bottom of the tube."
+  },
+  {
+   "id": "ke1-uutto",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Extraction",
+   "maaritelma": "A substance is transferred from a mixture into a solvent in which it dissolves."
+  },
+  {
+   "id": "ke1-haihdutus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Evaporation",
+   "maaritelma": "The solvent is vaporised and the dissolved solid is left behind."
+  },
+  {
+   "id": "ke1-tislaus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Distillation",
+   "maaritelma": "The substances of a mixture are separated using the difference in their boiling points, and the vapour is condensed back into a liquid."
+  },
+  {
+   "id": "ke1-rf-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "$R_\\mathrm{f}$ value",
+   "maaritelma": "In chromatography, the distance travelled by a substance divided by the distance travelled by the solvent.",
+   "kaava": "R_\\mathrm{f} = \\frac{s_\\text{substance}}{s_\\text{solvent}}",
+   "kaava_puhe": "R f is the distance travelled by the substance divided by the distance travelled by the solvent"
+  },
+  {
+   "id": "ke1-mooli",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Mole",
+   "maaritelma": "The unit of amount of substance. One mole contains $6.022 \\cdot 10^{23}$ particles."
+  },
+  {
+   "id": "ke1-ainemaara",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Amount of substance",
+   "maaritelma": "The quantity $n$ that tells how many moles of particles a sample contains.",
+   "kaava": "n = \\frac{N}{N_\\mathrm{A}}",
+   "kaava_puhe": "the amount of substance is the number of particles divided by the Avogadro constant"
+  },
+  {
+   "id": "ke1-avogadron-vakio",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Avogadro constant",
+   "maaritelma": "The number of particles per mole, $N_\\mathrm{A}$.",
+   "kaava": "N_\\mathrm{A} = 6.022 \\cdot 10^{23}\\,\\text{1/mol}",
+   "kaava_puhe": "the Avogadro constant is six point zero two two times ten to the power of twenty-three per mole"
+  },
+  {
+   "id": "ke1-moolimassa",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Molar mass",
+   "maaritelma": "The mass $M$ of one mole, in the unit g/mol.",
+   "kaava": "n = \\frac{m}{M}",
+   "kaava_puhe": "the amount of substance is the mass divided by the molar mass"
+  },
+  {
+   "id": "ke1-yhdisteen-moolimassa",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Molar mass of a compound",
+   "maaritelma": "The sum of the molar masses of the atoms in the formula; subscripts and brackets are taken into account."
+  },
+  {
+   "id": "ke1-kaavayksikko",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Formula unit",
+   "maaritelma": "The group of ions shown by the formula of an ionic compound, for example one sodium ion and one chloride ion in NaCl."
+  },
+  {
+   "id": "ke1-kidevesi",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Water of crystallisation",
+   "maaritelma": "Water molecules bound in the structure of a compound, which are counted in the molar mass."
+  },
+  {
+   "id": "ke1-liuotin",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Solvent",
+   "maaritelma": "The substance in a solution in which the other substances dissolve."
+  },
+  {
+   "id": "ke1-liuennut-aine",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Solute",
+   "maaritelma": "A substance in a solution that has dissolved in the solvent, for example sugar in sugar water."
+  },
+  {
+   "id": "ke1-pitoisuus",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Concentration",
+   "maaritelma": "The amount of solute in relation to the amount of solution. It does not depend on the size of the sample."
+  },
+  {
+   "id": "ke1-massaprosentti",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Mass percentage",
+   "maaritelma": "The proportion of the mass of the solute in the mass of the whole solution.",
+   "kaava": "\\text{mass percentage}(\\text{substance}) = \\frac{m(\\text{substance})}{m(\\text{solution})} \\cdot 100\\,\\%",
+   "kaava_puhe": "the mass percentage of a substance is the mass of the substance divided by the mass of the solution times one hundred percent"
+  },
+  {
+   "id": "ke1-konsentraatio",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Molar concentration",
+   "maaritelma": "The amount of substance of the solute per volume of solution.",
+   "kaava": "c = \\frac{n}{V}",
+   "kaava_puhe": "the molar concentration is the amount of substance divided by the volume of the solution"
+  },
+  {
+   "id": "ke1-tilavuusprosentti",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Volume percentage",
+   "maaritelma": "Tells what percentage of the volume of a solution is solute."
+  },
+  {
+   "id": "ke1-ppm",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "ppm",
+   "maaritelma": "Parts per million: calculated from masses, 1 mg of a substance in one kilogram of a mixture."
+  }
+ ]
+}

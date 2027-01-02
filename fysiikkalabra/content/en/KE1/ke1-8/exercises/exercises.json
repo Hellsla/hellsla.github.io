@@ -7,7 +7,21 @@
       "answer": 8.0,
       "unit": "%",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 8.6957,
+          "feedback": "Check the denominator: what does the mass in it include?"
+        },
+        {
+          "value": 0.08,
+          "feedback": "The answer is asked for as a percentage. Check that you have turned the ratio into a percentage."
+        },
+        {
+          "value": 92.0,
+          "feedback": "Check whether the amount of the solute or of the solvent is asked for."
+        }
+      ]
     },
     {
       "id": "ke1-8-L1-02",
@@ -16,7 +30,21 @@
       "answer": 21,
       "unit": "g",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 58.333,
+          "feedback": "Check how a percentage is turned into a fraction of the whole."
+        },
+        {
+          "value": 2100.0,
+          "feedback": "Check how a percentage is turned into a fraction of the whole."
+        },
+        {
+          "value": 329.0,
+          "feedback": "Check whether the amount of the solute or of the solvent is asked for."
+        }
+      ]
     },
     {
       "id": "ke1-8-L1-03",
@@ -25,7 +53,17 @@
       "answer": 0.4,
       "unit": "mol/l",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 0.9,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        },
+        {
+          "value": 2.5,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        }
+      ]
     },
     {
       "id": "ke1-8-L1-04",
@@ -34,7 +72,17 @@
       "answer": 0.45,
       "unit": "mol",
       "tolerance": 0.02,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 0.05,
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
+        },
+        {
+          "value": 20.0,
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
+        }
+      ]
     },
     {
       "id": "ke1-8-L1-05",
@@ -46,6 +94,24 @@
       "core": true,
       "hints": [
         "First convert the volume into litres."
+      ],
+      "mistakes": [
+        {
+          "value": 0.00048,
+          "feedback": "Check the unit of the volume: the unit of molar concentration contains the litre."
+        },
+        {
+          "value": 7.5,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        },
+        {
+          "value": 0.0075,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        },
+        {
+          "value": 2.0833,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        }
       ]
     },
     {
@@ -121,6 +187,20 @@
       "figure": "ke1-8/pullo-teht",
       "hints": [
         "Read the amount of substance from the label and the volume from the marking on the flask."
+      ],
+      "mistakes": [
+        {
+          "value": 0.0003,
+          "feedback": "Check the unit of the volume: the unit of molar concentration contains the litre."
+        },
+        {
+          "value": 0.075,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        },
+        {
+          "value": 3.3333,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        }
       ]
     }
   ],
@@ -135,6 +215,28 @@
       "core": true,
       "hints": [
         "First calculate the amount of substance of glucose from the mass."
+      ],
+      "mistakes": [
+        {
+          "value": 45.0,
+          "feedback": "Molar concentration needs the amount of substance, not the mass."
+        },
+        {
+          "value": 0.00024978,
+          "feedback": "Check the unit of the volume: the unit of molar concentration contains the litre."
+        },
+        {
+          "value": 0.099913,
+          "feedback": "This is the amount of substance. Check which quantity is asked for."
+        },
+        {
+          "value": 0.039965,
+          "feedback": "Check what is divided by what. The unit $\\text{mol/}\\textsf{l}$ tells you what is in the numerator and what is in the denominator."
+        },
+        {
+          "value": 1.5508,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
       ]
     },
     {
@@ -147,6 +249,28 @@
       "core": true,
       "hints": [
         "First solve for the amount of substance from the formula $c = n/V$."
+      ],
+      "mistakes": [
+        {
+          "value": 0.3,
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
+        },
+        {
+          "value": 8.766,
+          "feedback": "Check that the volume of the solution is included in the calculation."
+        },
+        {
+          "value": 4.383,
+          "feedback": "Check how the amount of substance is found from the molar concentration and the volume. Include the units."
+        },
+        {
+          "value": 0.0051335,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
+        },
+        {
+          "value": 6.897,
+          "feedback": "The question asks for the mass of table salt, $\\ce{NaCl}$. Check which atoms belong in the molar mass."
+        }
       ]
     },
     {
@@ -187,6 +311,28 @@
       "core": true,
       "hints": [
         "The molar concentration of the sample is the same as that of the whole solution. The volume of the whole solution is not needed."
+      ],
+      "mistakes": [
+        {
+          "value": 87.66,
+          "feedback": "Check how much of the solution the question is about."
+        },
+        {
+          "value": 5844.0,
+          "feedback": "Check the unit of the volume: the unit of molar concentration contains the litre."
+        },
+        {
+          "value": 0.1,
+          "feedback": "This looks like the result of an intermediate step. Check which quantity is asked for."
+        },
+        {
+          "value": 29.22,
+          "feedback": "Check that the volume of the solution is included in the calculation."
+        },
+        {
+          "value": 0.0017112,
+          "feedback": "Check what is divided by what: mass, amount of substance and molar mass. Include the units and see whether the result has the unit of the quantity asked for."
+        }
       ]
     },
     {
@@ -203,6 +349,24 @@
       ],
       "hints": [
         "The mass percentage tells the proportion of salt in the mass of the brine."
+      ],
+      "mistakes": [
+        {
+          "value": 125.0,
+          "feedback": "Check how a percentage is turned into a fraction of the whole."
+        },
+        {
+          "value": 4500.0,
+          "feedback": "Check how a percentage is turned into a fraction of the whole."
+        },
+        {
+          "value": 705.0,
+          "feedback": "Check whether the amount of the solute or of the solvent is asked for."
+        },
+        {
+          "value": 6.0,
+          "feedback": "This is the percentage on the label. Check which quantity is asked for."
+        }
       ]
     },
     {
@@ -215,6 +379,24 @@
       "core": true,
       "hints": [
         "Volume percentage is a proportion of the volume of the solution."
+      ],
+      "mistakes": [
+        {
+          "value": 45.0,
+          "feedback": "Check how a percentage is turned into a fraction of the whole."
+        },
+        {
+          "value": 1.05,
+          "feedback": "Check whether the question asks for the amount of pure juice or of the rest of the drink."
+        },
+        {
+          "value": 5.0,
+          "feedback": "Pure juice is only a part of the drink. Can there be more of it than there is drink?"
+        },
+        {
+          "value": 450.0,
+          "feedback": "Check the unit in which the volume should be given."
+        }
       ]
     },
     {
@@ -230,6 +412,20 @@
       ],
       "hints": [
         "Which mass belongs in the denominator?"
+      ],
+      "mistakes": [
+        {
+          "value": 11.111,
+          "feedback": "This is the same result as in the incorrect calculation in the task. Find the mistake in it."
+        },
+        {
+          "value": 0.1,
+          "feedback": "The answer is asked for as a percentage. Check that you have turned the ratio into a percentage."
+        },
+        {
+          "value": 90.0,
+          "feedback": "Check whether the amount of the solute or of the solvent is asked for."
+        }
       ]
     }
   ],
@@ -279,6 +475,16 @@
       ],
       "hints": [
         "The slope $\\Delta n/\\Delta V$ of the line is the molar concentration."
+      ],
+      "mistakes": [
+        {
+          "value": 0.096,
+          "feedback": "The slope is a quotient. Check what is divided by what."
+        },
+        {
+          "value": 1.6667,
+          "feedback": "Check which quantity is on the vertical axis of the graph and which on the horizontal axis."
+        }
       ]
     },
     {
@@ -297,7 +503,19 @@
       "mistakes": [
         {
           "value": 5.0,
-          "feedback": "You divided the mass of sugar by $1000\\,\\text{g}$. The denominator is the mass of a litre of solution, $1.02\\,\\text{kg}$."
+          "feedback": "Check the denominator: what does the mass in it include?"
+        },
+        {
+          "value": 49.02,
+          "feedback": "Check that the masses in the calculation are in the same unit."
+        },
+        {
+          "value": 0.04902,
+          "feedback": "The answer is asked for as a percentage. Check that you have turned the ratio into a percentage."
+        },
+        {
+          "value": 5.1546,
+          "feedback": "Check the denominator: what does the mass in it include?"
         }
       ]
     },
@@ -314,6 +532,20 @@
       ],
       "hints": [
         "Measure the mass of the sample before evaporation and the mass of the residue after it."
+      ],
+      "mistakes": [
+        {
+          "value": 3.5197,
+          "feedback": "Check the denominator: what does the mass in it include?"
+        },
+        {
+          "value": 0.034,
+          "feedback": "The answer is asked for as a percentage. Check that you have turned the ratio into a percentage."
+        },
+        {
+          "value": 29.412,
+          "feedback": "Check which mass is divided by which."
+        }
       ]
     },
     {
@@ -329,6 +561,24 @@
       ],
       "hints": [
         "First calculate the mass of sugar in one litre."
+      ],
+      "mistakes": [
+        {
+          "value": 0.027754,
+          "feedback": "Check which amount of solution the mass of sugar on the label refers to."
+        },
+        {
+          "value": 95.0,
+          "feedback": "Molar concentration needs the amount of substance, not the mass."
+        },
+        {
+          "value": 0.00027754,
+          "feedback": "Check the unit of the volume: the unit of molar concentration contains the litre."
+        },
+        {
+          "value": 3.2738,
+          "feedback": "Check the molar mass: a subscript tells how many of that atom there are in the formula."
+        }
       ]
     }
   ]
