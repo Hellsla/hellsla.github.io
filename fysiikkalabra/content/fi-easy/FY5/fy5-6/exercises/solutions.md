@@ -392,3 +392,8 @@ Kerroin $1{,}98$ on alle noin $3$ (raja $\sqrt{10} \approx 3{,}2$; luku *Fysiikk
 **Vastaus:** $10^{20}\,\text{N}$.
 
 **Järkevyys:** Pyöristetyillä arvoilla ($M = 5{,}9\ldots6{,}0 \cdot 10^{24}\,\text{kg}$, $m = 7{,}3\ldots7{,}4 \cdot 10^{22}\,\text{kg}$, $r = 3{,}8\ldots3{,}9 \cdot 10^{8}\,\text{m}$) tulos on $1{,}89\ldots2{,}05 \cdot 10^{20}\,\text{N}$, aina sama suuruusluokka. Tarkistus kiertoliikkeestä: $F = m\dfrac{v^2}{r}$ antaa nopeudella $v = 1020\,\text{m/s}$ arvon $1{,}99 \cdot 10^{20}\,\text{N}$, sama.
+
+## fy5-6-L2-10
+**Kysytty:** kumman kappaleen radalle ympyrämalli sopii
+**Periaate:** Ympyräradalla etäisyys keskuskappaleesta pysyy samana.
+**Mallivastaus:** Kappaleella X vaihtelu on $102 - 98 = 4\,\text{milj. km}$. Se on $4\,\%$ keskietäisyydestä $100\,\text{milj. km}$. Kappaleella Y vaihtelu on $320\,\text{milj. km}$, ja keskietäisyys on $200\,\text{milj. km}$. Vaihtelu on siis $160\,\%$. Ympyrämalli sopii siksi X:n rataan.

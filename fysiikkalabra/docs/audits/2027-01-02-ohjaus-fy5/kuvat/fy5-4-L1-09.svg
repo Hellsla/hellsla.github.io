@@ -1,0 +1,13 @@
+<svg viewBox="0 0 600 460" role="img" aria-label="Liikenneympyrä ylhäältä katsottuna. Auto on ympyrän oikeassa reunassa kohdassa P, ja sen nopeus osoittaa kuvassa ylöspäin." style="max-width:100%;font-size:28px">
+  <circle cx="270" cy="240" r="200" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="270" cy="240" r="90" fill="#b2f2bb" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M422,240 L421.5,229.5 L420.5,219 L418.5,208.5 L416,198 L413,188 L409,178 L404,168.5 L399,159.5 L393,150.5 L386.5,142.5 L379.5,134.5 L371.5,127 L363.5,120 L355,114 L346,108.5 L336.5,103.5 L327,99 L317,95.5 L307,92.5 L296.5,90.5 L286,89 L275.5,88 L264.5,88 L254,89 L243.5,90.5 L233,92.5 L223,95.5 L213,99 L203.5,103.5 L194,108.5 L185,114 L176.5,120 L168.5,127 L160.5,134.5 L153.5,142.5 L147,150.5 L141,159.5 L136,168.5 L131,178 L127,188 L124,198 L121.5,208.5 L119.5,219 L118.5,229.5 L118,240 L118.5,250.5 L119.5,261 L121.5,271.5 L124,282 L127,292 L131,302 L136,311.5 L141,320.5 L147,329.5 L153.5,337.5 L160.5,345.5 L168.5,353 L176.5,360 L185,366 L194,371.5 L203.5,376.5 L213,381 L223,384.5 L233,387.5 L243.5,389.5 L254,391 L264.5,392 L275.5,392 L286,391 L296.5,389.5 L307,387.5 L317,384.5 L327,381 L336.5,376.5 L346,371.5 L355,366 L363.5,360 L371.5,353 L379.5,345.5 L386.5,337.5 L393,329.5 L399,320.5 L404,311.5 L409,302 L413,292 L416,282 L418.5,271.5 L420.5,261 L421.5,250.5 L422,240" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-dasharray="16 16"/>
+  <line x1="422" y1="200" x2="422" y2="125" stroke="#1971c2" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M422,104 L432,126 L412,126 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <rect x="397" y="198" width="50" height="84" rx="12" fill="#d9b26a" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="404" y="216" width="36" height="20" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="404" y="258" width="36" height="12" rx="4" fill="#d0e6fb" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="422" cy="242" r="6" fill="#1f2933"/>
+  <foreignObject x="372.5" y="225" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{P}$</div></foreignObject>
+  <foreignObject x="462" y="98" width="37" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:28px;color:#1971c2">$\overline{v}$</div></foreignObject>
+</svg>

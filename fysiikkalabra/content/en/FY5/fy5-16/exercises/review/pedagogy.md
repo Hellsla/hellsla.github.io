@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ccff147f7fe3ebe6
+CONTENT-HASH: 55ac203a7c0bf3f4
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
 
 ## Checked
-- delta review: L3 source task, part c) split into separate questions; same demands.
+- Reworded option and answer agree with each other and the solution; still distinct from the other options.

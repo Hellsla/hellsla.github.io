@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0f15c47d7aeac2c2
+CONTENT-HASH: 9be482cabc71f89a
+SCOPE: delta added-exercise from 0f15c47d7aeac2c2 base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 9-23 reasonableness (not changed now) — "predicts the same (" , a display box, then "), because …" leaves loose parentheses — write the check as its own sentence without parentheses.
+- none
 
 ## Checked
-- Delta: open-exercises-1280, -L2, -L3-1280 (sheets 3–6, the parts holding the changed tasks). Captures viewed five to a sheet at 60 % scale.
-- 9-15, 9-16 (new graph points and chains), 9-21 (new car task and solution), 9-24 (answer a): clean, nothing clipped.
-- 9-17 is a core task whose solution is closed in every capture: the "about 7 %" answer and reasonableness sentences were judged from the source diff. figures.json change is description text.
+- Delta, L1-11 and L2-10: own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
+- Previous Major (L2-10 question wording) is fixed: "What is the smallest number of periods the student must time in one go?"
+- Packet captures open-exercises-1280-9, L2-1280-11 for the surrounding layout.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

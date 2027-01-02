@@ -341,8 +341,79 @@
       "mistakes": [
         {"value": 2.7, "feedback": "Tämä on opiskelijan tulos. Kuinka monta tasapainoaseman ohitusta yhteen jaksoon kuuluu?"}
       ]
+    },
+  {
+   "id": "fy5-7-L2-08",
+   "level": 2,
+   "text": "Liiketunnistin mittaa jousen varassa värähtelevän punnuksen poikkeamaa (esimerkkiaineisto). Ajanotto alkaa, kun punnus ohittaa tasapainoaseman ylöspäin, ja ylöspäin on positiivinen suunta.\n\nMikä sinimalli sopii mittauksiin parhaiten?",
+   "kind": [
+    "data",
+    "model"
+   ],
+   "answer": "$x = 3{,}0\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{1{,}2\\,\\text{s}}\\right)$",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Etsi ensin, milloin punnus ohittaa tasapainoaseman samaan suuntaan. Tarkista sitten amplitudi yhdellä mittauspisteellä."
+   ],
+   "choices": [
+    {
+     "text": "$x = 3{,}0\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{1{,}2\\,\\text{s}}\\right)$",
+     "feedback": "Oikein. Jakso on $1{,}2\\,\\text{s}$, ja hetkellä $0{,}20\\,\\text{s}$ malli antaa $3{,}0\\,\\text{cm} \\cdot \\sin 60^\\circ \\approx 2{,}6\\,\\text{cm}$, mikä vastaa mittausta.",
+     "correct": true
+    },
+    {
+     "text": "$x = 2{,}6\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{1{,}2\\,\\text{s}}\\right)$",
+     "feedback": "Taulukon suurin arvo ei välttämättä ole amplitudi, koska mittaushetki ei osu huippuun. Kokeile mallia hetkellä $0{,}20\\,\\text{s}$: se antaa vain noin $2{,}3\\,\\text{cm}$."
+    },
+    {
+     "text": "$x = 3{,}0\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{0{,}60\\,\\text{s}}\\right)$",
+     "feedback": "Jaksonaika $0{,}60\\,\\text{s}$ on puolet oikeasta. Hetkellä $0{,}40\\,\\text{s}$ tämä malli antaa noin $-2{,}6\\,\\text{cm}$, vaikka mitattu poikkeama on $+2{,}6\\,\\text{cm}$."
+    },
+    {
+     "text": "$x = 2{,}6\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{2{,}4\\,\\text{s}}\\right)$",
+     "feedback": "Jakso on $1{,}2\\,\\text{s}$, koska punnus ohittaa tasapainoaseman ylöspäin uudelleen jo silloin. Hetkellä $0{,}20\\,\\text{s}$ tämä malli antaisi vain $1{,}3\\,\\text{cm}$."
     }
-  ],
+   ],
+   "data": {
+    "caption": "Punnuksen poikkeama ajan funktiona",
+    "columns": [
+     "$t\\,(\\text{s})$",
+     "$x\\,(\\text{cm})$"
+    ],
+    "rows": [
+     [
+      "0.00",
+      "0.1"
+     ],
+     [
+      "0.20",
+      "2.6"
+     ],
+     [
+      "0.40",
+      "2.6"
+     ],
+     [
+      "0.60",
+      "0.0"
+     ],
+     [
+      "0.80",
+      "-2.6"
+     ],
+     [
+      "1.00",
+      "-2.6"
+     ],
+     [
+      "1.20",
+      "0.1"
+     ]
+    ]
+   }
+  }
+ ],
   "level3": [
     {
       "id": "fy5-7-L3-01",

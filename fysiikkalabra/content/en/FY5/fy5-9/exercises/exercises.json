@@ -179,6 +179,34 @@
         {"value": 0.108, "feedback": "Compare your calculation with the energy formula: are all the factors there?"},
         {"value": 0.216, "feedback": "The amplitude is measured from the equilibrium position, not from trough to peak."}
       ]
+    },
+    {
+      "id": "fy5-9-L1-11",
+      "level": 1,
+      "text": "A student measures the time of $20$ periods of a pendulum with a stopwatch and gets $36.0\\,\\text{s}$. The uncertainty of timing by hand is about $0.2\\,\\text{s}$. How large is the uncertainty $\\Delta T$ of one period determined in this way? Give the answer in seconds.",
+      "kind": [
+        "experiment"
+      ],
+      "answer": 0.01,
+      "unit": "s",
+      "tolerance": 0.05,
+      "hints": [
+        "What happens to the uncertainty of one period when $0.2\\,\\text{s}$ is divided over $20$ periods?"
+      ],
+      "mistakes": [
+        {
+          "value": 0.2,
+          "feedback": "This is the uncertainty of the time of all $20$ periods. The uncertainty is divided over $20$ periods."
+        },
+        {
+          "value": 1.8,
+          "feedback": "This is the period $T$. The task asks for its uncertainty."
+        },
+        {
+          "value": 4.0,
+          "feedback": "The uncertainty gets smaller when there are more periods. That is why the time is divided by the number of periods, not multiplied by it."
+        }
+      ]
     }
   ],
   "level2": [
@@ -412,6 +440,35 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.075, "feedback": "Check the expression for the maximum speed: one factor is missing."}
+      ]
+    },
+    {
+      "id": "fy5-9-L2-10",
+      "level": 2,
+      "text": "A student wants to measure the period of a pendulum so that the uncertainty is at most $0.01\\,\\text{s}$. The uncertainty of timing by hand is about $0.25\\,\\text{s}$. What is the smallest number of periods the student must time in one go?",
+      "kind": [
+        "experiment",
+        "reasoning"
+      ],
+      "answer": 25,
+      "unit": "",
+      "tolerance": 0.01,
+      "hints": [
+        "The uncertainty of one period is the uncertainty of timing divided by the number of periods."
+      ],
+      "mistakes": [
+        {
+          "value": 24.0,
+          "feedback": "Check the uncertainty: $\\tfrac{0.25\\,\\text{s}}{24} \\approx 0.0104\\,\\text{s}$, which exceeds the required $0.01\\,\\text{s}$."
+        },
+        {
+          "value": 0.04,
+          "feedback": "You divided the wrong way round. The number of periods is obtained by dividing the uncertainty of timing by the allowed uncertainty of the period."
+        },
+        {
+          "value": 250.0,
+          "feedback": "Check the position of the decimal point: $\\tfrac{0.25}{0.01} = 25$."
+        }
       ]
     }
   ],

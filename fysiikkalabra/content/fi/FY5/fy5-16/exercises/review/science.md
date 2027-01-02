@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9795b933565723f0
+CONTENT-HASH: d26738c98f8c9ad5
+SCOPE: delta added-exercise from 9795b933565723f0 base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md:326 — "liikkuu magneetin navan ympärillä" can be read as the coil circling the pole — "Kun navan ympärillä oleva kela liikkuu edestakaisin magneetin kentässä, siihen syntyy jännite."
+- solutions.md:332 — "siirtyy kerran sivuun" suggests sideways motion, and why the cone stops is not said — "siirtyy kerran ulos- tai sisäänpäin ja pysähtyy kohtaan, jossa ripustuksen palauttava voima kumoaa magneetin voiman".
 
 ## Checked
-- Batch delta review: solutions.md:246 (fi), fy5-16-L3-05 part b, the new reason for two significant figures. Part b uses only the levels 112, 6, 8 and 85 dB and the 8 h reference time, not the 3.0 h concert, so the old reason (the duration) was wrong and the new one is right: 0.5 dB in the level changes the time 1.59 h to 1.41-1.78 h, so more than two figures is not justified. Recomputed: 100 dB, 92 dB, 1.59 h (1.6 h), 190 %, 47 %. Answer key 1.6 h and task text agree; no number or condition changed.
+- L1-10: moving-coil principle right (sound moves diaphragm and coil, the magnet stays, alternating voltage); the loudspeaker, heating and moving-magnet/direct-voltage options are wrong and their feedback right.
+- L2-11: direct current gives a force in one direction, so the cone is displaced and stays; only a click on connecting; agrees with the lesson's loudspeaker model. One correct option.
+- No numeric answers among the added tasks.

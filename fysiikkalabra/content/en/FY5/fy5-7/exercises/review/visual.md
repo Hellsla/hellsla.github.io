@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ce9e915ff2029046
-SCOPE: delta added-exercise from 19d92a10eacbfc1b base 57fb159093e1
+CONTENT-HASH: 4b0865cee5d71dcf
+SCOPE: delta added-exercise from ce9e915ff2029046 base 9c37f44451b9
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy5-7-L3-06, Reasonableness — "so it is above" has an unclear referent; "so the weight is above the equilibrium position".
+- [Minor] fy5-7-L2-08, solution — $T = 1.20\,\text{s}$ but the answer has $1.2\,\text{s}$ — state the reason or use one precision.
 
 ## Checked
-- Delta: added fy5-7-L3-06 (7-22) only: open-exercises-L3-1280-8 and -9, plus an own 360 px element screenshot with the solution open.
-- Text, maths and layout are clean, nothing overflows, and the set still reads as one. The wrong-answer feedback (hidden until answered) was judged from the packet text.
+- Delta: own element captures at 360 px from preview (hint, answer, solution open; one option selected): task 7-17 with its data table.
+- open-exercises-L2-1280-8: table, 2.4 s option feedback, solution.
+- Previous Blocking fixed (feedback wording and Reasonableness sentence). No overflow or KaTeX error.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4

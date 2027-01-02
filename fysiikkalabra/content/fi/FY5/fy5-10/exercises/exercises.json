@@ -140,8 +140,74 @@
       "hints": [
         "Äänen nopeus löytyy MAFY-taulukosta *Äänen nopeuksia eri väliaineissa: Kiinteät aineet*."
       ]
+    },
+  {
+   "id": "fy5-10-L1-11",
+   "level": 1,
+   "text": "Järven rannalla näkyy, että aallot tulevat kohti rantaa ja vedessä kelluva lehti nousee ja laskee paikallaan. Mitä aalto kuljettaa lehden ohi rantaan? Tarkastele ideaalista aaltomallia.",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Energiaa, mutta ei vettä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Vertaa lehden liikettä aallon liikkeeseen."
+   ],
+   "choices": [
+    {
+     "text": "Energiaa, mutta ei vettä.",
+     "feedback": "Oikein. Vesi värähtelee paikallaan, mutta häiriö etenee ja kuljettaa energiaa, joka näkyy rannalla esimerkiksi kivien liikkeenä.",
+     "correct": true
+    },
+    {
+     "text": "Vettä lehden luota rantaan.",
+     "feedback": "Ideaalisessa aaltomallissa väliaineen hiukkaset eivät kulje aallon mukana. Veden kohdat vain värähtelevät."
+    },
+    {
+     "text": "Vettä ja lehden, jonka se vie mukanaan rantaan.",
+     "feedback": "Lehti nousee ja laskee paikallaan. Jos vesi kulkisi aallon mukana, lehti lähtisi sen kanssa."
+    },
+    {
+     "text": "Ei mitään, koska vesi palaa aina takaisin paikalleen.",
+     "feedback": "Vaikka vesi palaa paikalleen, häiriö etenee, ja sen mukana siirtyy energiaa."
     }
-  ],
+   ]
+  },
+  {
+   "id": "fy5-10-L1-12",
+   "level": 1,
+   "text": "Missä seuraavista tilanteista aalto on pitkittäinen?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Kaiuttimen ääni etenee ilmassa.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Vertaa väliaineen värähtelyn suuntaa aallon etenemissuuntaan."
+   ],
+   "choices": [
+    {
+     "text": "Kaiuttimen ääni etenee ilmassa.",
+     "feedback": "Oikein. Ilman molekyylit värähtelevät äänen etenemissuunnassa, ja tihentymät ja harventumat etenevät.",
+     "correct": true
+    },
+    {
+     "text": "Näppäillyssä kitaran kielessä etenee aalto.",
+     "feedback": "Kielen kohdat värähtelevät kohtisuoraan kieltä pitkin etenevää aaltoa vastaan, joten aalto on poikittainen."
+    },
+    {
+     "text": "Narun päätä heilautetaan ylös ja alas.",
+     "feedback": "Naru liikkuu pystysuoraan ja aalto etenee vaakasuoraan, joten aalto on poikittainen."
+    },
+    {
+     "text": "Pitkän kierrejousen päätä heilautetaan sivulle.",
+     "feedback": "Sivulle suuntautuva liike on kohtisuorassa etenemissuuntaa vastaan. Sama jousi voisi kuljettaa pitkittäisen aallon, jos päätä työnnettäisiin jousen suunnassa."
+    }
+   ]
+  }
+ ],
   "level2": [
     {
       "id": "fy5-10-L2-01",
@@ -319,7 +385,7 @@
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "Tulos syntyy, kun taajuus jaetaan nopeudella: $20\\,\\text{Hz} : 343{,}4\\,\\text{m/s} \\approx 0{,}058$. Tämä on väärin päin, eikä sen yksikkö ole metri. Aallonpituus on nopeus jaettuna taajuudella."
+          "feedback": "Tulos syntyy, kun taajuus jaetaan nopeudella: $\\dfrac{20\\,\\text{Hz}}{343{,}4\\,\\text{m/s}} \\approx 0{,}058$. Tämä on väärin päin, eikä sen yksikkö ole metri. Aallonpituus on nopeus jaettuna taajuudella."
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
@@ -344,15 +410,49 @@
         },
         {
           "text": "Matala ääni on hiljainen ja pieni, joten sen aalto on lyhyt.",
-          "feedback": "Sävelkorkeus ja voimakkuus ovat eri asioita, ja aallon koko ei riipu voimakkuudesta. Aallonpituuden määrää suhde $v/f$, ja matalalla taajuudella se on pitkä."
+          "feedback": "Sävelkorkeus ja voimakkuus ovat eri asioita, ja aallonpituus ei riipu voimakkuudesta. Aallonpituuden määrää suhde $v/f$, ja matalalla taajuudella se on pitkä."
         },
         {
           "text": "Ilmassa ääni etenee aina yhtä nopeasti, joten kaikilla taajuuksilla aallonpituus on sama.",
           "feedback": "Nopeus on sama, mutta aallonpituus ei: $\\lambda = v/f$ muuttuu taajuuden mukana. Taajuus $20\\,\\text{Hz}$ ja $20\\,\\text{kHz}$ antavat aallonpituudet $17\\,\\text{m}$ ja $1{,}7\\,\\text{cm}$."
         }
       ]
+    },
+  {
+   "id": "fy5-10-L2-10",
+   "level": 2,
+   "text": "Kynttilä on lähellä kaiutinta, joka toistaa hyvin matalaa ääntä. Liekki huojuu edestakaisin kohti kaiutinta ja siitä poispäin. Mitä tämä kertoo ääniaallosta?",
+   "kind": [
+    "concept",
+    "experiment"
+   ],
+   "answer": "Ilma värähtelee äänen etenemissuunnassa, joten ääni on pitkittäinen aalto.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Missä suunnassa aalto etenee ja missä suunnassa liekki liikkuu?"
+   ],
+   "choices": [
+    {
+     "text": "Ilma värähtelee äänen etenemissuunnassa, joten ääni on pitkittäinen aalto.",
+     "feedback": "Oikein. Liekki seuraa ilman liikettä, ja liike on kohti kaiutinta ja poispäin eli äänen etenemissuunnassa.",
+     "correct": true
+    },
+    {
+     "text": "Ilma värähtelee kohtisuoraan etenemissuuntaa vastaan, joten ääni on poikittainen aalto.",
+     "feedback": "Jos ilma värähtelisi kohtisuoraan etenemissuuntaa vastaan, liekki huojuisi sivulta toiselle."
+    },
+    {
+     "text": "Ilma virtaa kaiuttimesta poispäin ja kuljettaa äänen mukanaan.",
+     "feedback": "Liekki huojuu molempiin suuntiin, joten ilma ei virtaa jatkuvasti poispäin. Aalto ei kuljeta ilmaa mukanaan."
+    },
+    {
+     "text": "Liekki liikkuu, koska kaiutin lämmittää ilmaa.",
+     "feedback": "Liekin huojunta noudattaa kalvon liikettä. Kyse on ilman värähtelystä, ei lämpenemisestä."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {
       "id": "fy5-10-L3-01",

@@ -356,3 +356,13 @@ The claim sounds plausible because a change of $3\,\text{dB}$ sounds small to th
 Limits of the model: the time $1.0\,\text{h}$ is a calculated reference value and not a safe time, because people's hearing withstands noise differently. The model does not cover impulsive noise either: according to the source, in impulsive noise even a single loud enough noise peak can be dangerous to hearing.
 
 An error of only $1\,\text{dB}$ in a level changes the intensity by about a quarter, so a more precise result would not be justified.
+
+## fy5-16-L1-10
+**Find:** how a dynamic microphone works
+**Principle:** When a coil moves around a pole of a magnet, a voltage is induced in it.
+**Model answer:** The sound moves the diaphragm and the coil, and an alternating voltage that varies with the sound is induced in the coil.
+
+## fy5-16-L2-11
+**Find:** the motion of the cone when a direct current flows in the coil
+**Principle:** A magnet exerts on a current-carrying coil a force whose direction depends on the direction of the current.
+**Model answer:** The alternating current of an amplifier changes the direction of the force, and that is why the cone vibrates. The current of a battery does not change direction, so the cone moves to one side once and stays there. Only a click may be heard when the circuit is closed.

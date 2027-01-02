@@ -35,8 +35,36 @@
         {"value": 0.108, "feedback": "Vertaa laskuasi energian kaavaan: ovatko siinä kaikki kertoimet mukana?"},
         {"value": 0.216, "feedback": "Amplitudi mitataan tasapainoasemasta, ei pohjasta huippuun."}
       ]
+    },
+  {
+   "id": "fy5-9-L1-11",
+   "level": 1,
+   "text": "Opiskelija mittaa heilurin $20$ jakson ajan sekuntikellolla ja saa $36{,}0\\,\\text{s}$. Käsin tehdyn ajanoton epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on näin määritetyn yhden jakson epävarmuus $\\Delta T$? Anna vastaus sekunteina.",
+   "kind": [
+    "experiment"
+   ],
+   "answer": 0.01,
+   "unit": "s",
+   "tolerance": 0.05,
+   "hints": [
+    "Mitä tapahtuu yhden jakson epävarmuudelle, kun $0{,}2\\,\\text{s}$ jakautuu $20$ jaksolle?"
+   ],
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "Tämä on koko $20$ jakson ajan epävarmuus. Epävarmuus jaetaan $20$ jaksolle."
+    },
+    {
+     "value": 1.8,
+     "feedback": "Tämä on jaksonaika $T$. Tehtävässä kysytään sen epävarmuutta."
+    },
+    {
+     "value": 4.0,
+     "feedback": "Epävarmuus pienenee, kun jaksoja on useampi. Siksi aika jaetaan jaksojen määrällä, ei kerrota sillä."
     }
-  ],
+   ]
+  }
+ ],
   "level2": [
     {"id": "fy5-9-L2-01", "level": 2, "core": true, "text": "Tiedekeskuksen heilurin halutaan tekevän yhden täyden heilahduksen eli jakson tasan $1{,}50\\,\\text{s}$:ssa. Heilahdukset ovat pieniä, ja ilmanvastus jätetään huomiotta. Kuinka pitkä heilurin on oltava?", "answer": 0.559103, "unit": "m", "tolerance": 0.02, "mistakes": [{"value": 2.342, "feedback": "Ratkaise pituus jaksonajan kaavasta symboleilla. Mitä juurelle tapahtuu?"}]},
     {"id": "fy5-9-L2-02", "level": 2, "text": "Jousen varassa värähtelee $0{,}30\\,\\text{kg}$:n punnus. Jaksonaika halutaan kaksinkertaistaa lisäämällä punnukseen massaa. Jousi pysyy samana. Kuinka paljon massaa on lisättävä?", "answer": 0.9, "unit": "kg", "tolerance": 0.02, "mistakes": [{"value": 1.2, "feedback": "Tämä on uusi kokonaismassa. Kysyttiin lisättävää massaa."}, {"value": 0.3, "feedback": "Jaksonaika ei ole suoraan verrannollinen massaan. Katso kaavasta, miten massa vaikuttaa."}]},
@@ -57,8 +85,37 @@
       "mistakes": [
         {"value": 0.075, "feedback": "Tarkista suurimman nopeuden lauseke: yksi tekijä puuttuu."}
       ]
+    },
+  {
+   "id": "fy5-9-L2-10",
+   "level": 2,
+   "text": "Opiskelija haluaa mitata heilurin jaksonajan niin, että epävarmuus on enintään $0{,}01\\,\\text{s}$. Käsin tehdyn ajanoton epävarmuus on noin $0{,}25\\,\\text{s}$. Kuinka monta jaksoa hänen on vähintään mitattava yhdellä kertaa?",
+   "kind": [
+    "experiment",
+    "reasoning"
+   ],
+   "answer": 25,
+   "unit": "",
+   "tolerance": 0.01,
+   "hints": [
+    "Yhden jakson epävarmuus on ajanoton epävarmuus jaettuna jaksojen määrällä."
+   ],
+   "mistakes": [
+    {
+     "value": 24.0,
+     "feedback": "Tarkista epävarmuus: $\\tfrac{0{,}25\\,\\text{s}}{24} \\approx 0{,}0104\\,\\text{s}$, mikä ylittää vaaditun $0{,}01\\,\\text{s}$."
+    },
+    {
+     "value": 0.04,
+     "feedback": "Jaoit väärin päin. Jaksojen määrä saadaan jakamalla ajanoton epävarmuus sallitulla jaksonajan epävarmuudella."
+    },
+    {
+     "value": 250.0,
+     "feedback": "Tarkista pilkun paikka: $\\tfrac{0{,}25}{0{,}01} = 25$."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {"id": "fy5-9-L3-01", "level": 3, "text": "Kappale, jonka massa on $0{,}50\\,\\text{kg}$, värähtelee kitkattomasti jousen varassa. Jousen jousivakio on $200\\,\\text{N/m}$ ja värähtelyn amplitudi $0{,}100\\,\\text{m}$. Kuinka suuri on kappaleen nopeus, kun se on $0{,}0500\\,\\text{m}$:n päässä tasapainoasemasta?", "answer": 1.732051, "unit": "m/s", "tolerance": 0.02, "mistakes": [{"value": 2, "feedback": "Tämä on suurin nopeus, joka saavutetaan tasapainoasemassa. Kappale on muualla."}, {"value": 1, "feedback": "Nopeus ei muutu suoraan verrannollisesti etäisyyteen. Käytä energian säilymistä."}]},
     {"id": "fy5-9-L3-02", "level": 3, "text": "Kun kolme matkustajaa, yhteensä $240\\,\\text{kg}$, istuu pieneen $800\\,\\text{kg}$:n autoon, auton kori painuu jousituksen varassa $9{,}5\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa ja jätetään iskunvaimentimet huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustajat kyydissään?", "answer": 1.287143, "unit": "s", "tolerance": 0.03, "mistakes": [{"value": 0.6183, "feedback": "Koko kori ja matkustajat värähtelevät. Mikä massa kaavaan kuuluu?"}]},

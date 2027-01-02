@@ -197,6 +197,74 @@
      "feedback": "Error: the circumference $4.0\\cdot10^{7}\\,\\text{m}$ was divided by $24$ instead of by the time converted to seconds, $86\\,400\\,\\text{s}$, giving $v \\approx 1.7\\cdot10^{6}\\,\\text{m/s}$. Hours must be converted to seconds."
     }
    ]
+  },
+  {
+   "id": "fy5-3-L1-13",
+   "level": 1,
+   "text": "A child sits on a steadily rotating carousel, and the child's speed is $2.0\\,\\text{m/s}$ all the time. A student claims: “The child's velocity does not change, because a speedometer would show the same reading all the time.” How should the claim be corrected?",
+   "kind": [
+    "concept",
+    "error"
+   ],
+   "answer": "Velocity is a vector, and its direction turns all the time, so the velocity changes although the speed stays the same.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "What two things does a velocity vector tell you?"
+   ],
+   "choices": [
+    {
+     "text": "Velocity is a vector, and its direction turns all the time, so the velocity changes although the speed stays the same.",
+     "feedback": "Correct. Velocity has a magnitude and a direction. On a circular path the direction is that of the tangent of the path, and it turns all the time.",
+     "correct": true
+    },
+    {
+     "text": "The claim is right: when the magnitude of the velocity stays the same, the velocity cannot change.",
+     "feedback": "The magnitude is only one of the properties of velocity. The velocity also changes when only the direction changes."
+    },
+    {
+     "text": "The velocity changes because the speed varies slightly at different points of the revolution.",
+     "feedback": "In the task the speed is the same all the time. The velocity changes because its direction turns."
+    },
+    {
+     "text": "The velocity does not change, because it points towards the centre of the carousel all the time.",
+     "feedback": "The velocity is along the tangent of the path. Also, the direction towards the centre turns as the child moves."
+    }
+   ]
+  },
+  {
+   "id": "fy5-3-L1-14",
+   "level": 1,
+   "figure": "fy5-3/ex-kaari",
+   "text": "A small puck slides along a curved rim on a horizontal table. The rim forms three quarters of a circle and ends at point P. How does the puck move immediately after point P when friction is ignored?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Straight on, along the tangent of the path.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "What horizontal force acts on the puck after point P?"
+   ],
+   "choices": [
+    {
+     "text": "Straight on, along the tangent of the path.",
+     "feedback": "Correct. When the rim no longer pushes the puck, there is no horizontal force, and the puck continues in the direction of its velocity at that instant.",
+     "correct": true
+    },
+    {
+     "text": "Straight away from the centre of the arc.",
+     "feedback": "No force pushes the puck outwards. It continues in the direction in which it was moving."
+    },
+    {
+     "text": "Straight towards the centre of the arc.",
+     "feedback": "The rim pushed the puck towards the centre. After the rim ends, nothing guides the puck there any more."
+    },
+    {
+     "text": "Still curving along the same circle.",
+     "feedback": "Curving needs a force towards the centre. After the rim ends there is no such force."
+    }
+   ]
   }
  ],
  "level2": [
@@ -346,6 +414,40 @@
    "figure": "fy5-3/karuselli",
    "mistakes": [
     {"value": 3.77, "feedback": "This is the speed of one point. The question asks for the difference between two speeds."}
+   ]
+  },
+  {
+   "id": "fy5-3-L2-09",
+   "level": 2,
+   "figure": "fy5-3/ex-pyora",
+   "text": "The rear wheel of a bicycle is spinning fast, and mud comes off the outer edge of the tyre at the highest point of the wheel. The bicycle has been lifted onto a stand, and the wheel turns clockwise when seen from the direction of the figure. In which direction does a drop of mud set off at the moment it comes loose?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Horizontally to the right.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "In which direction is the highest point of the tyre moving at that very moment?"
+   ],
+   "choices": [
+    {
+     "text": "Horizontally to the right.",
+     "feedback": "Correct. At the highest point the edge of the tyre moves horizontally to the right, and the drop continues in that direction.",
+     "correct": true
+    },
+    {
+     "text": "Straight up.",
+     "feedback": "Straight up is the direction of the radius away from the axle. The drop does not fly along the radius but along the tangent."
+    },
+    {
+     "text": "Horizontally to the left.",
+     "feedback": "The upper edge of a tyre turning clockwise moves to the right, not to the left."
+    },
+    {
+     "text": "Straight down, towards the axle of the wheel.",
+     "feedback": "Gravity pulls the drop downwards, but it changes the direction of the velocity only gradually. At the moment it comes loose, the drop has the velocity of the edge of the tyre, which is horizontal."
+    }
    ]
   }
  ],

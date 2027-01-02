@@ -254,3 +254,18 @@ Niiden välissä on tasaisen harmaita juovia, solmuviivoja, joilla $\Delta s = \
 Todellisessa huoneessa ääni heijastuu seinistä, lattiasta ja katosta, joten kuulijan kohdalle saapuu paljon useampia aaltoja. Musiikissa on monta taajuutta yhtä aikaa, ja jokaisella on oma kuvionsa. Kaiuttimet eivät ole pistemäisiä, eivätkä aaltojen amplitudit ole kuulijan kohdalla yhtä suuret, joten aallot eivät kumoa toisiaan kokonaan. Lisäksi kuulijan korvat ovat eri kohdissa.
 **Vastaus:** $0{,}40\,\text{m}$ on pienin positiivinen matkaero, jolla interferenssi on heikentävä. Vahvistava interferenssi syntyy vastaavasti matkaerolla $0{,}80\,\text{m}$, ja seuraava heikentävä matkaero on $\tfrac{3}{2}\lambda = 1{,}20\,\text{m}$. Tuloksissa on kaksi merkitsevää numeroa kuten aallonpituudessa $0{,}80\,\text{m}$. Laatikkoon kelpaa $0{,}40$ tai $0{,}4$, koska ne ovat sama luku.
 **Järkevyys:** Suhde $\tfrac{\Delta s}{\lambda}$ on heikentävässä tapauksessa $0{,}40\,\text{m} : 0{,}80\,\text{m} = 0{,}5$ ja vahvistavassa $0{,}80\,\text{m} : 0{,}80\,\text{m} = 1$, kuten ehdot vaativat. Heikentävä kohta tulee vastaan ennen ensimmäistä vahvistavaa sivuviivaa, kuten simulaation kuvassa. Matkaero ei voi olla suurempi kuin lähteiden väli, joten nämä kohdat ovat olemassa vain, jos lähteiden väli on suurempi kuin kyseinen matkaero.
+
+## fy5-12-L1-09
+**Kysytty:** missä Fourier-muunnosta käytetään
+**Periaate:** Fourier-muunnos etsii signaalista siniaaltojen taajuudet ja amplitudit.
+**Mallivastaus:** Pianon ja viulun äänen spektrit eroavat, vaikka soittimet soittavat saman sävelen. Spektristä näkee syyn: taajuuksien voimakkuudet ovat erilaiset.
+
+## fy5-12-L1-10
+**Kysytty:** mitä spektri kertoo äänestä
+**Periaate:** Spektrin vaaka-akselilla on taajuus ja pystyakselilla kunkin taajuuden amplitudi.
+**Mallivastaus:** Ääni koostuu kolmesta yhtä aikaa soivasta siniaallosta ($200$, $400$ ja $600\,\text{Hz}$). Voimakkain on $200\,\text{Hz}$:n aalto.
+
+## fy5-12-L2-11
+**Kysytty:** Fourier-muunnoksen hyöty melun torjunnassa
+**Periaate:** Spektri näyttää, mitä taajuuksia melussa on ja kuinka voimakkaita ne ovat.
+**Mallivastaus:** Mittaamalla melu ja tekemällä sille Fourier-muunnos saadaan selville voimakkaimmat taajuudet, ja vaimennus voidaan kohdistaa niihin.

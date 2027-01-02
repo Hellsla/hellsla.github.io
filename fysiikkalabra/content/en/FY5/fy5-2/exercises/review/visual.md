@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3af44512cc6f90fd
+CONTENT-HASH: 7efe17fd3556c839
+SCOPE: delta added-exercise from 3af44512cc6f90fd base 9c37f44451b9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, bench reasonableness — total weight shown as 843.7 N, then 843.66 N in the next line — show 843.66 N in both.
+(none)
 
 ## Checked
-- Delta, round 1. Captures current for this hash.
-- open-exercises-1280-1 (crowbar, sign choice sentence), -8, -9; L2-1280-1 to -9 (bench reasonableness with new values fits its boxes), contact-3.
-- The plank-sensor value (≈ 656.3 N; core task 2-13, solution not opened in any capture) judged from the diff: one inline number, no layout effect.
+- Delta: own element captures at 360 px from preview (hint, answer, solution open; one option selected): task 2-9.
+- open-exercises-1280-9, -10: figure fy5-2/ex-tanko, wrong-option feedback, solution, neighbouring solution intact.
+- Previous Blocking fixed: "moment" throughout, no "torque" in the set. No overflow or KaTeX error.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English) 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4

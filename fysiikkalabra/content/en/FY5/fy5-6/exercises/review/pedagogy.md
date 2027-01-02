@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d552034ed0025679
+CONTENT-HASH: d39e806142e29401
+SCOPE: delta added-exercise from 06baa7c51848697f base 9c37f44451b9
 
 ## Blocking
 none
 
 ## Polish
-none
+- content/en/FY5/fy5-6/exercises/exercises.json:353 — "between $40\text{–}360$" is not English — "between 40 million km and 360 million km" (same for body X).
 
 ## Checked
-- Delta: gamma M = 3.98438e14 is now used consistently in the substitutions; results unchanged.
-- Kepler data sentence now says clearly which planets each percentage covers.
-- Order-of-magnitude limit sqrt(10) is justified.
+- L2-10: 4 % and 160 % correct; solution followable; level 2 (data and model) fits.
+- No repeat of another task in the set list.

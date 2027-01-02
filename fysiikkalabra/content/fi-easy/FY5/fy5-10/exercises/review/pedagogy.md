@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ec5b2fbfbd24a5de
+CONTENT-HASH: 5960316e3cf31cd5
 
 ## Blocking
+none
 
 ## Polish
-- content/fi-easy/FY5/fy5-10/exercises/exercises.json:81 — vaihtoehdon palaute sanoo 'kierteet', ratkaisu (solutions.md:126) samoista jousen kierroksista 'kierrokset' — käytä samaa sanaa: 'joissa kierrokset ovat tiheässä'.
+none
 
 ## Checked
-- Delta: (t, d)-koordinaatisto ja merkintä t yhtenäiset tehtävässä, taulukossa ja ratkaisussa (L2-07).
-- Lyhennetyt perustelu- ja järkevyystekstit ovat yhä seurattavia; ei kuvakaappauksia.
+- Distractor feedback: the division 20 Hz / 343.4 m/s shown as a fraction instead of a colon; the value 0.058 is correct and the feedback still names the inversion and the unit.
+- Low-sound distractor feedback: "the wavelength does not depend on loudness" replaces the vaguer "size of a wave", which could be read as amplitude; now correct and answers the misconception.

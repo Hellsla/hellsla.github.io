@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d552034ed0025679
+CONTENT-HASH: d39e806142e29401
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md 6-13 (reasonableness) and 6-24 (substitution) — still use γM = 3.984·10^14 while the other solutions now show 3.98438·10^14 — for science: use one value.
+- [Minor] exercises.json fy5-6-L2-10, last option's feedback — "does not tell the shape of the orbit" — "does not determine the shape of the orbit".
 
 ## Checked
-- Delta: open-exercises-1280-1…15, -L2-1280-1…14, -L3-1280-1…11 (all parts). Captures viewed five to a sheet at 60 % scale.
-- Changed 6-12, 6-13, 6-16, 6-18, 6-19, 6-21: new γM value and sentences wrap cleanly, force diagrams intact, nothing clipped.
+- Delta: open-exercises-L2-1280-13 to -15 at reading size (task 6-22: text, ranges in million km, options, feedback, hint, solution); 1280-10 cropped (task 6-10, figure fy5-6/radat, labels and ranges readable); all L1 and L2 1280 captures as a reduced montage. Layout at 360 px from the deterministic checks.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4
