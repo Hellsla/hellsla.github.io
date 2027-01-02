@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d894e255c4e6f436
+CONTENT-HASH: 6fa0890d86e07646
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] massa, Annettu (en capture): $m(\ce{Na2CO3.10H2O})=37.8$ g drops into its own box and splits the sentence; shorten or allow the break after =.
+- [Minor] Kaava/Sijoitus molar-mass box for BaCl2/CaCl2 fills the full width at a smaller size; break before = instead.
 
 ## Checked
-- Captures fi-, en-, fi-easy-ke1-r-kidevesi.png (360 px, solutions open, one random variant each); source strings in all three.
+- Delta: new captures fi-, en-, fi-easy-ke1-r-kidevesi.png (360 px, solutions open, one random variant each); changed source strings in all three. 

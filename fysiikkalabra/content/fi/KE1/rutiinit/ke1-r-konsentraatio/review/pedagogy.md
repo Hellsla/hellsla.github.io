@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e397f3a1d29110d8
+CONTENT-HASH: b62ac9de10e10498
 
 ## Blocking
 - None.
 
 ## Polish
-- massasta, Kaava: three equations follow each other with only a space; separate them with rows or arrows.
-- massasta, Järkevyys only reverses the calculation; an estimate would check more.
+- massasta, Kaava: the last equals sign is not aligned with the one above it.
+- massasta, Järkevyys only reverses the calculation.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Both variants, ml to l conversion, three feedbacks; en capture too.
+Delta review: the three equations are now on separate rows; substitutions start from the equation; fi and en captures.

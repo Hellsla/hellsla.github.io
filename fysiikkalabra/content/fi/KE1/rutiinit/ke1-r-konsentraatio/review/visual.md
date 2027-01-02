@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: e397f3a1d29110d8
+VERDICT: PASS
+CONTENT-HASH: b62ac9de10e10498
 
 ## Blocking
-- [Major] variant massasta, Kaava (fi-easy, en captures): three inline \dfrac equations stack with no spacing; M(NaCl) under the second nearly touches the numerator of the third. Cramped, hard to read on a phone. Put them in one `$$\begin{aligned}...\\[6pt]...\end{aligned}$$` block, all languages.
+- none
 
 ## Polish
-- [Minor] en ainemaarasta Järkevyys: "the number of the concentration" should be "the numerical value of the concentration".
+- none
 
 ## Checked
-- Captures fi-, en-, fi-easy-ke1-r-konsentraatio.png (360 px, solutions open, one random variant each); source strings in all three.
+- Delta: new captures fi-, en-, fi-easy-ke1-r-konsentraatio.png (360 px, solutions open, one random variant each); changed source strings in all three. Stacked fractions are fixed (aligned, well spaced).

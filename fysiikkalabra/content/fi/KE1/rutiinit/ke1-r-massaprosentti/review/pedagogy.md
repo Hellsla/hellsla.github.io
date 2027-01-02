@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0436d8467596e407
+CONTENT-HASH: 048fc2120a784557
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 0436d8467596e407
 - None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Both variants, unit handling, three feedbacks, no error value within 2 % of an answer.
+Delta review: substitutions start from the equation in both variants; capture of the percentage variant.

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 25a3e08f07dc8a12
+CONTENT-HASH: f32c04036240dca7
 
 ## Blocking
 - None.
 
 ## Polish
-- en: "a aluminium atom" and "a oxygen atom" must read "an".
-- The options use X although the question names the element.
+- None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. All five groups' solutions; options and both feedbacks.
+Delta review: English articles corrected.

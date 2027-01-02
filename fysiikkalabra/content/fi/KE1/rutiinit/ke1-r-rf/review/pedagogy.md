@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 830490b5e045158c
+CONTENT-HASH: c1c72991cdb58d57
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 830490b5e045158c
 - None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Both variants, reasonableness statements, three feedbacks.
+Delta review: substitutions start from the equation; distance variant capture.

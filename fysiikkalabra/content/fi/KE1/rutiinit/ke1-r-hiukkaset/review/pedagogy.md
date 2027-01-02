@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1f960bf39303539a
+CONTENT-HASH: fc410c81c75fe865
 
 ## Blocking
 - None.
 
 ## Polish
-- fi capture: the substitution row breaks between $6{,}022\cdot$ and $10^{23}$.
+- fi capture: the formula row breaks between $n(\ce{H2O})\cdot$ and $N_\text{A}$.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Both variants; the e-notation example discloses no answer and the text keyboard is set; feedbacks.
+Delta review: substitution now aligned and unbroken, starting from the equation.

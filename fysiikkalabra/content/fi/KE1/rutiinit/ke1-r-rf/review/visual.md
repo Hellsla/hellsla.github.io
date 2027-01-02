@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 830490b5e045158c
+CONTENT-HASH: c1c72991cdb58d57
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 830490b5e045158c
 - none
 
 ## Checked
-- Captures fi-, en-, fi-easy-ke1-r-rf.png (360 px, solutions open, one random variant each); source strings in all three. Also a fi rf-from-distances card rendered for this review.
+- Delta: new captures fi-, en-, fi-easy-ke1-r-rf.png (360 px, solutions open, one random variant each); changed source strings in all three. 

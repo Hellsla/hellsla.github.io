@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 763524e71f2d74c0
+CONTENT-HASH: a4073271aaddf163
 
 ## Blocking
 - None.
 
 ## Polish
-- The reasonableness sentence is very general; it would not catch a wrong coefficient.
+- The reasonableness sentence is very general.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Solutions with and without parentheses; error values (atoms counted once, parentheses) differ from answers.
+Delta review: asked quantity named; symbolic formula with coefficients before numbers; kofeiini capture, other contexts in text.

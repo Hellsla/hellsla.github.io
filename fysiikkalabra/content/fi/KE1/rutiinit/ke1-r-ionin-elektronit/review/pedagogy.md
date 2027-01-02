@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3878ddb6df006eb7
+CONTENT-HASH: 00c882d66bcab141
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 3878ddb6df006eb7
 - None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Na, Fe3+, Cu2+, O2- solutions; 13 ions, answers vary; both error feedbacks.
+Delta review: texts compared with the previous version: no change of content; feedbacks unchanged.

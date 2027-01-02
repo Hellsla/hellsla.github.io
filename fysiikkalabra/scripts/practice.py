@@ -468,7 +468,8 @@ def rubric_html(task, md, parts=None, lead=None, technique=""):
     links = "".join(f'<li data-tag="{tag}" hidden>{T("competency." + tag)}: <a href="{lid}.html">{esc(chapter(lid))}</a></li>'
                     for tag, lid in task.get("links", {}).items())
     mx = total(task)
-    lead = lead or T("practice.rasti_lead" if rasti else "practice.rubric_lead")
+    chem = "_chem" if re.match(r"ke\d+-", tid) else ""     # a chemistry module's task: "chemically correct", not "physically" (work queue 125.3)
+    lead = lead or T(("practice.rasti_lead" if rasti else "practice.rubric_lead") + chem)
     return (f'<div class="rubric" data-id="{tid}" data-max="{mx}"' + (' data-rasti="1"' if rasti else "") + f'><p class="rubric-lead">{lead}</p>{rows}'
             f'<p class="rubric-total" aria-live="polite">{T("js.rubric_start", max=mx)}</p>'
             f'<p class="rubric-note">{T("practice.rubric_note")}</p>'

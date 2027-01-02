@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d894e255c4e6f436
+CONTENT-HASH: 6fa0890d86e07646
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: d894e255c4e6f436
 - None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Amount and mass variants, molar mass chains, four feedbacks, no error value within 2 % of an answer.
+Delta review: given quantity now names the substance; chains start from the equation; capture of the amount variant.

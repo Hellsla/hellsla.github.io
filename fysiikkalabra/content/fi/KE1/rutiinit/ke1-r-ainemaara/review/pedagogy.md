@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9bb35cbcfd1ed26a
+CONTENT-HASH: 8ea23a8daff52c8f
 
 ## Blocking
 - None.
@@ -8,4 +8,4 @@ CONTENT-HASH: 9bb35cbcfd1ed26a
 - None.
 
 ## Checked
-Read: fi, en, fi-easy texts, rows, fi 360 px capture with the solution open. Both variants, reasonableness statements true, three feedbacks; no error value within 2 % of an answer.
+Delta review: molar-mass substitution from symbols with coefficients; reasonableness wording (en).

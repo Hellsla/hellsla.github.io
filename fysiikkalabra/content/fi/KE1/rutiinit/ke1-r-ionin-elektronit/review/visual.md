@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 3878ddb6df006eb7
+VERDICT: PASS
+CONTENT-HASH: 00c882d66bcab141
 
 ## Blocking
-- [Major] content/en tilanne o, al, fe2: "A oxygen atom", "A aluminium atom", "A iron atom". Wrong article read aloud. Write "An oxygen/aluminium/iron atom".
+- none
 
 ## Polish
 - none
 
 ## Checked
-- Captures fi-, en-, fi-easy-ke1-r-ionin-elektronit.png (360 px, solutions open, one random variant each); source strings in all three.
+- Delta: new captures fi-, en-, fi-easy-ke1-r-ionin-elektronit.png (360 px, solutions open, one random variant each); changed source strings in all three. English articles are fixed.
