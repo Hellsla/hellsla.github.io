@@ -504,3 +504,27 @@ $$
 **Answer:** b) $t \approx 330\,\text{min}$, that is about $5.5\,\text{h}$, two significant figures, because the half-life is read to about $5\,\text{min}$. In part c) the curve is at $60\,\text{MBq}$ at $t = 330\,\text{min}$ (three half-lives: $480 \to 240 \to 120 \to 60$), so the results agree.
 
 **Reasonableness:** The activity falls to the ratio $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, so three half-lives are needed. The time $330\,\text{min}$ is three times $110\,\text{min}$.
+
+## fy8-14-L1-10
+**Asked:** what one pair of detections tells about the position of the source
+
+**Principle:** The annihilation photons leave in almost opposite directions, so they define the straight line on which the annihilation happened.
+
+**Model answer:** The device concludes that the annihilation happened somewhere on the segment between the detectors. Because the time difference is not measured, the point on the segment is not obtained. Many lines of response from different directions are needed before an image can be computed.
+
+## fy8-14-L2-10
+**Given:** distance between the detectors $L = 80\,\text{cm}$, distance from detector A $d_\text{A} = 22\,\text{cm}$, speed of light $c = 30\,\tfrac{\text{cm}}{\text{ns}}$
+
+**Asked:** the difference of the arrival times $\Delta t$
+
+**Principle:** The photons leave at the same moment in opposite directions, so the difference of the arrival times comes from the difference of the distances.
+
+**Formula:** $d_\text{B} = L - d_\text{A}$ and $\Delta t = \tfrac{d_\text{B} - d_\text{A}}{c}$.
+
+**Conversions:** none needed: the distances are in centimetres and the speed in centimetres per nanosecond.
+
+**Substitution:** $d_\text{B} = 80\,\text{cm} - 22\,\text{cm} = 58\,\text{cm}$ and $\Delta t = \tfrac{58\,\text{cm} - 22\,\text{cm}}{30\,\text{cm/ns}} = 1.2\,\text{ns}$.
+
+**Answer:** detector A detects its photon about $1.2\,\text{ns}$ earlier, two significant figures like the two given distances.
+
+**Reasonableness:** A is closer to the source, so its photon arrives first. The whole $80\,\text{cm}$ takes only about $2.7\,\text{ns}$, and the difference is smaller than that.

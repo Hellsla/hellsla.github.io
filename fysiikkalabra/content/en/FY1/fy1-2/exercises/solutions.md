@@ -317,3 +317,18 @@ Such small differences do not show in everyday measurements, but in the most pre
 **Answer:** $10^{-1}\,\text{m}$.
 
 **Reasonableness:** With different assumptions ($f = 2.5\ldots4.0\,\text{GHz}$) the distance is $0.075\ldots0.12\,\text{m}$, always the same order of magnitude. The result makes sense: there are billions of cycles per second, so light only manages about ten centimetres in one cycle. That is comparable to the size of a circuit board, so the speed limit of the clock signal starts to matter.
+
+## fy1-2-L1-11
+**Asked:** a suitable way to state the result
+**Principle:** The result of a division is given to as many significant figures as the least precise given value has.
+**Model answer:** $4.8\,\text{m/s}$. The distance $1.2\,\text{km}$ has two significant figures and the time $251\,\text{s}$ three, so the result is rounded to two.
+
+## fy1-2-L2-10
+**Given:** $s = 5.02\,\text{km}$, $t = 27\,\text{min}\ 14\,\text{s}$
+**Asked:** the average speed $v$ in the unit $\text{m/s}$
+**Principle:** The average speed is the distance divided by the time. The result gets as many significant figures as the least precise given value.
+**Formula:** $$\begin{aligned} v &= \frac{s}{t} \end{aligned}$$
+**Conversions:** $s = 5020\,\text{m}$ and $t = 27\cdot60\,\text{s} + 14\,\text{s} = 1634\,\text{s}$.
+**Substitution:** $$\begin{aligned} v &= \frac{5020\,\text{m}}{1634\,\text{s}} \\ &= 3.0722\ldots\,\text{m/s} \end{aligned}$$
+**Model answer:** $v \approx 3.07\,\text{m/s}$. The distance $5.02\,\text{km}$ has three significant figures and the time four.
+**Reasonableness:** $3.07\,\text{m/s}$ is about $11\,\text{km/h}$, which is an ordinary jogging pace.

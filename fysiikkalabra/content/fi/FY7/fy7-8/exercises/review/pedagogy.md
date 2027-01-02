@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2e196bac164be81a
+CONTENT-HASH: b81b1bbc0392a06f
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-B 1220 content corrections, items 68–75, delta: doorbell voltage plausibility sentence; clear.
+- L2-11 stem: 'lampun pitäisi saada jännitettä jatkuvasti' is natural; question, choices and feedback unchanged and fit.

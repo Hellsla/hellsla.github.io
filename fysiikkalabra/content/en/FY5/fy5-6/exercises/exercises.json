@@ -348,6 +348,41 @@
       "answer": 687.1,
       "unit": "d",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-6-L2-10",
+      "level": 2,
+      "text": "Two bodies orbit a distant star. The distance of body X from the star varies between $98\\text{–}102\\,\\text{million km}$ and the distance of body Y between $40\\text{–}360\\,\\text{million km}$. For which body's orbit is the circle model a better description, and why?",
+      "kind": [
+        "reasoning",
+        "model",
+        "data"
+      ],
+      "answer": "For X, because its distance from the star varies by only a few per cent of the mean distance.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Compare the variation of the distance with the mean distance."
+      ],
+      "choices": [
+        {
+          "text": "For X, because its distance from the star varies by only a few per cent of the mean distance.",
+          "feedback": "Correct. On a circle the distance from the central body stays constant. The distance of X varies by only $4\\,\\text{million km}$ when the mean distance is $100\\,\\text{million km}$.",
+          "correct": true
+        },
+        {
+          "text": "For Y, because it comes much closer to the star than X does.",
+          "feedback": "A small distance does not make an orbit a circle. What matters is how much the distance varies."
+        },
+        {
+          "text": "For Y, because its distance from the star varies a lot, so more measurements of the orbit are obtained.",
+          "feedback": "A large variation means that the orbit is elongated, so the circle model fits badly."
+        },
+        {
+          "text": "Equally well for both, because both orbit the same star.",
+          "feedback": "The same central body does not tell the shape of the orbit. The shape shows in how the distance varies."
+        }
+      ]
     }
   ],
   "level3": [

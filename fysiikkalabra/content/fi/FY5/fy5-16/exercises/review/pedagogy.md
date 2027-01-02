@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9795b933565723f0
+CONTENT-HASH: d26738c98f8c9ad5
+SCOPE: delta added-exercise from 9795b933565723f0 base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi/FY5/fy5-16/exercises/exercises.json:136 — the correct option of L1-10 is clearly the longest, which cues the answer — shorten to "Kalvo liikuttaa kelaa magneetin luona, ja kelaan syntyy vaihtojännite."
 
 ## Checked
-- Batch delta review: Finnish answer b of fy5-16-L3-05: the new reason is natural and clearer than "kuten kestossa", consistent with the data (112 dB, 8 dB) and with the whole-decibel reasoning used in the neighbouring solutions; rounding 1,59 h to 1,6 h is unchanged.
+- L1-10: feedback repairs speaker/microphone confusion; solution follows.
+- L2-11: level 2 reasoning about direct current; solution followable.
+- Finnish natural; L1-10 complements L1-08 without repeating it.

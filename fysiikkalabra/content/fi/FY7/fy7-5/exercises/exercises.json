@@ -129,6 +129,40 @@
    "answer": "Tilanne C ($0\\,\\text{V}$), tilanne D ($0{,}60\\,\\text{V}$), tilanne A ($1{,}2\\,\\text{V}$), tilanne E ($2{,}0\\,\\text{V}$), tilanne B ($3{,}0\\,\\text{V}$).",
    "unit": "",
    "tolerance": 0.02
+  },
+  {
+   "id": "fy7-5-L1-10",
+   "level": 1,
+   "kind": [
+    "concept"
+   ],
+   "text": "Suoraa metallitankoa vedetään tasaisella vauhdilla homogeenisessa magneettikentässä niin, että tanko, sen nopeus ja kenttä ovat keskenään kohtisuorassa. Tanko ei ole osa virtapiiriä. Miksi tangon päiden välille syntyy jännite?",
+   "answer": "Magneettikenttä kohdistaa tangon mukana liikkuviin johtavuuselektroneihin voiman, joka siirtää niitä kohti tangon toista päätä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Magneettikenttä kohdistaa tangon mukana liikkuviin johtavuuselektroneihin voiman, joka siirtää niitä kohti tangon toista päätä.",
+     "correct": true,
+     "feedback": "Oikein. Elektronit liikkuvat tangon mukana, joten niihin kohdistuu magneettinen voima tangon suuntaan. Toiseen päähän kertyy elektroneja ja toiseen jää elektronivajaus."
+    },
+    {
+     "text": "Magneettikenttä siirtää elektronit toiseen päähän jo siksi, että tanko on kentässä, liikkui tanko tai ei.",
+     "feedback": "Levossa olevaan varaukseen magneettikenttä ei kohdista voimaa. Paikallaan olevan tangon päiden välillä ei ole jännitettä muuttumattomassa kentässä."
+    },
+    {
+     "text": "Elektronit jäävät hitautensa takia jälkeen tangon liikkeestä ja kertyvät tangon toiseen päähän.",
+     "feedback": "Tangon vauhti on tasainen, joten elektronit kulkevat sen mukana. Lisäksi jälkeen jääminen veisi elektroneja liikesuuntaa vastaan eikä tangon päästä päähän."
+    },
+    {
+     "text": "Magneettikenttä voimistuu tangon kohdalla sen liikkuessa, ja voimistuminen työntää elektronit toiseen päähän.",
+     "feedback": "Homogeenisessa kentässä magneettivuon tiheys on kaikkialla sama, joten tanko ei kohtaa voimistuvaa kenttää. Jännite syntyy elektroneihin kohdistuvasta magneettisesta voimasta."
+    }
+   ],
+   "hints": [
+    "Mitä magneettikenttä tekee varaukselle, joka liikkuu kohtisuoraan kenttää vastaan?"
+   ],
+   "figure": "fy7-5/moving-rod-task"
   }
  ],
  "level2": [
@@ -310,6 +344,39 @@
    "answer": 4.0,
    "unit": "V",
    "tolerance": 0.02
+  },
+  {
+   "id": "fy7-5-L2-09",
+   "level": 2,
+   "kind": [
+    "concept"
+   ],
+   "text": "Metallitanko, jonka pituus on $l$, liikkuu tasaisella vauhdilla $v$ homogeenisessa magneettikentässä. Tanko, sen nopeus ja kenttä ovat keskenään kohtisuorassa, eikä tanko ole osa virtapiiriä. Aluksi elektroneja siirtyy kohti tangon toista päätä, mutta siirtyminen loppuu hyvin nopeasti ja jännite pysyy arvossa $e = vBl$. Miksi siirtyminen loppuu, vaikka tanko liikkuu edelleen?",
+   "answer": "Päihin kertyneet varaukset synnyttävät tankoon sähkökentän, ja elektroniin kohdistuva sähköinen voima kasvaa, kunnes se kumoaa magneettisen voiman.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Päihin kertyneet varaukset synnyttävät tankoon sähkökentän, ja elektroniin kohdistuva sähköinen voima kasvaa, kunnes se kumoaa magneettisen voiman.",
+     "correct": true,
+     "feedback": "Oikein. Kun sähköinen voima $|q|E$ on yhtä suuri kuin magneettinen voima $|q|vB$ ja vastakkaissuuntainen, elektroneja ei siirry enempää."
+    },
+    {
+     "text": "Magneettinen voima lakkaa vaikuttamasta elektroneihin, kun tangon päihin on kertynyt riittävästi varausta.",
+     "feedback": "Magneettinen voima $|q|vB$ vaikuttaa niin kauan kuin tanko liikkuu kentässä. Mieti, mikä muu voima elektroniin voi alkaa vaikuttaa."
+    },
+    {
+     "text": "Siirtyminen loppuu, koska kaikki tangon johtavuuselektronit ovat jo siirtyneet toiseen päähän.",
+     "feedback": "Vain hyvin pieni osa johtavuuselektroneista siirtyy, joten elektronit eivät lopu kesken."
+    },
+    {
+     "text": "Tangon resistanssi kasvaa varauksen kertyessä niin suureksi, että elektronit eivät pääse enää liikkumaan.",
+     "feedback": "Varauksen kertyminen päihin ei muuta tangon resistanssia. Mieti, mitä päihin kertyneet varaukset saavat aikaan."
+    }
+   ],
+   "hints": [
+    "Mitä tangon päihin kertyvät varaukset saavat aikaan tangon sisällä?"
+   ]
   }
  ],
  "level3": [

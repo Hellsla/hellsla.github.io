@@ -389,6 +389,68 @@
       "answer": 0.095,
       "unit": "V",
       "tolerance": 0.1
+    },
+    {
+      "id": "fy8-6-L2-11",
+      "level": 2,
+      "text": "Sinisen LEDin läpi kulkeva virta $I$ mitattiin eri jännitteillä $U$ (esimerkkiaineisto).\n\nPiirrä $(U, I)$-kuvaaja. Sovita suora niihin pisteisiin, joissa $U \\ge 2{,}70\\,\\text{V}$. Määritä LEDin kynnysjännite. Anna vastaus voltteina kolmen merkitsevän numeron tarkkuudella.",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "answer": 2.65,
+      "unit": "V",
+      "tolerance": 0.008,
+      "mistakes": [
+        {
+          "value": 2.6,
+          "feedback": "Tämä on ensimmäinen jännite, jolla virtaa havaittiin. Kynnysjännite saadaan, kun suora jatketaan jänniteakselille."
+        },
+        {
+          "value": 2.7,
+          "feedback": "Tämä on suoran osan ensimmäinen piste. Jatka suoraa, kunnes virta on nolla."
+        },
+        {
+          "value": 2.4,
+          "feedback": "Tällä jännitteellä mittari ei vielä näytä virtaa. Kynnysjännite määritetään suoran osan avulla."
+        }
+      ],
+      "data": {
+        "caption": "Sinisen LEDin virta eri jännitteillä",
+        "columns": [
+          "$U$ (V)",
+          "$I$ (mA)"
+        ],
+        "rows": [
+          [
+            "2.40",
+            "0.0"
+          ],
+          [
+            "2.60",
+            "0.1"
+          ],
+          [
+            "2.70",
+            "1.0"
+          ],
+          [
+            "2.80",
+            "3.0"
+          ],
+          [
+            "2.90",
+            "5.0"
+          ],
+          [
+            "3.00",
+            "7.0"
+          ]
+        ]
+      },
+      "hints": [
+        "Jatka suoraa jänniteakselille asti. Mikä on virta siinä kohdassa?"
+      ]
     }
   ],
   "level3": [

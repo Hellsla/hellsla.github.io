@@ -304,11 +304,53 @@ def pick_v_fixed():
     return _pick_v("fy53-pick-fixed", "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli samaan suuntaan, oikealle.", "fixed")
 
 
+def ex_kaari():
+    f = Fig("fy53-ex-kaari", 420, "Pöytä ylhäältä katsottuna. Kaareva reuna muodostaa kolme neljäsosaa ympyrästä ja päättyy "
+            "kohtaan P. Kiekko liukuu reunan sisäpintaa pitkin kohti kohtaa P.", size=28)
+    cx, cy, R, r = 280, 210, 160, 22
+    f.rect(40, 16, 520, 388, SAND_LIGHT, SAND_DARK, 2, 14)
+    f.path(arc(cx, cy, R, 90, 360), stroke=IRON, w=12, extra='stroke-linecap="round"')
+    inner = R - 6 - r
+    f.path(arc(cx, cy, inner, 278, 322), stroke=MUTED, w=3, extra='stroke-dasharray="8 8"')
+    x, y = pos(cx, cy, inner, 338)
+    f.circle(x, y, r, COLD_LIGHT, INK, 2.5)
+    px, py = pos(cx, cy, R, 0)
+    f.circle(px, py, 6, INK)
+    f.tex(px + 24, py + 4, r"\text{P}")
+    f.tex(cx - R + 40, cy + R - 4, r"\text{reuna}", "middle")
+    return f.svg()
+
+
+def ex_pyora():
+    f = Fig("fy53-ex-pyora", 460, "Telineeseen nostettu pyörä sivulta. Pyörä pyörii myötäpäivään. Renkaan ylimmässä kohdassa "
+            "on kurapisara.", size=28)
+    cx, cy, R = 300, 230, 160
+    f.circle(cx, cy, R, "none", INK, 18); f.circle(cx, cy, R - 17, "none", METAL_EDGE, 5)
+    for k in range(12):
+        x, y = pos(cx, cy, R - 19, 30 * k + 15)
+        f.line(cx, cy, x, y, METAL_EDGE, 2)
+    f.line(cx, cy, cx - 80, 432, IRON, 10, cap="round"); f.line(cx, cy, cx + 80, 432, IRON, 10, cap="round")
+    f.line(60, 436, 540, 436, INK, 3)
+    f.circle(cx, cy, 13, IRON, INK, 2.5)
+    y = cy - R - 9
+    f.path(f"M{cx},{y - 30} C{cx + 6},{y - 18} {cx + 14},{y - 12} {cx + 14},{y - 3} A14,14 0 1 1 {cx - 14},{y - 3} "
+           f"C{cx - 14},{y - 12} {cx - 6},{y - 18} {cx},{y - 30} Z", fill="#8a5a2b", stroke=INK, w=2)
+    f.tex(cx + 34, y - 20, r"\text{kurapisara}")
+    # the direction of rotation, on the left low side, away from the drop (clockwise: upwards there)
+    ra = R + 34
+    f.path(arc(cx, cy, ra, 220, 178, 24), stroke=INK, w=3)
+    (x0, y0), (x1, y1) = pos(cx, cy, ra, 181), pos(cx, cy, ra, 170)
+    f.arrow(x0, y0, x1, y1, INK, 3, 18)
+    return f.svg()
+
+
 FIGURES = {"pick-in": pick_v_in, "pick-out": pick_v_out, "pick-tan": pick_v_tan, "pick-fixed": pick_v_fixed,
            "hero": hero, "tangent": tangent, "release": release, "dv": dv, "two-radii": two_radii, "karuselli": karuselli,
-           "opt-tangent": opt_tangent, "opt-radial": opt_radial, "opt-curve": opt_curve, "opt-between": opt_between}
+           "opt-tangent": opt_tangent, "opt-radial": opt_radial, "opt-curve": opt_curve, "opt-between": opt_between, "ex-kaari": ex_kaari, "ex-pyora": ex_pyora}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-kaari": "safe: a disc sliding along a curved rim that ends at P, no direction after P (new exercise, work queue 115.B)",
+    "ex-pyora": "safe: a wheel turning clockwise with a drop at the top, no direction of the drop (new exercise, work queue 115.B)",
     "pick-in": "safe: one option of task fy5-3-L1-06 (velocity towards the centre), no verdict",
     "pick-out": "safe: one option of task fy5-3-L1-06 (velocity away from the centre), no verdict",
     "pick-tan": "safe: one option of task fy5-3-L1-06 (velocity along the tangent), no verdict",

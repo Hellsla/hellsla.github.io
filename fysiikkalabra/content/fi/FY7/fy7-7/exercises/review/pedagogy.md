@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: df1715b51fdbd6aa
+CONTENT-HASH: 5442c82caf62ec9c
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-B 1220 content corrections, items 68–75, delta: rms-value option, answer and model answer; more precise and consistent.
+- L1-10 distractor 'Liukurenkaiden takia käämin päät vaihtavat harjaa' is simpler, still the commutator confusion, and its feedback still answers it.

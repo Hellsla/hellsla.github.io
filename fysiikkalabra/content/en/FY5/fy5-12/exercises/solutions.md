@@ -292,3 +292,18 @@ Music contains many frequencies at once, and each has its own pattern. Loudspeak
 **Reasonableness:** The ratio $\tfrac{\Delta s}{\lambda}$ is $0.40\,\text{m} : 0.80\,\text{m} = 0.5$ in the destructive case and $0.80\,\text{m} : 0.80\,\text{m} = 1$ in the constructive case, as the conditions require. The destructive place comes before the first constructive side line, as in the picture of the simulation.
 
 The path difference cannot be larger than the distance between the sources, so these places exist only if the distance between the sources is larger than the path difference in question.
+
+## fy5-12-L1-09
+**Find:** where the Fourier transform is used
+**Principle:** The Fourier transform finds the frequencies and amplitudes of the sine waves in a signal.
+**Model answer:** The spectra of the sounds of a piano and a violin differ even when the instruments play the same note. The spectrum shows why: the strengths of the frequencies are different.
+
+## fy5-12-L1-10
+**Find:** what the spectrum tells about the sound
+**Principle:** The horizontal axis of a spectrum shows the frequency and the vertical axis the amplitude of each frequency.
+**Model answer:** The sound consists of three sine waves sounding at the same time ($200$, $400$ and $600\,\text{Hz}$). The $200\,\text{Hz}$ wave is the strongest.
+
+## fy5-12-L2-11
+**Find:** the use of the Fourier transform in noise control
+**Principle:** A spectrum shows which frequencies the noise contains and how strong they are.
+**Model answer:** By measuring the noise and taking its Fourier transform you find the strongest frequencies, and the damping can be aimed at them.

@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Particles of the nucleus",
+ "variantit": {
+  "neutronit": {
+   "tilanne": {
+    "li7": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Li}$ (lithium).",
+    "f19": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }F}$ (fluorine).",
+    "mg25": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Mg}$ (magnesium).",
+    "p31": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }P}$ (phosphorus).",
+    "cl37": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Cl}$ (chlorine).",
+    "ar40": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Ar}$ (argon).",
+    "k41": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }K}$ (potassium).",
+    "ca44": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Ca}$ (calcium).",
+    "fe56": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Fe}$ (iron).",
+    "cu63": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Cu}$ (copper).",
+    "cu65": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Cu}$ (copper).",
+    "br79": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Br}$ (bromine).",
+    "i127": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }I}$ (iodine).",
+    "au197": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }Au}$ (gold).",
+    "u238": "The symbol of an atom is $\\ce{^{ {{A}} }_{ {{Z}} }U}$ (uranium)."
+   },
+   "kysymys": "How many neutrons are there in the nucleus?",
+   "ratkaisu": [
+    "**Given and asked.** Given: atomic number $Z={{Z}}$ and mass number $A={{A}}$. Asked: the number of neutrons $N$.",
+    "**Principle.** The atomic number $Z$ is the number of protons. The mass number $A$ is the total number of protons and neutrons.",
+    "**Formula.** $A=Z+N\\ \\Rightarrow\\ N=A-Z$",
+    "**Conversions.** No unit conversions are needed.",
+    "**Substitution.** $N=A-Z={{A}}-{{Z}}$",
+    "**Answer.** $N={{a}}$. There are ${{a}}$ neutrons in the nucleus. A count is exact.",
+    "**Reasonableness.** The mass number ${{A}}$ is greater than the atomic number ${{Z}}$, so the number of neutrons is positive."
+   ]
+  },
+  "massaluku": {
+   "tilanne": "The nucleus of an atom has ${{Z}}$ protons and ${{N}}$ neutrons.",
+   "kysymys": "What is the mass number of the atom?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the number of protons $Z={{Z}}$ and the number of neutrons $N={{N}}$. Asked: the mass number $A$.",
+    "**Principle.** The mass number is the total number of protons and neutrons.",
+    "**Formula.** $A=Z+N$",
+    "**Conversions.** No unit conversions are needed.",
+    "**Substitution.** $A=Z+N={{Z}}+{{N}}$",
+    "**Answer.** $A={{a}}$. A count is exact.",
+    "**Reasonableness.** The mass number is at least as large as the atomic number ${{Z}}$."
+   ]
+  }
+ },
+ "virheet": {
+  "massaluku": "You answered the mass number. It includes the protons too. Subtract the atomic number from the mass number.",
+  "jarjestysluku": "You answered the number of protons. You get the neutrons by subtracting the atomic number from the mass number.",
+  "erotus": "The mass number is the sum of protons and neutrons, not the difference."
+ }
+}

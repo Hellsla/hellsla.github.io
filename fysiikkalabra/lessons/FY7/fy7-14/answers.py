@@ -65,4 +65,5 @@ assert decade(lo) == decade(ref) == decade(hi) == -7 and not 2.5 <= mant(ref) < 
 wrong = {-4: 550e-6 / (4 * 1.38), 2: 550 / (4 * 1.38), -6: 550e-9}
 for dec, x in wrong.items():
     assert not 2.5 <= mant(x) < 3.5 and decade(x) == dec, (dec, x)
+# Work queue 115.B (learning guidance): fy7-14-L1-10, fy7-14-L2-10 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

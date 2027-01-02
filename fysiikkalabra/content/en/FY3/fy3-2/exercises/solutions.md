@@ -278,3 +278,13 @@ The work asked for starts from the beginning of the stretch, so it also includes
 **Substitution:** $W = 25\,\text{N} \cdot 6\,\text{m} + 10\,\text{N} \cdot 4\,\text{m} = 190\,\text{J}$ and $F_\text{av} = \dfrac{190\,\text{J}}{10\,\text{m}} = 19\,\text{N}$
 **Answer:** $19\,\text{N}$, two significant figures, because the values of the graph were read from the grid lines as whole numbers.
 **Reasonableness:** The result $19\,\text{N}$ lies between the smallest ($10\,\text{N}$) and the largest ($25\,\text{N}$) value of the force, and closer to the largest, because the large force acts over the longer distance ($6\,\text{m}$ and $4\,\text{m}$). Check: $19\,\text{N} \cdot 10\,\text{m} = 190\,\text{J}$.
+
+## fy3-2-L1-10
+**Find:** in which situations the named force does work
+**Principle:** A force does work when there is a displacement and the force acts at least partly in the direction of the displacement or against it. The work of a force that resists the motion is negative, but it is still work.
+**Model answer:** The friction force on the sled (C) and the force of the cable (D) do work. In A the bar does not move. In B the gravitational force is always perpendicular to the direction of motion. In C the friction force resists the motion of the sled and does negative work. In D the force of the cable is in the direction of motion.
+
+## fy3-2-L2-10
+**Find:** which forces do work
+**Principle:** A force does work when it acts at least partly in the direction of the displacement or against it.
+**Model answer:** The force of the rope points partly forwards, so it does work. The friction force resists the motion and does negative work. The weight and the normal force are perpendicular to the horizontal motion, so they do no work.

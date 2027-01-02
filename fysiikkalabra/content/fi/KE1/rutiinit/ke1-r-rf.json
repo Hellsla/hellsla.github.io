@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "nimi": "Rf-arvo",
+ "variantit": {
+  "rf": {
+   "tilanne": "Paperikromatografiassa täplän keskikohta on kulkenut lähtöviivalta ${{sa}}\\,\\text{cm}$ ja liuotinrintama ${{sl}}\\,\\text{cm}$.",
+   "kysymys": "Mikä on täplän $R_\\text{f}$-arvo? Ilmoita vastaus lukuna ilman yksikköä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $s_{\\text{aine}}={{sa}}\\,\\text{cm}$ ja $s_{\\text{liuotin}}={{sl}}\\,\\text{cm}$. Kysytty: $R_\\text{f}$.",
+    "**Periaate.** $R_\\text{f}$ kertoo, kuinka suuren osan liuottimen matkasta aine on kulkenut.",
+    "**Kaava.** $R_\\text{f}=\\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}}$",
+    "**Muunnokset.** Yksiköitä ei tarvitse muuntaa, kun molemmat matkat ovat senttimetreinä.",
+    "**Sijoitus.** $$\\begin{aligned} R_\\text{f} &= \\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}} \\\\ &= \\dfrac{{{sa}}\\,\\text{cm}}{{{sl}}\\,\\text{cm}} \\end{aligned}$$",
+    "**Vastaus.** $R_\\text{f}\\approx {{a}}$. Vastauksessa on $2$ merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Järkevyys.** $R_\\text{f}$ on enintään $1$, koska aine ei kulje liuotinta pidemmälle."
+   ]
+  },
+  "matka": {
+   "tilanne": "Aineen $R_\\text{f}$-arvo on ${{R}}$, ja liuotinrintama on kulkenut lähtöviivalta ${{sl}}\\,\\text{cm}$.",
+   "kysymys": "Kuinka kauas lähtöviivalta aine on kulkenut? Ilmoita vastaus senttimetreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R_\\text{f}={{R}}$ ja $s_{\\text{liuotin}}={{sl}}\\,\\text{cm}$. Kysytty: $s_{\\text{aine}}$.",
+    "**Periaate.** $R_\\text{f}$ kertoo, kuinka suuren osan liuottimen matkasta aine on kulkenut.",
+    "**Kaava.** $R_\\text{f}=\\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}}\\ \\Rightarrow\\ s_{\\text{aine}}=R_\\text{f}\\cdot s_{\\text{liuotin}}$",
+    "**Muunnokset.** Yksiköitä ei tarvitse muuntaa, kun molemmat matkat ovat senttimetreinä.",
+    "**Sijoitus.** $$\\begin{aligned} & s_{\\text{aine}} \\\\ &= R_\\text{f}\\cdot s_{\\text{liuotin}} \\\\ &= {{R}}\\cdot {{sl}}\\,\\text{cm} \\end{aligned}$$",
+    "**Vastaus.** $s_{\\text{aine}}\\approx {{a}}\\,\\text{cm}$. Vastauksessa on $2$ merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Järkevyys.** Aine on kulkenut lyhyemmän matkan kuin liuotin, ${{sl}}\\,\\text{cm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kaannetty": "Jaoit liuottimen matkan aineen matkalla. $R_\\text{f}$ on aineen matka jaettuna liuottimen matkalla, ja se on enintään $1$.",
+  "erotus": "$R_\\text{f}$ on matkojen suhde, ei erotus.",
+  "jako": "Aineen matka on osa liuottimen matkaa. Kerro $R_\\text{f}$-arvolla."
+ }
+}

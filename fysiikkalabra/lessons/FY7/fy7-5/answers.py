@@ -49,4 +49,5 @@ area1 = 0.004 * (sum(u) - (u[0] + u[-1]) / 2)                # 0,01946 V·s
 a["fy7-5-L3-05"] = area1 / 250 * 1e3                         # Φ = 0,0778 mWb -> 0,078 mWb
 # L2-08 figure fy7-5/flux-task-2: N = 200, Φ falls from 5,0 mWb at 0 to -3,0 mWb at 0,40 s (sign change)
 a["fy7-5-L2-08"] = 200 * abs(-3.0e-3 - 5.0e-3) / 0.40       # |e| = N |ΔΦ| / Δt = 200 · 8,0 · 10⁻³ Wb / 0,40 s = 4,0 V
+# Work queue 115.B (learning guidance): fy7-5-L1-10, fy7-5-L2-09 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

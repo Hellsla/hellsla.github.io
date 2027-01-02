@@ -339,3 +339,13 @@ Vaakasuorassa kaarteessa ($\alpha = 0$) olisi $v = \sqrt{\mu_0\,g\,r} = \sqrt{0{
 **Sijoitus:** $\mu_0 = \dfrac{8000\,\text{N}}{1200\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = \dfrac{8000\,\text{N}}{11772\,\text{N}} = 0{,}6796$
 **Vastaus:** $\mu_0 \approx 0{,}68$. Vastauksessa on kaksi merkitsevää numeroa, koska luettu voima $8{,}0\,\text{kN}$ on kahdella numerolla.
 **Järkevyys:** Arvio: $mg \approx 12\,\text{kN}$, ja $8\,\text{kN}$ on noin kaksi kolmasosaa siitä. Siksi $\mu_0 \approx 0{,}67$. Kuivalla asfaltilla kerroin on yleensä $0{,}7$–$0{,}9$. Tulos on mahdollinen mutta lähellä rajaa. Märällä tiellä ($\mu_0 \approx 0{,}5$) auto ei pysyisi kaarteessa.
+
+## fy5-4-L1-09
+**Kysytty:** normaalikiihtyvyyden suunta kohdassa P
+**Periaate:** Tasaisessa ympyräliikkeessä kiihtyvyys osoittaa kohti radan keskipistettä.
+**Mallivastaus:** Kohdasta P katsottuna keskipiste on vasemmalla. Siksi $\overline{a}_\text{n}$ osoittaa vasemmalle.
+
+## fy5-4-L2-10
+**Kysytty:** kiihtyvyyksien ero kohdissa A ja B
+**Periaate:** Normaalikiihtyvyyden suuruus on $a_\text{n} = \tfrac{v^2}{r}$, ja sen suunta on kohti radan keskipistettä.
+**Mallivastaus:** Koska $v$ ja $r$ ovat samat, kiihtyvyydet ovat yhtä suuret. A:sta katsottuna keskipiste on päinvastaisessa suunnassa kuin B:stä katsottuna. Siksi kiihtyvyydet osoittavat vastakkaisiin suuntiin.

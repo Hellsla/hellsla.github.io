@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8f48520a2535ee08
+CONTENT-HASH: 00bd58e52e352ac0
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-6 solutions: "teho $P$ watteina, jolla" separates the relative clause. Suggest "teho $P$, jolla sähköenergiaa muuttuu vastuksessa sisäenergiaksi, watteina".
+None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the reworded power sentences in solutions.md; same meaning. The rest stands on the previous PASS.
+- Diff only: the reworded given values in the fy6-6-L2-10 solution are clear, with the same values and meaning.

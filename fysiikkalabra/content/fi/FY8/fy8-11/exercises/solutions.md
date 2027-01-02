@@ -619,3 +619,9 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Järkevyys:** $2^{10} = 1024 \approx 1000$, joten tarvitaan noin kymmenen puoliintumisaikaa eli noin $50\,\text{h}$. Kuvan loppuun, kohtaan $20\,\text{h}$, mennessä aktiivisuus on vasta $\tfrac{1}{16}$ alkuarvosta, noin $45\,\text{kBq}$. Tämä nuklidi olisi turvallinen parissa vuorokaudessa, mutta plutonium-239:n puoliintumisaika on $24\,100\,\text{a}$, jolloin sama pieneneminen vie noin $240\,000\,\text{a}$. Siksi pitkäikäinen jäte eristetään Onkaloon.
 
+## fy8-11-L2-10
+**Kysytty:** pitääkö väite paikkansa
+
+**Periaate:** Väite päästöistä tarkistetaan vertaamalla koko elinkaaren päästöjä tuotettua kilowattituntia kohti.
+
+**Mallivastaus:** Lasketaan ydinvoiman päästöjen osuus kivihiilivoiman päästöistä: $$\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilivoiman päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet, mutta ne ovat eri asia kuin ilmastopäästöt.

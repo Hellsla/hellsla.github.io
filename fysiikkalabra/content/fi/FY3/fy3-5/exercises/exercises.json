@@ -160,6 +160,39 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Yksikkömuunnoksia*."
       ]
+    },
+    {
+      "id": "fy3-5-L1-11",
+      "level": 1,
+      "text": "Opiskelija hieroo käsiään yhteen ja sanoo: ”Käsiin tulee lämpöä.” Miten sama asia sanotaan fysiikan kielellä?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Käsiä hierottaessa tehdään työtä kitkaa vastaan, ja käsien ihon sisäenergia kasvaa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Käsiä hierottaessa tehdään työtä kitkaa vastaan, ja käsien ihon sisäenergia kasvaa.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Kädet saavat ulkopuolelta lämpöä, joka varastoituu niihin.",
+          "feedback": "Käsiin ei tuoda lämpöä ulkoa, ja kappaleeseen varastoitunut energia on sisäenergiaa."
+        },
+        {
+          "text": "Hierominen tuottaa uutta energiaa, joka lämmittää käsiä.",
+          "feedback": "Uutta energiaa ei synny: hierottaessa tehty työ kasvattaa sisäenergiaa."
+        },
+        {
+          "text": "Työ muuttuu lämmöksi, ja kädet varastoivat tämän lämmön.",
+          "feedback": "Lämpöä ei voi varastoida: tehty työ kasvattaa käsien sisäenergiaa."
+        }
+      ],
+      "hints": [
+        "Lämpö on energiaa, joka siirtyy lämpötilaeron takia. Siirtyykö nyt energiaa kappaleesta toiseen lämpötilaeron takia?"
+      ]
     }
   ],
   "level2": [
@@ -300,6 +333,39 @@
       "answer": 60,
       "unit": "J",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-5-L2-09",
+      "level": 2,
+      "text": "Missä lauseessa sanaa ”lämpö” on käytetty fysiikassa oikein?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Kuumasta kahvista siirtyy lämpöä huoneen ilmaan.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kuumasta kahvista siirtyy lämpöä huoneen ilmaan.",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "Saunan kiuaskiviin on varastoitunut paljon lämpöä.",
+          "feedback": "Kiviin varastoitunut energia on sisäenergiaa, ei lämpöä."
+        },
+        {
+          "text": "Kitka siirtää käsiin lämpöä, kun niitä hierotaan yhteen.",
+          "feedback": "Energiaa ei siirry käsiin lämpötilaeron takia, vaan kitkaa vastaan tehty työ kasvattaa sisäenergiaa."
+        },
+        {
+          "text": "Poran terässä on paljon lämpöä porauksen jälkeen.",
+          "feedback": "Terässä oleva energia on sisäenergiaa: lämpö tarkoittaa vain siirtyvää energiaa."
+        }
+      ],
+      "hints": [
+        "Onko lauseessa tarkoitettu energia varastossa kappaleessa vai siirtymässä lämpötilaeron takia?"
+      ]
     }
   ],
   "level3": [

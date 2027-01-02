@@ -244,3 +244,8 @@ $E = UQ = 3{,}0\,\text{V} \cdot 18\,\text{C} = 54\,\text{J}$
 **Tarkempi lasku.** $Q = 0{,}010\,\text{A}\cdot1{,}0\,\text{s} = 0{,}010\,\text{C}$ ja $N = Q : e = 6{,}2\cdot10^{16}$. Suuruusluokan raja on noin $3$ (tarkemmin $\sqrt{10} \approx 3{,}2$; luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kerroin $6{,}2$ on rajaa suurempi, joten suuruusluokka on $10^{17}$.
 **Vastaus:** $10^{17}$.
 **Järkevyys:** Virralla $9{,}5\ldots10{,}5\,\text{mA}$ lukumäärä on $5{,}9\cdot10^{16}\ldots6{,}6\cdot10^{16}$ eli aina sama suuruusluokka. Luku on valtava: siksi virtaa ei ilmoiteta elektroneina sekunnissa vaan ampeereina ($\text{A}$). Jo yksi ampeeri on noin $6{,}2\cdot10^{18}$ elektronia sekunnissa.
+
+## fy6-1-L1-11
+**Kysytty:** kaaviota vastaava kuvaus
+**Periaate:** Kytkentäkaaviossa jokaisella komponentilla on oma merkkinsä. Virta kulkee vain suljetussa silmukassa.
+**Mallivastaus:** Kaaviossa ovat paristo, vastus (suorakulmio), lamppu (ympyrä, jonka sisällä on risti) ja avoin kytkin. Koska kytkin on auki, silmukka on poikki, virta ei kulje eikä lamppu pala.

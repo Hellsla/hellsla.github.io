@@ -223,6 +223,11 @@ Kumpikin voima osoittaa alas. Sähköisen voiman nuoli on noin kaksi kertaa niin
 
 Kuviossa D paino puuttuu, vaikka se on noin puolet sähköisestä voimasta. Elektronin paino voidaan jättää huomiotta, mutta pölyhiukkasen ei.
 
+## fy6-11-L2-09
+**Kysytty:** miksi voima ei juuri muutu
+**Periaate:** Levyn jokainen varaus vaikuttaa palloon. Voimien suunta ja suuruus riippuvat etäisyydestä ja sijainnista.
+**Mallivastaus:** Levyn lähellä lähimmät varaukset vaikuttavat voimakkaasti. Useimmat varaukset ovat kuitenkin sivuilla, ja niiden voimien sivuttaiset osat kumoavat toisensa. Kauempana jokainen varaus vaikuttaa heikommin, mutta yhä useamman varauksen voima on lähes kohtisuorassa levyä vastaan. Laajalla levyllä nämä muutokset tasapainottavat toisensa. Siksi levyn aiheuttama voima ei riipu etäisyydestä. Sama päättely koskee negatiivista levyä. Siksi kenttä levyjen välissä on homogeeninen, kun ollaan kaukana levyjen reunoista.
+
 ## fy6-11-L3-04
 **Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 8{,}0\,\text{mm}$, positiivinen levy ylempänä, $g = 9{,}81\,\text{m/s}^2$; pisaroiden massat $3{,}8$; $4{,}6$; $3{,}2$; $5{,}1$ ja $4{,}2 \cdot 10^{-15}\,\text{kg}$ sekä leijumisjännitteet $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ ja $683\,\text{V}$
 **Kysytty:** a) pisaroiden varaukset ja merkki, b) alkeisvarausten lukumäärät ja alkeisvarauksen arvio, c) vertaus kirjallisuusarvoon, d) ilmanpuhdistimen toiminta; vastauslaatikkoon alkeisvarauksen arvio coulombeina

@@ -160,6 +160,39 @@
       "hints": [
         "The value is in the MAFY table *Yksikkömuunnoksia* (unit conversions)."
       ]
+    },
+    {
+      "id": "fy3-5-L1-11",
+      "level": 1,
+      "text": "A student rubs their hands together and says: “Heat is coming into my hands.” How is the same thing said in the language of physics?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "When the hands are rubbed, work is done against friction, and the internal energy of the skin of the hands increases.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "When the hands are rubbed, work is done against friction, and the internal energy of the skin of the hands increases.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The hands receive heat from outside, and it is stored in them.",
+          "feedback": "No heat is brought into the hands from outside, and energy stored in an object is internal energy."
+        },
+        {
+          "text": "Rubbing produces new energy that warms the hands.",
+          "feedback": "No new energy is created: the work done in rubbing increases the internal energy."
+        },
+        {
+          "text": "Work turns into heat, and the hands store this heat.",
+          "feedback": "Heat cannot be stored: the work done increases the internal energy of the hands."
+        }
+      ],
+      "hints": [
+        "Heat is energy that is transferred because of a temperature difference. Is energy now being transferred from one object to another because of a temperature difference?"
+      ]
     }
   ],
   "level2": [
@@ -300,6 +333,39 @@
       "answer": 60,
       "unit": "J",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-5-L2-09",
+      "level": 2,
+      "text": "In which sentence is the word “heat” used correctly in physics?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Heat is transferred from the hot coffee to the air of the room.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Heat is transferred from the hot coffee to the air of the room.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "A lot of heat is stored in the stones of the sauna stove.",
+          "feedback": "The energy stored in the stones is internal energy, not heat."
+        },
+        {
+          "text": "Friction transfers heat into the hands when they are rubbed together.",
+          "feedback": "No energy is transferred into the hands because of a temperature difference; instead, the work done against friction increases the internal energy."
+        },
+        {
+          "text": "There is a lot of heat in the drill bit after drilling.",
+          "feedback": "The energy in the drill bit is internal energy: heat means only energy being transferred."
+        }
+      ],
+      "hints": [
+        "Is the energy meant in the sentence stored in an object, or is it being transferred because of a temperature difference?"
+      ]
     }
   ],
   "level3": [

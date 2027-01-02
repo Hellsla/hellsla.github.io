@@ -2369,7 +2369,7 @@
           ],
           "answer": {
             "value": 100,
-            "unit": "kierrosta",
+            "unit": "turns",
             "tolerance": 0.02
           },
           "criteria": [

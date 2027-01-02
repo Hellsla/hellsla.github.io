@@ -236,3 +236,40 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
 **Tarkempi lasku.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. Kerroin $7$ on yli $3$, joten suuruusluokka on $10^{6}$.
 **Vastaus:** $10^{6}$.
 **Järkevyys:** Muilla oletuksilla (hiuksen paksuus $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atomin halkaisija $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$) lukumäärä on $4{,}5\cdot10^{5}\ldots1{,}1\cdot10^{6}$. Suuruusluokka on aina sama. Tulos on järkevä. Hius on niin ohut, että sen juuri ja juuri erottaa silmin. Sen paksuus on silti noin $7\cdot10^{5}$ kertaa atomin halkaisija. Pyöristettynä eroa on kuusi kymmenpotenssin askelta ($10^{-4}$:stä $10^{-10}$:een).
+
+## fy1-1-L1-12
+**Kysytty:** osien järjestys suurimmasta pienimpään
+**Periaate:** Aine koostuu sisäkkäisistä rakenteista. Kukin osa on edellistä pienempi ja kuuluu siihen.
+**Mallivastaus:** Vesimolekyyli, happiatomi, happiatomin ydin, protoni, kvarkki. Vesimolekyylissä on yksi happiatomi ja kaksi vetyatomia. Atomin keskellä on ydin. Ytimessä on protoneja ja neutroneja. Protonissa on kolme kvarkkia.
+
+## fy1-1-L1-13
+**Kysytty:** köyden atomeja yhdessä pitävä perusvuorovaikutus
+**Periaate:** Sähkömagneettinen vuorovaikutus sitoo elektronit atomeihin. Se sitoo myös atomit molekyyleiksi. Arjen tukivoimat ja jännitysvoimat perustuvat siihen.
+**Mallivastaus:** Sähkömagneettinen vuorovaikutus. Gravitaatio vetää kiipeilijää alaspäin. Köyden rakenne kestää sen, koska atomien välillä on sähköisiä vuorovaikutuksia.
+
+## fy1-1-L2-08
+**Kysytty:** kuvan alkeishiukkaset
+**Periaate:** Alkeishiukkasella ei tiettävästi ole pienempiä osia.
+**Mallivastaus:** A on atomiydin. Se koostuu protoneista ja neutroneista. B on elektroni. C on protoni. Se koostuu kolmesta kvarkista. D on kvarkki. Alkeishiukkasia ovat siis B ja D.
+
+## fy1-1-L2-09
+**Kysytty:** kunkin väitteen totuus
+**Periaate:** Gravitaatio vaikuttaa massojen välillä. Sähkömagneettinen vuorovaikutus vaikuttaa varausten välillä. Vahva vuorovaikutus sitoo kvarkit. Heikko vuorovaikutus aiheuttaa beetahajoamisen.
+**Mallivastaus:** 1 epätosi (sähkömagneettinen), 2 tosi, 3 epätosi (heikko), 4 epätosi (vahva).
+
+## fy1-1-L3-06
+**Annettu:** kummassakin vetyatomissa 1 protoni; happiatomissa 8 protonia ja 8 neutronia
+**Kysytty:** alkeishiukkasten lukumäärä $N$
+**Periaate:** Alkeishiukkasia ovat kvarkit ja elektronit. Tässä mallissa protonissa on kolme kvarkkia. Myös neutronissa on kolme kvarkkia. Neutraalissa atomissa on yhtä monta elektronia kuin protonia.
+**Kaava:** $$\begin{aligned} N &= 3\,(N_\text{p} + N_\text{n}) + N_\text{e} \end{aligned}$$
+**Muunnokset:** Muunnoksia ei tarvita: kaikki ovat lukumääriä.
+**Sijoitus:** Protoneja on $N_\text{p} = 2\cdot 1 + 8 = 10$. Neutroneja on $N_\text{n} = 8$. Elektroneja on $N_\text{e} = 10$. $$\begin{aligned} N &= 3\cdot(10 + 8) + 10 \\ &= 64 \end{aligned}$$
+**Vastaus:** $64$ alkeishiukkasta. Lukumäärä on tarkka, joten sitä ei pyöristetä.
+**Järkevyys:** Kvarkkeja on $54$ ja elektroneja $10$. Molekyylissä on $18$ protonia ja neutronia.
+
+## fy1-1-L3-07
+**Kysytty:** arvio väitteestä sekä kaksi perusvuorovaikutusta
+**Periaate:** Gravitaatio vaikuttaa kaikkien massallisten kappaleiden välillä. Se ulottuu kauas. Sähkömagneettinen vuorovaikutus sitoo atomeja ja molekyylejä.
+**Mallivastaus:** Väite on väärä. Gravitaatio pitää aseman radallaan. Ilman gravitaatiota asema ei kiertäisi Maata. Se jatkaisi matkaansa suoraan eteenpäin. $400\,\text{km}$:n korkeudella Maan gravitaatio on vielä noin $90\,\%$ siitä, mitä se on maan pinnalla.
+
+Astronautti leijuu, koska hän ja asema ovat koko ajan vapaassa pudotuksessa. Molemmat kiertävät Maata samaa rataa. Siksi astronautti ei paina lattiaa vasten. Kehon molekyylit pitää yhdessä sähkömagneettinen vuorovaikutus.

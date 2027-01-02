@@ -37,4 +37,6 @@ I_tissue = 0.5 ** (5.0 / 3.4)                             # L2-08: 5,0 cm soft t
 a["fy8-14-L2-08"] = 1.1 * math.log2(1 / I_tissue)         # bone d½ 1,1 cm: d = 1,1 cm · 1,4706 = 1,618 cm -> 1,6 cm
 T_f18, A_fdg0 = 110.0, 480.0                              # L2-09: FDG syringe from 480 MBq, d½ read from the graph 110 min
 a["fy8-14-L2-09"] = T_f18 * math.log2(A_fdg0 / 60.0)      # down to 60 MBq: 3 half-lives = 330 min (graph check: 480 -> 60 at 330 min)
+# Bank addition (work queue 115): arrival difference at the two detectors, light 30 cm/ns
+a["fy8-14-L2-10"] = ((80 - 22) - 22) / 30
 print(json.dumps({k: float(f"{v:.6g}") for k, v in a.items()}))

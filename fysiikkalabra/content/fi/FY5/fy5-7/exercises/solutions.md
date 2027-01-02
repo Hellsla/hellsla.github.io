@@ -228,3 +228,11 @@ Kuvaajassa C huippujen ja pohjien etäisyys on $3{,}0\,\text{cm}$, joten amplitu
 **Sijoitus:** $$\begin{aligned} x &= 4{,}0\,\text{cm} \cdot \cos\left(\tfrac{2\pi \cdot 0{,}50\,\text{s}}{1{,}2\,\text{s}}\right) \\ &= 4{,}0\,\text{cm} \cdot \cos\left(\tfrac{5\pi}{6}\right) \\ &\approx -3{,}5\,\text{cm} \end{aligned}$$
 **Vastaus:** $-3{,}5\,\text{cm}$. Miinusmerkki tarkoittaa, että punnus on tasapainoaseman yläpuolella. Vastauksessa on kaksi merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Neljännesjakson ($0{,}30\,\text{s}$) jälkeen punnus on ohittanut tasapainoaseman, mutta puoli jaksoa ($0{,}60\,\text{s}$) ei ole vielä kulunut, joten se on yläpuolella, lähellä ylintä kohtaa.
+
+## fy5-7-L2-08
+**Kysytty:** mittauksiin sopiva sinimalli
+**Periaate:** Malli on $x = A \sin\left(\tfrac{2\pi t}{T}\right)$, kun ajanotto alkaa tasapainoaseman ohituksesta ylöspäin.
+**Kaava:** $x = A \sin\left(\tfrac{2\pi t}{T}\right) \Rightarrow A = \dfrac{x}{\sin\left(\tfrac{2\pi t}{T}\right)}$
+**Sijoitus:** Punnus ohittaa tasapainoaseman ylöspäin hetkillä $0{,}00\,\text{s}$ ja $1{,}20\,\text{s}$, joten $T = 1{,}20\,\text{s}$. Hetkellä $0{,}20\,\text{s}$: $A = \dfrac{2{,}6\,\text{cm}}{\sin 60^\circ} \approx 3{,}0\,\text{cm}$
+**Mallivastaus:** $x = 3{,}0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{1{,}2\,\text{s}}\right)$, kaksi merkitsevää numeroa kuten mittauksissa.
+**Järkevyys:** Malli antaa hetkellä $0{,}40\,\text{s}$ arvon $2{,}6\,\text{cm}$ ja hetkellä $0{,}80\,\text{s}$ arvon $-2{,}6\,\text{cm}$, jotka vastaavat mittauksia.

@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 635d1057b6763fcf
+CONTENT-HASH: d5993561d3d1b022
+SCOPE: delta added-exercise from 8b9cf53f24e2e56c base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,9 +9,12 @@ None.
 None.
 
 ## Checked
-- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
-- L3-06: "an aluminium tube" fits, the graph alone gives the force; 0.4415 N : 1.6 N·s/m = 0.276 m/s.
-- L2 power: 0.40 N · 0.25 m/s = 0.10 W; $1.0 \cdot 10^2$ mW now shows two figures.
-- Tangent and secant: for an exponential approach the symmetric secant is about 7 % steeper, so "slightly greater" is right.
-- Sheet task: sum of the ratios 4.8055, k = 1.201 W/mm², 0.147 W; the induced electric field is proportional to the thickness, right.
-- L3-01: $m_\text{tube}$ is used in every step; ΔT = 0.0727 K.
+- two-rings-task and falling-magnet-task, English versions rendered from the current code: the velocity arrows and their symbols are now blue (VEL), as the course scope note asks. My earlier polish item is done.
+- Both figures: arrow directions, pole order, gap and fixed ring agree with the task texts and the English descriptions; no answer shown. Label typesetting was not judged (rendered without KaTeX).
+- L1-09: the flux changes through both rings, but only the closed one carries a current round the ring; the work done becomes the ring's internal energy. Distractors wrong, feedback right.
+- L1-10: only the aluminium disc moving between magnets uses eddy currents; door seal, kettle element and compass do not need them. The solution places the changing flux in the parts of the disc, which is right.
+- L2-10: a dipole falling through a resistive ring, integrated numerically with example values: the force is never downwards, the mechanical energy lost equals the heating of the ring (within the step error), and the speed below is smaller than in free fall (2.417 against 2.426 m/s).
+- L2-10 feedback: extra speed and the ring's current would need energy from nothing; right, and it agrees with the solution.
+- Energy wording: "turns, via the induced current, into internal energy"; follows the guardrail.
+- Every multiple-choice task has one correct option, equal to `answer` and at the same place as in the Finnish set.
+- All 16 numeric answers of the set: answers.py and my own formulas agree, and every `answer` is within its tolerance. The texts and solutions of the unchanged tasks were not re-reviewed in this delta.

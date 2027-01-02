@@ -14,5 +14,10 @@
  "höyry": "höyry",
  "lauhde": "lauhde",
  "merivesi sisään": "merivesi sisään",
- "merivesi ulos": "merivesi ulos"
+ "merivesi ulos": "merivesi ulos",
+ "Energiavirtakaavio lauhdevoimalaitoksesta, leveydet mittakaavassa. Polttoaineteho 800 MW kulkee vasemmalta oikealle. Häviöt haarautuvat alaspäin: kattilassa 80 MW, lauhduttimessa 400 MW sekä generaattorissa ja muuntajassa 8 MW. Oikealle jatkuva sähkön haara on ilman lukua.": "Energiavirtakaavio lauhdevoimalaitoksesta, leveydet ovat mittakaavassa. Polttoaineen teho 800 MW kulkee vasemmalta oikealle. Häviöt haarautuvat alaspäin: kattilassa 80 MW, lauhduttimessa 400 MW sekä generaattorissa ja muuntajassa 8 MW. Sähkön haara jatkuu oikealle, ja siinä ei ole lukua.",
+ "sähkö": "sähkö",
+ "kattila": "kattila",
+ "Energiavirtakaavio ydinvoimalasta, leveydet mittakaavassa. Reaktorin lämpöteho 3000 MW kulkee vasemmalta oikealle. Lauhduttimen häviöhaara alaspäin on ilman lukua. Generaattorin ja muuntajan häviö on 40 MW. Oikealle jatkuva sähkötehon haara on 1030 MW.": "Energiavirtakaavio ydinvoimalasta, leveydet ovat mittakaavassa. Reaktorin lämpöteho 3000 MW kulkee vasemmalta oikealle. Lauhduttimen häviöhaara lähtee alaspäin, ja siinä ei ole lukua. Generaattorin ja muuntajan häviö on 40 MW. Sähkötehon haara jatkuu oikealle, ja se on 1030 MW.",
+ "reaktori ": "reaktori "
 }

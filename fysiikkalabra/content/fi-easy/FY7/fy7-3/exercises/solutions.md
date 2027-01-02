@@ -271,3 +271,13 @@ Kenttä kasvaa siis noin $1{,}5\,\text{mT}$:sta noin $2{,}3\,\text{mT}$:iin. Jos
 **Sijoitus:** $I = \dfrac{2\pi \cdot 0{,}020\,\text{m} \cdot 60 \cdot 10^{-6}\,\text{T}}{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}} = 6{,}0\,\text{A}$
 **Vastaus:** $6{,}0\,\text{A}$, kaksi merkitsevää numeroa, koska luettu kenttä on $60\,\mu\text{T}$.
 **Järkevyys:** Tarkistus: $2 \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 6{,}0\,\text{A} : 0{,}010\,\text{m} = 1{,}2 \cdot 10^{-4}\,\text{T} = 120\,\mu\text{T}$, mikä on kuvaajan arvo etäisyydellä $1{,}0\,\text{cm}$. Virta on arkielämän laitteille tavallinen.
+
+## fy7-3-L1-10
+**Kysytty:** johtimen magneettikentän suunta johtimen alapuolella
+**Periaate:** Suoran johtimen kenttäviivat ovat ympyröitä, jotka kiertävät johdinta. Kiertosuunta saadaan oikean käden säännöllä: peukalo osoittaa virran suuntaan, ja koukistetut sormet näyttävät kentän suunnan.
+**Mallivastaus:** Peukalo osoittaa pohjoiseen. Koukistetut sormet kulkevat johtimen yläpuolella itään ja alapuolella länteen. Suoraan johtimen alapuolella kenttä osoittaa siis länteen.
+
+## fy7-3-L2-11
+**Kysytty:** käämin pohjoisnapa ja sisäkentän suunta
+**Periaate:** Käämillä oikean käden sääntö toimii näin: kun sormet kiertävät virran suuntaan, peukalo näyttää kentän suunnan käämin sisällä. Pohjoisnapa on se pää, josta kenttäviivat tulevat ulos.
+**Mallivastaus:** Itäisestä päästä katsottuna virta kiertää vastapäivään, joten peukalo osoittaa katsojaa kohti eli itään. Käämin sisällä kenttä osoittaa siis itään. Kenttäviivat tulevat ulos itäisestä päästä, joten se on pohjoisnapa.

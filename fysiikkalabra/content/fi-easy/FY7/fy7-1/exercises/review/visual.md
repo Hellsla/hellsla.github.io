@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b17c51ac0e8cc6d8
+CONTENT-HASH: 93dabccce140a76d
+SCOPE: delta added-exercise from b17c51ac0e8cc6d8 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
+- [Minor] exercises.json L2-10, doubly wrong option: "Nuolet kertovat navat" — "Nuolista päätellään navat, ja viivojen tiheydestä kentän voimakkuus."
 
 ## Checked
-- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 1-14, 1-19, 1-22, 1-23.
-- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
-- Unchanged content relies on the earlier PASS.
+- Round 2 delta. Own 360 px renders from the current preview build: 1-19 (L2-10) with feedback, hint, solution; the earlier Major (compass needle sentences) is gone. Figure magnet-unmarked seen in the card.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

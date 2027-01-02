@@ -1,20 +1,23 @@
 /* The simulation never keeps the "next" key: the presenter's keys (page up/down, escape; arrows and space unless a
-   control is focused) go to the deck, and after a click or a change the focus goes back to it. */
+   control is focused) go to the deck, and after a click or a change the focus goes back to it. A field that is typed into
+   keeps the focus until Enter, Escape or a click outside it. */
 (function () {
   'use strict';
   if (window.parent === window) return;
   var deck = window.parent;
+  function typed(t) { return !!t && (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' && /^(text|number|date|time|search)$/.test(t.type)); }
+  function leave() { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); deck.focus(); }
   document.addEventListener('keydown', function (e) {
     var t = e.target, ctl = t && /^(INPUT|SELECT|BUTTON|TEXTAREA)$/.test(t.tagName), k = e.key;
     var always = k === 'PageUp' || k === 'PageDown' || k === 'Escape';
     var free = !ctl && /^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown| |Home|End|f|F|n|N)$/.test(k);
+    if (k === 'Enter' && typed(t)) setTimeout(leave, 0);
     if (!always && !free) return;
     e.preventDefault(); e.stopPropagation();
     deck.document.dispatchEvent(new deck.KeyboardEvent('keydown', { key: k, shiftKey: e.shiftKey, bubbles: true, cancelable: true }));
-    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-    deck.focus();
+    leave();
   }, true);
-  function back() { setTimeout(function () { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); deck.focus(); }, 0); }
+  function back() { setTimeout(function () { if (!typed(document.activeElement)) leave(); }, 0); }
   document.addEventListener('pointerup', back, true);
   document.addEventListener('change', back, true);
 })();

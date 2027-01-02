@@ -375,6 +375,39 @@
         {"value": 0.22, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."},
         {"value": 0.028, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."}
       ]
+    },
+    {
+     "id": "fy6-8-L2-10",
+     "level": 2,
+     "text": "Taskussa oleva avainnippu koskettaa irrallisen AA-pariston molempia napoja. Pariston lähdejännite on $1{,}6\\,\\text{V}$ ja sisäinen resistanssi $0{,}20\\,\\Omega$, ja avainten resistanssi on lähes nolla. Miksi tilanne on vaarallinen?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Virtaa rajoittaa vain sisäinen resistanssi, joten virta on suuri ja paristo ja avaimet voivat kuumentua.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Virtaa rajoittaa vain sisäinen resistanssi, joten virta on suuri ja paristo ja avaimet voivat kuumentua.",
+       "feedback": "Oikein: $I_\\text{k} = \\tfrac{E}{R_\\text{s}} = 8{,}0\\,\\text{A}$. Pariston antama energia muuttuu sisäenergiaksi pääosin pariston sisällä, ja kuuma paristo lämmittää myös avaimia. Todellisessa tilanteessa myös kosketuskohdat lämpenevät.",
+       "correct": true
+      },
+      {
+       "text": "Avainten resistanssi on lähes nolla, joten napajännite nousee paljon ja voi antaa sähköiskun.",
+       "feedback": "Oikosulussa napajännite on lähes nolla, ei suuri. Vaara tulee suuresta virrasta."
+      },
+      {
+       "text": "Pariston $1{,}6\\,\\text{V}$:n jännite saa suuren virran kulkemaan ihon läpi, kun kosketat avaimia.",
+       "feedback": "Ihon resistanssi on suuri, joten $1{,}6\\,\\text{V}$ ei saa aikaan vaarallista virtaa kehossa. Vaara on johtimen ja pariston kuumenemisessa."
+      },
+      {
+       "text": "Virta on pieni, koska jännite on vain $1{,}6\\,\\text{V}$, joten vain ohut metalli voisi kuumentua.",
+       "feedback": "Virran suuruus riippuu myös resistanssista. Kun piirin ainoa resistanssi on pariston sisäinen resistanssi, virta on suuri."
+      }
+     ],
+     "hints": [
+      "Laske, kuinka suuri virta kulkee, kun ulkoinen resistanssi on nolla."
+     ]
     }
   ],
   "level3": [

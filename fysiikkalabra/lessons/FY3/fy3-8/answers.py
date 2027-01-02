@@ -55,4 +55,7 @@ def mant(x): return x / 10 ** math.floor(math.log10(x))
 def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 ref = a_teras * 1000 * 40; lo = a_teras * 1000 * 30; hi = a_teras * 1000 * 50   # 0,48 m; 0,36...0,60 m (ΔT 30...50 K; l_0 = 1000 m exact)
 assert decade(lo) == decade(ref) == decade(hi) == 0 and not 2.5 <= mant(ref) < 3.5
+# fy3-8-L1-10 is multiple choice: no number
+# fy3-8-L2-12 is multiple choice: no number
+a["fy3-8-L2-13"] = 0.69 / 0.50                               # table: aluminium 0,69 mm / 0,50 m = 1,38 mm/m (copper 1,02 mm / 1,00 m = 1,02 mm/m)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

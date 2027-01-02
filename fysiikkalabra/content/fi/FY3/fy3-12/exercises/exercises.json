@@ -148,6 +148,40 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta *Lämmönjohtavuuksia: Kiinteät aineet*."
       ]
+    },
+    {
+      "id": "fy3-12-L1-10",
+      "level": 1,
+      "text": "Kuvassa lämmitetään vettä kattilassa kuumalla levyllä. Miten lämpö siirtyy pääasiassa kohdissa A, B ja C?\n\nA: Kattilan metallikahva lämpenee, vaikka se ei kosketa kuumaa levyä.\n\nB: Vesi kiertää kattilassa: lämmin vesi nousee keskeltä ja viileämpi laskeutuu reunoilta.\n\nC: Käsi tuntee lämmön, kun se on kuuman levyn vieressä sivulla.",
+      "kind": [
+        "concept"
+      ],
+      "answer": "A johtumalla, B konvektiolla, C säteilemällä",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A johtumalla, B konvektiolla, C säteilemällä",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "A säteilemällä, B johtumalla, C konvektiolla",
+          "feedback": "Kahvassa energia siirtyy metallia pitkin hiukkasesta toiseen, ja vedessä virtaava aine kuljettaa sitä."
+        },
+        {
+          "text": "A konvektiolla, B säteilemällä, C johtumalla",
+          "feedback": "Metallikahvassa aine ei virtaa, joten siinä ei tapahdu konvektiota."
+        },
+        {
+          "text": "A johtumalla, B säteilemällä, C konvektiolla",
+          "feedback": "Vedessä energia kulkee virtaavan veden mukana, ja levyn sivulle se tulee pääasiassa säteilynä."
+        }
+      ],
+      "hints": [
+        "Missä kohdassa aine liikkuu ja kuljettaa energiaa mukanaan?"
+      ],
+      "figure": "fy3-12/pot-modes"
     }
   ],
   "level2": [
@@ -320,6 +354,39 @@
       "answer": 52.02,
       "unit": "PW",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy3-12-L2-10",
+      "level": 2,
+      "text": "Ilmakehään lisätään kasvihuonekaasuja, ja maapallo imee Auringosta saman tehon kuin ennenkin. Missä järjestyksessä tapahtumat etenevät?\n\n1. Maapallon sisäenergia alkaa kasvaa.\n\n2. Lämpötila nousee, ja maapallo säteilee enemmän.\n\n3. Avaruuteen lähtee vähemmän lämpösäteilyä kuin ennen.\n\n4. Saadaan uusi tasapaino, jossa lähtevä teho on taas sama kuin saapuva.",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": "3–1–2–4",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "3–1–2–4",
+          "correct": true,
+          "feedback": "Oikein."
+        },
+        {
+          "text": "2–3–1–4",
+          "feedback": "Lämpötila ei voi nousta ennen kuin lähtevä säteily on vähentynyt ja sisäenergia alkanut kasvaa."
+        },
+        {
+          "text": "1–3–4–2",
+          "feedback": "Sisäenergia alkaa kasvaa vasta, kun lähtevä säteily on vähentynyt."
+        },
+        {
+          "text": "3–2–1–4",
+          "feedback": "Lämpötila nousee vasta, kun sisäenergia on alkanut kasvaa."
+        }
+      ],
+      "hints": [
+        "Aloita siitä, mitä lisäkaasu tekee maasta lähtevälle säteilylle."
+      ]
     }
   ],
   "level3": [

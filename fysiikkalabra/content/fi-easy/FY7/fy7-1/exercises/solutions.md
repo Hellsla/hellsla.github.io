@@ -225,3 +225,8 @@ $$.
 **Sijoitus:** $B = \sqrt{(15\,\mu\text{T})^2 + (50\,\mu\text{T})^2} = \sqrt{2725}\,\mu\text{T} = 52{,}2\,\mu\text{T}$ ja $I = \tan^{-1}\dfrac{50\,\mu\text{T}}{15\,\mu\text{T}} = \tan^{-1} 3{,}333 = 73{,}3^\circ$
 **Vastaus:** $B = 52\,\mu\text{T}$ ja $I = 73^\circ$ vaakatason alapuolella. Vastauksissa on kaksi merkitsevää numeroa, koska kuvasta luetuissa komponenteissa on kaksi.
 **Järkevyys:** Pystykomponentti on paljon suurempi kuin vaakakomponentti. Siksi kenttä osoittaa jyrkästi alas ja kulma on lähellä $90^\circ$. Kokonaiskenttä on vain vähän suurempi kuin suurempi komponentti $50\,\mu\text{T}$. Arvot sopivat Etelä-Suomeen, jossa $B \approx 52\,\mu\text{T}$ ja $I \approx 74^\circ$. Tarkista vielä: $B\cos I = 52{,}2\,\mu\text{T} \cdot \cos 73{,}3^\circ = 15{,}0\,\mu\text{T}$.
+
+## fy7-1-L2-10
+**Kysytty:** mitkä päätelmät kenttäviivakuvasta ovat oikein
+**Periaate:** Kenttäviivan suunta on kentän suunta. Magneetin ulkopuolella viivat kulkevat pohjoisnavasta etelänapaan. Kun viivat ovat tiheässä, kenttä on voimakas.
+**Mallivastaus:** Viivat lähtevät oikeasta päästä, joten oikea pää on pohjoisnapa ja vasen pää on etelänapa. Pisteessä $P$ viivat ovat tiheämmässä kuin pisteessä $Q$, joten kenttä on siellä voimakkaampi.

@@ -1,0 +1,204 @@
+{
+ "v": 1,
+ "id": "ke1-r-konsentraatio",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-8"
+ ],
+ "taito": "konsentraatio",
+ "siemen": 20270110,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ainemaarasta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n": {
+     "yksikko": "mol",
+     "sn": 3,
+     "alue": [
+      "0.0100",
+      "0.200"
+     ]
+    },
+    "V": {
+     "yksikko": "ml",
+     "sn": 3,
+     "alue": [
+      "105",
+      "895"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "nacl"
+    },
+    {
+     "id": "glukoosi"
+    },
+    {
+     "id": "naoh"
+    },
+    {
+     "id": "kno3"
+    }
+   ],
+   "vastaus": {
+    "kaava": "n / V",
+    "yksikko": "mol/l",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "millilitrat",
+     "kaava": "n / V"
+    },
+    {
+     "id": "kertolasku",
+     "kaava": "n * V"
+    }
+   ]
+  },
+  {
+   "id": "massasta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "45.0"
+     ]
+    },
+    "V": {
+     "yksikko": "l",
+     "sn": 3,
+     "alue": [
+      "0.250",
+      "2.00"
+     ]
+    }
+   },
+   "vakiot": {
+    "M": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "nacl",
+     "vakiot": {
+      "M": "58.44"
+     }
+    },
+    {
+     "id": "glukoosi",
+     "vakiot": {
+      "M": "180.156"
+     }
+    },
+    {
+     "id": "naoh",
+     "vakiot": {
+      "M": "39.998"
+     }
+    },
+    {
+     "id": "kno3",
+     "vakiot": {
+      "M": "101.11"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m / (M * V)",
+    "yksikko": "mol/l",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "moolimassa",
+     "kaava": "m / V"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ainemaarasta",
+   "konteksti": "nacl",
+   "syote": {
+    "n": "0.120",
+    "V": "300"
+   },
+   "vastaus": "0.400"
+  },
+  {
+   "variantti": "ainemaarasta",
+   "konteksti": "glukoosi",
+   "syote": {
+    "n": "0.0450",
+    "V": "150"
+   },
+   "vastaus": "0.300"
+  },
+  {
+   "variantti": "ainemaarasta",
+   "konteksti": "naoh",
+   "syote": {
+    "n": "0.0100",
+    "V": "895"
+   },
+   "vastaus": "0.0112"
+  },
+  {
+   "variantti": "ainemaarasta",
+   "konteksti": "kno3",
+   "syote": {
+    "n": "0.200",
+    "V": "105"
+   },
+   "vastaus": "1.90"
+  },
+  {
+   "variantti": "massasta",
+   "konteksti": "naoh",
+   "syote": {
+    "m": "8.00",
+    "V": "0.500"
+   },
+   "vastaus": "0.400"
+  },
+  {
+   "variantti": "massasta",
+   "konteksti": "kno3",
+   "syote": {
+    "m": "12.5",
+    "V": "0.750"
+   },
+   "vastaus": "0.165"
+  },
+  {
+   "variantti": "massasta",
+   "konteksti": "nacl",
+   "syote": {
+    "m": "45.0",
+    "V": "0.250"
+   },
+   "vastaus": "3.08"
+  },
+  {
+   "variantti": "massasta",
+   "konteksti": "glukoosi",
+   "syote": {
+    "m": "2.00",
+    "V": "2.00"
+   },
+   "vastaus": "0.00555"
+  }
+ ]
+}

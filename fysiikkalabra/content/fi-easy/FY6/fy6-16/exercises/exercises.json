@@ -298,6 +298,39 @@
       "mistakes": [
         {"value": 17, "feedback": "Tämä on energia. Kysytään hintaa."}
       ]
+    },
+    {
+     "id": "fy6-16-L2-10",
+     "level": 2,
+     "text": "Vanhan pistorasian löystyneen liitoksen kosketusresistanssi $R_\\text{k}$ on $0{,}20\\,\\Omega$. Pistorasiasta ladataan autoa virralla $8{,}0\\,\\text{A}$. Miksi liitos voi kuumentua vaarallisesti?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Pienessä liitoskohdassa sähköenergiaa muuttuu sisäenergiaksi noin $13\\,\\text{W}$:n teholla, ja lataus kestää tunteja.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Pienessä liitoskohdassa sähköenergiaa muuttuu sisäenergiaksi noin $13\\,\\text{W}$:n teholla, ja lataus kestää tunteja.",
+       "feedback": "Oikein: $P = R_\\text{k} I^2$ $= 0{,}20\\,\\Omega \\cdot (8{,}0\\,\\text{A})^2 \\approx 13\\,\\text{W}$. Teho keskittyy pieneen kohtaan pitkäksi aikaa.",
+       "correct": true
+      },
+      {
+       "text": "Liitoksen resistanssi suurentaa virtaa, joten kaapeli ja pistorasia kuumenevat.",
+       "feedback": "Tehtävän mukaan virta on $8{,}0\\,\\text{A}$, ja auton laturi säätää virran suuruuden. Liitoksen resistanssi ei suurenna virtaa. Liitos kuumenee, koska siihen tulee teho $R_\\text{k} I^2$."
+      },
+      {
+       "text": "Liitokseen tulee vain noin $1{,}6\\,\\text{W}$, mutta se kertyy latauksen aikana samaan kohtaan.",
+       "feedback": "Tulos $1{,}6\\,\\text{W}$ saadaan, jos tuloa $R_\\text{k} I$ luullaan tehoksi. Se on jännite, $1{,}6\\,\\text{V}$. Teho on $R_\\text{k} I^2$."
+      },
+      {
+       "text": "Liitoksen yli jää koko $230\\,\\text{V}$:n jännite, joten siihen tulee noin $1{,}8\\,\\text{kW}$:n teho.",
+       "feedback": "Liitoksen yli on vain $R_\\text{k} I = 1{,}6\\,\\text{V}$, koska sen resistanssi on hyvin pieni. Lähes koko $230\\,\\text{V}$:n jännite jää laturille."
+      }
+     ],
+     "hints": [
+      "Laske liitoksen teho Joulen lailla. Käytä liitoksen omaa resistanssia."
+     ]
     }
   ],
   "level3": [

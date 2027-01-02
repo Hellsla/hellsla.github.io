@@ -321,6 +321,47 @@ def interactions():
     return f.svg()
 
 
+def helium_parts():
+    """Task figure (fy1-1-L2-08): a schematic helium atom, parts marked A–D without their names; C's magnification shows three parts."""
+    f = Fig("fy11-helium", 380, "Kaavakuva heliumatomista, ei mittakaavassa. Keskellä on neljä hiukkasta yhdessä: kaksi plusmerkkistä ja kaksi "
+            "merkitöntä. Kauempana on kaksi pientä miinusmerkkistä hiukkasta. Nuoli A osoittaa koko keskellä olevaan ryppääseen, nuoli B yhteen "
+            "miinusmerkkiseen hiukkaseen ja nuoli C yhteen ryppään plusmerkkiseen hiukkaseen. C:stä on suurennos, jossa on kolme pienempää osaa; "
+            "nuoli D osoittaa yhteen niistä.")
+    cx, cy, R = 190, 205, 150
+    f.circle(cx, cy, R, GLASS, MUTED, 1.5)
+    cr = 25
+    plus = [(cx + 22, cy - 22), (cx - 22, cy + 22)]
+    for x, y in ((cx - 22, cy - 22), (cx + 22, cy + 22)):
+        f.circle(x, y, cr, ALUMINIUM, INK, 2)
+    for x, y in plus:
+        f.circle(x, y, cr, HOT, INK, 2)
+        f.line(x - 9, y, x + 9, y, WHITE, 4); f.line(x, y - 9, x, y + 9, WHITE, 4)
+    electrons = [(cx - 95, cy - 88), (cx + 40, cy + 120)]
+    for x, y in electrons:
+        f.circle(x, y, 14, COLD, INK, 2)
+        f.line(x - 7, y, x + 7, y, WHITE, 3.5)
+    # magnification of C
+    px, py = plus[0]
+    mx, my, mr = 470, 205, 100
+    f.line(px + 4, py - cr + 1, mx - 12, my - mr + 1, MUTED, 1.5, "5 4")
+    f.line(px + 4, py + cr - 1, mx - 12, my + mr - 1, MUTED, 1.5, "5 4")
+    f.circle(px, py, cr + 5, "none", HEAT, 2)
+    _proton(f, mx, my, mr)
+    # A: the whole cluster
+    f.add(f'<circle cx="{n(cx)}" cy="{n(cy)}" r="62" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="6 4"/>')
+    f.arrow(48, cy, cx - 64, cy, INK, 2.5, 13); f.tex(32, cy, r"\text{A}", "middle", size=30)
+    # B: one electron
+    ex, ey = electrons[1]
+    f.arrow(ex - 100, ey + 22, ex - 18, ey + 4, INK, 2.5, 13); f.tex(ex - 118, ey + 25, r"\text{B}", "middle", size=30)
+    # C: one plus particle
+    f.arrow(cx + 75, 50, px + 7, py - 18, INK, 2.5, 13); f.tex(cx + 86, 34, r"\text{C}", "middle", size=30)
+    # D: one part in the magnification
+    qx, qy = mx, my - 0.48 * mr
+    f.arrow(558, 75, qx + 18, qy - 16, INK, 2.5, 13); f.tex(568, 58, r"\text{D}", "middle", size=30)
+    f.tex(584, 360, r"\text{ei mittakaavassa}", "end", MUTED)
+    return f.svg()
+
+
 def scale_marks():
     """A task-only variant of `scale-axis`: a power-of-ten axis from 10^-12 to 10^2 with two named objects and no values;
     the student reads the exponents off the gridlines (scripts/figcat.py variant)."""
@@ -430,7 +471,7 @@ def magnitude():
 
 FIGURES = {"magnitude": magnitude, "hero": hero, "scale-axis": scale_axis, "ladder": ladder, "eclipse": eclipse, "rain-field": rain_field,
            "matter-ladder": matter_ladder, "atom-stadium": atom_stadium, "cosmic-address": cosmic_address,
-           "object-types": object_types, "interactions": interactions, "scale-marks": scale_marks}
+           "object-types": object_types, "interactions": interactions, "scale-marks": scale_marks, "helium-parts": helium_parts}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "eclipse": "safe: the situation only, a total solar eclipse; no sizes or distances",
@@ -442,5 +483,6 @@ REUSE = {
     "cosmic-address": "reveals: the sizes of the nested structures",
     "object-types": "reveals: the sizes of the objects",
     "interactions": "safe: the four interactions, no values",
+    "helium-parts": "safe: a schematic helium atom with parts marked A–D, no part names",
     "scale-marks": "safe: a power-of-ten axis with two named marks, exponents to be read off the gridlines (scale-axis is the lesson figure)",
 }

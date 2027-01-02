@@ -138,6 +138,39 @@
           "feedback": "The peak value $7.1\\,\\text{V}$ is correct, but the numerical value of the frequency has been read as the period in milliseconds. The period is $T = 1 : f$, that is $25\\,\\text{ms}$."
         }
       ]
+    },
+    {
+     "id": "fy7-7-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A coil rotates steadily in the same direction in a uniform magnetic field, and its ends are connected to slip rings. The axis of rotation is perpendicular to the field. Why does the voltage of the coil change sign every half turn?",
+     "answer": "The direction of change of the magnetic flux through the coil reverses every half turn, so the direction of the induced voltage also reverses.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The direction of change of the magnetic flux through the coil reverses every half turn, so the direction of the induced voltage also reverses.",
+       "correct": true,
+       "feedback": "Correct. The direction of the voltage is determined by which way the flux is changing."
+      },
+      {
+       "text": "Every half turn the slip rings swap which end of the coil is connected to which brush.",
+       "feedback": "Each slip ring is connected to the same end of the coil all the time. The commutator of a direct-current motor swaps the connection; slip rings do not."
+      },
+      {
+       "text": "The poles of the magnet swap places every time the coil has turned half a turn.",
+       "feedback": "The magnet stays in place and the direction of the field stays the same. The coil turns, so the field passes through it from alternate sides of the coil."
+      },
+      {
+       "text": "The charge collected in the coil discharges back in the opposite direction every half turn.",
+       "feedback": "The voltage does not arise from charge collecting and discharging but from the change in flux. When the direction of the change reverses, so does the voltage."
+      }
+     ],
+     "hints": [
+      "Follow how the flux through the coil changes during one turn."
+     ]
     }
   ],
   "level2": [
@@ -324,6 +357,40 @@
       "mistakes": [
         {"value": 0.5, "feedback": "Check both the duration of the push and the number of turns: the question asks for the voltage of the whole coil when the push lasts $0.50\\,\\text{s}$."}
       ]
+    },
+    {
+     "id": "fy7-7-L2-09",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A coil rotates steadily in a uniform magnetic field. The axis of rotation is perpendicular to the field. When the plane of the coil is parallel to the field, the magnetic flux through it is zero but the voltage is at its greatest. What explains this?",
+     "answer": "The flux is changing fastest at exactly that moment, because the sides of the coil move perpendicularly across the field lines.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The flux is changing fastest at exactly that moment, because the sides of the coil move perpendicularly across the field lines.",
+       "correct": true,
+       "feedback": "Correct. The voltage depends on the rate of change of the flux and not on the size of the flux."
+      },
+      {
+       "text": "The flux is zero then because it has turned entirely into the voltage of the coil.",
+       "feedback": "Flux does not turn into voltage or get used up. The voltage arises because the flux is changing, and its size depends on the rate of change."
+      },
+      {
+       "text": "The coil rotates fastest in this position, so its voltage is also greatest.",
+       "feedback": "The coil rotates steadily, so its rotation speed is the same in all positions. How fast the flux changes depends on the position."
+      },
+      {
+       "text": "The sides of the coil then move parallel to the field lines, so the field acts on them for the longest time.",
+       "feedback": "When the plane of the coil is parallel to the field, the sides move perpendicular to the field. They move parallel to the field lines when the flux is greatest and the voltage zero."
+      }
+     ],
+     "hints": [
+      "Compare the direction of the velocity of the sides with the direction of the field."
+     ],
+     "figure": "fy7-7/coil-end-task"
     }
   ],
   "level3": [

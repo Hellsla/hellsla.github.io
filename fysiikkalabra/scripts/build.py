@@ -1295,8 +1295,8 @@ def coach_parts(code, c, lang, unit_pub, T, rutiini=""):
     return valmentaja.row_html(T, index, rutiini), tile + plan
 
 
-def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=()):
-    items = concept_cards.module_section(code, T, lang, chapter_titles(code, built_ids), end_img("deck"))
+def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=(), deck=True):
+    items = concept_cards.module_section(code, T, lang, chapter_titles(code, built_ids), end_img("deck")) if deck else ""
     if code in exam_built:
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
@@ -1694,28 +1694,30 @@ def build_language(lang):
         print("built", pname, f"({state})")
     # Sovella itsenäisesti: one page per course with module-end tasks (scripts/practice.py, teacher 2026-10-28), published
     # like a lesson only when both its reviews pass; a preview builds it with `build.py <COURSE>-sovella` or --all.
-    practice_built = {}
+    practice_built = {}; ke_practice_built = {}; ke_exam_built = {}   # chemistry apart, as ke_built: the pages are in ke/
     for code in practice.courses_with(lang):
-        pname = practice.page_name(code)
+        pname = practice.page_name(code); chem = courses.is_chemistry(code)
         if only and only != pname[:-5]: continue
+        if chem and not kemia.translated(COURSES, lang): continue
         ps = practice.status(code, lang)
         if ps["state"] != "reviewed" and not (only or build_all):
-            if (LIVE / out.relative_to(SITE) / pname).is_file():
+            if (LIVE / out.relative_to(SITE) / ("ke" if chem else "") / pname).is_file():
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {pname} is on the live site but its reviews are not current; this build removes it")
             continue
         body, ptoc = practice.render(code, lang, lambda t: nbsp_units(render_md(t)), solution_html, T("practice.title"))
         copy_pics(pname, [(practice.folder(code, lang) / n).read_text() for n in practice.TEXTS if (practice.folder(code, lang) / n).is_file()])   # the figures' base pictures (work queue 24)
-        body = body.replace("</header>", "</header>" + concept_cards.practice_section(code, T, lang), 1)   # the deck's cards before the tasks (teacher 2026-11-03)
+        if not chem: body = body.replace("</header>", "</header>" + concept_cards.practice_section(code, T, lang), 1)   # the deck's cards before the tasks (teacher 2026-11-03)
         ptitle = T("practice.title")
         html = (texts(tpl).replace("{{title}}", esc(ptitle)).replace("{{course}}", code).replace("{{notice}}", notice("reviewed" if ps["state"] == "reviewed" else "draft"))
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
                 .replace("{{toc}}", ptoc).replace("{{main}}", f'<article id="teoria" class="inquiry practice">{body}</article><!--fl-chapter-nav:{code}-sovella-->')
                 .replace("{{scripts}}", '<script src="selfassess.js"></script>')
-                .replace("{{description}}", esc(T("practice.description", code=code, title=course_text(code, curriculum[code])["title"]))).replace("{{url}}", URL + pname)
+                .replace("{{description}}", esc(T("practice.description", code=code, title=course_text(code, courses.entry(code))["title"]))).replace("{{url}}", URL + pname)
                 .replace("{{languages}}", languages_nav(pname)))
-        (out / pname).write_text(rebase(html))
+        if chem: kemia.write_lesson(sys.modules[__name__], SITE, pname, html)
+        else: (out / pname).write_text(rebase(html))
         tasks = practice.load(code, lang)["tasks"]
-        practice_built[code] = T("practice.course_count", tasks=T.count("practice.tasks_n", len(tasks)),
+        (ke_practice_built if chem else practice_built)[code] = T("practice.course_count", tasks=T.count("practice.tasks_n", len(tasks)),
                                                 points=T.count("practice.task_points", sum(practice.total(t) for t in tasks if t.get("kind") != "own")))
         print("built", pname, f"({ps['state']})")
 
@@ -1723,11 +1725,12 @@ def build_language(lang):
     # the same task format and gate as Sovella itsenäisesti, its page after it; a preview builds it with `build.py <COURSE>-koe`.
     exam_built = {}
     for key in practice.exams(lang):
-        code, pname = practice.course_of(key), practice.page_name(key)
+        code, pname = practice.course_of(key), practice.page_name(key); chem = courses.is_chemistry(code)
         if only and only != pname[:-5]: continue
+        if chem and not kemia.translated(COURSES, lang): continue
         ps = practice.status(key, lang)
         if ps["state"] != "reviewed" and not (only or build_all):
-            if (LIVE / out.relative_to(SITE) / pname).is_file():
+            if (LIVE / out.relative_to(SITE) / ("ke" if chem else "") / pname).is_file():
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {pname} is on the live site but its reviews are not current; this build removes it")
             continue
         body, ptoc = practice.render(key, lang, lambda t: nbsp_units(render_md(t)), solution_html, T("exam.title"))
@@ -1736,30 +1739,36 @@ def build_language(lang):
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
                 .replace("{{toc}}", ptoc).replace("{{main}}", f'<article id="teoria" class="inquiry practice exam">{body}</article><!--fl-chapter-nav:{code}-koe-->')
                 .replace("{{scripts}}", '<script src="selfassess.js"></script>')
-                .replace("{{description}}", esc(T("exam.description", code=code, title=course_text(code, curriculum[code])["title"]))).replace("{{url}}", URL + pname)
+                .replace("{{description}}", esc(T("exam.description", code=code, title=course_text(code, courses.entry(code))["title"]))).replace("{{url}}", URL + pname)
                 .replace("{{languages}}", languages_nav(pname)))
-        (out / pname).write_text(rebase(html))
-        exam_built[code] = T("exam.course_count", max=practice.max_points(practice.load(key, lang)))
+        if chem: kemia.write_lesson(sys.modules[__name__], SITE, pname, html)
+        else: (out / pname).write_text(rebase(html))
+        (ke_exam_built if chem else exam_built)[code] = T("exam.course_count", max=practice.max_points(practice.load(key, lang)))
         print("built", pname, f"({ps['state']})")
 
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
-    rutiini_built = set(); rutiini_links = {}
-    rutiini_sivu.prewarm([c for c in [*curriculum, *local_courses.load()] if not c.startswith("_")])   # the tables in parallel; data() below reads them
-    for code in [*curriculum, *local_courses.load()]:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html)
-        if code.startswith("_"): continue
+    rutiini_built = set(); ke_rutiini_built = set(); rutiini_links = {}; ke_rutiini_links = {}
+    routine = [c for c in [*curriculum, *local_courses.load(), *courses.chemistry()] if not c.startswith("_")]
+    rutiini_sivu.prewarm(routine)   # the tables in parallel; data() below reads them
+    for code in routine:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html); KE modules in ke/ (125.3)
+        chem = courses.is_chemistry(code)
+        if chem and not kemia.translated(COURSES, lang): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)
-        rd = rutiini_sivu.data(code, lang, T, gate=True, up=UP)
+        rd = rutiini_sivu.data(code, lang, T, gate=True, up=UP + "../" if chem else UP)
         if not rd: continue
         for ref in rutiini_sivu.pictures(code):   # a variant's static picture (46.8): the same file for every language
             if not courses.pic_source(ref).is_file(): sys.exit(f"{code}: routine picture {ref} not found (expected assets/{ref})")
             (SITE / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), SITE / ref); assets.append(ref)
         rname = rutiini_sivu.page_name(code)
-        (out / rname).write_text(rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
-                                 f'<a href="index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
-                                 main_class="reading rutiini-page"), UP))
-        rutiini_built.add(code); print("built", rname)
-        if rutiini_sivu.lesson_links(code, rd): rutiini_links[code] = rutiini_sivu.lesson_links(code, rd)
+        render = lambda up: rutiini_sivu.add_scripts(page(T("rutiini.title"), rutiini_sivu.page_body(code, rd),
+                                 f'<a href="{"../" if chem else ""}index.html">{T("site.name")}</a> › <a href="{code}.html">{code}</a> › {T("rutiini.title")}', rname, T("rutiini.title"),
+                                 main_class="reading rutiini-page"), up)
+        if chem: kemia.write_rutiini(sys.modules[__name__], rname, render)
+        else: (out / rname).write_text(render(UP))
+        (ke_rutiini_built if chem else rutiini_built).add(code); print("built", rname)
+        links = rutiini_sivu.lesson_links(code, rd)
+        if links: (ke_rutiini_links if chem else rutiini_links)[code] = links
 
     # Course pages and front page. Every module in curriculum.json gets a page; lessons built in this run are
     # links, the rest are listed as "tulossa" so students see the whole course and nav links always resolve.
@@ -2187,7 +2196,7 @@ def build_language(lang):
     # Kemia (teacher 2026-12-28, scripts/kemia.py, docs/KEMIA_PLAN.md): the chemistry front page and the module pages KE1-KE7 from
     # kemia/curriculum.json with the physics pages' template and parts; a chapter is linked once it is published and "tulossa"
     # until then; a preview has the pages too. Another language has them once its courses.json has "_chemistry".
-    expected.extend(kemia.build(sys.modules[__name__], SITE, lang, ke_built, cards))
+    expected.extend(kemia.build(sys.modules[__name__], SITE, lang, ke_built, cards, ke_exam_built, ke_practice_built, ke_rutiini_built, ke_rutiini_links))
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
     expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([tyomaara.PAGE] if teacher_built and lang == i18n.SOURCE and not only else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])

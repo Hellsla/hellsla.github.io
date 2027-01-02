@@ -106,6 +106,39 @@
       "mistakes": [
         {"value": 2.4, "feedback": "Jännite on kolme kertaa suurempi. Muuttuuko myös virta?"}
       ]
+    },
+    {
+     "id": "fy6-6-L1-09",
+     "level": 1,
+     "text": "Vastus kytketään jännitelähteeseen. Vastuksen lämpötila nousee aluksi nopeasti. Sitten lämpötila lakkaa nousemasta, vaikka virta kulkee koko ajan. Miksi lämpötila lakkaa nousemasta?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Vastuksesta siirtyy ympäristöön joka sekunti yhtä paljon lämpöä kuin vastukseen tulee sähköenergiaa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vastuksesta siirtyy ympäristöön joka sekunti yhtä paljon lämpöä kuin vastukseen tulee sähköenergiaa.",
+       "feedback": "Oikein: energiaa tulee ja lähtee yhtä nopeasti. Siksi vastuksen sisäenergia ei enää kasva.",
+       "correct": true
+      },
+      {
+       "text": "Virta pienenee vähitellen nollaan, koska vastus kuluttaa virtaa niin kauan kuin se lämpenee.",
+       "feedback": "Virta ei kulu vastuksessa. Tehtävän mukaan virta kulkee koko ajan. Vertaa, kuinka nopeasti energiaa tulee vastukseen ja kuinka nopeasti sitä siirtyy ympäristöön."
+      },
+      {
+       "text": "Kuuma vastus ei enää muuta sähköenergiaa sisäenergiaksi. Siksi sen lämpötila ei voi nousta.",
+       "feedback": "Vastuksessa sähköenergiaa muuttuu sisäenergiaksi niin kauan kuin virta kulkee. Näin tapahtuu myös kuumassa vastuksessa."
+      },
+      {
+       "text": "Kuumasta vastuksesta ei enää siirry lämpöä ympäristöön, koska sen lämpötila on pysynyt samana.",
+       "feedback": "Asia on päinvastoin: mitä lämpimämpi vastus on ympäristöön verrattuna, sitä enemmän lämpöä siitä siirtyy joka sekunti."
+      }
+     ],
+     "hints": [
+      "Mieti, mitä tapahtuu energialle, jota tulee vastukseen koko ajan, kun lämpötila ei enää muutu."
+     ]
     }
   ],
   "level2": [
@@ -327,6 +360,71 @@
         {"value": 13, "feedback": "Laitoit ajan minuutteina. Joule on wattisekunti."},
         {"value": 1200, "feedback": "Käytit akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
       ]
+    },
+    {
+     "id": "fy6-6-L2-10",
+     "level": 2,
+     "text": "Vastuksen teho on koko ajan $0{,}50\\,\\text{W}$. Taulukossa on vastuksen pinnan lämpötila eri hetkillä sen jälkeen, kun virta on kytketty (esimerkkiaineisto). Kuinka suurella teholla vastuksesta siirtyy lämpöä ympäristöön hetkellä $t = 900\\,\\text{s}$?",
+     "kind": [
+      "data"
+     ],
+     "answer": "$0{,}50\\,\\text{W}$: lämpötila ei enää muutu. Siksi vastuksesta siirtyy energiaa ympäristöön yhtä nopeasti kuin siihen tulee energiaa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "$0{,}50\\,\\text{W}$: lämpötila ei enää muutu. Siksi vastuksesta siirtyy energiaa ympäristöön yhtä nopeasti kuin siihen tulee energiaa.",
+       "feedback": "Oikein: kun lämpötila on vakio, vastuksen sisäenergia ei kasva. Siksi lähtevä teho on yhtä suuri kuin tuleva teho.",
+       "correct": true
+      },
+      {
+       "text": "$0\\,\\text{W}$: lämpötila ei enää muutu, joten vastuksesta ei siirry lämpöä mihinkään.",
+       "feedback": "Vastukseen tulee koko ajan sähköenergiaa. Jos energiaa ei siirtyisi ympäristöön, lämpötila nousisi edelleen."
+      },
+      {
+       "text": "Yli $0{,}50\\,\\text{W}$: lämpötila on silloin korkeimmillaan, joten lämpöä siirtyy eniten.",
+       "feedback": "Lämpöä siirtyy nyt enemmän kuin alussa. Jos sitä kuitenkin siirtyisi enemmän kuin energiaa tulee, vastus jäähtyisi."
+      },
+      {
+       "text": "Alle $0{,}50\\,\\text{W}$: lämpötila on korkea, joten osa energiasta jää koko ajan vastukseen.",
+       "feedback": "Jos osa energiasta jäisi vastukseen, vastuksen lämpötila nousisi. Taulukon mukaan lämpötila on pysynyt samana."
+      }
+     ],
+     "hints": [
+      "Katso, muuttuuko lämpötila enää hetkien $600\\,\\text{s}$ ja $900\\,\\text{s}$ välillä."
+     ],
+     "data": {
+      "columns": [
+       "$t\\,(\\text{s})$",
+       "$T\\,({}^\\circ\\text{C})$"
+      ],
+      "rows": [
+       [
+        "0",
+        "22"
+       ],
+       [
+        "60",
+        "38"
+       ],
+       [
+        "120",
+        "46"
+       ],
+       [
+        "300",
+        "54"
+       ],
+       [
+        "600",
+        "56"
+       ],
+       [
+        "900",
+        "56"
+       ]
+      ]
+     }
     }
   ],
   "level3": [

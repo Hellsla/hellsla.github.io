@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: b53793e3100be832
+CONTENT-HASH: ac305bb840677244
+SCOPE: delta added-exercise from b53793e3100be832 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,4 +9,7 @@ CONTENT-HASH: b53793e3100be832
 - none
 
 ## Checked
-- Batch delta review: all eight "square of the speed missing" mistakes recomputed from v/r, mv/r, v/a or v/(0.25g) and each matches (0.25; 0.2192; 1.667; 60; 1.257; 0.09123; 5; 9.061); "opiskelija" for "oppilas" (9 segments): the same person throughout the set, errors attributed as before, no number changed.
+- fy5-4-L1-09: P at the right edge, centre to the left, so the normal acceleration points left; the up and down options would change the speed.
+- fy5-4-L2-10: same v and r, so equal magnitude v²/r; the centre lies in opposite directions from A and B, so opposite vectors.
+- Figure ex-ympyra (rendered): velocity up, blue, tangent to the lane; no acceleration drawn.
+- answers.py run: the added multiple-choice tasks have no numeric answer.

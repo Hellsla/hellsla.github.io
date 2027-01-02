@@ -375,6 +375,39 @@
         {"value": 0.22, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."},
         {"value": 0.028, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."}
       ]
+    },
+    {
+     "id": "fy6-8-L2-10",
+     "level": 2,
+     "text": "A bunch of keys in a pocket touches both terminals of a loose AA battery. The source voltage of the battery is $1.6\\,\\text{V}$ and its internal resistance $0.20\\,\\Omega$, and the resistance of the keys is almost zero. Why is the situation dangerous?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Only the internal resistance limits the current, so the current is large and the battery and the keys can heat up.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Only the internal resistance limits the current, so the current is large and the battery and the keys can heat up.",
+       "feedback": "Correct: $I_\\text{k} = \\tfrac{E}{R_\\text{s}} = 8.0\\,\\text{A}$. The energy given by the battery is converted into internal energy mainly inside the battery, and the hot battery also warms the keys. In a real situation the contact points heat up too.",
+       "correct": true
+      },
+      {
+       "text": "The resistance of the keys is almost zero, so the terminal voltage rises a lot and can give an electric shock.",
+       "feedback": "In a short circuit the terminal voltage is almost zero, not large. The danger comes from the large current."
+      },
+      {
+       "text": "The $1.6\\,\\text{V}$ voltage of the battery drives a large current through the skin when you touch the keys.",
+       "feedback": "The resistance of skin is large, so $1.6\\,\\text{V}$ does not cause a dangerous current in the body. The danger is the heating of the conductor and the battery."
+      },
+      {
+       "text": "The current is small, because the voltage is only $1.6\\,\\text{V}$, so only thin metal could heat up.",
+       "feedback": "The size of the current also depends on the resistance. When the only resistance in the circuit is the internal resistance of the battery, the current is large."
+      }
+     ],
+     "hints": [
+      "Calculate how large a current flows when the external resistance is zero."
+     ]
     }
   ],
   "level3": [

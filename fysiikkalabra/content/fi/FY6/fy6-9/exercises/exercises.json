@@ -327,6 +327,39 @@
       "answer": 4.2,
       "unit": "h",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy6-9-L2-10",
+     "level": 2,
+     "text": "Akkua ladataan laturilla, jonka jännite pysyy $4{,}20\\,\\text{V}$:ssa, ja latauspiirin kokonaisresistanssi $R + R_\\text{s}$ on $0{,}50\\,\\Omega$. Akun lähdejännite on latauksen alussa $3{,}50\\,\\text{V}$ ja myöhemmin $4{,}00\\,\\text{V}$. Miten latausvirta muuttuu tässä yksinkertaisessa mallissa ja miksi?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Virta pienenee $1{,}4\\,\\text{A}$:sta $0{,}40\\,\\text{A}$:iin, koska laturin jännitteen ja akun lähdejännitteen erotus pienenee.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Virta pienenee $1{,}4\\,\\text{A}$:sta $0{,}40\\,\\text{A}$:iin, koska laturin jännitteen ja akun lähdejännitteen erotus pienenee.",
+       "feedback": "Oikein: $I = \\tfrac{U_\\text{lat} - E}{R + R_\\text{s}}$, ja erotus pienenee arvosta $0{,}70\\,\\text{V}$ arvoon $0{,}20\\,\\text{V}$.",
+       "correct": true
+      },
+      {
+       "text": "Virta pysyy $8{,}4\\,\\text{A}$:ssa, koska laturin jännite ja piirin resistanssi eivät muutu latauksen aikana.",
+       "feedback": "Akun lähdejännite vastustaa latausvirtaa. Virtaa ajaa vain laturin jännitteen ja lähdejännitteen erotus."
+      },
+      {
+       "text": "Virta kasvaa $7{,}0\\,\\text{A}$:sta $8{,}0\\,\\text{A}$:iin, koska akun suurempi lähdejännite työntää enemmän virtaa.",
+       "feedback": "Latauksessa akun lähdejännite toimii laturia vastaan, joten sen kasvu pienentää virtaa."
+      },
+      {
+       "text": "Virta pienenee $1{,}4\\,\\text{A}$:sta $0{,}40\\,\\text{A}$:iin, koska täyttyvään akkuun mahtuu yhä vähemmän varausta.",
+       "feedback": "Virran arvot ovat oikein, mutta syy ei ole tilan loppuminen. Akun lähdejännite kasvaa, joten virtaa ajava jännitteiden erotus pienenee."
+      }
+     ],
+     "hints": [
+      "Laske jännitteiden erotus $U_\\text{lat} - E$ alussa ja myöhemmin."
+     ]
     }
   ],
   "level3": [

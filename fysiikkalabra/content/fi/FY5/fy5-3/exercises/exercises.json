@@ -197,6 +197,74 @@
      "feedback": "Virhe: kehä $4{,}0\\cdot10^{7}\\,\\text{m}$ on jaettu luvulla $24$ eikä sekunneiksi muunnetulla ajalla $86\\,400\\,\\text{s}$, jolloin $v \\approx 1{,}7\\cdot10^{6}\\,\\text{m/s}$. Tunnit pitää muuntaa sekunneiksi."
     }
    ]
+  },
+  {
+   "id": "fy5-3-L1-13",
+   "level": 1,
+   "text": "Lapsi istuu tasaisesti pyörivässä karusellissa, ja hänen vauhtinsa on koko ajan $2{,}0\\,\\text{m/s}$. Opiskelija väittää: ”Lapsen nopeus ei muutu, koska vauhtimittari näyttäisi koko ajan samaa lukemaa.” Miten väite pitää korjata?",
+   "kind": [
+    "concept",
+    "error"
+   ],
+   "answer": "Nopeus on vektori, ja sen suunta kääntyy koko ajan, joten nopeus muuttuu, vaikka vauhti pysyy samana.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä kaksi asiaa nopeusvektori kertoo?"
+   ],
+   "choices": [
+    {
+     "text": "Nopeus on vektori, ja sen suunta kääntyy koko ajan, joten nopeus muuttuu, vaikka vauhti pysyy samana.",
+     "feedback": "Oikein. Nopeudella on suuruus ja suunta. Ympyräradalla suunta on radan tangentin suunta, ja se kääntyy koko ajan.",
+     "correct": true
+    },
+    {
+     "text": "Väite on oikein: kun nopeuden suuruus pysyy samana, nopeus ei voi muuttua.",
+     "feedback": "Suuruus on vain toinen nopeuden ominaisuuksista. Nopeus muuttuu myös silloin, kun pelkkä suunta muuttuu."
+    },
+    {
+     "text": "Nopeus muuttuu, koska vauhti vaihtelee hieman kierroksen eri kohdissa.",
+     "feedback": "Tehtävässä vauhti on koko ajan sama. Nopeus muuttuu, koska sen suunta kääntyy."
+    },
+    {
+     "text": "Nopeus ei muutu, koska se osoittaa koko ajan kohti karusellin keskipistettä.",
+     "feedback": "Nopeus on radan tangentin suuntainen. Lisäksi suunta keskipisteeseen kääntyy, kun lapsi liikkuu."
+    }
+   ]
+  },
+  {
+   "id": "fy5-3-L1-14",
+   "level": 1,
+   "figure": "fy5-3/ex-kaari",
+   "text": "Pieni kiekko liukuu vaakasuoralla pöydällä kaarevaa reunaa pitkin. Reuna muodostaa kolme neljäsosaa ympyrästä ja päättyy kohtaan P. Miten kiekko liikkuu heti kohdan P jälkeen, kun kitka jätetään huomiotta?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Suoraan, radan tangentin suuntaan.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mikä vaakasuora voima kiekkoon vaikuttaa kohdan P jälkeen?"
+   ],
+   "choices": [
+    {
+     "text": "Suoraan, radan tangentin suuntaan.",
+     "feedback": "Oikein. Kun reuna ei enää paina kiekkoa, vaakasuoraa voimaa ei ole, ja kiekko jatkaa sen hetkisen nopeutensa suuntaan.",
+     "correct": true
+    },
+    {
+     "text": "Suoraan poispäin kaaren keskipisteestä.",
+     "feedback": "Mikään voima ei työnnä kiekkoa ulospäin. Se jatkaa siihen suuntaan, johon se oli liikkumassa."
+    },
+    {
+     "text": "Suoraan kohti kaaren keskipistettä.",
+     "feedback": "Reuna painoi kiekkoa keskipisteeseen päin. Reunan päätyttyä mikään ei enää ohjaa kiekkoa sinne."
+    },
+    {
+     "text": "Kaartaen edelleen samaa ympyrää pitkin.",
+     "feedback": "Kaartaminen vaatii voimaa kohti keskipistettä. Reunan päätyttyä sellaista voimaa ei ole."
+    }
+   ]
   }
  ],
  "level2": [
@@ -346,6 +414,40 @@
    "figure": "fy5-3/karuselli",
    "mistakes": [
     {"value": 3.77, "feedback": "Tämä on yhden pisteen ratanopeus. Kysyttiin kahden pisteen nopeuksien eroa."}
+   ]
+  },
+  {
+   "id": "fy5-3-L2-09",
+   "level": 2,
+   "figure": "fy5-3/ex-pyora",
+   "text": "Polkupyörän takapyörä pyörii nopeasti, ja renkaan ulkoreunasta irtoaa kuraa pyörän ylimmässä kohdassa. Pyörä on nostettu telineeseen, ja se pyörii myötäpäivään, kun sitä katsotaan kuvan suunnasta. Mihin suuntaan kurapisara lähtee irtoamishetkellä?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Vaakasuoraan oikealle.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mihin suuntaan renkaan ylin kohta liikkuu juuri sillä hetkellä?"
+   ],
+   "choices": [
+    {
+     "text": "Vaakasuoraan oikealle.",
+     "feedback": "Oikein. Ylimmässä kohdassa renkaan reuna liikkuu vaakasuoraan oikealle, ja pisara jatkaa siihen suuntaan.",
+     "correct": true
+    },
+    {
+     "text": "Suoraan ylöspäin.",
+     "feedback": "Suoraan ylöspäin osoittaa säde poispäin akselista. Pisara ei lennä säteen suuntaan, vaan tangentin suuntaan."
+    },
+    {
+     "text": "Vaakasuoraan vasemmalle.",
+     "feedback": "Myötäpäivään pyörivän renkaan yläreuna liikkuu oikealle, ei vasemmalle."
+    },
+    {
+     "text": "Suoraan alaspäin, kohti pyörän akselia.",
+     "feedback": "Painovoima vetää pisaraa alaspäin, mutta se muuttaa nopeuden suuntaa vasta vähitellen. Irtoamishetkellä pisaralla on renkaan reunan nopeus, joka on vaakasuora."
+    }
    ]
   }
  ],

@@ -132,6 +132,39 @@
         "mistakes": [
           {"value": 39.01, "feedback": "Käytit taitekerrointa suoraan kulmiin. Taittumislaissa verrannolliset ovat kulmien sinit, eivät itse kulmat."}
         ]
+    },
+    {
+     "id": "fy7-10-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Valoaalto kulkee lasissa, osuu vinosti lasin ja ilman rajapintaan ja jatkaa ilmaan. Miksi aallon etenemissuunta muuttuu?",
+     "answer": "Aaltorintaman se pää, joka ehtii ilmaan ensin, nopeutuu ennen toista päätä, joten rintama kääntyy.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Aaltorintaman se pää, joka ehtii ilmaan ensin, nopeutuu ennen toista päätä, joten rintama kääntyy.",
+       "correct": true,
+       "feedback": "Oikein. Kun rintaman toinen pää etenee jo nopeammin ilmassa ja toinen vielä hitaammin lasissa, rintama kääntyy. Säde taittuu normaalista poispäin."
+      },
+      {
+       "text": "Aaltorintaman se pää, joka ehtii ilmaan ensin, hidastuu ennen toista päätä, joten rintama kääntyy.",
+       "feedback": "Valo etenee ilmassa nopeammin kuin lasissa, koska ilman taitekerroin on pienempi. Ilmaan ensin ehtivä pää siis nopeutuu."
+      },
+      {
+       "text": "Valon taajuus kasvaa ilmassa, ja suurempi taajuus kääntää aallon uuteen suuntaan.",
+       "feedback": "Taajuus ei muutu rajapinnassa, koska sen määrää valonlähde. Suunta muuttuu, koska nopeus muuttuu."
+      },
+      {
+       "text": "Rajapinta työntää aaltoa sivulle, kun aalto törmää siihen vinosti.",
+       "feedback": "Rajapinta ei työnnä valoa. Suunnan muutos johtuu siitä, että aaltorintaman eri kohtien nopeus muuttuu eri aikaan."
+      }
+     ],
+     "hints": [
+      "Kumpi vinon aaltorintaman pää saapuu rajapintaan ensin, ja mitä sen nopeudelle tapahtuu?"
+     ]
     }
   ],
   "level2": [
@@ -306,6 +339,39 @@
       "answer": 22.48145,
       "unit": "°",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-10-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Lasisauva upotetaan värittömään nesteeseen. Lasin ja nesteen taitekerroin on kummankin $1{,}47$. Laserin säde osuu nesteestä vinosti sauvan pintaan. Mitä säteelle tapahtuu ja miksi?",
+     "answer": "Se jatkaa suoraan samaan suuntaan, koska sen nopeus ei muutu rajapinnassa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Se jatkaa suoraan samaan suuntaan, koska sen nopeus ei muutu rajapinnassa.",
+       "correct": true,
+       "feedback": "Oikein. Koska taitekertoimet ovat yhtä suuret, valo etenee molemmissa aineissa yhtä nopeasti. Aaltorintama ei käänny, joten säde ei taitu."
+      },
+      {
+       "text": "Se taittuu kohti normaalia, koska lasi on kiinteää ja siksi optisesti tiheämpää.",
+       "feedback": "Optisen tiheyden määrää taitekerroin, ei se, onko aine kiinteää vai nestettä. Nyt taitekertoimet ovat yhtä suuret."
+      },
+      {
+       "text": "Se taittuu poispäin normaalista, koska se siirtyy nesteestä toiseen aineeseen.",
+       "feedback": "Aineen vaihtuminen ei yksin muuta valon suuntaa. Suunta muuttuu vain, jos valon nopeus muuttuu."
+      },
+      {
+       "text": "Se heijastuu kokonaan takaisin nesteeseen, koska se osuu sauvan pintaan vinosti.",
+       "feedback": "Vino tulokulma ei yksin heijasta valoa takaisin. Kokonaisheijastuminen on mahdollinen vain, jos valo kulkee rajapinnan takana nopeammin."
+      }
+     ],
+     "hints": [
+      "Mistä taittuminen johtuu? Tarkista, toteutuuko se tässä."
+     ]
     }
   ],
   "level3": [

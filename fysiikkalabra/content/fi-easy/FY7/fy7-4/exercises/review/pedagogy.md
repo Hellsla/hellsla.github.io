@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 60b3cc16478c14d0
+CONTENT-HASH: 9e76cbce5d07747f
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review of the 121.8 language corrections: F_m notation and the inverse-proportionality sentence are clear and consistent.
+- Speaker task: "saman pariston toisin päin" stays clear after "napoihin" in the first sentence.
+- Wording-only delta: no answer disclosed, no level or figure change.

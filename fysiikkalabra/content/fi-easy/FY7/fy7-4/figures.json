@@ -30,5 +30,14 @@
  "Kaavakuva ylhäältä katsottuna: vaakasuora magneettikenttä osoittaa pohjoiseen, kuvassa ylöspäin. Vaakasuorassa johtimessa virta kulkee itään, kuvassa oikealle.": "Kaavakuva ylhäältä katsottuna. Vaakasuora magneettikenttä osoittaa pohjoiseen eli kuvassa ylöspäin. Vaakasuorassa johtimessa virta kulkee itään eli kuvassa oikealle.",
  "pohjoinen": "pohjoinen",
  "kuva ylhäältä": "kuva ylhäältä",
- "itä": "itä"
+ "itä": "itä",
+ "Periaatekuva: kolme pitkää pystysuoraa johdinta samassa tasossa yhtä suurin välein. Vasemmassa ja keskimmäisessä johtimessa virta kulkee ylöspäin ja oikeassa alaspäin.": "Periaatekuva: kolme pitkää pystysuoraa johdinta on samassa tasossa. Johtimien välit ovat yhtä suuret. Vasemmassa ja keskimmäisessä johtimessa virta kulkee ylöspäin. Oikeassa johtimessa virta kulkee alaspäin.",
+ "vasen": "vasen",
+ "keskimmäinen": "keskimmäinen",
+ "oikea": "oikea",
+ "Periaatekuva tasavirtamoottorin virtasilmukasta akselin suunnasta katsottuna. Vasemmalla on magneetin N-napa ja oikealla S-napa. Silmukan taso on vaakasuora eli kentän suuntainen. Vasemmassa sivussa virta kulkee paperiin päin ja oikeassa paperista ulos. Akseli on silmukan keskellä.": "Periaatekuva tasavirtamoottorin virtasilmukasta. Silmukkaa katsotaan akselin suunnasta. Vasemmalla on magneetin N-napa ja oikealla S-napa. Silmukan taso on vaakasuora eli kentän suuntainen. Vasemmassa sivussa virta kulkee paperiin päin ja oikeassa sivussa paperista ulos. Akseli on silmukan keskellä.",
+ "akseli": "akseli",
+ "Kaiuttimen poikkileikkaus, periaatekuva: rautainen keskinapa, rengasmagneetti ja etulevy, raossa puhekela, johon kartio on kiinnitetty. Puhekelan johdot on kytketty paristoon, jonka plus- ja miinusnapa on merkitty.": "Periaatekuva kaiuttimen poikkileikkauksesta: rautainen keskinapa, rengasmagneetti ja etulevy. Raossa on puhekela, johon kartio on kiinnitetty. Puhekelan johdot on kytketty paristoon. Pariston plus- ja miinusnapa on merkitty.",
+ "puhekela": "puhekela",
+ "paristo": "paristo"
 }

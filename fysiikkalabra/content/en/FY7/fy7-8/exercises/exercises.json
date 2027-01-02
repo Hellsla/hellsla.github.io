@@ -114,6 +114,40 @@
       "answer": 90.0,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-8-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "The primary coil of a transformer is connected through a switch to a battery, and a sensitive needle meter with its zero in the middle of the scale is connected to the secondary coil. The switch is closed, kept closed for a long time and opened. What does the meter show during these stages?",
+     "answer": "At the moment of closing the needle swings, while the switch is closed it reads zero, and at the moment of opening it swings in the opposite direction.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "At the moment of closing the needle swings, while the switch is closed it reads zero, and at the moment of opening it swings in the opposite direction.",
+       "correct": true,
+       "feedback": "Correct. The flux increases at the moment of closing and decreases at the moment of opening. With a constant current the flux does not change."
+      },
+      {
+       "text": "The meter shows a constant voltage the whole time that the switch is closed.",
+       "feedback": "A constant current produces a constant magnetic flux in the core. A constant flux induces no voltage in the secondary coil, even if the flux is large."
+      },
+      {
+       "text": "The meter reads zero all the time, because a direct voltage cannot produce a voltage in the secondary coil at any stage.",
+       "feedback": "At the moments of closing and opening the current of the primary coil changes, so the flux changes too. Then a short voltage pulse is induced in the secondary coil."
+      },
+      {
+       "text": "The needle swings in the same direction both on closing and on opening and reads zero in between.",
+       "feedback": "The flux increases at the moment of closing and decreases at the moment of opening. Changes in opposite directions produce voltages in opposite directions."
+      }
+     ],
+     "hints": [
+      "When does the magnetic flux in the iron core change, and in which direction?"
+     ],
+     "figure": "fy7-8/switch-transformer-task"
     }
   ],
   "level2": [
@@ -318,6 +352,39 @@
         {"value": 39.67, "feedback": "Check the current. The power of a three-phase line is given by the equation in the task."},
         {"value": 4.408, "feedback": "You found the loss in one conductor. How many phase conductors does the line have?"}
       ]
+    },
+    {
+     "id": "fy7-8-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A battery and a transformer are available. A lamp connected to the secondary coil is to receive a voltage continuously and not only at the moment of switching on. Which of the following changes achieves this?",
+     "answer": "An electronic switch that interrupts the current in rapid succession is added to the primary circuit.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "An electronic switch that interrupts the current in rapid succession is added to the primary circuit.",
+       "correct": true,
+       "feedback": "Correct. The primary current and with it the magnetic flux change repeatedly, so a voltage is repeatedly induced in the secondary coil."
+      },
+      {
+       "text": "Turns are added to the primary coil, which strengthens the magnetic field produced by the battery.",
+       "feedback": "Adding turns does not make a constant current change. A constant magnetic flux induces no voltage, however large it is."
+      },
+      {
+       "text": "The battery is replaced with another one that has a much greater voltage.",
+       "feedback": "A larger battery also gives a direct voltage. Once the current has settled to a constant value, the flux does not change and the secondary voltage is zero."
+      },
+      {
+       "text": "Turns are added to the secondary coil, so that the turns ratio raises the voltage of the battery.",
+       "feedback": "The turns ratio applies to voltages produced by a changing flux. If the flux does not change, the voltage of every turn is zero, and adding turns does not change the sum."
+      }
+     ],
+     "hints": [
+      "What has to happen to the magnetic flux for a voltage to be induced in the secondary coil?"
+     ]
     }
   ],
   "level3": [

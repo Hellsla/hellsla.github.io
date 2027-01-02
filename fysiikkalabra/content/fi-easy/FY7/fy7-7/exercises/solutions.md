@@ -239,3 +239,13 @@ Nopeampi pyöriminen muuttaa vuota nopeammin ja kasvattaa huippuarvoa $e_0 = NBA
 Käämin pyörittäjän, esimerkiksi turbiinin, täytyy tehdä työtä tätä voimaa vastaan. Tämä mekaaninen työ muuntuu sähköenergiaksi, ja virta siirtää sen kuormaan. Ilman kuormaa jännite syntyy, mutta virtaa ei kulje eikä sähköenergiaa siirry.
 **Vastaus:** Keskimääräinen jännite on $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa. Kierrosten lukumäärä on tarkka arvo.
 **Järkevyys:** Yksiköt sopivat: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Jännitteiden suhde on $2{,}0\,\text{mV} : 0{,}50\,\text{mV} = 4$. Aikojen suhde on sama, $2{,}0\,\text{s} : 0{,}50\,\text{s} = 4$. Näin pitääkin olla, koska jännite on kääntäen verrannollinen aikaan. Millivolttien suuruusluokka on uskottava käämille, jossa on neljä kierrosta. Generaattorin käämissä kierroksia on satoja ja vuo muuttuu kymmeniä kertoja sekunnissa. Siksi sen jännite on voltteja tai enemmän.
+
+## fy7-7-L1-10
+**Kysytty:** miksi jännitteen merkki vaihtuu
+**Periaate:** Induktiolain mukaan jännite riippuu vuon muutosnopeudesta. Muutoksen suunta määrää jännitteen merkin.
+**Mallivastaus:** Pyörivässä käämissä vuo vaihtelee arvojen $BA$ ja $-BA$ välillä. Puoli kierrosta vuo muuttuu yhteen suuntaan ja seuraavan puolikkaan ajan takaisin. Siksi jännitteen merkki vaihtuu puolen kierroksen välein. Liukurenkaat johtavat tämän vaihtojännitteen ulkoiseen piiriin sellaisenaan.
+
+## fy7-7-L2-09
+**Kysytty:** miksi jännite on suurin, kun vuo on nolla
+**Periaate:** Induktiojännite riippuu vuon muutosnopeudesta. Liikkuvan johtimen jännitteeseen vaikuttaa nopeuden komponentti, joka on kohtisuorassa kenttää vastaan.
+**Mallivastaus:** Kun käämin taso on kentän suuntainen, kenttää vastaan kohtisuorat sivut liikkuvat sillä hetkellä kohtisuoraan kenttäviivojen poikki: toinen sivu yhteen suuntaan ja toinen vastakkaiseen suuntaan. Vuo muuttuu silloin nopeimmin, ja jännite on huippuarvossaan $e_0$, vaikka vuo on sillä hetkellä nolla.

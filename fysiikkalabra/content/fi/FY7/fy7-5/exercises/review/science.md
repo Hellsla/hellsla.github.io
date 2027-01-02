@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: f35506cda998726a
+CONTENT-HASH: 38940c8a5c2065c8
+SCOPE: delta added-exercise from f35506cda998726a base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,4 +9,8 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one and the guardrails; recomputed L1-01 5.04 mWb, L1-07 2.25 V, L2-01 48 mV, L2-02 2.0 V, L2-03 0.30 A and 0.060 N, L1-08 at 1200 times the Earth's field. A rod moving along the field sweeps no flux. One correct option in every choice.
+- L1-10: the magnetic force on electrons carried with the rod acts along the rod because rod, velocity and field are mutually perpendicular (stated). All distractors are wrong and their feedback is right.
+- L2-09: |q|E = |q|vB gives E = vB and e = El = vBl, as in the chapter; the magnetic force goes on acting. All distractors are wrong and their feedback is right.
+- "Not part of a circuit" is stated in both tasks, which the steady end state needs.
+- moving-rod-task rendered from its code: the velocity arrow and its symbol are now blue (VEL), as the course scope notes ask; rod, v and B mutually perpendicular; no force or charge shown, so no answer given away. My earlier polish item is done.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

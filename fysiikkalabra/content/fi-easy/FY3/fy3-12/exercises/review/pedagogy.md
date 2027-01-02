@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8c21a8034c2461
+CONTENT-HASH: 953b26c797e7e2f4
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-L2-08:n yläpohjaperustelu, L2-06:n suhdevirkkeet ja L1-09:n virkejärjestys.
+- L1-10: kohdat A–C näkyvät omina kappaleinaan ilman viivaa (kuvakaappaus 1280 px); aiempi huomio korjattu.
+- Kuva pot-modes vastaa kohtia eikä nimeä siirtymistapoja.
+- Mitään ei leikkaudu.

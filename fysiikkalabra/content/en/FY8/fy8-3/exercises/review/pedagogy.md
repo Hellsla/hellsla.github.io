@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9949ec2495d1aa35
+CONTENT-HASH: 90d86e576f9c1479
+SCOPE: delta added-exercise from 9949ec2495d1aa35 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the helium-ion principle now says the absolute values of the energies are four times as large (54.4 = 4 × 13.6); clearer than 'greater' for negative levels.
-- The error-analysis solution now separates the absolute value (decreases) from the energy (negative, rises towards zero); this repairs the sign confusion without changing the task or answer.
+- Delta fy8-3-L2-11: claim-correction task; distractors and feedback each address one misconception about the Bohr model.
+- Model answer separates energy levels (right) from orbits (wrong) and states the limits; all from the brief.
+- No repeat of another task or the worked example; 1280 px capture shows nothing clipped.

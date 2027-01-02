@@ -563,7 +563,7 @@
       {
        "name": "N",
        "value": 2788.0,
-       "unit": "kierrosta",
+       "unit": "turns",
        "tolerance": 0.03
       },
       {
@@ -871,7 +871,7 @@
       {
        "name": "N",
        "value": 500.0,
-       "unit": "kierrosta",
+       "unit": "turns",
        "tolerance": 0.02
       },
       {

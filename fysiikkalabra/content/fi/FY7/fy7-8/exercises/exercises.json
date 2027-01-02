@@ -114,6 +114,40 @@
       "answer": 90.0,
       "unit": "%",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-8-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Muuntajan ensiökäämi on kytketty kytkimen kautta akkuun, ja toisiokäämiin herkkä viisarimittari, jonka nollakohta on asteikon keskellä. Kytkin suljetaan, pidetään pitkään kiinni ja avataan. Mitä mittari näyttää näiden vaiheiden aikana?",
+     "answer": "Sulkemisen hetkellä neula heilahtaa, kiinni ollessa se näyttää nollaa, ja avaamisen hetkellä se heilahtaa vastakkaiseen suuntaan.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Sulkemisen hetkellä neula heilahtaa, kiinni ollessa se näyttää nollaa, ja avaamisen hetkellä se heilahtaa vastakkaiseen suuntaan.",
+       "correct": true,
+       "feedback": "Oikein. Vuo kasvaa sulkemisen hetkellä ja pienenee avaamisen hetkellä. Vakiovirralla vuo ei muutu."
+      },
+      {
+       "text": "Mittari näyttää vakiojännitettä koko sen ajan, kun kytkin on kiinni.",
+       "feedback": "Vakiovirta synnyttää sydämeen vakiosuuruisen magneettivuon. Vakio vuo ei indusoi toisiokäämiin jännitettä, vaikka vuo olisi suuri."
+      },
+      {
+       "text": "Mittari näyttää nollaa koko ajan, koska tasajännite ei voi synnyttää toisiokäämiin jännitettä missään vaiheessa.",
+       "feedback": "Sulkemisen ja avaamisen hetkellä ensiökäämin virta muuttuu, joten myös vuo muuttuu. Silloin toisiokäämiin indusoituu lyhyt jännitepulssi."
+      },
+      {
+       "text": "Neula heilahtaa sekä sulkemisen että avaamisen hetkellä samaan suuntaan ja näyttää välillä nollaa.",
+       "feedback": "Sulkemisen hetkellä vuo kasvaa ja avaamisen hetkellä pienenee. Vastakkaisiin suuntiin tapahtuvat muutokset synnyttävät vastakkaissuuntaiset jännitteet."
+      }
+     ],
+     "hints": [
+      "Milloin rautasydämen magneettivuo muuttuu, ja mihin suuntaan?"
+     ],
+     "figure": "fy7-8/switch-transformer-task"
     }
   ],
   "level2": [
@@ -318,6 +352,39 @@
         {"value": 39.67, "feedback": "Tarkista virta. Kolmivaiheisen johdon teho lasketaan annetulla yhtälöllä."},
         {"value": 4.408, "feedback": "Laskit häviön yhdessä johtimessa. Kuinka monta vaihejohdinta johdossa on?"}
       ]
+    },
+    {
+     "id": "fy7-8-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Käytettävissä on akku ja muuntaja. Toisiokäämiin kytketyn lampun pitäisi saada jännitettä jatkuvasti eikä vain kytkemisen hetkellä. Mikä seuraavista muutoksista saa tämän aikaan?",
+     "answer": "Ensiöpiiriin lisätään elektroninen kytkin, joka katkoo virtaa nopeassa tahdissa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Ensiöpiiriin lisätään elektroninen kytkin, joka katkoo virtaa nopeassa tahdissa.",
+       "correct": true,
+       "feedback": "Oikein. Ensiövirta ja sen mukana magneettivuo muuttuvat toistuvasti, joten toisiokäämiin indusoituu toistuvasti jännite."
+      },
+      {
+       "text": "Ensiökäämiin lisätään kierroksia, jolloin akun synnyttämä magneettikenttä voimistuu.",
+       "feedback": "Kierrosten lisääminen ei saa vakiovirtaa muuttumaan. Vakio magneettivuo ei indusoi jännitettä, olipa se kuinka suuri tahansa."
+      },
+      {
+       "text": "Akun tilalle vaihdetaan toinen akku, jonka jännite on paljon suurempi.",
+       "feedback": "Suurempikin akku antaa tasajännitteen. Kun virta on asettunut vakioksi, vuo ei muutu ja toisiojännite on nolla."
+      },
+      {
+       "text": "Toisiokäämiin lisätään kierroksia, jolloin muuntosuhde nostaa akun jännitteen suuremmaksi.",
+       "feedback": "Muuntosuhde koskee muuttuvan vuon synnyttämiä jännitteitä. Jos vuo ei muutu, jokaisen kierroksen jännite on nolla, ja kierrosten lisääminen ei muuta summaa."
+      }
+     ],
+     "hints": [
+      "Mitä magneettivuolle pitää tapahtua, jotta toisiokäämiin indusoituu jännite?"
+     ]
     }
   ],
   "level3": [

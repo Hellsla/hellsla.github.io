@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 98910c6e53e27bc4
+CONTENT-HASH: 619876c7c04bf6ed
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-batch delta review of the 121.8 language corrections: feedback, two task stems and solutions; the rephrased angle-difference question still matches its solution.
+- L2-08 model answer: 'ne taittuvat kummassakin pinnassa samalla tavalla' refers clearly to the colours; the reasoning chain is intact.

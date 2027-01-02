@@ -478,3 +478,13 @@ An electric heater would give only $2.5\,\text{kWh}$ of heat with the same elect
 According to the source the coefficient of performance depends on the moment and the conditions, and the coefficient of performance over the whole year of the air-to-water heat pumps of the houses studied was only about $1.4$–$3$.
 
 The electricity use of a whole year therefore cannot be calculated from the coefficient of performance of one moment.
+
+## fy3-11-L1-10
+**Find:** why cooling is needed
+**Principle:** The engine repeats its motion, so the piston has to be returned. The higher the pressure in the cylinder, the more work returning it takes.
+**Model answer:** If the piston were pushed back at the same pressure, returning it would use up all the work obtained. Cooling lowers the pressure, but then some of the heat is transferred to the surroundings and is not converted into work.
+
+## fy3-11-L2-11
+**Find:** why the engine is impossible even though energy is conserved
+**Principle:** According to the second law of thermodynamics, a heat engine cannot convert all the heat it receives into work; some is always transferred to colder surroundings.
+**Model answer:** The sea holds a lot of internal energy, but without a colder place it cannot be converted into work continuously. The proposal does not break the conservation of energy but the second law.

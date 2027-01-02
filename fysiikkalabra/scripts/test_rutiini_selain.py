@@ -113,7 +113,7 @@ try:
 
     # ---- a harness page: the page's own body, styles and scripts ----
     site = tmp / "site"; site.mkdir()
-    for f in ("site.css", "virhe.js", "rutiini.js"): shutil.copy(ROOT / "templates" / f, site / f)
+    for f in ("site.css", "virhe.js", "lesson.js", "rutiini.js"): shutil.copy(ROOT / "templates" / f, site / f)
     shutil.copytree(ROOT / "templates" / "vendor" / "katex", site / "vendor" / "katex")
     trans = {l: (lambda d: (lambda k, **kw: d_get(d, k)))(lang_json[l]) for l in LANGS}
 
@@ -292,7 +292,19 @@ try:
 
         # ?ratkaisut=1 opens the solution
         ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / "fi.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector("form.check")
-        expect("?ratkaisut=1 shows the solution at once", page.locator("details.solution").is_visible()); ctx.close()
+        expect("?ratkaisut=1 shows the solution at once", page.locator("details.solution").is_visible())
+        ctx.close()
+        for l in LANGS:     # no test saw the raw key "teacher_mode" on the page (work queue 125.3): every language, the real text
+            ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / f"{l}.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector(".teacher-note")
+            note = page.locator(".teacher-note").all_inner_texts()
+            want = json.loads((ROOT / "lang" / f"{l}.json").read_text(encoding="utf-8"))["js"]["teacher_mode"]
+            expect(f"125.3: {l}: ?ratkaisut=1 shows the teacher's note as text, not its key", note == [want] and "teacher_mode" not in page.locator("body").inner_text(), note); ctx.close()
+
+        # ---- chemistry (work queue 125.3): the litre, a text keyboard where the answer needs an e, and a solution that differs by context
+        ctx, page, errors = open_page("fi")
+        units_ = page.evaluate("() => [window.flRutiini.unit('mol/l'), window.flRutiini.unit('ml'), window.flRutiini.unit('g/mol')]")
+        expect("125.3: the litre is a sans-serif l, other units are as before", units_ == ["\\text{mol/}\\textsf{l}", "\\textsf{ml}", "\\text{g/mol}"], units_)
+        ctx.close()
 
         # ---- choice tasks and a variant's picture (work queue 46.8): course TESTV from rutiinit/_testi/testi-r-valinta.json ----
         import struct, zlib

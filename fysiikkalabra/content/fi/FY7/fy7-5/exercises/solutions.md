@@ -267,3 +267,13 @@ Jos kierrosten lukumäärän unohtaa, tilanteiden A ja B jännitteiksi tulee vai
 &= -20\,\tfrac{\text{mWb}}{\text{s}}
 \end{aligned}
 $$ antaa saman tuloksen: $200 \cdot 0{,}020\,\text{V} = 4{,}0\,\text{V}$.
+
+## fy7-5-L1-10
+**Kysytty:** miksi liikkuvan tangon päiden välille syntyy jännite
+**Periaate:** Magneettikenttä kohdistaa liikkuvaan varaukseen voiman, jonka suuruus on $F_\text{m} = |q|vB$, kun nopeus on kohtisuorassa kenttää vastaan.
+**Mallivastaus:** Tangon johtavuuselektronit liikkuvat tangon mukana, joten magneettikenttä kohdistaa niihin voiman tangon suuntaan. Elektroneja siirtyy toiseen päähän, ja toiseen päähän jää elektronivajaus. Erimerkkisten varausten välille syntyy jännite.
+
+## fy7-5-L2-09
+**Kysytty:** miksi varausten siirtyminen loppuu ja jännite asettuu vakioksi
+**Periaate:** Liikkuvan tangon elektroniin kohdistuu magneettinen voima $|q|vB$. Päihin kertyneiden varausten sähkökenttä kohdistaa siihen sähköisen voiman $|q|E$ vastakkaiseen suuntaan.
+**Mallivastaus:** Mitä enemmän varausta päihin kertyy, sitä voimakkaampi on tangon sähkökenttä. Siirtyminen loppuu, kun $|q|E = |q|vB$ eli $E = vB$. Homogeenisessa kentässä jännite on kentän ja pituuden tulo, joten $e = El = vBl$. Jännite pysyy vakiona, kun vauhti on vakio.

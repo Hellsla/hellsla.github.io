@@ -325,3 +325,18 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 **Exact calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, that is $1.7 \cdot 10^{1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{1}\,\text{m}$.
 **Answer:** $10^{1}\,\text{m}$.
 **Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude.
+
+## fy5-10-L1-11
+**Find:** what the wave carries
+**Principle:** A mechanical wave is a disturbance travelling in a medium. The particles of the medium oscillate about their equilibrium positions.
+**Model answer:** A wave carries energy, not matter. The motion of the leaf shows that the water swings back and forth in place. In a real water surface wave the water can also drift slightly in the direction in which the wave travels.
+
+## fy5-10-L1-12
+**Find:** in which situation the wave is longitudinal
+**Principle:** In a longitudinal wave the particles vibrate in the direction of travel, in a transverse wave perpendicular to it.
+**Model answer:** Sound in air is a longitudinal wave. In the other situations the medium moves perpendicular to the direction of travel of the wave, so the wave is transverse.
+
+## fy5-10-L2-10
+**Find:** what the motion of the flame tells about the sound wave
+**Principle:** The type of a wave is deduced from the direction in which the medium vibrates relative to the direction of travel.
+**Model answer:** The sound travels away from the loudspeaker, and the flame moves back and forth along the same line. The air particles therefore vibrate in the direction of travel, and sound is a longitudinal wave.

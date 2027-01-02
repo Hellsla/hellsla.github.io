@@ -297,3 +297,18 @@ $$\begin{aligned}
 **Vastaus:** $10^{-1}\,\text{m}$.
 
 **Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Se on samaa kokoluokkaa kuin piirilevyn mitat, joten kellosignaalin nopeuden raja alkaa näkyä.
+
+## fy1-2-L1-11
+**Kysytty:** tuloksen sopiva esitystapa
+**Periaate:** Jakolaskun tulos annetaan niin monella merkitsevällä numerolla kuin epätarkimmassa lähtöarvossa on.
+**Mallivastaus:** $4{,}8\,\text{m/s}$. Matkassa $1{,}2\,\text{km}$ on kaksi merkitsevää numeroa ja ajassa $251\,\text{s}$ kolme, joten tulos pyöristetään kahteen.
+
+## fy1-2-L2-10
+**Annettu:** $s = 5{,}02\,\text{km}$, $t = 27\,\text{min}\ 14\,\text{s}$
+**Kysytty:** keskinopeus $v$ yksikössä $\text{m/s}$
+**Periaate:** Keskinopeus on matka jaettuna ajalla. Tulokseen tulee yhtä monta merkitsevää numeroa kuin epätarkimmassa lähtöarvossa.
+**Kaava:** $$\begin{aligned} v &= \frac{s}{t} \end{aligned}$$
+**Muunnokset:** $s = 5020\,\text{m}$ ja $t = 27\cdot60\,\text{s} + 14\,\text{s} = 1634\,\text{s}$.
+**Sijoitus:** $$\begin{aligned} v &= \frac{5020\,\text{m}}{1634\,\text{s}} \\ &= 3{,}0722\ldots\,\text{m/s} \end{aligned}$$
+**Mallivastaus:** $v \approx 3{,}07\,\text{m/s}$. Matkassa $5{,}02\,\text{km}$ on kolme merkitsevää numeroa ja ajassa neljä.
+**Järkevyys:** $3{,}07\,\text{m/s}$ on noin $11\,\text{km/h}$, joka on tavallinen lenkkivauhti.

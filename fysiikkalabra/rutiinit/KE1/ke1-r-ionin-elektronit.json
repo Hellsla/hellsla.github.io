@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "id": "ke1-r-ionin-elektronit",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-3"
+ ],
+ "taito": "ionin-elektronit",
+ "siemen": 20270103,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "elektronit",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "Z": "1",
+    "q": "1"
+   },
+   "kontekstit": [
+    {
+     "id": "li",
+     "vakiot": {
+      "Z": "3",
+      "q": "1"
+     }
+    },
+    {
+     "id": "o",
+     "vakiot": {
+      "Z": "8",
+      "q": "-2"
+     }
+    },
+    {
+     "id": "f",
+     "vakiot": {
+      "Z": "9",
+      "q": "-1"
+     }
+    },
+    {
+     "id": "na",
+     "vakiot": {
+      "Z": "11",
+      "q": "1"
+     }
+    },
+    {
+     "id": "mg",
+     "vakiot": {
+      "Z": "12",
+      "q": "2"
+     }
+    },
+    {
+     "id": "al",
+     "vakiot": {
+      "Z": "13",
+      "q": "3"
+     }
+    },
+    {
+     "id": "s",
+     "vakiot": {
+      "Z": "16",
+      "q": "-2"
+     }
+    },
+    {
+     "id": "cl",
+     "vakiot": {
+      "Z": "17",
+      "q": "-1"
+     }
+    },
+    {
+     "id": "k",
+     "vakiot": {
+      "Z": "19",
+      "q": "1"
+     }
+    },
+    {
+     "id": "fe2",
+     "vakiot": {
+      "Z": "26",
+      "q": "2"
+     }
+    },
+    {
+     "id": "fe3",
+     "vakiot": {
+      "Z": "26",
+      "q": "3"
+     }
+    },
+    {
+     "id": "cu",
+     "vakiot": {
+      "Z": "29",
+      "q": "2"
+     }
+    },
+    {
+     "id": "zn",
+     "vakiot": {
+      "Z": "30",
+      "q": "2"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Z - q",
+    "yksikko": "1",
+    "sn": "tarkka-luku",
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "suunta",
+     "kaava": "Z + q"
+    },
+    {
+     "id": "atomi",
+     "kaava": "Z"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "elektronit",
+   "konteksti": "mg",
+   "syote": {},
+   "vastaus": "10"
+  },
+  {
+   "variantti": "elektronit",
+   "konteksti": "cl",
+   "syote": {},
+   "vastaus": "18"
+  },
+  {
+   "variantti": "elektronit",
+   "konteksti": "li",
+   "syote": {},
+   "vastaus": "2"
+  },
+  {
+   "variantti": "elektronit",
+   "konteksti": "zn",
+   "syote": {},
+   "vastaus": "28"
+  }
+ ]
+}

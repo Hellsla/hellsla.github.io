@@ -56,4 +56,5 @@ a["fy7-3-L2-10"] = 2 * math.pi * 0.020 * 60e-6 / mu0
 ref = coil(500, 2.0, 0.25); lo = coil(450, 2.0, 0.28); hi = coil(550, 2.0, 0.23)   # 5,03 mT; 4,0...6,0 mT
 assert decade(lo) == decade(ref) == decade(hi) == -2 and not 2.5 <= mant(ref) < 3.5
 assert decade(mu0 * 2.0) == -6 and decade(coil(500, 2.0, 25)) == -4 and decade(coil(500, 2.0, 0.0025)) == 0   # the three wrong options: N/l missing 2,5e-6, 25 m 5,0e-5, 0,25 cm 0,50 T
+# Work queue 115.B (learning guidance): fy7-3-L1-10, fy7-3-L2-11 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

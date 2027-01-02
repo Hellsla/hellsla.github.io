@@ -273,3 +273,18 @@ The line in the graph passes through the origin, so $F$ is directly proportional
 **Substitution:** $mg = 0.045\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 0.44145\,\text{N}$ and $v = \dfrac{0.44145\,\text{N}}{1.6\,\text{N}\cdot\text{s/m}} = 0.2759\,\text{m/s}$
 **Answer:** $0.28\,\text{m/s}$, two significant figures like the mass $45\,\text{g}$.
 **Reasonableness:** Check from the graph: the weight $0.44\,\text{N}$ lies on the line where the speed is a little below $0.30\,\text{m/s}$, as it should. A lighter $20\,\text{g}$ magnet would fall more slowly: $v = 0.1962\,\text{N} : 1.6\,\text{N}\cdot\text{s/m} = 0.12\,\text{m/s}$. A heavier magnet falls faster because it needs a larger braking force.
+
+## fy7-6-L1-09
+**Find:** why only the unbroken ring resists the motion of the magnet
+**Principle:** By Lenz's law the induced current opposes the change that produces it. Energy is conserved, so the energy of the current must come from work done.
+**Model answer:** The unbroken ring has a closed current path, and the change in flux produces a current whose magnetic field opposes the motion of the magnet. The person pushing does work against this force, and the work turns, via the current, into internal energy of the ring. In the broken ring the current cannot circulate, so no force arises.
+
+## fy7-6-L2-10
+**Find:** the difference in speed below the ring and its cause
+**Principle:** The induced current opposes the change in flux, and energy is conserved.
+**Model answer:** The approaching magnet increases the flux through the ring, and the ring repels it. The receding magnet decreases the flux, and the ring attracts it. Both forces are upwards. Part of the decrease in potential energy turns, via the induced current, into internal energy of the ring, so less kinetic energy remains than without the ring.
+
+## fy7-6-L1-10
+**Find:** a device that makes use of eddy currents
+**Principle:** Eddy currents arise in a piece of metal when the magnetic flux through it changes.
+**Model answer:** The rotating aluminium disc of an exercise bike moves past magnets, so the flux in the parts of the disc changes all the time. The eddy currents that arise brake the disc, as in an induction brake.

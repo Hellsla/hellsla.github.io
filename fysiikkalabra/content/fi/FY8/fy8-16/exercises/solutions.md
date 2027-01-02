@@ -516,3 +516,10 @@ c) Arvio on epävarma, koska pisteet ulottuvat vain noin $285\,\text{Mpc}$:iin j
 Kaava $v = c\,z$ on vain pienen punasiirtymän ($z < 0{,}1$) likiarvo. Suurella punasiirtymällä tulosta ei voi pitää galaksin nopeutena: esimerkiksi arvolla $z = 3{,}00$ saataisiin $v = 3{,}00\,c$, mikä osoittaa, ettei likiarvo enää päde.
 
 **Järkevyys:** Tarkistus kertomalla: $72{,}0\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 416{,}4\,\text{Mpc} = 2{,}998 \cdot 10^{4}\,\text{km/s}$, sama kuin $0{,}10\,c$. Kuvan yläreunan nopeus $21\,000\,\text{km/s}$ vastaa $z = 0{,}070$, joten kuvan kaikki pisteet ovat rajan $0{,}10$ alapuolella ja $v = c\,z$ kelpaa niille. Tulos $416\,\text{Mpc}$ on suurempi kuin akselin $300\,\text{Mpc}$, kuten pitää, koska $21\,000\,\text{km/s}$ on pienempi kuin $29\,980\,\text{km/s}$.
+
+## fy8-16-L2-10
+**Kysytty:** missä vedyn, hiilen ja kullan ytimet pääosin syntyivät
+
+**Periaate:** Kevyimmät ytimet ovat alkuräjähdyksen ajalta. Rautaan asti ytimiä syntyy tähtien fuusiossa ja sitä raskaampia pääosin neutronisieppauksessa.
+
+**Mallivastaus:** Protonit olivat olemassa jo ensimmäisinä sekunteina. Hiili syntyy, kun tähdessä kolme heliumydintä yhtyy. Kulta on rautaa raskaampi, joten sen ytimet syntyvät pääosin siten, että ytimet sieppaavat neutroneja ja osa neutroneista muuttuu beeta miinus -hajoamisessa protoneiksi. Suurin osa kullasta syntyy nopeassa neutronisieppauksessa, esimerkiksi kahden neutronitähden törmäyksissä. Punaisissa jättiläistähdissä tapahtuva hidas neutronisieppaus tuottaa kullasta vain pienen osan.

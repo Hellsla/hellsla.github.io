@@ -1,0 +1,28 @@
+<svg viewBox="0 0 600 420" role="img" aria-label="Kaiuttimen poikkileikkaus, periaatekuva: rautainen keskinapa, rengasmagneetti ja etulevy, raossa puhekela, johon kartio on kiinnitetty. Puhekelan johdot on kytketty paristoon, jonka plus- ja miinusnapa on merkitty." style="max-width:100%;font-size:24px">
+  <rect x="40" y="40" width="24" height="240" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="64" y="130" width="176" height="60" rx="3" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="64" y="40" width="56" height="54" rx="3" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <rect x="64" y="226" width="56" height="54" rx="3" fill="#8a96a3" stroke="#1f2933" stroke-width="2"/>
+  <rect x="120" y="40" width="56" height="54" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <rect x="120" y="226" width="56" height="54" rx="3" fill="#d0e6fb" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="198" y="145.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\text{N}$</div></foreignObject>
+  <foreignObject x="138" y="52.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <foreignObject x="138" y="238.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+  <rect x="126" y="121" width="142" height="4" fill="#e9c98a"/>
+  <rect x="126" y="195" width="142" height="4" fill="#e9c98a"/>
+  <rect x="132" y="106" width="26" height="15" rx="3" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <rect x="132" y="200" width="26" height="15" rx="3" fill="#b8622d" stroke="#1f2933" stroke-width="1.5"/>
+  <path d="M268,121 L420,20 L434,20 L282,123 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M268,199 L420,300 L434,300 L282,197 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M268,121 Q306,160 268,199" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="446" y="9.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kartio}$</div></foreignObject>
+  <foreignObject x="185" y="57.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{puhekela}$</div></foreignObject>
+  <line x1="228" y1="86" x2="160" y2="110" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M158,114 H250 V345 H238" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M158,207 H190 V345 H208" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="208" y1="325" x2="208" y2="365" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="238" y1="335" x2="238" y2="355" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <foreignObject x="182" y="363.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="246" y="363.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="168" y="387.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paristo}$</div></foreignObject>
+</svg>

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e1e3e94ef4480025
+CONTENT-HASH: 0ea37ddcba258aac
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] solutions.md fy3-15-L1-03, Given — still "radiation power per unit area" while the Answer now says "intensity" — "intensity (power per unit area) I".
-- [Minor] solutions.md fy3-15-L2-05, Substitution — at both widths the first quotient becomes a box and "(2021)," starts the next line — give the three years the same inline form or one display row each.
-- [Minor] fy3-15-L2-05 — the table has E_fuel, E_electricity, E_district heating but the solution uses E_o, E_s, E_k (Finnish-derived) — use matching subscripts when the set is next edited.
+- [Minor] solutions.md fy3-15-L2-11, L2-12 — Finnish subscripts in English: $P_\text{s}$ (sähkö) and $\eta_\text{y}$ (yhteistuotanto) — use $P_\text{e}$ and $\eta_\text{CHP}$.
 
 ## Checked
-- Delta: the changed tasks and solutions L1-03, L1-05, L2-04, L2-05, L3-05.
-- Element captures of those tasks, every box open, from the current preview page (captures stamp matches this hash): all at 390 px; L2-05 also at 1280 px.
-- Changed text and formulas render; nothing clipped. Figure-description edits have no visible change.
-- Hash run at start and end, unchanged.
+- Delta: the 14-10 Reasonableness line. It now starts with $P_\text{s}$, has units and reads as two natural sentences.
+- Own element captures of 14-10, hint and solution open, at 360 and 1280 px: aligned rows, nothing clipped, Sankey figure legible.
+- contact-5.png: surrounding layout survived. No KaTeX error or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

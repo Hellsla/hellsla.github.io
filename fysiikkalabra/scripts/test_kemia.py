@@ -138,6 +138,10 @@ def check_pages(lang):
             check(target.exists(), f"{where}: {attr} {v} leads nowhere")
             if anchor.startswith("unavailable-") and target.is_file():
                 check(f'id="{anchor}"' in target.read_text(encoding="utf-8"), f"{where}: {v}: no such note")
+    import rutiini_sivu   # the KE module's routine page exists exactly when a template has passed its three reviews (125.3)
+    for code, _ in mods:
+        want = bool(rutiini_sivu.published(code)[0]) and all(rutiini_sivu.texts_file(code, lang, i).is_file() for i in rutiini_sivu.published(code)[0])
+        check((KE / f"{code}-rutiinit.html").is_file() == want, f"{label}/{code}-rutiinit.html: {'missing' if want else 'built without a reviewed template'}")
     for code, m in mods:
         f = KE / f"{code}.html"
         if not f.is_file(): continue

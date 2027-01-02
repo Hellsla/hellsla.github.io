@@ -106,6 +106,39 @@
       "mistakes": [
         {"value": 2.4, "feedback": "Jännite kolminkertaistuu. Kasvaako teho samassa suhteessa, kun myös virta muuttuu?"}
       ]
+    },
+    {
+     "id": "fy6-6-L1-09",
+     "level": 1,
+     "text": "Vastus kytketään jännitelähteeseen. Sen lämpötila nousee aluksi nopeasti ja tasaantuu sitten, vaikka virta kulkee koko ajan. Miksi lämpötila tasaantuu?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Vastuksesta siirtyy ympäristöön lämpöä sekunnissa yhtä paljon kuin siihen tulee sähköenergiaa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vastuksesta siirtyy ympäristöön lämpöä sekunnissa yhtä paljon kuin siihen tulee sähköenergiaa.",
+       "feedback": "Oikein: kun energiaa tulee ja lähtee yhtä nopeasti, vastuksen sisäenergia ei enää kasva.",
+       "correct": true
+      },
+      {
+       "text": "Virta pienenee vähitellen nollaan, koska vastus kuluttaa virtaa niin kauan kuin se lämpenee.",
+       "feedback": "Virta ei kulu vastuksessa, ja tehtävän mukaan virta kulkee koko ajan. Vertaa, kuinka nopeasti energiaa tulee vastukseen ja kuinka nopeasti sitä siirtyy ympäristöön."
+      },
+      {
+       "text": "Kuuma vastus ei enää muuta sähköenergiaa sisäenergiaksi, joten sen lämpötila ei voi nousta.",
+       "feedback": "Sähköenergiaa muuttuu vastuksessa sisäenergiaksi niin kauan kuin virta kulkee, myös kuumassa vastuksessa."
+      },
+      {
+       "text": "Kuumasta vastuksesta ei enää siirry lämpöä ympäristöön, koska sen lämpötila on pysynyt samana.",
+       "feedback": "Päinvastoin: mitä lämpimämpi vastus on ympäristöön verrattuna, sitä enemmän lämpöä siitä siirtyy sekunnissa."
+      }
+     ],
+     "hints": [
+      "Mieti, mitä vastukseen koko ajan tulevalle energialle tapahtuu, kun lämpötila ei enää muutu."
+     ]
     }
   ],
   "level2": [
@@ -327,6 +360,71 @@
         {"value": 13, "feedback": "Aika on sijoitettu minuutteina. Joule on wattisekunti."},
         {"value": 1200, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
       ]
+    },
+    {
+     "id": "fy6-6-L2-10",
+     "level": 2,
+     "text": "Vastuksen teho on koko ajan $0{,}50\\,\\text{W}$. Taulukossa on vastuksen pinnan lämpötila eri ajanhetkillä virran kytkemisen jälkeen (esimerkkiaineisto). Kuinka suurella teholla vastuksesta siirtyy lämpöä ympäristöön hetkellä $t = 900\\,\\text{s}$?",
+     "kind": [
+      "data"
+     ],
+     "answer": "$0{,}50\\,\\text{W}$: lämpötila ei enää muutu, joten vastuksesta siirtyy ympäristöön energiaa yhtä nopeasti kuin siihen tulee.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "$0{,}50\\,\\text{W}$: lämpötila ei enää muutu, joten vastuksesta siirtyy ympäristöön energiaa yhtä nopeasti kuin siihen tulee.",
+       "feedback": "Oikein: vakiolämpötilassa vastuksen sisäenergia ei kasva, joten lähtevä teho on yhtä suuri kuin tuleva.",
+       "correct": true
+      },
+      {
+       "text": "$0\\,\\text{W}$: lämpötila ei enää muutu, joten vastuksesta ei siirry lämpöä mihinkään.",
+       "feedback": "Sähköenergiaa tulee vastukseen koko ajan. Jos sitä ei siirtyisi ympäristöön, lämpötila nousisi edelleen."
+      },
+      {
+       "text": "Yli $0{,}50\\,\\text{W}$: lämpötila on silloin korkeimmillaan, joten lämpöä siirtyy eniten.",
+       "feedback": "Lämpöä siirtyy nyt enemmän kuin alussa, mutta jos sitä siirtyisi enemmän kuin energiaa tulee, vastus jäähtyisi."
+      },
+      {
+       "text": "Alle $0{,}50\\,\\text{W}$: lämpötila on korkea, joten osa energiasta jää koko ajan vastukseen.",
+       "feedback": "Jos osa energiasta jäisi vastukseen, sen lämpötila nousisi. Taulukon mukaan se on pysynyt samana."
+      }
+     ],
+     "hints": [
+      "Katso, muuttuuko lämpötila enää ajanhetkien $600\\,\\text{s}$ ja $900\\,\\text{s}$ välillä."
+     ],
+     "data": {
+      "columns": [
+       "$t\\,(\\text{s})$",
+       "$T\\,({}^\\circ\\text{C})$"
+      ],
+      "rows": [
+       [
+        "0",
+        "22"
+       ],
+       [
+        "60",
+        "38"
+       ],
+       [
+        "120",
+        "46"
+       ],
+       [
+        "300",
+        "54"
+       ],
+       [
+        "600",
+        "56"
+       ],
+       [
+        "900",
+        "56"
+       ]
+      ]
+     }
     }
   ],
   "level3": [

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ccff147f7fe3ebe6
+CONTENT-HASH: 82243f18779c1db5
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+none
 
 ## Checked
-- delta review: L3 source task, part c) split into separate questions; same demands.
+- Source task part c): splitting the long sentence into two questions keeps the content and reads more easily; no number, symbol or demand changed.
+- The solution still answers both questions (comparison with the 87 dB(A) limit value, and the equal-dose time) without disclosing anything in the task text.

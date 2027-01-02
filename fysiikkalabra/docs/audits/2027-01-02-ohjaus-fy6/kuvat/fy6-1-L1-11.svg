@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 250" role="img" aria-label="Kytkentäkaavio, yksi suorakulmainen silmukka. Vasemmalla sivulla on paristo, yläsivulla kytkin, oikealla sivulla suorakulmion muotoinen komponentti ja alasivulla ympyrä, jonka sisällä on risti." style="max-width:100%;font-size:24px">
+  <polyline points="60,60 300,60 300,200 60,200 60,60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
+  <rect x="30" y="122" width="60" height="16" fill="#ffffff"/>
+  <line x1="36" y1="124" x2="84" y2="124" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="49" y1="136" x2="71" y2="136" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <rect x="151" y="54" width="58" height="12" fill="#ffffff"/>
+  <line x1="150" y1="60" x2="203" y2="32" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="150" cy="60" r="4.5" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <circle cx="210" cy="60" r="4.5" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="290" y="105" width="20" height="50" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <circle cx="180" cy="200" r="20" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <line x1="166" y1="186" x2="194" y2="214" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="166" y1="214" x2="194" y2="186" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+</svg>

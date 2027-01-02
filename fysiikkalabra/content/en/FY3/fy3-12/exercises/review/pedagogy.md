@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ec555073849ff3d1
+CONTENT-HASH: 36a1dd99d1a87c50
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-L2-08:n perustelu (roof) lukuarvoja vastaan.
+- L1-10 delta: items A to C render as separate paragraphs (1280 px capture); the pot-modes figure matches.
+- L1-10 feedback: the reworded sentence still names the error (radiation and convection swapped).

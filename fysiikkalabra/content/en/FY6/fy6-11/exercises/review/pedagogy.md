@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a0fe94a636125893
+CONTENT-HASH: bdaf1d69aabd6627
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisut ja L1-09 (rivit 62-64)); task, solution and criteria agree. The rest stands on the previous PASS.
+- L2-09 stem: splitting into two sentences keeps the condition (far from the edges) and ends with the question.
+- L2-09 feedback: the three rewritten texts are clear, each answers its distractor and points to the reasoning without giving away the correct option.

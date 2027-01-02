@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ca3884cb0f3d69a2
+CONTENT-HASH: 056c082cd1c107da
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: L3-01 "Älä pyöristä välituloksia" is a clearer instruction; answer 0,9659 matches the solution's 0,97.
-- Solution chain with three-decimal angles is consistent and followable.
-- Red edge 42,2 degrees (n = 1,332) used consistently in the changed lines.
-- Figure description split into short sentences; same data.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- Solution sentence now says refraction is the same at both surfaces; followable.
+- Wording-only delta: no answer disclosed, no level or figure change.

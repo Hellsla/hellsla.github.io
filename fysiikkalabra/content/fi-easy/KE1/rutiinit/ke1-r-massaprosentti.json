@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "nimi": "Massaprosentti",
+ "variantit": {
+  "prosentti": {
+   "tilanne": {
+    "nacl": "Liuos valmistetaan liuottamalla ${{ma}}\\,\\text{g}$ ruokasuolaa veteen. Vettä on ${{mv}}\\,\\text{g}$.",
+    "sokeri": "Liuos valmistetaan liuottamalla ${{ma}}\\,\\text{g}$ sokeria veteen. Vettä on ${{mv}}\\,\\text{g}$.",
+    "glukoosi": "Liuos valmistetaan liuottamalla ${{ma}}\\,\\text{g}$ glukoosia veteen. Vettä on ${{mv}}\\,\\text{g}$."
+   },
+   "kysymys": "Mikä on liuoksen massaprosentti? Ilmoita vastaus prosentteina.",
+   "ratkaisu": {
+    "nacl": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{NaCl})={{ma}}\\,\\text{g}$ ja $m(\\text{vesi})={{mv}}\\,\\text{g}$. Kysytty: massaprosentti.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{NaCl})+m(\\text{vesi})$.",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Vastaus.** $\\text{massaprosentti}(\\ce{NaCl})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
+     "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
+    ],
+    "sokeri": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{C12H22O11})={{ma}}\\,\\text{g}$ ja $m(\\text{vesi})={{mv}}\\,\\text{g}$. Kysytty: massaprosentti.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{C12H22O11})+m(\\text{vesi})$.",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Vastaus.** $\\text{massaprosentti}(\\ce{C12H22O11})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
+     "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
+    ],
+    "glukoosi": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{C6H12O6})={{ma}}\\,\\text{g}$ ja $m(\\text{vesi})={{mv}}\\,\\text{g}$. Kysytty: massaprosentti.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{C6H12O6})+m(\\text{vesi})$.",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Vastaus.** $\\text{massaprosentti}(\\ce{C6H12O6})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
+     "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
+    ]
+   }
+  },
+  "massa": {
+   "tilanne": {
+    "nacl": "Liuosta on ${{m}}\\,\\text{g}$, ja ruokasuolan massaprosentti on ${{p}}\\,\\%$.",
+    "sokeri": "Liuosta on ${{m}}\\,\\text{g}$, ja sokerin massaprosentti on ${{p}}\\,\\%$.",
+    "glukoosi": "Liuosta on ${{m}}\\,\\text{g}$, ja glukoosin massaprosentti on ${{p}}\\,\\%$."
+   },
+   "kysymys": {
+    "nacl": "Kuinka monta grammaa ruokasuolaa liuoksessa on?",
+    "sokeri": "Kuinka monta grammaa sokeria liuoksessa on?",
+    "glukoosi": "Kuinka monta grammaa glukoosia liuoksessa on?"
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Annettu ja kysytty.** Annettu: $m(\\text{liuos})={{m}}\\,\\text{g}$ ja massaprosentti ${{p}}\\,\\%$. Kysytty: $m(\\ce{NaCl})$.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
+     "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
+    ],
+    "sokeri": [
+     "**Annettu ja kysytty.** Annettu: $m(\\text{liuos})={{m}}\\,\\text{g}$ ja massaprosentti ${{p}}\\,\\%$. Kysytty: $m(\\ce{C12H22O11})$.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{C12H22O11})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
+     "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
+    ],
+    "glukoosi": [
+     "**Annettu ja kysytty.** Annettu: $m(\\text{liuos})={{m}}\\,\\text{g}$ ja massaprosentti ${{p}}\\,\\%$. Kysytty: $m(\\ce{C6H12O6})$.",
+     "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
+     "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
+     "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "vesi-jakajana": "Jaoit veden massalla. Nimittäjässä on koko liuoksen massa, johon kuuluu myös liuennut aine.",
+  "ilman-sataa": "Prosenttiluku on jaettava sadalla.",
+  "jako": "Aineen massa on prosenttiosuus liuoksen massasta. Kerro, älä jaa."
+ }
+}

@@ -367,6 +367,20 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-8-L2-08",
+      "level": 2,
+      "text": "Opiskelija haluaa tutkia, miten hänen puhelimensa latautuu. Hän kirjoittaa tutkimuskysymykseksi: ”Onko pikalaturi hyvä?” Miksi kysymykseen ei voi vastata mittaamalla? Kirjoita parempi tutkimuskysymys. Kirjoita siihen myös hypoteesi, jonka voi testata, ja perustele se.",
+      "kind": [
+        "experiment"
+      ],
+      "answer": "Sana ”hyvä” ei kerro, mitä mitataan. Parempi kysymys on esimerkiksi: ”Kuinka monta prosenttiyksikköä puhelimen akun varaus kasvaa $30$ minuutissa pikalaturilla? Entä kuinka monta tavallisella laturilla?” Hypoteesi: ”Pikalaturilla varaus kasvaa $30$ minuutissa enemmän kuin tavallisella laturilla. Syy on se, että pikalatausta tukeva puhelin ottaa pikalaturista suuremman tehon.”",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä muutat, ja mitä mittaat?"
+      ]
     }
   ],
   "level3": [
@@ -482,6 +496,21 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-8-L3-06",
+      "level": 3,
+      "text": "Kuvassa on koejärjestely. Siinä kumilenkki ammutaan viivaimen päästä. Kirjoita tutkimuskysymys, johon tällä järjestelyllä voi vastata. Kirjoita siihen hypoteesi ja perustele se. Kerro lopuksi, millainen mittaustulos näyttäisi, että hypoteesisi on väärä.",
+      "kind": [
+        "experiment"
+      ],
+      "figure": "fy1-8/rubber-band",
+      "answer": "Tutkimuskysymys: ”Miten kumilenkin lennon pituus $d$ riippuu venytyksestä $x$, kun lenkki, ampumakorkeus ja suunta pidetään samoina?” Hypoteesi: ”Mitä suurempi venytys $x$ on, sitä pidemmälle lenkki lentää. Enemmän venytetty kumi vetää voimakkaammin, joten lenkki lähtee nopeammin.” Hypoteesi olisi väärä, jos $d$ ei kasvaisi, kun $x$ kasvaa, tai jos $d$ pienenisi. Eron pitää olla selvästi mittausepävarmuutta suurempi.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Kuvaan on merkitty kaksi pituutta. Kumman voit valita itse?"
+      ]
     }
   ]
 }

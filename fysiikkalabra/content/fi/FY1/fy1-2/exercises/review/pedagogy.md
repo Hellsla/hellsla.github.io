@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1039f24cb339b94a
+CONTENT-HASH: b11293f0dcb94ca9
+SCOPE: delta added-exercise from 0d81f20f0a05a473 base 1570e6eddaa6
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:295 — the boundary sentence opens "Tarkempi lasku" before any number it applies to — move it: "Kerroin 9,4 on yli 3 (raja perustellaan luvussa *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*), joten suuruusluokka on $10^{-1}\,\text{m}$."
 
 ## Checked
-- Delta only: new mistake messages (L1-05, L2-01, L2-07, L3-02…L3-05), BIPM link title, three solution sentences.
-- Each mistake value matches a nameable slip; no message states the answer.
-- L3-05 messages say a single source's time was entered and send the student to the difference.
-- Solution edits (1,2949·10^6, 90 W rounding note) make the steps easier to follow.
+- L1-11 and L2-10: levels fit; concept choice and watch-display data task do not repeat each other or the set.
+- Each distractor is one recognisable error with feedback naming it (27:14 read as 27,14 min gives 3,08).
+- Watch figure gives both values, legible, no speed disclosed; solution follows step by step.
+- Delta only: the added tasks; captures opened only for the figure tasks (this language); other new tasks judged from the packet.

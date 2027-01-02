@@ -183,6 +183,24 @@ def cyclist():
     for y in (214, 236, 258): f.add(f'<line x1="{140}" y1="{y}" x2="{192}" y2="{y}" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>')
     return f.svg()
 
+def watch_run():
+    """Task illustration (fy1-2-L2-10): the display of a sports watch after a run; the distance and the time are read from it."""
+    f = S.scene("fy12-watch", "Urheilukellon näyttö: matka 5,02 km, aika 27:14 (minuutit ja sekunnit).")
+    f.rect(0, 0, 600, 360, "#eef1ee")
+    strap, case, screen = "#2f5d73", "#4a5261", "#f4f7ee"
+    for y, h in ((0, 70), (290, 70)): f.rect(222, y, 156, h, strap, S.dark(strap, 0.4), S.W_OBJ, 10)
+    for y in (16, 34, 322, 340): f.add(f'<circle cx="300" cy="{y}" r="4" fill="{S.dark(strap, 0.35)}"/>')
+    for y in (108, 224): f.rect(440, y, 18, 38, case, S.dark(case, 0.4), S.W_OBJ, 5)          # side buttons
+    f.rect(156, 48, 288, 264, case, S.dark(case, 0.4), S.W_OBJ, 62)
+    f.rect(178, 70, 244, 220, screen, S.dark(case, 0.4), S.W_OBJ, 40)
+    f.tex(300, 104, r"\text{Matka}", "middle", MUTED, w=160)
+    f.tex(300, 146, r"5{,}02\,\text{km}", "middle", size=44, w=230)
+    f.line(204, 180, 396, 180, RULE, 1.5)
+    f.tex(300, 210, r"\text{Aika}", "middle", MUTED, w=160)
+    f.tex(300, 252, r"27{:}14", "middle", size=44, w=230)
+    return f.svg()
+
+
 # Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
 import math
 import figlib as _fl
@@ -217,9 +235,10 @@ def km2():
 
 
 FIGURES = {"km2": km2, "hero": hero, "quantity": quantity, "prefixes": prefixes, "conversion": conversion, "ruler-read": ruler_read,
-           "tap-bucket": tap_bucket, "cyclist": cyclist}
+           "tap-bucket": tap_bucket, "cyclist": cyclist, "watch-run": watch_run}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "watch-run": "safe: a sports watch display with the readings 5,02 km and 27:14; no speed",
     "tap-bucket": "safe: the situation only, a tap filling a bucket; no numbers",
     "cyclist": "safe: the situation only, a cyclist on a road; no numbers",
     "quantity": "reveals: the reading l = 12,0 cm",

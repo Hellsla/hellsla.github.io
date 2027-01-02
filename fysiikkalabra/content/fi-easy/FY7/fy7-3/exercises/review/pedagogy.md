@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 190004f3c623ce2c
+CONTENT-HASH: 504ae38d2c0675bb
+SCOPE: delta added-exercise from 190004f3c623ce2c base 9c37f44451b9
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- content/fi-easy/FY7/fy7-3/exercises/exercises.json:150 — "Se on viritetty etelä–pohjois-suuntaan" is unusual Finnish for a wire (fy7-3-L1-10) — "Johdin on etelä–pohjois-suunnassa."
 
 ## Checked
-- Delta: 1,88 mT shows the intermediate value more precisely.
-- Added cross-reference for the order-of-magnitude limit helps the student.
-- Parts a) and b) of the coil solution now separate paragraphs; easier to follow.
-- "tesloina" and "etelä-suuntainen" correct.
-- Figure description split into short sentences; same content, nothing disclosed.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- fy7-3-L1-10: level 1 fits; west below a northward current checked; differs from L1-06.
+- fy7-3-L2-11: level 2 fits (change of viewpoint, pole and inner field); east checked against text and figure.
+- Both solutions explain the right-hand rule step by step; figures and descriptions disclose no answer.
+- 360 px: nothing clipped.

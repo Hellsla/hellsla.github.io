@@ -242,11 +242,56 @@ def two_balls_ramp():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "setup": setup, "epavarmuus": epavarmuus, "ramp-ball": ramp_ball, "two-balls-ramp": two_balls_ramp}
+def rubber_band():
+    """Task illustration (fy1-8-L3-06): a rubber band stretched back on the end of a ruler; the stretch x and the flight
+    distance d marked on the floor; no numbers."""
+    f = S.scene("fy18-band", "Kuvitus: käsi pitää viivainta vaakasuorassa lattian yläpuolella. Kumilenkki on pingotettu viivaimen päähän, "
+                "ja toinen käsi venyttää sitä taaksepäin. Venytys x on merkitty viivaimen yläpuolelle. Katkoviiva näyttää lenkin "
+                "lentoradan lattiaan, ja lattiaan on merkitty lennon pituus d.")
+    f.rect(0, 0, 600, 360, "#f3efe6")
+    H.wood(f, 0, 290, 600, 70, "fy18rb-floor")
+    skin, red = "#f1d3b3", "#c92a2a"
+    sk = S.dark(skin, 0.35)
+    x_end, x_hold, x_rest, x_land, yr = 262, 108, 196, 524, 140
+    # the hand holding the back of the ruler, from below
+    S.limb(f, (0, 196), (52, 162), 34, 24, "#364a63", sw=1.25)
+    f.circle(62, 158, 14, skin, sk, 1.25)
+    # ruler
+    f.rect(36, yr, x_end - 36, 14, "#ffe066", S.dark("#ffe066", 0.45), S.W_DETAIL, 2)
+    for k in range(1, 22): f.line(36 + 10 * k, yr, 36 + 10 * k, yr + (8 if k % 5 == 0 else 5), "#3a4350", 1)
+    S.limb(f, (60, 162), (82, 156), 12, 9, skin, sw=1.25)                     # thumb and finger under the ruler
+    S.limb(f, (56, 170), (78, 170), 12, 9, skin, sw=1.25)
+    # the stretched rubber band: two strands from the front end of the ruler back to the pinching fingers
+    f.path(f"M{x_hold},{yr - 16} L{x_end - 8},{yr - 8} Q{x_end + 5},{yr - 6} {x_end + 5},{yr + 3} Q{x_end + 5},{yr + 11} {x_end - 4},{yr + 8}",
+           stroke=red, w=3.5, extra='stroke-linecap="round"')
+    f.path(f"M{x_hold},{yr - 8} L{x_end - 8},{yr - 2} L{x_end},{yr + 3}", stroke=red, w=3.5, extra='stroke-linecap="round"')
+    # the pinching hand, from above
+    S.limb(f, (24, 62), (74, 104), 34, 24, "#364a63", sw=1.25)
+    f.circle(82, 111, 13, skin, sk, 1.25)
+    S.limb(f, (84, 108), (x_hold - 2, yr - 19), 13, 9, skin, sw=1.25)
+    S.limb(f, (78, 118), (x_hold - 4, yr - 7), 13, 9, skin, sw=1.25)
+    # the relaxed band, faint and dashed: where its end would be without stretching
+    f.path(f"M{x_rest + 8},{yr - 38} H{x_end - 8} a8,8 0 0 1 0,16 H{x_rest + 8} a8,8 0 0 1 0,-16 Z", stroke="#868e96", w=2,
+           extra=f'stroke-dasharray="{S.GUIDE_DASH}"')
+    for x, y in ((x_hold, yr - 16), (x_rest, yr - 22)):
+        f.line(x, y, x, 66, MUTED, S.W_GUIDE, S.GUIDE_DASH)
+    f.dim_h(x_hold, x_rest, 74, r"\text{venytys } x", INK, below=False)
+    # flight path from the front end of the ruler to the floor, the band where it lands
+    f.path(f"M{x_end + 12},{yr} Q{x_end + 170},{yr - 30} {x_land - 4},282", stroke="#868e96", w=2, extra=f'stroke-dasharray="{S.GUIDE_DASH}"')
+    f.add(f'<ellipse cx="{x_land}" cy="290" rx="20" ry="6" fill="none" stroke="{red}" stroke-width="3.5"/>')
+    # marks on the floor: under the front end of the ruler and where the band lands
+    f.line(x_end, yr + 16, x_end, 290, MUTED, S.W_GUIDE, S.GUIDE_DASH)
+    for x in (x_end, x_land): f.rect(x - 9, 297, 18, 6, "#1971c2", rx=1)
+    f.dim_h(x_end, x_land, 316, r"\text{lennon pituus } d", INK)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "setup": setup, "epavarmuus": epavarmuus, "ramp-ball": ramp_ball, "two-balls-ramp": two_balls_ramp, "rubber-band": rubber_band}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ramp-ball": "safe: the situation only, a ball rolling down a ramp and a stopwatch; no numbers",
     "two-balls-ramp": "safe: the situation only, a light and a heavy ball at the start of one ramp; no numbers",
+    "rubber-band": "safe: a rubber band stretched on the end of a ruler, the stretch x and the flight distance d marked; no values",
     "setup": "safe: the setup with its variables, no results",
     "epavarmuus": "reveals: the relative uncertainty for 1, 4 and 10 s",
 }

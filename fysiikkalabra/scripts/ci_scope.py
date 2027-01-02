@@ -59,6 +59,7 @@ docs/teacher-figures.tsv, docs/teacher-text.tsv) change no page: their unit test
   site/<lang>/simulaatiot.html                                  nothing (the simulation gallery, scripts/simulaatiogalleria.py, 17f PR 2; test_home.py and test_kaavat.py check it)
   site/<lang>/yo-sekoitin.html                                 nothing (the task mixer and library, scripts/mixer.py; test_home.py and test_kirjasto.py check it)
   site/<lang>/FY*-rutiinit.html                               nothing (a course's routine exercise page, 46.2: test_rutiini_selain.py checks it in every run)
+  site/(<lang>/)ke/KE*-rutiinit.html                           nothing (a KE module's routine page, 125.3: the same script and generator)
   site/<lang>/FY9-valmentaja.html                              nothing (the FY9 coach page, 11b PR 4; test_valmentaja_coach.py checks it in every run)
   site/<lang>/fy9-minikoe-*.html                               nothing of its own (the FY9 minikoe pages, 11b PR 6: cut out of the unit pages, which are in the plan; test_koetila.py and a layout step check them in every run)
   tyokalut/luokkanaytto.html, scripts/test_onnenpyora.py       nothing (the classroom screen and its lucky wheel, work queue 76.1-76.2: a single-file tool, no site page; test_onnenpyora.py runs in every run and compares the root copy kiviruukki-classroom-screen.html)
@@ -110,7 +111,7 @@ SMOKE = ("fy1-1", "fy2-1", "fy3-5", "fy3-10", "fy4-14", "fy5-8", "fy5-14", "fy6-
 SMOKE_LIGHT = ("fy1-1", "fy3-5", "FY3-sovella")   # the sample of a local shared change (work queue 83.1): one page of each kind, never none
 DOCS_ONLY = re.compile(r"fysiikkalabra/docs/(?!(?:painos|lops2019|figures|clipped-formulas|assessment|coverage)/)[^/\n]+(?:/[^/\n]+)*\.(?:md|png|jpe?g|gif|webp|svg|html)")   # no page is built from these (CLAUDE.md rule 4, B 330)
 NOTHING = re.compile(rf"(?:docs/(?!visual-baseline\.tsv$).+|assets/shared/esitykset/.+|assets/shared/oppituntikalvot/.+|scripts/esitykset_tila/.+\.json|(?!content/)[^/]+\.md|(?!content/).+/README\.md|tests/models/.+|(?:news|newsletter|tips)/.+"
-                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|scripts/vastaus_nykykaytos\.tsv|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|content/{LANG}/polut/.+|lessons/polut/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|haku-synonyymit\.tsv|scripts/haku_golden\.json|site/(?:{LANG}/)?haku/.+|assets/shared/vihkokuvitus/.+|assets/shared/sim-esikatselu/.+|site/sim-esikatselu/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|KE\d+|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-(?:minikoe|polku)-[a-z0-9-]+\.html)")
+                     rf"|site/(?:sims|pics|kortit|vihkot)/.+|kortit/.+|kertaus/.+|yo/.+|rutiinit/.+|scripts/vastaus_nykykaytos\.tsv|tyokalut/luokkanaytto\.html|tyokalut/kehaajastin\.html|tyokalut/(?:luokka|ahjo)/.+|content/{LANG}/FY9/pankki/.+|content/{LANG}/polut/.+|lessons/polut/.+|site/(?:{LANG}/)?valmentaja/.+|booklets/.+|haku-synonyymit\.tsv|scripts/haku_golden\.json|site/(?:{LANG}/)?haku/.+|assets/shared/vihkokuvitus/.+|assets/shared/sim-esikatselu/.+|site/sim-esikatselu/.+|content/{LANG}/(?:courses|lukuvinkit)\.json|content/{LANG}/(?:tietoa|tietosuoja)\.md|site/(?:{LANG}/)?(?:index|luvut|KE\d+|FY\d+(?:-valmentaja|-rutiinit)?|lukuvinkit|vihkot|korjaukset|nain-opiskelet|tietoa|tietosuoja|kasitteet|kaavat|simulaatiot|yo-sekoitin)\.html|site/(?:{LANG}/)?fy9-(?:minikoe|polku)-[a-z0-9-]+\.html|site/(?:{LANG}/)?ke/KE\d+-rutiinit\.html)")
 
 
 def git(*a):
@@ -182,7 +183,7 @@ def set_deps():
     language, so the Finnish texts decide."""
     out = {}
     for d in sorted((courses.ROOT / "content" / courses.SOURCE_LANG).glob("*/*")):
-        if d.name not in ("sovella", "koe") or d.parent.name not in courses.codes(): continue
+        if d.name not in ("sovella", "koe") or d.parent.name not in courses.all_codes(): continue
         texts = [(d / n).read_text() for n in ("tasks.json", "solutions.md") if (d / n).is_file()]
         for r in courses.pic_refs_in(texts): out.setdefault(r, []).append(page_of(d.parent.name, d.name))
     for d in sorted((courses.ROOT / "content").glob("*/units/*")) + sorted((courses.ROOT / "content").glob("*/tutkimukset/*")):   # a unit's or an investigation's figures drawn on pictures (scripts/figimage.py): the unit page
@@ -256,7 +257,7 @@ def scope(base, built, main=False):
             continue
         m = re.fullmatch(r"tests/sims/([^/]+)\.json", n)
         if m: add(m.group(1), n); continue
-        m = re.fullmatch(rf"site/(?:{LANG}/)?([^/]+)\.html", n) or re.fullmatch(r"site/([^/]+)-sim\.js", n)
+        m = re.fullmatch(rf"site/(?:{LANG}/)?(?:ke/)?([^/]+)\.html", n) or re.fullmatch(r"site/([^/]+)-sim\.js", n)
         if m: rendered.setdefault(m.group(1), []).append(n); continue   # counted below, unless a shared change re-rendered every page
         m = re.fullmatch(r"assets/((?:sims/[^/]+|shared/sims)/[^/]+)/.+", n) or re.fullmatch(r"assets/((?:pics/[^/]+|shared/pics)/[^/]+)", n)
         if m:

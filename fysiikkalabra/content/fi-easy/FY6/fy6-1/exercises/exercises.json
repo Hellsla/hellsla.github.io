@@ -180,6 +180,40 @@
           "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{A}$: silloin $Q = 1{,}0\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{18}$. Yksi coulombi on siis noin $6{,}2\\cdot10^{18}$ elektronia. LED:n virta on vain $0{,}010\\,\\text{A}$, joten elektroneja on sata kertaa vähemmän."
         }
       ]
+    },
+    {
+     "id": "fy6-1-L1-11",
+     "level": 1,
+     "text": "Kuvan kytkentäkaaviossa on yksi silmukka. Mikä kuvaus sopii kaavioon?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Piirissä on samassa silmukassa paristo, avoin kytkin, vastus ja lamppu. Lamppu ei pala.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Piirissä on samassa silmukassa paristo, avoin kytkin, vastus ja lamppu. Lamppu ei pala.",
+       "feedback": "Oikein: suorakulmio on vastus, ja ympyrä, jossa on risti, on lamppu. Avoimen kytkimen vipu on nostettu irti. Virta ei kulje, koska silmukka on poikki.",
+       "correct": true
+      },
+      {
+       "text": "Piirissä on samassa silmukassa paristo, suljettu kytkin, vastus ja lamppu. Lamppu palaa.",
+       "feedback": "Katso kytkimen vipua. Vipu on nostettu irti. Siksi kytkin on auki eikä virta kulje."
+      },
+      {
+       "text": "Piirissä on samassa silmukassa paristo, avoin kytkin, virtamittari ja lamppu. Lamppu ei pala.",
+       "feedback": "Suorakulmio on vastuksen merkki. Virtamittari piirretään ympyränä, jonka sisällä on kirjain A."
+      },
+      {
+       "text": "Piirissä on samassa silmukassa paristo, suljettu kytkin, virtamittari ja lamppu. Lamppu palaa.",
+       "feedback": "Kytkimen vipu on nostettu irti, joten kytkin on auki. Suorakulmio on vastuksen merkki, ei virtamittarin merkki."
+      }
+     ],
+     "hints": [
+      "Tunnista ensin jokainen merkki. Katso sitten, onko silmukka suljettu."
+     ],
+     "figure": "fy6-1/task-loop"
     }
   ],
   "level2": [

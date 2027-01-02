@@ -178,6 +178,72 @@
       "hints": [
         "The speed of sound is in the MAFY table *Äänen nopeuksia eri väliaineissa: Kiinteät aineet* (Speeds of sound in different media: solids)."
       ]
+    },
+    {
+      "id": "fy5-10-L1-11",
+      "level": 1,
+      "text": "At the shore of a lake you can see waves coming towards the shore and a leaf floating on the water rising and falling in place. What does the wave carry past the leaf to the shore? Consider an ideal wave model.",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Energy, but not water.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Compare the motion of the leaf with the motion of the wave."
+      ],
+      "choices": [
+        {
+          "text": "Energy, but not water.",
+          "feedback": "Correct. The water oscillates in place, but the disturbance travels and carries energy, which shows on the shore for example as the motion of stones.",
+          "correct": true
+        },
+        {
+          "text": "Water from the leaf to the shore.",
+          "feedback": "In the ideal wave model the particles of the medium do not travel with the wave. The points of the water only oscillate."
+        },
+        {
+          "text": "Water and the leaf, which it takes with it to the shore.",
+          "feedback": "The leaf rises and falls in place. If the water travelled with the wave, the leaf would go with it."
+        },
+        {
+          "text": "Nothing, because the water always returns to its place.",
+          "feedback": "Although the water returns to its place, the disturbance travels, and energy is transferred with it."
+        }
+      ]
+    },
+    {
+      "id": "fy5-10-L1-12",
+      "level": 1,
+      "text": "In which of the following situations is the wave longitudinal?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Sound from a loudspeaker travels in air.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Compare the direction of the vibration of the medium with the direction of travel of the wave."
+      ],
+      "choices": [
+        {
+          "text": "Sound from a loudspeaker travels in air.",
+          "feedback": "Correct. The air molecules vibrate in the direction of travel of the sound, and compressions and rarefactions travel along.",
+          "correct": true
+        },
+        {
+          "text": "A wave travels along a plucked guitar string.",
+          "feedback": "The points of the string vibrate perpendicular to the wave that travels along the string, so the wave is transverse."
+        },
+        {
+          "text": "The end of a rope is waved up and down.",
+          "feedback": "The rope moves vertically and the wave travels horizontally, so the wave is transverse."
+        },
+        {
+          "text": "The end of a long coil spring is swung sideways.",
+          "feedback": "Motion sideways is perpendicular to the direction of travel. The same spring could carry a longitudinal wave if its end were pushed along the spring."
+        }
+      ]
     }
   ],
   "level2": [
@@ -357,7 +423,7 @@
         },
         {
           "text": "$10^{-1}\\,\\text{m}$",
-          "feedback": "This comes from dividing the frequency by the speed: $20\\,\\text{Hz} : 343.4\\,\\text{m/s} \\approx 0.058$. It is the wrong way round, and its unit is not the metre. The wavelength is the speed divided by the frequency."
+          "feedback": "This comes from dividing the frequency by the speed: $\\dfrac{20\\,\\text{Hz}}{343.4\\,\\text{m/s}} \\approx 0.058$. It is the wrong way round, and its unit is not the metre. The wavelength is the speed divided by the frequency."
         },
         {
           "text": "$10^{1}\\,\\text{m}$",
@@ -382,11 +448,45 @@
         },
         {
           "text": "A low sound is quiet and small, so its wave is short.",
-          "feedback": "Pitch and loudness are different things, and the size of a wave does not depend on loudness. The wavelength is set by the ratio $v/f$, and at a low frequency it is long."
+          "feedback": "Pitch and loudness are different things, and the wavelength does not depend on loudness. The wavelength is set by the ratio $v/f$, and at a low frequency it is long."
         },
         {
           "text": "Sound always travels at the same speed in air, so the wavelength is the same at every frequency.",
           "feedback": "The speed is the same but the wavelength is not: $\\lambda = v/f$ changes with the frequency. The frequencies $20\\,\\text{Hz}$ and $20\\,\\text{kHz}$ give wavelengths $17\\,\\text{m}$ and $1.7\\,\\text{cm}$."
+        }
+      ]
+    },
+    {
+      "id": "fy5-10-L2-10",
+      "level": 2,
+      "text": "A candle is close to a loudspeaker that plays a very low sound. The flame sways back and forth towards the loudspeaker and away from it. What does this tell you about the sound wave?",
+      "kind": [
+        "concept",
+        "experiment"
+      ],
+      "answer": "The air vibrates in the direction of travel of the sound, so sound is a longitudinal wave.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "In which direction does the wave travel and in which direction does the flame move?"
+      ],
+      "choices": [
+        {
+          "text": "The air vibrates in the direction of travel of the sound, so sound is a longitudinal wave.",
+          "feedback": "Correct. The flame follows the motion of the air, and the motion is towards the loudspeaker and away from it, that is, in the direction of travel of the sound.",
+          "correct": true
+        },
+        {
+          "text": "The air vibrates perpendicular to the direction of travel, so sound is a transverse wave.",
+          "feedback": "If the air vibrated perpendicular to the direction of travel, the flame would sway from side to side."
+        },
+        {
+          "text": "Air flows away from the loudspeaker and carries the sound with it.",
+          "feedback": "The flame sways in both directions, so the air does not flow steadily away. The wave does not carry the air with it."
+        },
+        {
+          "text": "The flame moves because the loudspeaker warms the air.",
+          "feedback": "The swaying of the flame follows the motion of the diaphragm. It is caused by the vibration of the air, not by warming."
         }
       ]
     }

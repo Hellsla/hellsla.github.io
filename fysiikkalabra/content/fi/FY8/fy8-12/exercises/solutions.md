@@ -571,3 +571,9 @@ $d = 12\,\text{mm} \cdot 5{,}6439 = 67{,}73\,\text{mm}$
 
 **Järkevyys:** Viisi puoliintumispaksuutta ($60\,\text{mm}$) antaa osuuden $\tfrac{1}{32}$ ja kuusi ($72\,\text{mm}$) osuuden $\tfrac{1}{64}$. Osuus $\tfrac{1}{50}$ on näiden välissä, joten paksuuden on oltava välillä $60\,\text{mm}$ ja $72\,\text{mm}$; tulos $68\,\text{mm}$ sopii siihen.
 
+## fy8-12-L2-10
+**Kysytty:** miksi DNA vaurioituu useimmin epäsuorasti
+
+**Periaate:** Ionisaatio katkaisee kemiallisia sidoksia joko suoraan DNA:ssa tai vesimolekyylien kautta.
+
+**Mallivastaus:** Solusta suurin osa on vettä, joten ionisaatiot tapahtuvat useimmiten vesimolekyyleissä. Niistä syntyy hyvin reaktiivisia radikaaleja, jotka vaurioittavat DNA:ta. Solu korjaa suurimman osan vaurioista, mutta korjaamaton tai väärin korjattu vaurio voi tappaa solun tai muuttaa sen perimää.

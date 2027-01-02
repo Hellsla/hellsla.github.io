@@ -62,4 +62,10 @@ a["fy1-2-L2-08"] = 1e-6 / 1 * 100                 # dm/m = 1e-6 = 1e-4 % (BIPM d
 # fy1-2-L2-09 (order-of-magnitude task, no printed key): s = c / f for one clock cycle; reference and defensible extremes (R1, R2)
 ref = 2.998e8 / 3.2e9;  lo = 2.998e8 / 4.0e9;  hi = 2.998e8 / 2.5e9   # 0,0937 m; 0,075...0,120 m (f = 2,5...4,0 GHz as "typical processor")
 assert decade(lo) == decade(ref) == decade(hi) == -1 and not 2.5 <= mant(ref) < 3.5
+# L1-11 and L2-10 are multiple choice (text answers, work queue 115.C): the numbers behind their options
+v_bike = 1.2e3 / 251                                    # L1-11: 1200 m / 251 s = 4,780876 m/s -> 4,8 (two figures from 1,2 km)
+t_run = 27 * 60 + 14                                    # L2-10: 27 min 14 s = 1634 s (watch figure fy1-2/watch-run)
+v_run = 5.02e3 / t_run                                  # 5020 m / 1634 s = 3,0722 m/s -> 3,07
+assert round(v_bike, 6) == 4.780876 and round(v_bike, 1) == 4.8
+assert t_run == 1634 and round(v_run, 2) == 3.07 and round(5.02e3 / (27.14 * 60), 2) == 3.08
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

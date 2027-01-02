@@ -221,10 +221,51 @@ def loss_graph_curve():
 
 GOOD_FILL = "#2b8a3e"
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def dial(f, cx, cy, r, angle):
+    """An analogue voltmeter face with its needle turned by angle degrees from the zero mark at the top."""
+    f.circle(cx, cy, r, WHITE, INK, 2.5)
+    px, py = cx, cy + r * 0.45
+    for a in range(-50, 51, 25):
+        t = math.radians(a)
+        f.line(px + r * 0.72 * math.sin(t), py - r * 0.72 * math.cos(t), px + r * 0.86 * math.sin(t), py - r * 0.86 * math.cos(t),
+               INK if a == 0 else MUTED, 2)
+    t = math.radians(angle)
+    f.line(px, py, px + r * 0.8 * math.sin(t), py - r * 0.8 * math.cos(t), HOT, 2.5, cap="round")
+    f.circle(px, py, 4, INK)
+
+
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def switch_transformer():
+    f = Fig("fy78-switch-transformer-task", 420, "Periaatekuva muuntajasta: suljetun rautasydämen vasemmalle puolelle on kierretty ensiökäämi, joka on "
+            "kytketty avoimen kytkimen kautta akkuun. Oikealle puolelle kierretty toisiokäämi on kytketty viisarimittariin, "
+            "jonka nollakohta on asteikon keskellä.")
+    f.path("M190,80 H410 V300 H190 Z M235,125 V255 H365 V125 Z", IRON, INK, 2.5, extra='fill-rule="evenodd"')
+    for k in range(6): f.rect(177, 140 + 18 * k, 71, 10, COPPER, INK, 1.5, 4)
+    for k in range(4): f.rect(352, 152 + 24 * k, 71, 10, COPPER, INK, 1.5, 4)
+    # primary: switch on the upper lead, battery at the bottom of the left side
+    f.path("M177,145 H140", stroke=INK, w=2.5); f.circle(140, 145, 5, INK); f.circle(90, 145, 5, INK)
+    f.line(90, 145, 132, 115, INK, 3); f.path("M90,145 H60 V180", stroke=INK, w=2.5)
+    f.line(40, 180, 80, 180, INK, 3); f.line(50, 196, 70, 196, INK, 6)
+    f.path("M60,196 V235 H177", stroke=INK, w=2.5)
+    words(f, 115, 85, "kytkin", "middle", 100); words(f, 60, 265, "akku", "middle", 80)
+    f.path("M423,157 H510 V165", stroke=INK, w=2.5); f.path("M423,229 H450 V252 H510 V233", stroke=INK, w=2.5)
+    dial(f, 510, 195, 38, 0)
+    words(f, 520, 282, "mittari", "middle", 100)
+    words(f, 212, 340, "ensiökäämi", "middle", 150); words(f, 388, 340, "toisiokäämi", "middle", 150)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "transformer": transformer, "grid": grid, "loss-graph": loss_graph, "scene": scene,
-           "loss-current": loss_current, "loss-graph-curve": loss_graph_curve}
+           "loss-current": loss_current, "loss-graph-curve": loss_graph_curve,
+           "switch-transformer-task": switch_transformer}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "switch-transformer-task": "safe: figure of task fy7-8-L1-09, does not show the answer",
     "transformer": "reveals: the changing flux in the iron core links the primary and secondary coils",
     "grid": "reveals: the voltage levels of the grid (20 kV, 400 kV, 20 kV, 230 V) and where transformers sit",
     "loss-graph": "reveals: the loss share falls as 1/U² (12 %, 3,0 %, 0,75 % at 100, 200, 400 kV for 200 MW and 6,0 Ω)",

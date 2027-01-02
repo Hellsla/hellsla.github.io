@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2a00d19539cd444c
+CONTENT-HASH: 7868d1168a05d7f2
+SCOPE: delta added-exercise from 2a00d19539cd444c base 9c37f44451b9
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography. Model answer c) covers the new request.
+- open-exercises-L2-1280-12, -13 (fy8-12-L2-10: task, options, feedback, hint, answer, solution). The round 1 finding is fixed ("DNA säteilyttää myöhemmin itse itseään").
+- The 360 px layout rests on the packet's clean check_layout result.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

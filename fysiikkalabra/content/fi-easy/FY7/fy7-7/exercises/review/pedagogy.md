@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4da1826037f04587
+CONTENT-HASH: 70f6cddae15e7451
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-B 1220 content corrections, items 68–75, delta (fi-easy rows): rms-value option, answer and model answer.
+- Slip-ring distractor is shorter and still one recognisable error; its feedback still repairs it.
+- Magnet distractor feedback: "kenttäviivat ... kummaltakin puolelta" is clearer.
+- Wording-only delta: no answer disclosed, no level or figure change.

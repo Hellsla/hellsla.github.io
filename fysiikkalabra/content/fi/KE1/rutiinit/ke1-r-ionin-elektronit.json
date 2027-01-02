@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "nimi": "Ionin elektronit",
+ "variantit": {
+  "elektronit": {
+   "tilanne": {
+    "li": "Litiumin järjestysluku on ${{Z}}$. Litiumatomi muodostaa ionin $\\ce{Li+}$.",
+    "o": "Hapen järjestysluku on ${{Z}}$. Happiatomi muodostaa ionin $\\ce{O^{2-}}$.",
+    "f": "Fluorin järjestysluku on ${{Z}}$. Fluoriatomi muodostaa ionin $\\ce{F^{-}}$.",
+    "na": "Natriumin järjestysluku on ${{Z}}$. Natriumatomi muodostaa ionin $\\ce{Na+}$.",
+    "mg": "Magnesiumin järjestysluku on ${{Z}}$. Magnesiumatomi muodostaa ionin $\\ce{Mg^{2+}}$.",
+    "al": "Alumiinin järjestysluku on ${{Z}}$. Alumiiniatomi muodostaa ionin $\\ce{Al^{3+}}$.",
+    "s": "Rikin järjestysluku on ${{Z}}$. Rikkiatomi muodostaa ionin $\\ce{S^{2-}}$.",
+    "cl": "Kloorin järjestysluku on ${{Z}}$. Klooriatomi muodostaa ionin $\\ce{Cl^{-}}$.",
+    "k": "Kaliumin järjestysluku on ${{Z}}$. Kaliumatomi muodostaa ionin $\\ce{K+}$.",
+    "fe2": "Raudan järjestysluku on ${{Z}}$. Rauta-atomi muodostaa ionin $\\ce{Fe^{2+}}$.",
+    "fe3": "Raudan järjestysluku on ${{Z}}$. Rauta-atomi muodostaa ionin $\\ce{Fe^{3+}}$.",
+    "cu": "Kuparin järjestysluku on ${{Z}}$. Kupariatomi muodostaa ionin $\\ce{Cu^{2+}}$.",
+    "zn": "Sinkin järjestysluku on ${{Z}}$. Sinkkiatomi muodostaa ionin $\\ce{Zn^{2+}}$."
+   },
+   "kysymys": "Kuinka monta elektronia ionissa on?",
+   "ratkaisu": {
+    "li": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+1$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+1$, joten atomi on luovuttanut $1$ elektronin.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "o": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=-2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=-2$, joten atomi on vastaanottanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(-2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Negatiivisessa ionissa on enemmän elektroneja kuin protoneja: ${{a}}>{{Z}}$."
+    ],
+    "f": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=-1$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=-1$, joten atomi on vastaanottanut $1$ elektronin.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(-1)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Negatiivisessa ionissa on enemmän elektroneja kuin protoneja: ${{a}}>{{Z}}$."
+    ],
+    "na": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+1$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+1$, joten atomi on luovuttanut $1$ elektronin.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "mg": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+2$, joten atomi on luovuttanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "al": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+3$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+3$, joten atomi on luovuttanut $3$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+3)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "s": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=-2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=-2$, joten atomi on vastaanottanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(-2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Negatiivisessa ionissa on enemmän elektroneja kuin protoneja: ${{a}}>{{Z}}$."
+    ],
+    "cl": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=-1$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=-1$, joten atomi on vastaanottanut $1$ elektronin.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(-1)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Negatiivisessa ionissa on enemmän elektroneja kuin protoneja: ${{a}}>{{Z}}$."
+    ],
+    "k": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+1$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+1$, joten atomi on luovuttanut $1$ elektronin.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "fe2": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+2$, joten atomi on luovuttanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "fe3": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+3$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+3$, joten atomi on luovuttanut $3$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+3)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "cu": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+2$, joten atomi on luovuttanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ],
+    "zn": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja ionin varausluku $q=+2$. Kysytty: elektronien lukumäärä $N_\\text{e}$.",
+     "**Periaate.** Neutraalissa atomissa on $Z$ elektronia. Ionin varausluku on $q=+2$, joten atomi on luovuttanut $2$ elektronia.",
+     "**Kaava.** $N_\\text{e}=Z-q$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Vastaus.** $N_\\text{e}={{a}}$. Ionissa on ${{a}}$ elektronia. Lukumäärä on tarkka.",
+     "**Järkevyys.** Positiivisessa ionissa on vähemmän elektroneja kuin protoneja: ${{a}}<{{Z}}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "suunta": "Muutit elektronien määrää väärään suuntaan. Positiivinen ioni on luovuttanut elektroneja, negatiivinen on vastaanottanut niitä.",
+  "atomi": "Tämä on neutraalin atomin elektronien määrä. Ionissa niitä on varauksen verran vähemmän tai enemmän."
+ }
+}

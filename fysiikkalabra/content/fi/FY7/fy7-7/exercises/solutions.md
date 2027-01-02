@@ -235,3 +235,13 @@ Nopeassa liikkeessä sama vuon muutos tapahtuu lyhyemmässä ajassa, joten muuto
 Kun generaattoriin kytketään kuorma, esimerkiksi lamppu, käämissä kulkee induktiovirta. Magneettikenttä kohdistaa virralliseen käämiin voiman, joka Lenzin lain mukaan vastustaa pyörimistä. Käämin pyörittäjän, esimerkiksi turbiinin, on tehtävä työtä tätä voimaa vastaan. Tämä mekaaninen työ muuntuu sähköenergiaksi, jonka virta siirtää kuormaan. Ilman kuormaa jännite syntyy, mutta virtaa ei kulje eikä sähköenergiaa siirry.
 **Vastaus:** Keskimääräinen jännite on $2{,}0\,\text{mV}$ nopeassa työnnössä ja $0{,}50\,\text{mV}$ hitaassa. Tuloksissa on kaksi merkitsevää numeroa kuten vuon muutoksessa $0{,}25\,\text{mWb}$ ja ajoissa; kierrosten lukumäärä on tarkka arvo.
 **Järkevyys:** Yksiköt sopivat: $1\,\tfrac{\text{Wb}}{\text{s}} = 1\,\text{V}$. Jännitteiden suhde on $2{,}0\,\text{mV} : 0{,}50\,\text{mV} = 4$, sama kuin aikojen suhde $2{,}0\,\text{s} : 0{,}50\,\text{s} = 4$, kuten käänteinen verrannollisuus vaatii. Millivolttien suuruusluokka on uskottava neljän kierroksen käämille. Generaattorin käämissä kierroksia on satoja ja vuo muuttuu kymmeniä kertoja sekunnissa, joten jännite on voltteja tai enemmän.
+
+## fy7-7-L1-10
+**Kysytty:** miksi jännitteen merkki vaihtuu
+**Periaate:** Induktiolain mukaan jännite riippuu vuon muutosnopeudesta, ja muutoksen suunta määrää jännitteen merkin.
+**Mallivastaus:** Vuo vaihtelee pyörivässä käämissä arvojen $BA$ ja $-BA$ välillä. Puoli kierrosta se muuttuu yhteen suuntaan ja seuraavan puolikkaan takaisin, joten jännitteen merkki vaihtuu puolen kierroksen välein. Liukurenkaat johtavat tämän vaihtojännitteen ulkoiseen piiriin sellaisenaan.
+
+## fy7-7-L2-09
+**Kysytty:** miksi jännite on suurin, kun vuo on nolla
+**Periaate:** Induktiojännite riippuu vuon muutosnopeudesta. Liikkuvan johtimen jännitteeseen vaikuttaa nopeuden kenttää vastaan kohtisuora komponentti.
+**Mallivastaus:** Kun käämin taso on kentän suuntainen, kenttää vastaan kohtisuorat sivut liikkuvat sillä hetkellä kohtisuoraan kenttäviivojen poikki: toinen sivu yhteen suuntaan ja toinen vastakkaiseen. Vuo muuttuu silloin nopeimmin, ja jännite on huippuarvossaan $e_0$, vaikka vuo on sillä hetkellä nolla.

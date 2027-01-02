@@ -627,13 +627,36 @@ def ladder_fbd():
     return f.svg()
 
 
+def ex_tanko():
+    f = Fig("fy52-ex-tanko", 330, "Vaakasuora tanko on tuen varassa kohdassa O. Vasempaan päähän A on ripustettu punnus, jonka "
+            "paino on G1, ja oikeaan päähän B punnus, jonka paino on G2. Etäisyys AO on r1 ja OB on r2.", size=28)
+    a, o, b, y = 70, 370, 530, 120
+    f.rect(a - 10, y - 8, b - a + 20, 16, ALUMINIUM, INK, 2, 3)
+    f.path(f"M{o},{y + 8} L{o - 30},{y + 62} L{o + 30},{y + 62} Z", fill=METAL_EDGE, stroke=INK, w=2)
+    f.line(o - 55, y + 62, o + 55, y + 62, INK, 3)
+    for x, w, h, lab in ((a, 74, 66, r"G_1"), (b, 90, 84, r"G_2")):
+        f.line(x, y + 8, x, y + 70, INK, 2)
+        f.rect(x - w / 2, y + 70, w, h, SAND_LIGHT, INK, 2.5, 6)
+        f.tex(x, y + 70 + h / 2, lab, "middle")
+    f.tex(a, y - 28, r"\text{A}", "middle"); f.tex(o, y - 28, r"\text{O}", "middle"); f.tex(b, y - 28, r"\text{B}", "middle")
+    yd = 300
+    for x in (a, o, b):
+        f.line(x, yd - 16, x, yd + 16, MUTED, 2)
+    for x1, x2, lab in ((a, o, r"r_1"), (o, b, r"r_2")):
+        mid = (x1 + x2) / 2
+        f.arrow(mid - 30, yd, x1 + 2, yd, MUTED, 2, 12); f.arrow(mid + 30, yd, x2 - 2, yd, MUTED, 2, 12)
+        f.tex(mid, yd, lab, "middle")
+    return f.svg()
+
+
 FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
            "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
            "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki,
-           "tikkaat-voimat": ladder_fbd}
+           "tikkaat-voimat": ladder_fbd, "ex-tanko": ex_tanko}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-tanko": "safe: two masses hung from a light rod on a support, distances r1 and r2, no forces drawn (new exercise, work queue 115.B)",
     "ex-sorkkarauta": "safe: situation picture of task fy5-2-L1-01 (distances and the hand's 80 N); no force on the nail or at the pivot",
     "ex-lankku": "safe: situation picture of task fy5-2-L2-01 (lengths, support positions, mass); no forces",
     "ex-purkki": "safe: situation picture of task fy5-2-L2-08 (lengths, weights as labels); no forces",

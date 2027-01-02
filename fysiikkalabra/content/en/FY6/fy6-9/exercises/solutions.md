@@ -265,6 +265,15 @@ A non-combustible surface does not catch fire from a battery that heats up. As a
 
 The energy $504\,\text{Wh}$ would run a $1000\,\text{W}$ kettle for about half an hour, because $504\,\text{Wh} : 1000\,\text{W} \approx 0.50\,\text{h}$. An electric-bike battery is usually charged in a few hours, so the order of magnitude is right.
 
+## fy6-9-L2-10
+**Given:** $U_\text{ch} = 4.20\,\text{V}$, $R + R_\text{s} = 0.50\,\Omega$, $E_1 = 3.50\,\text{V}$, $E_2 = 4.00\,\text{V}$
+**Find:** the change of the charging current
+**Principle:** The charging current is driven by the difference between the charger voltage and the source voltage of the battery.
+**Formula:** $I = \dfrac{U_\text{ch} - E}{R + R_\text{s}}$
+**Substitution:** $I_1 = \dfrac{4.20\,\text{V} - 3.50\,\text{V}}{0.50\,\Omega} = 1.4\,\text{A}$ and $I_2 = \dfrac{4.20\,\text{V} - 4.00\,\text{V}}{0.50\,\Omega} = 0.40\,\text{A}$
+**Model answer:** The current decreases from $1.4\,\text{A}$ to $0.40\,\text{A}$.
+**Reasonableness:** As the source voltage of the battery approaches the charger voltage, the difference and the current approach zero. In a real lithium-ion battery the electronics keeps the current almost constant at first and controls the charging at the end.
+
 ## fy6-9-L3-04
 **Given:** from the table $I_1 = 0.50\,\text{A}$, $t_1 = 5.2\,\text{h}$, $U_{1,\text{avg}} = 3.70\,\text{V}$ and $I_2 = 2.0\,\text{A}$, $t_2 = 1.2\,\text{h}$, $U_{2,\text{avg}} = 3.55\,\text{V}$; the energy required for charging $W_\text{ch} = 11.0\,\text{Wh}$
 **Find:** the charge–discharge efficiency $\eta$ in percent with the current $I_2$ (b), and in addition the internal resistance of the cell $R_\text{s}$ (c)

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a5f3e97e4164c5ce
+CONTENT-HASH: 7be12f35b2edbbbb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, satellite reasonableness — substitution gives 3074.5 m/s but the check multiplies 3075 m/s — use one value.
-- [Minor] figure fy5-3 carousel (tasks 3-10, 3-20; unchanged) — the label r_B = 1.80 m and point B crowd the circle outline — widen the margin so the label stays inside.
+- [Minor] figure fy5-3/karuselli (tasks 3-10, 3-22; teacher-approved drawing) — the disc sits left of centre in its panel, leaving a wide empty right side — centre it if the drawing is next revised.
 
 ## Checked
-- Delta, round 1. Captures current for this hash.
-- All open-exercise captures (1280-1 to -12, L2-1 to -9, L3-1 to -9) as half-scale montages: "speed" wording in 3-9 options and solution, 3-20 question, estimate tasks with √10, satellite, launch-site and CD solutions. No clipping or overlap.
-- Translated figure descriptions judged from the diff.
+- Delta: open-exercises-1280-13, -14 (tasks 3-13, 3-14), L2-1280-9, -10 (3-23) at reading size; L2-1280-7 and 1280-9 (carousel figure) cropped; all 1280 exercise captures of L1–L3 as a reduced montage.
+- fy5-3/ex-kaari and ex-pyora: rim, point P, drop and rotation arrow (clockwise) clear; labels translated; options, feedback and solutions wrap without clipping. Layout at 360 px from the deterministic checks.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4

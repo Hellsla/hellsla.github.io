@@ -131,6 +131,39 @@
       "answer": 2.5,
       "unit": "h",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-16-L1-10",
+      "level": 1,
+      "text": "How does a dynamic microphone turn sound into an electrical signal?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "The pressure variations of the sound move a diaphragm, and the coil that moves with the diaphragm has an alternating voltage induced in it by the magnet.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Which part moves when sound hits the microphone?"
+      ],
+      "choices": [
+        {
+          "text": "The pressure variations of the sound move a diaphragm, and the coil that moves with the diaphragm has an alternating voltage induced in it by the magnet.",
+          "feedback": "Correct. The voltage varies in step with the sound, so the signal represents the sound.",
+          "correct": true
+        },
+        {
+          "text": "An alternating current flows in the coil, and the magnet moves the coil, which compresses and rarefies the air.",
+          "feedback": "This is how a loudspeaker works. A microphone works the other way round."
+        },
+        {
+          "text": "The sound warms the coil, and the variation of temperature turns into a voltage.",
+          "feedback": "The operation of a microphone is based on the motion of the diaphragm and the coil, not on warming."
+        },
+        {
+          "text": "The diaphragm moves a magnet into a coil that stays in place, and a direct voltage is induced in the coil.",
+          "feedback": "In a dynamic microphone the coil moves and the magnet stays in place. The voltage varies in step with the sound."
+        }
+      ]
     }
   ],
   "level2": [
@@ -360,6 +393,40 @@
       "answer": 1.0,
       "unit": "h",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy5-16-L2-11",
+      "level": 2,
+      "text": "A battery is connected to the coil of a loudspeaker instead of an amplifier, and the circuit is left switched on. What happens to the cone?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "It shifts in one direction and stays there, so no continuous sound is produced.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Does the direction of the current from a battery change?"
+      ],
+      "choices": [
+        {
+          "text": "It shifts in one direction and stays there, so no continuous sound is produced.",
+          "feedback": "Correct. With a direct current the direction of the force does not change, so the cone does not vibrate.",
+          "correct": true
+        },
+        {
+          "text": "It vibrates steadily, so a continuous low sound is heard from the loudspeaker.",
+          "feedback": "Vibration requires the direction of the force to change. The current from a battery flows in the same direction all the time."
+        },
+        {
+          "text": "It does not move at all, because the magnet does not act on the current from a battery.",
+          "feedback": "The magnet also acts on a current-carrying coil when the current is a direct current."
+        },
+        {
+          "text": "It moves back and forth faster and faster, so the pitch of the sound rises.",
+          "feedback": "The cone vibrates at the same frequency as the current varies, and a direct current does not vary."
+        }
+      ]
     }
   ],
   "level3": [

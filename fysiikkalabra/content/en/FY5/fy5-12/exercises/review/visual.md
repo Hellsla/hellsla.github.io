@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0ee25e57f986a2c6
+CONTENT-HASH: 62fba4ba088ed727
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- [Minor] fy5-12-L1-10 — "A sound rings steadily" — "A steady sound does not change during the measurement."
+- [Minor] figure fy5-12/ex-spektri — the amplitude axis has no unit or scale — label it as relative amplitude.
+- [Minor] fy5-12-L1-10, fourth option — "$1\,200\,\text{Hz}$" groups four digits — "$1200\,\text{Hz}$".
 
 ## Checked
-- Delta, round 1. Captures current for this hash.
-- Card 12-21 (breakwater): open-exercises-L3-1280-4: split sentences read naturally, wrapping and maths intact.
-
+- Delta: fy5-12-L3-03, split sentence ("... perpendicular to the breakwater. The boat is on the nodal line ..."). It reads naturally and the meaning is unchanged.
+- Captures opened (current for this hash): contact-6, contact-7, fy5-12-open-exercises-L3-1280-4 at full size, and my own 390 px element capture of the card with the solution open. Layout intact, no clipping or KaTeX error.
+- Polish items are carried from the previous report and were seen again in contact-6; not blocking.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 (English text) · accessibility 5

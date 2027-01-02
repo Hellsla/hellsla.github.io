@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8f48520a2535ee08
+CONTENT-HASH: 00bd58e52e352ac0
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-6-L2-10 table at 360 px — the t and T columns nearly touch ("120 46", "900 56") while the frame is mostly empty — add cell padding in the shared component.
 
 ## Checked
-Batch delta review of the B 1220 content corrections (fi-easy): feedback on the unit of time when the power is in watts (row 56). Read in context. The rest stands on the previous PASS.
+- Delta: reordered Annettu line in fy6-6-L2-10.
+- Own captures from the built fi-easy preview at 360 and 1280 px, everything open of fy6-6-L2-10; the line wraps cleanly; no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

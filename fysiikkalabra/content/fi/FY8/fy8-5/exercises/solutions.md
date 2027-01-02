@@ -423,3 +423,22 @@ b) Aallonpituus on $\lambda = 486\,\text{nm}$.
 
 c) Kuoren $n = 4$ orbitaalien lukumäärä on $1 + 3 + 5 + 7 = 16 = 4^2$. Vetyatomissa tilan energia riippuu vain pääkvanttiluvusta, joten kaikilla $16$ orbitaalilla on sama energia $-0{,}850\,\text{eV}$. Siirtymä $4\text{d} \to 2\text{p}$ alkaa samalta energiatasolta ja päättyy samalle energiatasolle kuin $4\text{s} \to 2\text{p}$, joten energiaero $2{,}55\,\text{eV}$ ja aallonpituus $486\,\text{nm}$ ovat samat.
 **Järkevyys:** Aallonpituus $486\,\text{nm}$ on näkyvän valon alueella, sinivihreää valoa, ja se on vedyn Balmer-sarjan toinen viiva. Se on lyhyempi kuin siirtymän $3 \to 2$ viiva $656\,\text{nm}$, koska energiaero $2{,}55\,\text{eV}$ on suurempi kuin $1{,}89\,\text{eV}$.
+
+## fy8-5-L1-10
+**Kysytty:** mitä kielen seisovat aallot kertovat elektronin tiloista
+
+**Periaate:** Sidottu aalto voi olla vain seisova aalto, ja vain tietyt aaltomuodot ovat mahdollisia.
+
+**Mallivastaus:** Kielen päiden on oltava solmukohtia, joten vain tietyt värähtelytavat ovat mahdollisia. Atomissa ytimen vetovoima sitoo elektronin, ja sen aallon on sovittava ytimen ympärille. Siksi vain tietyt tilat ja energiat ovat mahdollisia.
+
+## fy8-5-L2-10
+**Kysytty:** mitä siirtymässä tapahtuu
+
+**Periaate:** Tilan aallossa on $n - 1$ solmupintaa. Mitä enemmän solmupintoja, sitä suurempi on vetyatomin energia. Fotonin energia on tilojen energioiden erotus.
+
+**Mallivastaus:** Alkutilassa on kaksi solmupintaa, joten $n = 3$, ja lopputilassa ei yhtään, joten $n = 1$. Energia pienenee, joten atomi lähettää fotonin, jonka energia on $$
+\begin{aligned}
+E_3 - E_1 &= -\tfrac{13{,}6\,\text{eV}}{9} - \left(-13{,}6\,\text{eV}\right) \\
+&= 12{,}1\,\text{eV}
+\end{aligned}
+$$

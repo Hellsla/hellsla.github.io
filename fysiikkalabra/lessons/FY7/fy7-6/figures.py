@@ -337,10 +337,52 @@ def induktio():
     return f.svg()
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def cut_ring(f, cx, cy, broken):
+    """The same ellipse whole or cut: the cut leaves out the angles 15–60 degrees (clockwise from +x), at the lower front."""
+    if broken:
+        at = lambda deg: f"{n(cx + 22 * math.cos(math.radians(deg)))},{n(cy + 70 * math.sin(math.radians(deg)))}"
+        f.path(f"M{at(60)} A22,70 0 1 1 {at(15)}", stroke=COPPER, w=8)
+    else:
+        f.add(f'<ellipse cx="{cx}" cy="{cy}" rx="22" ry="70" fill="none" stroke="{COPPER}" stroke-width="8"/>')
+
+
+def two_rings():
+    f = Fig("fy76-two-rings-task", 430, "Kaksi periaatekuvaa. Kummassakin sauvamagneettia työnnetään pohjoisnapa edellä kohti kuparirengasta. "
+            "Ylemmässä kuvassa rengas on ehjä, alemmassa renkaassa on katkos.")
+    for y, broken, name in ((110, False, "ehjä rengas"), (310, True, "katkaistu rengas")):
+        magnet_h(f, 60, y - 22, 180, 44)
+        f.arrow(255, y, 345, y, VEL, 3.5, 15); f.tex(300, y - 24, r"\overline{v}", "middle", VEL)
+        cut_ring(f, 440, y, broken)
+        words(f, 440, y + 98, name, "middle", 220)
+    return f.svg()
+
+
+def falling_magnet():
+    f = Fig("fy76-falling-magnet-task", 420, "Periaatekuva: pystyasennossa oleva sauvamagneetti putoaa kohti paikalleen kiinnitettyä vaakasuoraa "
+            "kuparirengasta, jonka läpi se kulkee.")
+    f.rect(272, 30, 56, 70, SPOLE, INK, 2.5, 4); f.rect(272, 100, 56, 70, NPOLE, INK, 2.5, 4)
+    f.tex(300, 65, r"\text{S}", "middle"); f.tex(300, 135, r"\text{N}", "middle")
+    f.arrow(365, 70, 365, 160, VEL, 3.5, 15); f.tex(378, 115, r"\overline{v}", "start", VEL)
+    f.line(300, 176, 300, 336, MUTED, 1.5, "5 4")
+    f.add(f'<ellipse cx="300" cy="290" rx="120" ry="34" fill="none" stroke="{COPPER}" stroke-width="9"/>')
+    f.rect(140, 280, 40, 20, IRON, INK, 2, 3); f.rect(420, 280, 40, 20, IRON, INK, 2, 3)
+    words(f, 300, 358, "kuparirengas", "middle", 180)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "ring": lenz_ring, "tube": tube, "energy": energy, "core": core, "scene": scene, "brake-task": brake_task,
-           "induktio": induktio}
+           "induktio": induktio,
+           "two-rings-task": two_rings, "falling-magnet-task": falling_magnet}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "two-rings-task": "safe: figure of task fy7-6-L1-09, does not show the answer",
+    "falling-magnet-task": "safe: figure of task fy7-6-L2-10, does not show the answer",
     "ring": "reveals: an approaching N pole is repelled (the ring's face is N), a receding one attracted",
     "tube": "reveals: the eddy currents below and above a falling magnet and the braking force equal to the weight",
     "energy": "reveals: in the copper tube nearly all of the potential energy becomes internal energy",

@@ -317,3 +317,13 @@ $P_{\text{h},400} = 3 \cdot 4.0\,\Omega \cdot (288.7\,\text{A})^2 = 1.000\,\text
 The ratio of the voltages is $400 : 110 = 3.64$, and its square $13.2$ is the ratio of the power losses, as the proportionality $P_\text{h} \sim 1 : U^2$ requires. The voltage drop in one conductor at the line voltage $110\,\text{kV}$ is only $RI = 4.0\,\Omega \cdot 1049.7\,\text{A} \approx 4.2\,\text{kV}$.
 
 It is small compared with the transmission voltage, so the transmission voltage really is not the voltage across the resistance. Both power losses are clearly smaller than the transmitted power $200\,\text{MW}$.
+
+## fy7-8-L1-09
+**Find:** the reading of the meter when the switch is closed, while it is closed and when it is opened
+**Principle:** A voltage is induced in the secondary coil only when the magnetic flux through it changes, and the direction of the voltage depends on the direction of the change.
+**Model answer:** At the moment of closing the flux increases, so the meter swings. When the current is constant, the flux is constant and the voltage zero. At the moment of opening the flux decreases, so the needle swings in the opposite direction.
+
+## fy7-8-L2-11
+**Find:** a change that gives a secondary voltage repeatedly with a battery and a transformer
+**Principle:** A voltage is induced in the secondary coil only when the magnetic flux through it changes.
+**Model answer:** When the electronic switch interrupts the primary current, the flux alternately increases and decreases, and a voltage arises repeatedly in the secondary coil. The other changes leave the current and the flux constant.

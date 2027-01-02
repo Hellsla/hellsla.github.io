@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "nimi": "Ytimen hiukkaset",
+ "variantit": {
+  "neutronit": {
+   "tilanne": {
+    "li7": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Li}$ (litium).",
+    "f19": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }F}$ (fluori).",
+    "mg25": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Mg}$ (magnesium).",
+    "p31": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }P}$ (fosfori).",
+    "cl37": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Cl}$ (kloori).",
+    "ar40": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Ar}$ (argon).",
+    "k41": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }K}$ (kalium).",
+    "ca44": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Ca}$ (kalsium).",
+    "fe56": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Fe}$ (rauta).",
+    "cu63": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Cu}$ (kupari).",
+    "cu65": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Cu}$ (kupari).",
+    "br79": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Br}$ (bromi).",
+    "i127": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }I}$ (jodi).",
+    "au197": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }Au}$ (kulta).",
+    "u238": "Atomin merkintä on $\\ce{^{ {{A}} }_{ {{Z}} }U}$ (uraani)."
+   },
+   "kysymys": "Kuinka monta neutronia atomin ytimessä on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$ ja massaluku $A={{A}}$. Kysytty: neutronien lukumäärä $N$.",
+    "**Periaate.** Järjestysluku $Z$ on protonien lukumäärä. Massaluku $A$ on protonien ja neutronien yhteismäärä.",
+    "**Kaava.** $A=Z+N\\ \\Rightarrow\\ N=A-Z$",
+    "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+    "**Sijoitus.** $N=A-Z={{A}}-{{Z}}$",
+    "**Vastaus.** $N={{a}}$. Ytimessä on ${{a}}$ neutronia. Lukumäärä on tarkka.",
+    "**Järkevyys.** Massaluku ${{A}}$ on suurempi kuin järjestysluku ${{Z}}$, joten neutronien lukumäärä on positiivinen."
+   ]
+  },
+  "massaluku": {
+   "tilanne": "Atomin ytimessä on ${{Z}}$ protonia ja ${{N}}$ neutronia.",
+   "kysymys": "Mikä on atomin massaluku?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: protonien lukumäärä $Z={{Z}}$ ja neutronien lukumäärä $N={{N}}$. Kysytty: massaluku $A$.",
+    "**Periaate.** Massaluku on protonien ja neutronien yhteismäärä.",
+    "**Kaava.** $A=Z+N$",
+    "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+    "**Sijoitus.** $A=Z+N={{Z}}+{{N}}$",
+    "**Vastaus.** $A={{a}}$. Lukumäärä on tarkka.",
+    "**Järkevyys.** Massaluku on vähintään yhtä suuri kuin järjestysluku ${{Z}}$."
+   ]
+  }
+ },
+ "virheet": {
+  "massaluku": "Vastasit massaluvun. Siinä ovat mukana myös protonit. Vähennä massaluvusta järjestysluku.",
+  "jarjestysluku": "Vastasit protonien lukumäärän. Neutronit saat vähentämällä järjestysluvun massaluvusta.",
+  "erotus": "Massaluku on protonien ja neutronien summa, ei erotus."
+ }
+}

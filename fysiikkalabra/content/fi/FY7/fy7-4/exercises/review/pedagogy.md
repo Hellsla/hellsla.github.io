@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d676a8c8f44bcdc6
+CONTENT-HASH: e625d3b33172070f
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review of the 121.8 language corrections: force-direction feedback wording; meaning unchanged.
+- L1-10: 'kytkee saman pariston toisin päin' stays unambiguous after the first sentence (battery on the speaker terminals); choices and feedback still fit.

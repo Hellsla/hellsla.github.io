@@ -154,6 +154,39 @@
           "feedback": "Tässä on oletettu, että aallonpituus pitenee kalvossa. Valo hidastuu kalvossa nopeuteen $c : n$, ja taajuus pysyy samana. Siksi aallonpituus lyhenee arvoon $\\lambda : n$."
         }
       ]
+    },
+    {
+     "id": "fy7-14-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Saippuakalvo on ilmassa. Se on paljon ohuempi kuin näkyvän valon aallonpituus. Valo tulee kalvoon kohtisuoraan. Heijastuneiden aaltojen matkaero on lähes nolla. Miksi kalvo näyttää silti heijastuneessa valossa lähes mustalta?",
+     "answer": "Vain yläpinnasta heijastunut aalto kääntyy, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vain yläpinnasta heijastunut aalto kääntyy, joten aallot ovat vastakkaisessa vaiheessa ja kumoavat toisensa.",
+       "correct": true,
+       "feedback": "Oikein: yksi heijastus kääntää aallon. Koska matkaero on lähes nolla, aallot kumoavat toisensa."
+      },
+      {
+       "text": "Kumpikin heijastunut aalto kääntyy, ja kaksi käännöstä yhdessä saavat aallot kumoamaan toisensa.",
+       "feedback": "Kaksi käännöstä toisi aallot samaan vaiheeseen. Lisäksi aalto ei käänny alapinnassa, koska pinnan takana on ilmaa. Ilman taitekerroin on pienempi."
+      },
+      {
+       "text": "Näin ohut kalvo absorboi kaiken siihen tulevan valon, joten kummastakaan pinnasta ei heijastu mitään.",
+       "feedback": "Saippuakalvo ei juuri absorboi näkyvää valoa. Kumpikin pinta heijastaa pienen osan valosta. Heijastuneet aallot kuitenkin kumoavat toisensa, ja valo menee kalvon läpi."
+      },
+      {
+       "text": "Lähes nollan matkaeron vuoksi aallot vahvistavat toisiaan, mutta näin ohuesta kalvosta heijastunutta valoa silmä ei näe.",
+       "feedback": "Silmä näkee valon, oli kalvo kuinka paksu tahansa. Tarkista, ovatko aallot todella samassa vaiheessa, kun heijastuksen käännökset otetaan huomioon."
+      }
+     ],
+     "hints": [
+      "Tarkista kummastakin pinnasta erikseen, onko pinnan takana suuremman vai pienemmän taitekertoimen ainetta."
+     ]
     }
   ],
   "level2": [
@@ -381,6 +414,39 @@
           "feedback": "Vastaus pyydetään metreinä, joten nanometrit muunnetaan: $99{,}6\\,\\text{nm} = 99{,}6\\cdot10^{-9}\\,\\text{m}$ ja $99{,}6\\cdot10^{-9}\\,\\text{m} = 9{,}96\\cdot10^{-8}\\,\\text{m}$."
         }
       ]
+    },
+    {
+     "id": "fy7-14-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Saippuakalvo on pystysuorassa kehyksessä. Valkoisessa valossa kalvossa näkyy vaakasuoria värillisiä raitoja. Raidat siirtyvät hitaasti alaspäin. Mikä selittää raidat ja niiden liikkeen?",
+     "answer": "Kalvon paksuus vaihtelee korkeuden mukaan, kukin paksuus vahvistaa eri värejä, ja paksuus muuttuu veden valuessa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Kalvon paksuus vaihtelee korkeuden mukaan, kukin paksuus vahvistaa eri värejä, ja paksuus muuttuu veden valuessa.",
+       "correct": true,
+       "feedback": "Oikein: raita kulkee niitä kohtia pitkin, joissa paksuus on sama. Raita siirtyy, kun saippuavesi valuu ja haihtuu."
+      },
+      {
+       "text": "Kalvo taittaa eri värit eri suuntiin kuten prisma, ja raidat liikkuvat, kun katselusuunta vähitellen muuttuu.",
+       "feedback": "Värit syntyvät, kun kalvon kahdesta pinnasta heijastuneet aallot interferoivat. Ne eivät synny siitä, että valo taittuisi eri suuntiin."
+      },
+      {
+       "text": "Saippuavedessä on värillisiä aineita, jotka painuvat painonsa vuoksi alaspäin ja vievät värit mukanaan.",
+       "feedback": "Saippuavesi on väritöntä. Värit syntyvät, kun osa valon aallonpituuksista vahvistuu ja osa heikkenee."
+      },
+      {
+       "text": "Kalvo on joka kohdasta yhtä paksu, mutta sen taitekerroin kasvaa alaspäin, kun saippua kertyy kalvon alaosaan.",
+       "feedback": "Painovoima valuttaa vettä alaspäin, joten kalvo ei ole joka kohdasta yhtä paksu. Raidat syntyvät paksuuseroista."
+      }
+     ],
+     "hints": [
+      "Mieti, mitä painovoima tekee saippuavedelle. Mieti myös, mistä suureesta vahvistuva aallonpituus riippuu."
+     ]
     }
   ],
   "level3": [

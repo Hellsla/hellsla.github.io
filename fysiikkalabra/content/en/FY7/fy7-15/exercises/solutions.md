@@ -304,3 +304,18 @@ The light coming from the goods through the window is unpolarised: it oscillates
 The light from the goods is unpolarised, so the filter always lets about half of it through, whatever its position; that is why the brightness of the goods hardly changes. After a quarter turn ($90^\circ$) the transmission direction is parallel to the oscillation of the reflection, and the reflection passes again.
 
 The reflection does not usually disappear completely, because the reflected light is only partly polarised.
+
+## fy7-15-L1-12
+**Find:** what is observed behind the slit for each direction of shaking
+**Principle:** A transverse wave has a direction of oscillation that is perpendicular to the direction of travel.
+**Model answer:** A vertical slit lets through only the oscillation along the slit, so the vertical wave continues behind the slit and the horizontal one stops. A polariser likewise selects one direction of oscillation from light, so light too must be a transverse wave. A polarising film is not, however, a mechanical slit: it absorbs the oscillation in the other direction.
+
+## fy7-15-L1-13
+**Find:** what the assumption of a longitudinal wave would predict and whether the prediction holds
+**Principle:** In a longitudinal wave the oscillation is in the direction of travel. The oscillation of a transverse wave has a direction that a polariser can let through or absorb.
+**Model answer:** If light were a longitudinal wave, rotating the film would change nothing, because the oscillation would always be perpendicular to the film. In reality the brightness varies from bright to dark. So light is a transverse wave.
+
+## fy7-15-L2-10
+**Find:** the observation that shows transverseness
+**Principle:** Interference, diffraction, reflection and refraction are common to all waves. Only a transverse wave can be polarised.
+**Model answer:** The relative orientation of the polarising films affects the brightness because the oscillation of light has a direction perpendicular to the direction of travel. The other three observations could also be made with longitudinal waves.

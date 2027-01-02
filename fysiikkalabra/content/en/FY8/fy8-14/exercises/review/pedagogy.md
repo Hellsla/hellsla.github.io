@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 64d94b2934288daa
-
-Round: 1
+CONTENT-HASH: 4aca3411a15d6c84
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta, L2-08 and L2-09: the wider tolerances (±0,18 cm; ±16 min) fit the stated reading precision of the graphs and do not admit a listed mistake value.
-- Delta, mammography count-rate solution: the recalculated intermediate values lead to the same 12,11 mm.
-- Delta, FDG answer: two significant figures, justified by the reading precision, can be followed.
-- Hash identical at start and end.
+- Diff only: "line of response" matches the lesson summary in the feedback and the model answer.
+- The new feedback on the "known exactly" choice says what the directions do and do not give, which addresses the misconception.
+- The significant-figures note on the time difference is correct (80 cm, 22 cm).

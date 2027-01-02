@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 29daf9d00b03ad56
+CONTENT-HASH: 2aebe6f1acbf12bc
+SCOPE: delta added-exercise from 29daf9d00b03ad56 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,4 +9,9 @@ CONTENT-HASH: 29daf9d00b03ad56
 - none
 
 ## Checked
-- Batch delta review: solutions.md:248 (fi-easy), fy5-16-L3-05 part b, the new reason for two significant figures. Part b uses only the levels 112, 6, 8 and 85 dB and the 8 h reference time, not the 3.0 h concert, so the old reason (the duration) was wrong and the new one is right: 0.5 dB in the level changes the time 1.59 h to 1.41-1.78 h, so more than two figures is not justified. Recomputed: 100 dB, 92 dB, 1.59 h (1.6 h), 190 %, 47 %. Answer key 1.6 h and task text agree; no number or condition changed.
+- L1-10: in a dynamic microphone the coil moves with the diaphragm in the field of a fixed magnet and an alternating voltage is induced. The distractors (loudspeaker, heating, moving magnet with direct voltage) are wrong and their feedback is right. One correct option.
+- L2-11: a battery gives direct current, so the force keeps its direction; the cone moves to a displaced position and stays there, with at most a click when connected. The solution and the option agree; "jatkuvaa ääntä" is the right condition.
+- L2-11 distractors: steady vibration, no motion and rising pitch are all wrong, feedback right.
+- Both stay at the level of the slot's "kaiuttimen ja mikrofonin periaate"; no induction law is needed.
+- No numeric answers among the added tasks; answers.py runs.
+- Hash the same at the start and the end.
