@@ -113,7 +113,7 @@ try:
 
     # ---- a harness page: the page's own body, styles and scripts ----
     site = tmp / "site"; site.mkdir()
-    for f in ("site.css", "virhe.js", "rutiini.js"): shutil.copy(ROOT / "templates" / f, site / f)
+    for f in ("site.css", "virhe.js", "lesson.js", "rutiini.js"): shutil.copy(ROOT / "templates" / f, site / f)
     shutil.copytree(ROOT / "templates" / "vendor" / "katex", site / "vendor" / "katex")
     trans = {l: (lambda d: (lambda k, **kw: d_get(d, k)))(lang_json[l]) for l in LANGS}
 

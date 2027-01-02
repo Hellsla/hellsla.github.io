@@ -25,7 +25,7 @@ import rutiini, mathlayout
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
 JS_KEYS = ("correct", "check_number", "check_near", "check_magnitude", "check_mistake_sign", "check_mistake_magnitude", "check_mistake_time",
-           "check_mistake_kelvin", "check_mistake_unit", "check_mistake_dim", "check_unit_unknown", "check_retry", "check_give_up", "teacher_mode")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
+           "check_mistake_kelvin", "check_mistake_unit", "check_mistake_dim", "check_unit_unknown", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
 LANGS = ("fi", "en", "fi-easy")
 KEEP = 20                         # the counter looks at the last twenty tasks (decision 6)
 
@@ -326,9 +326,10 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table, "tekstit": {k: dict(v, ratkaisu=_steps(v["ratkaisu"])) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
+    note = T("js.teacher_mode")     # lesson.js's note on ?ratkaisut=1, read from "fl-strings" as on a lesson page (work queue 125.3)
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
     ui.update(check=T("lesson.check"), solution=T("lesson.solution"))
-    return {"v": 1, "lang": lang, "up": up, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards}
+    return {"v": 1, "lang": lang, "up": up, "key": storage_key(code), "keep": KEEP, "js": js, "t": ui, "cards": cards, "note": note}
 
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
@@ -361,8 +362,10 @@ def page_body(code, d):
     cards = "".join(f'<section class="rutiini-kortti" data-id="{esc(c["id"])}" aria-labelledby="r-{esc(c["id"])}"><h2 id="r-{esc(c["id"])}">{esc(c["nimi"])}</h2>'
                     f'<div class="rutiini-tehtava"></div></section>' for c in d["cards"])
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    strings = json.dumps({"js": {"teacher_mode": d.get("note", "teacher_mode")}}, ensure_ascii=False).replace("</", "<\\/")
     return (f'<div class="rutiini"><h1 class="visually-hidden">{esc(d["t"]["title"])}</h1>{cards}<p class="rutiini-tyhjenna" hidden><button type="button" id="rutiini-tyhjenna">{esc(d["t"]["clear"])}</button></p></div>'
-            f'<script id="rutiini-data" type="application/json">{blob}</script>')
+            f'<script id="rutiini-data" type="application/json">{blob}</script>'
+            f'<script id="fl-strings" type="application/json">{strings}</script>')
 
 
 def add_scripts(html, up=""):
