@@ -21,7 +21,7 @@
     "h2o": [
      "**Annettu ja kysytty.** Annettu: $n(\\ce{H2O})={{n}}\\,\\text{mol}$ ja $N_\\text{A}=6{,}022\\cdot 10^{23}\\,\\text{1/mol}$. Kysytty: hiukkasten lukumäärä $N(\\ce{H2O})$.",
      "**Periaate.** Ainemäärä kertoo, montako Avogadron vakion kokoista hiukkasjoukkoa näytteessä on.",
-     "**Kaava.** $n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{H2O})=n(\\ce{H2O})\\cdot N_\\text{A}$",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}} \\\\[6pt] & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
      "**Sijoitus.** $$\\begin{aligned} & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{H2O})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
@@ -30,7 +30,7 @@
     "co2": [
      "**Annettu ja kysytty.** Annettu: $n(\\ce{CO2})={{n}}\\,\\text{mol}$ ja $N_\\text{A}=6{,}022\\cdot 10^{23}\\,\\text{1/mol}$. Kysytty: hiukkasten lukumäärä $N(\\ce{CO2})$.",
      "**Periaate.** Ainemäärä kertoo, montako Avogadron vakion kokoista hiukkasjoukkoa näytteessä on.",
-     "**Kaava.** $n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{CO2})=n(\\ce{CO2})\\cdot N_\\text{A}$",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}} \\\\[6pt] & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
      "**Sijoitus.** $$\\begin{aligned} & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{CO2})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
@@ -39,7 +39,7 @@
     "nh3": [
      "**Annettu ja kysytty.** Annettu: $n(\\ce{NH3})={{n}}\\,\\text{mol}$ ja $N_\\text{A}=6{,}022\\cdot 10^{23}\\,\\text{1/mol}$. Kysytty: hiukkasten lukumäärä $N(\\ce{NH3})$.",
      "**Periaate.** Ainemäärä kertoo, montako Avogadron vakion kokoista hiukkasjoukkoa näytteessä on.",
-     "**Kaava.** $n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{NH3})=n(\\ce{NH3})\\cdot N_\\text{A}$",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}} \\\\[6pt] & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
      "**Sijoitus.** $$\\begin{aligned} & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{NH3})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
@@ -48,7 +48,7 @@
     "fe": [
      "**Annettu ja kysytty.** Annettu: $n(\\ce{Fe})={{n}}\\,\\text{mol}$ ja $N_\\text{A}=6{,}022\\cdot 10^{23}\\,\\text{1/mol}$. Kysytty: hiukkasten lukumäärä $N(\\ce{Fe})$.",
      "**Periaate.** Ainemäärä kertoo, montako Avogadron vakion kokoista hiukkasjoukkoa näytteessä on.",
-     "**Kaava.** $n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Fe})=n(\\ce{Fe})\\cdot N_\\text{A}$",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
      "**Sijoitus.** $$\\begin{aligned} & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{Fe})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
@@ -57,7 +57,7 @@
     "cu": [
      "**Annettu ja kysytty.** Annettu: $n(\\ce{Cu})={{n}}\\,\\text{mol}$ ja $N_\\text{A}=6{,}022\\cdot 10^{23}\\,\\text{1/mol}$. Kysytty: hiukkasten lukumäärä $N(\\ce{Cu})$.",
      "**Periaate.** Ainemäärä kertoo, montako Avogadron vakion kokoista hiukkasjoukkoa näytteessä on.",
-     "**Kaava.** $n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Cu})=n(\\ce{Cu})\\cdot N_\\text{A}$",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
      "**Sijoitus.** $$\\begin{aligned} & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{Cu})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",

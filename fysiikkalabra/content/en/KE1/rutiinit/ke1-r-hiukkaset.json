@@ -21,7 +21,7 @@
     "h2o": [
      "**Given and asked.** Given: $n(\\ce{H2O})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{H2O})$.",
      "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
-     "**Formula.** $n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{H2O})=n(\\ce{H2O})\\cdot N_\\text{A}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}} \\\\[6pt] & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
      "**Substitution.** $$\\begin{aligned} & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Answer.** $N(\\ce{H2O})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
@@ -30,7 +30,7 @@
     "co2": [
      "**Given and asked.** Given: $n(\\ce{CO2})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{CO2})$.",
      "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
-     "**Formula.** $n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{CO2})=n(\\ce{CO2})\\cdot N_\\text{A}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}} \\\\[6pt] & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
      "**Substitution.** $$\\begin{aligned} & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Answer.** $N(\\ce{CO2})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
@@ -39,7 +39,7 @@
     "nh3": [
      "**Given and asked.** Given: $n(\\ce{NH3})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{NH3})$.",
      "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
-     "**Formula.** $n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{NH3})=n(\\ce{NH3})\\cdot N_\\text{A}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}} \\\\[6pt] & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
      "**Substitution.** $$\\begin{aligned} & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Answer.** $N(\\ce{NH3})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
@@ -48,7 +48,7 @@
     "fe": [
      "**Given and asked.** Given: $n(\\ce{Fe})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{Fe})$.",
      "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
-     "**Formula.** $n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Fe})=n(\\ce{Fe})\\cdot N_\\text{A}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
      "**Substitution.** $$\\begin{aligned} & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Answer.** $N(\\ce{Fe})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
@@ -57,7 +57,7 @@
     "cu": [
      "**Given and asked.** Given: $n(\\ce{Cu})={{n}}\\,\\text{mol}$ and $N_\\text{A}=6.022\\cdot 10^{23}\\,\\text{1/mol}$. Asked: the number of particles $N(\\ce{Cu})$.",
      "**Principle.** The amount of substance tells how many times the Avogadro constant's number of particles there are.",
-     "**Formula.** $n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Cu})=n(\\ce{Cu})\\cdot N_\\text{A}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}} \\\\[6pt] & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
      "**Substitution.** $$\\begin{aligned} & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6.022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Answer.** $N(\\ce{Cu})\\approx {{a}}$. The given value has $3$ significant figures, so the answer has $3$ too.",
