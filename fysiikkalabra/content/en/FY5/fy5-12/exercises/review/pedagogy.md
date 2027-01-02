@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: eee022fad7d9c969
-SCOPE: delta added-exercise from 78597faa95b052fc base 9c37f44451b9
+CONTENT-HASH: 62fba4ba088ed727
 
 ## Blocking
 none
 
 ## Polish
-- content/en/FY5/fy5-12/exercises/exercises.json:165 — the stem repeats all bar data, so the figure need not be read — "A sound rings steadily. Its spectrum is shown in the figure."
+- content/en/FY5/fy5-12/exercises/exercises.json:168 — the stem repeats all the bar data, so the figure need not be read — "A sound rings steadily and does not change during the measurement. Its spectrum is shown in the figure."
 
 ## Checked
-- L1-09, L1-10, L2-11: marked Optional, physics and solutions correct.
-- ex-spektri: legible at 1280 px, description matches the data.
+- L3-03: splitting the boat sentence in two keeps the givens, symbols and question unchanged, and reads more easily.
+- L3-03 solution still matches the stem: nearer gap straight ahead, nodal line with n = 0, wavelength 8.0 m.

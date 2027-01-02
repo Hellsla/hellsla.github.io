@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: eee022fad7d9c969
-SCOPE: delta added-exercise from 78597faa95b052fc base 9c37f44451b9
+CONTENT-HASH: 62fba4ba088ed727
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json (L3-03) — "quiet point" is a sound word, the task has water waves — "on a nodal line" (carried over, not re-read).
+- exercises.json:506 (L3-03, feedback to the mistake 4) — "At a quiet point" is a sound word, the task has water waves — "On a nodal line".
 
 ## Checked
-- L1-09: the spectrum explains the difference in timbre; lightning distance, speed of sound and echo duration come from times and levels, so the distractors are wrong. One correct option.
-- L1-10: the steady sound is stated in the task, so "at the same time" is justified; bar height is amplitude; frequencies are not added to 1 200 Hz. One correct option.
-- L1-10 figure (read from its code and description): bars at 200, 400 and 600 Hz with falling heights, as in the task; the English description gives the same information.
-- L2-11: damping depends on frequency, so the dominant frequencies guide the choice; a spectrum at one point gives neither the panels' attenuation nor the source's position.
-- All three are marked Optional, as the scope note on the Fourier transform requires.
-- No numeric answers among the added tasks; answers.py runs.
+- L3-03, the changed sentence: one sentence split in two; the geometry, the nodal line condition, every number and the question are the same.
+- L3-03 recomputed from the task text: farther gap √(16.0² + 30.0²) = 34.0 m, path difference 4.0 m = λ/2, λ = 8.0 m; the same as `answer`, answers.py and the solution.
+- L3-03 mistake value 4 is what Δs = λ gives, so its feedback answers the right error.
+- L3-03 solution still fits the new text: gaps in phase because the crests are parallel to the breakwater, n = 0 for the nearest nodal line, two significant figures from the difference.
+- Merge: against the version passed earlier, git shows only the L3-03 sentence changed in exercises.json and nothing in solutions.md; against main the set only gains tasks.
+- L1-09, L1-10 and L2-11 are in place with their solutions, one correct option each; 27 tasks, no repeated id.
+- The other tasks' numbers were not recomputed (delta review); answers.py runs.
 - Hash the same at the start and the end.

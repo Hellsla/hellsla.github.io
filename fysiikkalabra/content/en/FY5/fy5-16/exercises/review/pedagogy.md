@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55ac203a7c0bf3f4
+CONTENT-HASH: 82243f18779c1db5
 
 ## Blocking
 none
@@ -8,4 +8,5 @@ none
 none
 
 ## Checked
-- Reworded option and answer agree with each other and the solution; still distinct from the other options.
+- Source task part c): splitting the long sentence into two questions keeps the content and reads more easily; no number, symbol or demand changed.
+- The solution still answers both questions (comparison with the 87 dB(A) limit value, and the equal-dose time) without disclosing anything in the task text.

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 55ac203a7c0bf3f4
-SCOPE: delta added-exercise from 6948904dedceae7b base 9c37f44451b9
+CONTENT-HASH: 82243f18779c1db5
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy5-16-L2-11 model answer — "moves to one side once" can read as sideways, but the cone moves along its axis — "so the cone shifts once in one direction and stays there".
+- [Minor] fy5-16-L2-11 model answer (capture #67) — "moves to one side once" can read as sideways, but the cone moves along its axis — "so the cone shifts once in one direction and stays there".
 
 ## Checked
-- Delta, L1-10 and L2-11: own 360 px element captures of the current preview (hints, answers, solutions, all choice feedback open); no clipping, overflow or KaTeX error.
-- Previous Major (L1-10 correct option and answer) is fixed: "induced in it by the magnet" now refers clearly to the coil.
-- Packet captures open-exercises-1280-7, L2-1280-13 for the surrounding layout.
+- Delta: fy5-16-L2-10 (16-20) part c, where one long question is now two; both read clearly.
+- open-exercises-L2-1280-11 and an own 390 px element capture of the fy5-16-L2-10 task card: no clipping or overflow, no KaTeX error.
+- Contact sheets 6 and 7 for the surrounding layout of levels 2 and 3.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 (English text) · accessibility 5
