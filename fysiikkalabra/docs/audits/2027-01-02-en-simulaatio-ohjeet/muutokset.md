@@ -267,3 +267,14 @@ Painikkeen nimi suomeksi ja selkosuomeksi on **Alkutila**. Arvot pysyvät. Selko
 - Äänitallenne: ei. Oppituntikalvo: ei.
 
 Koordinaattori hyväksyi ryhmät 1–5 ja fy7-1:n näillä sanamuodoilla (B 910/B 1192, rivi B 1262).
+
+## Toteutus (2027-01-02)
+
+Ryhmää 2 ("kierrosta" → "turns", 3 kohtaa) **ei toteutettu**: `practice.py check` ja `units.py check` (CI) vaativat, että käännöksen `unit` on sama kuin suomen (`'turns' differs from Finnish 'kierrosta'`). Korjaus vaatii muutoksen `scripts/practice.py`:hyn (jaettu tiedosto), joka ei kuulu tähän pakettiin. Kolme riviä ovat ennallaan. Koordinaattori jätti ryhmän 2 pois tästä paketista; yksikkö ja painikkeen aria-label kuuluvat jaettuun pakettiin #2298.
+
+### Lisäys (koordinaattorin OK): `content/en/FY4/fy4-2/inquiry.json`, koe 1
+
+- Ennen: `First press *Start* and watch the faint carts.`
+- Jälkeen: `Then press *Start* and watch the faint carts.`
+
+Lopullinen luettelo: ryhmät 1, 3 (ei muutosta), 4, 5 (ml. fy7-1) ja tämä lisäys. Ryhmä 2 ei ole mukana.
