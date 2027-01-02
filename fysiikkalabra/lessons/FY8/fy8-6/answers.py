@@ -42,4 +42,7 @@ kd = sum((x - mf) * (u - mu) for x, (_, u) in zip(fd, LD)) / sum((x - mf) ** 2 f
 a["fy8-6-L3-04"] = e * kd                                  # h = e k = 6,742e-34 J s -> 6,74e-34 J s (+1,7 %); intercept −0,062 V -> −0,112 V after the correction
 a["fy8-6-L3-05"] = c / ((2.46 + 0.10) / 4.15e-15) * 1e9    # calibration line f = (U_k − b)/k = 6,169e14 Hz -> λ = 486,0 nm (direct hc/(eU_k) = 504,1 nm; Δλ = 9,5 nm)
 # fy8-6-L2-08 is multiple choice without a number: example data, slope k = 3,98e-15 ± 0,21e-15 V s -> h = e k = 6,376e-34 J s, Δh = 0,336e-34 J s; 6,626e-34 lies inside h ± Δh
+# Bank addition (work queue 115): threshold voltage from the straight part of the (U, I) data, 2,70–3,00 V
+k_115 = (7.0 - 1.0) / (3.00 - 2.70)
+a["fy8-6-L2-11"] = 2.70 - 1.0 / k_115
 print(json.dumps({k_: (round(v, 8) if abs(v) >= 1e-3 else float(f"{v:.6g}")) for k_, v in a.items()}))

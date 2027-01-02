@@ -149,6 +149,41 @@
       "answer": "Tila B ($-13{,}6\\,\\text{eV}$), tila D ($-3{,}40\\,\\text{eV}$), tila A ($-1{,}51\\,\\text{eV}$), tila C ($-0{,}850\\,\\text{eV}$), tila E ($-0{,}544\\,\\text{eV}$).",
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-5-L1-10",
+      "level": 1,
+      "text": "Atomin elektronia voidaan verrata kitaran kieleen. Molemmista päistään kiinnitettyyn kieleen syntyy vain tietynlaisia seisovia aaltoja. Mitä vertaus auttaa ymmärtämään atomista?",
+      "kind": [
+        "concept",
+        "model"
+      ],
+      "answer": "Sidottu elektroni voi olla vain tietyissä aaltomuodoissa, ja jokaisella muodolla on oma energiansa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Sidottu elektroni voi olla vain tietyissä aaltomuodoissa, ja jokaisella muodolla on oma energiansa.",
+          "correct": true,
+          "feedback": "Oikein. Vain tietyt seisovat aallot sopivat, joten vain tietyt energiat ovat mahdollisia."
+        },
+        {
+          "text": "Elektroni värähtelee ytimen ympärillä edestakaisin kuin kieli ja voi saada minkä tahansa energian.",
+          "feedback": "Kielessäkään kaikki aallonpituudet eivät ole mahdollisia: päiden on oltava solmukohtia."
+        },
+        {
+          "text": "Elektronin energia on sitä suurempi, mitä laajemmin sen aalto värähtelee, ja energia voi muuttua portaattomasti.",
+          "feedback": "Mieti, mikä kielessä on rajoitettu: ei se, kuinka voimakkaasti näppäät, vaan se, millaisia kupuja kieleen mahtuu."
+        },
+        {
+          "text": "Elektroni kulkee ytimen ympäri rataa, jonka pituus voi olla mikä tahansa.",
+          "feedback": "Jos mikä tahansa rata kävisi, myös energia voisi olla mikä tahansa. Miksi atomin spektrissä on silloin vain viivoja?"
+        }
+      ],
+      "figure": "fy8-5/kupumuodot",
+      "hints": [
+        "Miksi kieleen voi syntyä yksi, kaksi tai kolme kupua mutta ei puoltatoista?"
+      ]
     }
   ],
   "level2": [
@@ -307,6 +342,40 @@
       "answer": 486,
       "unit": "nm",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-5-L2-10",
+      "level": 2,
+      "text": "Vetyatomin elektroni siirtyy tilasta, jonka aallossa on yhteensä kaksi solmupintaa, tilaan, jonka aallossa ei ole yhtään solmupintaa. Vedyn energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Mitä siirtymässä tapahtuu?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Atomi lähettää fotonin, jonka energia on $12{,}1\\,\\text{eV}$.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Atomi lähettää fotonin, jonka energia on $12{,}1\\,\\text{eV}$.",
+          "correct": true,
+          "feedback": "Oikein: kaksi solmupintaa tarkoittaa pääkvanttilukua $n = 3$ ja nolla solmupintaa lukua $n = 1$."
+        },
+        {
+          "text": "Atomi absorboi fotonin, jonka energia on $12{,}1\\,\\text{eV}$.",
+          "feedback": "Energiaerotus on oikein, mutta kumpi tila on korkeammalla? Kun siirrytään alemmalle tasolle, energia lähtee atomista."
+        },
+        {
+          "text": "Atomi lähettää fotonin, jonka energia on $10{,}2\\,\\text{eV}$.",
+          "feedback": "Tarkista pääkvanttiluku: solmupintoja on $n - 1$ kappaletta. Mikä on $n$, kun solmupintoja on kaksi?"
+        },
+        {
+          "text": "Atomi lähettää fotonin, jonka energia on $1{,}89\\,\\text{eV}$.",
+          "feedback": "Tämä on siirtymä tasolle $n = 2$, jonka aallossa on yksi solmupinta."
+        }
+      ],
+      "hints": [
+        "Päättele ensin kummankin tilan pääkvanttiluku solmupintojen määrästä."
+      ]
     }
   ],
   "level3": [

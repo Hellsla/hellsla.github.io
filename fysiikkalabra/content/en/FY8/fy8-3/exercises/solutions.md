@@ -413,3 +413,10 @@ The factor 2.2 is below $3$, so the order of magnitude is $10^{6}\,\text{m/s}$.
 **Answer:** $10^{6}\,\text{m/s}$. Reasoning: $v = \sqrt{2E_\text{k}/m}$ with $E_\text{k}$ in joules.
 
 **Reasonableness:** The data are given, so there is no uncertain assumption: rounding the value ($13.5\ldots13.7\,\text{eV}$) does not change the order of magnitude. The speed is $2.19\cdot10^{6}\,\text{m/s} \approx 0.7\,\%\,c$, so the classical formula is justified. The result equals the speed on the first orbit of the Bohr model, $2.19\cdot10^{6}\,\text{m/s}$.
+
+## fy8-3-L2-11
+**Asked:** what is right in the Bohr model and what is not
+
+**Principle:** A model is judged by which of its predictions agree with measurements and where its limits are.
+
+**Model answer:** The energy levels of the Bohr model are the same as those measured from the spectral lines of hydrogen, and the model explains the size and the ionisation energy of the hydrogen atom. The orbits, on the other hand, are not right, because the position of the electron is described with probabilities. In addition, the model works only for atoms and ions with one electron, and it does not say why some spectral lines are brighter than others.

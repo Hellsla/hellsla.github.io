@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 12e62ea559ec5535
+CONTENT-HASH: b46ed008d31d976d
+SCOPE: delta added-exercise from 12e62ea559ec5535 base 9c37f44451b9
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] task 6-19, data table — narrow table: caption wraps to four lines and the U and I columns sit close — wider columns or more cell padding.
 
 ## Checked
-- Delta: own 390 px capture from the built preview, solution open, fy8-6-L2-10: the new answer $\Delta U \approx 0{,}10\,\text{V}$ and its precision sentence.
-- The boxed answer, decimals and units render; the sentence wraps cleanly; no clipping, page width 390.
+- Delta: own element captures of the built preview (fi-easy) at 360 px, hints, feedback, answer and solution open: fy8-6-L2-11.
+- No KaTeX errors, card overflow or horizontal page overflow. No 1280 px capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

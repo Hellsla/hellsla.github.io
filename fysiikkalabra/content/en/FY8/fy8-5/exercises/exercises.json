@@ -149,6 +149,41 @@
       "answer": "State B ($-13.6\\,\\text{eV}$), state D ($-3.40\\,\\text{eV}$), state A ($-1.51\\,\\text{eV}$), state C ($-0.850\\,\\text{eV}$), state E ($-0.544\\,\\text{eV}$).",
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-5-L1-10",
+      "level": 1,
+      "text": "The electron of an atom can be compared to a guitar string. Only certain kinds of standing waves form on a string fixed at both ends. What does the comparison help us understand about the atom?",
+      "kind": [
+        "concept",
+        "model"
+      ],
+      "answer": "A bound electron can only be in certain wave forms, and each form has its own energy.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A bound electron can only be in certain wave forms, and each form has its own energy.",
+          "correct": true,
+          "feedback": "Correct. Only certain standing waves fit, so only certain energies are possible."
+        },
+        {
+          "text": "The electron vibrates back and forth around the nucleus like a string and can have any energy.",
+          "feedback": "Not all wavelengths are possible on a string either: the ends must be nodes."
+        },
+        {
+          "text": "The energy of the electron is larger the wider its wave vibrates, and the energy can change continuously.",
+          "feedback": "Think about what is restricted in the string: not how hard you pluck it but what kinds of antinodes fit on the string."
+        },
+        {
+          "text": "The electron travels around the nucleus on an orbit whose length can be anything.",
+          "feedback": "If any orbit would do, the energy could also be anything. Why would the spectrum of an atom then have only lines?"
+        }
+      ],
+      "figure": "fy8-5/kupumuodot",
+      "hints": [
+        "Why can one, two or three antinodes form on a string but not one and a half?"
+      ]
     }
   ],
   "level2": [
@@ -307,6 +342,40 @@
       "answer": 486,
       "unit": "nm",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-5-L2-10",
+      "level": 2,
+      "text": "The electron of a hydrogen atom moves from a state whose wave has two nodal surfaces in total to a state whose wave has no nodal surfaces. The energy levels of hydrogen are $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$. What happens in the transition?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The atom emits a photon whose energy is $12.1\\,\\text{eV}$.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The atom emits a photon whose energy is $12.1\\,\\text{eV}$.",
+          "correct": true,
+          "feedback": "Correct: two nodal surfaces means principal quantum number $n = 3$, and zero nodal surfaces means $n = 1$."
+        },
+        {
+          "text": "The atom absorbs a photon whose energy is $12.1\\,\\text{eV}$.",
+          "feedback": "The energy difference is right, but which state is higher? In a transition to a lower level, energy leaves the atom."
+        },
+        {
+          "text": "The atom emits a photon whose energy is $10.2\\,\\text{eV}$.",
+          "feedback": "Check the principal quantum number: there are $n - 1$ nodal surfaces. What is $n$ when there are two nodal surfaces?"
+        },
+        {
+          "text": "The atom emits a photon whose energy is $1.89\\,\\text{eV}$.",
+          "feedback": "This is a transition to the level $n = 2$, whose wave has one nodal surface."
+        }
+      ],
+      "hints": [
+        "First work out the principal quantum number of each state from the number of nodal surfaces."
+      ]
     }
   ],
   "level3": [

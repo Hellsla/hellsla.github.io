@@ -494,3 +494,17 @@ Q &= (139.570 + 938.272 \\
 &= -535.452\,\text{MeV}
 \end{aligned}
 $$, so the kinetic energy of the pion pays for the mass of the new particles.
+
+## fy8-15-L1-11
+**Asked:** what happens to the quarks in beta minus decay
+
+**Principle:** In beta minus decay a neutron changes into a proton through the weak interaction.
+
+**Model answer:** A neutron consists of the quarks $udd$ and a proton of the quarks $uud$, so one $d$ quark changes into a $u$ quark. This produces a $W^-$ boson, which immediately changes into an electron and an electron antineutrino. The other two quarks do not take part.
+
+## fy8-15-L2-09
+**Asked:** why the charge of the mediator particle is positive
+
+**Principle:** In beta plus decay a proton of the nucleus changes into a neutron, and charge is conserved.
+
+**Model answer:** A proton $uud$ changes into a neutron $udd$, so one $u$ quark changes into a $d$ quark. The charge of the quark changes from $+\tfrac{2}{3}e$ to $-\tfrac{1}{3}e$, that is, it decreases by $e$. Charge is conserved, so the charge of the mediator particle is $+e$. The mediator particle is a $W^+$ boson, which changes into a positron and a neutrino. The atomic number of the nucleus decreases by one.

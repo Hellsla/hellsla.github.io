@@ -125,6 +125,41 @@
           "feedback": "Here the activity is assumed to change steadily with time. Every half-life, however, halves the activity that remains. In addition, at the time $t = 0$ the expression would give zero instead of $A$."
         }
       ]
+    },
+    {
+      "id": "fy8-14-L1-10",
+      "level": 1,
+      "text": "In PET imaging, two detectors on opposite sides of the ring each detect a $511\\,\\text{keV}$ photon at almost the same moment, that is, in coincidence. The device does not measure the difference between the arrival times of the photons. What can the device conclude from this one pair of detections?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The annihilation happened somewhere on the line segment between these two detectors.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The annihilation happened somewhere on the line segment between these two detectors.",
+          "correct": true,
+          "feedback": "Correct. One pair of detections gives a line of response, and the image is built from millions of lines."
+        },
+        {
+          "text": "The annihilation happened exactly halfway between the detectors.",
+          "feedback": "The photons hit the same detectors wherever on the segment they started from."
+        },
+        {
+          "text": "The tracer has accumulated next to the detector that received the stronger signal.",
+          "feedback": "Both photons have the same energy, $511\\,\\text{keV}$. The strength of the signal tells nothing about the position."
+        },
+        {
+          "text": "The place of the annihilation is known exactly, because the photons leave in opposite directions.",
+          "feedback": "The directions give the line, but not where on it the annihilation happened."
+        }
+      ],
+      "figure": "fy8-14/koinsidenssi",
+      "hints": [
+        "Draw a straight line. Choose several points on it, and from each point draw two photons leaving in opposite directions."
+      ]
     }
   ],
   "level2": [
@@ -284,6 +319,35 @@
       "answer": 330,
       "unit": "min",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-14-L2-10",
+      "level": 2,
+      "text": "The detectors A and B of a PET device are on opposite sides of the ring, $80\\,\\text{cm}$ apart. An annihilation happens on the segment between them, $22\\,\\text{cm}$ from detector A. Light travels $30\\,\\text{cm}$ in a nanosecond. How much earlier does detector A detect its photon than detector B? Give your answer in nanoseconds.",
+      "kind": [
+        "model"
+      ],
+      "answer": 1.2,
+      "unit": "ns",
+      "tolerance": 0.04,
+      "mistakes": [
+        {
+          "value": 0.73,
+          "feedback": "This is the time in which a photon travels to detector A. The difference between the two arrival times is asked."
+        },
+        {
+          "value": 1.9,
+          "feedback": "This is the time in which a photon travels to detector B. Subtract the travel time of the photon of A from it."
+        },
+        {
+          "value": 0.6,
+          "feedback": "You included only the distance of the source from the midpoint of the segment. How much longer is the path of B's photon than that of A's photon?"
+        }
+      ],
+      "figure": "fy8-14/saapumisero",
+      "hints": [
+        "First calculate how far each photon travels."
+      ]
     }
   ],
   "level3": [

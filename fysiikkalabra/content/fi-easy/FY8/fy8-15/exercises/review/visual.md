@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 86d1f1fd7d151d28
+CONTENT-HASH: bb122d66e8ce8b0b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 15-22 and 15-23 solutions, open-exercises-L3-1280 (text not in this diff): after the boxed answer the explanation starts on its own line with a semicolon ("; vähennys …") — write the explanation as a sentence of its own: "**Vastaus:** $0{,}797\,\text{MeV}$. Vähennys …".
+- [Minor] fy8-15-L1-11, feedback of the proton option (unchanged text, not visible in the capture) — "Miinus-hajoamisessa" — "Beeta miinus -hajoamisessa".
 
 ## Checked
-- Delta: all L2 and L3 open-exercise captures at 1280 (37,841 MeV answer, Omegabaryoni, vety-ytimeen, antileptoni, particle table); figure description diff read.
+- Delta: open-exercises-1280-7 (fy8-15-L1-11: task, options, selected feedback, hint, answer, solution).
+- The new hint "millaiseksi kvarkiksi?" is clear and natural; layout is intact.
+- The 360 px layout rests on the packet's clean check_layout result.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

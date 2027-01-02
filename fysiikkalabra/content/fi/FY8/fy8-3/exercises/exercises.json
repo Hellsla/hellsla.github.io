@@ -340,6 +340,40 @@
           "feedback": "Kaava toimii vain SI-yksiköillä: energia jouleina, massa kilogrammoina. Sijoittamalla $13{,}6$ saisi $5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus."
         }
       ]
+    },
+    {
+      "id": "fy8-3-L2-11",
+      "level": 2,
+      "text": "Opiskelija sanoo: ”Bohrin malli on osoittautunut vääräksi, joten myös sen antamat vetyatomin energiatasot ovat vääriä.” Miten väite pitäisi korjata?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Kiertoradat eivät pidä paikkaansa, mutta vedyn energiatasot vastaavat mittauksia ja ovat samat myös aaltomekaanisessa atomimallissa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kiertoradat eivät pidä paikkaansa, mutta vedyn energiatasot vastaavat mittauksia ja ovat samat myös aaltomekaanisessa atomimallissa.",
+          "correct": true,
+          "feedback": "Oikein. Malli on välivaihe: energiatasot säilyvät, kiertoradat jäävät pois."
+        },
+        {
+          "text": "Opiskelija on oikeassa: kun kiertoradat hylättiin, myös energiatasot korvattiin aaltomekaniikassa erisuuruisilla.",
+          "feedback": "Spektriviivoista mitatut energiatasot ovat samat kuin Bohrin laskemat. Mikä mallista sitten on hylätty?"
+        },
+        {
+          "text": "Vain perustilan energia pitää paikkansa, mutta viritystilojen energiat ovat mittausten mukaan toiset.",
+          "feedback": "Spektriviivat syntyvät myös siirtymistä viritystilojen välillä. Vastaavatko ne Bohrin laskemia energioita?"
+        },
+        {
+          "text": "Energiatasot pitävät paikkansa, joten myös elektronin kiertoratojen täytyy olla todellisia.",
+          "feedback": "Oikea ennuste ei todista koko kuvaa oikeaksi. Miten elektronin paikkaa nykyään kuvataan?"
+        }
+      ],
+      "hints": [
+        "Erota toisistaan, mitä Bohrin malli ennusti ja millaisen kuvan se antoi elektronin liikkeestä."
+      ]
     }
   ],
   "level3": [

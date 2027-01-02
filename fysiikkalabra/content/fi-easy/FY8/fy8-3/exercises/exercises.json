@@ -340,6 +340,40 @@
           "feedback": "Kaava toimii vain SI-yksiköillä: energia jouleina ja massa kilogrammoina. Jos sijoittaa luvun $13{,}6$, tulee $5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus."
         }
       ]
+    },
+    {
+      "id": "fy8-3-L2-11",
+      "level": 2,
+      "text": "Opiskelija sanoo: ”Bohrin malli on osoittautunut vääräksi. Siksi myös sen antamat vetyatomin energiatasot ovat vääriä.” Miten väite pitäisi korjata?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Kiertoradat eivät pidä paikkaansa. Vedyn energiatasot ovat kuitenkin samat kuin mittauksissa, ja ne ovat samat myös aaltomekaanisessa atomimallissa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kiertoradat eivät pidä paikkaansa. Vedyn energiatasot ovat kuitenkin samat kuin mittauksissa, ja ne ovat samat myös aaltomekaanisessa atomimallissa.",
+          "correct": true,
+          "feedback": "Oikein. Malli on välivaihe: energiatasot säilyvät, kiertoradat jäävät pois."
+        },
+        {
+          "text": "Opiskelija on oikeassa: kiertoradat hylättiin, ja samalla aaltomekaniikka korvasi energiatasot erisuuruisilla.",
+          "feedback": "Spektriviivoista mitatut energiatasot ovat samat kuin Bohrin laskemat. Mikä mallista sitten on hylätty?"
+        },
+        {
+          "text": "Vain perustilan energia pitää paikkansa. Viritystilojen energiat ovat mittausten mukaan toiset.",
+          "feedback": "Spektriviivoja syntyy myös, kun elektroni siirtyy viritystilasta toiseen. Ovatko näiden tilojen energiat samat kuin Bohrin laskemat?"
+        },
+        {
+          "text": "Energiatasot pitävät paikkansa, joten myös elektronin kiertoratojen täytyy olla todellisia.",
+          "feedback": "Oikea ennuste ei todista, että koko kuva on oikea. Miten elektronin paikkaa kuvataan nykyään?"
+        }
+      ],
+      "hints": [
+        "Erota kaksi asiaa: mitä Bohrin malli ennusti ja millaisen kuvan se antoi elektronin liikkeestä."
+      ]
     }
   ],
   "level3": [

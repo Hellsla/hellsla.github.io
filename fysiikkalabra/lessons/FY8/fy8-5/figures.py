@@ -297,10 +297,24 @@ def opt_kumpu(): return _dist_option("fy85-opt-kumpu", _DP + "Pehmeä kumpu, jok
 def opt_laskeva(): return _dist_option("fy85-opt-laskeva", _DP + "Käyrä on korkeimmillaan kohdassa r = 0 ja laskee siitä koko ajan kohti nollaa.", fn=lambda r: 0.95 * math.exp(-r / 0.06))
 def opt_tasainen(): return _dist_option("fy85-opt-tasainen", _DP + "Käyrä on vaakasuora kohdasta r = 0 kohtaan 0,20 nm, ja sen jälkeen mittauksia ei ole.", pts=[(0, 0), (0, 0.5), (0.2, 0.5), (0.2, 0)])
 
+def antinodes():
+    """A task figure: one, two and three antinodes on a string; no atom and no energies."""
+    f = Fig("fy85-kupumuodot", 330, "Kitaran kieli, joka on kiinnitetty molemmista päistään, kolmessa seisovan aallon muodossa: yksi kupu, kaksi kupua ja kolme kupua. Katkoviiva näyttää kielen toisen ääriasennon.")
+    x0, x1, A = 150, 560, 34
+    for k, y in ((1, 60), (2, 165), (3, 270)):
+        for sgn, dash in ((1, None), (-1, "8 6")):
+            pts = [f"{n(x0 + (x1 - x0) * i / 150)},{n(y - sgn * A * math.sin(math.pi * k * i / 150))}" for i in range(151)]
+            f.path("M" + " L".join(pts), stroke=COLD, w=3.5 if sgn > 0 else 2.5, extra=f'stroke-dasharray="{dash}"' if dash else "")
+        for x in (x0, x1): f.rect(x - 5, y - 26, 10, 52, INK)
+        f.tex(128, y, r"\text{%d %s}" % (k, "kupu" if k == 1 else "kupua"), "end")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "string": string_modes, "nodes": orbital_nodes, "cloud": cloud_panels, "levels": levels, "levels-n4": levels_n4,
-           "opt-piikki": opt_piikki, "opt-kumpu": opt_kumpu, "opt-laskeva": opt_laskeva, "opt-tasainen": opt_tasainen}
+           "opt-piikki": opt_piikki, "opt-kumpu": opt_kumpu, "opt-laskeva": opt_laskeva, "opt-tasainen": opt_tasainen, "kupumuodot": antinodes}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "kupumuodot": "safe: a string with one, two and three antinodes",
     "string": "safe: three standing waves of a string with 0, 1 and 2 nodes",
     "nodes": "safe: cross-sections of 1s, 2s and 2p with their nodes",
     "cloud": "reveals: 90 % of the hits lie inside the 1s boundary of radius 0,14 nm",

@@ -597,3 +597,9 @@ $d = 12\,\text{mm} \cdot 5.6439 = 67.73\,\text{mm}$
 
 **Reasonableness:** Five half-value thicknesses ($60\,\text{mm}$) give the fraction $\tfrac{1}{32}$ and six ($72\,\text{mm}$) give $\tfrac{1}{64}$. The fraction $\tfrac{1}{50}$ lies between them, so the thickness must be between $60\,\text{mm}$ and $72\,\text{mm}$; $68\,\text{mm}$ fits.
 
+## fy8-12-L2-10
+**Asked:** why DNA is most often damaged indirectly
+
+**Principle:** Ionisation breaks chemical bonds either directly in the DNA or through water molecules.
+
+**Model answer:** Most of a cell is water, so ionisations usually happen in water molecules. They produce very reactive radicals, which damage the DNA. The cell repairs most of the damage, but unrepaired or wrongly repaired damage can kill the cell or change its genome.

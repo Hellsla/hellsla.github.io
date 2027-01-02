@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 12e62ea559ec5535
+CONTENT-HASH: b46ed008d31d976d
+SCOPE: delta added-exercise from 12e62ea559ec5535 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY8/fy8-6/exercises/exercises.json:394 — close to L2-05 (same table-to-threshold-voltage method, other colour). — Acceptable as extra practice; a later revision could vary the skill (e.g. judge which points belong to the fit).
 
 ## Checked
-- Delta review of the changed lines only; no captures opened (plain prose changes).
-- L2-10: the answer about 0.10 V with its precision reason is followable and agrees with the task (answer 0.095 V, relative tolerance 0.1 accepts 0.10 V).
-- The calculator value 0.095 V is still shown, so the reasonableness line that uses it stays consistent.
+- fy8-6-L2-11: data, slope, 2,65 V, mistake values, solution steps.
+- Fit with the set: no repeat of the worked example.
+- 1280 px capture of the added task(s): nothing clipped.

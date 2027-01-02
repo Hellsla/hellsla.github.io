@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 86d1f1fd7d151d28
+CONTENT-HASH: bb122d66e8ce8b0b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: L2-02's answer and rounding reason, spelling of three words.
-- L2-02: 1115,683 − 938,272 − 139,570 = 37,841 MeV; thousandths fit masses given to 0,001 MeV; tolerance 0,005 still accepts 37,84. The mistake 177,4 is the pion's mass left out.
-- "Antileptoni eli positroni" with q = +1, B = 0, L = −1: right for ν̄ₑ + p → n + e⁺.
-- "Omegabaryoni" and "vety-ytimeen": the physics is unchanged.
-- answers.py: all 19 numeric answers within tolerance; answers and mistake values the same as in fi.
-- Hash the same at the start and the end.
+- Round 3, delta: the L1-11 hint only; the other tasks stand on the earlier PASS.
+- L1-11 hint: "millaiseksi kvarkiksi" asks what the quark turns into; udd → uud gives d → u, which is the correct option.
+- L1-11 hint: the quark contents of the neutron and the proton are right, and the hint does not state the answer.
+- L1-11: still exactly one correct option, identical to `answer`; charge balance d → u + W⁻ recomputed: −1/3 − 2/3 = −1.

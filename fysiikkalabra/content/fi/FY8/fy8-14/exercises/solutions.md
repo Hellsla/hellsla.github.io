@@ -486,3 +486,27 @@ $$
 $$
 **Vastaus:** b) $t \approx 330\,\text{min}$ eli noin $5{,}5\,\text{h}$, kaksi merkitsevää numeroa, koska puoliintumisajan lukutarkkuus on noin $5\,\text{min}$. Kohdassa c) käyrä on kohdassa $t = 330\,\text{min}$ arvossa $60\,\text{MBq}$ (kolme puoliintumisaikaa: $480 \to 240 \to 120 \to 60$), joten tulokset täsmäävät.
 **Järkevyys:** Aktiivisuus pienenee suhteeseen $60 : 480 = 1 : 8 = \left(\tfrac{1}{2}\right)^3$, joten tarvitaan kolme puoliintumisaikaa. Aika $330\,\text{min}$ on kolme kertaa $110\,\text{min}$.
+
+## fy8-14-L1-10
+**Kysytty:** mitä yksi havaintopari kertoo lähteen paikasta
+
+**Periaate:** Annihilaation fotonit lähtevät lähes vastakkaisiin suuntiin, joten ne määräävät suoran, jolla annihilaatio tapahtui.
+
+**Mallivastaus:** Laite päättelee, että annihilaatio tapahtui jossakin ilmaisimien välisellä janalla. Koska aikaeroa ei mitata, annihilaatiokohtaa janalla ei saada selville. Tarvitaan paljon havaintolinjoja eri suunnista, jotta kuva voidaan laskea.
+
+## fy8-14-L2-10
+**Annettu:** ilmaisimien väli $L = 80\,\text{cm}$, etäisyys ilmaisimesta A $d_\text{A} = 22\,\text{cm}$, valon nopeus $c = 30\,\tfrac{\text{cm}}{\text{ns}}$
+
+**Kysytty:** saapumisaikojen ero $\Delta t$
+
+**Periaate:** Fotonit lähtevät samalla hetkellä vastakkaisiin suuntiin, joten saapumisaikojen ero johtuu matkojen erosta.
+
+**Kaava:** $d_\text{B} = L - d_\text{A}$ ja $\Delta t = \tfrac{d_\text{B} - d_\text{A}}{c}$.
+
+**Muunnokset:** Ei tarvita: matkat ovat senttimetreinä ja nopeus senttimetreinä nanosekunnissa.
+
+**Sijoitus:** $d_\text{B} = 80\,\text{cm} - 22\,\text{cm} = 58\,\text{cm}$ ja $\Delta t = \tfrac{58\,\text{cm} - 22\,\text{cm}}{30\,\text{cm/ns}} = 1{,}2\,\text{ns}$.
+
+**Vastaus:** ilmaisin A havaitsee fotonin noin $1{,}2\,\text{ns}$ aiemmin.
+
+**Järkevyys:** A on lähempänä lähdettä, joten sen fotoni saapuu ensin. Koko $80\,\text{cm}$:n matkaan kuluu vain noin $2{,}7\,\text{ns}$, ja ero on sitä pienempi.

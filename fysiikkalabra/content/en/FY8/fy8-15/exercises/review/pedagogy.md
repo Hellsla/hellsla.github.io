@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8d75fd03af7e8250
+CONTENT-HASH: 8d326610f5ebbc8d
+SCOPE: delta added-exercise from 8d75fd03af7e8250 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: answer 37.841 MeV matches the data (1115.683 − 938.272 − 139.570); the solution reads well and 37.84 stays within tolerance. Hash unchanged.
+- Delta fy8-15-L1-11: quark-level beta minus decay as in the brief; distractors cover beta plus, ready-made electron and reversed quark change.
+- Delta fy8-15-L2-09: charge conservation u to d plus W+; solution followable step by step.
+- No repeat of another task; captures unclipped.

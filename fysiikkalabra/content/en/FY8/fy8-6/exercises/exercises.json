@@ -389,6 +389,68 @@
       "answer": 0.095,
       "unit": "V",
       "tolerance": 0.1
+    },
+    {
+      "id": "fy8-6-L2-11",
+      "level": 2,
+      "text": "The current $I$ through a blue LED was measured at different voltages $U$ (example data).\n\nDraw a $(U, I)$ graph, fit a straight line to the points where $U \\ge 2.70\\,\\text{V}$, and determine the threshold voltage of the LED. Give your answer in volts to three significant figures.",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "answer": 2.65,
+      "unit": "V",
+      "tolerance": 0.008,
+      "mistakes": [
+        {
+          "value": 2.6,
+          "feedback": "This is the first voltage at which a current was observed. The threshold voltage is found by extending the line to the voltage axis."
+        },
+        {
+          "value": 2.7,
+          "feedback": "This is the first point of the straight part. Extend the line until the current is zero."
+        },
+        {
+          "value": 2.4,
+          "feedback": "At this voltage the meter does not yet show any current. The threshold voltage is determined from the straight part."
+        }
+      ],
+      "data": {
+        "caption": "Current of a blue LED at different voltages",
+        "columns": [
+          "$U$ (V)",
+          "$I$ (mA)"
+        ],
+        "rows": [
+          [
+            "2.40",
+            "0.0"
+          ],
+          [
+            "2.60",
+            "0.1"
+          ],
+          [
+            "2.70",
+            "1.0"
+          ],
+          [
+            "2.80",
+            "3.0"
+          ],
+          [
+            "2.90",
+            "5.0"
+          ],
+          [
+            "3.00",
+            "7.0"
+          ]
+        ]
+      },
+      "hints": [
+        "What is the current at the point where the extended line crosses the voltage axis?"
+      ]
     }
   ],
   "level3": [

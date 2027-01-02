@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2a00d19539cd444c
+CONTENT-HASH: 7868d1168a05d7f2
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 2a00d19539cd444c
 - none
 
 ## Checked
-batch delta review: item c) request clear; model answer c) covers meter, distance, background, dose and radiation type.
+- Diff only: "säteilyttää myöhemmin itse itseään" is natural Finnish; the distractor keeps the same misconception and its feedback still fits.

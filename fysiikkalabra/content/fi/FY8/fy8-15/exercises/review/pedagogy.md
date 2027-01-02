@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d19af66d212be419
+CONTENT-HASH: ef950d1ca83f60ee
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: d19af66d212be419
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+- Diff only: "Kasvaako vai pieneneekö protonien määrä ytimessä" is natural Finnish, asks the same thing and does not give the answer.

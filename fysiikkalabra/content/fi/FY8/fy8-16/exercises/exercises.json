@@ -296,6 +296,39 @@
       "answer": 146.8,
       "unit": "Mpc",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-16-L2-10",
+      "level": 2,
+      "text": "Vedessä on vetyä, ihmiskehossa hiiltä ja sormuksessa ehkä kultaa. Mikä kuvaus näiden ytimien pääasiallisesta synnystä on oikea?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Vety-ytimet syntyivät heti alkuräjähdyksen jälkeen, hiili tähtien heliumfuusiossa ja kulta pääosin neutronisieppauksessa.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Vety-ytimet syntyivät heti alkuräjähdyksen jälkeen, hiili tähtien heliumfuusiossa ja kulta pääosin neutronisieppauksessa.",
+          "correct": true,
+          "feedback": "Oikein: kulta on rautaa raskaampi, joten sitä ei synny fuusiossa, josta tähti saa energiaa."
+        },
+        {
+          "text": "Kaikkien kolmen ytimet syntyivät muutaman ensimmäisen minuutin aikana alkuräjähdyksen jälkeen.",
+          "feedback": "Ensimmäisten minuuttien fuusiossa syntyi käytännössä vain heliumia ja hyvin vähän muita kevyitä ytimiä. Protonit olivat olemassa jo ennen sitä."
+        },
+        {
+          "text": "Vety syntyi tähtien sisällä, ja hiili ja kulta syntyivät alkuräjähdyksessä ennen ensimmäisiä tähtiä.",
+          "feedback": "Vedyn ytimet ovat vanhimpia. Alkuräjähdyksessä hiiltä syntyi korkeintaan hivenen eikä kultaa lainkaan."
+        },
+        {
+          "text": "Hiili ja kulta syntyivät tähtien tavallisessa fuusiossa, joka vapauttaa energiaa raskaimpiin ytimiin asti.",
+          "feedback": "Fuusio vapauttaa energiaa vain rautaan ja nikkeliin asti. Mistä kulta silloin syntyy?"
+        }
+      ],
+      "hints": [
+        "Kuinka pitkälle tähtien fuusio voi jatkua, ja missä raskaammat ytimet syntyvät?"
+      ]
     }
   ],
   "level3": [

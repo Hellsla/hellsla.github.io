@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 55abf99dcac7424b
+CONTENT-HASH: ca9e5ec3fc4f7c1f
+SCOPE: delta added-exercise from 55abf99dcac7424b base 9c37f44451b9
 
 ## Blocking
 (none)
@@ -8,4 +9,8 @@ CONTENT-HASH: 55abf99dcac7424b
 (none)
 
 ## Checked
-batch delta review: judged from text only (packet diff; captures listed in shots.md do not exist here, none opened); changed wording and typography. Model answer c) covers the new request.
+- Delta: own element captures of the built preview (en) at 360 px, hints, feedback, answer and solution open: fy8-12-L2-10.
+- No KaTeX errors, card overflow or horizontal page overflow. No 1280 px capture.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

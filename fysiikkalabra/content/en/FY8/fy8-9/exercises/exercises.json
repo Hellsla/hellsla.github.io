@@ -139,6 +139,39 @@
           "feedback": "This curve is $A = A_0 e^{-t/T_{1/2}}$, that is, the decay constant has been taken as $\\tfrac{1}{T_{1/2}}$ without the factor $\\ln 2$. At the time $2.0\\,\\text{h}$ the activity is only about $290\\,\\text{kBq}$, although at the half-life it must be $400\\,\\text{kBq}$."
         }
       ]
+    },
+    {
+      "id": "fy8-9-L1-10",
+      "level": 1,
+      "text": "A sample contains a huge number of radioactive nuclei of the same isotope. Why does the number of remaining nuclei always halve in an equally long time, although the moment at which a single nucleus decays cannot be predicted?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Every remaining nucleus has the same probability of decaying in a given time, so about the same fraction decays in equal times.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Every remaining nucleus has the same probability of decaying in a given time, so about the same fraction decays in equal times.",
+          "correct": true,
+          "feedback": "Correct: a single decay is random, but in a large group the fraction is almost always the same."
+        },
+        {
+          "text": "The same number of nuclei always decays in equal times, no matter how many are left.",
+          "feedback": "If the same number of nuclei decayed in every half-life, the sample would run out in two half-lives. What stays the same: the number or the fraction?"
+        },
+        {
+          "text": "The nuclei age, so they decay in order of age, starting from the oldest.",
+          "feedback": "A nucleus does not age: one that has survived for a long time is as likely to decay as one just formed."
+        },
+        {
+          "text": "A decaying nucleus makes the neighbouring nuclei decay, so the decay proceeds at a steady pace.",
+          "feedback": "Nuclei decay independently of each other."
+        }
+      ],
+      "hints": [
+        "What stays the same for a single nucleus although time passes?"
+      ]
     }
   ],
   "level2": [
@@ -476,6 +509,40 @@
           "text": "The percentage $0.0117\\,\\%$ is inserted as the factor $0.0117$.",
           "feedback": "A percent means a hundredth: $0.0117\\,\\% = 1.17\\cdot10^{-4}$. With the factor $0.0117$ there would be a hundred times too many nuclei and the activity would be $4.4\\cdot10^{5}\\,\\text{Bq}$."
         }
+      ]
+    },
+    {
+      "id": "fy8-9-L2-12",
+      "level": 2,
+      "text": "A simulation has two samples of the same isotope, and both are followed for one half-life. The small sample has $20$ nuclei at the start, and $13$ remain ($65\\,\\%$). The large sample has $1\\,000\\,000$ nuclei at the start, and $500\\,300$ remain ($50.03\\,\\%$). What explains the difference?",
+      "kind": [
+        "reasoning",
+        "data"
+      ],
+      "answer": "Decay is random, and in a small group the fraction that decays varies relatively more.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Decay is random, and in a small group the fraction that decays varies relatively more.",
+          "correct": true,
+          "feedback": "Correct: the decay law tells what happens on average."
+        },
+        {
+          "text": "The half-life of the small sample is longer, because sparse nuclei decay more slowly.",
+          "feedback": "The half-life is a property of the isotope and does not depend on the size of the sample."
+        },
+        {
+          "text": "In the small sample the nuclei make each other decay less often than in the large sample.",
+          "feedback": "Nuclei decay independently of each other."
+        },
+        {
+          "text": "The result of the small sample is a measurement error, because exactly half always remains.",
+          "feedback": "On average half remains after one half-life. In a single trial the number can be larger or smaller."
+        }
+      ],
+      "hints": [
+        "Compare the fraction of heads when you toss a coin $20$ times and a million times."
       ]
     }
   ],

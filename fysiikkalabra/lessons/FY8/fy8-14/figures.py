@@ -273,10 +273,45 @@ def fdg():
     return f.svg()
 
 
+def coincidence():
+    """A task figure: two opposite detectors of the ring lit. No source, line or photon: they would show the answer."""
+    f = Fig("fy814-koinsidenssi", 400, "Kaavakuva, ei mittakaavassa: PET-laitteen ilmaisinrengas ja sen keskellä potilaan poikkileikkaus. Kaksi vastakkaista ilmaisinta on väritetty: kumpikin on havainnut 511 kiloelektronivoltin fotonin.")
+    C, R = (300, 196), 150
+    for d in range(36):
+        a0, a1 = 2 * math.pi * d / 36 + 0.02, 2 * math.pi * (d + 1) / 36 - 0.02
+        pts = [(C[0] + r * math.cos(a), C[1] + r * math.sin(a)) for a, r in ((a0, R), (a1, R), (a1, R + 16), (a0, R + 16))]
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts) + " Z", HEAT if d in (2, 20) else ALUMINIUM, INK, 1.5)
+    f.add(f'<ellipse cx="{C[0]}" cy="{C[1]}" rx="110" ry="82" fill="{TISSUE}" stroke="{INK}" stroke-width="2.5"/>')
+    for d, anchor, dx in ((2, "start", 12), (20, "end", -12)):
+        a = 2 * math.pi * (d + 0.5) / 36
+        f.tex(C[0] + (R + 16) * math.cos(a) + dx, C[1] + (R + 16) * math.sin(a), r"511\,\text{keV}", anchor, PHOTON)
+    return f.svg()
+
+
+def arrival():
+    """A task figure: A and B 80 cm apart, the annihilation 22 cm from A, drawn to scale; no times and no 58 cm."""
+    f = Fig("fy814-saapumisero", 250, "Ilmaisimet A ja B ovat 80 senttimetrin päässä toisistaan. Annihilaatio tapahtuu niiden välisellä janalla 22 senttimetrin päässä ilmaisimesta A, ja siitä lähtee kaksi fotonia vastakkaisiin suuntiin.")
+    xa, xb, y = 60, 540, 100
+    xs = xa + (xb - xa) * 22 / 80
+    f.line(xa, y, xb, y, MUTED, 1.5, "7 5")
+    for x, nm, ex in ((xa, "A", -22), (xb, "B", 0)):
+        f.rect(x + ex, y - 42, 22, 84, ALUMINIUM, INK, 2)
+        f.tex(x + ex + 11, y - 66, r"\text{%s}" % nm, "middle")
+    photon(f, xs - 10, y, xs - 100, y); photon(f, xs + 10, y, xs + 100, y)
+    f.circle(xs, y, 7, POSITRON, WHITE, 2)
+    for x0, x1, yy, label in ((xa, xs, 160, r"22\,\text{cm}"), (xa, xb, 214, r"80\,\text{cm}")):
+        f.arrow((x0 + x1) / 2, yy, x0, yy, INK, 2, 11); f.arrow((x0 + x1) / 2, yy, x1, yy, INK, 2, 11)
+        for x in (x0, x1): f.line(x, yy - 10, x, yy + 10, INK, 2)
+        f.tex((x0 + x1) / 2, yy - 18, label, "middle")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "rontgen": rontgen, "pet": pet, "sadehoito": sadehoito, "mittari": mittari, "kontrasti": kontrasti,
-           "kontrasti-points": kontrasti_points, "fdg": fdg}
+           "kontrasti-points": kontrasti_points, "fdg": fdg, "koinsidenssi": coincidence, "saapumisero": arrival}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "koinsidenssi": "safe: two opposite detectors of a PET ring lit, no source and no line",
+    "saapumisero": "safe: the source 22 cm from A on an 80 cm segment, no times",
     "hero": "decorative",
     "rontgen": "reveals: how an X-ray image arises: bone stops more photons and casts a lighter shadow on the detector",
     "pet": "reveals: e+ + e- -> two 511 keV photons at 180°; the source lies on the line between the two detectors",

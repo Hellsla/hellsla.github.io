@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b22429ac6ca2fbe4
+CONTENT-HASH: f10f1ef4cc8056a9
 
 ## Blocking
 
 ## Polish
-- none
+- None.
 
 ## Checked
-batch delta review: item c) request clear; model answer c) covers meter, distance, background, dose and radiation type.
+- fy8-12-L2-10 väärä vaihtoehto: "säteilyttää itse itseään" on oikeaa suomea.
+- Harhaanjohtavan vaihtoehdon virhe ja sen palaute sopivat yhä yhteen.

@@ -647,3 +647,9 @@ In part c) about $1.5$ million tonnes of coal would be needed: in nuclear reacti
 
 This nuclide would be safe in a couple of days, but the half-life of plutonium-239 is $24\,100\,\text{a}$, and the same decrease then takes about $240\,000\,\text{a}$. This is why long-lived waste is isolated in Onkalo.
 
+## fy8-11-L2-10
+**Asked:** whether the claim is true
+
+**Principle:** A claim about emissions is checked by comparing life-cycle emissions per kilowatt-hour produced.
+
+**Model answer:** Let us calculate the emissions of nuclear power as a share of those of coal power: $$\text{share} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0.015 = 1.5\,\%$$ The emissions of nuclear power are therefore about $1.5\,\%$ of the emissions of coal, so the claim is wrong. Nuclear power has other risks, such as spent fuel and rare serious accidents, but they are a different matter from climate emissions.
