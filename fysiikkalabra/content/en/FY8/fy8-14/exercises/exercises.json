@@ -141,7 +141,7 @@
         {
           "text": "The annihilation happened somewhere on the line segment between these two detectors.",
           "correct": true,
-          "feedback": "Correct. One pair of detections gives a line of detection, and the image is built from millions of lines."
+          "feedback": "Correct. One pair of detections gives a line of response, and the image is built from millions of lines."
         },
         {
           "text": "The annihilation happened exactly halfway between the detectors.",
@@ -153,7 +153,7 @@
         },
         {
           "text": "The place of the annihilation is known exactly, because the photons leave in opposite directions.",
-          "feedback": "The directions tell the line, not the point on the line."
+          "feedback": "The directions give the line, but not where on it the annihilation happened."
         }
       ],
       "figure": "fy8-14/koinsidenssi",

@@ -342,12 +342,12 @@
    "kind": [
     "reasoning"
    ],
-   "answer": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilen päästöistä.",
+   "answer": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilivoiman päästöistä.",
    "unit": "",
    "tolerance": 0.02,
    "choices": [
     {
-     "text": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilen päästöistä.",
+     "text": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilivoiman päästöistä.",
      "correct": true,
      "feedback": "Oikein: väite koskee ilmastovaikutusta, ja päästöjä voidaan verrata lukujen avulla."
     },

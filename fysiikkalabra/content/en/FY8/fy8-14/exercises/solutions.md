@@ -510,7 +510,7 @@ $$
 
 **Principle:** The annihilation photons leave in almost opposite directions, so they define the straight line on which the annihilation happened.
 
-**Model answer:** The device concludes that the annihilation happened somewhere on the segment between the detectors. Because the time difference is not measured, the point on the segment is not obtained. Many lines of detection from different directions are needed before an image can be computed.
+**Model answer:** The device concludes that the annihilation happened somewhere on the segment between the detectors. Because the time difference is not measured, the point on the segment is not obtained. Many lines of response from different directions are needed before an image can be computed.
 
 ## fy8-14-L2-10
 **Given:** distance between the detectors $L = 80\,\text{cm}$, distance from detector A $d_\text{A} = 22\,\text{cm}$, speed of light $c = 30\,\tfrac{\text{cm}}{\text{ns}}$
@@ -525,6 +525,6 @@ $$
 
 **Substitution:** $d_\text{B} = 80\,\text{cm} - 22\,\text{cm} = 58\,\text{cm}$ and $\Delta t = \tfrac{58\,\text{cm} - 22\,\text{cm}}{30\,\text{cm/ns}} = 1.2\,\text{ns}$.
 
-**Answer:** detector A detects its photon about $1.2\,\text{ns}$ earlier.
+**Answer:** detector A detects its photon about $1.2\,\text{ns}$ earlier, two significant figures like the distances $80\,\text{cm}$ and $22\,\text{cm}$.
 
 **Reasonableness:** A is closer to the source, so its photon arrives first. The whole $80\,\text{cm}$ takes only about $2.7\,\text{ns}$, and the difference is smaller than that.

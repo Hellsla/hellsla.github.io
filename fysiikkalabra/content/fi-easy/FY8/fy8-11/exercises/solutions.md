@@ -628,4 +628,4 @@ Siksi hiiltä tarvitaan noin $2{,}8$ miljoonaa kertaa enemmän massaa kuin uraan
 
 **Periaate:** Väite päästöistä tarkistetaan näin: verrataan koko elinkaaren päästöjä yhtä tuotettua kilowattituntia kohti.
 
-**Mallivastaus:** Lasketaan, kuinka suuri osa ydinvoiman päästöt ovat kivihiilivoiman päästöistä: $$\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilen päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet. Ne ovat kuitenkin eri asia kuin päästöt ilmastoon.
+**Mallivastaus:** Lasketaan, kuinka suuri osa ydinvoiman päästöt ovat kivihiilivoiman päästöistä: $$\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilivoiman päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet. Ne ovat kuitenkin eri asia kuin päästöt ilmastoon.

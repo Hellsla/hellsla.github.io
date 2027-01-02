@@ -624,4 +624,4 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Periaate:** Väite päästöistä tarkistetaan vertaamalla koko elinkaaren päästöjä tuotettua kilowattituntia kohti.
 
-**Mallivastaus:** Lasketaan ydinvoiman päästöjen osuus kivihiilivoiman päästöistä: $$\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilen päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet, mutta ne ovat eri asia kuin ilmastopäästöt.
+**Mallivastaus:** Lasketaan ydinvoiman päästöjen osuus kivihiilivoiman päästöistä: $$\text{osuus} = \dfrac{12\,\text{g/kWh}}{820\,\text{g/kWh}} \approx 0{,}015 = 1{,}5\,\%$$ Ydinvoiman päästöt ovat siis noin $1{,}5\,\%$ kivihiilivoiman päästöistä, joten väite on virheellinen. Ydinvoimalla on muita riskejä, kuten käytetty polttoaine ja harvinaiset vakavat onnettomuudet, mutta ne ovat eri asia kuin ilmastopäästöt.
