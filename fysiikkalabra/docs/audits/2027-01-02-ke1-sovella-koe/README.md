@@ -68,7 +68,7 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 
 ## Sivujen kuvat ja rivitys 360 px:llä (2027-01-02)
 
-`sivut/`: rakennetut sivut haaran `claude/125-ke1-rutiinit` (PR #2295, commit 08593444f) päällä, fi/en/fi-easy, 390 ja 1280 px; `-auki` = mallivastaukset auki. 1280 px:n kuvat on pienennetty puoleen.
+Sivujen kuvat toimitettiin opettajalle commitissa e950f70be; ne poistettiin haarasta, jotta ne eivät jää mainin historiaan (yhdistäminen squashina).
 
 Hyväksytyn tekstin jälkeiset muutokset, joilla sivut mahtuvat 360 px:n näytölle (`check_layout.py` läpäisee 360 ja 390 px):
 - Laskurivit on katkaistu useammalle riville; merkit, luvut ja yksiköt ovat samat.
@@ -79,3 +79,13 @@ Hyväksytyn tekstin jälkeiset muutokset, joilla sivut mahtuvat 360 px:n näytö
 
 Huomio: vastauslaatikko kehystää vain virkkeen ensimmäisen kaavan (esim. koe 7 a, "NaCl" erillään); tämä on yhteisen sivupohjan käytös, jota tässä PR:ssä ei muutettu.
 
+P310: en.wikipedia.org/wiki/GHS_precautionary_statements (oldid 1341404479, YK:n GHS) antaa muodon "Immediately call a POISON CENTER or doctor/physician." ja merkitsee lauseen vanhentuneeksi; CLP-asetuksen liitettä IV (legislation.gov.uk) ei saatu auki (HTTP 503), joten sivun muoto "POISON CENTER/doctor" on siitä yhä tarkistamatta.
+
+## Visuaalisen tarkastuksen korjaukset (hyväksytyn tekstin jälkeen)
+- Sovella 8 a ja d, en: vastaus alkaa sanoilla ("You need …", "Add …"), koska kaavalla alkava virke hajosi sivulla kahtia.
+- Koe 7 a: vastaus "NaCl:ssa on … CaCl₂:ssa …" → "Natriumkloridissa on … kalsiumkloridissa …" (fi-easy samoin, en "in sodium chloride … in calcium chloride"), ja koe 5 b: vastaus alkaa "Konsentraatio on …" (en "The concentration is …"); sama syy.
+- Sovella 3, fi-easy: "on saanut lisää protonin" → "on saanut yhden protonin lisää".
+- Koe 7 d, arviointikohdat: "Kirjoitin etiketin / käyttöturvallisuustiedotteen" → "Mainitsin …" (en "I wrote" → "I named").
+- Sovella 8 d: tarkistuksen jako "7,16 : 39,8" on murtolausekkeena, ja x:n kaava on omalla rivillään.
+
+Yhteisen sivupohjan huomio (ei muutettu tässä PR:ssä): järkevyysaskeleen laatikko puuttuu englanninkielisiltä sivuilta, koska `templates/site.css` valitsee vain `data-step=järkevyys`, kun englannin avain on `reasonableness` (`scripts/mathlayout.py` `steps_html`).

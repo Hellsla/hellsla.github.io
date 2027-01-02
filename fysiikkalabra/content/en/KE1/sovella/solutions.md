@@ -350,7 +350,7 @@ The whole mass of the cylinder is used as the mass of carbon dioxide. $20.7$ bot
 **Substitution:**
 $$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \\ &= \frac{18.0\,\%}{100\,\%} \cdot 40.0\,\text{kg} = 7.20\,\text{kg} \end{aligned}$$
 $$\begin{aligned} &m(\ce{H2O}) \\ &= m(\text{solution}) - m(\ce{NaCl}) \\ &= 40.0\,\text{kg} - 7.20\,\text{kg} = 32.8\,\text{kg} \end{aligned}$$
-**Answer:** $7.20\,\text{kg}$ of salt and $32.8\,\text{kg}$ of water are needed.
+**Answer:** You need $7.20\,\text{kg}$ of salt and $32.8\,\text{kg}$ of water.
 **Reasonableness:** The masses of salt and water add up to $40.0\,\text{kg}$.
 
 ### b)
@@ -383,12 +383,13 @@ $$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{mass percentage}(\ce{NaCl})}{1
 **Principle:** Adding salt increases both the mass of the dissolved salt and the mass of the whole solution.
 **Formula:** After the addition the mass percentage of salt is the target $18.0\,\%$, so
 $$\frac{m(\ce{NaCl}) + x}{m(\text{solution}) + x} = \dfrac{\text{target}}{100\,\%},$$
-from which $x = \dfrac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}}$.
+from which
+$$x = \dfrac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}}.$$
 **Conversions:** None are needed.
 **Substitution:**
 $$\begin{aligned} &x \\ &= \frac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}} \\ &= \frac{0.180 \cdot 38.5\,\text{kg} - 5.8923\,\text{kg}}{0.820} \\ &= 1.2655\,\text{kg} \end{aligned}$$
-**Answer:** $1.27\,\text{kg}$ of salt is added, three significant figures as in the results for the sample.
-**Reasonableness:** After the addition there is $7.16\,\text{kg}$ of salt and $39.8\,\text{kg}$ of brine, and $7.16 : 39.8 \approx 0.180$.
+**Answer:** Add $1.27\,\text{kg}$ of salt, three significant figures as in the results for the sample.
+**Reasonableness:** After the addition there is $7.16\,\text{kg}$ of salt and $39.8\,\text{kg}$ of brine, and $\dfrac{7.16}{39.8} \approx 0.180$.
 
 ### Yleisiä virheitä
 Only the mass of the salt is increased and the mass of the solution is kept at $38.5\,\text{kg}$. The mass percentage is calculated as $4.27\,\text{g} / (27.9\,\text{g} - 4.27\,\text{g})$. Millilitres are not converted into litres.

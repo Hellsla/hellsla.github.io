@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: aa745440b65c084f
+CONTENT-HASH: 7f86abebb49a1c0b
 
 ## Blocking
 None.
@@ -14,5 +14,7 @@ None.
 - `ke1-k3` a: the answer now reads "The molar mass of baking soda is 84.008 g/mol"; same value, correct (NaHCO3).
 - Molar masses of C3H8O3 (formula and calculation) and C12H22O11: the rows now break before the `+`, so each term stays together; the earlier polish item is fixed.
 - `ke1-k5`: "mass percentage (in the concentrate)" is now "mass percentage (concentrate)", in the formula and the calculation alike; the meaning is unchanged (45.0 % of the concentrate).
-- tasks.json is unchanged.
+- `ke1-k7` d: the criteria now say "I named" (label, safety data sheet); this fits the question, which asks for two sources. Points and all other task data are unchanged.
+- `ke1-k5` b: the answer now starts "The concentration is"; 0.997 mol/l is unchanged and recomputed.
+- `ke1-k7` a: the answer now names the substances in words (in sodium chloride / in calcium chloride); 17.1 mol and 18.0 mol per kilogram are still with the right salt.
 - Not checked: finished page layout. This review does not give the teacher's approval of safety texts.

@@ -85,7 +85,7 @@ Ajatellaan, että ”kemikaaliton” tarkoittaa turvallista. Uudelleen täytett�
 **Mallivastaus:** Natriumin ja kaliumin atomien energiatasojen erot ovat erilaiset, joten vapautuvien fotonien energiat ja värit ovat erilaiset. Violetti valo vastaa suurempaa energiaeroa kuin keltainen, joten kaliumin violetin valon fotonilla on suurempi energia.
 
 ### Yleisiä virheitä
-Ajatellaan, että positiivinen ioni on saanut lisää protonin. Violetin ja keltaisen valon energiat menevät sekaisin.
+Ajatellaan, että positiivinen ioni on saanut yhden protonin lisää. Violetin ja keltaisen valon energiat menevät sekaisin.
 
 ## ke1-s4
 
@@ -383,12 +383,13 @@ $$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{massaprosentti}(\ce{NaCl})}{10
 **Periaate:** Kun suolaa lisätään, sekä liuenneen suolan massa että koko liuoksen massa kasvavat.
 **Kaava:** Lisäyksen jälkeen suolan massaprosentti on tavoite $18{,}0\,\%$, joten
 $$\frac{m(\ce{NaCl}) + x}{m(\text{liuos}) + x} = \dfrac{\text{tavoite}}{100\,\%},$$
-josta $x = \dfrac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}}$.
+josta
+$$x = \dfrac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}}.$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
 $$\begin{aligned} &x \\ &= \frac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} \\ &= 1{,}2655\,\text{kg} \end{aligned}$$
 **Vastaus:** Suolaa lisätään $1{,}27\,\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten näytteen tuloksissa.
-**Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja $7{,}16 : 39{,}8 \approx 0{,}180$.
+**Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja $\dfrac{7{,}16}{39{,}8} \approx 0{,}180$.
 
 ### Yleisiä virheitä
 Vain suolan massaa kasvatetaan, ja liuoksen massa pidetään $38{,}5\,\text{kg}$:na. Massaprosentti lasketaan $4{,}27\,\text{g} / (27{,}9\,\text{g} - 4{,}27\,\text{g})$. Millilitroja ei muunneta litroiksi.

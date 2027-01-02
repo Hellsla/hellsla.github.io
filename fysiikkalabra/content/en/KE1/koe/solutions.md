@@ -205,7 +205,7 @@ $$\begin{aligned} &\text{mass percentage}(\ce{C3H8O3}) \\ &= \frac{m(\ce{C3H8O3}
 $$\begin{aligned} &M(\ce{C3H8O3}) \\ &= 3 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \\ &= 3 \cdot 12.01\,\text{g/mol} \\ &\quad + 8 \cdot 1.008\,\text{g/mol} \\ &\quad + 3 \cdot 16.00\,\text{g/mol} \\ &= 92.094\,\text{g/mol} \end{aligned}$$
 $$\begin{aligned} &V \\ &= \frac{m(\text{solution})}{\rho} = \frac{1000.0\,\text{g}}{1.02\,\text{g/}\textsf{ml}} \\ &= 980.39\,\textsf{ml} = 0.98039\,\textsf{l} \end{aligned}$$
 $$\begin{aligned} c(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{M(\ce{C3H8O3}) \cdot V} \\ &= \frac{90.0\,\text{g}}{92.094\,\text{g/mol} \cdot 0.98039\,\textsf{l}} \\ &= 0.9968\,\text{mol/}\textsf{l} \end{aligned}$$
-**Answer:** $c(\ce{C3H8O3}) = 0.997\,\text{mol/}\textsf{l}$, three significant figures as in the mass $90.0\,\text{g}$ and the density.
+**Answer:** The concentration is $c(\ce{C3H8O3}) = 0.997\,\text{mol/}\textsf{l}$, three significant figures as in the mass $90.0\,\text{g}$ and the density.
 **Reasonableness:** $90\,\text{g}$ of glycerol is just under a mole, and there is just under a litre of solution.
 
 ### c)
@@ -320,7 +320,7 @@ $$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/m
 $$\begin{aligned} &M(\ce{CaCl2}) \\ &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \\ &= 40.08\,\text{g/mol} \\ &\quad + 2 \cdot 35.45\,\text{g/mol} \\ &= 110.98\,\text{g/mol} \end{aligned}$$
 $$\begin{aligned} &n(\ce{NaCl}) \\ &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} = \frac{1000\,\text{g}}{58.44\,\text{g/mol}} \\ &= 17.11\,\text{mol} \\ &n(\ce{Cl-}) \\ &= n(\ce{NaCl}) = 17.11\,\text{mol} \end{aligned}$$
 $$\begin{aligned} &n(\ce{CaCl2}) \\ &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1000\,\text{g}}{110.98\,\text{g/mol}} \\ &= 9.01063\,\text{mol} \\ &n(\ce{Cl-}) \\ &= 2 \cdot n(\ce{CaCl2}) \\ &= 2 \cdot 9.01063\,\text{mol} \\ &= 18.02\,\text{mol} \end{aligned}$$
-**Answer:** There are $17.1\,\text{mol}$ of chloride ions per kilogram in $\ce{NaCl}$ and $18.0\,\text{mol}$ in $\ce{CaCl2}$.
+**Answer:** There are $17.1\,\text{mol}$ of chloride ions per kilogram in sodium chloride and $18.0\,\text{mol}$ in calcium chloride.
 **Reasonableness:** The molar mass of calcium chloride is almost twice as large, but it has two chloride ions, so the results are close to each other.
 
 ### b)
