@@ -159,7 +159,7 @@
       },
       {
        "text": "Varaus on negatiivinen, ja voima osoittaa varauksesta poispäin.",
-       "feedback": "Merkki on oikein. Voima positiiviseen testivaraukseen osoittaa kuitenkin nuolten suuntaan eli varausta kohti."
+       "feedback": "Merkki on oikein. Positiiviseen testivaraukseen kohdistuva voima osoittaa kuitenkin nuolten suuntaan eli varausta kohti."
       },
       {
        "text": "Varaus on positiivinen, ja voima osoittaa varauksesta poispäin.",

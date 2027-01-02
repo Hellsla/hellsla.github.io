@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0cc39083dfad7dc1
+CONTENT-HASH: 09d1c2fd1ded11be
+SCOPE: delta added-exercise from 0cc39083dfad7dc1 base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-1-L1-11 feedback of the correct option — "ympyrä ja risti on lamppu" reads as two things — "ympyrä, jonka sisällä on risti, on lamppu".
 
 ## Checked
-Batch delta review of the FY6 language pass: the task, feedback and solution rows (lamp terminals, short circuit, charge estimate). The rest stands on the previous PASS.
+- Delta: open-exercises-1280-8/9 (task 1-11: figure, all options, one feedback, hint, answer, solution); own 360 px capture of the task and figure.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

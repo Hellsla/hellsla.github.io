@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7156af554eb90bfb
+CONTENT-HASH: da6dadd79be9dd46
+SCOPE: delta added-exercise from 7156af554eb90bfb base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-8-L2-10, feedback on the skin-current option — "johdin ja paristo kuumenevat": the task has keys, no wire — "Vaara on se, että paristo ja avaimet kuumenevat."
 
 ## Checked
-Batch delta review of the FY6 language pass: the electrical-energy wording in exercises.json and solutions.md. No captures; judged from diff and text. The rest stands on the previous PASS.
+- Own captures of fy6-8-L2-10 from the built fi-easy preview at 360 and 1280 px, with all feedback, hint, answer and solution open; no horizontal overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

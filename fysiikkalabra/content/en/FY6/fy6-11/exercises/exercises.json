@@ -362,7 +362,7 @@
       },
       {
        "text": "The force of the positive plate grows as much as the force of the negative plate decreases, so the sum does not change.",
-       "feedback": "The force caused by neither large plate hardly depends on the distance, so there is no change to be compensated."
+       "feedback": "The force caused by either large plate hardly depends on the distance, so there is no change to compensate for."
       },
       {
        "text": "The direction of the field is the same everywhere between the plates, so the magnitude of the force is also the same everywhere.",

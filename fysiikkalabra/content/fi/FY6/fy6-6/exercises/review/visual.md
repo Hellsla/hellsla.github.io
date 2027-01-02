@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 47a30d63e61a540d
+VERDICT: FAIL
+CONTENT-HASH: 2f18a2808427505f
 
 ## Blocking
-None.
+- [Major] fy6-6-L2-10 solution, Annettu (open-exercises-L2-1280-11) — renders "…t = 600 s ja t = 900 s 56 °C": the temperature sticks to the second time and reads as a broken expression — "teho $P = 0{,}50\,\text{W}$, lämpötila $56\,{}^\circ\text{C}$ hetkillä $t = 600\,\text{s}$ ja $t = 900\,\text{s}$".
 
 ## Polish
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections (fi): feedback on the unit of time when the power is in watts (row 56). Read in context. The rest stands on the previous PASS.
+- Delta: open-exercises-1280-7/8 (task 6-9), L2-1280-10/11 (task 6-19, data table, solution); own 360 px capture of 6-19.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -357,7 +357,7 @@
      "choices": [
       {
        "text": "Lähimmät varaukset vaikuttavat nyt voimakkaammin. Yhä useamman varauksen voima osoittaa kuitenkin lähes sivulle, ja sivuttaiset osat kumoavat toisensa.",
-       "feedback": "Oikein: lähimpien varausten vaikutus kasvaa. Samalla yhä useamman varauksen voimasta suurempi osa suuntautuu sivulle ja kumoutuu. Laajalla levyllä nämä muutokset tasapainottavat toisensa.",
+       "feedback": "Oikein: lähimpien varausten vaikutus kasvaa. Samalla yhä useamman varauksen voima osoittaa entistä enemmän sivulle, ja sivuttaiset osat kumoavat toisensa. Laajalla levyllä nämä muutokset tasapainottavat toisensa.",
        "correct": true
       },
       {

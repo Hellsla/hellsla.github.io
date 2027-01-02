@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 507bd2d189ef8ab4
+VERDICT: FAIL
+CONTENT-HASH: 882a9b5a91c32daf
 
 ## Blocking
-None.
+- [Major] figure `fy6-1/task-loop` (task fy6-1-L1-11), description (aria-label) — it says only "on the top side a switch", not whether it is open or closed, although every option turns on that — a student who cannot see the figure cannot answer — add the drawn state without naming it: "a switch whose lever is raised and does not touch the right-hand contact" (same in the Finnish source description: "kytkin, jonka vipu on ylhäällä irti toisesta koskettimesta").
 
 ## Polish
-- [Minor] open solutions 1-4, 1-19 — 'Reasonableness' lacks the accented box of the Finnish page (earlier finding, shared component).
+- [Minor] fy6-1-L1-11 feedback: "the lever of the open switch is lifted off" → "the lever of the switch is raised, so it does not touch the contact".
 
 ## Checked
-Batch delta review of the FY6 language pass: only Finnish figures.json keys changed; new keys match figures.py strings or labels, English values and alt texts still say ammeter/voltmeter. No captures; judged from diff and text. The rest stands on the previous PASS.
+Delta: added tasks fy6-1-L1-11. Own card captures of the current English preview at 390 px (also 1280 px), feedback, hint and solution open; figure descriptions read where there is a figure. Overflow and KaTeX errors probed at 360/390/1280 px: none. Rest of the set stands on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 3

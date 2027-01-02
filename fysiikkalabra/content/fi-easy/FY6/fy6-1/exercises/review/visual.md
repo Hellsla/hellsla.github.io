@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 74119c2b16a6e81d
+CONTENT-HASH: 9de2a3689fa5895b
+SCOPE: delta added-exercise from 74119c2b16a6e81d base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,7 +9,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: only Finnish figures.json keys changed; new keys match, plain-Finnish labels and alt texts still say ampeerimittari/volttimittari, as the exercise text does. No captures; judged from diff and text. The rest stands on the previous PASS.
+- Own captures of fy6-1-L1-11 (circuit figure task-loop) from the built fi-easy preview at 360 and 1280 px, with all feedback, hint, answer and solution open; no horizontal overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

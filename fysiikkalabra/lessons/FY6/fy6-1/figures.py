@@ -425,7 +425,7 @@ def task_switch():
 
 # --- task figure (work queue 115.B, B 1267) ------------------------------------------------------------
 def task_loop():
-    f = Fig("fy61-task-loop", 250, "Kytkentäkaavio, yksi suorakulmainen silmukka. Vasemmalla sivulla on paristo, yläsivulla kytkin, "
+    f = Fig("fy61-task-loop", 250, "Kytkentäkaavio, yksi suorakulmainen silmukka. Vasemmalla sivulla on paristo, yläsivulla kytkin, jonka vipu on toisesta päästä irti, "
             "oikealla sivulla suorakulmion muotoinen komponentti ja alasivulla ympyrä, jonka sisällä on risti.", width=360)
     L, R, T, B = 60, 300, 60, 200
     wire(f, [(L, T), (R, T), (R, B), (L, B), (L, T)])

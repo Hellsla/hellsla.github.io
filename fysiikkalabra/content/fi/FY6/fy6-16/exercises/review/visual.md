@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: d5969d1e90538cf3
+CONTENT-HASH: cd530da747895ac4
+SCOPE: delta added-exercise from d5969d1e90538cf3 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,7 +9,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the answer-box instruction (five places), feedback and the charging solutions. The rest stands on the previous PASS.
+- Delta: open-exercises-L2-1280-10/11/12 (new task: question, options, feedback, hint, answer, whole solution).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

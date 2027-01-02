@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b6ec9d4e320ba5fe
+CONTENT-HASH: 6f20e295bf501bbf
+SCOPE: delta added-exercise from b6ec9d4e320ba5fe base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-16-L2-10 distractor: "but it accumulates in the same spot" → "but the energy builds up in the same spot" (a power does not accumulate).
 
 ## Checked
-Batch delta review of the FY6 language pass: the charging-cable power question. No captures; judged from diff and text. The rest stands on the previous PASS.
+Delta: added tasks fy6-16-L2-10. Own card captures of the current English preview at 390 px (also 360 px), feedback, hint and solution open; figure descriptions read where there is a figure. Overflow and KaTeX errors probed at 360/390/1280 px: none. Rest of the set stands on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

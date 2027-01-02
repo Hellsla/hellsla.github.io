@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ff6a97e5480f9c94
+CONTENT-HASH: eaa2de0b514a14b5
+SCOPE: delta added-exercise from ff6a97e5480f9c94 base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:478 (L2-12) — "pieni negatiivinen testivaraus": the glossary defines testivaraus as a small positive charge (term of fy6-11), and a later chapter uses that definition — "pieni negatiivinen varaus" (also in the feedback and the solution) avoids the conflict.
 
 ## Checked
-- Batch delta review of the FY6 language pass, content corrections B 1220: row 60: the note on the rounding of the constant is right; the answer is unchanged.
-- The rest stands on the previous PASS and was not read again.
+- L1-10: arrows towards the charge, so it is negative and the force on a positive test charge points towards it; one correct sign-and-direction pair.
+- L1-11: the field of a positive point charge is radial and exists between the drawn lines; force straight away from the charge. All three wrong options are wrong, feedback right.
+- L2-12: at the midpoint the field points from +Q to −Q; +Q attracts and −Q repels the negative charge, both towards +Q, so the effects add.
+- Figures rendered: task-field-unsigned has 8 inward arrows and a neutral grey sphere (no sign given away); task-field-p has P off both neighbouring lines, nearer one, as described; task-dipole has lines from + to −, symmetric, with the midpoint on the straight line.
+- Scope: the field of point charges stays qualitative, as the slot requires.
+- The other exercises were not read again (unchanged since the previous PASS).
