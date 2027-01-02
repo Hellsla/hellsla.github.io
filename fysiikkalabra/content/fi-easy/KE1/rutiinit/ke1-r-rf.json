@@ -10,7 +10,7 @@
     "**Periaate.** $R_\\text{f}$ kertoo, kuinka suuren osan liuottimen matkasta aine on kulkenut.",
     "**Kaava.** $R_\\text{f}=\\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}}$",
     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa, koska molemmat matkat ovat senttimetreinä.",
-    "**Sijoitus.** $R_\\text{f}=\\dfrac{ {{sa}}\\,\\text{cm} }{ {{sl}}\\,\\text{cm} }$",
+    "**Sijoitus.** $$\\begin{aligned} R_\\text{f} &= \\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}} \\\\ &= \\dfrac{{{sa}}\\,\\text{cm}}{{{sl}}\\,\\text{cm}} \\end{aligned}$$",
     "**Vastaus.** $R_\\text{f}\\approx {{a}}$. Vastauksessa on $2$ merkitsevää numeroa, kuten lähtöarvoissa.",
     "**Järkevyys.** $R_\\text{f}$ on enintään $1$, koska aine ei kulje liuotinta pidemmälle."
    ]
@@ -23,7 +23,7 @@
     "**Periaate.** $R_\\text{f}$ kertoo, kuinka suuren osan liuottimen matkasta aine on kulkenut.",
     "**Kaava.** $R_\\text{f}=\\dfrac{s_{\\text{aine}}}{s_{\\text{liuotin}}}\\ \\Rightarrow\\ s_{\\text{aine}}=R_\\text{f}\\cdot s_{\\text{liuotin}}$",
     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa, koska molemmat matkat ovat senttimetreinä.",
-    "**Sijoitus.** $s_{\\text{aine}}={{R}}\\cdot {{sl}}\\,\\text{cm}$",
+    "**Sijoitus.** $$\\begin{aligned} & s_{\\text{aine}} \\\\ &= R_\\text{f}\\cdot s_{\\text{liuotin}} \\\\ &= {{R}}\\cdot {{sl}}\\,\\text{cm} \\end{aligned}$$",
     "**Vastaus.** $s_{\\text{aine}}\\approx {{a}}\\,\\text{cm}$. Vastauksessa on $2$ merkitsevää numeroa, kuten lähtöarvoissa.",
     "**Järkevyys.** Aine on kulkenut lyhyemmän matkan kuin liuotin, ${{sl}}\\,\\text{cm}$."
    ]

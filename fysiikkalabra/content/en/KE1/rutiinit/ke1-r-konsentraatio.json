@@ -21,36 +21,36 @@
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution.",
      "**Formula.** $c(\\ce{NaCl})=\\dfrac{n(\\ce{NaCl})}{V}$",
      "**Conversions.** The volume is converted to litres: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, so $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
-     "**Substitution.** $c(\\ce{NaCl})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Substitution.** $$\\begin{aligned} & c(\\ce{NaCl}) \\\\ &= \\dfrac{n(\\ce{NaCl})}{V} \\\\ &= \\dfrac{{{n}}\\,\\text{mol}}{{{V}}\\cdot 10^{-3}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{NaCl})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
-     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the number of the concentration is larger than that of the amount of substance."
+     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the numerical value of the concentration is larger than that of the amount of substance."
     ],
     "glukoosi": [
      "**Given and asked.** Given: $n(\\ce{C6H12O6})={{n}}\\,\\text{mol}$ and $V={{V}}\\,\\textsf{ml}$. Asked: $c(\\ce{C6H12O6})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution.",
      "**Formula.** $c(\\ce{C6H12O6})=\\dfrac{n(\\ce{C6H12O6})}{V}$",
      "**Conversions.** The volume is converted to litres: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, so $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
-     "**Substitution.** $c(\\ce{C6H12O6})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Substitution.** $$\\begin{aligned} & c(\\ce{C6H12O6}) \\\\ &= \\dfrac{n(\\ce{C6H12O6})}{V} \\\\ &= \\dfrac{{{n}}\\,\\text{mol}}{{{V}}\\cdot 10^{-3}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{C6H12O6})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
-     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the number of the concentration is larger than that of the amount of substance."
+     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the numerical value of the concentration is larger than that of the amount of substance."
     ],
     "naoh": [
      "**Given and asked.** Given: $n(\\ce{NaOH})={{n}}\\,\\text{mol}$ and $V={{V}}\\,\\textsf{ml}$. Asked: $c(\\ce{NaOH})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution.",
      "**Formula.** $c(\\ce{NaOH})=\\dfrac{n(\\ce{NaOH})}{V}$",
      "**Conversions.** The volume is converted to litres: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, so $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
-     "**Substitution.** $c(\\ce{NaOH})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Substitution.** $$\\begin{aligned} & c(\\ce{NaOH}) \\\\ &= \\dfrac{n(\\ce{NaOH})}{V} \\\\ &= \\dfrac{{{n}}\\,\\text{mol}}{{{V}}\\cdot 10^{-3}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{NaOH})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
-     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the number of the concentration is larger than that of the amount of substance."
+     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the numerical value of the concentration is larger than that of the amount of substance."
     ],
     "kno3": [
      "**Given and asked.** Given: $n(\\ce{KNO3})={{n}}\\,\\text{mol}$ and $V={{V}}\\,\\textsf{ml}$. Asked: $c(\\ce{KNO3})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution.",
      "**Formula.** $c(\\ce{KNO3})=\\dfrac{n(\\ce{KNO3})}{V}$",
      "**Conversions.** The volume is converted to litres: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, so $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
-     "**Substitution.** $c(\\ce{KNO3})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Substitution.** $$\\begin{aligned} & c(\\ce{KNO3}) \\\\ &= \\dfrac{n(\\ce{KNO3})}{V} \\\\ &= \\dfrac{{{n}}\\,\\text{mol}}{{{V}}\\cdot 10^{-3}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{KNO3})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
-     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the number of the concentration is larger than that of the amount of substance."
+     "**Reasonableness.** There is less than $1\\,\\textsf{l}$ of solution, so the numerical value of the concentration is larger than that of the amount of substance."
     ]
    }
   },
@@ -71,36 +71,36 @@
     "nacl": [
      "**Given and asked.** Given: $m(\\ce{NaCl})={{m}}\\,\\text{g}$ and $V={{V}}\\,\\textsf{l}$. Asked: $c(\\ce{NaCl})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution. The mass first gives the amount of substance.",
-     "**Formula.** $c(\\ce{NaCl})=\\dfrac{n(\\ce{NaCl})}{V}$ $n(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})}$ $c(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})\\cdot V}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})} \\\\[6pt] & c(\\ce{NaCl})=\\dfrac{n(\\ce{NaCl})}{V} \\\\[6pt] &= \\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})\\cdot V} \\end{aligned}$$",
      "**Conversions.** The volume is already in litres.",
-     "**Substitution.** $$\\begin{aligned} M(\\ce{NaCl}) &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 35.45\\,\\text{g/mol} \\\\ &= 58.44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaCl}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{58.44\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 35.45\\,\\text{g/mol} \\\\ &= 58.44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})\\cdot V} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{58.44\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{NaCl})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
      "**Reasonableness.** Concentration times volume times molar mass gives back the mass ${{m}}\\,\\text{g}$."
     ],
     "glukoosi": [
      "**Given and asked.** Given: $m(\\ce{C6H12O6})={{m}}\\,\\text{g}$ and $V={{V}}\\,\\textsf{l}$. Asked: $c(\\ce{C6H12O6})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution. The mass first gives the amount of substance.",
-     "**Formula.** $c(\\ce{C6H12O6})=\\dfrac{n(\\ce{C6H12O6})}{V}$ $n(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})}$ $c(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})\\cdot V}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})} \\\\[6pt] & c(\\ce{C6H12O6})=\\dfrac{n(\\ce{C6H12O6})}{V} \\\\[6pt] &= \\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})\\cdot V} \\end{aligned}$$",
      "**Conversions.** The volume is already in litres.",
-     "**Substitution.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 180.156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{C6H12O6}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{180.156\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 12\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\\\ &= 6\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 180.156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})\\cdot V} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{180.156\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{C6H12O6})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
      "**Reasonableness.** Concentration times volume times molar mass gives back the mass ${{m}}\\,\\text{g}$."
     ],
     "naoh": [
      "**Given and asked.** Given: $m(\\ce{NaOH})={{m}}\\,\\text{g}$ and $V={{V}}\\,\\textsf{l}$. Asked: $c(\\ce{NaOH})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution. The mass first gives the amount of substance.",
-     "**Formula.** $c(\\ce{NaOH})=\\dfrac{n(\\ce{NaOH})}{V}$ $n(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})}$ $c(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})\\cdot V}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})} \\\\[6pt] & c(\\ce{NaOH})=\\dfrac{n(\\ce{NaOH})}{V} \\\\[6pt] &= \\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})\\cdot V} \\end{aligned}$$",
      "**Conversions.** The volume is already in litres.",
-     "**Substitution.** $$\\begin{aligned} M(\\ce{NaOH}) &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 39.998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaOH}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{39.998\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{NaOH}) &= M(\\ce{Na}) + M(\\ce{O}) \\\\ &\\quad + M(\\ce{H}) \\\\ &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 39.998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaOH}) \\\\ &= \\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})\\cdot V} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{39.998\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{NaOH})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
      "**Reasonableness.** Concentration times volume times molar mass gives back the mass ${{m}}\\,\\text{g}$."
     ],
     "kno3": [
      "**Given and asked.** Given: $m(\\ce{KNO3})={{m}}\\,\\text{g}$ and $V={{V}}\\,\\textsf{l}$. Asked: $c(\\ce{KNO3})$.",
      "**Principle.** Concentration tells how many moles of dissolved substance there are in a litre of solution. The mass first gives the amount of substance.",
-     "**Formula.** $c(\\ce{KNO3})=\\dfrac{n(\\ce{KNO3})}{V}$ $n(\\ce{KNO3})=\\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})}$ $c(\\ce{KNO3})=\\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})\\cdot V}$",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{KNO3})=\\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})} \\\\[6pt] & c(\\ce{KNO3})=\\dfrac{n(\\ce{KNO3})}{V} \\\\[6pt] &= \\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})\\cdot V} \\end{aligned}$$",
      "**Conversions.** The volume is already in litres.",
-     "**Substitution.** $$\\begin{aligned} M(\\ce{KNO3}) &= 39.10\\,\\text{g/mol} \\\\ &\\quad + 14.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 101.11\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{KNO3}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{101.11\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{KNO3}) &= M(\\ce{K}) + M(\\ce{N}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 39.10\\,\\text{g/mol} \\\\ &\\quad + 14.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 101.11\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{KNO3}) \\\\ &= \\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})\\cdot V} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{101.11\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
      "**Answer.** $c(\\ce{KNO3})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. The answer has $3$ significant figures, like the given values.",
      "**Reasonableness.** Concentration times volume times molar mass gives back the mass ${{m}}\\,\\text{g}$."
     ]

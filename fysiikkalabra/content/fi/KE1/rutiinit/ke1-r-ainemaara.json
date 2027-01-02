@@ -25,7 +25,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{H2O})=\\dfrac{m(\\ce{H2O})}{M(\\ce{H2O})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= \\dfrac{m(\\ce{H2O})}{M(\\ce{H2O})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{18{,}016\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= \\dfrac{m(\\ce{H2O})}{M(\\ce{H2O})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{18{,}016\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ],
@@ -34,7 +34,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{CO2})=\\dfrac{m(\\ce{CO2})}{M(\\ce{CO2})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CO2}) &= 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 44{,}01\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{CO2}) \\\\ &= \\dfrac{m(\\ce{CO2})}{M(\\ce{CO2})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{44{,}01\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CO2}) &= M(\\ce{C}) + 2\\cdot M(\\ce{O}) \\\\ &= 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 44{,}01\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{CO2}) \\\\ &= \\dfrac{m(\\ce{CO2})}{M(\\ce{CO2})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{44{,}01\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{CO2})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ],
@@ -43,7 +43,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{58{,}44\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{58{,}44\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{NaCl})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ],
@@ -52,7 +52,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{180{,}156\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 12\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{180{,}156\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{C6H12O6})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ],
@@ -61,7 +61,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{CaCO3})=\\dfrac{m(\\ce{CaCO3})}{M(\\ce{CaCO3})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCO3}) &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 100{,}09\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{CaCO3}) \\\\ &= \\dfrac{m(\\ce{CaCO3})}{M(\\ce{CaCO3})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{100{,}09\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCO3}) &= M(\\ce{Ca}) + M(\\ce{C}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 100{,}09\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{CaCO3}) \\\\ &= \\dfrac{m(\\ce{CaCO3})}{M(\\ce{CaCO3})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{100{,}09\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{CaCO3})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ],
@@ -70,7 +70,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{NaOH}) \\\\ &= \\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{39{,}998\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= M(\\ce{Na}) + M(\\ce{O}) \\\\ &\\quad + M(\\ce{H}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{NaOH}) \\\\ &= \\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})} \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{39{,}998\\,\\text{g/mol}} \\end{aligned}$$",
      "**Vastaus.** $n(\\ce{NaOH})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun massa grammoina on pienempi kuin moolimassan lukuarvo, ainemäärä on alle $1\\,\\text{mol}$, ja kun se on suurempi, yli $1\\,\\text{mol}$."
     ]
@@ -99,7 +99,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{H2O})=\\dfrac{m(\\ce{H2O})}{M(\\ce{H2O})}\\ \\Rightarrow\\ m(\\ce{H2O})=n(\\ce{H2O})\\cdot M(\\ce{H2O})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ],
@@ -108,7 +108,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{CO2})=\\dfrac{m(\\ce{CO2})}{M(\\ce{CO2})}\\ \\Rightarrow\\ m(\\ce{CO2})=n(\\ce{CO2})\\cdot M(\\ce{CO2})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CO2}) &= 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 44{,}01\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot M(\\ce{CO2}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 44{,}01\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CO2}) &= M(\\ce{C}) + 2\\cdot M(\\ce{O}) \\\\ &= 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 44{,}01\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot M(\\ce{CO2}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 44{,}01\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{CO2})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ],
@@ -117,7 +117,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})}\\ \\Rightarrow\\ m(\\ce{NaCl})=n(\\ce{NaCl})\\cdot M(\\ce{NaCl})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= n(\\ce{NaCl})\\cdot M(\\ce{NaCl}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 58{,}44\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= n(\\ce{NaCl})\\cdot M(\\ce{NaCl}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 58{,}44\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ],
@@ -126,7 +126,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})}\\ \\Rightarrow\\ m(\\ce{C6H12O6})=n(\\ce{C6H12O6})\\cdot M(\\ce{C6H12O6})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6})\\cdot M(\\ce{C6H12O6}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 180{,}156\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 12\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6})\\cdot M(\\ce{C6H12O6}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 180{,}156\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ],
@@ -135,7 +135,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{CaCO3})=\\dfrac{m(\\ce{CaCO3})}{M(\\ce{CaCO3})}\\ \\Rightarrow\\ m(\\ce{CaCO3})=n(\\ce{CaCO3})\\cdot M(\\ce{CaCO3})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCO3}) &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 100{,}09\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{CaCO3}) \\\\ &= n(\\ce{CaCO3})\\cdot M(\\ce{CaCO3}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 100{,}09\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCO3}) &= M(\\ce{Ca}) + M(\\ce{C}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 100{,}09\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{CaCO3}) \\\\ &= n(\\ce{CaCO3})\\cdot M(\\ce{CaCO3}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 100{,}09\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{CaCO3})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ],
@@ -144,7 +144,7 @@
      "**Periaate.** Moolimassa kertoo yhden moolin massan.",
      "**Kaava.** $n(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})}\\ \\Rightarrow\\ m(\\ce{NaOH})=n(\\ce{NaOH})\\cdot M(\\ce{NaOH})$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaOH}) \\\\ &= n(\\ce{NaOH})\\cdot M(\\ce{NaOH}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 39{,}998\\,\\text{g/mol} \\end{aligned}$$",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= M(\\ce{Na}) + M(\\ce{O}) \\\\ &\\quad + M(\\ce{H}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaOH}) \\\\ &= n(\\ce{NaOH})\\cdot M(\\ce{NaOH}) \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 39{,}998\\,\\text{g/mol} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{NaOH})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Kun ainemäärä on alle $1\\,\\text{mol}$, massan lukuarvo on pienempi kuin moolimassan, ja kun se on yli $1\\,\\text{mol}$, suurempi."
     ]

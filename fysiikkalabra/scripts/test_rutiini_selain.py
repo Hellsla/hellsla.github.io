@@ -294,6 +294,12 @@ try:
         ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / "fi.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector("form.check")
         expect("?ratkaisut=1 shows the solution at once", page.locator("details.solution").is_visible()); ctx.close()
 
+        # ---- chemistry (work queue 125.3): the litre, a text keyboard where the answer needs an e, and a solution that differs by context
+        ctx, page, errors = open_page("fi")
+        units_ = page.evaluate("() => [window.flRutiini.unit('mol/l'), window.flRutiini.unit('ml'), window.flRutiini.unit('g/mol')]")
+        expect("125.3: the litre is a sans-serif l, other units are as before", units_ == ["\\text{mol/}\\textsf{l}", "\\textsf{ml}", "\\text{g/mol}"], units_)
+        ctx.close()
+
         # ---- choice tasks and a variant's picture (work queue 46.8): course TESTV from rutiinit/_testi/testi-r-valinta.json ----
         import struct, zlib
         tid = "testi-r-valinta"

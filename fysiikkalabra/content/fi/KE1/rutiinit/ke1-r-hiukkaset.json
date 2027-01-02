@@ -23,7 +23,7 @@
      "**Periaate.** Ainemäärä kertoo, montako kertaa Avogadron vakion verran hiukkasia on.",
      "**Kaava.** $n(\\ce{H2O})=\\dfrac{N(\\ce{H2O})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{H2O})=n(\\ce{H2O})\\cdot N_\\text{A}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $N(\\ce{H2O})=n(\\ce{H2O})\\cdot N_\\text{A}={{n}}\\,\\text{mol}\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol}$",
+     "**Sijoitus.** $$\\begin{aligned} & N(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{H2O})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Yhdessä moolissa on $6{,}022\\cdot 10^{23}$ hiukkasta. Lukumäärän pitää olla sitä suurempi juuri silloin, kun ainemäärä on yli $1\\,\\text{mol}$."
     ],
@@ -32,7 +32,7 @@
      "**Periaate.** Ainemäärä kertoo, montako kertaa Avogadron vakion verran hiukkasia on.",
      "**Kaava.** $n(\\ce{CO2})=\\dfrac{N(\\ce{CO2})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{CO2})=n(\\ce{CO2})\\cdot N_\\text{A}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $N(\\ce{CO2})=n(\\ce{CO2})\\cdot N_\\text{A}={{n}}\\,\\text{mol}\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol}$",
+     "**Sijoitus.** $$\\begin{aligned} & N(\\ce{CO2}) \\\\ &= n(\\ce{CO2})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{CO2})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Yhdessä moolissa on $6{,}022\\cdot 10^{23}$ hiukkasta. Lukumäärän pitää olla sitä suurempi juuri silloin, kun ainemäärä on yli $1\\,\\text{mol}$."
     ],
@@ -41,7 +41,7 @@
      "**Periaate.** Ainemäärä kertoo, montako kertaa Avogadron vakion verran hiukkasia on.",
      "**Kaava.** $n(\\ce{NH3})=\\dfrac{N(\\ce{NH3})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{NH3})=n(\\ce{NH3})\\cdot N_\\text{A}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $N(\\ce{NH3})=n(\\ce{NH3})\\cdot N_\\text{A}={{n}}\\,\\text{mol}\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol}$",
+     "**Sijoitus.** $$\\begin{aligned} & N(\\ce{NH3}) \\\\ &= n(\\ce{NH3})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{NH3})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Yhdessä moolissa on $6{,}022\\cdot 10^{23}$ hiukkasta. Lukumäärän pitää olla sitä suurempi juuri silloin, kun ainemäärä on yli $1\\,\\text{mol}$."
     ],
@@ -50,7 +50,7 @@
      "**Periaate.** Ainemäärä kertoo, montako kertaa Avogadron vakion verran hiukkasia on.",
      "**Kaava.** $n(\\ce{Fe})=\\dfrac{N(\\ce{Fe})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Fe})=n(\\ce{Fe})\\cdot N_\\text{A}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $N(\\ce{Fe})=n(\\ce{Fe})\\cdot N_\\text{A}={{n}}\\,\\text{mol}\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol}$",
+     "**Sijoitus.** $$\\begin{aligned} & N(\\ce{Fe}) \\\\ &= n(\\ce{Fe})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{Fe})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Yhdessä moolissa on $6{,}022\\cdot 10^{23}$ hiukkasta. Lukumäärän pitää olla sitä suurempi juuri silloin, kun ainemäärä on yli $1\\,\\text{mol}$."
     ],
@@ -59,7 +59,7 @@
      "**Periaate.** Ainemäärä kertoo, montako kertaa Avogadron vakion verran hiukkasia on.",
      "**Kaava.** $n(\\ce{Cu})=\\dfrac{N(\\ce{Cu})}{N_\\text{A}}\\ \\Rightarrow\\ N(\\ce{Cu})=n(\\ce{Cu})\\cdot N_\\text{A}$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $N(\\ce{Cu})=n(\\ce{Cu})\\cdot N_\\text{A}={{n}}\\,\\text{mol}\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol}$",
+     "**Sijoitus.** $$\\begin{aligned} & N(\\ce{Cu}) \\\\ &= n(\\ce{Cu})\\cdot N_\\text{A} \\\\ &= {{n}}\\,\\text{mol} \\\\ &\\quad\\cdot 6{,}022\\cdot 10^{23}\\,\\text{1/mol} \\end{aligned}$$",
      "**Vastaus.** $N(\\ce{Cu})\\approx {{a}}$. Lähtöarvossa on $3$ merkitsevää numeroa, joten vastauksessakin on $3$.",
      "**Järkevyys.** Yhdessä moolissa on $6{,}022\\cdot 10^{23}$ hiukkasta. Lukumäärän pitää olla sitä suurempi juuri silloin, kun ainemäärä on yli $1\\,\\text{mol}$."
     ]

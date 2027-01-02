@@ -15,7 +15,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{NaCl})+m(\\text{water})$.",
-     "**Substitution.** $\\text{mass percentage}(\\ce{NaCl})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Answer.** $\\text{mass percentage}(\\ce{NaCl})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
      "**Reasonableness.** The mass percentage is below $100\\,\\%$."
     ],
@@ -24,7 +24,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{C12H22O11})+m(\\text{water})$.",
-     "**Substitution.** $\\text{mass percentage}(\\ce{C12H22O11})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Answer.** $\\text{mass percentage}(\\ce{C12H22O11})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
      "**Reasonableness.** The mass percentage is below $100\\,\\%$."
     ],
@@ -33,7 +33,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{C6H12O6})+m(\\text{water})$.",
-     "**Substitution.** $\\text{mass percentage}(\\ce{C6H12O6})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Answer.** $\\text{mass percentage}(\\ce{C6H12O6})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
      "**Reasonableness.** The mass percentage is below $100\\,\\%$."
     ]
@@ -56,7 +56,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
-     "**Substitution.** $m(\\ce{NaCl})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Answer.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
      "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
     ],
@@ -65,7 +65,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
-     "**Substitution.** $m(\\ce{C12H22O11})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Answer.** $m(\\ce{C12H22O11})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
      "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
     ],
@@ -74,7 +74,7 @@
      "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
      "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
      "**Conversions.** No unit conversions are needed.",
-     "**Substitution.** $m(\\ce{C6H12O6})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Answer.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
      "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
     ]

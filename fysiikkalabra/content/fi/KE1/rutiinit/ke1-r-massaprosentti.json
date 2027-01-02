@@ -15,7 +15,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{NaCl})+m(\\text{vesi})$.",
-     "**Sijoitus.** $\\text{massaprosentti}(\\ce{NaCl})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Vastaus.** $\\text{massaprosentti}(\\ce{NaCl})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
      "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
     ],
@@ -24,7 +24,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{C12H22O11})+m(\\text{vesi})$.",
-     "**Sijoitus.** $\\text{massaprosentti}(\\ce{C12H22O11})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Vastaus.** $\\text{massaprosentti}(\\ce{C12H22O11})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
      "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
     ],
@@ -33,7 +33,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Muunnokset.** Liuoksen massa on aineen ja veden massojen summa: $m(\\text{liuos})=m(\\ce{C6H12O6})+m(\\text{vesi})$.",
-     "**Sijoitus.** $\\text{massaprosentti}(\\ce{C6H12O6})=\\dfrac{ {{ma}}\\,\\text{g} }{ {{ma}}\\,\\text{g}+{{mv}}\\,\\text{g} }\\cdot 100\\,\\%$",
+     "**Sijoitus.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
      "**Vastaus.** $\\text{massaprosentti}(\\ce{C6H12O6})\\approx {{a}}\\,\\%$. Vastauksessa on $2$ merkitsevää numeroa, koska aineen massassa on niitä $2$.",
      "**Järkevyys.** Massaprosentti on alle $100\\,\\%$."
     ]
@@ -56,7 +56,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $m(\\ce{NaCl})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
      "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
     ],
@@ -65,7 +65,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $m(\\ce{C12H22O11})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{C12H22O11})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
      "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
     ],
@@ -74,7 +74,7 @@
      "**Periaate.** Massaprosentti kertoo, kuinka suuri osa liuoksen massasta on liuennutta ainetta.",
      "**Kaava.** $$\\begin{aligned} & \\text{massaprosentti}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{liuos})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\end{aligned}$$",
      "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
-     "**Sijoitus.** $m(\\ce{C6H12O6})=\\dfrac{ {{p}}\\,\\% }{100\\,\\%}\\cdot {{m}}\\,\\text{g}$",
+     "**Sijoitus.** $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{massaprosentti}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{liuos}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
      "**Vastaus.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $2$ merkitsevää numeroa, koska massaprosentissa on niitä $2$.",
      "**Järkevyys.** Liuenneen aineen massa on pienempi kuin liuoksen massa ${{m}}\\,\\text{g}$."
     ]

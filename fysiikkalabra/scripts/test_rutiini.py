@@ -221,6 +221,25 @@ def one(mv, kaava, unit, values, sn=3, extra=None):
     return R.make_instance(U, var, values)
 
 
+# ---- the litre, constants of a context and unrounded answers (work queue 125.3) ------------------------------------------
+expect("l is 1e-3 m^3 and ml 1e-6 m^3, neither a row of yksikot.json", F("l") == Fraction(1, 1000) and F("ml") == Fraction(1, 10**6) and "l" not in json.loads(R.UNITS_FILE.read_text())["yksikot"], (F("l"), F("ml")))
+
+
+def const(kaava, unit, consts, units, virheet=(), tarkistus="tarkka"):
+    var = {"id": "p", "tyyppi": "numero", "paino": 1, "muuttujat": {}, "vakiot": units, "kontekstit": [{"id": "c", "vakiot": consts}],
+           "vastaus": {"kaava": kaava, "yksikko": unit, "sn": "tarkka-luku", "tarkistus": tarkistus}, "virheet": [{"id": i, "kaava": k} for i, k in virheet]}
+    return R.make_instance(U, var, {}, "c")
+
+
+row, why = const("M", "g/mol", {"M": "164.10"}, {"M": "g/mol"}, tarkistus="tavallinen")
+expect("an unrounded molar mass keeps its decimals (164.10)", row is not None and row["a"] == "164.10" and row["p"] == {"M": "164.10"} and row["sn"] == 0, (row, why))
+row, why = const("Z - q", "1", {"Z": "3", "q": "1"}, {"Z": "1", "q": "1"}, [("atomi", "Z")])
+expect("a count keeps a wrong value one step away when it is more than 5 % off (Li+: 2 and 3)", row is not None and row["a"] == "2" and row["m"] == [{"id": "atomi", "a": "3"}], (row, why))
+row, why = const("Z - q", "1", {"Z": "35", "q": "-1"}, {"Z": "1", "q": "1"}, [("atomi", "Z")])
+expect("a count within 5 % of a wrong value is dropped (Br-: 36 and 35)", row is None and why == "virhe-lahella-oikeaa", (row, why))
+row, why = const("M * 1.0", "g/mol", {"M": "18.016"}, {"M": "g/mol"}, tarkistus="tavallinen")
+expect("an unrounded answer that needs no rounding stays exact", row is not None and row["a"] == "18.016", (row, why))
+
 row, why = one({"a": {"yksikko": "J", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "a / o", "%", {"a": "360", "o": "500"})
 expect("360 J of 500 J is 72.0 %", row is not None and row["a"] == "72.0", (row, why))
 

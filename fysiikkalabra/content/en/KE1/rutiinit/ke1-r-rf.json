@@ -10,7 +10,7 @@
     "**Principle.** $R_\\text{f}$ tells what share of the solvent's distance the substance has travelled.",
     "**Formula.** $R_\\text{f}=\\dfrac{s_{\\text{substance}}}{s_{\\text{solvent}}}$",
     "**Conversions.** No conversions are needed when both distances are in centimetres.",
-    "**Substitution.** $R_\\text{f}=\\dfrac{ {{sa}}\\,\\text{cm} }{ {{sl}}\\,\\text{cm} }$",
+    "**Substitution.** $$\\begin{aligned} R_\\text{f} &= \\dfrac{s_{\\text{substance}}}{s_{\\text{solvent}}} \\\\ &= \\dfrac{{{sa}}\\,\\text{cm}}{{{sl}}\\,\\text{cm}} \\end{aligned}$$",
     "**Answer.** $R_\\text{f}\\approx {{a}}$. The answer has $2$ significant figures, like the given values.",
     "**Reasonableness.** $R_\\text{f}$ is at most $1$, because the substance does not travel further than the solvent."
    ]
@@ -23,7 +23,7 @@
     "**Principle.** $R_\\text{f}$ tells what share of the solvent's distance the substance has travelled.",
     "**Formula.** $R_\\text{f}=\\dfrac{s_{\\text{substance}}}{s_{\\text{solvent}}}\\ \\Rightarrow\\ s_{\\text{substance}}=R_\\text{f}\\cdot s_{\\text{solvent}}$",
     "**Conversions.** No conversions are needed when both distances are in centimetres.",
-    "**Substitution.** $s_{\\text{substance}}={{R}}\\cdot {{sl}}\\,\\text{cm}$",
+    "**Substitution.** $$\\begin{aligned} & s_{\\text{substance}} \\\\ &= R_\\text{f}\\cdot s_{\\text{solvent}} \\\\ &= {{R}}\\cdot {{sl}}\\,\\text{cm} \\end{aligned}$$",
     "**Answer.** $s_{\\text{substance}}\\approx {{a}}\\,\\text{cm}$. The answer has $2$ significant figures, like the given values.",
     "**Reasonableness.** The substance has travelled a shorter distance than the solvent, ${{sl}}\\,\\text{cm}$."
    ]

@@ -81,7 +81,7 @@
     "al": "Aluminium is in group $13$."
    },
    "kysymys": {
-    "al": "Which ion does a aluminium atom typically form?"
+    "al": "Which ion does an aluminium atom typically form?"
    },
    "vaihtoehdot": {
     "plus1": "$\\ce{X+}$",
@@ -107,7 +107,7 @@
     "o": "Oxygen is in group $16$."
    },
    "kysymys": {
-    "o": "Which ion does a oxygen atom typically form?"
+    "o": "Which ion does an oxygen atom typically form?"
    },
    "vaihtoehdot": {
     "plus1": "$\\ce{X+}$",

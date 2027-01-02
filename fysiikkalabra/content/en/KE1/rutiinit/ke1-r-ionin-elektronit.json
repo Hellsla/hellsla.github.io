@@ -5,16 +5,16 @@
   "elektronit": {
    "tilanne": {
     "li": "The atomic number of lithium is ${{Z}}$. A lithium atom forms the ion $\\ce{Li+}$.",
-    "o": "The atomic number of oxygen is ${{Z}}$. A oxygen atom forms the ion $\\ce{O^{2-}}$.",
+    "o": "The atomic number of oxygen is ${{Z}}$. An oxygen atom forms the ion $\\ce{O^{2-}}$.",
     "f": "The atomic number of fluorine is ${{Z}}$. A fluorine atom forms the ion $\\ce{F^{-}}$.",
     "na": "The atomic number of sodium is ${{Z}}$. A sodium atom forms the ion $\\ce{Na+}$.",
     "mg": "The atomic number of magnesium is ${{Z}}$. A magnesium atom forms the ion $\\ce{Mg^{2+}}$.",
-    "al": "The atomic number of aluminium is ${{Z}}$. A aluminium atom forms the ion $\\ce{Al^{3+}}$.",
+    "al": "The atomic number of aluminium is ${{Z}}$. An aluminium atom forms the ion $\\ce{Al^{3+}}$.",
     "s": "The atomic number of sulfur is ${{Z}}$. A sulfur atom forms the ion $\\ce{S^{2-}}$.",
     "cl": "The atomic number of chlorine is ${{Z}}$. A chlorine atom forms the ion $\\ce{Cl^{-}}$.",
     "k": "The atomic number of potassium is ${{Z}}$. A potassium atom forms the ion $\\ce{K+}$.",
-    "fe2": "The atomic number of iron is ${{Z}}$. A iron atom forms the ion $\\ce{Fe^{2+}}$.",
-    "fe3": "The atomic number of iron is ${{Z}}$. A iron atom forms the ion $\\ce{Fe^{3+}}$.",
+    "fe2": "The atomic number of iron is ${{Z}}$. An iron atom forms the ion $\\ce{Fe^{2+}}$.",
+    "fe3": "The atomic number of iron is ${{Z}}$. An iron atom forms the ion $\\ce{Fe^{3+}}$.",
     "cu": "The atomic number of copper is ${{Z}}$. A copper atom forms the ion $\\ce{Cu^{2+}}$.",
     "zn": "The atomic number of zinc is ${{Z}}$. A zinc atom forms the ion $\\ce{Zn^{2+}}$."
    },
