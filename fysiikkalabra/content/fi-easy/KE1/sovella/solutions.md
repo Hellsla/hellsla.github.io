@@ -389,7 +389,7 @@ $$x = \dfrac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl}
 **Sijoitus:**
 $$\begin{aligned} &x \\ &= \frac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} \\ &= 1{,}2655\,\text{kg} \end{aligned}$$
 **Vastaus:** Suolaa lisätään $1{,}27\,\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten näytteen tuloksissa.
-**Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja $\dfrac{7{,}16}{39{,}8} \approx 0{,}180$.
+**Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja niiden suhde $\dfrac{7{,}16}{39{,}8}$ on noin $0{,}180$.
 
 ### Yleisiä virheitä
 Vain suolan massaa kasvatetaan, ja liuoksen massa pidetään $38{,}5\,\text{kg}$:na. Massaprosentti lasketaan $4{,}27\,\text{g} / (27{,}9\,\text{g} - 4{,}27\,\text{g})$. Millilitroja ei muunneta litroiksi.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eedcff4c0dab1482
+CONTENT-HASH: 6b21916ad011bd28
 
 ## Blocking
 - none
@@ -16,6 +16,7 @@ CONTENT-HASH: eedcff4c0dab1482
 
 - Delta recheck at 390 px, answers open, changed lines only: ke1-s8 a and d answers now render as whole sentences (previous Major fixed).
 - Second delta recheck (390 px, answers open): ke1-s8 d formula block and check fraction; no horizontal overflow.
+- Third delta recheck (390 px, answers open): ke1-s8 d check sentence.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 (English) · accessibility 5

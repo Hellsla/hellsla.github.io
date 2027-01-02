@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7f86abebb49a1c0b
+CONTENT-HASH: 57a7f8289e64b143
 
 ## Blocking
 - none
@@ -16,6 +16,7 @@ CONTENT-HASH: 7f86abebb49a1c0b
 
 - Delta recheck at 390 px, answers open, changed lines only: ke1-k7 d rubric wording corrected.
 - Second delta recheck (390 px, answers open): exam ke1-k5 b and k7 a answer sentences; no horizontal overflow.
+- Third delta recheck (390 px, answers open): ke1-k7 d question.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 (English) · accessibility 5

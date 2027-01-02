@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 83480e6b3a24f829
+CONTENT-HASH: ac2fa83c7d48e3e8
 
 ## Blocking
 None.
@@ -13,7 +13,8 @@ None.
 - The number rows of the calculation blocks were evaluated again; each agrees with its result.
 - `ke1-k3` a: the answer now reads "Ruokasoodan moolimassa on 84,008 g/mol"; same value, correct (NaHCO3).
 - Molar masses of C3H8O3 (formula and calculation) and C12H22O11: the rows now break before the `+`, so each term stays together; the earlier polish item is fixed.
-- `ke1-k7` d: the criteria now say "Mainitsin" (label, safety data sheet); this fits the question, which asks for two sources. Points and all other task data are unchanged.
+- `ke1-k7` d: the criteria now say "Mainitsin" (label, safety data sheet); this fits the question, which asks for two sources. Points are unchanged.
 - `ke1-k5` b: the answer now starts "Konsentraatio on"; 0.997 mol/l is unchanged and recomputed.
 - `ke1-k7` a: the answer now names the substances in words (Natriumkloridissa / kalsiumkloridissa); 17.1 mol and 18.0 mol per kilogram are still with the right salt.
+- `ke1-k7` d: the question now asks for the hazards and "tarvittavat suojaimet"; it matches the model answer and the criteria. No other task data changed.
 - Not checked: finished page layout. This review does not give the teacher's approval of safety texts.

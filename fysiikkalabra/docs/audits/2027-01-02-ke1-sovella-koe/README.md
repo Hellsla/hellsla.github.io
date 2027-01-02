@@ -89,3 +89,6 @@ P310: en.wikipedia.org/wiki/GHS_precautionary_statements (oldid 1341404479, YK:n
 - Sovella 8 d: tarkistuksen jako "7,16 : 39,8" on murtolausekkeena, ja x:n kaava on omalla rivillään.
 
 Yhteisen sivupohjan huomio (ei muutettu tässä PR:ssä): järkevyysaskeleen laatikko puuttuu englanninkielisiltä sivuilta, koska `templates/site.css` valitsee vain `data-step=järkevyys`, kun englannin avain on `reasonableness` (`scripts/mathlayout.py` `steps_html`).
+- Koe 7 d, kysymys: "…tarkistaa aineen vaarat ja suojautumisen?" → "…vaarat ja tarvittavat suojaimet?" (B 1192; fi-easy samoin, en "…the protective equipment needed?").
+- Sovella 8 d, tarkistus: "ja niiden suhde 7,16/39,8 on noin 0,180" (murtolauseke pysyy virkkeessä).
+

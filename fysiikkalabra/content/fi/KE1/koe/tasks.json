@@ -963,7 +963,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Nimeä yksi ammatti, jossa työntekijä voi joutua tekemään tällaisen valinnan. Mistä kahdesta lähteestä työntekijä tarkistaa aineen vaarat ja suojautumisen?",
+          "text": "Nimeä yksi ammatti, jossa työntekijä voi joutua tekemään tällaisen valinnan. Mistä kahdesta lähteestä työntekijä tarkistaa aineen vaarat ja tarvittavat suojaimet?",
           "criteria": [
             {
               "text": "Nimesin ammatin.",

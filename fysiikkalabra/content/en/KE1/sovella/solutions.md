@@ -389,7 +389,7 @@ $$x = \dfrac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaC
 **Substitution:**
 $$\begin{aligned} &x \\ &= \frac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}} \\ &= \frac{0.180 \cdot 38.5\,\text{kg} - 5.8923\,\text{kg}}{0.820} \\ &= 1.2655\,\text{kg} \end{aligned}$$
 **Answer:** Add $1.27\,\text{kg}$ of salt, three significant figures as in the results for the sample.
-**Reasonableness:** After the addition there is $7.16\,\text{kg}$ of salt and $39.8\,\text{kg}$ of brine, and $\dfrac{7.16}{39.8} \approx 0.180$.
+**Reasonableness:** After the addition there is $7.16\,\text{kg}$ of salt and $39.8\,\text{kg}$ of brine, and their ratio $\dfrac{7.16}{39.8}$ is about $0.180$.
 
 ### Yleisiä virheitä
 Only the mass of the salt is increased and the mass of the solution is kept at $38.5\,\text{kg}$. The mass percentage is calculated as $4.27\,\text{g} / (27.9\,\text{g} - 4.27\,\text{g})$. Millilitres are not converted into litres.
