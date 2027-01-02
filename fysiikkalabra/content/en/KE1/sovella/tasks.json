@@ -1,0 +1,981 @@
+{
+ "intro": "In these tasks you use the skills of the module in new situations: at home, at work and in research. You decide for yourself what data and methods you need, and you justify your choices. You get molar masses from the atomic masses in the periodic table. The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\text{1/mol}$. If you carry on correctly from a wrong intermediate result, you get the ticks for the later steps.",
+ "tasks": [
+  {
+   "id": "ke1-s1",
+   "rasti": true,
+   "title": "The label of a patio cleaner",
+   "text": "You have a summer job in a hardware shop. A customer is buying the product *Terrace Wash Bright* (an invented product) for washing a patio. The package contains $2.5\\,\\text{kg}$ of cleaner, and the label says:\n\n> **Danger.** Corrosive hazard pictogram.\n>\n> Contains sodium hydroxide, mass percentage $4.0\\,\\%$.\n>\n> Causes severe skin burns and eye damage.\n>\n> Wear protective gloves/protective clothing/eye protection/face protection.\n>\n> IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. Immediately call a POISON CENTER/doctor.\n\nThe customer shows you a blog post on their phone that gives no author and no date: *”This cleaner is completely natural, so there is no need to protect your eyes.”* The page sells scrubbing brushes.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "What do the hazard pictogram, the signal word and the hazard statement tell about how hazardous the product is?",
+     "criteria": [
+      {
+       "text": "I wrote that the pictogram shows that the substance is corrosive.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the signal word *Danger* indicates a serious hazard.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote, based on the hazard statement, that the product damages the skin or the eyes.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "What protective equipment should the customer get? Justify your answer using the label.",
+     "criteria": [
+      {
+       "text": "I chose eye protection and face protection and gave the risk of eye damage as the reason.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I chose protective gloves and gave the risk of skin corrosion as the reason.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I added clothing that covers the skin.",
+       "tag": "transfer",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "How many grams of sodium hydroxide are there in the package?",
+     "criteria": [
+      {
+       "text": "I wrote down the formula used to calculate the mass of sodium hydroxide.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I converted kilograms into grams.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got a mass of $100\\,\\text{g}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 100,
+      "unit": "g"
+     }
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "Assess the reliability of the blog post and correct the claim that there is no need to protect your eyes. Also say what you do if the cleaner gets into an eye.",
+     "criteria": [
+      {
+       "text": "I named at least two things in the blog that weaken its reliability.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that being natural does not make a substance safe.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I corrected the claim: the eyes must be protected.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the eye is rinsed immediately and for a long time, at least $30\\,\\text{min}$, and that medical care is sought.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "communication": "ke1-1",
+    "concept": "ke1-1",
+    "transfer": "ke1-1",
+    "math": "ke1-8"
+   },
+   "skills": [
+    "ke1-1"
+   ],
+   "figure": "ke1-sovella/etiketti"
+  },
+  {
+   "id": "ke1-s2",
+   "rasti": true,
+   "title": "The makers of furniture wax",
+   "text": "A small company makes furniture wax from beeswax and packs it into glass jars. Mira has completed a vocational qualification in laboratory work and is considering further studies. The work at the company includes, among other things, these jobs: (1) an employee spreads wax on the surface of a table and wears gloves, (2) an employee weighs the wax to be packed into a jar, (3) an employee melts and mixes the ingredients of the wax.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "For each job, name one way in which chemistry is used in it: handling, measuring and investigating, manufacturing or protecting oneself.",
+     "criteria": [
+      {
+       "text": "For job 1 I named handling or protecting oneself.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "For job 2 I named measuring and investigating.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "For job 3 I named manufacturing.",
+       "tag": "transfer",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 4,
+     "text": "The company compares two packages (example data): a glass jar has a mass of $150\\,\\text{g}$, and it can be washed and refilled; a plastic jar has a mass of $20\\,\\text{g}$, and it is used only once. Compare the mass of packaging material when wax is delivered six times and the same glass jar is filled every time. How does the result change if there are more deliveries? Which life cycle stage does refilling reduce, and what work does it add? What other information is needed for the choice?",
+     "criteria": [
+      {
+       "text": "I got masses of $150\\,\\text{g}$ of glass and $120\\,\\text{g}$ of plastic.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote that as the number of deliveries increases, more plastic than glass is eventually used.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I named a life cycle stage that is reduced and wrote that washing or transport increases.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote what other information is needed for the choice.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "Mira wants to continue in the laboratory field and study in higher education. Name one degree programme at a university of applied sciences and one at a university that she could apply to, and say where she checks the admission requirements.",
+     "criteria": [
+      {
+       "text": "I named one degree programme at a university of applied sciences.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I named one degree programme at a university.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the admission requirements are checked on Studyinfo (Opintopolku).",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 2,
+     "text": "The company's advertisement says: ”Chemical-free wax!” Assess the claim.",
+     "criteria": [
+      {
+       "text": "I wrote that wax, too, consists of chemical substances.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the aim of the advertisement is to sell or that the claim says nothing about safety.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "transfer": "ke1-2",
+    "math": "ke1-2",
+    "concept": "ke1-2",
+    "communication": "ke1-2"
+   },
+   "skills": [
+    "ke1-2"
+   ]
+  },
+  {
+   "id": "ke1-s3",
+   "rasti": true,
+   "title": "The ions in a sports drink",
+   "text": "The nutrition information of a sports drink mentions sodium, potassium, magnesium and chloride. In the drink they are present as ions.\n\n| Ion | Atomic number $Z$ |\n|---|---|\n| $\\ce{Na+}$ | $11$ |\n| $\\ce{Mg^2+}$ | $12$ |\n| $\\ce{Cl-}$ | $17$ |\n| $\\ce{K+}$ | $19$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 4,
+     "text": "How many protons and electrons does each ion have?",
+     "criteria": [
+      {
+       "text": "I gave the $\\ce{Na+}$ ion $11$ protons and $10$ electrons.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I gave the $\\ce{Mg^2+}$ ion $12$ protons and $10$ electrons.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I gave the $\\ce{Cl-}$ ion $17$ protons and $18$ electrons.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I gave the $\\ce{K+}$ ion $19$ protons and $18$ electrons.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "Draw electron shell models of the ions $\\ce{K+}$ and $\\ce{Cl-}$. What is the same and what is different about the ions?",
+     "criteria": [
+      {
+       "text": "I drew the shells $2$, $8$, $8$ for the $\\ce{K+}$ ion.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I drew the shells $2$, $8$, $8$ for the $\\ce{Cl-}$ ion.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the shell models are the same but the nuclei are different.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 2,
+     "text": "In nature chlorine has two isotopes, $\\ce{^{35}Cl}$ and $\\ce{^{37}Cl}$. How many neutrons are there in their nuclei?",
+     "criteria": [
+      {
+       "text": "I calculated $18$ neutrons for the isotope $\\ce{^{35}Cl}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated $20$ neutrons for the isotope $\\ce{^{37}Cl}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "In a flame test sodium gives a yellow colour and potassium a violet colour. Use the energy levels of electrons to explain why the colours are different. Which has more energy, a photon of yellow light or a photon of violet light?",
+     "criteria": [
+      {
+       "text": "I wrote that an electron returns to a lower energy level and emits light.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the differences between energy levels are different in different elements.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that a photon of violet light has more energy.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "ke1-3",
+    "math": "ke1-3"
+   },
+   "skills": [
+    "ke1-3"
+   ]
+  },
+  {
+   "id": "ke1-s4",
+   "rasti": true,
+   "title": "From sodium to a battery",
+   "text": "Battery researchers are looking for an alternative to lithium batteries. One candidate is the sodium-ion battery, in which sodium ions carry charge inside the battery. Magnesium is also included in the comparison.\n\n| Element | Group | Period | Atomic mass (u) |\n|---|---|---|---|\n| lithium $\\ce{Li}$ | $1$ | $2$ | $6.94$ |\n| sodium $\\ce{Na}$ | $1$ | $3$ | $22.99$ |\n| magnesium $\\ce{Mg}$ | $2$ | $3$ | $24.31$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "How many outer electrons does an atom of each element have, and which ion does it typically form?",
+     "criteria": [
+      {
+       "text": "I gave lithium one outer electron and the ion $\\ce{Li+}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I gave sodium one outer electron and the ion $\\ce{Na+}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I gave magnesium two outer electrons and the ion $\\ce{Mg^2+}$.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 2,
+     "text": "Why do researchers think that sodium in particular could replace lithium?",
+     "criteria": [
+      {
+       "text": "I wrote that sodium and lithium are in the same group.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that both have one outer electron or an ionic charge of $+1$.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "In a battery, $1.50\\,\\text{mol}$ of metal ions move. What is the mass of the ions if they are lithium ions? What if they are sodium ions?",
+     "criteria": [
+      {
+       "text": "I wrote the equation $m = n \\cdot M$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $10.4\\,\\text{g}$ for lithium.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got $34.5\\,\\text{g}$ for sodium.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": [
+      {
+       "name": "li",
+       "value": 10.41,
+       "unit": "g"
+      },
+      {
+       "name": "na",
+       "value": 34.5,
+       "unit": "g"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 2,
+     "text": "Which atom gives up its outer electron more easily, lithium or sodium? Justify your answer.",
+     "criteria": [
+      {
+       "text": "I chose sodium.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "As the reason I wrote the number of shells or the distance of the electron from the nucleus.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 2,
+     "text": "A student reasons: ”A sodium ion is heavier than a lithium ion, so a whole sodium battery is more than three times as heavy as a lithium battery.” Assess the reasoning.",
+     "criteria": [
+      {
+       "text": "I wrote that the more than threefold mass applies only to the metal ions.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I wrote that a battery also has other parts, whose mass is not known.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "concept": "ke1-4",
+    "math": "ke1-7",
+    "communication": "ke1-4"
+   },
+   "skills": [
+    "ke1-4",
+    "ke1-7"
+   ]
+  },
+  {
+   "id": "ke1-s5",
+   "rasti": true,
+   "title": "Is melted sea ice pure water?",
+   "text": "A group collected ice from the shore of the Baltic Sea, melted it and filtered the water. The group then cooled the meltwater and distilled water in similar vessels in the same freezer and measured the temperature (example data). Ice began to form in both samples at about four minutes, and the measurement was stopped while some of the water was still liquid. Do not go out onto weak ice; collect the ice on the shore.\n\n| $t\\,(\\text{min})$ | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ | $12$ |\n|---|---|---|---|---|---|---|---|\n| distilled water, $T\\,({}^\\circ\\text{C})$ | $4.0$ | $1.9$ | $0.0$ | $0.0$ | $0.0$ | $0.0$ | $0.0$ |\n| meltwater, $T\\,({}^\\circ\\text{C})$ | $4.0$ | $1.8$ | $-0.2$ | $-0.3$ | $-0.4$ | $-0.5$ | $-0.6$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 3,
+     "text": "Draw the temperature of both samples as a function of time on the same set of axes.",
+     "criteria": [
+      {
+       "text": "I marked the quantities and units on the axes.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I plotted the points of both samples according to the table.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I distinguished the samples from each other with symbols or colours.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "Which sample is probably a pure substance? Justify your answer using the graph.",
+     "criteria": [
+      {
+       "text": "I chose distilled water as probably being a pure substance.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the temperature of a pure substance stays constant while it freezes.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I compared this with the falling temperature of the meltwater.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 2,
+     "text": "Explain why the temperature of the meltwater falls throughout the freezing.",
+     "criteria": [
+      {
+       "text": "I wrote that the frozen part is almost pure water and the salt stays in the liquid.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the freezing temperature of the increasingly concentrated solution is lower.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 1,
+     "text": "Classify the meltwater as a pure substance, a homogeneous mixture or a heterogeneous mixture.",
+     "criteria": [
+      {
+       "text": "I wrote that the meltwater is a homogeneous mixture, that is, a solution.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 3,
+     "text": "One group member says: ”Sea ice is almost pure water, so the meltwater is certainly pure.” What does the group's measurement tell about the claim, and how could the matter be checked by another method?",
+     "criteria": [
+      {
+       "text": "I wrote that the measurement does not support the claim of pure water.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "I suggested evaporation or another method that makes the dissolved substance visible.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote which observation shows that the water is not pure.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "graph": "ke1-5",
+    "concept": "ke1-5",
+    "communication": "ke1-5",
+    "experiment": "ke1-6"
+   },
+   "skills": [
+    "ke1-5",
+    "ke1-6"
+   ]
+  },
+  {
+   "id": "ke1-s6",
+   "rasti": true,
+   "title": "Sorting shredded plastic",
+   "text": "The shredded material at a recycling plant contains iron staples and three plastics. A piece floats in a liquid whose density is greater than that of the piece and sinks in a liquid whose density is smaller. A magnet, water and saturated salt solution are available.\n\n| Substance | Density $(\\text{g/cm}^3)$ |\n|---|---|\n| plastic A | $0.92$ |\n| plastic B | $1.05$ |\n| plastic C | $1.38$ |\n| water | $1.00$ |\n| saturated salt solution | $1.20$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 5,
+     "text": "Plan how to separate the four substances from one another. For each step, name the method and the property it is based on. Also say how you finish off the separated plastics before weighing them.",
+     "criteria": [
+      {
+       "text": "I separated the staples with a magnet and named magnetism as the property.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I used water to separate plastic A.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the plastics separate because of their difference in density.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I used salt solution to separate plastics B and C.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I added rinsing or drying to the plan.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "The mass of the sample was $500.0\\,\\text{g}$. The masses of the separated, dried substances were: staples $12.4\\,\\text{g}$, A $231.0\\,\\text{g}$, B $158.5\\,\\text{g}$ and C $96.1\\,\\text{g}$ (example data). Calculate the mass percentage of each substance in the sample.",
+     "criteria": [
+      {
+       "text": "I calculated the mass percentage of the staples as $2.48\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass percentage of plastic A as $46.20\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass percentage of plastic B as $31.70\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the mass percentage of plastic C as $19.2\\,\\%$ or $19.22\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": [
+      {
+       "name": "niitit",
+       "value": 2.48,
+       "unit": "%"
+      },
+      {
+       "name": "a",
+       "value": 46.2,
+       "unit": "%"
+      },
+      {
+       "name": "b",
+       "value": 31.7,
+       "unit": "%"
+      },
+      {
+       "name": "c",
+       "value": 19.22,
+       "unit": "%"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 2,
+     "text": "Why can the sum of the masses be smaller than the mass of the sample? Why must the substances be dried before weighing?",
+     "criteria": [
+      {
+       "text": "I wrote that some of the material may be left in the vessels or on the equipment.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "I wrote that water would increase the weighed mass.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 1,
+     "text": "According to the manufacturer, plastic A contains colourant and additives besides the plastic. Is the sorted plastic A a pure substance? Justify your answer.",
+     "criteria": [
+      {
+       "text": "I wrote that plastic A contains several substances, so it is a mixture.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "experiment": "ke1-6",
+    "math": "ke1-8",
+    "concept": "ke1-5"
+   },
+   "skills": [
+    "ke1-6"
+   ],
+   "figure": "ke1-sovella/erottelu"
+  },
+  {
+   "id": "ke1-s7",
+   "rasti": true,
+   "title": "The cylinder of a water carbonator",
+   "text": "A family makes sparkling water with a device whose cylinder contains liquefied carbon dioxide. The side of the cylinder states that the mass of the empty cylinder is $735\\,\\text{g}$. The family weighed the cylinder after carbonating $0$, $10$, $20$, $30$ and $40$ bottles, each bottle $1.0\\,\\textsf{l}$ (example data).\n\n| Bottles | $0$ | $10$ | $20$ | $30$ | $40$ |\n|---|---|---|---|---|---|\n| Mass of cylinder $(\\text{g})$ | $1160$ | $1090$ | $1021$ | $949$ | $880$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 3,
+     "text": "Draw the mass of the cylinder as a function of the number of bottles and fit a straight line to the points.",
+     "criteria": [
+      {
+       "text": "I marked the quantities and units on the axes.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I plotted five measurement points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I fitted a straight line to the points.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 2,
+     "text": "Use the graph to determine how much carbon dioxide is used per bottle. Choose two points on the line that are far apart.",
+     "criteria": [
+      {
+       "text": "I determined the slope from two points on the line that are far apart.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I got a consumption of about $7.0\\,\\text{g}$ per bottle.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "How many carbon dioxide molecules are used per bottle?",
+     "criteria": [
+      {
+       "text": "I wrote out the formula for $M(\\ce{CO2})$ and got $44.01\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the amount of substance with the equation $n = m/M$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I multiplied the amount of substance by the Avogadro constant.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got the answer $9.6 \\cdot 10^{22}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 2,
+     "text": "For how many more full bottles will the carbon dioxide in the cylinder last after $40$ bottles? Assume that the consumption stays the same and that the cylinder can be used until empty.",
+     "criteria": [
+      {
+       "text": "I subtracted the mass of the empty cylinder.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I rounded down to $20$ bottles.",
+       "tag": "transfer",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 1,
+     "text": "Can you conclude that all the carbon dioxide from part b dissolved in the water in the bottle? Justify your answer.",
+     "criteria": [
+      {
+       "text": "I wrote that some of the carbon dioxide does not necessarily dissolve in the water.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "links": {
+    "graph": "ke1-7",
+    "math": "ke1-7",
+    "transfer": "ke1-7",
+    "concept": "ke1-7"
+   },
+   "skills": [
+    "ke1-7"
+   ],
+   "figure": "ke1-sovella/patruuna"
+  },
+  {
+   "id": "ke1-s8",
+   "rasti": true,
+   "title": "Cheese brine",
+   "text": "A small cheese dairy salts its cheeses in a brine of table salt $\\ce{NaCl}$ in water. According to the instructions, the mass percentage of salt in the brine is $18.0\\,\\%$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "How many kilograms of table salt and water are needed to make $40.0\\,\\text{kg}$ of brine?",
+     "criteria": [
+      {
+       "text": "I calculated the mass of the salt as $7.20\\,\\text{kg}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I subtracted the mass of the salt from the mass of the solution.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got a mass of water of $32.8\\,\\text{kg}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": [
+      {
+       "name": "nacl",
+       "value": 7.2,
+       "unit": "kg"
+      },
+      {
+       "name": "vesi",
+       "value": 32.8,
+       "unit": "kg"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "A month later a sample was taken from the brine; its volume was $25.0\\,\\textsf{ml}$ and its mass $27.9\\,\\text{g}$. The water was evaporated from the sample, and $4.27\\,\\text{g}$ of dry salt remained (example data). Assume that the remaining substance is pure sodium chloride. Calculate the mass percentage of salt in the brine and the concentration of the brine.",
+     "criteria": [
+      {
+       "text": "I calculated the mass percentage from the mass of the sample, not from the mass of the water.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got a mass percentage of $15.3\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I converted the volume into litres.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the formula for $M(\\ce{NaCl})$ and got $58.44\\,\\text{g/mol}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote the concentration equation $c = n/V$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I got a concentration of $2.92\\,\\text{mol/}\\textsf{l}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": [
+      {
+       "name": "w",
+       "value": 15.3,
+       "unit": "%"
+      },
+      {
+       "name": "c",
+       "value": 2.92,
+       "unit": "mol/l"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 1,
+     "text": "The brine tank now holds $38.5\\,\\text{kg}$ of brine, and the mass percentage of salt in it is the result of part b. How much salt is there in the brine now?",
+     "criteria": [
+      {
+       "text": "I got a current mass of salt of $5.89\\,\\text{kg}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 5.89,
+      "unit": "kg"
+     }
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 3,
+     "text": "How much salt must be added to the brine to bring the mass percentage back to $18.0\\,\\%$?",
+     "criteria": [
+      {
+       "text": "I added the unknown mass to both the mass of the salt and the mass of the solution.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "I solved the equation and showed the intermediate steps.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "I got an answer of about $1.27\\,\\text{kg}$.",
+       "tag": "math",
+       "points": 1
+      }
+     ],
+     "answer": {
+      "value": 1.27,
+      "unit": "kg"
+     }
+    }
+   ],
+   "links": {
+    "math": "ke1-8",
+    "transfer": "ke1-8"
+   },
+   "skills": [
+    "ke1-8",
+    "ke1-6"
+   ]
+  }
+ ]
+}

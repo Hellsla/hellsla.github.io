@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 560" role="img" aria-label="Hiilihapotuslaitteen patruuna on vaa&#x27;alla, jonka näytössä lukee 1160 g. Patruunan kyljessä lukee tyhjän patruunan massa 735 g. Vieressä on 1,0 litran vesipullo." style="max-width:100%;font-size:24px">
+  <rect x="60" y="408" width="300" height="16" rx="4" fill="#c4ccd4" stroke="#8a96a3" stroke-width="2.5"/>
+  <rect x="80" y="424" width="260" height="100" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <rect x="140" y="448" width="140" height="50" rx="6" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="145" y="458.5" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1160\,\text{g}$</div></foreignObject>
+  <rect x="190" y="40" width="40" height="34" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="178" y="72" width="64" height="30" rx="6" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M210,100 Q120,100 120,150 V396 Q120,408 132,408 H288 Q300,408 300,396 V150 Q300,100 210,100 Z" fill="#c4ccd4" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="126" y="196" width="168" height="150" rx="6" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="130" y="207.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tyhjän}$</div></foreignObject>
+  <foreignObject x="130" y="239.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{patruunan}$</div></foreignObject>
+  <foreignObject x="130" y="271.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{massa}$</div></foreignObject>
+  <foreignObject x="140" y="307.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$735\,\text{g}$</div></foreignObject>
+  <rect x="458.5" y="194" width="43" height="29.5" rx="4" fill="#2f74b5" stroke="#1f2933" stroke-width="2.5"/>
+  <rect x="465.5" y="223.5" width="29" height="33" fill="#a9d1f0" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M465.6,256.7 Q420,266.6 420,319.4 V512 Q420,524 432,524 H528 Q540,524 540,512 V319.4 Q540,266.6 494.4,256.7 Z" fill="#a9d1f0" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="435" y="405.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1{,}0\,\textsf{l}$</div></foreignObject>
+</svg>

@@ -1,0 +1,981 @@
+{
+  "intro": "Näissä tehtävissä käytät moduulin (kurssin) taitoja uusissa tilanteissa: kotona, työssä ja tutkimuksessa. Päätä itse, mitä tietoja ja menetelmiä tarvitset. Perustele eli selitä, miksi valitsit ne. Moolimassat saat jaksollisen järjestelmän atomimassoista. Avogadron vakio on $6{,}022 \\cdot 10^{23}\\,\\text{1/mol}$. Välitulos on laskun kesken saatu tulos. Jos välituloksesi on väärä mutta jatkat sillä oikein, saat silti myöhempien vaiheiden rastit.",
+  "tasks": [
+    {
+      "id": "ke1-s1",
+      "rasti": true,
+      "title": "Terassipesun etiketti",
+      "text": "Olet kesätöissä rautakaupassa. Asiakas ostaa tuotteen *Terassipesu Kirkas* terassin pesuun. Tuote on keksitty. Pakkauksessa on $2{,}5\\,\\text{kg}$ pesuainetta. Etiketissä eli tuotteen tietolapussa lukee:\n\n> **Vaara.** Syövyttävän aineen varoitusmerkki.\n>\n> Sisältää natriumhydroksidia, massaprosentti $4{,}0\\,\\%$.\n>\n> Voimakkaasti ihoa syövyttävää ja silmiä vaurioittavaa.\n>\n> Käytä suojakäsineitä/​suojavaatetusta/​silmiensuojainta/​kasvonsuojainta.\n>\n> JOS KEMIKAALIA JOUTUU SILMIIN: Huuhdo huolellisesti vedellä usean minuutin ajan. Poista piilolinssit, jos sen voi tehdä helposti. Jatka huuhtomista. Ota välittömästi yhteys MYRKYTYSTIETOKESKUKSEEN/​lääkäriin.\n\nAsiakas näyttää puhelimestaan blogikirjoituksen. Siinä ei kerrota kirjoittajaa eikä päivämäärää. Blogissa lukee: *”Tämä pesuaine on täysin luonnollinen, joten silmiä ei tarvitse suojata.”* Samalla sivulla myydään pesuharjoja.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 3,
+          "text": "Etiketissä on varoitusmerkki (kuva), huomiosana (sana *Vaara*) ja vaaralauseke (lause vaarasta). Mitä ne kertovat tuotteen vaarallisuudesta?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että merkki kertoo aineen syövyttävyydestä.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että huomiosana *Vaara* kertoo vakavasta vaarasta.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin vaaralausekkeesta, että tuote vaurioittaa ihoa tai silmiä.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 3,
+          "text": "Mitkä suojavarusteet asiakkaan pitää hankkia? Perustele eli selitä syy etiketin avulla.",
+          "criteria": [
+            {
+              "text": "Valitsin silmiensuojaimen ja kasvonsuojaimen ja kirjoitin syyksi silmävaurion vaaran.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Valitsin suojakäsineet ja kirjoitin syyksi ihon syöpymisen vaaran.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Lisäsin ihoa peittävän vaatetuksen.",
+              "tag": "transfer",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka monta grammaa natriumhydroksidia pakkauksessa on?",
+          "criteria": [
+            {
+              "text": "Kirjoitin kaavan, jolla natriumhydroksidin massa lasketaan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Muunsin kilogrammat grammoiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain massaksi $100\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 100,
+            "unit": "g"
+          }
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 4,
+          "text": "Arvioi, voiko blogikirjoitukseen luottaa. Korjaa blogin väite, ettei silmiä tarvitse suojata. Kerro myös, mitä teet, jos pesuainetta joutuu silmään.",
+          "criteria": [
+            {
+              "text": "Nimesin blogista vähintään kaksi luotettavuutta heikentävää seikkaa.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että luonnollisuus ei tee aineesta turvallista.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Korjasin väitteen: silmät on suojattava.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että silmää huuhdellaan heti ja pitkään, vähintään $30\\,\\text{min}$, ja hakeudutaan lääkäriin.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "communication": "ke1-1",
+        "concept": "ke1-1",
+        "transfer": "ke1-1",
+        "math": "ke1-8"
+      },
+      "skills": [
+        "ke1-1"
+      ],
+      "figure": "ke1-sovella/etiketti"
+    },
+    {
+      "id": "ke1-s2",
+      "rasti": true,
+      "title": "Huonekaluvahan tekijät",
+      "text": "Pieni yritys tekee mehiläisvahasta huonekaluvahaa ja pakkaa sen lasipurkkeihin. Mira on suorittanut laboratorioalan perustutkinnon eli ammatillisen tutkinnon. Hän miettii, opiskeleeko vielä lisää. Yrityksessä tehdään esimerkiksi nämä työt: (1) työntekijä levittää vahaa pöydän pintaan ja käyttää käsineitä, (2) työntekijä punnitsee purkkiin pakattavan vahan, (3) työntekijä sulattaa ja sekoittaa vahan ainekset.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 3,
+          "text": "Miten kemiaa käytetään näissä töissä? Nimeä jokaisesta työstä yksi tapa. Vaihtoehdot ovat: käsitteleminen, mittaaminen ja tutkiminen, valmistaminen tai suojautuminen.",
+          "criteria": [
+            {
+              "text": "Nimesin työstä 1 käsittelemisen tai suojautumisen.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "text": "Nimesin työstä 2 mittaamisen ja tutkimisen.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "text": "Nimesin työstä 3 valmistamisen.",
+              "tag": "transfer",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 4,
+          "text": "Yritys vertaa kahta pakkausta (keksityt esimerkkitiedot): lasipurkin massa on $150\\,\\text{g}$, ja sen voi pestä ja täyttää uudelleen; muovipurkin massa on $20\\,\\text{g}$, ja se käytetään vain kerran. Vahaa toimitetaan asiakkaalle kuusi kertaa. Sama lasipurkki täytetään joka kerta uudelleen. Vertaa, kuinka paljon pakkausmateriaalia (massa) kummassakin tavassa kuluu. Miten tulos muuttuu, jos toimituksia on enemmän? Elinkaari tarkoittaa tuotteen kaikkia vaiheita raaka-aineesta jätteeksi. Mitä elinkaaren vaihetta uudelleentäyttö vähentää, ja mitä työtä se lisää? Mitä muuta tietoa pitää tietää, että voi valita pakkauksen?",
+          "criteria": [
+            {
+              "text": "Sain massoiksi $150\\,\\text{g}$ lasia ja $120\\,\\text{g}$ muovia.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että toimitusten lisääntyessä muovia kuluu lopulta enemmän kuin lasia.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Nimesin elinkaaren vaiheen, joka vähenee, ja kirjoitin, että pesu tai kuljetus lisääntyy.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, mitä muuta tietoa valintaan tarvitaan.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 3,
+          "text": "Mira haluaa jatkaa laboratorioalalla ja opiskella korkeakoulussa. Nimeä yksi ammattikorkeakoulun koulutus ja yksi yliopiston koulutus, joihin hän voisi hakea. Kerro myös, mistä hän tarkistaa hakuehdot eli vaatimukset hakijalle.",
+          "criteria": [
+            {
+              "text": "Nimesin yhden ammattikorkeakoulun koulutuksen.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Nimesin yhden yliopiston koulutuksen.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että hakuehdot tarkistetaan Opintopolusta.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 2,
+          "text": "Yrityksen mainoksessa sanotaan: ”Kemikaaliton vaha!” Kemikaaliton tarkoittaa, että siinä ei ole kemikaaleja. Arvioi, pitääkö väite paikkansa.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että myös vaha koostuu kemiallisista aineista.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että mainoksen tavoite on myydä tai että väite ei kerro turvallisuudesta.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "transfer": "ke1-2",
+        "math": "ke1-2",
+        "concept": "ke1-2",
+        "communication": "ke1-2"
+      },
+      "skills": [
+        "ke1-2"
+      ]
+    },
+    {
+      "id": "ke1-s3",
+      "rasti": true,
+      "title": "Urheilujuoman ionit",
+      "text": "Urheilujuoman ravintoarvomerkinnässä eli ravintotiedoissa lukee natrium, kalium, magnesium ja kloridi. Juomassa ne ovat ioneina eli sähköisesti varautuneina hiukkasina.\n\n| Ioni | Järjestysluku $Z$ |\n|---|---|\n| $\\ce{Na+}$ | $11$ |\n| $\\ce{Mg^2+}$ | $12$ |\n| $\\ce{Cl-}$ | $17$ |\n| $\\ce{K+}$ | $19$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 4,
+          "text": "Kuinka monta protonia ja elektronia on kussakin ionissa?",
+          "criteria": [
+            {
+              "text": "Merkitsin $\\ce{Na+}$-ionille $11$ protonia ja $10$ elektronia.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin $\\ce{Mg^2+}$-ionille $12$ protonia ja $10$ elektronia.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin $\\ce{Cl-}$-ionille $17$ protonia ja $18$ elektronia.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin $\\ce{K+}$-ionille $19$ protonia ja $18$ elektronia.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 3,
+          "text": "Piirrä ionien $\\ce{K+}$ ja $\\ce{Cl-}$ elektronikuorimallit. Kuorimalli näyttää, miten elektronit ovat kuorilla. Mitä samaa ja mitä erilaista ioneissa on?",
+          "criteria": [
+            {
+              "text": "Piirsin $\\ce{K+}$-ionille kuoret $2$, $8$, $8$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Piirsin $\\ce{Cl-}$-ionille kuoret $2$, $8$, $8$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että kuorimallit ovat samat mutta ytimet eri.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 2,
+          "text": "Luonnossa kloorilla on kaksi isotooppia, $\\ce{^{35}Cl}$ ja $\\ce{^{37}Cl}$. Isotoopit ovat saman alkuaineen atomeja, joissa on eri määrä neutroneja. Kuinka monta neutronia kummankin ytimessä on?",
+          "criteria": [
+            {
+              "text": "Laskin $\\ce{^{35}Cl}$-isotoopille $18$ neutronia.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin $\\ce{^{37}Cl}$-isotoopille $20$ neutronia.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 3,
+          "text": "Liekkikokeessa ainetta pidetään liekissä. Natrium antaa liekille keltaisen värin ja kalium violetin värin. Selitä elektronien energiatasojen avulla, miksi värit ovat erilaiset. Kummalla on suurempi energia, keltaisen valon fotonilla vai violetin valon fotonilla? (Fotoni on valon pieni energiapaketti.)",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että elektroni palaa alemmalle energiatasolle ja lähettää valoa.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että energiatasojen erot ovat eri alkuaineilla erilaiset.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että violetin valon fotonilla on suurempi energia.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "ke1-3",
+        "math": "ke1-3"
+      },
+      "skills": [
+        "ke1-3"
+      ]
+    },
+    {
+      "id": "ke1-s4",
+      "rasti": true,
+      "title": "Natriumista akkuun",
+      "text": "Akkututkijat etsivät litiumakuille vaihtoehtoa. Yksi mahdollisuus on natriumioniakku. Siinä natriumionit kuljettavat sähkövarausta akun sisällä. Vertailussa on mukana myös magnesium.\n\n| Alkuaine | Ryhmä | Jakso | Atomimassa (u) |\n|---|---|---|---|\n| litium $\\ce{Li}$ | $1$ | $2$ | $6{,}94$ |\n| natrium $\\ce{Na}$ | $1$ | $3$ | $22{,}99$ |\n| magnesium $\\ce{Mg}$ | $2$ | $3$ | $24{,}31$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 3,
+          "text": "Kuinka monta ulkoelektronia (uloimman kuoren elektronia) kunkin alkuaineen atomilla on? Minkä ionin atomi yleensä muodostaa?",
+          "criteria": [
+            {
+              "text": "Merkitsin litiumille yhden ulkoelektronin ja ionin $\\ce{Li+}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin natriumille yhden ulkoelektronin ja ionin $\\ce{Na+}$.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Merkitsin magnesiumille kaksi ulkoelektronia ja ionin $\\ce{Mg^2+}$.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 2,
+          "text": "Miksi tutkijat ajattelevat, että juuri natrium voisi korvata litiumin eli toimia sen tilalla?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että natrium ja litium ovat samassa ryhmässä.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että kummallakin on yksi ulkoelektroni tai ionin varaus $+1$.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 3,
+          "text": "Akussa liikkuu $1{,}50\\,\\text{mol}$ metalli-ioneja. Mikä on ionien massa, jos ionit ovat litiumioneja? Entä jos ne ovat natriumioneja?",
+          "criteria": [
+            {
+              "text": "Kirjoitin yhtälön $m = n \\cdot M$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain litiumille $10{,}4\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain natriumille $34{,}5\\,\\text{g}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": [
+            {
+              "name": "li",
+              "value": 10.41,
+              "unit": "g"
+            },
+            {
+              "name": "na",
+              "value": 34.5,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 2,
+          "text": "Kumpi atomi luovuttaa eli antaa pois ulkoelektroninsa helpommin, litium vai natrium? Perustele vastauksesi.",
+          "criteria": [
+            {
+              "text": "Valitsin natriumin.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin syyksi kuorten lukumäärän tai elektronin etäisyyden ytimestä.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 2,
+          "text": "Opiskelija päättelee näin: ”Natriumioni on raskaampi kuin litiumioni, joten koko natriumakku on yli kolme kertaa niin raskas kuin litiumakku.” Arvioi, onko päätelmä oikea.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että yli kolminkertainen massa koskee vain metalli-ioneja.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että akussa on muitakin osia, joiden massaa ei tunneta.",
+              "tag": "communication",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "concept": "ke1-4",
+        "math": "ke1-7",
+        "communication": "ke1-4"
+      },
+      "skills": [
+        "ke1-4",
+        "ke1-7"
+      ]
+    },
+    {
+      "id": "ke1-s5",
+      "rasti": true,
+      "title": "Onko sulatettu merijää puhdasta vettä?",
+      "text": "Ryhmä haki jäätä Itämeren rannalta. Ryhmä sulatti jään ja suodatti veden. Sitten ryhmä jäähdytti sulamisvettä (jäästä sulanutta vettä) ja tislattua vettä samassa pakastimessa samanlaisissa astioissa. Ryhmä mittasi veden lämpötilaa (keksityt esimerkkitiedot). Kummassakin näytteessä alkoi muodostua jäätä noin neljän minuutin kohdalla. Mittaus lopetettiin, kun osa vedestä oli vielä nestettä. Heikolle jäälle ei mennä, vaan jää kerätään rannalta.\n\n| $t\\,(\\text{min})$ | $0$ | $2$ | $4$ | $6$ | $8$ | $10$ | $12$ |\n|---|---|---|---|---|---|---|---|\n| tislattu vesi, $T\\,({}^\\circ\\text{C})$ | $4{,}0$ | $1{,}9$ | $0{,}0$ | $0{,}0$ | $0{,}0$ | $0{,}0$ | $0{,}0$ |\n| sulamisvesi, $T\\,({}^\\circ\\text{C})$ | $4{,}0$ | $1{,}8$ | $-0{,}2$ | $-0{,}3$ | $-0{,}4$ | $-0{,}5$ | $-0{,}6$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "graph",
+          "points": 3,
+          "text": "Piirrä samaan koordinaatistoon kummankin näytteen lämpötila ajan funktiona (aika vaaka-akselille, lämpötila pystyakselille).",
+          "criteria": [
+            {
+              "text": "Merkitsin akseleille suureet ja yksiköt.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Piirsin kummankin näytteen pisteet taulukon mukaan.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Erotin näytteet toisistaan merkeillä tai väreillä.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 3,
+          "text": "Kumpi näyte on todennäköisesti puhdas aine (vain yhtä ainetta)? Perustele kuvaajan avulla.",
+          "criteria": [
+            {
+              "text": "Valitsin tislatun veden todennäköisesti puhtaaksi aineeksi.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että puhtaan aineen lämpötila pysyy vakiona jäätyessä.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Vertasin tätä sulamisveden laskevaan lämpötilaan.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 2,
+          "text": "Selitä, miksi sulamisveden lämpötila laskee koko ajan, kun vesi jäätyy.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että jäätynyt osa on lähes puhdasta vettä ja suola jää nesteeseen.",
+              "tag": "concept",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että väkevöityvän liuoksen jäätymislämpötila on alempi.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 1,
+          "text": "Mikä sulamisvesi on: puhdas aine, homogeeninen seos (tasainen seos) vai heterogeeninen seos (seos, jossa osat erottuvat)?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että sulamisvesi on homogeeninen seos eli liuos.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 3,
+          "text": "Yksi ryhmän jäsen sanoo: ”Meriveden jää on lähes puhdasta vettä, joten sulamisvesi on varmasti puhdasta.” Mitä ryhmän mittaus kertoo tästä väitteestä? Miten asian voisi tarkistaa jollain toisella menetelmällä?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että mittaus ei tue väitettä puhtaasta vedestä.",
+              "tag": "communication",
+              "points": 1
+            },
+            {
+              "text": "Ehdotin haihdutusta tai muuta menetelmää, jolla liuennut aine saadaan näkyviin.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, mikä havainto osoittaa, ettei vesi ole puhdasta.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "ke1-5",
+        "concept": "ke1-5",
+        "communication": "ke1-5",
+        "experiment": "ke1-6"
+      },
+      "skills": [
+        "ke1-5",
+        "ke1-6"
+      ]
+    },
+    {
+      "id": "ke1-s6",
+      "rasti": true,
+      "title": "Muovisilpun lajittelu",
+      "text": "Kierrätyslaitoksen silpussa eli pieniksi leikatussa jätteessä on rautaniittejä ja kolmea eri muovia. Kappale kelluu nesteessä, jonka tiheys on suurempi kuin kappaleen tiheys. Kappale uppoaa nesteeseen, jonka tiheys on pienempi. Käytössäsi on magneetti, vettä ja kylläistä suolaliuosta. Kylläiseen liuokseen ei liukene enää lisää suolaa.\n\n| Aine | Tiheys $(\\text{g/cm}^3)$ |\n|---|---|\n| muovi A | $0{,}92$ |\n| muovi B | $1{,}05$ |\n| muovi C | $1{,}38$ |\n| vesi | $1{,}00$ |\n| kylläinen suolaliuos | $1{,}20$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "word",
+          "points": 5,
+          "text": "Suunnittele, miten erotat neljä ainetta toisistaan. Kerro jokaisesta vaiheesta menetelmä. Kerro myös, mihin aineen ominaisuuteen menetelmä perustuu. Kerro lopuksi, mitä teet erotetuille muoveille ennen punnitsemista.",
+          "criteria": [
+            {
+              "text": "Erotin niitit magneetilla ja nimesin ominaisuudeksi magneettisuuden.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Käytin vettä muovin A erottamiseen.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että muovit erottuvat tiheyseron takia.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Käytin suolaliuosta muovien B ja C erottamiseen.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Lisäsin suunnitelmaan huuhtelun tai kuivauksen.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 4,
+          "text": "Näytteen (tutkittavan erän) massa oli $500{,}0\\,\\text{g}$. Erotettujen, kuivattujen aineiden massat olivat: niitit $12{,}4\\,\\text{g}$, A $231{,}0\\,\\text{g}$, B $158{,}5\\,\\text{g}$ ja C $96{,}1\\,\\text{g}$ (keksityt esimerkkitiedot). Laske, mikä on kunkin aineen massaprosentti näytteessä.",
+          "criteria": [
+            {
+              "text": "Laskin niittien massaprosentiksi $2{,}48\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin muovin A massaprosentiksi $46{,}20\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin muovin B massaprosentiksi $31{,}70\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin muovin C massaprosentiksi $19{,}2\\,\\%$ tai $19{,}22\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": [
+            {
+              "name": "niitit",
+              "value": 2.48,
+              "unit": "%"
+            },
+            {
+              "name": "a",
+              "value": 46.2,
+              "unit": "%"
+            },
+            {
+              "name": "b",
+              "value": 31.7,
+              "unit": "%"
+            },
+            {
+              "name": "c",
+              "value": 19.22,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "word",
+          "points": 2,
+          "text": "Miksi aineiden massojen summa voi olla pienempi kuin koko näytteen massa? Miksi aineet pitää kuivata ennen punnitsemista?",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että osa aineesta voi jäädä astioihin tai välineisiin.",
+              "tag": "experiment",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin, että vesi kasvattaisi punnittua massaa.",
+              "tag": "experiment",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 1,
+          "text": "Valmistaja kertoo, että muovissa A on muovin lisäksi väriainetta ja lisäaineita. Onko lajiteltu muovi A puhdas aine? Perustele vastauksesi.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että muovissa A on useita aineita, joten se on seos.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "experiment": "ke1-6",
+        "math": "ke1-8",
+        "concept": "ke1-5"
+      },
+      "skills": [
+        "ke1-6"
+      ],
+      "figure": "ke1-sovella/erottelu"
+    },
+    {
+      "id": "ke1-s7",
+      "rasti": true,
+      "title": "Hiilihapotuslaitteen patruuna",
+      "text": "Perhe tekee hiilihapotettua (kuplivaa) vettä laitteella. Laitteen patruunassa eli säiliössä on nesteeksi puristettua hiilidioksidia. Patruunan kyljessä lukee, että tyhjän patruunan massa on $735\\,\\text{g}$. Perhe punnitsi patruunan, kun oli hiilihapottanut $0$, $10$, $20$, $30$ ja $40$ pulloa, kukin pullo $1{,}0\\,\\textsf{l}$ (keksityt esimerkkitiedot).\n\n| Pulloja | $0$ | $10$ | $20$ | $30$ | $40$ |\n|---|---|---|---|---|---|\n| Patruunan massa $(\\text{g})$ | $1160$ | $1090$ | $1021$ | $949$ | $880$ |",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "graph",
+          "points": 3,
+          "text": "Piirrä kuvaaja, jossa patruunan massa on pullojen määrän funktiona (pullot vaaka-akselilla). Sovita pisteisiin suora, eli piirrä suora, joka kulkee mahdollisimman läheltä pisteitä.",
+          "criteria": [
+            {
+              "text": "Merkitsin akseleille suureet ja yksiköt.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Piirsin viisi mittauspistettä.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Sovitin pisteisiin suoran.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "word",
+          "points": 2,
+          "text": "Määritä kuvaajan avulla, kuinka paljon hiilidioksidia kuluu yhtä pulloa kohti. Valitse suoralta kaksi pistettä, jotka ovat kaukana toisistaan.",
+          "criteria": [
+            {
+              "text": "Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta suoran pisteestä.",
+              "tag": "graph",
+              "points": 1
+            },
+            {
+              "text": "Sain kulutukseksi noin $7{,}0\\,\\text{g}$ pulloa kohti.",
+              "tag": "graph",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 4,
+          "text": "Kuinka monta hiilidioksidimolekyyliä kuluu yhtä pulloa kohti?",
+          "criteria": [
+            {
+              "text": "Kirjoitin $M(\\ce{CO2})$:n kaavan näkyviin ja sain $44{,}01\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Laskin ainemäärän yhtälöllä $n = m/M$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kerroin ainemäärän Avogadron vakiolla.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain vastaukseksi $9{,}6 \\cdot 10^{22}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "d",
+          "kind": "word",
+          "points": 2,
+          "text": "Kuinka monta täyttä pulloa voi vielä hiilihapottaa $40$ pullon jälkeen? Oleta, että kulutus pysyy samana ja että patruunan voi käyttää aivan tyhjäksi.",
+          "criteria": [
+            {
+              "text": "Vähensin tyhjän patruunan massan.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Pyöristin alaspäin $20$ pulloon.",
+              "tag": "transfer",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "kind": "word",
+          "points": 1,
+          "text": "Voiko päätellä, että kaikki b-kohdan hiilidioksidi liukeni pullon veteen? Perustele vastauksesi.",
+          "criteria": [
+            {
+              "text": "Kirjoitin, että osa hiilidioksidista ei välttämättä liukene veteen.",
+              "tag": "concept",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "links": {
+        "graph": "ke1-7",
+        "math": "ke1-7",
+        "transfer": "ke1-7",
+        "concept": "ke1-7"
+      },
+      "skills": [
+        "ke1-7"
+      ],
+      "figure": "ke1-sovella/patruuna"
+    },
+    {
+      "id": "ke1-s8",
+      "rasti": true,
+      "title": "Juuston suolaliemi",
+      "text": "Pieni juustola suolaa juustot liemessä. Liemessä on ruokasuolaa $\\ce{NaCl}$ liuenneena veteen. Ohjeen mukaan suolan massaprosentti liemessä on $18{,}0\\,\\%$.",
+      "parts": [
+        {
+          "id": "a",
+          "kind": "calc",
+          "points": 3,
+          "text": "Lientä tehdään $40{,}0\\,\\text{kg}$. Kuinka monta kilogrammaa ruokasuolaa ja vettä tarvitaan?",
+          "criteria": [
+            {
+              "text": "Laskin suolan massaksi $7{,}20\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Vähensin suolan massan liuoksen massasta.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain veden massaksi $32{,}8\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": [
+            {
+              "name": "nacl",
+              "value": 7.2,
+              "unit": "kg"
+            },
+            {
+              "name": "vesi",
+              "value": 32.8,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "calc",
+          "points": 6,
+          "text": "Kuukauden kuluttua liemestä otettiin näyte. Näytteen tilavuus oli $25{,}0\\,\\textsf{ml}$ ja massa $27{,}9\\,\\text{g}$. Näytteestä haihdutettiin vesi pois. Jäljelle jäi $4{,}27\\,\\text{g}$ kuivaa suolaa (keksityt esimerkkitiedot). Oleta, että jäljelle jäänyt aine on vain natriumkloridia. Laske suolan massaprosentti liemessä ja liemen konsentraatio.",
+          "criteria": [
+            {
+              "text": "Laskin massaprosentin näytteen massasta enkä veden massasta.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain massaprosentiksi $15{,}3\\,\\%$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Muunsin tilavuuden litroiksi.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin $M(\\ce{NaCl})$:n kaavan ja sain $58{,}44\\,\\text{g/mol}$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Kirjoitin konsentraation yhtälön $c = n/V$.",
+              "tag": "math",
+              "points": 1
+            },
+            {
+              "text": "Sain konsentraatioksi $2{,}92\\,\\text{mol/}\\textsf{l}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": [
+            {
+              "name": "w",
+              "value": 15.3,
+              "unit": "%"
+            },
+            {
+              "name": "c",
+              "value": 2.92,
+              "unit": "mol/l"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "calc",
+          "points": 1,
+          "text": "Astiassa on nyt $38{,}5\\,\\text{kg}$ lientä. Suolan massaprosentti on sama kuin b-kohdan tulos. Kuinka paljon suolaa liemessä on nyt?",
+          "criteria": [
+            {
+              "text": "Sain nykyiseksi suolan massaksi $5{,}89\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 5.89,
+            "unit": "kg"
+          }
+        },
+        {
+          "id": "d",
+          "kind": "calc",
+          "points": 3,
+          "text": "Kuinka paljon suolaa liemeen pitää lisätä, että massaprosentti on taas $18{,}0\\,\\%$?",
+          "criteria": [
+            {
+              "text": "Lisäsin tuntemattoman massan sekä suolan että liuoksen massaan.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "text": "Ratkaisin yhtälön ja kirjoitin välivaiheet näkyviin.",
+              "tag": "transfer",
+              "points": 1
+            },
+            {
+              "text": "Sain vastaukseksi noin $1{,}27\\,\\text{kg}$.",
+              "tag": "math",
+              "points": 1
+            }
+          ],
+          "answer": {
+            "value": 1.27,
+            "unit": "kg"
+          }
+        }
+      ],
+      "links": {
+        "math": "ke1-8",
+        "transfer": "ke1-8"
+      },
+      "skills": [
+        "ke1-8",
+        "ke1-6"
+      ]
+    }
+  ]
+}
