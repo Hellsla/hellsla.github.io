@@ -393,3 +393,24 @@ Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa n
 **Vastaus:** $10^{0}\,\text{m}$.
 
 **Järkevyys:** Eri oletuksilla ($\Delta T = 30\ldots50\,\text{K}$) muutos on $0{,}36\ldots0{,}60\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: kilometrin kiskossa jokaista kelviniä kohti on noin $1\,\text{cm}$ liikettä, ja $40$ kelviniä tekee puoli metriä, mikä selittää liikuntasaumat.
+
+## fy3-8-L1-10
+**Kysytty:** miksi alumiini laajenee terästä enemmän
+**Periaate:** Lämmetessä hiukkasten värähtely voimistuu ja niiden keskimääräinen etäisyys kasvaa. Kasvun suuruus riippuu siitä, kuinka voimakkaasti hiukkaset on sidottu toisiinsa.
+**Mallivastaus:** Alumiinin hiukkaset on sidottu toisiinsa heikommin, joten sama lämpötilan nousu kasvattaa niiden keskimääräistä etäisyyttä enemmän. Hiukkaset eivät itse kasva.
+
+## fy3-8-L2-12
+**Kysytty:** koe, joka näyttää, riippuuko muutos alkupituudesta
+**Periaate:** Kokeessa muutetaan vain tutkittavaa suuretta, ja muut pidetään vakioina.
+**Mallivastaus:** Kun saman metallin eripituisten sauvojen lämpötilaa nostetaan yhtä paljon, vain alkupituus muuttuu, joten muutosten ero johtuu siitä. Kahdessa muussa eripituisia sauvoja käyttävässä kokeessa muuttuu myös aine tai lämpötilan muutos, ja yhden sauvan kokeessa alkupituus ei muutu.
+
+## fy3-8-L2-13
+**Annettu:** $\Delta l_\text{Al} = 0{,}69\,\text{mm}$, $l_{0,\text{Al}} = 0{,}50\,\text{m}$, $\Delta l_\text{Cu} = 1{,}02\,\text{mm}$, $l_{0,\text{Cu}} = 1{,}00\,\text{m}$, kummallakin $\Delta T = 60\,\text{K}$
+**Kysytty:** miksi päätelmä ei päde, pituuden muutos metriä kohti ja parempi koe
+**Periaate:** Pituuden muutos riippuu aineen lisäksi alkupituudesta, joten muutos jaetaan alkupituudella. Vertailu käy näin, koska lämpötilan muutos on molemmilla sama.
+**Taulukon lukeminen:** Alumiinisauva on puolet kuparisauvan pituudesta, ja sen muutos on $0{,}69\,\text{mm}$.
+**Kaava:** $x = \dfrac{\Delta l}{l_0}$
+**Muunnokset:** Muutos millimetreinä ja pituus metreinä, joten tulos on yksikössä mm/m.
+**Sijoitus:** $x_\text{Al} = \dfrac{0{,}69\,\text{mm}}{0{,}50\,\text{m}} = 1{,}38\,\text{mm/m} \approx 1{,}4\,\text{mm/m}$ ja $x_\text{Cu} = \dfrac{1{,}02\,\text{mm}}{1{,}00\,\text{m}} = 1{,}02\,\text{mm/m}$
+**Vastaus:** a) Sauvoilla on eri alkupituus, joten pidemmän sauvan suurempi muutos ei yksin kerro, kumpi aine laajenee enemmän, koska myös alkupituus vaikuttaa. b) Alumiini $1{,}4\,\text{mm/m}$ (kaksi merkitsevää numeroa kuten tiedoissa $0{,}69\,\text{mm}$ ja $0{,}50\,\text{m}$) ja kupari $1{,}02\,\text{mm/m}$: alumiini laajenee enemmän. c) Käytetään yhtä pitkiä sauvoja, joiden lämpötilaa nostetaan yhtä paljon.
+**Järkevyys:** Alumiinin pituuden lämpötilakerroin (MAFY-taulukot, $23 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$) on suurempi kuin kuparin ($17 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$), kuten tulos osoittaa.

@@ -285,3 +285,13 @@ The results are given with two significant figures, because the U-values are giv
 **Substitution:** $P = 102\,\tfrac{\text{W}}{\text{m}^2} \cdot 5.1 \cdot 10^{14}\,\text{m}^2 = 5.202 \cdot 10^{16}\,\text{W} = \dfrac{5.202 \cdot 10^{16}\,\text{W}}{10^{15}\,\text{W/PW}} = 52.02\,\text{PW}$
 **Answer:** $P \approx 52\,\text{PW}$, two significant figures, as in the area $5.1 \cdot 10^{14}\,\text{m}^2$.
 **Reasonableness:** Order of magnitude: $$\begin{aligned} &100 \cdot 5 \cdot 10^{14}\,\text{W} \\ &= 5 \cdot 10^{16}\,\text{W} \end{aligned}$$, which is $50\,\text{PW}$, so it agrees. Back-calculation: $\dfrac{5.2 \cdot 10^{16}\,\text{W}}{5.1 \cdot 10^{14}\,\text{m}^2} \approx 102\,\tfrac{\text{W}}{\text{m}^2}$.
+
+## fy3-12-L1-10
+**Find:** the ways heat is transferred at places A, B and C
+**Principle:** In conduction, energy passes through a substance from particle to particle; in convection, a flowing substance carries it; and radiation needs no medium.
+**Model answer:** A by conduction, B by convection and C by radiation. In the handle, energy passes through the metal; in the water, the flow carries it; and the warmth the hand feels arrives as radiation.
+
+## fy3-12-L2-10
+**Find:** the order of the events
+**Principle:** If a body receives more power than it gives off, its internal energy and temperature increase until the powers are equal again.
+**Model answer:** 3–1–2–4. The added gas at first reduces the radiation leaving for space, the surplus increases the internal energy, the temperature rises and the radiation increases, until the balance returns at a higher temperature.

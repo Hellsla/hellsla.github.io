@@ -293,3 +293,8 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
 **Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin kahden kilopascalin tarkkuudella. Lukemavirheen takia hyväksytään arvot $85$–$97\,{}^\circ\text{C}$ (poikkeama enintään noin $7\,\%$).
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.
+
+## fy3-3-L1-11
+**Kysytty:** mikä opiskelijan väitteessä on vikana
+**Periaate:** Lämpötila kuvaa hiukkasten keskimääräistä liike-energiaa. Paine syntyy, kun hiukkaset törmäävät astian seinämiin.
+**Mallivastaus:** Lämpötila on koko hiukkasjoukon ominaisuus, ei yksittäisen hiukkasen. B:n hiukkasten keskimääräinen liike-energia on suurempi, joten B:n lämpötila on korkeampi. Hiukkaset törmäävät seinämiin useammin ja voimakkaammin, joten myös paine on suurempi. Hiukkaset eivät laajene.

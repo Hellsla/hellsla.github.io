@@ -256,3 +256,18 @@ Tilavuus on suoraan verrannollinen kelvinlämpötilaan ja kääntäen verrannoll
 **Vastaus:** $10^{4}\,\text{mol}$.
 
 **Järkevyys:** Eri oletuksilla ($V = 105\ldots240\,\text{m}^3$, $T = 288\ldots298\,\text{K}$) ainemäärä on $4{,}2\cdot10^{3}\ldots1{,}0\cdot10^{4}\,\text{mol}$ eli aina sama suuruusluokka. Tulos on järkevä: mooli ilmaa on noin $29\,\text{g}$, joten $6{,}9\cdot10^{3}\,\text{mol}$ on noin $200\,\text{kg}$ ilmaa, ja huoneellinen ilmaa painaa noin $1{,}2\,\tfrac{\text{kg}}{\text{m}^3}\cdot168\,\text{m}^3 \approx 200\,\text{kg}$.
+
+## fy3-10-L1-10
+**Kysytty:** paine ja voima erikokoisilla seinillä
+**Periaate:** Paine syntyy törmäyksistä. Samassa kaasussa jokaiseen pinta-alayksikköön osuu yhtä usein ja yhtä voimakkaasti.
+**Mallivastaus:** Paine on molemmilla seinillä sama. Isompaan seinään osuu kaksi kertaa niin monta hiukkasta sekunnissa, joten siihen kohdistuva voima on kaksinkertainen.
+
+## fy3-10-L2-11
+**Kysytty:** miksi pallo laajenee, kun ilma ympäriltä vähenee
+**Periaate:** Paine syntyy hiukkasten törmäyksistä. Kalvo liikkuu, kun sisä- ja ulkopuolen törmäykset eivät ole tasapainossa.
+**Mallivastaus:** Ulkoa kalvoon osuu vähemmän hiukkasia kuin sisältä, joten sisäpuoli työntää kalvoa ulospäin. Pallo laajenee, kunnes sisäpaine on pienentynyt niin, että voimat ovat taas tasapainossa.
+
+## fy3-10-L2-12
+**Kysytty:** miksi eri massaisten hiukkasten kaasuilla on sama paine
+**Periaate:** Samassa lämpötilassa hiukkasten keskimääräinen liike-energia on sama, joten kevyempi hiukkanen liikkuu nopeammin.
+**Mallivastaus:** Kevyt heliumhiukkanen työntää seinämää törmäyksessä heikommin, mutta törmää nopeutensa vuoksi useammin. Nämä kumoavat toisensa, joten paineet ovat samat.

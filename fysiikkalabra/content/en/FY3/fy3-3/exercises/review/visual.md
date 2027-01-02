@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e6a853403a6bce2c
+CONTENT-HASH: 3e45130efa0c52ee
+SCOPE: delta added-exercise from e6a853403a6bce2c base 1570e6eddaa6
 
 ## Blocking
 None.
 
 ## Polish
-- none
+- [Minor] fy3-3-L1-11 text — "speed arrows" while the figure says "velocity of a particle" — write "velocity arrows".
 
 ## Checked
-- Delta (kierros6): Vastaus-rivi: vertailukohtana vain lasku 5,8 K; verrattu af8b9a1dfa-diffiin.
-- Avatut elementtikaappaukset (390 ja 1280 px, oma käännös, koottuina arkeiksi): 2-kerta-en-390/-1280.
-- Muuta lukua ei katselmoitu uudelleen.
+- Own element captures of L1-11 from the current preview page at 390 px, every hint, feedback and solution open; opened and read.
+- Same cards at 360 px: measured only (no element past the card, no KaTeX error). Figure two-vessels also at 2x: clear, description matches, answer not given away.
+- 1280 px captures not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -30,4 +30,5 @@ p1, p3 = 600 + 101, 900 + 101                  # L3-05: total pressures 701 kPa 
 a["fy3-3-L3-05"] = round((20.0 + C0) * p3 / p1 - C0)   # T3 = 418,6 K -> 145,5 °C -> 145 °C (at 60,0 °C: 796,7 kPa total, 695,7 kPa gauge, KE +13,6 %)
 a["fy3-3-L1-10"] = -196 + C0                       # MAFY (Aineiden olomuodon muutokset: Kaasut) N2 boiling point -196 °C -> 77,15 K -> 77 K
 a["fy3-3-L2-08"] = (100 - 75) / ((102.5 - 75) / (100 - 0))   # figure fy3-3/extrapolation-points (values read from the graph; p0 = 75 kPa on a grid line, last point ~102,5 kPa): slope 0,275 kPa/°C, p = 100 kPa at theta = 25 / 0,275 = 90,9 °C -> 91 °C; tolerance 0,07 (84,5–97,3 °C) covers readings 101–104,5 kPa (96,2–84,7 °C) and leaves out p ~ theta (97,6 °C)
+# fy3-3-L1-11 is multiple choice: no number
 print(json.dumps(a))

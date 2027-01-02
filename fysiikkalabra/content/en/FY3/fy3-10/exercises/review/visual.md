@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fec89d76dff534dc
+CONTENT-HASH: eb087eead68de48c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] solutions.md fy3-10-L3-04: c) still subtracts from 5.318 mol while b) now shows 5.3183 mol — show the same digits.
+- [Minor] fy3-10-L2-11 text — "vacuum jar", but the figure and its description say "vacuum bell jar" — use "vacuum bell jar".
 
 ## Checked
-- Delta. Own element captures at 390 px from the current preview page, every solution open: L3-04, L3-05 whole cards; other changed paragraphs.
-- Exercise figures at 390 px: L2-04, L2-09 graphs.
-- Changed maths renders, nothing clipped or overflowing in these captures; decimal point, terms consistent; English wording reads naturally apart from any point above.
-- 1280 px captures not opened for this delta.
+- Own element captures of L1-10, L2-11, L2-12 from the current preview page at 390 px, every hint, feedback and solution open; opened and read.
+- Same cards at 360 px: measured only (no element past the card, no KaTeX error). Also figure vacuum-balloon at 2x, and the three changed feedbacks of existing tasks (pV series, floor area, kelvin) at desktop width.
+- 1280 px captures not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

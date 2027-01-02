@@ -241,3 +241,13 @@ Tulokset annetaan kahdella merkitsevällä numerolla, koska U-arvot on annettu k
 **Sijoitus:** $P = 102\,\tfrac{\text{W}}{\text{m}^2} \cdot 5{,}1 \cdot 10^{14}\,\text{m}^2 = 5{,}202 \cdot 10^{16}\,\text{W} = \dfrac{5{,}202 \cdot 10^{16}\,\text{W}}{10^{15}\,\text{W/PW}} = 52{,}02\,\text{PW}$
 **Vastaus:** $P \approx 52\,\text{PW}$, kaksi merkitsevää numeroa kuten pinta-alassa $5{,}1 \cdot 10^{14}\,\text{m}^2$.
 **Järkevyys:** Suuruusluokka: $$\begin{aligned} &100 \cdot 5 \cdot 10^{14}\,\text{W} \\ &= 5 \cdot 10^{16}\,\text{W} \end{aligned}$$, joten $50\,\text{PW}$ täsmää. Takaisinlasku: $\dfrac{5{,}2 \cdot 10^{16}\,\text{W}}{5{,}1 \cdot 10^{14}\,\text{m}^2} \approx 102\,\tfrac{\text{W}}{\text{m}^2}$.
+
+## fy3-12-L1-10
+**Kysytty:** siirtymistavat kohdissa A, B ja C
+**Periaate:** Johtumisessa energia siirtyy aineen läpi hiukkasesta toiseen, konvektiossa virtaava aine kuljettaa sitä, ja säteilyssä väliainetta ei tarvita.
+**Mallivastaus:** A johtumalla, B konvektiolla ja C säteilemällä. Kahvassa energia siirtyy metallin läpi, vedessä virtaus kuljettaa sitä, ja käden tuntema lämpö tulee säteilynä.
+
+## fy3-12-L2-10
+**Kysytty:** tapahtumien järjestys
+**Periaate:** Jos kappale saa enemmän tehoa kuin se luovuttaa, sen sisäenergia ja lämpötila kasvavat, kunnes tehot ovat taas yhtä suuret.
+**Mallivastaus:** 3–1–2–4. Lisäkaasu pienentää aluksi avaruuteen lähtevää säteilyä, ylijäämä kasvattaa sisäenergiaa, lämpötila nousee ja säteily lisääntyy, kunnes tasapaino palaa korkeammassa lämpötilassa.

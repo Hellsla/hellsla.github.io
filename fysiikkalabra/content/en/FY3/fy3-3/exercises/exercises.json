@@ -173,6 +173,41 @@
       "hints": [
         "The value is in the MAFY table *Aineiden olomuodon muutokset: Kaasut* (changes of state: gases)."
       ]
+    },
+    {
+      "id": "fy3-3-L1-11",
+      "level": 1,
+      "text": "The picture shows two identical rigid containers with equally many particles of the same gas. In container B the speed arrows of the particles are on average longer than in container A. A student says: “In B every particle is hotter than in A, so the pressure in B is higher.” What is wrong with the claim?",
+      "kind": [
+        "concept",
+        "error"
+      ],
+      "figure": "fy3-3/two-vessels",
+      "answer": "A single particle has no temperature. Temperature describes the average kinetic energy of the particles, and pressure is due to collisions with the walls.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A single particle has no temperature. Temperature describes the average kinetic energy of the particles, and pressure is due to collisions with the walls.",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "The mistake is in the pressure: the pressures are equal, because there are equally many particles and the containers are equally large.",
+          "feedback": "Faster particles hit the walls more often and harder, so the pressure in B is higher."
+        },
+        {
+          "text": "The mistake is in the cause: the particles expand as they warm, and so they push on the walls more than before.",
+          "feedback": "The particles do not expand as they warm: the pressure comes from their collisions with the walls."
+        },
+        {
+          "text": "The mistake is in the quantity: the pressure in B is higher, but temperature does not depend on the motion of the particles at all.",
+          "feedback": "Temperature describes precisely the average kinetic energy of the particles."
+        }
+      ],
+      "hints": [
+        "Think separately about what temperature tells you and what causes the pressure."
+      ]
     }
   ],
   "level2": [

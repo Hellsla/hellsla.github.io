@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ec0bf0bc00d3232d
+CONTENT-HASH: 06f3f3216b0fcd94
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Kierroksen 2 muutokset. L2-08: alat 2,0; 8,0; 80; 90 m² ja tehot 60; 216; 288; 459 W, joten yläpohja on oikea syy. L3-04: sulanut alue jäättömäksi oletettuna antaa yhä ylärajan. L1-08: yksi oikea vaihtoehto.
+- L1-10 diff: the places A–C are now paragraphs instead of list items; every word is unchanged.
+- L1-10 in context: A conduction, B convection, C mainly radiation is still the only right option; "pääasiassa" is still in the question; feedback and solution agree with the text.

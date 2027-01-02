@@ -176,8 +176,73 @@ def condenser():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "chain-bars": chain_bars, "sankey": sankey_lesson, "condenser": condenser}
+
+def _energy_flow(f, pre, total, k, losses, x0=30, ytop=96, xg=440, tip=572):
+    """The band of sankey() with the losses (x, P, arrow length) turning down from its bottom edge; widths to scale
+    (k units per MW). A loss thinner than 6 units has no outline, so the outline does not widen it."""
+    e, r = 8, 20
+    f.defs_add(f'<linearGradient id="{pre}-in" gradientUnits="userSpaceOnUse" x1="{x0}" y1="0" x2="{xg}" y2="0">'
+               f'<stop offset="0" stop-color="{RULE_LIGHT}"/><stop offset="1" stop-color="{RULE}"/></linearGradient>')
+    f.defs_add(f'<linearGradient id="{pre}-ok" gradientUnits="userSpaceOnUse" x1="{xg}" y1="0" x2="{tip}" y2="0">'
+               f'<stop offset="0" stop-color="{GOOD_LIGHT}"/><stop offset="1" stop-color="{GOOD}"/></linearGradient>')
+    f.defs_add(f'<linearGradient id="{pre}-loss" x1="0" y1="0" x2="0" y2="1">'
+               f'<stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
+    yb, pts, ends = ytop + total * k, [], []
+    for x, P, drop in losses:
+        pts.append((x, yb)); yb -= P * k; pts.append((x, yb)); ends.append((x, yb + P * k, P * k, drop))
+    left = total - sum(l[1] for l in losses)
+    d = f"M{x0},{ytop} H{xg} V{yb:g} " + " ".join(f"L{x:g},{y:g}" for x, y in reversed(pts)) + f" L{x0},{ytop + total * k:g} Z"
+    f.path(d, f"url(#{pre}-in)", INK, 2)
+    for x, yb_, w, drop in ends:
+        xi, xo, yt = x + r, x + r + w, yb_ + r
+        yh = ytop + total * k + drop
+        shape = (f"M{x:g},{yb_ - w:g} A{r + w:g},{r + w:g} 0 0 1 {xo:g},{yt:g} V{yh:g} H{xo + e:g} L{(xi + xo) / 2:g},{yh + 20:g} "
+                 f"L{xi - e:g},{yh:g} H{xi:g} V{yt:g} A{r},{r} 0 0 0 {x:g},{yb_:g} Z")
+        if w >= 6: f.path(shape, f"url(#{pre}-loss)", INK, 2)
+        else: f.path(shape, HEAT)
+    ye = ytop + left * k; xh = tip - 30
+    f.path(f"M{xg},{ytop} H{xh} V{ytop - e} L{tip},{(ytop + ye) / 2:g} L{xh},{ye + e:g} V{ye:g} H{xg} Z", f"url(#{pre}-ok)", INK, 2)
+
+
+def sankey_coal():
+    """Task figure (fy3-15-L1-10, no lesson.md block): 800 MW of fuel, losses boiler 80, condenser 400 and generator and
+    transformer 8 MW, the electricity without a number. Widths to scale, 0,3 units per MW."""
+    f = Fig("fy315-coal", 566, "Energiavirtakaavio lauhdevoimalaitoksesta, leveydet mittakaavassa. Polttoaineteho 800 MW kulkee "
+            "vasemmalta oikealle. Häviöt haarautuvat alaspäin: kattilassa 80 MW, lauhduttimessa 400 MW sekä generaattorissa ja "
+            "muuntajassa 8 MW. Oikealle jatkuva sähkön haara on ilman lukua.")
+    _energy_flow(f, "fy315c", 800, 0.3, ((50, 80, 30), (150, 400, 30), (396, 8, 80)))
+    f.tex(30, 34, r"\text{polttoaine } 800\,\text{MW}", "start", size=28, w=300)
+    f.tex(590, 34, r"\text{sähkö}", "end", GOOD, size=28, w=120)
+    f.tex(90, 420, r"\text{kattila}", "middle", size=28)
+    f.tex(90, 454, r"80\,\text{MW}", "middle", size=28)
+    f.tex(230, 420, r"\text{lauhdutin}", "middle", size=28)
+    f.tex(230, 454, r"400\,\text{MW}", "middle", size=28)
+    f.tex(440, 472, r"\text{generaattori}", "middle", size=28)
+    f.tex(440, 506, r"\text{ja muuntaja}", "middle", size=28)
+    f.tex(440, 540, r"8\,\text{MW}", "middle", size=28)
+    return f.svg()
+
+
+def sankey_nuclear():
+    """Task figure (fy3-15-L2-11, no lesson.md block): reactor 3000 MW, electricity 1030 MW, generator and transformer
+    40 MW; the condenser branch (1930 MW) has no number. Widths to scale, 0,08 units per MW."""
+    f = Fig("fy315-nuclear", 550, "Energiavirtakaavio ydinvoimalasta, leveydet mittakaavassa. Reaktorin lämpöteho 3000 MW kulkee "
+            "vasemmalta oikealle. Lauhduttimen häviöhaara alaspäin on ilman lukua. Generaattorin ja muuntajan häviö on "
+            "40 MW. Oikealle jatkuva sähkötehon haara on 1030 MW.")
+    _energy_flow(f, "fy315n", 3000, 0.08, ((80, 1930, 30), (380, 40, 80)))
+    f.tex(30, 34, r"\text{reaktori } 3000\,\text{MW}", "start", size=28, w=300)
+    f.tex(590, 34, r"\text{sähkö } 1030\,\text{MW}", "end", GOOD, size=28, w=260)
+    f.tex(177, 420, r"\text{lauhdutin}", "middle", size=28)
+    f.tex(402, 456, r"\text{generaattori}", "middle", size=28)
+    f.tex(402, 490, r"\text{ja muuntaja}", "middle", size=28)
+    f.tex(402, 524, r"40\,\text{MW}", "middle", size=28)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "scene": scene, "chain-bars": chain_bars, "sankey": sankey_lesson, "condenser": condenser, "sankey-coal": sankey_coal, "sankey-nuclear": sankey_nuclear}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "chain-bars": "safe: the powers along a condensing plant's chain as bars on gridlines; no efficiencies, no losses",
+    "sankey-coal": "safe: fuel 800 MW and the losses as labels and widths to scale, the electricity without a number",
+    "sankey-nuclear": "safe: reactor 3000 MW, electricity 1030 MW, generator loss 40 MW; the condenser branch has no number",
 }

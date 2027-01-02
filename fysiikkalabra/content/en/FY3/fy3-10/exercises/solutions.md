@@ -300,3 +300,18 @@ The volume is directly proportional to the temperature and inversely proportiona
 **Answer:** $10^{4}\,\text{mol}$.
 
 **Reasonableness:** With different assumptions ($V = 105\ldots240\,\text{m}^3$, $T = 288\ldots298\,\text{K}$) the amount of substance is $4.2\cdot10^{3}\ldots1.0\cdot10^{4}\,\text{mol}$, always the same order of magnitude. The result makes sense: a mole of air is about $29\,\text{g}$, so $6.9\cdot10^{3}\,\text{mol}$ is about $200\,\text{kg}$ of air, and a roomful of air weighs about $1.2\,\tfrac{\text{kg}}{\text{m}^3}\cdot168\,\text{m}^3 \approx 200\,\text{kg}$.
+
+## fy3-10-L1-10
+**Find:** pressure and force on walls of different sizes
+**Principle:** Pressure is caused by collisions. In the same gas, every unit of area is hit equally often and equally hard.
+**Model answer:** The pressure is the same on both walls. Twice as many particles hit the larger wall every second, so the force on it is twice as large.
+
+## fy3-10-L2-11
+**Find:** why the balloon expands when the amount of air around it decreases
+**Principle:** Pressure is caused by particle collisions. The rubber moves when the collisions from inside and outside are not in balance.
+**Model answer:** Fewer particles hit the rubber from outside than from inside, so the inside pushes the rubber outwards. The balloon expands until the pressure inside has fallen so much that the forces are in balance again.
+
+## fy3-10-L2-12
+**Find:** why gases whose particles have different masses have the same pressure
+**Principle:** At the same temperature the mean kinetic energy of the particles is the same, so a lighter particle moves faster.
+**Model answer:** A light helium particle pushes the wall less in a collision, but because of its speed it collides more often. These cancel each other out, so the pressures are the same.

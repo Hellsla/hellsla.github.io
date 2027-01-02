@@ -50,4 +50,8 @@ ref = coal_t(0.400, 25e6)    # 1728 t
 lo = coal_t(0.450, 28e6)     # best efficiency, high heating value: 1371 t
 hi = coal_t(0.350, 22e6)     # poor efficiency, low heating value: 2244 t
 assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+# New main tasks (teacher, B 1249)
+a["fy3-15-L1-10"] = 400 / 800 * 100                          # fy3-15/sankey-coal: condenser loss / fuel power = 50 %
+a["fy3-15-L2-11"] = 3000 - 1030 - 40                               # fy3-15/sankey-nuclear: condenser loss 1930 MW
+a["fy3-15-L2-12"] = (0.27 + 0.63 - 0.38) * 5000e3 * 9.0e6 / 3.6e12   # ΔE = (η_y − η_l) m H = 0,52 · 12,5 GWh = 6,5 GWh
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
