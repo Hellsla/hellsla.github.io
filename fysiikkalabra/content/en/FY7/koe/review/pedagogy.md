@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51aa91715cbe4e85
+CONTENT-HASH: 376a12f936c62805
 
 ## Blocking
 
@@ -7,3 +7,4 @@ CONTENT-HASH: 51aa91715cbe4e85
 
 ## Checked
 B 1220 content corrections, items 68–75, delta (en rows): critical-angle common mistake.
+- Delta review of the unit word only ("kierrosta" to "turns" at answer fields); the rest stands on the earlier PASS.

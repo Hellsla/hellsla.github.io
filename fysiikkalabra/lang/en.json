@@ -293,7 +293,7 @@
     "setup": "Initial state:",
     "locked": "Kept constant:",
     "varied": "Varied:",
-    "exp_start": "Set the initial state",
+    "exp_start": "Set up the initial state",
     "exp_record": "Record measurement",
     "exp_start_short": "Set up",
     "exp_record_short": "Record",

@@ -393,7 +393,7 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
         except Exception as e: E(f"figures.py: {e}")
     else:                                                  # a translation: the same tasks, points, criteria and links
         from check_i18n import formulas
-        terrs = []; _same(load(code, src), data, "tasks.json", terrs)
+        terrs = []; _same(load(code, src), data, "tasks.json", terrs, lang)
         errs += [f"{where}/{e}" for e in terrs]
         try:
             if not figures(code, lang, write=False): E(f"solutions.md figures differ from figures.py in {lang} (python scripts/practice.py figures {code} --lang {lang})")
@@ -409,17 +409,23 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
     return errs
 
 
-def _same(a, b, path, errs, key=None):
+# a unit that is a word is translated; one fixed word per language, every other unit is the same in every language
+UNIT_WORDS = {("en", "kierrosta"): "turns"}
+
+
+def _same(a, b, path, errs, lang, key=None):
     """b is a translation of a: same keys, lists, ids, points, answers and links; only TEXT_KEYS differ (formulas kept)."""
     from check_i18n import formulas
     if isinstance(a, dict):
         if not isinstance(b, dict) or set(a) != set(b): errs.append(f"{path}: keys differ from Finnish"); return
-        for k in a: _same(a[k], b[k], f"{path}.{k}", errs, k)
+        for k in a: _same(a[k], b[k], f"{path}.{k}", errs, lang, k)
     elif isinstance(a, list):
         if not isinstance(b, list) or len(a) != len(b): errs.append(f"{path}: {len(a)} items in Finnish"); return
-        for i, (x, y) in enumerate(zip(a, b)): _same(x, y, f"{path}[{i}]", errs, key)
+        for i, (x, y) in enumerate(zip(a, b)): _same(x, y, f"{path}[{i}]", errs, lang, key)
     elif isinstance(a, str) and key in TEXT_KEYS:
         if formulas(a) != formulas(b): errs.append(f"{path}: formulas differ from Finnish")
+    elif key == "unit" and (lang, a) in UNIT_WORDS:
+        if b != UNIT_WORDS[lang, a]: errs.append(f"{path}: {b!r} differs from Finnish {a!r} (in {lang}: {UNIT_WORDS[lang, a]!r})")
     elif a != b: errs.append(f"{path}: {b!r} differs from Finnish {a!r} (only texts are translated)")
 
 
