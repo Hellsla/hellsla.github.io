@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4a523e4dfd9ea48b
-SCOPE: delta added-exercise from 4c4921bd147a66cf base 9c37f44451b9
+CONTENT-HASH: 3c7bb8cda44a4ef6
 
 ## Blocking
 None.
@@ -9,8 +8,9 @@ None.
 None.
 
 ## Checked
-- L1-11: diffraction spreads the light from each slit, interference picks the directions with path difference kλ. One correct option.
-- L1-11 feedback: no prism-like refraction in the slits; one slit alone does not make the spot. Right.
-- L2-11: same slit spacing, so d sin θ = kλ gives the same places; many slits cancel close to a maximum, so the maxima are narrow. One correct option.
-- L2-11 feedback: without diffraction no side maxima; the grating does not change the wavelength; brightness does not explain the width. Right.
-- Solutions complete and agree with the lesson; no numeric answers to recompute.
+- Delta: only the model answer of fy7-13-L2-11 changed (solutions.md:308); the tasks, numbers and answers are as passed before.
+- Mechanism: a small phase difference between neighbouring slits accumulates from slit to slit, so a grating of hundreds of slits has a nearly opposite-phase partner for each wave. Correct cause of the narrow maxima.
+- Recomputed with N equal waves: at a neighbour phase difference of 1/300 period, 300 slits give zero intensity and 2 slits over 99.9 % of the maximum. "Ei vielä juuri heikennä" is right.
+- "Lähes kokonaan" and "lähes pimeitä" allow for the weak secondary maxima (under 5 % of the main maximum).
+- The model answer agrees with the principle line, the correct option and the feedback of the task, and with the lesson's grating condition.
+- No physics beyond the course scope; no numeric answer is affected.

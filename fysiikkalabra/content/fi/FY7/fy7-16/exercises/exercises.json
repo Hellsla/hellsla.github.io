@@ -425,15 +425,15 @@
      "mistakes": [
       {
        "value": 5.9,
-       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+       "feedback": "Käytit $4{,}0\\,\\text{mm}$:n etäisyyden vuota. Kysytty jännite on $16\\,\\text{mm}$:n päässä."
       },
       {
        "value": 0.074,
-       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+       "feedback": "Tämä on yhden kierroksen jännite. Kerro se vielä kierrosten lukumäärällä $N = 12$."
       },
       {
        "value": 0.14,
-       "feedback": "Tarkista, että käytit $16\\,\\text{mm}$:n etäisyyden vuota, muunsit yksiköt ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) ja kerroit myös kierrosten lukumäärällä."
+       "feedback": "Laskusta puuttuu kerroin $2\\pi$: $e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0$."
       }
      ],
      "hints": [

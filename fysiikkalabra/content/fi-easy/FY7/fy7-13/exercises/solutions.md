@@ -307,4 +307,4 @@ $$. Kuvassa sisäreuna on noin $10\,\text{cm}$:n kohdalla. Hila, jossa on $250$ 
 ## fy7-13-L2-11
 **Kysytty:** miksi hilan maksimit ovat kapeita
 **Periaate:** Maksimin suunnassa kaikkien rakojen aallot ovat samassa vaiheessa. Muissa suunnissa aallot ovat eri vaiheissa.
-**Mallivastaus:** Maksimin suunnassa jokaisen raon aalto saapuu samassa vaiheessa. Jo vähän sivummalla eri rakojen aallot ovat eri vaiheissa. Kun rakoja on satoja, aallot kumoavat toisensa lähes kokonaan. Siksi maksimit ovat kapeita ja niiden välit lähes pimeitä.
+**Mallivastaus:** Maksimin suunnassa jokaisen raon aalto saapuu samassa vaiheessa. Kun suunta poikkeaa vähän maksimista, vierekkäisten rakojen aalloilla on pieni vaihe-ero. Ero kasvaa raosta toiseen. Kun rakoja on satoja, jokaiselle aallolle löytyy toisesta raosta aalto, joka on lähes vastakkaisessa vaiheessa. Nämä aallot kumoavat toisensa lähes kokonaan. Siksi maksimit ovat kapeita ja niiden välit lähes pimeitä.

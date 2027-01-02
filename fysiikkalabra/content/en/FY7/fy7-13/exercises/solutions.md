@@ -331,4 +331,4 @@ $$, and in the figure the inner edge is at about $10\,\text{cm}$. A grating with
 ## fy7-13-L2-11
 **Find:** why the maxima of a grating are narrow
 **Principle:** In the direction of a maximum the waves from all the slits are in phase. In other directions the waves are out of phase.
-**Model answer:** In the direction of a maximum the wave from every slit arrives in phase. Even a little to the side the waves from different slits are out of phase, and when there are hundreds of slits, they cancel each other almost completely. Therefore the maxima are narrow and the spaces between them almost dark.
+**Model answer:** In the direction of a maximum the wave from every slit arrives in phase. A little to the side, the waves from neighbouring slits are only slightly out of phase. With hundreds of slits the small differences add up along the grating: for each wave there is a wave from another slit in nearly opposite phase, and the waves cancel each other almost completely. Therefore the maxima are narrow and the spaces between them almost dark.

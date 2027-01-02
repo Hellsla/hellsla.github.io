@@ -1,14 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 1f82f82687fcb958
+VERDICT: PASS
+CONTENT-HASH: 5bdc2c94f742470a
+SCOPE: delta added-exercise from d68b2caed2e51d56 base 9c37f44451b9
 
 ## Blocking
-- content/fi-easy/FY7/fy7-13/exercises/solutions.md:310 — L2-11 asks why hundreds of slits give narrow maxima, but the solution only asserts that slightly off a maximum the waves cancel; it does not show why many slits cancel where two do not, and the lesson brief does not teach it — add the step: "Esimerkiksi 100 raon hilassa suunta voi poiketa maksimista niin vähän, että vierekkäisten rakojen matkaeroon tulee lisää vain λ/100. Silloin raon 1 ja raon 51 aaltojen ero on puoli aallonpituutta, joten ne kumoavat toisensa. Samoin käy pareille 2 ja 52, 3 ja 53 ja niin edelleen. Kahdella raolla näin pieni poikkeama ei juuri himmennä valoa." (numbers in LaTeX).
 
 ## Polish
 - none
 
 ## Checked
-- L1-11: diffraction and interference as two roles; level and distractors fit.
-- L2-11: question, choices and level fit; only the solution's explanation is missing a step.
+- Previous Blocking finding (L2-11) resolved: the model answer now shows the phase difference accumulating slit to slit, waves cancelling in nearly opposite phase, and the contrast with two slits.
+- L2-11: solution followable step by step; level 2, distractors and hint unchanged and suitable.
+- L1-11: diffraction then interference explained; level 1 fits; no repeat.
 - Neither repeats the worked example or another exercise.
-- Language checked: fi-easy. Hash read at start and at writing.
+- Language checked: fi-easy.
+- Phone: relied on the passed 360/390 px layout checks.

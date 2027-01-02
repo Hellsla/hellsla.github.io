@@ -425,15 +425,15 @@
      "mistakes": [
       {
        "value": 5.9,
-       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+       "feedback": "You used the flux for a distance of $4.0\\,\\text{mm}$. The voltage asked for is at a distance of $16\\,\\text{mm}$."
       },
       {
        "value": 0.074,
-       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+       "feedback": "This is the voltage of one turn. Multiply it by the number of turns $N = 12$."
       },
       {
        "value": 0.14,
-       "feedback": "Check that you used the flux at a distance of $16\\,\\text{mm}$, converted the units ($1\\,\\text{kHz} = 10^3\\,\\text{Hz}$, $1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$) and also multiplied by the number of turns."
+       "feedback": "The factor $2\\pi$ is missing from the calculation: $e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0$."
       }
      ],
      "hints": [
