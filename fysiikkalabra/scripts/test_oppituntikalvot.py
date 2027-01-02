@@ -868,14 +868,20 @@ def keys(pg, lid, k):
     pg.keyboard.press("PageDown")
     check(f"{lid}: after a click in the simulation Page Down moves the deck", back and moved(pg, before), before)
     pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)     # back: the frame is found on the current slide only
-    menu = fr.locator("#sim-root .controls select")
-    if menu.count():    # the mouse on a menu: it opens and stays, a choice is made in it, and then the keys are the deck's again
-        was = menu.first.evaluate("s => s.selectedIndex"); menu.first.hover(); pg.mouse.down(); pg.wait_for_timeout(300)
-        stays = menu.first.evaluate("s => s.matches(':open')")
-        pg.keyboard.press("ArrowUp" if was else "ArrowDown"); pg.keyboard.press("Enter"); pg.mouse.up()
-        back = given_back(frame); chosen = menu.first.evaluate("s => s.selectedIndex")
+    frame = pg.query_selector(".slide.cur iframe").content_frame()
+    menu = frame.query_selector("#sim-root .controls select")     # the frame's own element: a changed slide cannot hide it
+    if menu:    # the mouse on a menu: it opens and stays, a choice is made in it, and then the keys are the deck's again
+        at = pg.evaluate("location.hash")
+        was = menu.evaluate("s => s.selectedIndex"); menu.hover(); pg.mouse.down()
+        try: frame.wait_for_function("s => s.matches(':open')", arg=menu, timeout=5000)
+        except Exception: pass     # never opened: `stays` is False below
+        pg.wait_for_timeout(300)
+        stays = menu.evaluate("s => s.matches(':open')")
+        if stays: pg.keyboard.press("ArrowUp" if was else "ArrowDown"); pg.keyboard.press("Enter")     # else the keys would be the deck's
+        pg.mouse.up()
+        back = given_back(frame); chosen = menu.evaluate("s => s.selectedIndex")
         before = pg.evaluate("location.hash"); pg.keyboard.press("PageDown")
-        check(f"{lid}: a menu opened with the mouse stays open, takes a choice, and then Page Down moves the deck", stays and chosen != was and back and moved(pg, before), (stays, was, chosen, back))
+        check(f"{lid}: a menu opened with the mouse stays open, takes a choice, and then Page Down moves the deck", stays and chosen != was and back and before == at and moved(pg, before), (stays, was, chosen, back, at, before))
     pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)     # back: the frame is found on the current slide only
     typed = fr.locator("#sim-root .controls input:is([type=date], [type=number], [type=text])")
     if typed.count():    # a field that is typed into keeps the focus until Enter, Escape or a click outside it
