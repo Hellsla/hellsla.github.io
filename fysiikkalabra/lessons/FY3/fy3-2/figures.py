@@ -2,9 +2,10 @@
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, \
     ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, GLASS, COPPER, fi
 import herolib as H
-import pathlib, sys
+import figlib, pathlib, sys
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "FY10"))
+# found from scripts/'s place, so that a temporary project holding only this lesson's folder (test_inquiry.py) finds it too
+sys.path.insert(0, str(pathlib.Path(figlib.__file__).resolve().parents[1] / "lessons/FY10"))
 import people as P  # noqa: E402  (the detailed style of the people, B 1106)
 
 
