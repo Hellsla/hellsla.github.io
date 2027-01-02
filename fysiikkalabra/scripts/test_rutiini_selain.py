@@ -293,8 +293,12 @@ try:
         # ?ratkaisut=1 opens the solution
         ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / "fi.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector("form.check")
         expect("?ratkaisut=1 shows the solution at once", page.locator("details.solution").is_visible())
-        note = page.locator(".teacher-note").all_inner_texts()
-        expect("125.3: the teacher's note is the text of lang/fi.json, not its key", note == [json.loads((ROOT / "lang" / "fi.json").read_text(encoding="utf-8"))["js"]["teacher_mode"]], note); ctx.close()
+        ctx.close()
+        for l in LANGS:     # no test saw the raw key "teacher_mode" on the page (work queue 125.3): every language, the real text
+            ctx = browser.new_context(viewport={"width": 360, "height": 800}); page = ctx.new_page(); page.goto((site / f"{l}.html").as_uri() + "?ratkaisut=1"); page.wait_for_selector(".teacher-note")
+            note = page.locator(".teacher-note").all_inner_texts()
+            want = json.loads((ROOT / "lang" / f"{l}.json").read_text(encoding="utf-8"))["js"]["teacher_mode"]
+            expect(f"125.3: {l}: ?ratkaisut=1 shows the teacher's note as text, not its key", note == [want] and "teacher_mode" not in page.locator("body").inner_text(), note); ctx.close()
 
         # ---- chemistry (work queue 125.3): the litre, a text keyboard where the answer needs an e, and a solution that differs by context
         ctx, page, errors = open_page("fi")
