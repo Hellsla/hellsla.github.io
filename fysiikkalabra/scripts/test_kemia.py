@@ -145,13 +145,14 @@ def check_pages(lang):
         check(f"<h1>{html.escape(m['title'])}</h1>" in t, f"{label}/{code}: h1")
         mine = [l["id"] for l in m["lessons"] if l["id"] in built]
         check(len(re.findall(r'<li class="soon ch-card', t)) == len(m["lessons"]) - len(mine), f"{label}/{code}: {len(m['lessons']) - len(mine)} chapters should be \"tulossa\"")
-        check(len(re.findall(r'<li class="live ch-card', t)) == len(mine) and all(f'href="{i}.html"' in t for i in mine), f"{label}/{code}: the published chapters {mine} are not the linked cards")
+        check(len(re.findall(r'<li class="live ch-card(?! me-tile)', t)) == len(mine) and all(f'href="{i}.html"' in t for i in mine), f"{label}/{code}: the published chapters {mine} are not the linked cards")
         for th in m.get("themes", []): check(html.escape(th["title"]) in t, f"{label}/{code}: theme {th['title']!r} is not on the page")
         for g in m.get("tavoitteet", []) + m.get("keskeiset_sisallot", []): check(html.escape(g) in t, f"{label}/{code}: {g[:40]!r} is not on the page")
         if m["type"] != "paikallinen": check(f"{code} · {m['op']} " in t, f"{label}/{code}: credits are not in the heading row")
 
 
 # the pages
+sync_ok = False
 if not (KE / "index.html").is_file():
     fails.append(f"{KE.relative_to(SITE.parent)}/index.html is missing (python scripts/build.py)")
 else:
@@ -165,6 +166,7 @@ else:
         from playwright.sync_api import sync_playwright
     except ImportError:
         sync_playwright = None; print("playwright missing: browser checks skipped")
+    sync_ok = bool(sync_playwright)
     if sync_playwright:
         with sync_playwright() as pw:
             br = pw.chromium.launch()
@@ -178,6 +180,68 @@ else:
                 check(pg.goto((KE / "index.html").as_uri()) is not None and pg.locator("a.tile:visible").count() == len(kemia.modules(d)), f"ke/index.html at {width} px: not every tile shows")
                 pg.close()
             br.close()
+
+# Concept cards (work queue 125.2): a chemistry module's cards are on the chemistry pages only, the physics cards on the
+# physics pages only; one student's deck (ruukkilabra:kortit) holds both by card id.
+import concept_cards
+check(not concept_cards.errors(), f"concept_cards.errors(): {concept_cards.errors()[:5]}")
+for dl in ("fi", "en"):
+    check(concept_cards.modules(dl, chem=True) == ["KE1"], f"{dl}: the chemistry card modules are {concept_cards.modules(dl, chem=True)}, not KE1")
+    check(not [c for c in concept_cards.modules(dl) if c.startswith("KE")], f"{dl}: a chemistry module among the physics card modules")
+check(len(concept_cards.cards_of("KE1", "fi")) == 58, f"KE1 has {len(concept_cards.cards_of('KE1', 'fi'))} cards, the teacher approved 58")
+fi_ids = [c["id"] for c in concept_cards.cards_of("KE1", "fi")]
+check(fi_ids == [c["id"] for c in concept_cards.cards_of("KE1", "en")], "KE1: the English cards are not the Finnish ones, id for id")
+physics_ids = {c["id"] for m in concept_cards.modules("fi") for c in concept_cards.cards_of(m, "fi")}
+check(not physics_ids & set(fi_ids), "a card id is in both subjects (the deck is keyed by it)")
+glossary = {g["term"].lower() for g in json.loads((ROOT / "glossary.json").read_text(encoding="utf-8"))}
+missing = [c["kasite"] for c in concept_cards.cards_of("KE1", "fi") if c["kasite"].lower() in
+           ("kemikaali", "lähteen arviointi", "sentrifugointi", "$r_\\mathrm{f}$-arvo", "yhdisteen moolimassa", "kidevesi", "tilavuusprosentti", "ppm") and c["kasite"].lower() not in glossary]
+check(not missing, f"glossary.json lacks {missing}")
+
+for lang in ["fi"] + langs:
+    pre = "" if lang == "fi" else f"{lang}/"; K = SITE / pre / kemia.FOLDER; app = K / concept_cards.APP
+    if not app.is_file(): fails.append(f"{pre}ke/{concept_cards.APP} is missing"); continue
+    a = app.read_text(encoding="utf-8")
+    files = json.loads(html.unescape(re.search(r"data-files='([^']*)'", a).group(1)))
+    want = "kortit/ke1.json" if lang != "en" else "kortit/en/ke1.json"
+    check(files == {"KE1": want}, f"{pre}ke/{concept_cards.APP}: the data files are {files}")
+    check(len(re.findall(r'class="kc-item"', a)) == 58 and "mhchem.min.js" in a, f"{pre}ke/{concept_cards.APP}: the static list of 58 cards (with mhchem)")
+    check("fysiik" not in a.split("<main", 1)[1].lower() and "physics" not in a.split("<main", 1)[1].split("</main>")[0].lower(), f"{pre}ke/{concept_cards.APP} speaks of physics")
+    check('href="kaavat.html"' not in a.split("<main", 1)[1].split("</main>")[0], f"{pre}ke/{concept_cards.APP}: a physics page link in the page's head")
+    physics = (SITE / pre / concept_cards.APP).read_text(encoding="utf-8")
+    check("ke1" not in physics.lower(), f"{pre}{concept_cards.APP}: chemistry cards on the physics page")
+    for name in ("index", "KE1", "KE2", "ke1-7"):
+        t = (K / f"{name}.html").read_text(encoding="utf-8")
+        check(f'<a href="{concept_cards.APP}">' in t and f'href="../{concept_cards.APP}"' not in t, f"{pre}ke/{name}.html: the menu's concept link is not the chemistry page")
+    m1 = (K / "KE1.html").read_text(encoding="utf-8")
+    check('me-tile kc-deck' in m1 and f'href="{concept_cards.APP}?moduuli=KE1"' in m1, f"{pre}ke/KE1.html: no review deck box")
+    check('kc-deck' not in (K / "KE2.html").read_text(encoding="utf-8"), f"{pre}ke/KE2.html: a deck box without cards")
+    l7 = (K / "ke1-7.html").read_text(encoding="utf-8")
+    check('id="kertaa-kasitteet"' in l7 and 'data-kortti="ke1-' in l7, f"{pre}ke/ke1-7.html: no concept cards")
+    index = json.loads((K / "haku" / f"{lang}.json").read_text(encoding="utf-8"))
+    ks = [r for r in index["r"] if r["t"] == "k"]
+    check(any(r["n"] == concept_cards.cards_of("KE1", lang)[0]["kasite"] for r in ks), f"{pre}ke search: the card concepts are missing")
+
+if sync_ok:   # the app in a browser over http (it reads the card files): topics, one chapter, the shared deck
+    import functools, http.server, threading
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(SITE)))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{srv.server_port}/"
+    with sync_playwright() as pw:
+        br = pw.chromium.launch(); pg = br.new_page(viewport={"width": 390, "height": 844})
+        pg.goto(base + "ke/kasitteet.html"); pg.evaluate("localStorage.setItem('ruukkilabra:kortit', JSON.stringify({'fy1-x': {tila: 'kertaa'}, 'ke1-mooli': {tila: 'kertaa', osasinPutki: 0}}))")
+        pg.reload(); pg.wait_for_selector(".kc-tile")
+        check(pg.locator(".kc-tile-code").all_inner_texts() == ["KE1"], f"ke app: modules {pg.locator('.kc-tile-code').all_inner_texts()}")
+        pg.goto(base + "ke/kasitteet.html?moduuli=KE1&luku=ke1-7"); pg.wait_for_selector(".kc-study")
+        pg.goto(base + "ke/kasitteet.html?moduuli=KE1&pakka=oma"); pg.wait_for_selector(".kc-study")
+        check("0/1" in pg.locator(".kc-tally").inner_text().replace(" ", ""), f"ke app: own deck {pg.locator('.kc-tally').inner_text()!r}")
+        check("fy1-x" in pg.evaluate("localStorage.getItem('ruukkilabra:kortit')"), "ke app: the physics marks are gone")
+        pg.goto(base + "ke/KE1.html"); pg.wait_for_selector(".kc-deck a[href*='pakka=oma']")
+        check(pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth") <= 1, "ke/KE1.html at 390: horizontal scroll")
+        br.close()
+    srv.shutdown()
 
 print("\n".join(fails) or f"ok: {len(kemia.modules(d))} chemistry modules, {sum(len(m['lessons']) for _, m in kemia.modules(d))} chapters planned")
 sys.exit(1 if fails else 0)

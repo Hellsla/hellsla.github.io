@@ -22,3 +22,5 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-29T08:32Z	ke1-7	KE1	pedagogy-reviewer	review	claude-sonnet-5-6	medium	full	1	1576205	28	11221	1342643	222313	223146	13	1358	31		0.9366	transcript	c5beed97c5f7
 2026-12-29T08:32Z	ke1-7	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	full	1	1319108	16	14364	1048421	256307	257604	7	1368	16		1.7786	transcript	f1bdfd7067d0
 2026-12-29T08:32Z	ke1-7	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	5	23389530	185	87985	23005009	296351	356012	86	5858	88		6.6666	transcript	7e765d8bf244
+2027-01-01T20:57Z	ke1-7	KE1	chemistry-reviewer	review	claude-opus-5-6	medium	delta	1	489954	14	10848	380563	98529	99540	7	1667	13		0.7858	transcript	38898cd4dd21
+2027-01-01T20:57Z	ke1-7	KE1	orchestrator	orchestrate	claude-sonnet-5-6		session	1	20602634	151	67588	20243726	291169	352210	74	5366	81		5.8896	transcript	c9c282951506
