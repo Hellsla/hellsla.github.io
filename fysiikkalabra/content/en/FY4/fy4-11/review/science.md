@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0f5c28f0403f5ea1
+CONTENT-HASH: a2d0f83c3d157b32
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: the summary's condition for a_max = μ₀g (level road, other horizontal forces neglected) is right and agrees with the theory and the formula section; the conclusion's new question matches its criterion and model answer (model values). Recomputed with a = 9.0 m/s²: 13.9 + 10.7 = 24.6 m, 27.8 + 42.9 = 70.6 m, collision speed from 60 km/h 41 km/h. In the figures only label colours changed.
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked.

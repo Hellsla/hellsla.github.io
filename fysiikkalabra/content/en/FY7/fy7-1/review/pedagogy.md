@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0946f97a299b9b9c
+CONTENT-HASH: c8b36334469a0d0c
 
 ## Blocking
-
 None.
 
 ## Polish
-
 None.
 
 ## Checked
-
-batch delta review: "tables" wording and "on the same line" solution edit are clear and consistent; sim and theory-figure captures read well.
+batch delta review: the experiment leads now say to press Set up; stated values match each experiment's initial state and locked list.

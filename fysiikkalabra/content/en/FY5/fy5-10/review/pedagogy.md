@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e63d43007f11d512
+CONTENT-HASH: 993b53b8ce2a6710
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: experiment intro now names the two readings to record; clear.
+batch delta review: experiment 2's long sentence is split into four, with the same content and order.

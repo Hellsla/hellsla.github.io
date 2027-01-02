@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3672665eabac3276
+CONTENT-HASH: bb2d2c4050d4190a
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta only, judged from the diff and the files it touches.
-- One added decimal in the four speeds and the sum: $5914.3 : 4 = 1478.6\,\text{m/s}$; answer unchanged.
+- delta review: the tsunami task's assumptions split into two sentences; the formula is still stated as an assumption.
+- follow-up delta: "Assume also that" is now "Also assume that"; word order only, reads better.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2a7f2f82ca04d365
+CONTENT-HASH: 004547b2f9aa5c97
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY7/fy7-1/lesson.md:116 — "se poikkeaa itään nykyään Etelä-Suomessa noin 10°" has awkward word order — "se poikkeaa Etelä-Suomessa nykyään noin 10° ja Lapissa noin 15° itään".
+- `inquiry.json:124` (unchanged line) still opens "Alkutilassa ..." while experiment 2 says "Paina *Alkutila*:"; the same opening would be consistent.
 
 ## Checked
-batch delta review of the 121.8 language corrections: changed hook question, experiment intro, ratio wording, past-tense criteria and lesson sentences are clear and agree with their model answers.
+batch delta review: the leads now say Paina *Alkutila* and state the same set values as the initial state; natural Finnish.
