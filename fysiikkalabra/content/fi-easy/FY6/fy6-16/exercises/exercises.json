@@ -302,7 +302,7 @@
     {
      "id": "fy6-16-L2-10",
      "level": 2,
-     "text": "Vanhan pistorasian löystyneen liitoksen kosketusresistanssi on $0{,}20\\,\\Omega$. Pistorasiasta ladataan autoa virralla $8{,}0\\,\\text{A}$. Miksi liitos voi kuumentua vaarallisesti?",
+     "text": "Vanhan pistorasian löystyneen liitoksen kosketusresistanssi $R_\\text{k}$ on $0{,}20\\,\\Omega$. Pistorasiasta ladataan autoa virralla $8{,}0\\,\\text{A}$. Miksi liitos voi kuumentua vaarallisesti?",
      "kind": [
       "reasoning"
      ],

@@ -174,7 +174,7 @@
     {
      "id": "fy6-10-L1-11",
      "level": 1,
-     "text": "The figure shows field lines of a positive point charge. The point P is between two neighbouring lines. What kind of electric force acts on a small positive test charge brought to the point P?",
+     "text": "The figure shows field lines of a positive point charge. The point $P$ is between two neighbouring lines. What kind of electric force acts on a small positive test charge brought to the point $P$?",
      "kind": [
       "concept"
      ],
@@ -188,12 +188,12 @@
        "correct": true
       },
       {
-       "text": "No force acts on it, because no field line has been drawn through the point P.",
+       "text": "No force acts on it, because no field line has been drawn through the point $P$.",
        "feedback": "There is a field also between the lines. The lines are only a way of illustrating the field."
       },
       {
        "text": "A force acts on it, pointing towards the nearest field line that has been drawn.",
-       "feedback": "Field lines do not attract charges. The direction of the force is the direction of the field at the point P."
+       "feedback": "Field lines do not attract charges. The direction of the force is the direction of the field at the point $P$."
       },
       {
        "text": "A force acts on it, pointing straight towards the point charge.",
@@ -201,7 +201,7 @@
       }
      ],
      "hints": [
-      "Would a line be drawn through P if there were more lines?"
+      "Would a line be drawn through $P$ if there were more lines?"
      ],
      "figure": "fy6-10/task-field-p"
     }
@@ -475,7 +475,7 @@
     {
      "id": "fy6-10-L2-12",
      "level": 2,
-     "text": "The figure shows equal point charges $+Q$ and $-Q$ and their field lines. A small negative test charge is brought to the point halfway between the charges. In which direction does the electric force on it point?",
+     "text": "The figure shows equal point charges $+Q$ and $-Q$ and their field lines. A small negative charge is brought to the point halfway between the charges. In which direction does the electric force on it point?",
      "kind": [
       "reasoning"
      ],
@@ -494,7 +494,7 @@
       },
       {
        "text": "There is no force, because halfway between them the effects of the equal charges cancel each other.",
-       "feedback": "The charges have opposite signs: $+Q$ attracts the negative test charge and $-Q$ repels it in the same direction. The effects strengthen each other."
+       "feedback": "The charges have opposite signs: $+Q$ attracts the negative charge and $-Q$ repels it in the same direction. The effects strengthen each other."
       },
       {
        "text": "At right angles to the straight line joining the charges, because the charges are equal.",

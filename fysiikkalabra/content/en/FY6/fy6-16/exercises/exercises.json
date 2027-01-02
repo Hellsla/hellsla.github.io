@@ -302,7 +302,7 @@
     {
      "id": "fy6-16-L2-10",
      "level": 2,
-     "text": "The contact resistance of a loose joint in an old socket is $0.20\\,\\Omega$. A car is charged from the socket with a current of $8.0\\,\\text{A}$. Why can the joint heat up dangerously?",
+     "text": "The contact resistance $R_\\text{c}$ of a loose joint in an old socket is $0.20\\,\\Omega$. A car is charged from the socket with a current of $8.0\\,\\text{A}$. Why can the joint heat up dangerously?",
      "kind": [
       "reasoning"
      ],

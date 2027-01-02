@@ -347,7 +347,7 @@
     {
      "id": "fy6-11-L2-09",
      "level": 2,
-     "text": "Pientä varattua palloa siirretään kahden laajan, vastakkaismerkkisesti varatun levyn välissä lähemmäs positiivista levyä kaukana levyjen reunoista. Miksi palloon kohdistuva sähköinen voima ei juuri muutu?",
+     "text": "Pientä varattua palloa siirretään kahden laajan, vastakkaismerkkisesti varatun levyn välissä lähemmäs positiivista levyä. Pallo on koko ajan kaukana levyjen reunoista. Miksi palloon kohdistuva sähköinen voima ei juuri muutu?",
      "kind": [
       "reasoning"
      ],
@@ -366,11 +366,11 @@
       },
       {
        "text": "Kentän suunta on levyjen välissä kaikkialla sama, joten myös voiman suuruus on sama kaikkialla.",
-       "feedback": "Sama suunta ei vielä takaa samaa suuruutta. Mieti, miten levyn eri varausten voimat muuttuvat etäisyyden mukana."
+       "feedback": "Suunnasta ei voi suoraan päätellä suuruutta. Mieti, miten levyn eri varausten voimat muuttuvat etäisyyden mukana."
       },
       {
        "text": "Kauempana levyn varaukset eivät vaikuta palloon ollenkaan, joten vain lähimmät määräävät voiman.",
-       "feedback": "Myös kauempana olevat varaukset vaikuttavat, ja niiden voimat ovat mukana kentässä."
+       "feedback": "Myös kauempana olevat varaukset vaikuttavat palloon, joten niidenkin voimat on otettava huomioon."
       }
      ],
      "hints": [

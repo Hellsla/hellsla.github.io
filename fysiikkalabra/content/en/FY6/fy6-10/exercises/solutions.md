@@ -273,9 +273,9 @@ The constant $k$ is looked up in the MAFY table; the value $8.988 \cdot 10^{9}\,
 **Model answer:** The arrows point towards the charge, so the charge is negative. The force on a positive test charge points in the direction of the arrows, that is, towards the charge.
 
 ## fy6-10-L1-11
-**Find:** the force on the test charge at the point P
+**Find:** the force on the test charge at the point $P$
 **Principle:** The electric field is at every point, not only where lines have been drawn. The field of a positive point charge points radially away from it.
-**Model answer:** There is a field at P although no line has been drawn through it. The force on the test charge points straight away from the point charge.
+**Model answer:** There is a field at $P$ although no line has been drawn through it. The force on the test charge points straight away from the point charge.
 
 ## fy6-10-L2-09
 **Given:** a graph of the force $F$ between two identical, equally charged spheres as a function of the distance $r$, $r = 4.0\,\text{cm}$; $$k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
@@ -315,6 +315,6 @@ The curve of pair B is above the curve of pair A, as it should be, because $q_\t
 **Reasonableness:** A distance of $0.50 \ldots 0.60 \cdot 10^{-10}\,\text{m}$ gives $6.4 \ldots 9.2 \cdot 10^{-8}\,\text{N}$, always of the order $10^{-7}\,\text{N}$. The force is small in newtons, but with the electron mass $9.1 \cdot 10^{-31}\,\text{kg}$ it gives an acceleration $a = F : m \approx 9 \cdot 10^{22}\,\text{m/s}^2$, about $10^{23}\,\text{m/s}^2$. Gravity between the particles is negligible, so the electric force decides the atom.
 
 ## fy6-10-L2-12
-**Find:** the direction of the force on the negative test charge
+**Find:** the direction of the force on the negative charge
 **Principle:** Field lines go from a positive charge to a negative one. The force on a negative charge is opposite to the direction of the field.
-**Model answer:** Halfway between the charges the field points from $+Q$ towards $-Q$. The force on the negative test charge points in the opposite direction, that is, towards the charge $+Q$.
+**Model answer:** Halfway between the charges the field points from $+Q$ towards $-Q$. The force on the negative charge points in the opposite direction, that is, towards the charge $+Q$.

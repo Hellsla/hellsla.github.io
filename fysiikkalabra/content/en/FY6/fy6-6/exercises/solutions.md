@@ -265,7 +265,7 @@ The power does not stay the same, because the whole voltage of the source is no 
 **Reasonableness:** The average power is $780\,\text{kJ} : 720\,\text{s} \approx 1.08\,\text{kW}$, which lies between the largest and smallest power ($0.5$–$2.0\,\text{kW}$). The energy is also the area under the line of the graph.
 
 ## fy6-6-L2-10
-**Given:** power $P = 0.50\,\text{W}$, temperature at the times $t = 600\,\text{s}$ and $t = 900\,\text{s}$ is $56\,{}^\circ\text{C}$
+**Given:** power $P = 0.50\,\text{W}$, temperature $56\,{}^\circ\text{C}$ at the times $t = 600\,\text{s}$ and $t = 900\,\text{s}$
 **Find:** the power at which heat is transferred from the resistor to the surroundings
 **Principle:** When the temperature does not change, the internal energy of the resistor does not change. Then energy leaves the resistor as fast as it comes in.
 **Model answer:** The temperature has levelled off, so the power transferred to the surroundings equals the electrical power, $0.50\,\text{W}$.

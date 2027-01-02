@@ -255,7 +255,7 @@ Tehojen suhde on $\tfrac{1{,}5\,\text{W}}{6{,}0\,\text{W}} = \tfrac{1}{4}$, eli 
 **Järkevyys:** Keskiteho on $780\,\text{kJ} : 720\,\text{s} \approx 1{,}08\,\text{kW}$, mikä on suurimman ja pienimmän tehon välissä ($0{,}5$–$2{,}0\,\text{kW}$). Energia on myös kuvaajan viivan alle jäävä pinta-ala.
 
 ## fy6-6-L2-10
-**Annettu:** teho $P = 0{,}50\,\text{W}$, lämpötila hetkillä $t = 600\,\text{s}$ ja $t = 900\,\text{s}$ $56\,{}^\circ\text{C}$
+**Annettu:** teho $P = 0{,}50\,\text{W}$, lämpötila $56\,{}^\circ\text{C}$ hetkillä $t = 600\,\text{s}$ ja $t = 900\,\text{s}$
 **Kysytty:** teho, jolla vastuksesta siirtyy lämpöä ympäristöön
 **Periaate:** Kun lämpötila ei muutu, vastuksen sisäenergia ei muutu. Silloin energiaa lähtee vastuksesta yhtä nopeasti kuin siihen tulee.
 **Mallivastaus:** Lämpötila on tasaantunut, joten ympäristöön siirtyvä teho on yhtä suuri kuin sähköteho, $0{,}50\,\text{W}$.

@@ -174,7 +174,7 @@
     {
      "id": "fy6-10-L1-11",
      "level": 1,
-     "text": "Kuvassa on positiivisen pistevarauksen kenttäviivoja. Piste P on kahden vierekkäisen viivan välissä. Pisteeseen P tuodaan pieni positiivinen testivaraus. Millainen sähköinen voima siihen kohdistuu?",
+     "text": "Kuvassa on positiivisen pistevarauksen kenttäviivoja. Piste $P$ on kahden vierekkäisen viivan välissä. Pisteeseen $P$ tuodaan pieni positiivinen testivaraus. Millainen sähköinen voima siihen kohdistuu?",
      "kind": [
       "concept"
      ],
@@ -188,12 +188,12 @@
        "correct": true
       },
       {
-       "text": "Siihen ei kohdistu voimaa, koska pisteen P kautta ei ole piirretty kenttäviivaa.",
+       "text": "Siihen ei kohdistu voimaa, koska pisteen $P$ kautta ei ole piirretty kenttäviivaa.",
        "feedback": "Kenttä on myös viivojen välissä. Viivat ovat vain tapa näyttää kenttä kuvassa."
       },
       {
        "text": "Siihen kohdistuu voima, joka osoittaa lähintä piirrettyä kenttäviivaa kohti.",
-       "feedback": "Kenttäviivat eivät vedä varauksia puoleensa. Voiman suunta on kentän suunta pisteessä P."
+       "feedback": "Kenttäviivat eivät vedä varauksia puoleensa. Voiman suunta on kentän suunta pisteessä $P$."
       },
       {
        "text": "Siihen kohdistuu voima, joka osoittaa suoraan pistevarausta kohti.",
@@ -201,7 +201,7 @@
       }
      ],
      "hints": [
-      "Piirrettäisiinkö pisteen P kautta viiva, jos viivoja olisi enemmän?"
+      "Piirrettäisiinkö pisteen $P$ kautta viiva, jos viivoja olisi enemmän?"
      ],
      "figure": "fy6-10/task-field-p"
     }
@@ -475,7 +475,7 @@
     {
      "id": "fy6-10-L2-12",
      "level": 2,
-     "text": "Kuvassa ovat yhtä suuret pistevaraukset $+Q$ ja $-Q$ ja niiden kenttäviivat. Varausten puoliväliin tuodaan pieni negatiivinen testivaraus. Mihin suuntaan testivaraukseen kohdistuva sähköinen voima osoittaa?",
+     "text": "Kuvassa ovat yhtä suuret pistevaraukset $+Q$ ja $-Q$ ja niiden kenttäviivat. Varausten puoliväliin tuodaan pieni negatiivinen varaus. Mihin suuntaan testivaraukseen kohdistuva sähköinen voima osoittaa?",
      "kind": [
       "reasoning"
      ],
@@ -494,7 +494,7 @@
       },
       {
        "text": "Voimaa ei ole, koska puolivälissä yhtä suurten varausten vaikutukset kumoavat toisensa.",
-       "feedback": "Varaukset ovat erimerkkiset: $+Q$ vetää negatiivista testivarausta, ja $-Q$ hylkii sitä samaan suuntaan. Vaikutukset vahvistavat toisiaan."
+       "feedback": "Varaukset ovat erimerkkiset: $+Q$ vetää negatiivista varausta, ja $-Q$ hylkii sitä samaan suuntaan. Vaikutukset vahvistavat toisiaan."
       },
       {
        "text": "Kohtisuoraan varauksia yhdistävää suoraa vastaan, koska varaukset ovat yhtä suuret.",
