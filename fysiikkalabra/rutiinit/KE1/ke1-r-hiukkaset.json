@@ -1,0 +1,212 @@
+{
+ "v": 1,
+ "id": "ke1-r-hiukkaset",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-7"
+ ],
+ "taito": "hiukkasten-lukumaara",
+ "siemen": 20270107,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "lukumaara",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n": {
+     "yksikko": "mol",
+     "sn": 3,
+     "alue": [
+      "0.100",
+      "9.50"
+     ]
+    }
+   },
+   "vakiot": {
+    "NA": "mol^-1"
+   },
+   "kontekstit": [
+    {
+     "id": "h2o",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "co2",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "nh3",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "fe",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "cu",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "n * NA",
+    "yksikko": "1",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(n - 1)^2 > 0.0025"
+   ],
+   "virheet": [
+    {
+     "id": "jako",
+     "kaava": "n / NA"
+    }
+   ],
+   "kymmenpotenssit": true,
+   "nappaimisto": "teksti"
+  },
+  {
+   "id": "ainemaara",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "1",
+     "sn": 3,
+     "alue": [
+      "1.00e23",
+      "6.00e24"
+     ]
+    }
+   },
+   "vakiot": {
+    "NA": "mol^-1"
+   },
+   "kontekstit": [
+    {
+     "id": "h2o",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "co2",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "nh3",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "fe",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    },
+    {
+     "id": "cu",
+     "vakiot": {
+      "NA": "6.022e23"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N / NA",
+    "yksikko": "mol",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(N - 6.025*10^23)^2 > (0.305*10^23)^2"
+   ],
+   "virheet": [
+    {
+     "id": "kerto",
+     "kaava": "N * NA"
+    }
+   ],
+   "kymmenpotenssit": true
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "lukumaara",
+   "konteksti": "h2o",
+   "syote": {
+    "n": "0.450"
+   },
+   "vastaus": "271000000000000000000000"
+  },
+  {
+   "variantti": "lukumaara",
+   "konteksti": "co2",
+   "syote": {
+    "n": "1.50"
+   },
+   "vastaus": "903000000000000000000000"
+  },
+  {
+   "variantti": "lukumaara",
+   "konteksti": "nh3",
+   "syote": {
+    "n": "0.100"
+   },
+   "vastaus": "60200000000000000000000"
+  },
+  {
+   "variantti": "lukumaara",
+   "konteksti": "cu",
+   "syote": {
+    "n": "9.50"
+   },
+   "vastaus": "5720000000000000000000000"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "co2",
+   "syote": {
+    "N": "350000000000000000000000"
+   },
+   "vastaus": "0.581"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "cu",
+   "syote": {
+    "N": "180000000000000000000000"
+   },
+   "vastaus": "0.299"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "h2o",
+   "syote": {
+    "N": "6000000000000000000000000"
+   },
+   "vastaus": "9.96"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "fe",
+   "syote": {
+    "N": "100000000000000000000000"
+   },
+   "vastaus": "0.166"
+  }
+ ]
+}

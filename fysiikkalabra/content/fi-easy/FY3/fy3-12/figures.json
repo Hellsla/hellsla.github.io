@@ -37,5 +37,8 @@
  "ilmakehän kanssa": "ilmakehän kanssa",
  "alas": "alas",
  "ylös": "ylös",
- "yksinkertaisen mallin esimerkkiarvot": "yksinkertaisen mallin esimerkkiarvot"
+ "yksinkertaisen mallin esimerkkiarvot": "yksinkertaisen mallin esimerkkiarvot",
+ "Kaavakuva: kattilallinen vettä kuumalla levyllä. Kohta A on kattilan metallikahva, joka ei kosketa levyä. Kohta B on vesi kattilassa: nuolet näyttävät, että lämmin vesi nousee keskeltä ja viileämpi vesi laskeutuu reunoilta. Kohta C on käsi kuuman levyn vieressä sivulla.": "Kaavakuva: kattilassa on vettä, ja kattila on kuumalla levyllä. Kohta A on kattilan metallikahva. Kahva ei kosketa levyä. Kohta B on vesi kattilassa. Nuolet näyttävät, että lämmin vesi nousee keskeltä ja viileämpi vesi laskeutuu reunoilta. Kohta C on käsi kuuman levyn vieressä.",
+ "metallikahva": "metallikahva",
+ "kuuma levy": "kuuma levy"
 }

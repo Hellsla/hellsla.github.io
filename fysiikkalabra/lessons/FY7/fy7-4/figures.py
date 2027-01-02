@@ -418,10 +418,71 @@ def task_top_view():
     return f.svg()
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def three_wires():
+    f = Fig("fy74-three-wires-task", 360, "Periaatekuva: kolme pitkää pystysuoraa johdinta samassa tasossa yhtä suurin välein. Vasemmassa ja "
+            "keskimmäisessä johtimessa virta kulkee ylöspäin ja oikeassa alaspäin.")
+    for x, up in ((150, True), (300, True), (450, False)):
+        f.line(x, 30, x, 290, COPPER, 8, cap="round")
+        if up: f.arrow(x + 26, 200, x + 26, 110, CURRENT, 3.5, 15)
+        else: f.arrow(x + 26, 110, x + 26, 200, CURRENT, 3.5, 15)
+        f.tex(x + 36, 155, "I", "start", CURRENT)
+    for x, name in ((150, "vasen"), (300, "keskimmäinen"), (450, "oikea")):
+        words(f, x, 325, name, "middle", 150)
+    return f.svg()
+
+
+def motor_loop():
+    f = Fig("fy74-motor-loop-task", 360, "Periaatekuva tasavirtamoottorin virtasilmukasta akselin suunnasta katsottuna. Vasemmalla on magneetin "
+            "N-napa ja oikealla S-napa. Silmukan taso on vaakasuora eli kentän suuntainen. Vasemmassa sivussa virta kulkee "
+            "paperiin päin ja oikeassa paperista ulos. Akseli on silmukan keskellä.")
+    pole(f, 30, 80, 70, 200, "N"); pole(f, 500, 80, 70, 200, "S")
+    for y in (105, 255): f.arrow(115, y, 485, y, FIELD, 2.5, 13)
+    f.tex(470, 278, r"\overline{B}", "end", FIELD)
+    f.line(200, 180, 400, 180, COPPER, 6)
+    into(f, 200, 180, 16); out(f, 400, 180, 16)
+    f.circle(300, 180, 8, INK); words(f, 300, 212, "akseli", "middle", 90)
+    words(f, 300, 336, "virtasilmukka", "middle", 180)
+    return f.svg()
+
+
+def speaker_battery():
+    f = Fig("fy74-speaker-battery-task", 420, "Kaiuttimen poikkileikkaus, periaatekuva: rautainen keskinapa, rengasmagneetti ja etulevy, raossa "
+            "puhekela, johon kartio on kiinnitetty. Puhekelan johdot on kytketty paristoon, jonka plus- ja miinusnapa on "
+            "merkitty.")
+    ay = 160
+    f.rect(40, 40, 24, 240, IRON, INK, 2, 3); f.rect(64, 130, 176, 60, IRON, INK, 2, 3)
+    f.rect(64, 40, 56, 54, METAL_EDGE, INK, 2, 3); f.rect(64, 226, 56, 54, METAL_EDGE, INK, 2, 3)
+    f.rect(120, 40, 56, 54, SPOLE, INK, 2, 3); f.rect(120, 226, 56, 54, SPOLE, INK, 2, 3)
+    f.tex(208, ay, r"\text{N}", "middle", WHITE); f.tex(148, 67, r"\text{S}", "middle"); f.tex(148, 253, r"\text{S}", "middle")
+    f.rect(126, 121, 142, 4, SAND_DARK); f.rect(126, 195, 142, 4, SAND_DARK)
+    for y in (106, 200): f.rect(132, y, 26, 15, COPPER, INK, 1.5, 3)
+    f.path("M268,121 L420,20 L434,20 L282,123 Z", SAND_LIGHT, INK, 2)
+    f.path("M268,199 L420,300 L434,300 L282,197 Z", SAND_LIGHT, INK, 2)
+    f.path("M268,121 Q306,160 268,199", stroke=INK, w=2)
+    words(f, 446, 24, "kartio", "start", 90); words(f, 250, 72, "puhekela", "middle", 130); f.line(228, 86, 160, 110, MUTED, 1.5)
+    # leads from the coil to the battery
+    f.path("M158,114 H250 V345 H238", stroke=INK, w=2.5)
+    f.path("M158,207 H190 V345 H208", stroke=INK, w=2.5)
+    f.line(208, 325, 208, 365, INK, 3); f.line(238, 335, 238, 355, INK, 6)
+    f.tex(192, 378, "+", "middle"); f.tex(256, 378, "-", "middle")
+    words(f, 223, 407, "paristo", "middle", 110)
+    return f.svg()
+
+
 FIGURES = {"pick-oikea": pick_oikea, "pick-katsoja": pick_katsoja, "pick-pois": pick_pois, "pick-nolla": pick_nolla, "hero": hero, "swing": swing, "angle": angle, "wires": wires, "motor": motor, "speaker": speaker,
-           "scene": scene, "balance-points": balance_points, "force-angle": force_angle, "task-angle": task_angle, "task-top-view": task_top_view}
+           "scene": scene, "balance-points": balance_points, "force-angle": force_angle, "task-angle": task_angle, "task-top-view": task_top_view,
+           "three-wires-task": three_wires, "motor-loop-task": motor_loop, "speaker-battery-task": speaker_battery}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "three-wires-task": "safe: figure of task fy7-4-L2-10, does not show the answer",
+    "motor-loop-task": "safe: figure of task fy7-4-L1-09, does not show the answer",
+    "speaker-battery-task": "safe: figure of task fy7-4-L1-10, does not show the answer",
     "pick-oikea": "safe: one option of task fy7-4-L2-08 (force to the right), no verdict",
     "pick-katsoja": "safe: one option of task fy7-4-L2-08 (force towards the viewer), no verdict",
     "pick-pois": "safe: one option of task fy7-4-L2-08 (force away from the viewer), no verdict",

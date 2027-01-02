@@ -484,3 +484,22 @@ Mitattu kynnysjännite on noin $0{,}1\,\text{V}$ pienempi kuin $\tfrac{hf}{e}$, 
 **Vastaus:** $\Delta U \approx 0{,}10\,\text{V}$. Jännite $2{,}80\,\text{V}$ luetaan suoralta sadasosien tarkkuudella. Siksi myös erotus ilmoitetaan sadasosien tarkkuudella (laskimen tulos $0{,}095\,\text{V}$). Mitattu arvo on noin $0{,}1\,\text{V}$ pienempi kuin malli.
 **Mallivastaus (c):** Malli olettaa, että koko elektronin saama energia $eU_\text{k}$ muuttuu yhdeksi fotoniksi. Todellisessa LEDissä kynnysjännite on menetelmällä määritetty likiarvo: siihen vaikuttavat LEDin rakenne ja materiaali, lämpötila, valittu virta-alue ja se, mihin kohtaan suora sovitetaan. Elektronit saavat lisäksi hieman energiaa lämpöliikkeestä. Siksi mitattu jännite on yleensä hieman pienempi, ja ero vaihtelee LEDistä toiseen.
 **Järkevyys:** Ero $0{,}095\,\text{V}$ on noin $3\,\%$ jännitteestä $2{,}9\,\text{V}$ ja sama suuruusluokka kuin luvun aineistoissa, noin $0{,}1\,\text{V}$. Pyöreillä luvuilla $1240 : 430 = 2{,}9\,\text{V}$, kun $\lambda = \tfrac{c}{f} \approx 430\,\text{nm}$.
+
+## fy8-6-L2-11
+**Annettu:** virran ja jännitteen mittaukset
+
+**Kysytty:** kynnysjännite $U_\text{k}$
+
+**Periaate:** Sovita suora kuvaajan suoraan osaan ja jatka sitä jänniteakselille, jossa $I = 0$. Siitä saat kynnysjännitteen.
+
+**Kuvaajan lukeminen:** Suora kulkee pisteiden $(2{,}70\,\text{V};\ 1{,}0\,\text{mA})$ ja $(3{,}00\,\text{V};\ 7{,}0\,\text{mA})$ kautta. Kun suoraa jatketaan, se leikkaa jänniteakselin kohdassa $2{,}65\,\text{V}$.
+
+**Kaava:** suoran kulmakerroin $k = \tfrac{\Delta I}{\Delta U}$ ja $U_\text{k} = U_1 - \tfrac{I_1}{k}$, missä $(U_1, I_1)$ on suoran piste.
+
+**Muunnokset:** Ei tarvita: jännitteet ovat voltteina ja virrat milliampeereina, ja virran yksikkö supistuu.
+
+**Sijoitus:** $k = \tfrac{7{,}0\,\text{mA} - 1{,}0\,\text{mA}}{3{,}00\,\text{V} - 2{,}70\,\text{V}} = 20\,\tfrac{\text{mA}}{\text{V}}$ ja $U_\text{k} = 2{,}70\,\text{V} - \tfrac{1{,}0\,\text{mA}}{20\,\text{mA/V}} = 2{,}65\,\text{V}$.
+
+**Vastaus:** kynnysjännite on noin $2{,}65\,\text{V}$.
+
+**Järkevyys:** sinisen valon fotonin energia on noin $2{,}6\,\text{eV}$, joten kynnysjännitteen kuuluu olla noin $2{,}6\,\text{V}$.

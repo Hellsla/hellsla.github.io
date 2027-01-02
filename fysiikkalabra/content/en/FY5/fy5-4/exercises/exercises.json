@@ -131,6 +131,40 @@
       "mistakes": [
         {"value": 3, "feedback": "The acceleration does not grow in the same proportion as the speed. Look at how the speed appears in the formula."}
       ]
+    },
+    {
+      "id": "fy5-4-L1-09",
+      "level": 1,
+      "figure": "fy5-4/ex-ympyra",
+      "text": "A car drives round a roundabout at a constant speed. In the figure the car is at point P on the right edge of the roundabout, and at that moment it is driving towards the top of the figure. In which direction does the centripetal acceleration of the car point?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "To the left.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Where is the centre of the circle as seen from the car's position?"
+      ],
+      "choices": [
+        {
+          "text": "To the left.",
+          "feedback": "Correct. The centripetal acceleration always points towards the centre of the path.",
+          "correct": true
+        },
+        {
+          "text": "Upwards.",
+          "feedback": "An acceleration along the motion would change the speed, but here the speed stays the same."
+        },
+        {
+          "text": "To the right.",
+          "feedback": "Neither the acceleration nor the net force points outwards. The velocity of the car turns towards the centre all the time."
+        },
+        {
+          "text": "Downwards.",
+          "feedback": "An acceleration opposite to the motion would slow the car down, but here the speed stays the same."
+        }
+      ]
     }
   ],
   "level2": [
@@ -325,6 +359,40 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 5, "feedback": "Check in the formula which power the speed has. A square seems to be missing."}
+      ]
+    },
+    {
+      "id": "fy5-4-L2-10",
+      "level": 2,
+      "text": "A small ball goes round a horizontal circular path at a constant speed. There are two opposite points on the path, A and B, at the ends of the same diameter. How does the centripetal acceleration of the ball at point A differ from the centripetal acceleration at point B?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The magnitude is the same, but the direction is opposite.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "In which direction is the centre of the path as seen from each point?"
+      ],
+      "choices": [
+        {
+          "text": "The magnitude is the same, but the direction is opposite.",
+          "feedback": "Correct. The magnitude $a_\\text{n} = \\tfrac{v^2}{r}$ is the same, and at both points the direction is towards the centre, that is, opposite.",
+          "correct": true
+        },
+        {
+          "text": "The acceleration is the same at both points, because the speed is the same.",
+          "feedback": "Vectors are the same only if they have the same magnitude and the same direction. From points A and B the centre is in different directions."
+        },
+        {
+          "text": "The magnitude is the same, and at both points the acceleration points in the direction of the ball's motion.",
+          "feedback": "An acceleration along the motion would change the speed. The centripetal acceleration is perpendicular to the motion."
+        },
+        {
+          "text": "The acceleration is zero at both points, because the speed does not change.",
+          "feedback": "The speed stays the same, but the direction of the velocity changes, so the ball accelerates."
+        }
       ]
     }
   ],

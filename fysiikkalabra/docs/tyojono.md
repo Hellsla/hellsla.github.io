@@ -145,11 +145,6 @@ Kaksi listaa, yksi työ: opettajan 272 kohdan korjauslista (tila `docs/AUDIT_PRO
 - 111.7 Loppuraportti simulaatiokohtaisesti (ongelma, korjaus, perustelu, testit, jäljellä).
 
 ## 115. Henkilökohtainen oppimisen ohjaus (opettaja 2026-12-26 "laita muistiin"; brief `docs/briefs/henkilokohtainen-ohjaus-2026-12-26.md`, suunnitelma `docs/audits/2026-12-29-oppimisen-ohjaus/suunnitelma.md`)
-- 115.B Ohjaus kaikkiin opintojaksoihin (opettaja 2027-01-01, B 1246), kun FY4 on verkossa: jokaiselle opintojaksolle tavoitekartta `tavoitteet/<kurssi>.json`, esimerkki- ja teorialinkit sekä luettelo tavoitteista, joilla on liian vähän tehtäviä. Yksi opintojakso kerrallaan työntekijää kohti; uudet tehtävät opettajan hyväksyntään.
-  - 115.C FY1:n, FY2:n ja FY3:n 44 uutta tehtävää (B 1249): kuvat opettajalle, käännökset, katselmoinnit ja tavoitekartan päivitys; yksi työntekijä opintojaksoa kohti, yhdistetään saman opintojakson ohjauksen jälkeen.
-  - 115.D `test_edistyminen.py`: QR-tarkistus etsii tekstiä "fy3" raa’asta base64-merkkijonosta ja voi epäonnistua sattumalta (ajo 53159112283, checks-5). Tarkistus tehdään puretusta sisällöstä. Jaettu muutos.
-  - 115.E Kalvotesti fy2-8-en-fi "after a click in the simulation Page Down moves the deck" kaatui kerran satunnaisesti (ajo 53188422659, checks-17 8/12). Syy selvitetään ja testi korjataan; testiä ei ohiteta. Jaettu muutos.
-  - 115.F Käsitetakomo (fysiikka ja kemia, `templates/kortit.js`): "Aloita · 0 aihetta" ja "Tyhjennä" näkyvät, vaikka aihetta ei ole valittu. Jaettu muutos.
 
 ## 116. Kaksikieliset oppituntikalvot EN+FI (opettaja 2026-12-26 "Toteuta"; brief `docs/briefs/kaksikieliset-kalvot-2026-12-26.md`)
 Englanti pääkielenä, suomi alla; esitys syntyy nykyisistä FI- ja EN-lähteistä, ei kolmatta kalvokokoelmaa. Jaettu muutos, yhdistetään yksin.
@@ -190,6 +185,5 @@ Varattu: claude/124-ci-plan-nopeutus
 
 ## 125. KE1:n puuttuvat osat (opettaja 2027-01-01; järjestys `docs/audits/2026-12-31-ke-edistyminen/puuttuva-sisalto.md`)
 Ensin ehdotukset opettajalle (`docs/audits/2027-01-01-ke1-vihjeet-kortit/`); mitään opiskelijoille näkyvää ei julkaista eikä yhdistetä ennen opettajan hyväksyntää.
-- 125.3 Rutiiniharjoitukset (ei aloitettu).
 - 125.4 Sovella itsenäisesti (ei aloitettu).
 - 125.5 Esimerkkikoe (ei aloitettu).

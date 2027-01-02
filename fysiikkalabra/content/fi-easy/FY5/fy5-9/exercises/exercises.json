@@ -179,6 +179,34 @@
         {"value": 0.108, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
         {"value": 0.216, "feedback": "Amplitudi mitataan tasapainoasemasta, ei alimmasta kohdasta ylimpään."}
       ]
+    },
+    {
+      "id": "fy5-9-L1-11",
+      "level": 1,
+      "text": "Opiskelija mittaa sekuntikellolla, kuinka kauan heilurin $20$ jaksoa kestää. Hän saa ajaksi $36{,}0\\,\\text{s}$. Kun aika otetaan käsin, sen epävarmuus on noin $0{,}2\\,\\text{s}$. Kuinka suuri on näin määritetyn yhden jakson epävarmuus $\\Delta T$? Anna vastaus sekunteina.",
+      "kind": [
+        "experiment"
+      ],
+      "answer": 0.01,
+      "unit": "s",
+      "tolerance": 0.05,
+      "hints": [
+        "Mitä yhden jakson epävarmuudelle tapahtuu, kun $0{,}2\\,\\text{s}$ jakautuu $20$ jaksolle?"
+      ],
+      "mistakes": [
+        {
+          "value": 0.2,
+          "feedback": "Tämä on koko $20$ jakson ajan epävarmuus. Jaa epävarmuus $20$ jaksolle."
+        },
+        {
+          "value": 1.8,
+          "feedback": "Tämä on jaksonaika $T$. Tehtävässä kysytään jaksonajan epävarmuutta."
+        },
+        {
+          "value": 4.0,
+          "feedback": "Epävarmuus pienenee, kun jaksoja on useampi. Siksi epävarmuus jaetaan jaksojen määrällä eikä kerrota sillä."
+        }
+      ]
     }
   ],
   "level2": [
@@ -412,6 +440,35 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.075, "feedback": "Tarkista suurimman nopeuden kaava. Yksi tekijä puuttuu."}
+      ]
+    },
+    {
+      "id": "fy5-9-L2-10",
+      "level": 2,
+      "text": "Opiskelija haluaa mitata heilurin jaksonajan niin, että epävarmuus on enintään $0{,}01\\,\\text{s}$. Kun aika otetaan käsin, sen epävarmuus on noin $0{,}25\\,\\text{s}$. Kuinka monta jaksoa hänen on vähintään mitattava yhdellä kertaa?",
+      "kind": [
+        "experiment",
+        "reasoning"
+      ],
+      "answer": 25,
+      "unit": "",
+      "tolerance": 0.01,
+      "hints": [
+        "Yhden jakson epävarmuus saadaan, kun ajanoton epävarmuus jaetaan jaksojen määrällä."
+      ],
+      "mistakes": [
+        {
+          "value": 24.0,
+          "feedback": "Tarkista epävarmuus: $\\tfrac{0{,}25\\,\\text{s}}{24} \\approx 0{,}0104\\,\\text{s}$. Se on suurempi kuin vaadittu $0{,}01\\,\\text{s}$."
+        },
+        {
+          "value": 0.04,
+          "feedback": "Jaoit väärin päin. Jaksojen määrä saadaan, kun ajanoton epävarmuus jaetaan jaksonajan sallitulla epävarmuudella."
+        },
+        {
+          "value": 250.0,
+          "feedback": "Tarkista pilkun paikka: $\\tfrac{0{,}25}{0{,}01} = 25$."
+        }
       ]
     }
   ],

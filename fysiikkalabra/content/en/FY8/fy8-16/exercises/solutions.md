@@ -542,3 +542,9 @@ The formula $v = c\,z$ is only an approximation for a small redshift ($z < 0.1$)
 
 The result $416\,\text{Mpc}$ is greater than the axis $300\,\text{Mpc}$, as it should be, because $21\,000\,\text{km/s}$ is less than $29\,980\,\text{km/s}$.
 
+## fy8-16-L2-10
+**Asked:** where the nuclei of hydrogen, carbon and gold mainly formed
+
+**Principle:** The lightest nuclei date from the Big Bang. Nuclei up to iron form in the fusion of stars, and heavier ones mainly by neutron capture.
+
+**Model answer:** Protons existed already in the first seconds. Carbon forms when three helium nuclei combine in a star. Gold is heavier than iron, so its nuclei mainly form when nuclei capture neutrons and some of the neutrons change into protons in beta minus decay. Most gold forms in rapid neutron capture, for example in collisions of two neutron stars. Slow neutron capture in red giant stars produces only a small part of gold.

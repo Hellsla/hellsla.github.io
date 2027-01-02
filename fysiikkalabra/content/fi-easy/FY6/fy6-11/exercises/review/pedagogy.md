@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 373c11433541bcc7
+CONTENT-HASH: d4e8419784bdfea1
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-Batch delta review: the changed line read in context (palautteen termi läpilyöntilujuus); clear for the student and consistent with the task and solution. The rest stands on the previous PASS.
+- Diff only: fy6-11-L2-09 task text and three feedbacks.
+- "koko ajan kaukana levyjen reunoista" states the condition more precisely.
+- The correct option's feedback is easier now (earlier Polish addressed); the other two still repair their misconception without disclosing the answer.

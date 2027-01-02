@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b6ec9d4e320ba5fe
+CONTENT-HASH: d7a48fdf18a2ba3e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-16-L2-10 distractor: "but it accumulates in the same spot" -> "but the energy builds up in the same spot" (unchanged line).
 
 ## Checked
-Batch delta review of the FY6 language pass: the charging-cable power question. No captures; judged from diff and text. The rest stands on the previous PASS.
+Delta: symbol R_c added to the question of fy6-16-L2-10; it renders as in the solution, no clipping. Own card captures of the built English page at 390 and 360 px with feedback, hint, answer and solution open; no KaTeX errors or overflow.
+contact-5.png (level 1-2 solutions). Rest stands on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5

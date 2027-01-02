@@ -127,8 +127,76 @@
       "mistakes": [
         {"value": 400, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
       ]
+    },
+  {
+   "id": "fy5-12-L1-09",
+   "level": 1,
+   "text": "Valinnainen: Missä seuraavista Fourier-muunnoksesta on hyötyä?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Selvitetään, miksi piano ja viulu kuulostavat erilaisilta.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä Fourier-muunnos kertoo äänestä?"
+   ],
+   "choices": [
+    {
+     "text": "Selvitetään, miksi piano ja viulu kuulostavat erilaisilta.",
+     "feedback": "Oikein. Spektristä näkee, mitä taajuuksia kummankin soittimen äänessä on ja kuinka voimakkaita ne ovat.",
+     "correct": true
+    },
+    {
+     "text": "Selvitetään, kuinka kaukana salama iski.",
+     "feedback": "Etäisyys saadaan äänen nopeudesta ja viiveestä."
+    },
+    {
+     "text": "Selvitetään, kuinka nopeasti ääni kulkee vedessä.",
+     "feedback": "Nopeus saadaan kuljetusta matkasta ja ajasta."
+    },
+    {
+     "text": "Selvitetään, kuinka kauan kaiku kuuluu hallissa.",
+     "feedback": "Kaiun kesto saadaan mittaamalla aika, jossa äänitaso laskee, ei taajuuksia erottelemalla."
     }
-  ],
+   ]
+  },
+  {
+   "id": "fy5-12-L1-10",
+   "level": 1,
+   "figure": "fy5-12/ex-spektri",
+   "text": "Valinnainen: Ääni soi tasaisena eikä muutu mittauksen aikana. Sen spektrissä on kolme pylvästä: taajuudella $200\\,\\text{Hz}$ korkein, taajuudella $400\\,\\text{Hz}$ sitä matalampi ja taajuudella $600\\,\\text{Hz}$ matalin. Mikä seuraavista kuvaa ääntä?",
+   "kind": [
+    "graph",
+    "concept"
+   ],
+   "answer": "Kolme siniaaltoa soi yhtä aikaa, ja $200\\,\\text{Hz}$:n aalto on voimakkain.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä pylvään paikka vaaka-akselilla ja pylvään korkeus kertovat?"
+   ],
+   "choices": [
+    {
+     "text": "Kolme siniaaltoa soi yhtä aikaa, ja $200\\,\\text{Hz}$:n aalto on voimakkain.",
+     "feedback": "Oikein. Jokainen pylväs on yksi siniaalto, ja pylvään korkeus on sen amplitudi.",
+     "correct": true
+    },
+    {
+     "text": "Kolme siniaaltoa soi yhtä aikaa, ja $600\\,\\text{Hz}$:n aalto on voimakkain.",
+     "feedback": "$600\\,\\text{Hz}$:n pylväs on matalin, joten sen amplitudi on pienin."
+    },
+    {
+     "text": "Kolme siniaaltoa soi peräkkäin, ja $200\\,\\text{Hz}$:n aalto soi ensin.",
+     "feedback": "Tehtävän mukaan ääni ei muutu mittauksen aikana, joten kaikki kolme taajuutta soivat koko ajan yhtä aikaa. Spektri ei itsessään kerro aikajärjestystä."
+    },
+    {
+     "text": "Yksi siniaalto soi, ja sen taajuus on $1\\,200\\,\\text{Hz}$.",
+     "feedback": "Spektri näyttää kolme erillistä taajuutta. Niitä ei lasketa yhteen yhdeksi taajuudeksi."
+    }
+   ]
+  }
+ ],
   "level2": [
     {
       "id": "fy5-12-L2-01",
@@ -340,8 +408,42 @@
       "mistakes": [
         {"value": 0.8, "feedback": "Hiljaisessa kohdassa aallot ovat vastakkaisissa vaiheissa. Kuinka suuri matkaero silloin on aallonpituuteen verrattuna?"}
       ]
+    },
+  {
+   "id": "fy5-12-L2-11",
+   "level": 2,
+   "text": "Valinnainen: Tehtaan melusta halutaan selvittää, millaiset vaimennuslevyt sopisivat sinne. Miten Fourier-muunnoksesta on tässä hyötyä?",
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "answer": "Spektristä näkee, mitkä taajuudet hallitsevat melua, joten vaimennus voidaan valita niille.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mitä melusta pitää tietää, ennen kuin sopiva vaimennus voidaan valita?"
+   ],
+   "choices": [
+    {
+     "text": "Spektristä näkee, mitkä taajuudet hallitsevat melua, joten vaimennus voidaan valita niille.",
+     "feedback": "Oikein. Vaimennus riippuu taajuudesta, joten ensin selvitetään, mitkä taajuudet melussa ovat voimakkaimmat.",
+     "correct": true
+    },
+    {
+     "text": "Spektristä näkee suoraan, kuinka paljon desibelejä levyt vaimentavat.",
+     "feedback": "Spektri kertoo melun taajuudet ja niiden amplitudit, ei sitä, miten jokin levy vaikuttaa niihin."
+    },
+    {
+     "text": "Fourier-muunnos vaimentaa melua, kun tulos soitetaan takaisin huoneeseen.",
+     "feedback": "Analysointi ei vaimenna ääntä. Vastamelu on toinen menetelmä, joka tuottaa vastakkaisen aallon."
+    },
+    {
+     "text": "Spektristä näkee, missä kohdassa hallia melun lähde on.",
+     "feedback": "Yhden kohdan spektri ei kerro lähteen paikkaa."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {
       "id": "fy5-12-L3-01",

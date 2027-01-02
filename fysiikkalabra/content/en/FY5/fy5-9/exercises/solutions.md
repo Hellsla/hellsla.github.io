@@ -281,3 +281,23 @@ The force of the spring depends only on the displacement and the spring constant
 **Substitution:** $v_{\max} = \dfrac{2\pi \cdot 0.030\,\text{m}}{0.40\,\text{s}} = \dfrac{0.1885\,\text{m}}{0.40\,\text{s}} = 0.471\,\text{m/s}$
 **Answer:** $0.47\,\text{m/s}$, two significant figures like the amplitude $3.0\,\text{cm}$ and the period $0.40\,\text{s}$.
 **Reasonableness:** In a quarter of a period, $0.10\,\text{s}$, the body travels $0.030\,\text{m}$. The mean speed is $0.30\,\text{m/s}$, and the greatest speed is larger than that, as it should be.
+
+## fy5-9-L1-11
+**Given:** time of $20$ periods $t_{20} = 36.0\,\text{s}$, uncertainty of timing $\Delta t = 0.2\,\text{s}$
+**Find:** the uncertainty of one period $\Delta T$
+**Principle:** The period is obtained by dividing the measured time by the number of periods, and the uncertainty of timing is divided by the same number.
+**Formula:** $\Delta T = \dfrac{\Delta t}{N}$, where $N$ is the number of periods
+**Conversions:** None needed.
+**Substitution:** $\Delta T = \dfrac{0.2\,\text{s}}{20} = 0.01\,\text{s}$
+**Answer:** $\Delta T \approx 0.01\,\text{s}$, one significant figure like the uncertainty $0.2\,\text{s}$. The period is therefore $T = (1.80 \pm 0.01)\,\text{s}$.
+**Reasonableness:** When one period is measured, the uncertainty would be about $0.2\,\text{s}$, so measuring $20$ periods is much more accurate.
+
+## fy5-9-L2-10
+**Given:** uncertainty of timing $\Delta t = 0.25\,\text{s}$, allowed uncertainty of the period $\Delta T_{\text{max}} = 0.01\,\text{s}$
+**Find:** the minimum number of periods $N$
+**Principle:** The uncertainty of timing is divided over all the measured periods.
+**Formula:** $\Delta T = \dfrac{\Delta t}{N} \le \Delta T_{\text{max}} \Rightarrow N \ge \dfrac{\Delta t}{\Delta T_{\text{max}}}$
+**Conversions:** None needed.
+**Substitution:** $N \ge \dfrac{0.25\,\text{s}}{0.01\,\text{s}} = 25$
+**Answer:** At least $25$ periods. The number of periods is a whole number, and the result is rounded up if necessary so that the limit is not exceeded.
+**Reasonableness:** $\tfrac{0.25\,\text{s}}{25} = 0.01\,\text{s}$.

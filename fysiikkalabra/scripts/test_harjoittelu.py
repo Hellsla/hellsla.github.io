@@ -287,6 +287,9 @@ with sync_playwright() as pw:
     page.wait_for_timeout(700)                                        # the scroll to the panel is smooth
     seen = page.evaluate("() => { const a = document.activeElement, b = a.getBoundingClientRect(); return [a.tagName, a.id, Math.round(b.top), innerHeight]; }")
     expect("opening moves the focus to the panel's heading, in view", seen[:2] == ["H3", "oh-goal-h"] and 0 <= seen[2] < seen[3], seen)
+    page.focus(".oh-close")
+    page.evaluate("() => { window.dispatchEvent(new StorageEvent('storage', { key: 'ruukkilabra:harjoittelu' })); }")    # the panel is drawn again
+    expect("a redraw with the focus on the close button keeps it there", page.evaluate("() => document.activeElement.classList.contains('oh-close')"), page.evaluate("() => document.activeElement.tagName"))
     page.click(".oh-close")
     expect("the close button closes it", not page.is_visible("#oh-paneeli"))
     page.click("#oh-col-fy4-1")

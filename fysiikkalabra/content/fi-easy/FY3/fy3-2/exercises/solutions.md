@@ -256,3 +256,13 @@ Suhde on $4{,}0\,\text{J} : 1{,}0\,\text{J} = 4$, joten työ on $4\,W_1$. Syy on
 **Sijoitus:** $W = 25\,\text{N} \cdot 6\,\text{m} + 10\,\text{N} \cdot 4\,\text{m} = 190\,\text{J}$ ja $F_\text{ka} = \dfrac{190\,\text{J}}{10\,\text{m}} = 19\,\text{N}$
 **Vastaus:** $19\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta kokonaislukuina.
 **Järkevyys:** Tulos $19\,\text{N}$ on voiman pienimmän ($10\,\text{N}$) ja suurimman ($25\,\text{N}$) arvon välissä. Se on lähempänä suurinta, koska suuri voima vaikuttaa pidemmän matkan ($6\,\text{m}$ ja $4\,\text{m}$). Tarkistus: $19\,\text{N} \cdot 10\,\text{m} = 190\,\text{J}$.
+
+## fy3-2-L1-10
+**Kysytty:** missä tilanteissa nimetty voima tekee työtä
+**Periaate:** Voima tekee työtä, kun kappale siirtyy ja voima vaikuttaa ainakin osittain siirtymän suuntaan tai sitä vastaan. Liikettä vastustavan voiman työ on negatiivinen, mutta se on silti työtä.
+**Mallivastaus:** Työtä tekevät kelkkaan kohdistuva kitkavoima (C) ja vaijerin voima (D). Tilanteessa A tanko ei siirry. Tilanteessa B painovoima on koko ajan kohtisuorassa liikesuuntaa vastaan. Tilanteessa C kitkavoima vastustaa kelkan liikettä ja tekee negatiivista työtä. Tilanteessa D vaijerin voima on liikkeen suuntainen.
+
+## fy3-2-L2-10
+**Kysytty:** mitkä voimat tekevät työtä
+**Periaate:** Voima tekee työtä, kun se vaikuttaa ainakin osittain siirtymän suuntaan tai sitä vastaan.
+**Mallivastaus:** Narun voima osoittaa osittain eteenpäin, joten se tekee työtä. Kitkavoima vastustaa liikettä ja tekee negatiivista työtä. Paino ja tukivoima ovat kohtisuorassa vaakasuoraa liikettä vastaan. Siksi ne eivät tee työtä.

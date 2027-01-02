@@ -1,0 +1,379 @@
+{
+ "v": 1,
+ "nimi": "Elektronit kuorilla",
+ "variantit": {
+  "ulkoelektronit": {
+   "tilanne": {
+    "li": "Litiumin järjestysluku on ${{Z}}$.",
+    "b": "Boorin järjestysluku on ${{Z}}$.",
+    "c": "Hiilen järjestysluku on ${{Z}}$.",
+    "n": "Typen järjestysluku on ${{Z}}$.",
+    "o": "Hapen järjestysluku on ${{Z}}$.",
+    "f": "Fluorin järjestysluku on ${{Z}}$.",
+    "ne": "Neonin järjestysluku on ${{Z}}$.",
+    "na": "Natriumin järjestysluku on ${{Z}}$.",
+    "mg": "Magnesiumin järjestysluku on ${{Z}}$.",
+    "si": "Piin järjestysluku on ${{Z}}$.",
+    "p": "Fosforin järjestysluku on ${{Z}}$.",
+    "s": "Rikin järjestysluku on ${{Z}}$.",
+    "cl": "Kloorin järjestysluku on ${{Z}}$.",
+    "ar": "Argonin järjestysluku on ${{Z}}$.",
+    "k": "Kaliumin järjestysluku on ${{Z}}$.",
+    "ca": "Kalsiumin järjestysluku on ${{Z}}$."
+   },
+   "kysymys": {
+    "li": "Kuinka monta ulkoelektronia neutraalilla litiumatomilla on?",
+    "b": "Kuinka monta ulkoelektronia neutraalilla booriatomilla on?",
+    "c": "Kuinka monta ulkoelektronia neutraalilla hiiliatomilla on?",
+    "n": "Kuinka monta ulkoelektronia neutraalilla typpiatomilla on?",
+    "o": "Kuinka monta ulkoelektronia neutraalilla happiatomilla on?",
+    "f": "Kuinka monta ulkoelektronia neutraalilla fluoriatomilla on?",
+    "ne": "Kuinka monta ulkoelektronia neutraalilla neonatomilla on?",
+    "na": "Kuinka monta ulkoelektronia neutraalilla natriumatomilla on?",
+    "mg": "Kuinka monta ulkoelektronia neutraalilla magnesiumatomilla on?",
+    "si": "Kuinka monta ulkoelektronia neutraalilla piiatomilla on?",
+    "p": "Kuinka monta ulkoelektronia neutraalilla fosforiatomilla on?",
+    "s": "Kuinka monta ulkoelektronia neutraalilla rikkiatomilla on?",
+    "cl": "Kuinka monta ulkoelektronia neutraalilla klooriatomilla on?",
+    "ar": "Kuinka monta ulkoelektronia neutraalilla argonatomilla on?",
+    "k": "Kuinka monta ulkoelektronia neutraalilla kaliumatomilla on?",
+    "ca": "Kuinka monta ulkoelektronia neutraalilla kalsiumatomilla on?"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $1$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+1={{Z}}$."
+    ],
+    "b": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $3$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+3={{Z}}$."
+    ],
+    "c": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $4$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+4={{Z}}$."
+    ],
+    "n": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $5$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+5={{Z}}$."
+    ],
+    "o": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $6$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+6={{Z}}$."
+    ],
+    "f": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $7$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+7={{Z}}$."
+    ],
+    "ne": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8={{Z}}$."
+    ],
+    "na": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $1$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+1={{Z}}$."
+    ],
+    "mg": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $2$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+2={{Z}}$."
+    ],
+    "si": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $4$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+4={{Z}}$."
+    ],
+    "p": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $5$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+5={{Z}}$."
+    ],
+    "s": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $6$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+6={{Z}}$."
+    ],
+    "cl": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $7$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+7={{Z}}$."
+    ],
+    "ar": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8={{Z}}$."
+    ],
+    "k": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$. Kun M-kuorella on $8$ elektronia, loput elektronit menevät N-kuorelle.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$, N $1$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8+1={{Z}}$."
+    ],
+    "ca": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: ulkoelektronien lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$. Kun M-kuorella on $8$ elektronia, loput elektronit menevät N-kuorelle.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$, N $2$.",
+     "**Vastaus.** Uloimmalla kuorella on ${{a}}$ elektronia, joten ulkoelektroneja on ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8+2={{Z}}$."
+    ]
+   }
+  },
+  "kuoret": {
+   "tilanne": {
+    "li": "Litiumin järjestysluku on ${{Z}}$.",
+    "b": "Boorin järjestysluku on ${{Z}}$.",
+    "c": "Hiilen järjestysluku on ${{Z}}$.",
+    "n": "Typen järjestysluku on ${{Z}}$.",
+    "o": "Hapen järjestysluku on ${{Z}}$.",
+    "f": "Fluorin järjestysluku on ${{Z}}$.",
+    "ne": "Neonin järjestysluku on ${{Z}}$.",
+    "na": "Natriumin järjestysluku on ${{Z}}$.",
+    "mg": "Magnesiumin järjestysluku on ${{Z}}$.",
+    "si": "Piin järjestysluku on ${{Z}}$.",
+    "p": "Fosforin järjestysluku on ${{Z}}$.",
+    "s": "Rikin järjestysluku on ${{Z}}$.",
+    "cl": "Kloorin järjestysluku on ${{Z}}$.",
+    "ar": "Argonin järjestysluku on ${{Z}}$.",
+    "k": "Kaliumin järjestysluku on ${{Z}}$.",
+    "ca": "Kalsiumin järjestysluku on ${{Z}}$."
+   },
+   "kysymys": {
+    "li": "Kuinka monella elektronikuorella neutraalilla litiumatomilla on elektroneja?",
+    "b": "Kuinka monella elektronikuorella neutraalilla booriatomilla on elektroneja?",
+    "c": "Kuinka monella elektronikuorella neutraalilla hiiliatomilla on elektroneja?",
+    "n": "Kuinka monella elektronikuorella neutraalilla typpiatomilla on elektroneja?",
+    "o": "Kuinka monella elektronikuorella neutraalilla happiatomilla on elektroneja?",
+    "f": "Kuinka monella elektronikuorella neutraalilla fluoriatomilla on elektroneja?",
+    "ne": "Kuinka monella elektronikuorella neutraalilla neonatomilla on elektroneja?",
+    "na": "Kuinka monella elektronikuorella neutraalilla natriumatomilla on elektroneja?",
+    "mg": "Kuinka monella elektronikuorella neutraalilla magnesiumatomilla on elektroneja?",
+    "si": "Kuinka monella elektronikuorella neutraalilla piiatomilla on elektroneja?",
+    "p": "Kuinka monella elektronikuorella neutraalilla fosforiatomilla on elektroneja?",
+    "s": "Kuinka monella elektronikuorella neutraalilla rikkiatomilla on elektroneja?",
+    "cl": "Kuinka monella elektronikuorella neutraalilla klooriatomilla on elektroneja?",
+    "ar": "Kuinka monella elektronikuorella neutraalilla argonatomilla on elektroneja?",
+    "k": "Kuinka monella elektronikuorella neutraalilla kaliumatomilla on elektroneja?",
+    "ca": "Kuinka monella elektronikuorella neutraalilla kalsiumatomilla on elektroneja?"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $1$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+1={{Z}}$."
+    ],
+    "b": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $3$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+3={{Z}}$."
+    ],
+    "c": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $4$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+4={{Z}}$."
+    ],
+    "n": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $5$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+5={{Z}}$."
+    ],
+    "o": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $6$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+6={{Z}}$."
+    ],
+    "f": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $7$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+7={{Z}}$."
+    ],
+    "ne": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8={{Z}}$."
+    ],
+    "na": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $1$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+1={{Z}}$."
+    ],
+    "mg": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $2$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+2={{Z}}$."
+    ],
+    "si": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $4$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+4={{Z}}$."
+    ],
+    "p": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $5$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+5={{Z}}$."
+    ],
+    "s": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $6$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+6={{Z}}$."
+    ],
+    "cl": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $7$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+7={{Z}}$."
+    ],
+    "ar": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8={{Z}}$."
+    ],
+    "k": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$. Kun M-kuorella on $8$ elektronia, loput elektronit menevät N-kuorelle.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$, N $1$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8+1={{Z}}$."
+    ],
+    "ca": [
+     "**Annettu ja kysytty.** Annettu: järjestysluku $Z={{Z}}$. Kysytty: elektronikuorten lukumäärä.",
+     "**Periaate.** Neutraalissa atomissa on $Z={{Z}}$ elektronia. Ne asettuvat kuorille, joilla niiden energia on pienin.",
+     "**Kaava.** Ensin täyttyy K-kuori. Siihen mahtuu enintään $2$ elektronia. Sitten täyttyy L-kuori. Siihen mahtuu enintään $8$. M-kuorelle tulee tässä enintään $8$. Kun M-kuorella on $8$ elektronia, loput elektronit menevät N-kuorelle.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Elektronit jakautuvat kuorille näin: K $2$, L $8$, M $8$, N $2$.",
+     "**Vastaus.** Kuoria, joilla on elektroneja, on ${{a}}$. Siksi alkuaine on jaksossa ${{a}}$.",
+     "**Järkevyys.** Kuorien elektronit ovat yhteensä $2+8+8+2={{Z}}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "kaikki": "Vastasit kaikkien elektronien lukumäärän. Ulkoelektroneja ovat vain uloimman kuoren elektronit.",
+  "kuorien-maara": "Tämä on kuorien lukumäärä. Laske, montako elektronia uloimmalla kuorella on.",
+  "ulko": "Tämä on uloimman kuoren elektronien lukumäärä. Nyt kysyttiin kuorien lukumäärää."
+ }
+}

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 386da83b254b834b
+CONTENT-HASH: 9274e8896f007af4
 
 ## Blocking
 
@@ -7,4 +7,5 @@ CONTENT-HASH: 386da83b254b834b
 - None.
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+- Diff only: "kivihiilivoiman päästöistä" is consistent in the answer, the correct choice and the model answer.
+- Numbers unchanged; wording clear for an S2 reader.

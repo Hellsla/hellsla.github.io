@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f35506cda998726a
+CONTENT-HASH: 38940c8a5c2065c8
+SCOPE: delta added-exercise from f35506cda998726a base 9c37f44451b9
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] exercises/solutions.md:29 (unchanged row; fy7-5-open-exercises-1280-3) — after the wrapped calculation a line starts with ": induktiolaki antaa…" — end the sentence before it: "…$0{,}20\,\tfrac{\text{Wb}}{\text{s}}$. Induktiolaki antaa saman jännitteen."
+- [Minor] solutions.md, fy7-5-L1-10 — "Elektroneja siirtyy toiseen päähän, ja toiseen päähän jää elektronivajaus." — "… ja vastakkaiseen päähän jää elektronivajaus." (teacher-approved text)
+- [Minor] for science: solutions.md, fy7-5-L2-09 — "jännite on kentän ja pituuden tulo" does not say which field — "Kun tangon sähkökenttä on homogeeninen, jännite on sähkökentän voimakkuuden ja pituuden tulo." (teacher-approved text)
 
 ## Checked
-batch delta review of the 121.8 language corrections: captures open-exercises-1280-3, open-exercises-L2-1280-3; changed rows in the diff.
+- fy7-5-L1-10, L2-09: own element captures of each added card at 360 px from the current preview, hint, answer, solution and every option's feedback open (scratchpad montage b).
+- Figures seen in the cards: moving-rod-task.
+- Previous Major findings rechecked: moving-rod velocity arrow and label now blue.
+- Delta only; no KaTeX errors or horizontal overflow in the new cards.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

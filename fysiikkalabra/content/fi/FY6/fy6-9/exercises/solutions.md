@@ -252,6 +252,15 @@ Toinen tyypillinen ohje on, että akku ladataan palamattomalla alustalla ja niin
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä: latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 
+## fy6-9-L2-10
+**Annettu:** $U_\text{lat} = 4{,}20\,\text{V}$, $R + R_\text{s} = 0{,}50\,\Omega$, $E_1 = 3{,}50\,\text{V}$, $E_2 = 4{,}00\,\text{V}$
+**Kysytty:** latausvirran muutos
+**Periaate:** Latausvirtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
+**Kaava:** $I = \dfrac{U_\text{lat} - E}{R + R_\text{s}}$
+**Sijoitus:** $I_1 = \dfrac{4{,}20\,\text{V} - 3{,}50\,\text{V}}{0{,}50\,\Omega} = 1{,}4\,\text{A}$ ja $I_2 = \dfrac{4{,}20\,\text{V} - 4{,}00\,\text{V}}{0{,}50\,\Omega} = 0{,}40\,\text{A}$
+**Mallivastaus:** Virta pienenee $1{,}4\,\text{A}$:sta $0{,}40\,\text{A}$:iin.
+**Järkevyys:** Kun akun lähdejännite lähestyy laturin jännitettä, erotus ja virta lähestyvät nollaa. Todellisessa litiumioniakussa elektroniikka pitää virran alussa lähes vakiona ja ohjaa lataamista lopussa.
+
 ## fy6-9-L3-04
 **Annettu:** taulukosta $I_1 = 0{,}50\,\text{A}$, $t_1 = 5{,}2\,\text{h}$, $U_{1,\text{ka}} = 3{,}70\,\text{V}$ ja $I_2 = 2{,}0\,\text{A}$, $t_2 = 1{,}2\,\text{h}$, $U_{2,\text{ka}} = 3{,}55\,\text{V}$; latauksen vaatima energia $W_\text{lat} = 11{,}0\,\text{Wh}$
 **Kysytty:** lataus–purku-hyötysuhde $\eta$ prosentteina virralla $I_2$ (b), lisäksi kennon sisäinen resistanssi $R_\text{s}$ (c)

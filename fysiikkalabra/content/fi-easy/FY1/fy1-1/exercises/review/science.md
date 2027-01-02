@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bae5f22d6befd93b
+CONTENT-HASH: 2afe9a58e1975a42
+SCOPE: delta added-exercise from eea5cc57590359e5 base 1570e6eddaa6
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- solutions.md:271 (L3-07) — the asked line lists two fundamental interactions, but the task asks for one (same as in the Finnish set) — "arvio väitteestä perusteluineen sekä perusvuorovaikutus, joka pitää molekyylit yhdessä".
 
 ## Checked
-- Delta review of the diff in the packet (the model of the planets' distances).
-- Only the unit's name changed: "astronominen yksikkö" is the term used in the rest of the set.
-- AU cancels in the ratio: 200 cm · 5.20/30.1 = 34.6 cm, as keyed.
+- Delta review of the added exercises (L1-12, L1-13, L2-08, L2-09, L3-06, L3-07) against the Finnish set that has a science PASS: same physics, data, answers, correct options and solution steps.
+- L3-06 recomputed: 3·(10 + 8) + 10 = 64.
+- L3-07: (6371/6771)² = 0.885, so "about 90 %" holds; free fall is given as the cause of floating.
+- L2-08: one correct option; letters A–D agree with the figure's source code and its translated label (image not opened).
+- L1-13 and L2-09: the interaction named for each phenomenon is right; the truth values match the Finnish set.
 - Hash the same at the start and the end.

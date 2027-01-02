@@ -249,3 +249,28 @@ Lenzin lain mukaan se vastustaa vuon muutosta, joten todellinen virta ja teho ov
 **Sijoitus:** $a = \dfrac{10\,\text{dB} \cdot 0{,}301}{10\,\text{km}} = 0{,}301\,\text{dB/km}$. Pituudella $70\,\text{km}$: $A = 0{,}301\,\text{dB/km} \cdot 70\,\text{km} = 21{,}07\,\text{dB}$ ja $\dfrac{P}{P_0} = 10^{-21{,}07 / 10} = 0{,}00782 = 0{,}78\,\%$.
 **Vastaus:** $0{,}78\,\%$, kaksi merkitsevää numeroa. Vaimennuskerroin on noin $0{,}30\,\text{dB/km}$.
 **Järkevyys:** Pituus $70\,\text{km}$ on $7$ puolittumismatkaa, joten teho on $0{,}5^{7} = 0{,}0078$ eli $0{,}78\,\%$. Kuvaaja päättyy $40\,\text{km}$:iin, jossa on jäljellä noin $6\,\%$, joten pienempi arvo $70\,\text{km}$:n kohdalla on oikein.
+
+## fy7-16-L1-09
+**Kysytty:** miten jännite syntyy ilman johdinta
+**Periaate:** Muuttuva magneettivuo indusoi eli synnyttää johdinsilmukkaan jännitteen.
+**Mallivastaus:** Lähetinkäämissä kulkee vaihtovirta, joka synnyttää vaihtuvan magneettikentän. Osa kentän vuosta kulkee vastaanotinkäämin läpi. Koska vuo muuttuu koko ajan, vastaanotinkäämiin indusoituu vaihtojännite.
+
+## fy7-16-L2-11
+**Kysytty:** mitä tasavirralla toimiva kela tekee kattilan pohjalle
+**Periaate:** Induktiossa jännite syntyy, kun vuo muuttuu. Pyörrevirrat muuttavat sähköenergiaa pohjan sisäenergiaksi.
+**Mallivastaus:** Tasaisen tasavirran magneettikenttä ja vuo pysyvät vakioina. Pohjaan ei indusoidu jännitettä eikä synny pyörrevirtoja, joten pohja ei lämpene induktiolla. Siksi liesi käyttää nopeasti vaihtuvaa virtaa.
+
+## fy7-16-L1-10
+**Kysytty:** miksi lataus heikkenee, kun puhelin siirretään sivuun
+**Periaate:** Vastaanotinkäämin jännitteen huippuarvo on $e_0 = N \cdot 2\pi f \cdot \Phi_0$. Kun $N$ ja $f$ pysyvät samoina, jännite riippuu vuon huippuarvosta $\Phi_0$.
+**Mallivastaus:** Lähetinkäämin kenttä on voimakkain lähetinkäämin kohdalla. Kun vain osa vastaanotinkäämistä on sen kohdalla, vastaanotinkäämin läpi kulkeva vuo on pienempi. Silloin $\Phi_0$ ja sen mukana jännite $e_0$ pienenevät.
+
+## fy7-16-L2-12
+**Annettu:** $N = 12$, $f = 130\,\text{kHz}$, $\Phi_0 = 0{,}090\,\mu\text{Wb}$ etäisyydellä $16\,\text{mm}$ (etäisyydellä $4{,}0\,\text{mm}$ $0{,}60\,\mu\text{Wb}$), raja $1{,}0\,\text{V}$
+**Kysytty:** jännitteen huippuarvo $e_0$ etäisyydellä $16\,\text{mm}$, latautuminen ja selitys
+**Periaate:** Muuttuva vuo indusoi eli synnyttää jännitteen vastaanotinkäämiin. Kun vuo vaihtelee sinimuotoisesti, jännitteen huippuarvo on verrannollinen vuon huippuarvoon.
+**Kaava:** $e_0 = N \cdot 2\pi f \cdot \Phi_0$
+**Muunnokset:** $f = 1{,}30 \cdot 10^{5}\,\text{Hz}$, $\Phi_0 = 9{,}0 \cdot 10^{-8}\,\text{Wb}$
+**Sijoitus:** $e_0 = 12 \cdot 2\pi \cdot 1{,}30 \cdot 10^{5}\,\text{Hz} \cdot 9{,}0 \cdot 10^{-8}\,\text{Wb} = 0{,}882\,\text{V}$
+**Vastaus:** $e_0 \approx 0{,}88\,\text{V}$. Puhelin ei lataudu, koska jännite on alle $1{,}0\,\text{V}$. Kauempana vastaanotinkäämin läpi kulkee harvempia kenttäviivoja, joten vuo ja jännite ovat pienemmät.
+**Järkevyys:** Vuo $16\,\text{mm}$:n päässä on $15\,\%$ vuosta $4{,}0\,\text{mm}$:n päässä. Jännitteen pitää siis olla $15\,\%$ jännitteestä, joka saadaan $4{,}0\,\text{mm}$:n päässä ($5{,}9\,\text{V}$), eli noin $0{,}88\,\text{V}$.

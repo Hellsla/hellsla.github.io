@@ -239,6 +239,11 @@ In diagram A the electric force is drawn in the direction of the field, which wo
 
 In diagram D the weight is missing, although it is about half of the electric force. The weight of an electron can be ignored, but the weight of a dust particle cannot.
 
+## fy6-11-L2-09
+**Find:** why the force hardly changes
+**Principle:** Every charge of a plate acts on the ball. The directions and magnitudes of the forces depend on the distance and position.
+**Model answer:** Near a plate the nearest charges act strongly, but most charges are off to the sides, and the sideways parts of their forces cancel each other. Farther away each charge acts more weakly, but the force of more and more of them is almost perpendicular to the plate. For a large plate these balance each other, so the force caused by the plate does not depend on the distance. The same reasoning applies to the negative plate. That is why the field between the plates is uniform far from the edges of the plates.
+
 ## fy6-11-L3-04
 **Given:** Example data: distance of the plates $d = 8.0\,\text{mm}$, positive plate on top, $g = 9.81\,\text{m/s}^2$; masses of the droplets $3.8$; $4.6$; $3.2$; $5.1$ and $4.2 \cdot 10^{-15}\,\text{kg}$ and hovering voltages $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ and $683\,\text{V}$
 **Find:** a) the charges of the droplets and the sign, b) the numbers of elementary charges and an estimate of the elementary charge, c) a comparison with the literature value, d) how the air purifier works; the estimate of the elementary charge in coulombs in the answer box

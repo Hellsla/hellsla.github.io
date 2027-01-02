@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 459aeaeb5f130330
+CONTENT-HASH: be38d8a897cf99c6
+SCOPE: delta added-exercise from 459aeaeb5f130330 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,7 +9,9 @@ None.
 None.
 
 ## Checked
-Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
+- Delta, round 1: own 360 px renders of the current preview, hint, solution and all option feedback open: cards 7-10, 7-19.
+- Figures opened at 2x: coil-end-task (rotation arrow, B, poles).
+- No KaTeX errors, horizontal overflow or clipping in these cards; unchanged tasks not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish n/a (English: 5) · accessibility 4

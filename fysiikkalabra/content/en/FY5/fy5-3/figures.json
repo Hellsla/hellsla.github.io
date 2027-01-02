@@ -15,5 +15,9 @@
  "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli kohti ympyrän keskipistettä.": "Option: a circular path seen from above with two marked points. From both points a velocity arrow points towards the centre of the circle.",
  "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli poispäin ympyrän keskipisteestä.": "Option: a circular path seen from above with two marked points. From both points a velocity arrow points away from the centre of the circle.",
  "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli radan tangentin suuntaan, vastapäivään.": "Option: a circular path seen from above with two marked points. From both points a velocity arrow points along the tangent of the path, counterclockwise.",
- "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli samaan suuntaan, oikealle.": "Option: a circular path seen from above with two marked points. From both points a velocity arrow points in the same direction, to the right."
+ "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli samaan suuntaan, oikealle.": "Option: a circular path seen from above with two marked points. From both points a velocity arrow points in the same direction, to the right.",
+ "Pöytä ylhäältä katsottuna. Kaareva reuna muodostaa kolme neljäsosaa ympyrästä ja päättyy kohtaan P. Kiekko liukuu reunan sisäpintaa pitkin kohti kohtaa P.": "A table seen from above. A curved rim forms three quarters of a circle and ends at point P. A puck slides along the inner surface of the rim towards point P.",
+ "reuna": "rim",
+ "Telineeseen nostettu pyörä sivulta. Pyörä pyörii myötäpäivään. Renkaan ylimmässä kohdassa on kurapisara.": "A wheel lifted onto a stand, seen from the side. The wheel turns clockwise. There is a drop of mud at the highest point of the tyre.",
+ "kurapisara": "drop of mud"
 }

@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0a95afbb6178d4d2
+CONTENT-HASH: bd1ad11dfcdf0e6d
+SCOPE: delta added-exercise from f664b437d7d37f4c base 1570e6eddaa6
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md:80 (fy1-1-L2-03, Reasonableness) — "a few more people fit" is about 3.5 million more — write "somewhat more people fit".
-- exercises.json:156 (fy1-1-L1-11, option 10^4; repeated) — "counted as four steps" is not a natural slip — name one, for example the hair taken as 1 µm.
+- solutions.md:287 (L3-07) — the asked line lists two fundamental interactions, but the task asks for one (same as in the Finnish set) — "an assessment of the claim with reasons and the interaction that holds the molecules together".
 
 ## Checked
-- Delta review: L2-03, L2-06, L1-09, L1-10 and L1-11; the previous Blocking item is fixed.
-- L2-03: 4.0·10^7 m : 2 m = 2.0·10^7; with 1.7 m 2.35·10^7, so 2.4·10^7; the direction of the check is right.
-- L2-06: the rule (limit about 3) and the reason 9.46 > 3 agree; difference 21; ratio 5.6·10^20.
-- L1-09: diameter ratio 400.6, distance 1.54·10^11 m; wrong options 0.39, 3.9 and 39 000 Moon distances; symbol d_S used throughout.
-- L1-10: 695 700/6 378 = 109.08, answer 109; orders 10^6 and 10^4 km, ratio 10^2; symbols S and E used throughout.
-- L1-11: range 4.5·10^5–1.1·10^6, always 10^6; "barely thick enough to see" is right.
-- No old subscripts A or M are left in the solutions; the other order-of-magnitude lines follow the limit.
+- Delta review of the added exercises (L1-12, L1-13, L2-08, L2-09, L3-06, L3-07) against the Finnish set that has a science PASS: same physics, data, answers, correct options and solution steps.
+- L3-06 recomputed: 3·(10 + 8) + 10 = 64.
+- L3-07: (6371/6771)² = 0.885, so "about 90 %" holds; free fall is given as the cause of floating.
+- L2-08: one correct option; letters A–D agree with the figure's source code and its translated label (image not opened).
+- L1-13 and L2-09: the interaction named for each phenomenon is right; the truth values match the Finnish set.
 - Hash the same at the start and the end.

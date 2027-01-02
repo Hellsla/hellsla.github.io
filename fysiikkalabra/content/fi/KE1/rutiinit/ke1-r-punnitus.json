@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Liuokseen tarvittava massa",
+ "variantit": {
+  "massa": {
+   "tilanne": {
+    "nacl": "Liuosta valmistetaan ${{V}}\\,\\textsf{ml}$, ja natriumkloridin $\\ce{NaCl}$ konsentraation pitää olla ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "glukoosi": "Liuosta valmistetaan ${{V}}\\,\\textsf{ml}$, ja glukoosin $\\ce{C6H12O6}$ konsentraation pitää olla ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "naoh": "Liuosta valmistetaan ${{V}}\\,\\textsf{ml}$, ja natriumhydroksidin $\\ce{NaOH}$ konsentraation pitää olla ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "kno3": "Liuosta valmistetaan ${{V}}\\,\\textsf{ml}$, ja kaliumnitraatin $\\ce{KNO3}$ konsentraation pitää olla ${{c}}\\,\\text{mol/}\\textsf{l}$."
+   },
+   "kysymys": {
+    "nacl": "Laske, kuinka monta grammaa natriumkloridia tarvitaan.",
+    "glukoosi": "Laske, kuinka monta grammaa glukoosia tarvitaan.",
+    "naoh": "Laske, kuinka monta grammaa natriumhydroksidia tarvitaan.",
+    "kno3": "Laske, kuinka monta grammaa kaliumnitraattia tarvitaan."
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\textsf{ml}$ ja $c(\\ce{NaCl})={{c}}\\,\\text{mol/}\\textsf{l}$. Kysytty: $m(\\ce{NaCl})$.",
+     "**Periaate.** Konsentraatiosta ja tilavuudesta saadaan ainemäärä, ainemäärästä massa.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{NaCl})=c(\\ce{NaCl})\\cdot V \\\\[6pt] & m(\\ce{NaCl}) \\\\ &= n(\\ce{NaCl})\\cdot M(\\ce{NaCl}) \\\\ &= c(\\ce{NaCl})\\cdot V\\cdot M(\\ce{NaCl}) \\end{aligned}$$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= M(\\ce{Na}) + M(\\ce{Cl}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= c(\\ce{NaCl})\\cdot V\\cdot M(\\ce{NaCl}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 58{,}44\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Litraan liuosta tarvittaisiin $c\\cdot M$ grammaa. Liuosta on alle litra, joten massan pitää olla tätä pienempi."
+    ],
+    "glukoosi": [
+     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\textsf{ml}$ ja $c(\\ce{C6H12O6})={{c}}\\,\\text{mol/}\\textsf{l}$. Kysytty: $m(\\ce{C6H12O6})$.",
+     "**Periaate.** Konsentraatiosta ja tilavuudesta saadaan ainemäärä, ainemäärästä massa.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{C6H12O6})=c(\\ce{C6H12O6})\\cdot V \\\\[6pt] & m(\\ce{C6H12O6}) \\\\ &= n(\\ce{C6H12O6})\\cdot M(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6})\\cdot V\\cdot M(\\ce{C6H12O6}) \\end{aligned}$$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 12\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= c(\\ce{C6H12O6})\\cdot V\\cdot M(\\ce{C6H12O6}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 180{,}156\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Litraan liuosta tarvittaisiin $c\\cdot M$ grammaa. Liuosta on alle litra, joten massan pitää olla tätä pienempi."
+    ],
+    "naoh": [
+     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\textsf{ml}$ ja $c(\\ce{NaOH})={{c}}\\,\\text{mol/}\\textsf{l}$. Kysytty: $m(\\ce{NaOH})$.",
+     "**Periaate.** Konsentraatiosta ja tilavuudesta saadaan ainemäärä, ainemäärästä massa.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{NaOH})=c(\\ce{NaOH})\\cdot V \\\\[6pt] & m(\\ce{NaOH}) \\\\ &= n(\\ce{NaOH})\\cdot M(\\ce{NaOH}) \\\\ &= c(\\ce{NaOH})\\cdot V\\cdot M(\\ce{NaOH}) \\end{aligned}$$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= M(\\ce{Na}) + M(\\ce{O}) \\\\ &\\quad + M(\\ce{H}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaOH}) \\\\ &= c(\\ce{NaOH})\\cdot V\\cdot M(\\ce{NaOH}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 39{,}998\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{NaOH})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Litraan liuosta tarvittaisiin $c\\cdot M$ grammaa. Liuosta on alle litra, joten massan pitää olla tätä pienempi."
+    ],
+    "kno3": [
+     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\textsf{ml}$ ja $c(\\ce{KNO3})={{c}}\\,\\text{mol/}\\textsf{l}$. Kysytty: $m(\\ce{KNO3})$.",
+     "**Periaate.** Konsentraatiosta ja tilavuudesta saadaan ainemäärä, ainemäärästä massa.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{KNO3})=c(\\ce{KNO3})\\cdot V \\\\[6pt] & m(\\ce{KNO3}) \\\\ &= n(\\ce{KNO3})\\cdot M(\\ce{KNO3}) \\\\ &= c(\\ce{KNO3})\\cdot V\\cdot M(\\ce{KNO3}) \\end{aligned}$$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{KNO3}) &= M(\\ce{K}) + M(\\ce{N}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 39{,}10\\,\\text{g/mol} \\\\ &\\quad + 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 101{,}11\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{KNO3}) \\\\ &= c(\\ce{KNO3})\\cdot V\\cdot M(\\ce{KNO3}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 101{,}11\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{KNO3})\\approx {{a}}\\,\\text{g}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Litraan liuosta tarvittaisiin $c\\cdot M$ grammaa. Liuosta on alle litra, joten massan pitää olla tätä pienempi."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "millilitrat": "Muunna millilitrat litroiksi.",
+  "moolimassa": "Tämä on ainemäärä. Kerro se moolimassalla, niin saat massan."
+ }
+}

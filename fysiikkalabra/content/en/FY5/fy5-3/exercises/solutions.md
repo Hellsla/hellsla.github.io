@@ -361,3 +361,18 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 **Answer:** $10^{3}\,\text{m/s}$.
 
 **Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the speed is constant, the direction of the velocity turns very slowly and everything around us moves along.
+
+## fy5-3-L1-13
+**Find:** how to correct the claim about the child's velocity
+**Principle:** Velocity is a vector with a magnitude and a direction.
+**Model answer:** The child's speed, that is, the magnitude of the velocity, stays the same, but at every instant the direction of the velocity is along the tangent of the path. As the child goes round the circle, the direction of the tangent turns, so the velocity changes.
+
+## fy5-3-L1-14
+**Find:** the motion of the puck after point P
+**Principle:** Newton's first law: when the net force is zero, the velocity of a body does not change.
+**Model answer:** The rim pushes the puck only as long as the puck touches it. After point P the puck continues straight on along the tangent of the path.
+
+## fy5-3-L2-09
+**Find:** the direction of motion of the drop at the moment it comes loose
+**Principle:** A body that has come loose at first continues in the direction of its velocity at that instant, which is the direction of the tangent of the path.
+**Model answer:** The highest point of a tyre turning clockwise moves to the right. The drop therefore sets off horizontally to the right. After that gravity bends its path downwards.

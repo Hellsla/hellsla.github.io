@@ -252,3 +252,40 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **More exact calculation.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$.
 **Answer:** $10^{6}$.
 **Reasonableness:** With different assumptions (hair thickness $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atom diameter $0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result is reasonable: a hair is so thin that the eye can only just see it, and yet its thickness is about $7\cdot10^{5}$ times the diameter of an atom, which rounds to a difference of six steps of powers of ten (from $10^{-4}$ to $10^{-10}$).
+
+## fy1-1-L1-12
+**Asked:** the order of the parts from the largest to the smallest
+**Principle:** Matter consists of nested structures: each part is smaller than the previous one and belongs to it.
+**Model answer:** Water molecule, oxygen atom, nucleus of the oxygen atom, proton, quark. A water molecule has one oxygen atom and two hydrogen atoms, an atom has a nucleus at its centre, the nucleus contains protons and neutrons, and a proton contains three quarks.
+
+## fy1-1-L1-13
+**Asked:** the fundamental interaction that keeps the atoms of the rope together
+**Principle:** The electromagnetic interaction binds electrons to atoms and atoms into molecules. The everyday support and tension forces are also based on it.
+**Model answer:** The electromagnetic interaction. Gravitation pulls the climber downwards, and the structure of the rope withstands this thanks to the electric interactions between its atoms.
+
+## fy1-1-L2-08
+**Asked:** the elementary particles in the figure
+**Principle:** An elementary particle is not known to have smaller parts.
+**Model answer:** A is the atomic nucleus, which consists of protons and neutrons. B is an electron. C is a proton, which consists of three quarks. D is a quark. So the elementary particles are B and D.
+
+## fy1-1-L2-09
+**Asked:** whether each statement is true
+**Principle:** Gravitation acts between masses and the electromagnetic interaction between charges. The strong interaction binds quarks, and the weak one causes beta decay.
+**Model answer:** 1 false (electromagnetic), 2 true, 3 false (weak), 4 false (strong).
+
+## fy1-1-L3-06
+**Given:** 1 proton in each hydrogen atom; 8 protons and 8 neutrons in the oxygen atom
+**Asked:** the number of elementary particles $N$
+**Principle:** The elementary particles are quarks and electrons. In this model a proton and a neutron each contain three quarks. A neutral atom has as many electrons as protons.
+**Formula:** $$\begin{aligned} N &= 3\,(N_\text{p} + N_\text{n}) + N_\text{e} \end{aligned}$$
+**Conversions:** None needed: all are counts.
+**Substitution:** There are $N_\text{p} = 2\cdot 1 + 8 = 10$ protons, $N_\text{n} = 8$ neutrons and $N_\text{e} = 10$ electrons. $$\begin{aligned} N &= 3\cdot(10 + 8) + 10 \\ &= 64 \end{aligned}$$
+**Answer:** $64$ elementary particles. The count is exact, so it is not rounded.
+**Reasonableness:** There are $54$ quarks and $10$ electrons. The molecule has $18$ protons and neutrons.
+
+## fy1-1-L3-07
+**Asked:** an assessment of the claim and two fundamental interactions
+**Principle:** Gravitation acts between all objects with mass and reaches far. Atoms and molecules are bound by the electromagnetic interaction.
+**Model answer:** The claim is wrong. Gravitation keeps the station in its orbit: without it the station would not go round the Earth but would carry straight on. At a height of $400\,\text{km}$ the Earth's gravitation is still about $90\,\%$ of what it is at the Earth's surface.
+
+The astronaut floats because she and the station are in free fall all the time: both follow the same orbit round the Earth, so the astronaut does not press against the floor. The molecules of the body are held together by the electromagnetic interaction.

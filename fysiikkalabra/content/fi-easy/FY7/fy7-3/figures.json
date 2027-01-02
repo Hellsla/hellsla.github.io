@@ -29,5 +29,10 @@
  "keski": "keski",
  "pohjoinen": "pohjoinen",
  "pää": "pää",
- "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Kaavakuva. Kaksi pitkää suoraa johdinta on yhdensuuntaisina 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A. Virrat kulkevat samaan suuntaan."
+ "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Kaavakuva. Kaksi pitkää suoraa johdinta on yhdensuuntaisina 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A. Virrat kulkevat samaan suuntaan.",
+ "Periaatekuva: pitkä vaakasuora johdin pöydän yläpuolella etelä–pohjois-suunnassa. Virta kulkee pohjoiseen. Piste P on suoraan johtimen alapuolella. Kuvassa on ilmansuuntaristi: pohjoinen oikealle, itä viistosti katsojaa kohti ja ylös ylöspäin.": "Periaatekuva: pitkä vaakasuora johdin on pöydän yläpuolella etelä–pohjois-suunnassa. Virta kulkee pohjoiseen. Piste P on suoraan johtimen alapuolella. Kuvassa on ilmansuuntaristi: pohjoinen on oikealle, itä viistosti katsojaa kohti ja ylös ylöspäin.",
+ "itä": "itä",
+ "ylös": "ylös",
+ "Periaatekuva käämistä etelästä katsottuna. Akseli on itä–länsi-suuntainen: länsi on vasemmalla ja itä oikealla. Käämin näkyvällä etupuolella virta kulkee jokaisessa kierroksessa alaspäin.": "Periaatekuva käämistä etelästä katsottuna. Käämin akseli on itä–länsi-suuntainen: länsi on vasemmalla ja itä oikealla. Käämin näkyvällä etupuolella virta kulkee jokaisessa kierroksessa alaspäin.",
+ "länsi": "länsi"
 }

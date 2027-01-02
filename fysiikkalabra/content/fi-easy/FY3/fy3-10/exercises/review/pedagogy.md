@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 663e7bb6b323a3bc
+CONTENT-HASH: a930f385997a40d9
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-L1-08:n ja L2-07:n palautteet sekä ratkaisujen suhdeilmaukset.
+- L2-11: palaute "ulkoa kalvoon osuu harvemmin hiukkasia kuin ennen" on luontevaa suomea.
+- Fysikaalinen sisältö ja virhekäsityksen korjaus säilyvät; oikea vaihtoehto ja kuva vastaavat sitä.

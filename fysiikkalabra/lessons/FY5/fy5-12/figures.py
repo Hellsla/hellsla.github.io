@@ -289,9 +289,24 @@ def matkaero():
     return f.svg()
 
 
-FIGURES = {"matkaero-ratkaisu": matkaero, "hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid}
+def ex_spektri():
+    f = Fig("fy512-ex-spektri", 400, "Spektri: vaaka-akselilla taajuus, pystyakselilla amplitudi. Pylväät taajuuksilla 200, 400 "
+            "ja 600 hertsiä; 200 hertsin pylväs on korkein ja 600 hertsin matalin.", size=28)
+    x0, y0 = 90, 320
+    for x, h, lab in ((210, 220, "200"), (340, 140, "400"), (470, 70, "600")):
+        f.rect(x - 22, y0 - h, 44, h, COLD_LIGHT, COLD, 3)
+        f.line(x, y0, x, y0 + 8, INK, 2)
+        f.tex(x, y0 + 30, lab, "middle")
+    f.arrow(x0, y0, 570, y0, INK, 3, 16); f.arrow(x0, y0, x0, 40, INK, 3, 16)
+    f.tex(x0, 22, r"A", "middle")
+    f.tex(590, y0 + 66, r"f\ (\text{Hz})", "end")
+    return f.svg()
+
+
+FIGURES = {"matkaero-ratkaisu": matkaero, "hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid, "ex-spektri": ex_spektri}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-spektri": "safe: a spectrum with three bars at 200, 400 and 600 Hz (new exercise, work queue 115.B)",
     "matkaero-ratkaisu": 'reveals: the six quiet points of the solution of task fy5-12-L3-01',
     "pulssit": "reveals: pulses add while they overlap and pass through each other unchanged",
     "kuvio": "reveals: antinodal lines at Δs = 0 and λ, nodal lines at λ/2 and 3λ/2 for d = 2λ",

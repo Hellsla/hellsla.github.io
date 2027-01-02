@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "id": "ke1-r-massaprosentti",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-8"
+ ],
+ "taito": "massaprosentti",
+ "siemen": 20270109,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "prosentti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "ma": {
+     "yksikko": "g",
+     "sn": 2,
+     "alue": [
+      "7.0",
+      "60"
+     ]
+    },
+    "mv": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "105",
+      "450"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "nacl"
+    },
+    {
+     "id": "sokeri"
+    },
+    {
+     "id": "glukoosi"
+    }
+   ],
+   "vastaus": {
+    "kaava": "ma / (ma + mv)",
+    "yksikko": "%",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "ma >= 0.06 * mv",
+    "ma <= 0.25 * mv"
+   ],
+   "virheet": [
+    {
+     "id": "vesi-jakajana",
+     "kaava": "ma / mv * 100"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "120",
+      "880"
+     ]
+    },
+    "p": {
+     "yksikko": "%",
+     "sn": 2,
+     "alue": [
+      "1.5",
+      "20"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "nacl"
+    },
+    {
+     "id": "sokeri"
+    },
+    {
+     "id": "glukoosi"
+    }
+   ],
+   "vastaus": {
+    "kaava": "p * m",
+    "yksikko": "g",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(p - 10.2)^2 >= 0.64"
+   ],
+   "virheet": [
+    {
+     "id": "ilman-sataa",
+     "kaava": "p * m"
+    },
+    {
+     "id": "jako",
+     "kaava": "m / p"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "prosentti",
+   "konteksti": "nacl",
+   "syote": {
+    "ma": "14",
+    "mv": "186"
+   },
+   "vastaus": "7.0"
+  },
+  {
+   "variantti": "prosentti",
+   "konteksti": "sokeri",
+   "syote": {
+    "ma": "34",
+    "mv": "166"
+   },
+   "vastaus": "17"
+  },
+  {
+   "variantti": "prosentti",
+   "konteksti": "glukoosi",
+   "syote": {
+    "ma": "9.0",
+    "mv": "105"
+   },
+   "vastaus": "7.9"
+  },
+  {
+   "variantti": "prosentti",
+   "konteksti": "nacl",
+   "syote": {
+    "ma": "50",
+    "mv": "210"
+   },
+   "vastaus": "19"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "nacl",
+   "syote": {
+    "m": "450",
+    "p": "3.5"
+   },
+   "vastaus": "16"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "glukoosi",
+   "syote": {
+    "m": "250",
+    "p": "12"
+   },
+   "vastaus": "30"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "sokeri",
+   "syote": {
+    "m": "120",
+    "p": "1.5"
+   },
+   "vastaus": "1.8"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "nacl",
+   "syote": {
+    "m": "320",
+    "p": "20"
+   },
+   "vastaus": "64"
+  }
+ ]
+}

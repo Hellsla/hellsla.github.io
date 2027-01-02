@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ae77020bdd1d2035
+CONTENT-HASH: 492e661bb5f7aede
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the cable power question. The rest stands on the previous PASS.
+- Diff only: fy6-16-L2-10 now names the contact resistance $R_\text{k}$ in the task.
+- The symbol matches the solution's givens, formula and plausibility check.

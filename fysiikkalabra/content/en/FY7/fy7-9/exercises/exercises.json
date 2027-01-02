@@ -136,6 +136,39 @@
           "feedback": "This comes from multiplying the constant by the temperature: $b \\cdot 310 = 0.90\\,\\text{m}$. A hotter body radiates at shorter wavelengths, so the formula is $\\lambda_\\text{max} = b : T$."
         }
       ]
+    },
+    {
+     "id": "fy7-9-L1-11",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A long straight wire first carries an unchanging direct current and then an alternating current with a frequency of $1.0\\,\\text{MHz}$. The alternating current makes the wire emit radio waves, but the direct current does not. What explains the difference?",
+     "answer": "In alternating current the electrons oscillate back and forth, that is, they are in accelerated motion.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "In alternating current the electrons oscillate back and forth, that is, they are in accelerated motion.",
+       "correct": true,
+       "feedback": "Correct. The velocity of an oscillating electron changes all the time, and a charge in accelerated motion emits electromagnetic radiation."
+      },
+      {
+       "text": "With direct current there are no moving charges in the wire, but with alternating current there are.",
+       "feedback": "Direct current is also a motion of charges: electrons travel in the wire in the same direction all the time. What matters is whether their velocity changes."
+      },
+      {
+       "text": "Direct current produces no magnetic field around it at all, but alternating current does.",
+       "feedback": "There is a magnetic field around a direct current too. However, it does not change, so it produces no electric field and no wave starts to travel."
+      },
+      {
+       "text": "With alternating current electrons come loose from the wire and travel into the surroundings as a wave.",
+       "feedback": "The electrons stay in the wire. In an electromagnetic wave it is the changing electric and magnetic fields that travel, not electrons."
+      }
+     ],
+     "hints": [
+      "On what condition does a charged particle emit electromagnetic radiation?"
+     ]
     }
   ],
   "level2": [
@@ -354,6 +387,39 @@
       "answer": 14.4763,
       "unit": "µeV",
       "tolerance": 0.04
+    },
+    {
+     "id": "fy7-9-L2-12",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A stone in a cellar wall is electrically neutral, and no voltage is connected to it. Still, it emits electromagnetic radiation all the time. What explains how the radiation arises?",
+     "answer": "The charged particles of the stone are in thermal motion, in which their motion changes all the time.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The charged particles of the stone are in thermal motion, in which their motion changes all the time.",
+       "correct": true,
+       "feedback": "Correct. A neutral object also has charged particles. In thermal motion they are in accelerated motion, so they radiate."
+      },
+      {
+       "text": "The stone has stored light earlier and is now slowly releasing it as radiation.",
+       "feedback": "Thermal radiation requires no earlier illumination. The stone radiates for as long as its particles are in thermal motion."
+      },
+      {
+       "text": "The atomic nuclei of the stone decay, and all the radiation emitted by the stone arises in the decays.",
+       "feedback": "Thermal radiation does not require radioactivity. Every object radiates because its particles are in thermal motion."
+      },
+      {
+       "text": "The air around the stone vibrates, and the vibration travels as an electromagnetic wave.",
+       "feedback": "A vibration of matter travels as a mechanical wave, like sound. An electromagnetic wave needs no medium, and the stone would radiate in a vacuum too."
+      }
+     ],
+     "hints": [
+      "What particles does neutral matter consist of, and what happens to them when an object has a temperature?"
+     ]
     }
   ],
   "level3": [

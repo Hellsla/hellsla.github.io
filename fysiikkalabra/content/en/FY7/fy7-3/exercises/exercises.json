@@ -140,6 +140,40 @@
           "feedback": "Mistake: the length $0.25\\,\\text{m}$ was read as $0.25\\,\\text{cm}$, that is $0.0025\\,\\text{m}$ (a hundred times too small), which gives $B \\approx 0.50\\,\\text{T}$, of the order of $10^{0}\\,\\text{T}$. That is already the field of a strong laboratory magnet and an ordinary coil cannot make it."
         }
       ]
+    },
+    {
+     "id": "fy7-3-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A long straight wire is stretched horizontally above a table in the south–north direction, and the current in it flows north. In which direction does the magnetic field of the wire point directly below the wire?",
+     "answer": "West.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "West.",
+       "correct": true,
+       "feedback": "Correct: when the thumb of the right hand points north, the curled fingers go from east to west below the wire."
+      },
+      {
+       "text": "East.",
+       "feedback": "Check which side of the wire you are looking at. Point the thumb of your right hand north and follow the curled fingers all the way to below the wire."
+      },
+      {
+       "text": "North, that is, in the direction of the current.",
+       "feedback": "The field of a straight wire is not in the direction of the current. The field lines go round the wire as circles that are perpendicular to the wire."
+      },
+      {
+       "text": "Upwards, towards the wire.",
+       "feedback": "The field does not point towards the wire or away from it; it goes round the wire. Directly below the wire the tangent of the circle is horizontal."
+      }
+     ],
+     "hints": [
+      "Point the thumb of your right hand in the direction of the current and follow where the curled fingers go below the wire."
+     ],
+     "figure": "fy7-3/wire-below-task"
     }
   ],
   "level2": [
@@ -357,6 +391,40 @@
       "answer": 6.0,
       "unit": "A",
       "tolerance": 0.05
+    },
+    {
+     "id": "fy7-3-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A coil lies on a table with its axis in the east–west direction. When the coil is viewed from its east end, the current goes round the turns anticlockwise. The magnetic field of the Earth is ignored. Which end of the coil is the north pole, and in which direction does the field point inside the coil?",
+     "answer": "The east end is the north pole, and inside the coil the field points east.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The east end is the north pole, and inside the coil the field points east.",
+       "correct": true,
+       "feedback": "Correct: when the fingers of the right hand curl in the direction of the current, the thumb points east. The field lines come out of the east end of the coil, so it is the north pole."
+      },
+      {
+       "text": "The west end is the north pole, and inside the coil the field points west.",
+       "feedback": "The direction of circulation has been read the wrong way round. Seen from the east end, fingers curling anticlockwise make the thumb of the right hand point towards the viewer, that is, east."
+      },
+      {
+       "text": "The east end is the north pole, and inside the coil the field points west.",
+       "feedback": "The north pole is right, but the direction of the field inside is not. Outside the coil the field goes from the north pole to the south pole, but inside from the south pole to the north pole."
+      },
+      {
+       "text": "Neither end has a pole, because the coil has no iron core.",
+       "feedback": "A coil carrying a current has a north pole and a south pole even without an iron core. The iron core only strengthens the field."
+      }
+     ],
+     "hints": [
+      "Curl the fingers of your right hand in the direction of the current and see where the thumb points."
+     ],
+     "figure": "fy7-3/coil-side-task"
     }
   ],
   "level3": [

@@ -45,4 +45,5 @@ a["fy7-1-L3-05"] = (k / B_h) ** (1 / 3)
 a["fy7-1-L2-08"] = math.degrees(math.atan(20 / 15))
 # L2-09 (figure fy7-1/incl-grid): B_h = 15 µT, B_v = 50 µT read from the grid: B = sqrt(B_h² + B_v²) = 52,2 µT, I = atan(B_v / B_h) = 73,3°
 a["fy7-1-L2-09"] = math.hypot(15, 50)
+# Work queue 115.B (learning guidance): fy7-1-L2-10 multiple choice (answer text, not computed here)
 print(json.dumps(a))

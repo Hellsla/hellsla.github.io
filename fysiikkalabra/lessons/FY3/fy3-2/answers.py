@@ -36,4 +36,6 @@ a["fy3-2-L3-05"] = 450 * g * v_nosto / 1000            # hoist: P = m g v = 4414
 
 a["fy3-2-L1-09"] = 7.8e3 * 0.020 * 9.81 * 12 / 1000   # steel beam: MAFY (Tiheyksiä: Kiinteiden aineiden tiheyksiä) rho = 7,8 · 10³ kg/m³, m = rho V = 156 kg, W = m g h = 18 364 J -> 18,4 kJ
 a["fy3-2-L2-09"] = (25 * 6.0 + 10 * (10 - 6.0)) / 10    # figure fy3-2/pull-steps: W = 190 J over s = 10 m, F_ka = W / s = 19 N
+# fy3-2-L1-10 is multiple choice: no number
+# fy3-2-L2-10 is multiple choice: no number
 print(json.dumps(a))

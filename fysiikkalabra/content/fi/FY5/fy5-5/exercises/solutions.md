@@ -411,3 +411,23 @@ ja $21{,}1\,\text{kN} : 4 = 5{,}27\,\text{kN}$.
 **Vastaus:** $10^{0}\,\text{m/s}^2$.
 
 **Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan noin kahdeksaskymmenesosa Maasta mutta sen säde on neljäsosa Maan säteestä.
+
+## fy5-5-L1-10
+**Kysytty:** pitääkö väite paikkansa ja miksi
+**Periaate:** Newtonin kolmas laki: kun kaksi kappaletta vuorovaikuttaa, kumpaankin kohdistuu yhtä suuri ja vastakkaissuuntainen voima.
+**Mallivastaus:** Väite on väärä. Luotain vetää asteroidia yhtä suurella voimalla kuin asteroidi luotainta. Koska $a = \tfrac{F}{m}$, sama voima antaa luotaimelle $1{,}0 \cdot 10^{8}$ kertaa niin suuren kiihtyvyyden kuin asteroidille.
+
+## fy5-5-L1-11
+**Kysytty:** miten hiukkaseen kohdistuva voima muuttuu
+**Periaate:** Gravitaatiolaki $F = \gamma\dfrac{m_1 m_2}{r^2}$: voima on suoraan verrannollinen kumpaankin massaan.
+**Mallivastaus:** Etäisyys ja hiukkasen massa pysyvät samoina, ja tihentymän massa kaksinkertaistuu, joten voima kaksinkertaistuu. Mitä enemmän ainetta tihentymään kertyy, sitä voimakkaammin se vetää lisää ainetta.
+
+## fy5-5-L1-12
+**Kysytty:** mitä tihentymille tapahtui
+**Periaate:** Gravitaatio on sitä suurempi, mitä suuremmat massat vetävät toisiaan.
+**Mallivastaus:** Tihentymässä on enemmän ainetta kuin ympärillä, joten se vetää ympäröivää ainetta puoleensa. Aine kertyy tihentymään, joka kasvaa edelleen.
+
+## fy5-5-L2-11
+**Kysytty:** tähden synnyn vaiheiden järjestys
+**Periaate:** Gravitaatio tihentää ainetta, ja tiivistyvä kaasu kuumenee.
+**Mallivastaus:** Kaasupilven tihentymä kasvaa, ja sen keskiosa luhistuu oman painonsa alla. Kaasu tiivistyy ja kuumenee, ja keskustassa käynnistyvät ydinreaktiot: syntyy tähti. Planeetat kasautuvat kehittyvää tähteä ympäröivän kiekon aineesta.

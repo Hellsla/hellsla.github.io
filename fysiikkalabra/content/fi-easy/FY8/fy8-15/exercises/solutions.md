@@ -462,3 +462,17 @@ Q &= (139{,}570 + 938{,}272 \\
 &= -535{,}452\,\text{MeV}
 \end{aligned}
 $$. Pionin liike-energia siis maksaa uusien hiukkasten massan.
+
+## fy8-15-L1-11
+**Kysytty:** mitä kvarkeille tapahtuu beeta miinus -hajoamisessa
+
+**Periaate:** Beeta miinus -hajoamisessa neutroni muuttuu protoniksi heikon vuorovaikutuksen kautta.
+
+**Mallivastaus:** Neutronissa on kvarkit $udd$ ja protonissa kvarkit $uud$, joten yksi $d$-kvarkki muuttuu $u$-kvarkiksi. Samalla syntyy $W^-$-bosoni, joka muuttuu heti elektroniksi ja elektronin antineutriinoksi. Kaksi muuta kvarkkia eivät osallistu.
+
+## fy8-15-L2-09
+**Kysytty:** miksi välittäjähiukkasen varaus on positiivinen
+
+**Periaate:** Beeta plus -hajoamisessa ytimen protoni muuttuu neutroniksi, ja varaus säilyy.
+
+**Mallivastaus:** Protoni $uud$ muuttuu neutroniksi $udd$, joten yksi $u$-kvarkki muuttuu $d$-kvarkiksi. Kvarkin varaus muuttuu $+\tfrac{2}{3}e$:stä $-\tfrac{1}{3}e$:hen eli pienenee $e$:n verran. Varaus säilyy, joten välittäjähiukkasen varaus on $+e$. Välittäjähiukkanen on $W^+$-bosoni, joka muuttuu positroniksi ja neutriinoksi. Ytimen järjestysluku pienenee yhdellä.

@@ -106,6 +106,39 @@
       "mistakes": [
         {"value": 2.4, "feedback": "The voltage triples. Does the power grow in the same ratio when the current changes too?"}
       ]
+    },
+    {
+     "id": "fy6-6-L1-09",
+     "level": 1,
+     "text": "A resistor is connected to a voltage source. Its temperature first rises quickly and then levels off, although the current flows all the time. Why does the temperature level off?",
+     "kind": [
+      "concept"
+     ],
+     "answer": "Each second the resistor transfers as much heat to the surroundings as it receives electrical energy.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Each second the resistor transfers as much heat to the surroundings as it receives electrical energy.",
+       "feedback": "Correct: when energy comes in and goes out equally fast, the internal energy of the resistor no longer increases.",
+       "correct": true
+      },
+      {
+       "text": "The current gradually decreases to zero, because the resistor consumes current for as long as it is warming up.",
+       "feedback": "Current is not used up in a resistor, and according to the task the current flows all the time. Compare how fast energy comes into the resistor and how fast it is transferred to the surroundings."
+      },
+      {
+       "text": "A hot resistor no longer converts electrical energy into internal energy, so its temperature cannot rise.",
+       "feedback": "Electrical energy is converted into internal energy in the resistor for as long as the current flows, also in a hot resistor."
+      },
+      {
+       "text": "No heat is transferred from the hot resistor to the surroundings any more, because its temperature has stayed the same.",
+       "feedback": "On the contrary: the warmer the resistor is compared with the surroundings, the more heat is transferred from it each second."
+      }
+     ],
+     "hints": [
+      "Think about what happens to the energy that keeps coming into the resistor when the temperature no longer changes."
+     ]
     }
   ],
   "level2": [
@@ -327,6 +360,71 @@
         {"value": 13, "feedback": "The time went in as minutes. A joule is a watt-second."},
         {"value": 1200, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
       ]
+    },
+    {
+     "id": "fy6-6-L2-10",
+     "level": 2,
+     "text": "The power of a resistor is $0.50\\,\\text{W}$ all the time. The table shows the temperature of the surface of the resistor at different times after the current is switched on (example data). At what power is heat transferred from the resistor to the surroundings at the time $t = 900\\,\\text{s}$?",
+     "kind": [
+      "data"
+     ],
+     "answer": "$0.50\\,\\text{W}$: the temperature no longer changes, so energy is transferred from the resistor to the surroundings as fast as it comes in.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "$0.50\\,\\text{W}$: the temperature no longer changes, so energy is transferred from the resistor to the surroundings as fast as it comes in.",
+       "feedback": "Correct: at a constant temperature the internal energy of the resistor does not increase, so the outgoing power equals the incoming power.",
+       "correct": true
+      },
+      {
+       "text": "$0\\,\\text{W}$: the temperature no longer changes, so no heat is transferred anywhere from the resistor.",
+       "feedback": "Electrical energy comes into the resistor all the time. If it were not transferred to the surroundings, the temperature would still rise."
+      },
+      {
+       "text": "More than $0.50\\,\\text{W}$: the temperature is then at its highest, so the most heat is transferred.",
+       "feedback": "More heat is transferred now than at the start, but if more were transferred than the energy coming in, the resistor would cool down."
+      },
+      {
+       "text": "Less than $0.50\\,\\text{W}$: the temperature is high, so part of the energy stays in the resistor all the time.",
+       "feedback": "If part of the energy stayed in the resistor, its temperature would rise. According to the table it has stayed the same."
+      }
+     ],
+     "hints": [
+      "See whether the temperature still changes between the times $600\\,\\text{s}$ and $900\\,\\text{s}$."
+     ],
+     "data": {
+      "columns": [
+       "$t\\,(\\text{s})$",
+       "$T\\,({}^\\circ\\text{C})$"
+      ],
+      "rows": [
+       [
+        "0",
+        "22"
+       ],
+       [
+        "60",
+        "38"
+       ],
+       [
+        "120",
+        "46"
+       ],
+       [
+        "300",
+        "54"
+       ],
+       [
+        "600",
+        "56"
+       ],
+       [
+        "900",
+        "56"
+       ]
+      ]
+     }
     }
   ],
   "level3": [

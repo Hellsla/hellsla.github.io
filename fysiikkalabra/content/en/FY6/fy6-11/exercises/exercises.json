@@ -343,6 +343,39 @@
           "feedback": "Here the weight has been left out, as for an electron. The weight of the particle, $mg \\approx 9.8 \\cdot 10^{-12}\\,\\text{N}$, is however about half of the electric force $2.0 \\cdot 10^{-11}\\,\\text{N}$, so it cannot be ignored."
         }
       ]
+    },
+    {
+     "id": "fy6-11-L2-09",
+     "level": 2,
+     "text": "A small charged ball is moved closer to the positive plate between two large, oppositely charged plates. The ball stays far from the edges of the plates. Why does the electric force on the ball hardly change?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "The nearest charges now act more strongly, but the forces of more and more charges point almost sideways, and the sideways parts cancel each other.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The nearest charges now act more strongly, but the forces of more and more charges point almost sideways, and the sideways parts cancel each other.",
+       "feedback": "Correct: the effect of the nearest charges grows, but at the same time a larger part of the force of more and more charges is directed sideways and cancels out. For a large plate these changes balance each other.",
+       "correct": true
+      },
+      {
+       "text": "The force of the positive plate grows as much as the force of the negative plate decreases, so the sum does not change.",
+       "feedback": "The force caused by either large plate hardly depends on the distance, so there is no change to compensate for."
+      },
+      {
+       "text": "The direction of the field is the same everywhere between the plates, so the magnitude of the force is also the same everywhere.",
+       "feedback": "The magnitude cannot be concluded directly from the direction. Think about how the forces of the different charges of a plate change with distance."
+      },
+      {
+       "text": "The charges of the plate that are farther away do not act on the ball at all, so only the nearest ones determine the force.",
+       "feedback": "The charges farther away also act on the ball, so their forces must be taken into account too."
+      }
+     ],
+     "hints": [
+      "Think about whether only one charge of the plate acts on the ball or many charges from different directions."
+     ]
     }
   ],
   "level3": [

@@ -359,6 +359,39 @@
       "answer": 141.4,
       "unit": "min⁻¹",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-12-L2-10",
+      "level": 2,
+      "text": "Gamma radiation can damage the DNA of a cell in two ways. Why does most of the damage usually arise without the radiation hitting the DNA itself?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "A cell is mostly water, so the radiation most often ionises water molecules, and the radicals formed damage the DNA.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A cell is mostly water, so the radiation most often ionises water molecules, and the radicals formed damage the DNA.",
+          "correct": true,
+          "feedback": "Correct: this is called the indirect effect."
+        },
+        {
+          "text": "Gamma radiation cannot ionise DNA, because its photons do not have enough energy.",
+          "feedback": "A gamma photon can also ionise DNA directly. Why is a hit on a water molecule still more common?"
+        },
+        {
+          "text": "Gamma radiation makes the DNA radioactive, and the DNA later irradiates itself.",
+          "feedback": "Gamma radiation removes electrons, but it does not make DNA radioactive."
+        },
+        {
+          "text": "Gamma radiation heats the cell so much that the DNA breaks down because of the heat.",
+          "feedback": "The energy of a radiation dose would warm the cell only negligibly. The damage arises from ionisations."
+        }
+      ],
+      "hints": [
+        "What substance is a cell mostly made of?"
+      ]
     }
   ],
   "level3": [

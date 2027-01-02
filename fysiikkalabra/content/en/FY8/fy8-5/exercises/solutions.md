@@ -492,3 +492,22 @@ c) The number of orbitals in the shell $n = 4$ is $1 + 3 + 5 + 7 = 16 = 4^2$. In
 The transition $4\text{d} \to 2\text{p}$ starts at the same energy and ends at the same energy as $4\text{s} \to 2\text{p}$, so the energy difference $2.55\,\text{eV}$ and the wavelength $486\,\text{nm}$ are the same.
 
 **Reasonableness:** The wavelength $486\,\text{nm}$ is in the visible range, blue-green light, and it is the second line of hydrogen's Balmer series. It is shorter than the $656\,\text{nm}$ of the transition $3 \to 2$, because the energy difference $2.55\,\text{eV}$ is greater than $1.89\,\text{eV}$.
+
+## fy8-5-L1-10
+**Asked:** what the standing waves of a string tell about the states of the electron
+
+**Principle:** A bound wave can only be a standing wave, and only certain wave forms are possible.
+
+**Model answer:** The ends of the string must be nodes, so only certain ways of vibrating are possible. In an atom, the attraction of the nucleus binds the electron, and its wave has to fit around the nucleus. Therefore only certain states and energies are possible.
+
+## fy8-5-L2-10
+**Asked:** what happens in the transition
+
+**Principle:** The wave of a state has $n - 1$ nodal surfaces. The more nodal surfaces, the higher the energy of the hydrogen atom. The energy of the photon is the difference of the energies of the states.
+
+**Model answer:** The initial state has two nodal surfaces, so $n = 3$, and the final state has none, so $n = 1$. The energy decreases, so the atom emits a photon whose energy is $$
+\begin{aligned}
+E_3 - E_1 &= -\tfrac{13.6\,\text{eV}}{9} - \left(-13.6\,\text{eV}\right) \\
+&= 12.1\,\text{eV}
+\end{aligned}
+$$

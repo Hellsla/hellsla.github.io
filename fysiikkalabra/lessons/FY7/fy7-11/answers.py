@@ -50,4 +50,5 @@ ns = [sin(al) / sin((th + 2 * al) / 4) for al, th in tab]
 a["fy7-11-L3-04"] = sum(ns) / len(ns)
 # L3-05: flint prism n_p = 1,6150, n_v = 1,6498, α1 = 50,0°, A = 64,0°: Δδ = δ_v − δ_p = 63,82° − 56,40° = 7,42° (A_max for violet 64,98°)
 a["fy7-11-L3-05"] = delta(1.6498, 64.0, 50.0) - delta(1.6150, 64.0, 50.0)
+# Work queue 115.B (learning guidance): fy7-11-L2-08 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

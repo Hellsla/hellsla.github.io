@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 64d94b2934288daa
+CONTENT-HASH: 4aca3411a15d6c84
 
 ## Blocking
 
 ## Polish
-- exercises.json (L2-08) — tolerance 0.11 accepts up to 1.776 cm; readings 3.4 cm and 1.2 cm, within the stated 0.1 cm, give 1.765 cm, which passes, but the same result rounded to 1.8 cm does not — 0.13 accepts both.
 
 ## Checked
-- Round: 1.
-- Delta review: two tolerances, one substitution line and one rounding reason judged; unchanged tasks stand on the earlier PASS.
-- L2-08: 5.0 · 1.1 / 3.4 = 1.618 cm; one half-value thickness misread by 0.1 cm gives 1.47–1.76 cm, all accepted.
-- L2-09: 3 · 110 min = 330 min; a half-life read as 105 or 115 min gives 315 or 345 min, inside the accepted 313.5–346.5 min. Two significant figures fit that reading accuracy.
-- L3-05: ln(1006/221) = 1.51557, ln(1006/402) = 0.91729, quotient 1.3234, half-value thickness 9.147 mm, thickness 12.10 mm unrounded (12.11 from the printed values): the corrected digits are right and the answer 12 mm stands.
-- Hash the same at start and end.
+- Round 3, delta: the L1-10 and L2-10 wording only; the other tasks stand on the earlier PASS.
+- L1-10: "line of response" now matches the lesson's summary in the feedback and the solution; no "line of detection" is left in the set.
+- L1-10: the new feedback "The directions give the line, but not where on it the annihilation happened" is right when the time difference is not measured, and agrees with the correct option and the solution.
+- L2-10 recomputed: (58 − 22) cm / (30 cm/ns) = 1.2 ns, as in the solution and exercises.json.
+- L2-10: the added reason for two significant figures is right: 22 cm and 80 cm are both read to two figures, and so is the speed 30 cm/ns.

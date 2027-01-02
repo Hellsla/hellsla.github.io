@@ -375,6 +375,39 @@
         {"value": 0.22, "feedback": "U : I antaa kuorman resistanssin. Katso, miten napajännite muuttuu."},
         {"value": 0.028, "feedback": "U : I antaa kuorman resistanssin. Katso, miten napajännite muuttuu."}
       ]
+    },
+    {
+     "id": "fy6-8-L2-10",
+     "level": 2,
+     "text": "Taskussa oleva avainnippu koskettaa irrallisen AA-pariston molempia napoja. Pariston lähdejännite on $1{,}6\\,\\text{V}$ ja sisäinen resistanssi $0{,}20\\,\\Omega$. Avainten resistanssi on lähes nolla. Miksi tilanne on vaarallinen?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Virtaa rajoittaa vain sisäinen resistanssi. Siksi virta on suuri, ja paristo ja avaimet voivat kuumentua.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Virtaa rajoittaa vain sisäinen resistanssi. Siksi virta on suuri, ja paristo ja avaimet voivat kuumentua.",
+       "feedback": "Oikein: $I_\\text{k} = \\tfrac{E}{R_\\text{s}} = 8{,}0\\,\\text{A}$. Pariston antama energia muuttuu sisäenergiaksi enimmäkseen pariston sisällä. Kuuma paristo lämmittää myös avaimia. Oikeassa tilanteessa myös kosketuskohdat lämpenevät.",
+       "correct": true
+      },
+      {
+       "text": "Avainten resistanssi on lähes nolla. Siksi napajännite nousee paljon, ja siitä voi saada sähköiskun.",
+       "feedback": "Oikosulussa napajännite on lähes nolla eikä suuri. Vaara johtuu suuresta virrasta."
+      },
+      {
+       "text": "Pariston $1{,}6\\,\\text{V}$:n jännite saa suuren virran kulkemaan ihon läpi, kun kosket avaimiin.",
+       "feedback": "Ihon resistanssi on suuri. Siksi $1{,}6\\,\\text{V}$ ei saa kehoon vaarallista virtaa. Vaara on se, että johdin ja paristo kuumenevat."
+      },
+      {
+       "text": "Virta on pieni, koska jännite on vain $1{,}6\\,\\text{V}$. Siksi vain ohut metalli voisi kuumentua.",
+       "feedback": "Virran suuruus riippuu myös resistanssista. Kun piirin ainoa resistanssi on pariston sisäinen resistanssi, virta on suuri."
+      }
+     ],
+     "hints": [
+      "Laske, kuinka suuri virta kulkee, kun ulkoinen resistanssi on nolla."
+     ]
     }
   ],
   "level3": [

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 14151866874597b3
+CONTENT-HASH: 41055d3459b2b391
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Delta: muuttuneet rivit; 60/588,6 ≈ 0,10, W2/W1 = 4, keskivoima 60 J / 2,0 m = 30 N, terästehtävä noin 18 kJ; vastaukset ennallaan.
+- L1-10 diff: the four situations A–D are now paragraphs instead of list items; every word, named force and motion is unchanged.
+- L1-10 in context: "C ja D" is still the only right option (A no displacement, B gravity perpendicular to the motion, C negative work, D positive work); feedback and solution agree with the text.

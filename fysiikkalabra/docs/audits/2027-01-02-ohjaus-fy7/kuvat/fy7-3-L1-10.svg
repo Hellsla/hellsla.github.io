@@ -1,0 +1,19 @@
+<svg viewBox="0 0 600 340" role="img" aria-label="Periaatekuva: pitkä vaakasuora johdin pöydän yläpuolella etelä–pohjois-suunnassa. Virta kulkee pohjoiseen. Piste P on suoraan johtimen alapuolella. Kuvassa on ilmansuuntaristi: pohjoinen oikealle, itä viistosti katsojaa kohti ja ylös ylöspäin." style="max-width:100%;font-size:24px">
+  <path d="M40,300 L150,190 H585 L475,300 Z" fill="#f1dfb5" stroke="#e9c98a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="90" y1="110" x2="545" y2="110" stroke="#b8622d" stroke-width="9" stroke-linecap="round"/>
+  <line x1="250" y1="84" x2="347" y2="84" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M360,84 L346,90.5 L346,77.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="372" y="69.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="310" y1="116" x2="310" y2="245" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <circle cx="310" cy="245" r="6" fill="#1f2933"/>
+  <foreignObject x="325" y="230.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
+  <line x1="470" y1="246" x2="549" y2="246" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M560,246 L548,251.5 L548,240.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="460" y="255.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{pohjoinen}$</div></foreignObject>
+  <line x1="470" y1="246" x2="440" y2="276" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M432,284 L436.5,271.5 L444.5,279.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="401" y="287.5" width="50" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{itä}$</div></foreignObject>
+  <line x1="470" y1="246" x2="470" y2="197" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M470,186 L475.5,198 L464.5,198 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="482" y="175.5" width="60" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ylös}$</div></foreignObject>
+</svg>

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d9dfa8cf63867f4f
+CONTENT-HASH: 7258dc1aaf082d1e
 
 ## Blocking
 None.
@@ -9,5 +9,6 @@ None.
 - solutions.md:257 (L2-09) — carried over: "kulkee origosta" → "kulkee likimain origosta".
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one and the guardrails; recomputed L1-04 0.10 mT, the coil : wire ratio 314, the 25 m and 0.25 cm distractors, L2-06, μ₀ 1.26·10⁻⁶, the zero point 4.0 cm, L3-05 5.28 mT. Answer strings match their one correct option.
-Round 2, wording notes only (the line above is round 1): L1-04 now gives both conductors the current; one conductor still gives 0.10 mT.
+- L2-11, new feedback: fingers anticlockwise seen from the east end, thumb towards the viewer, so east. Right, and it agrees with the correct option and the solution.
+- L2-11, new principle: fingers along the current, thumb along the field inside the coil; same rule as in the lesson and the glossary.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

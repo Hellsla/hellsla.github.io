@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ec0bf0bc00d3232d
+CONTENT-HASH: 06f3f3216b0fcd94
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-L2-08:n järjestysperustelu lukuarvoja vastaan, kylmyyspalaute, jäämerimallin yksinkertaistus ja tasetarkistus.
+- Diff: the "- " markers before A, B and C in fy3-12-L1-10 are removed; the words are unchanged.
+- L1-10 capture: the three places show as separate paragraphs, and the figure names no transfer mechanism.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bd1cf152d9ee2ded
+CONTENT-HASH: 621267eef363e069
 
 ## Blocking
 
@@ -7,4 +7,6 @@ CONTENT-HASH: bd1cf152d9ee2ded
 - None.
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+- fy8-14-L1-10 palaute: kertoo nyt selvästi, että linja tiedetään, kohta ei.
+- fy8-14-L1-10 vihje: selkeä ohje, ei paljasta vastausta.
+- fy8-14-L2-10 virhe 0,6 ns: 18 cm / 30 cm/ns; uusi palaute nimeää virheen ja ohjaa korjaamaan.

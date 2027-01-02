@@ -169,6 +169,71 @@
           "feedback": "Virhe: atomin halkaisijaksi otettiin $10^{-12}\\,\\text{m}$ ($1\\,\\text{pm}$), vaikka $10^{-10}\\,\\text{m}$ on $100\\,\\text{pm}$. Silloin $N = 7\\cdot10^{7} \\approx 10^{8}$, mutta annetulla halkaisijalla $10^{-10}\\,\\text{m}$ tulos on $7\\cdot10^{5}$."
         }
       ]
+    },
+    {
+      "id": "fy1-1-L1-12",
+      "level": 1,
+      "text": "Lasillinen vettä koostuu vesimolekyyleistä.",
+      "kind": [
+        "concept"
+      ],
+      "prompt": "Järjestä rakenteen osat suurimmasta pienimpään ($1$ = suurin).",
+      "order": [
+        {
+          "text": "vesimolekyyli"
+        },
+        {
+          "text": "happiatomi"
+        },
+        {
+          "text": "happiatomin ydin"
+        },
+        {
+          "text": "protoni"
+        },
+        {
+          "text": "kvarkki"
+        }
+      ],
+      "answer": "Vesimolekyyli, happiatomi, happiatomin ydin, protoni, kvarkki",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Kysy jokaisesta parista: kumpi on toisen sisällä?"
+      ]
+    },
+    {
+      "id": "fy1-1-L1-13",
+      "level": 1,
+      "text": "Kiipeilijä roikkuu köyden varassa. Köysi kestää, koska sen kuitujen atomit ja molekyylit pysyvät kiinni toisissaan. Mikä perusvuorovaikutus pitää niitä yhdessä?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Sähkömagneettinen vuorovaikutus",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Sähkömagneettinen vuorovaikutus",
+          "correct": true,
+          "feedback": "Oikein: atomeja ja molekyylejä sitovat toisiinsa varattujen hiukkasten väliset sähköiset vuorovaikutukset."
+        },
+        {
+          "text": "Gravitaatio",
+          "feedback": "Gravitaatio vetää kiipeilijää alas, mutta atomien välillä se on aivan liian heikko pitämään köyttä koossa."
+        },
+        {
+          "text": "Vahva vuorovaikutus",
+          "feedback": "Vahva vuorovaikutus ulottuu vain atomiytimen kokoiselle etäisyydelle, ei atomista toiseen."
+        },
+        {
+          "text": "Heikko vuorovaikutus",
+          "feedback": "Heikko vuorovaikutus aiheuttaa eräitä radioaktiivisia hajoamisia eikä pidä rakenteita koossa."
+        }
+      ],
+      "hints": [
+        "Kuinka kaukana toisistaan vierekkäiset atomit ovat, ja mitkä vuorovaikutukset ulottuvat niin kauas tai ovat siellä kyllin voimakkaita?"
+      ]
     }
   ],
   "level2": [
@@ -351,6 +416,77 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy1-1-L2-08",
+      "level": 2,
+      "text": "Kuvassa on heliumatomin kaavakuva, joka ei ole mittakaavassa. Millä kirjaimilla merkityt osat ovat alkeishiukkasia eli hiukkasia, joilla ei tiettävästi ole pienempiä osia?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "figure": "fy1-1/helium-parts",
+      "answer": "B ja D",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "B ja D",
+          "correct": true,
+          "feedback": "Oikein: B on elektroni ja D kvarkki, eikä kummallakaan tiettävästi ole osia."
+        },
+        {
+          "text": "Vain D",
+          "feedback": "Myös elektroni (B) on alkeishiukkanen."
+        },
+        {
+          "text": "C ja D",
+          "feedback": "Protoni (C) koostuu kolmesta kvarkista, joten se ei ole alkeishiukkanen."
+        },
+        {
+          "text": "A, B ja C",
+          "feedback": "Ydin (A) koostuu protoneista ja neutroneista, ja protoni (C) kvarkeista."
+        }
+      ],
+      "hints": [
+        "Tunnista ensin, mikä rakenteen osa kukin kirjain on."
+      ]
+    },
+    {
+      "id": "fy1-1-L2-09",
+      "level": 2,
+      "text": "Arvioi, ovatko väitteet tosia.",
+      "kind": [
+        "concept"
+      ],
+      "statements": [
+        {
+          "text": "Salaman selittää gravitaatio, koska salama lyö pilvestä alaspäin.",
+          "true": false,
+          "feedback": "Salama on sähkövarausten purkautuminen, joten se kuuluu sähkömagneettiseen vuorovaikutukseen."
+        },
+        {
+          "text": "Kuun gravitaatio aiheuttaa pääosan vuorovedestä.",
+          "true": true,
+          "feedback": "Kuu vetää merivettä ja Maata eri tavoin eri puolilla Maata."
+        },
+        {
+          "text": "Hiili-14-ytimen hajoaminen typpi-14-ytimeksi on sähkömagneettinen ilmiö, koska siinä syntyy elektroni.",
+          "true": false,
+          "feedback": "Tässä beetahajoamisessa ytimen neutroni muuttuu protoniksi, ja sen aiheuttaa heikko vuorovaikutus."
+        },
+        {
+          "text": "Sähkömagneettinen vuorovaikutus pitää protonin kvarkit yhdessä, koska kvarkeilla on sähkövaraus.",
+          "true": false,
+          "feedback": "Kvarkit sitoo toisiinsa vahva vuorovaikutus."
+        }
+      ],
+      "answer": "1 epätosi (sähkömagneettinen), 2 tosi, 3 epätosi (heikko), 4 epätosi (vahva).",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mieti, liittyykö ilmiö massoihin, sähkövarauksiin, ytimen hajoamiseen vai kvarkkeihin."
+      ]
     }
   ],
   "level3": [
@@ -407,6 +543,37 @@
       "answer": 142.5,
       "unit": "AU",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy1-1-L3-06",
+      "level": 3,
+      "text": "Vesimolekyylissä on kaksi vetyatomia ja yksi happiatomi. Kummankin vetyatomin ytimessä on yksi protoni eikä yhtään neutronia. Happiatomin ytimessä on $8$ protonia ja $8$ neutronia. Atomit ovat sähköisesti neutraaleja. Kuinka monesta alkeishiukkasesta molekyyli koostuu, kun protonissa ja neutronissa ajatellaan olevan vain kolme kvarkkia kummassakin?",
+      "kind": [
+        "reasoning",
+        "model"
+      ],
+      "answer": 64,
+      "unit": "kpl",
+      "tolerance": 0.02,
+      "exact": true,
+      "hints": [
+        "Laske ensin protonit, neutronit ja elektronit. Mitkä niistä ovat alkeishiukkasia?"
+      ]
+    },
+    {
+      "id": "fy1-1-L3-07",
+      "level": 3,
+      "text": "Astronautti leijuu avaruusasemalla, joka kiertää Maata noin $400\\,\\text{km}$:n korkeudella. Opiskelija väittää: ”Astronautti leijuu, koska avaruudessa ei ole gravitaatiota.” Onko väite oikein? Perustele aseman liikkeen avulla. Mikä perusvuorovaikutus pitää astronautin kehon molekyylit yhdessä?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Väite on väärä. Gravitaatio pitää aseman radallaan. Kehon molekyylit pitää yhdessä sähkömagneettinen vuorovaikutus.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä asemalle tapahtuisi, jos mikään ei vetäisi sitä kohti Maata?"
+      ]
     }
   ]
 }

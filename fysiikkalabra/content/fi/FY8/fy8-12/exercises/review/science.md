@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2a00d19539cd444c
+CONTENT-HASH: 7868d1168a05d7f2
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: model answer c) covers every part asked: meter, distance, background, dose as dose rate times time, and type of radiation by absorbers. Part b) untouched.
+- L2-10 diff: the reworded distractor keeps its meaning (DNA made radioactive, irradiating itself later) and is still wrong: gamma radiation ionises and does not activate DNA.
+- L2-10: its feedback still answers the new wording; exactly one correct option; agrees with the solution and the lesson's misconception section.

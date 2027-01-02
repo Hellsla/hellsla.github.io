@@ -73,4 +73,5 @@ ref = 633e-9 * 2.0 / 0.20e-3; lo = 633e-9 * 1.5 / 0.20e-3; hi = 633e-9 * 2.5 / 0
 assert decade(lo) == decade(ref) == decade(hi) == -2 and not 2.5 <= mant(ref) < 3.5
 # distractors: d read as 0,20 m -> 6,3e-6 (10^-5); d = 2,0 mm -> 6,3e-4 (10^-3); λ = 633 µm -> 6,3 m (10^1)
 assert (decade(633e-9 * 2.0 / 0.20), decade(633e-9 * 2.0 / 2.0e-3), decade(633e-6 * 2.0 / 0.20e-3)) == (-5, -3, 1)
+# Work queue 115.B (learning guidance): fy7-13-L1-11, fy7-13-L2-11 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0cc39083dfad7dc1
+CONTENT-HASH: 256e8638dbc65813
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the task, feedback and solution rows (lamp terminals, short circuit, charge estimate). The rest stands on the previous PASS.
+- Delta (figure task-loop): task 1-11 at 360 and 1280 px, own captures from the current preview page, all feedback, hint, answer and solution open. Open switch lever clear; symbols legible, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

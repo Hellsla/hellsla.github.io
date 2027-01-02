@@ -293,3 +293,12 @@ The power of the station would be only $230\,\text{V} \cdot 7.609\,\text{A} \app
 **Substitution:** $$\begin{aligned} W &= (2\,\text{kW} + 5\,\text{kW} + 7\,\text{kW} \\ &+ 3\,\text{kW}) \\ &\cdot 1.0\,\text{h} \\ &= 17\,\text{kWh} \end{aligned}$$ and $K = 0.16\,\text{€/kWh} \cdot 17\,\text{kWh} = 2.72\,\text{€}$
 **Answer:** $2.7\,\text{€}$, two significant figures like the energy $17\,\text{kWh}$ and the price $16\,\text{c/kWh}$.
 **Reasonableness:** The mean power is $17\,\text{kWh} : 4.0\,\text{h} \approx 4.3\,\text{kW}$, which lies between the smallest and the largest power of the graph. Four hours at about $4\,\text{kW}$ is about $17\,\text{kWh}$, and it costs about $17 \cdot 0.16\,\text{€} \approx 2.7\,\text{€}$.
+
+## fy6-16-L2-10
+**Given:** contact resistance $R_\text{c} = 0.20\,\Omega$, current $I = 8.0\,\text{A}$
+**Find:** why the joint heats up dangerously
+**Principle:** The joint is a small resistor through which the whole charging current flows.
+**Formula:** $P = R_\text{c} I^2$
+**Substitution:** $P = 0.20\,\Omega \cdot (8.0\,\text{A})^2 = 12.8\,\text{W}$
+**Model answer:** The power is about $13\,\text{W}$. It is concentrated in a small spot from which heat gets away poorly, and charging takes hours. That is why the joint can heat up so much that the insulation is damaged or a fire starts.
+**Reasonableness:** The voltage across the joint is only $R_\text{c} I = 1.6\,\text{V}$, so the charger works almost normally, and the fault is not noticed before the socket heats up.

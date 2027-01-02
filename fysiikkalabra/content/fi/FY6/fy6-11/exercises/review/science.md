@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: aad1bcf7e839f4e2
+CONTENT-HASH: 7f5133f314018c32
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, content corrections B 1220: rows 62-64: the charges are multiples of the elementary charge, ratios 2, 3, 1, 4, 3 and mean 1.60e-19 C, scatter 1.3 %, so "within the precision of the measurement" is right; the field limit of air is named as in chapter 13, with the MAFY name given.
-- Delta after that review: one feedback now says "läpilyöntilujuudesta", the same quantity and term as in the task and solutions; right.
-- The rest stands on the previous PASS and was not read again.
+- L2-09 text: the condition "far from the edges" is now its own sentence and holds for the whole move; the wide plates and the small ball are still stated.
+- L2-09, "same direction" option: the new feedback says only that the magnitude cannot be inferred directly from the direction, so the previous polish item is fixed; it points to the mechanism the question asks for.
+- L2-09, "far charges do not act" option: the new feedback is right, the far charges also act on the ball and their forces must be counted.
+- One correct option still; the text, feedback and solution agree with each other and with the chapter's homogeneous field.
+- The rest of the set was not read again (not in the diff).

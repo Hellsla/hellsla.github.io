@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0ee25e57f986a2c6
+CONTENT-HASH: 62fba4ba088ed727
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+- content/en/FY5/fy5-12/exercises/exercises.json:168 — the stem repeats all the bar data, so the figure need not be read — "A sound rings steadily and does not change during the measurement. Its spectrum is shown in the figure."
 
 ## Checked
-- delta review: L3-03's sentence about the boat split in two; same data and question.
+- L3-03: splitting the boat sentence in two keeps the givens, symbols and question unchanged, and reads more easily.
+- L3-03 solution still matches the stem: nearer gap straight ahead, nodal line with n = 0, wavelength 8.0 m.

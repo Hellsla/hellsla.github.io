@@ -15,3 +15,5 @@ Work on the Sovella itsenäisesti tasks of $ARGUMENTS. Work in `fysiikkalabra/` 
 3. `python scripts/screenshot.py <COURSE>-sovella --if-stale`, then `python scripts/practice.py packet <COURSE> --role science`, `--role pedagogy` and `--role visual`, the three reviewers in parallel; then `python scripts/practice.py status`.
 4. FAIL: the developer fixes the Blocking items, then from step 2; at most three rounds.
 5. Finish: `python scripts/coverage.py <COURSE>`, `python scripts/build.py --all`, commit content and reviews (not `site/` and not generated files such as `docs/coverage/`: git-ignored, CI builds them), push and open or update a draft PR: **Tehtävät** (each task, its competencies and points), **Tarkistukset**, **Kattavuus** (the gaps of docs/coverage/<COURSE>.md), **Kulutus**, **Avoimet kohdat**. Merging is the teacher's decision.
+
+**Chemistry module (KE1–KE7).** The science reviewer is `chemistry-reviewer` (never `science-reviewer`), its guardrails `docs/chemistry-guardrails.md`; the report is still `review/science.md` with the same two first lines. The pages are built into `site/ke/`.

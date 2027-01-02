@@ -348,8 +348,43 @@
       "answer": 687.1,
       "unit": "d",
       "tolerance": 0.02
+    },
+  {
+   "id": "fy5-6-L2-10",
+   "level": 2,
+   "text": "Kaukaisen tähden ympärillä kiertää kaksi kappaletta. Kappaleen X etäisyys tähdestä vaihtelee välillä $98\\text{–}102\\,\\text{milj. km}$ ja kappaleen Y etäisyys välillä $40\\text{–}360\\,\\text{milj. km}$. Kumman kappaleen rataa ympyrämalli kuvaa paremmin, ja miksi?",
+   "kind": [
+    "reasoning",
+    "model",
+    "data"
+   ],
+   "answer": "X:n, koska sen etäisyys tähdestä vaihtelee vain muutaman prosentin keskietäisyydestä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Vertaa etäisyyden vaihtelua keskietäisyyteen."
+   ],
+   "choices": [
+    {
+     "text": "X:n, koska sen etäisyys tähdestä vaihtelee vain muutaman prosentin keskietäisyydestä.",
+     "feedback": "Oikein. Ympyrällä etäisyys keskuskappaleesta pysyy vakiona. X:n etäisyys vaihtelee vain $4\\,\\text{milj. km}$, kun keskietäisyys on $100\\,\\text{milj. km}$.",
+     "correct": true
+    },
+    {
+     "text": "Y:n, koska se käy paljon lähempänä tähteä kuin X.",
+     "feedback": "Pieni etäisyys ei tee radasta ympyrää. Ratkaisevaa on, kuinka paljon etäisyys vaihtelee."
+    },
+    {
+     "text": "Y:n, koska sen etäisyys tähdestä vaihtelee paljon, joten radasta saadaan enemmän mittauksia.",
+     "feedback": "Suuri vaihtelu tarkoittaa, että rata on pitkänomainen, jolloin ympyrämalli sopii huonosti."
+    },
+    {
+     "text": "Kummankin yhtä hyvin, koska kumpikin kiertää samaa tähteä.",
+     "feedback": "Sama keskuskappale ei kerro radan muotoa. Muoto näkyy siitä, miten etäisyys vaihtelee."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {
       "id": "fy5-6-L3-01",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 47a30d63e61a540d
+CONTENT-HASH: 3f3c4df95737bda5
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, content corrections B 1220: row 56: the time in the mistake 0.2983 K is in minutes; with power in watts it must be in seconds, and no current is given in the task.
-- The rest stands on the previous PASS and was not read again.
+- L2-10, the changed "Annettu" line: only the word order changed; 0,50 W and 56 °C at 600 s and 900 s are the values in the task's text and table.
+- L2-10 as a whole still holds: constant temperature, constant internal energy, so the outgoing power is 0,50 W; one correct option.
+- The rest of the set was not read again (not in the diff).

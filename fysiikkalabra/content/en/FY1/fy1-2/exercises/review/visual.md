@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 506a9129f10dc83b
+CONTENT-HASH: c6194d9930b6fc20
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 506a9129f10dc83b
 - none
 
 ## Checked
-- Delta: cards 2-4, 2-19, 2-21, 2-24 rendered at 390 px with solutions open and, where defined, wrong-answer feedback shown.
-- New wording ("lie against the scale", order-of-magnitude boundary sentence, 1.2949 substitution, power-bank reasonableness) wraps cleanly; no KaTeX errors, clipping or overflow.
-- Contact sheet 6 (current captures) for the surrounding layout.
+- Delta, new tasks only: own 390 px element renders of the current preview build, cards 2-11, 2-21, every hint, answer, solution and choice feedback open; figures judged there; no KaTeX errors or card overflow.
+- 1280 px captures and contact sheets not opened (scope).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

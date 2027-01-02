@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d89e7304914bd0b4
+CONTENT-HASH: e4d20625142dca31
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta (solutions only): more precise angles 34,73 and 35,17 degrees in the calculations.
-- "koko 26,0 mm:n paksuuden ilman suunnassa" is correct in the reasonableness check.
-- Tasks, levels and feedback unchanged.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- Both feedbacks are plainer and physically the same as before; options still distinct.
+- Wording-only delta: no answer disclosed, no level or figure change.

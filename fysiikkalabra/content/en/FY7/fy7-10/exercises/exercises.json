@@ -132,6 +132,39 @@
         "mistakes": [
           {"value": 39.01, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
         ]
+    },
+    {
+     "id": "fy7-10-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A light wave travels in glass, strikes the boundary between glass and air at a slant and continues into the air. Why does the direction of travel of the wave change?",
+     "answer": "The end of the wavefront that gets into the air first speeds up before the other end does, so the front turns.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The end of the wavefront that gets into the air first speeds up before the other end does, so the front turns.",
+       "correct": true,
+       "feedback": "Correct. When one end of the front is already travelling faster in air and the other still more slowly in glass, the front turns. The ray is refracted away from the normal."
+      },
+      {
+       "text": "The end of the wavefront that gets into the air first slows down before the other end does, so the front turns.",
+       "feedback": "Light travels faster in air than in glass, because the refractive index of air is smaller. So the end that gets into the air first speeds up."
+      },
+      {
+       "text": "The frequency of the light increases in air, and the higher frequency turns the wave in a new direction.",
+       "feedback": "The frequency does not change at the boundary, because it is determined by the light source. The direction changes because the speed changes."
+      },
+      {
+       "text": "The boundary pushes the wave sideways when the wave hits it at a slant.",
+       "feedback": "The boundary does not push light. The change of direction comes from the speed of different parts of the wavefront changing at different times."
+      }
+     ],
+     "hints": [
+      "Which end of a slanted wavefront reaches the boundary first, and what happens to its speed?"
+     ]
     }
   ],
   "level2": [
@@ -306,6 +339,39 @@
       "answer": 22.48145,
       "unit": "°",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-10-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A glass rod is immersed in a colourless liquid. The refractive index of both the glass and the liquid is $1.47$. A laser beam strikes the surface of the rod from the liquid at a slant. What happens to the ray and why?",
+     "answer": "It continues straight on in the same direction, because its speed does not change at the boundary.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "It continues straight on in the same direction, because its speed does not change at the boundary.",
+       "correct": true,
+       "feedback": "Correct. Because the refractive indices are equal, light travels equally fast in both materials. The wavefront does not turn, so the ray is not refracted."
+      },
+      {
+       "text": "It is refracted towards the normal, because glass is solid and therefore optically denser.",
+       "feedback": "Optical density is determined by the refractive index, not by whether the material is solid or liquid. Here the refractive indices are equal."
+      },
+      {
+       "text": "It is refracted away from the normal, because it passes from a liquid into another material.",
+       "feedback": "A change of material alone does not change the direction of light. The direction changes only if the speed of the light changes."
+      },
+      {
+       "text": "It is reflected entirely back into the liquid, because it strikes the surface of the rod at a slant.",
+       "feedback": "A slanted angle of incidence alone does not reflect light back. Total internal reflection requires that light is faster on the other side of the boundary."
+      }
+     ],
+     "hints": [
+      "What causes refraction? Check whether that happens here."
+     ]
     }
   ],
   "level3": [

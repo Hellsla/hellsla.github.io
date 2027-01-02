@@ -268,3 +268,18 @@ Jos kallistus olisi yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoi
 **Mallivastaus:** Heijastuksessa on enemmän lasin pinnan suuntaista värähtelyä kuin muunsuuntaista. Kun suodattimen läpäisysuunta on kohtisuorassa tätä suuntaa vastaan, suodatin absorboi suurimman osan heijastuneesta valosta, ja heijastus himmenee. Tavaroista tuleva valo on polarisoimatonta, joten suodatin päästää siitä aina noin puolet läpi, asennosta riippumatta; siksi tavaroiden kirkkaus ei juuri muutu.
 
 Neljänneskierroksen ($90^\circ$) jälkeen läpäisysuunta on heijastuksen värähtelysuunnan suuntainen, ja heijastus pääsee taas läpi. Heijastus ei yleensä katoa kokonaan, koska heijastunut valo on vain osittain polarisoitunutta.
+
+## fy7-15-L1-12
+**Kysytty:** mitä raon takana havaitaan kummallakin heilutussuunnalla
+**Periaate:** Poikittaisella aallolla on värähtelysuunta, joka on kohtisuorassa etenemissuuntaa vastaan.
+**Mallivastaus:** Pystysuora rako päästää läpi vain raon suuntaisen värähtelyn, joten pystysuuntainen aalto jatkaa raon taakse ja vaakasuuntainen pysähtyy. Polarisaattori valitsee samoin yhden värähtelysuunnan valosta, joten valonkin täytyy olla poikittaista aaltoa. Polarisaattorikalvo ei kuitenkaan ole mekaaninen rako: se absorboi toisen suuntaisen värähtelyn.
+
+## fy7-15-L1-13
+**Kysytty:** mitä pitkittäisen aallon oletus ennustaisi ja pitääkö ennuste paikkansa
+**Periaate:** Pitkittäisessä aallossa värähtely on etenemissuunnassa. Poikittaisen aallon värähtelyllä on suunta, jonka polarisaattori voi päästää läpi tai absorboida.
+**Mallivastaus:** Jos valo olisi pitkittäistä aaltoa, kalvon kiertäminen ei muuttaisi mitään, koska värähtely olisi aina kohtisuorassa kalvoa vastaan. Todellisuudessa kirkkaus vaihtelee kirkkaasta pimeään. Valo on siis poikittaista aaltoa.
+
+## fy7-15-L2-10
+**Kysytty:** havainto, joka osoittaa poikittaisuuden
+**Periaate:** Interferenssi, diffraktio, heijastuminen ja taittuminen ovat kaikille aalloille yhteisiä. Vain poikittaisen aallon voi polarisoida.
+**Mallivastaus:** Polarisaattorikalvojen keskinäinen asento vaikuttaa kirkkauteen, koska valon värähtelyllä on etenemissuuntaa vastaan kohtisuora suunta. Muut kolme havaintoa voitaisiin tehdä myös pitkittäisillä aalloilla.

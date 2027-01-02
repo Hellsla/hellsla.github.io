@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5706573d7f5a6062
+CONTENT-HASH: 6a622fb5c9956701
+SCOPE: delta added-exercise from 5706573d7f5a6062 base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- content/en/FY7/fy7-9/exercises/solutions.md:183 — "the vault of the pizza oven" now points to another task without saying so — "a pizza oven vault at $723\,\text{K}$".
+- none
 
 ## Checked
-- Delta: L1-06 model answer now matches the choice "Only the electric field oscillates".
-- The duplicated formula in the order-of-magnitude feedback is removed.
-- The reason for three figures in $b_\text{mean}$ is understandable.
+- Delta: L1-11 and L2-12 only, judged from the packet.
+- L1-11: level 1, one idea (accelerated charge); distractors are real misconceptions with repairing feedback; solution followable.
+- L2-12: applies the same principle to a neutral body; no repeat of L1-10 or the worked example; solution followable.
 - Language checked: en. Hash unchanged at start and end.

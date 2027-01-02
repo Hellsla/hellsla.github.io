@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "id": "ke1-r-rf",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-6"
+ ],
+ "taito": "rf-arvo",
+ "siemen": 20270112,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "rf",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "sa": {
+     "yksikko": "cm",
+     "sn": 2,
+     "alue": [
+      "1.0",
+      "9.0"
+     ]
+    },
+    "sl": {
+     "yksikko": "cm",
+     "sn": 2,
+     "alue": [
+      "5.5",
+      "12"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paperi"
+    }
+   ],
+   "vastaus": {
+    "kaava": "sa / sl",
+    "yksikko": "1",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "sa >= 0.1 * sl",
+    "sa <= 0.75 * sl"
+   ],
+   "virheet": [
+    {
+     "id": "kaannetty",
+     "kaava": "sl / sa"
+    },
+    {
+     "id": "erotus",
+     "kaava": "sl - sa"
+    }
+   ]
+  },
+  {
+   "id": "matka",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "R": {
+     "yksikko": "1",
+     "sn": 2,
+     "alue": [
+      "0.15",
+      "0.75"
+     ]
+    },
+    "sl": {
+     "yksikko": "cm",
+     "sn": 2,
+     "alue": [
+      "5.5",
+      "12"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paperi"
+    }
+   ],
+   "vastaus": {
+    "kaava": "R * sl",
+    "yksikko": "cm",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "jako",
+     "kaava": "sl / R"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "rf",
+   "konteksti": "paperi",
+   "syote": {
+    "sa": "3.5",
+    "sl": "8.0"
+   },
+   "vastaus": "0.44"
+  },
+  {
+   "variantti": "rf",
+   "konteksti": "paperi",
+   "syote": {
+    "sa": "6.2",
+    "sl": "9.5"
+   },
+   "vastaus": "0.65"
+  },
+  {
+   "variantti": "rf",
+   "konteksti": "paperi",
+   "syote": {
+    "sa": "1.0",
+    "sl": "5.5"
+   },
+   "vastaus": "0.18"
+  },
+  {
+   "variantti": "rf",
+   "konteksti": "paperi",
+   "syote": {
+    "sa": "9.0",
+    "sl": "12"
+   },
+   "vastaus": "0.75"
+  },
+  {
+   "variantti": "matka",
+   "konteksti": "paperi",
+   "syote": {
+    "R": "0.65",
+    "sl": "7.2"
+   },
+   "vastaus": "4.7"
+  },
+  {
+   "variantti": "matka",
+   "konteksti": "paperi",
+   "syote": {
+    "R": "0.20",
+    "sl": "5.5"
+   },
+   "vastaus": "1.1"
+  },
+  {
+   "variantti": "matka",
+   "konteksti": "paperi",
+   "syote": {
+    "R": "0.75",
+    "sl": "12"
+   },
+   "vastaus": "9.0"
+  },
+  {
+   "variantti": "matka",
+   "konteksti": "paperi",
+   "syote": {
+    "R": "0.40",
+    "sl": "8.0"
+   },
+   "vastaus": "3.2"
+  }
+ ]
+}

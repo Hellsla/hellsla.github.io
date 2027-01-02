@@ -140,6 +140,40 @@
           "feedback": "Virhe: pituus $0{,}25\\,\\text{m}$ on luettu $0{,}25\\,\\text{cm}$:ksi eli $0{,}0025\\,\\text{m}$:ksi (sadasosaksi), jolloin $B \\approx 0{,}50\\,\\text{T}$, mikä on suuruusluokkaa $10^{0}\\,\\text{T}$. Se on jo voimakkaan laboratoriomagneetin kenttä, eikä tavallinen käämi anna sitä."
         }
       ]
+    },
+    {
+     "id": "fy7-3-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pitkä suora johdin on viritetty vaakasuoraan pöydän yläpuolelle etelä–pohjois-suuntaan, ja virta kulkee siinä pohjoiseen. Mihin suuntaan johtimen magneettikenttä osoittaa suoraan johtimen alapuolella?",
+     "answer": "Länteen.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Länteen.",
+       "correct": true,
+       "feedback": "Oikein: kun oikean käden peukalo osoittaa pohjoiseen, koukistetut sormet kulkevat johtimen alapuolella idästä länteen."
+      },
+      {
+       "text": "Itään.",
+       "feedback": "Tarkista, kumpaa puolta johtimesta tarkastelet. Osoita oikean käden peukalolla pohjoiseen ja seuraa koukistettuja sormia johtimen alle asti."
+      },
+      {
+       "text": "Pohjoiseen eli virran suuntaan.",
+       "feedback": "Suoran johtimen kenttä ei ole virran suuntainen. Kenttäviivat kiertävät johdinta ympyröinä, jotka ovat kohtisuorassa johdinta vastaan."
+      },
+      {
+       "text": "Ylöspäin kohti johdinta.",
+       "feedback": "Kenttä ei osoita johdinta kohti eikä siitä poispäin, vaan kiertää johdinta. Suoraan johtimen alapuolella ympyrän tangentti on vaakasuora."
+      }
+     ],
+     "hints": [
+      "Osoita oikean käden peukalolla virran suuntaan ja seuraa, mihin koukistetut sormet kulkevat johtimen alapuolella."
+     ],
+     "figure": "fy7-3/wire-below-task"
     }
   ],
   "level2": [
@@ -357,6 +391,40 @@
       "answer": 6.0,
       "unit": "A",
       "tolerance": 0.05
+    },
+    {
+     "id": "fy7-3-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pöydällä on käämi, jonka akseli on itä–länsi-suuntainen. Kun käämiä katsotaan sen itäisestä päästä, virta kiertää kierroksissa vastapäivään. Maan magneettikenttää ei oteta huomioon. Kumpi käämin päistä on pohjoisnapa, ja mihin suuntaan kenttä osoittaa käämin sisällä?",
+     "answer": "Itäinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa itään.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Itäinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa itään.",
+       "correct": true,
+       "feedback": "Oikein: kun oikean käden sormet kiertävät virran suuntaan, peukalo osoittaa itään. Kenttäviivat tulevat ulos käämin itäisestä päästä, joten se on pohjoisnapa."
+      },
+      {
+       "text": "Läntinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.",
+       "feedback": "Kiertosuunta on tulkittu väärin päin. Kun sormet kiertävät itäisestä päästä katsottuna vastapäivään, oikean käden peukalo osoittaa katsojaa kohti eli itään."
+      },
+      {
+       "text": "Itäinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.",
+       "feedback": "Pohjoisnapa on oikein, mutta sisäkentän suunta ei. Käämin ulkopuolella kenttä kulkee pohjoisnavalta etelänavalle, mutta sisällä etelänavalta pohjoisnavalle."
+      },
+      {
+       "text": "Kummassakaan päässä ei ole napaa, koska käämissä ei ole rautasydäntä.",
+       "feedback": "Myös ilman rautasydäntä virrallisella käämillä on pohjoisnapa ja etelänapa. Rautasydän vain voimistaa kenttää."
+      }
+     ],
+     "hints": [
+      "Kierrä oikean käden sormet virran suuntaan ja katso, mihin peukalo osoittaa."
+     ],
+     "figure": "fy7-3/coil-side-task"
     }
   ],
   "level3": [

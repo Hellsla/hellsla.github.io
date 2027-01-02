@@ -203,3 +203,13 @@ Käyrät piirretään samaan kuvaajaan, ja niiden alun kulmakertoimia eli laskun
 **Sijoitus:** $t_\text{min} = \dfrac{0{,}2\,\text{s}}{0{,}05} = 4\,\text{s}$ ja $s = 343{,}4\,\tfrac{\text{m}}{\text{s}} \cdot 4\,\text{s} = 1373{,}6\,\text{m} = 1{,}3736\,\text{km}$
 **Vastaus:** $1{,}4\,\text{km}$ (tarkemmin $1{,}37\,\text{km}$). Tulos on mitoitusarvio, joka annetaan käytännön tarkkuudella ja pyöristetään ylöspäin, jotta $5\,\%$:n raja varmasti täyttyy.
 **Järkevyys:** Tarkistus takaisin: $0{,}2\,\text{s} : 4{,}0\,\text{s} = 0{,}05 = 5\,\%$. Ääni kulkee neljässä sekunnissa noin $1{,}4\,\text{km}$, joten käsiajanotolla mitattaessa matkan täytyy olla pitkä.
+
+## fy1-8-L2-08
+**Kysytty:** kysymyksen puute, uusi tutkimuskysymys ja hypoteesi
+**Periaate:** Tutkimuskysymykseen voi vastata mittaamalla. Hypoteesi on perusteltu ennuste, jonka mittaus voi osoittaa vääräksi.
+**Mallivastaus:** Sana ”hyvä” ei kerro, mitä mitataan. Parempi kysymys on esimerkiksi: ”Kuinka monta prosenttiyksikköä puhelimen akun varaus kasvaa $30$ minuutissa pikalaturilla ja kuinka monta tavallisella laturilla?” Muutettava muuttuja on laturi ja mitattava muuttuja varauksen kasvu. Hypoteesi: ”Pikalaturilla varaus kasvaa $30$ minuutissa enemmän kuin tavallisella laturilla, koska pikalatausta tukeva puhelin ottaa siitä suuremman tehon.” Hypoteesi osoittautuu vääräksi, jos varaus kasvaa pikalaturilla yhtä paljon tai vähemmän. Puhelin, latausjohto, käyttö latauksen aikana ja lähtövaraus pidetään samoina.
+
+## fy1-8-L3-06
+**Kysytty:** tutkimuskysymys, hypoteesi ja hypoteesin kumoava tulos
+**Periaate:** Tutkimuskysymys yhdistää muutettavan ja mitattavan suureen. Hypoteesista seuraa jotain mitattavaa, joka voi osoittautua vääräksi.
+**Mallivastaus:** Tutkimuskysymys: ”Miten kumilenkin lennon pituus $d$ riippuu venytyksestä $x$, kun lenkki, ampumakorkeus ja suunta pidetään samoina?” Hypoteesi: ”Mitä suurempi venytys $x$ on, sitä pidemmälle lenkki lentää, koska enemmän venytetty kumi vetää voimakkaammin, joten lenkki lähtee nopeammin.” Hypoteesi osoittautuisi vääräksi, jos $d$ ei kasvaisi, kun $x$ kasvaa, tai jos se pienenisi, ja ero olisi selvästi mittausepävarmuutta suurempi. Muukin perusteltu hypoteesi kelpaa, jos mittaus voi kumota sen.

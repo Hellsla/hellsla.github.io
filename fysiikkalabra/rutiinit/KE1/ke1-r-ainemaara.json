@@ -1,0 +1,225 @@
+{
+ "v": 1,
+ "id": "ke1-r-ainemaara",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-7"
+ ],
+ "taito": "massa-ja-ainemaara",
+ "siemen": 20270106,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ainemaara",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "99.0"
+     ]
+    }
+   },
+   "vakiot": {
+    "M": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "h2o",
+     "vakiot": {
+      "M": "18.016"
+     }
+    },
+    {
+     "id": "co2",
+     "vakiot": {
+      "M": "44.01"
+     }
+    },
+    {
+     "id": "nacl",
+     "vakiot": {
+      "M": "58.44"
+     }
+    },
+    {
+     "id": "glukoosi",
+     "vakiot": {
+      "M": "180.156"
+     }
+    },
+    {
+     "id": "caco3",
+     "vakiot": {
+      "M": "100.09"
+     }
+    },
+    {
+     "id": "naoh",
+     "vakiot": {
+      "M": "39.998"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m / M",
+    "yksikko": "mol",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(m - M)^2 > (0.05 * M)^2"
+   ],
+   "virheet": [
+    {
+     "id": "kertolasku",
+     "kaava": "m * M"
+    },
+    {
+     "id": "kaannetty",
+     "kaava": "M / m"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "n": {
+     "yksikko": "mol",
+     "sn": 3,
+     "alue": [
+      "0.100",
+      "2.50"
+     ]
+    }
+   },
+   "vakiot": {
+    "M": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "h2o",
+     "vakiot": {
+      "M": "18.016"
+     }
+    },
+    {
+     "id": "co2",
+     "vakiot": {
+      "M": "44.01"
+     }
+    },
+    {
+     "id": "nacl",
+     "vakiot": {
+      "M": "58.44"
+     }
+    },
+    {
+     "id": "glukoosi",
+     "vakiot": {
+      "M": "180.156"
+     }
+    },
+    {
+     "id": "caco3",
+     "vakiot": {
+      "M": "100.09"
+     }
+    },
+    {
+     "id": "naoh",
+     "vakiot": {
+      "M": "39.998"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "n * M",
+    "yksikko": "g",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "(n - 1)^2 > 0.0025"
+   ],
+   "virheet": [
+    {
+     "id": "jako",
+     "kaava": "n / M"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ainemaara",
+   "konteksti": "co2",
+   "syote": {
+    "m": "11.5"
+   },
+   "vastaus": "0.261"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "glukoosi",
+   "syote": {
+    "m": "45.0"
+   },
+   "vastaus": "0.250"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "nacl",
+   "syote": {
+    "m": "2.00"
+   },
+   "vastaus": "0.0342"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "h2o",
+   "syote": {
+    "m": "99.0"
+   },
+   "vastaus": "5.50"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "caco3",
+   "syote": {
+    "n": "0.350"
+   },
+   "vastaus": "35.0"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "naoh",
+   "syote": {
+    "n": "0.125"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "h2o",
+   "syote": {
+    "n": "2.50"
+   },
+   "vastaus": "45.0"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "glukoosi",
+   "syote": {
+    "n": "0.100"
+   },
+   "vastaus": "18.0"
+  }
+ ]
+}

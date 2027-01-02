@@ -314,3 +314,13 @@ Virheellinen on myös mielikuva, että 5G-säteily olisi jotakin erityistä, vaa
 Liian pitkälle menevä johtopäätös: mittaus, jossa kangas vaimentaa säteilyä, kertoo vain kankaan ominaisuudesta. Terveyshyödyn osoittamiseen tarvittaisiin kaksi muuta asiaa. Ensin pitäisi osoittaa, että vaimennettava altistus on haitallista. Sitten pitäisi tutkia vaatteen käyttäjiä ja osoittaa, että heidän terveytensä on parempi kuin vertailuryhmän. Kumpaakaan ei markkinoinnissa ole esitetty. Tuote voi siis toimia fysikaalisesti ja olla silti tarpeeton.
 **Vastaus:** $14\,\mu\text{eV}$ eli $1{,}4 \cdot 10^{-5}\,\text{eV}$ on yhden fotonin energia, ja säteilyn aallonpituus on $8{,}6\,\text{cm}$. Tuloksissa on kaksi merkitsevää numeroa kuten taajuudessa $3{,}5\,\text{GHz}$.
 **Järkevyys:** Yksiköt täsmäävät: $\text{J} \cdot \text{s} \cdot \tfrac{1}{\text{s}} = \text{J}$. Näkyvän valon ($500\,\text{nm}$) taajuus on $6{,}0 \cdot 10^{14}\,\text{Hz}$ ja fotonin energia $2{,}48\,\text{eV}$. Taajuus on noin $171\,000$-kertainen 5G-taajuuteen verrattuna, joten 5G-fotonin energian pitää olla $$\begin{aligned} &2{,}48\,\text{eV} : 171\,000 \\ &\approx 1{,}45 \cdot 10^{-5}\,\text{eV} \end{aligned}$$, kuten saatiinkin. Aallonpituus $8{,}6\,\text{cm}$ on hieman lyhyempi kuin mikroaaltouunin $12{,}2\,\text{cm}$ (taajuus $2{,}45\,\text{GHz}$), mikä sopii suurempaan taajuuteen.
+
+## fy7-9-L1-11
+**Kysytty:** miksi vaihtovirta synnyttää radioaaltoja, mutta muuttumaton tasavirta ei
+**Periaate:** Klassisen mallin mukaan sähkömagneettista säteilyä syntyy, kun varattu hiukkanen on kiihtyvässä liikkeessä.
+**Mallivastaus:** Vaihtovirrassa elektronit värähtelevät edestakaisin, joten ne ovat kiihtyvässä liikkeessä. Muuttuvat kentät lähtevät etenemään ympäristöön aaltona, jonka taajuus on sama kuin virran taajuus. Muuttumattoman tasavirran kenttä suoran johtimen ympärillä ei muutu, joten virta ei synnytä radioaaltoja.
+
+## fy7-9-L2-12
+**Kysytty:** miten neutraalin kiven säteily syntyy
+**Periaate:** Sähkömagneettista säteilyä syntyy, kun varattu hiukkanen on kiihtyvässä liikkeessä.
+**Mallivastaus:** Kiven kokonaisvaraus on nolla, mutta siinä on varattuja hiukkasia. Ne ovat jatkuvassa lämpöliikkeessä, jossa niiden nopeus ja suunta muuttuvat, joten ne lähettävät lämpösäteilyä. Huoneenlämpöisen kiven säteily on lähes pelkästään infrapunaa, joten sitä ei näe silmällä.

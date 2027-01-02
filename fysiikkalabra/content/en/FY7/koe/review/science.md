@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51aa91715cbe4e85
+CONTENT-HASH: 376a12f936c62805
 
 ## Blocking
 None.
@@ -16,3 +16,4 @@ None.
 - Long coil and Snell's law are FY7 content (chapters 3 and 10); the skills list and the list of common mistakes follow the change.
 - Numbers of the changed files compared across fi, en and fi-easy by script: no difference.
 - Delta B 1220 (the lines above are earlier rounds; only its rows were judged): the misconception is stated: total reflection needs an angle larger than the critical angle; same as the Finnish.
+- Delta review of the unit word only ("kierrosta" → "turns", k4 c and k6 b): the answers are numbers of turns of a coil, recomputed 150 · 230 V / 12.37 V = 2789 and 2750 · 20 kV / 110 kV = 500; correct. The rest stands on the earlier PASS (51aa91715cbe4e85).

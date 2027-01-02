@@ -46,3 +46,5 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-12-21T11:08Z	fy8-14	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5		delta	4	147026	12	2247	103622	41145	48793	5	2743	9		0.1461	transcript	aff284622aef
 2026-12-21T11:08Z	fy8-14	FY8	pedagogy-reviewer	review	claude-sonnet-5-5		full	1	433792	20	4373	364992	64407	71436	9	50	10		0.2778	transcript	6ddaf60f99dd
 2026-12-21T11:08Z	fy8-14	FY8	orchestrator	orchestrate	claude-sonnet-5-5		session	4	46069572	395	73684	45164996	830497	351160	201	62016	217		13.0926	transcript	56859e5cdc35
+2027-01-02T02:24Z	fy8-14	FY8	science-reviewer	review	claude-opus-5-6	medium	batch/4	2	119701	4	1318	93529	24850	25040	7	2615	22		0.1693	transcript	089b1cb6bb1a
+2027-01-02T02:24Z	fy8-14	FY8	orchestrator	orchestrate	claude-sonnet-5-6		session	2	33321227	262	144277	32466086	710602	175505	129	12914	149		10.7789	transcript	4c82d599e3b5

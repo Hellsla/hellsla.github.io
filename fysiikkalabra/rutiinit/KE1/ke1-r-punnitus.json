@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "id": "ke1-r-punnitus",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-8"
+ ],
+ "taito": "liuoksen-valmistus",
+ "siemen": 20270111,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "mol/l",
+     "sn": 3,
+     "alue": [
+      "0.100",
+      "1.50"
+     ]
+    },
+    "V": {
+     "yksikko": "ml",
+     "sn": 3,
+     "alue": [
+      "105",
+      "895"
+     ]
+    }
+   },
+   "vakiot": {
+    "M": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "nacl",
+     "vakiot": {
+      "M": "58.44"
+     }
+    },
+    {
+     "id": "glukoosi",
+     "vakiot": {
+      "M": "180.156"
+     }
+    },
+    {
+     "id": "naoh",
+     "vakiot": {
+      "M": "39.998"
+     }
+    },
+    {
+     "id": "kno3",
+     "vakiot": {
+      "M": "101.11"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * V * M",
+    "yksikko": "g",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "millilitrat",
+     "kaava": "c * V * M"
+    },
+    {
+     "id": "moolimassa",
+     "kaava": "c * V / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "massa",
+   "konteksti": "nacl",
+   "syote": {
+    "c": "0.150",
+    "V": "250"
+   },
+   "vastaus": "2.19"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "glukoosi",
+   "syote": {
+    "c": "0.200",
+    "V": "500"
+   },
+   "vastaus": "18.0"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "naoh",
+   "syote": {
+    "c": "1.50",
+    "V": "895"
+   },
+   "vastaus": "53.7"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "kno3",
+   "syote": {
+    "c": "0.100",
+    "V": "105"
+   },
+   "vastaus": "1.06"
+  }
+ ]
+}

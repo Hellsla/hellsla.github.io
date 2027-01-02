@@ -23,3 +23,5 @@ the key `<COURSE>/koe` and the page id `<COURSE>-koe`:
    is in it. Then `python scripts/build.py --all`, commit (not `site/`: CI builds it), push and open a draft PR
    (**Koe** with each task, its points and competencies, **Tarkistukset**, **Luottamuksellisuus**, **Avoimet kohdat**).
    Merging is the teacher's decision.
+
+**Chemistry module (KE1–KE7).** The science reviewer is `chemistry-reviewer` (never `science-reviewer`), its guardrails `docs/chemistry-guardrails.md`; the report is still `review/science.md` with the same two first lines. The pages are built into `site/ke/`.

@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 635d1057b6763fcf
+CONTENT-HASH: d5993561d3d1b022
+SCOPE: delta added-exercise from 8b9cf53f24e2e56c base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,7 +9,6 @@ CONTENT-HASH: 635d1057b6763fcf
 - none
 
 ## Checked
-- Delta: L3-06 "an aluminium tube" stands alone without the earlier task.
-- Earlier Polish (ambiguous "field") is fixed: "This electric field".
-- $m_\text{tube}$, the chord-slope explanation, 4.806 and $1.0 \cdot 10^2$ mW are clear and followable.
+- fy7-6-L1-09, L1-10, L2-10: Lenz, energy and eddy-current reasoning followable; distinct from L1-07 and L2-06.
+- two-rings-task and falling-magnet-task: blue velocity arrows and labels legible, colour not the only cue; answers not disclosed.
 - Language checked: en. Hash unchanged at start and end.

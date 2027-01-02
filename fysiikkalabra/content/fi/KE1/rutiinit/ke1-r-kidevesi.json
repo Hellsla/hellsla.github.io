@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "nimi": "Kidevesi",
+ "variantit": {
+  "ainemaara": {
+   "tilanne": {
+    "na2co3": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää natriumkarbonaattia $\\ce{Na2CO3.10H2O}$.",
+    "mgso4": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää magnesiumsulfaattia $\\ce{MgSO4.7H2O}$.",
+    "cacl2": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää kalsiumkloridia $\\ce{CaCl2.2H2O}$.",
+    "bacl2": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää bariumkloridia $\\ce{BaCl2.2H2O}$."
+   },
+   "kysymys": "Kuinka suuri on kideveden ainemäärä? Ilmoita vastaus mooleina.",
+   "ratkaisu": {
+    "na2co3": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{Na2CO3.10H2O})={{m}}\\,\\text{g}$. Kysytty: $n(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{Na2CO3.10H2O}$ on $10$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 10\\cdot n(\\ce{Na2CO3.10H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Na2CO3}) \\\\ &= 2\\cdot M(\\ce{Na}) + M(\\ce{C}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 2\\cdot 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 105{,}99\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{Na2CO3.10H2O}) \\\\ &= M(\\ce{Na2CO3}) \\\\ &\\quad + 10\\cdot M(\\ce{H2O}) \\\\ &= 105{,}99\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 286{,}150\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\\\ &= 10\\cdot \\dfrac{{{m}}\\,\\text{g}}{286{,}150\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Vastaus.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Veden ainemäärä on $10$ kertaa koko aineen ainemäärä, koska yhdessä moolissa ainetta on $10$ moolia vettä."
+    ],
+    "mgso4": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{MgSO4.7H2O})={{m}}\\,\\text{g}$. Kysytty: $n(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{MgSO4.7H2O}$ on $7$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 7\\cdot n(\\ce{MgSO4.7H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{MgSO4}) &= M(\\ce{Mg}) + M(\\ce{S}) \\\\ &\\quad + 4\\cdot M(\\ce{O}) \\\\ &= 24{,}31\\,\\text{g/mol} \\\\ &\\quad + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 120{,}37\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{MgSO4.7H2O}) \\\\ &= M(\\ce{MgSO4}) \\\\ &\\quad + 7\\cdot M(\\ce{H2O}) \\\\ &= 120{,}37\\,\\text{g/mol} \\\\ &\\quad + 7\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 246{,}482\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\\\ &= 7\\cdot \\dfrac{{{m}}\\,\\text{g}}{246{,}482\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Vastaus.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Veden ainemäärä on $7$ kertaa koko aineen ainemäärä, koska yhdessä moolissa ainetta on $7$ moolia vettä."
+    ],
+    "cacl2": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{CaCl2.2H2O})={{m}}\\,\\text{g}$. Kysytty: $n(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{CaCl2.2H2O}$ on $2$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot n(\\ce{CaCl2.2H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCl2}) &= M(\\ce{Ca}) + 2\\cdot M(\\ce{Cl}) \\\\ &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35{,}45\\,\\text{g/mol} \\\\ &= 110{,}98\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{CaCl2.2H2O}) \\\\ &= M(\\ce{CaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 110{,}98\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 147{,}012\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{147{,}012\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Vastaus.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Veden ainemäärä on $2$ kertaa koko aineen ainemäärä, koska yhdessä moolissa ainetta on $2$ moolia vettä."
+    ],
+    "bacl2": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{BaCl2.2H2O})={{m}}\\,\\text{g}$. Kysytty: $n(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{BaCl2.2H2O}$ on $2$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot n(\\ce{BaCl2.2H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{BaCl2}) &= M(\\ce{Ba}) + 2\\cdot M(\\ce{Cl}) \\\\ &= 137{,}3\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35{,}45\\,\\text{g/mol} \\\\ &= 208{,}20\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{BaCl2.2H2O}) \\\\ &= M(\\ce{BaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 208{,}20\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 244{,}232\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{244{,}232\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Vastaus.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Veden ainemäärä on $2$ kertaa koko aineen ainemäärä, koska yhdessä moolissa ainetta on $2$ moolia vettä."
+    ]
+   }
+  },
+  "massa": {
+   "tilanne": {
+    "na2co3": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää natriumkarbonaattia $\\ce{Na2CO3.10H2O}$.",
+    "mgso4": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää magnesiumsulfaattia $\\ce{MgSO4.7H2O}$.",
+    "cacl2": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää kalsiumkloridia $\\ce{CaCl2.2H2O}$.",
+    "bacl2": "Näytteessä on ${{m}}\\,\\text{g}$ kidevettä sisältävää bariumkloridia $\\ce{BaCl2.2H2O}$."
+   },
+   "kysymys": "Kuinka suuri on kideveden massa? Ilmoita vastaus grammoina.",
+   "ratkaisu": {
+    "na2co3": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{Na2CO3.10H2O})={{m}}\\,\\text{g}$. Kysytty: $m(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{Na2CO3.10H2O}$ on $10$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Na2CO3}) \\\\ &= 2\\cdot M(\\ce{Na}) + M(\\ce{C}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\\\ &= 2\\cdot 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 105{,}99\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{Na2CO3.10H2O}) \\\\ &= M(\\ce{Na2CO3}) \\\\ &\\quad + 10\\cdot M(\\ce{H2O}) \\\\ &= 105{,}99\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 286{,}150\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{{{m}}\\,\\text{g}}{286{,}150\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Kideveden massa on pienempi kuin näytteen massa ${{m}}\\,\\text{g}$."
+    ],
+    "mgso4": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{MgSO4.7H2O})={{m}}\\,\\text{g}$. Kysytty: $m(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{MgSO4.7H2O}$ on $7$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{MgSO4}) &= M(\\ce{Mg}) + M(\\ce{S}) \\\\ &\\quad + 4\\cdot M(\\ce{O}) \\\\ &= 24{,}31\\,\\text{g/mol} \\\\ &\\quad + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 120{,}37\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{MgSO4.7H2O}) \\\\ &= M(\\ce{MgSO4}) \\\\ &\\quad + 7\\cdot M(\\ce{H2O}) \\\\ &= 120{,}37\\,\\text{g/mol} \\\\ &\\quad + 7\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 246{,}482\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{{{m}}\\,\\text{g}}{246{,}482\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Kideveden massa on pienempi kuin näytteen massa ${{m}}\\,\\text{g}$."
+    ],
+    "cacl2": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{CaCl2.2H2O})={{m}}\\,\\text{g}$. Kysytty: $m(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{CaCl2.2H2O}$ on $2$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CaCl2}) &= M(\\ce{Ca}) + 2\\cdot M(\\ce{Cl}) \\\\ &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35{,}45\\,\\text{g/mol} \\\\ &= 110{,}98\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{CaCl2.2H2O}) \\\\ &= M(\\ce{CaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 110{,}98\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 147{,}012\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{147{,}012\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Kideveden massa on pienempi kuin näytteen massa ${{m}}\\,\\text{g}$."
+    ],
+    "bacl2": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{BaCl2.2H2O})={{m}}\\,\\text{g}$. Kysytty: $m(\\ce{H2O})$.",
+     "**Periaate.** Yhdessä moolissa ainetta $\\ce{BaCl2.2H2O}$ on $2$ moolia vettä.",
+     "**Kaava.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{BaCl2}) &= M(\\ce{Ba}) + 2\\cdot M(\\ce{Cl}) \\\\ &= 137{,}3\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35{,}45\\,\\text{g/mol} \\\\ &= 208{,}20\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\\\ &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{BaCl2.2H2O}) \\\\ &= M(\\ce{BaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 208{,}20\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18{,}016\\,\\text{g/mol} \\\\ &= 244{,}232\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{244{,}232\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. Lähtöarvossa on $3$ merkitsevää numeroa.",
+     "**Järkevyys.** Kideveden massa on pienempi kuin näytteen massa ${{m}}\\,\\text{g}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "yksi-vesi": "Yhtä kaavayksikköä kohti vesimolekyylejä on useampi. Kerro ainemäärä niiden lukumäärällä.",
+  "kaikki-vetta": "Laskit niin kuin koko näyte olisi vettä. Laske ensin aineen ainemäärä kidevettä sisältävän aineen moolimassalla.",
+  "suola": "Kidevesi kuuluu aineen moolimassaan.",
+  "yksi-vesi-n": "Tämä on kidevettä sisältävän aineen ainemäärä. Yhtä moolia kohti kidevettä sisältävää ainetta on useampi mooli vettä."
+ }
+}

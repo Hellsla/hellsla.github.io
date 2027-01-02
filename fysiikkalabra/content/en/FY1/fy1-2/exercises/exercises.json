@@ -161,6 +161,40 @@
       "hints": [
         "The value is in the MAFY table *Aurinkokunta* (the Solar System)."
       ]
+    },
+    {
+      "id": "fy1-2-L1-11",
+      "level": 1,
+      "text": "A student cycles to school. According to a map service the distance is $1.2\\,\\text{km}$, and a stopwatch shows a time of $251\\,\\text{s}$. A calculator gives an average speed of $4.780876\\,\\text{m/s}$. How should the result be stated?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "$4.8\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$4.8\\,\\text{m/s}$",
+          "feedback": "Correct: the distance has two significant figures, so the result also has two.",
+          "correct": true
+        },
+        {
+          "text": "$4.780876\\,\\text{m/s}$",
+          "feedback": "All the digits of the calculator suggest that the distance is known to the nearest millimetre."
+        },
+        {
+          "text": "$4.78\\,\\text{m/s}$",
+          "feedback": "The time has three significant figures, but the distance has only two. The least precise value decides."
+        },
+        {
+          "text": "$5\\,\\text{m/s}$",
+          "feedback": "You rounded too much: one significant figure throws away information that the given values have."
+        }
+      ],
+      "hints": [
+        "Which of the given values has fewer significant figures?"
+      ]
     }
   ],
   "level2": [
@@ -362,6 +396,41 @@
           "text": "The frequency $3.2$ is the number of cycles, so the distance is $s = c \\cdot 3.2$.",
           "feedback": "The number $3.2$ is not the number of cycles per second: $\\text{GHz}$ is $10^{9}\\,\\text{Hz}$. The product $c\\cdot3.2 = 9.6\\cdot10^{8}\\,\\text{m/s}$ is also a speed, not a distance. Read as metres, it would be about $2.5$ times the distance to the Moon ($3.84\\cdot10^{8}\\,\\text{m}$), impossible for one cycle."
         }
+      ]
+    },
+    {
+      "id": "fy1-2-L2-10",
+      "level": 2,
+      "text": "The picture shows the display of a sports watch after a run. What is the runner's average speed, given to as many significant figures as the readings on the display justify?",
+      "figure": "fy1-2/watch-run",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "$3.07\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$3.07\\,\\text{m/s}$",
+          "feedback": "Correct: the distance has three significant figures and the time four, so the result gets three.",
+          "correct": true
+        },
+        {
+          "text": "$3.1\\,\\text{m/s}$",
+          "feedback": "You rounded too much: the distance $5.02\\,\\text{km}$ has three significant figures."
+        },
+        {
+          "text": "$3.0722\\,\\text{m/s}$",
+          "feedback": "The distance has only three significant figures, so five figures give too precise a picture."
+        },
+        {
+          "text": "$3.08\\,\\text{m/s}$",
+          "feedback": "You read the time $27{:}14$ as the decimal number $27.14\\,\\text{min}$. It is $27\\,\\text{min}\\ 14\\,\\text{s} = 1634\\,\\text{s}$."
+        }
+      ],
+      "hints": [
+        "First convert the time to seconds. Then compare the numbers of significant figures in the distance and the time."
       ]
     }
   ],

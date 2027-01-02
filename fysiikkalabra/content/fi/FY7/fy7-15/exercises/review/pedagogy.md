@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 90e466a0e4befe3c
+CONTENT-HASH: ae852e874d0ffabc
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review of the 121.8 language corrections: suodin to suodatin in the shop-window task and solution; consistent.
+- L2-10 hint: 'Mitä näistä havainnoista ei voitaisi tehdä äänellä ...' is natural, points to the criterion without naming the choice.

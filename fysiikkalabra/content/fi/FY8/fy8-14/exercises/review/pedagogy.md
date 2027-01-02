@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 25879aa4f73d8514
+CONTENT-HASH: 6735a9e0edaefce9
 
 ## Blocking
 
@@ -7,4 +7,7 @@ CONTENT-HASH: 25879aa4f73d8514
 - none
 
 ## Checked
-batch delta review: changed Finnish wording of this part; clarity, natural Finnish, fit with tasks, feedback, criteria and model answers, one right choice.
+- Diff only: choice feedback now says clearly that the directions give the line, not the point on it.
+- Hint is a followable drawing instruction and does not state the answer.
+- Mistake feedback (0,6) names the error (distance from midpoint used as path difference) and asks the repairing question.
+- Model answer wording "annihilaatiokohtaa janalla ei saada selville" is correct and clear.

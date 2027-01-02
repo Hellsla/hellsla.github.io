@@ -1,0 +1,325 @@
+{
+ "v": 1,
+ "id": "ke1-r-ydin",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-3"
+ ],
+ "taito": "ytimen-hiukkaset",
+ "siemen": 20270101,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "neutronit",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "Z": "1",
+    "A": "1"
+   },
+   "kontekstit": [
+    {
+     "id": "li7",
+     "vakiot": {
+      "Z": "3",
+      "A": "7"
+     }
+    },
+    {
+     "id": "f19",
+     "vakiot": {
+      "Z": "9",
+      "A": "19"
+     }
+    },
+    {
+     "id": "mg25",
+     "vakiot": {
+      "Z": "12",
+      "A": "25"
+     }
+    },
+    {
+     "id": "p31",
+     "vakiot": {
+      "Z": "15",
+      "A": "31"
+     }
+    },
+    {
+     "id": "cl37",
+     "vakiot": {
+      "Z": "17",
+      "A": "37"
+     }
+    },
+    {
+     "id": "ar40",
+     "vakiot": {
+      "Z": "18",
+      "A": "40"
+     }
+    },
+    {
+     "id": "k41",
+     "vakiot": {
+      "Z": "19",
+      "A": "41"
+     }
+    },
+    {
+     "id": "ca44",
+     "vakiot": {
+      "Z": "20",
+      "A": "44"
+     }
+    },
+    {
+     "id": "fe56",
+     "vakiot": {
+      "Z": "26",
+      "A": "56"
+     }
+    },
+    {
+     "id": "cu63",
+     "vakiot": {
+      "Z": "29",
+      "A": "63"
+     }
+    },
+    {
+     "id": "cu65",
+     "vakiot": {
+      "Z": "29",
+      "A": "65"
+     }
+    },
+    {
+     "id": "br79",
+     "vakiot": {
+      "Z": "35",
+      "A": "79"
+     }
+    },
+    {
+     "id": "i127",
+     "vakiot": {
+      "Z": "53",
+      "A": "127"
+     }
+    },
+    {
+     "id": "au197",
+     "vakiot": {
+      "Z": "79",
+      "A": "197"
+     }
+    },
+    {
+     "id": "u238",
+     "vakiot": {
+      "Z": "92",
+      "A": "238"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "A - Z",
+    "yksikko": "1",
+    "sn": "tarkka-luku",
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "massaluku",
+     "kaava": "A"
+    },
+    {
+     "id": "jarjestysluku",
+     "kaava": "Z"
+    }
+   ]
+  },
+  {
+   "id": "massaluku",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "Z": "1",
+    "N": "1"
+   },
+   "kontekstit": [
+    {
+     "id": "li7",
+     "vakiot": {
+      "Z": "3",
+      "N": "4"
+     }
+    },
+    {
+     "id": "f19",
+     "vakiot": {
+      "Z": "9",
+      "N": "10"
+     }
+    },
+    {
+     "id": "mg25",
+     "vakiot": {
+      "Z": "12",
+      "N": "13"
+     }
+    },
+    {
+     "id": "p31",
+     "vakiot": {
+      "Z": "15",
+      "N": "16"
+     }
+    },
+    {
+     "id": "cl37",
+     "vakiot": {
+      "Z": "17",
+      "N": "20"
+     }
+    },
+    {
+     "id": "ar40",
+     "vakiot": {
+      "Z": "18",
+      "N": "22"
+     }
+    },
+    {
+     "id": "k41",
+     "vakiot": {
+      "Z": "19",
+      "N": "22"
+     }
+    },
+    {
+     "id": "ca44",
+     "vakiot": {
+      "Z": "20",
+      "N": "24"
+     }
+    },
+    {
+     "id": "fe56",
+     "vakiot": {
+      "Z": "26",
+      "N": "30"
+     }
+    },
+    {
+     "id": "cu63",
+     "vakiot": {
+      "Z": "29",
+      "N": "34"
+     }
+    },
+    {
+     "id": "cu65",
+     "vakiot": {
+      "Z": "29",
+      "N": "36"
+     }
+    },
+    {
+     "id": "br79",
+     "vakiot": {
+      "Z": "35",
+      "N": "44"
+     }
+    },
+    {
+     "id": "i127",
+     "vakiot": {
+      "Z": "53",
+      "N": "74"
+     }
+    },
+    {
+     "id": "au197",
+     "vakiot": {
+      "Z": "79",
+      "N": "118"
+     }
+    },
+    {
+     "id": "u238",
+     "vakiot": {
+      "Z": "92",
+      "N": "146"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Z + N",
+    "yksikko": "1",
+    "sn": "tarkka-luku",
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "erotus",
+     "kaava": "N - Z"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "neutronit",
+   "konteksti": "mg25",
+   "syote": {},
+   "vastaus": "13"
+  },
+  {
+   "variantti": "neutronit",
+   "konteksti": "fe56",
+   "syote": {},
+   "vastaus": "30"
+  },
+  {
+   "variantti": "neutronit",
+   "konteksti": "li7",
+   "syote": {},
+   "vastaus": "4"
+  },
+  {
+   "variantti": "neutronit",
+   "konteksti": "u238",
+   "syote": {},
+   "vastaus": "146"
+  },
+  {
+   "variantti": "massaluku",
+   "konteksti": "cl37",
+   "syote": {},
+   "vastaus": "37"
+  },
+  {
+   "variantti": "massaluku",
+   "konteksti": "li7",
+   "syote": {},
+   "vastaus": "7"
+  },
+  {
+   "variantti": "massaluku",
+   "konteksti": "au197",
+   "syote": {},
+   "vastaus": "197"
+  },
+  {
+   "variantti": "massaluku",
+   "konteksti": "u238",
+   "syote": {},
+   "vastaus": "238"
+  }
+ ]
+}

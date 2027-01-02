@@ -46,4 +46,10 @@ def mant(x): return x / 10 ** math.floor(math.log10(x))
 def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
 ref = 7e-5 / 1e-10;  lo = 5e-5 / 1.1e-10;  hi = 1e-4 / 0.9e-10     # 7,0·10⁵; 4,5·10⁵…1,1·10⁶ (hair 5·10⁻⁵…10⁻⁴ m, atom 0,9…1,1·10⁻¹⁰ m)
 assert decade(lo) == decade(ref) == decade(hi) == 6 and not 2.5 <= mant(ref) < 3.5
+# fy1-1-L3-06: water molecule, elementary particles (quarks and electrons)
+n_p, n_n = 2 * 1 + 8, 8                              # protons 2·1 + 8 = 10, neutrons 8
+n_e = n_p                                            # neutral atoms: electrons = protons = 10
+a["fy1-1-L3-06"] = 3 * (n_p + n_n) + n_e             # N = 3·18 + 10 = 64
+# fy1-1-L3-07 (model answer only): gravitation at 400 km against the surface, Earth radius 6371 km (MAFY): (6371 / 6771)² = 0,885, "noin 90 %"
+assert round((6371 / (6371 + 400)) ** 2, 1) == 0.9
 print(json.dumps(a))

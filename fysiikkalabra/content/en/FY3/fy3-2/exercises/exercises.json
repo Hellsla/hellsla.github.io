@@ -122,6 +122,40 @@
       "hints": [
         "The value is in the MAFY table *Tiheyksiä: Kiinteiden aineiden tiheyksiä* (densities of solids)."
       ]
+    },
+    {
+      "id": "fy3-2-L1-10",
+      "level": 1,
+      "text": "The picture shows four situations. In which situations does the named force do mechanical work?\n\nA: A weightlifter holds a bar still above their head. Force: the supporting force of the hands.\n\nB: A satellite orbits the Earth on a circular path at a steady speed. Force: the gravitational force of the Earth.\n\nC: A sled slides on ice and slows down. Force: the friction force of the ice on the sled.\n\nD: A lift goes up. Force: the force of the cable on the lift car.",
+      "kind": [
+        "concept"
+      ],
+      "figure": "fy3-2/work-cases",
+      "answer": "C and D",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "A and C",
+          "feedback": "The bar does not move, so the force supporting it does no work."
+        },
+        {
+          "text": "C and D",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "A and D",
+          "feedback": "The bar does not move, so the force supporting it does no work, but the friction force on the sled does."
+        },
+        {
+          "text": "B, C and D",
+          "feedback": "The gravitational force on the satellite is always perpendicular to the direction of motion, so it does no work."
+        }
+      ],
+      "hints": [
+        "Does the object that the force acts on move, and does the force have a part in the direction of motion or against it?"
+      ]
     }
   ],
   "level2": [
@@ -298,6 +332,39 @@
       "answer": 19,
       "unit": "N",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-2-L2-10",
+      "level": 2,
+      "text": "A father pulls his child in a sled across a level field. The rope points diagonally upwards, and there is friction between the sled and the snow. The force of the rope, the weight, the normal force of the ground and the friction force act on the sled. Which of these forces do work on the sled as the sled moves forwards?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "the force of the rope and the friction force",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "the force of the rope and the friction force",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "only the force of the rope",
+          "feedback": "The friction force also does work: it resists the motion, so its work is negative."
+        },
+        {
+          "text": "the force of the rope, the friction force and the normal force",
+          "feedback": "The normal force is perpendicular to the horizontal motion of the sled, so it does no work."
+        },
+        {
+          "text": "all four",
+          "feedback": "The weight and the normal force are perpendicular to the horizontal motion, so they do no work."
+        }
+      ],
+      "hints": [
+        "Compare the direction of each force with the direction of the displacement of the sled."
+      ]
     }
   ],
   "level3": [

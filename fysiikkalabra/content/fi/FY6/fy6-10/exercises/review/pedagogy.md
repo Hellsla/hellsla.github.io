@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff6a97e5480f9c94
+CONTENT-HASH: 6a16022986b7fcfa
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisun hyväksymisvirke (rivi 60)); task, solution and criteria agree. The rest stands on the previous PASS.
+- L1-11: P set in LaTeX in the text, option, feedback, hint and solution; "$P$:ssä" and "$P$:n" are correctly inflected.
+- L2-12: "negatiivinen varaus" instead of "testivaraus" in text, feedback and solution; consistent with the glossary, where a test charge is positive.
+- L2-12: level, answer and feedback unaffected.

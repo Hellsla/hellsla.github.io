@@ -157,6 +157,39 @@
           "feedback": "Here nanometres have been read as micrometres: $\\lambda = 633\\,\\mu\\text{m}$ would give $633 \\cdot 10^{-6} \\cdot 2.0 : (2.0 \\cdot 10^{-4})$, so $6.3\\,\\text{m}$. The wavelength is $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
         }
       ]
+    },
+    {
+     "id": "fy7-13-L1-11",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A laser beam strikes a grating perpendicularly, and a bright spot also appears on the screen to the side of the central maximum. Which explanation describes correctly how this spot arises?",
+     "answer": "Light spreads from each slit in many directions because of diffraction, and in the direction of the spot the waves from different slits reinforce each other.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Light spreads from each slit in many directions because of diffraction, and in the direction of the spot the waves from different slits reinforce each other.",
+       "correct": true,
+       "feedback": "Correct: diffraction spreads light from the slits to the sides, and interference determines in which directions the waves reinforce each other."
+      },
+      {
+       "text": "The grating refracts the whole beam to the side in the same way as a prism, because light travels more slowly in the slits.",
+       "feedback": "In the slits of a grating light is not refracted as in a prism. A side maximum arises when the waves spreading from many slits interfere."
+      },
+      {
+       "text": "Each slit guides its light in only one direction, and the spot is the light of that one slit that lands to the side.",
+       "feedback": "Light from a narrow slit spreads over a wide region. A bright spot arises from the light of many slits together."
+      },
+      {
+       "text": "Some of the light bounces to the side off the edges of the slits, and the more edges reflect to the spot, the brighter it is.",
+       "feedback": "The explanation does not use the wave nature of light and does not tell why it is dark between the spots. The spots arise from diffraction and interference."
+      }
+     ],
+     "hints": [
+      "Think separately about how light gets from a slit to the side and why it is bright precisely in a certain direction."
+     ]
     }
   ],
   "level2": [
@@ -363,6 +396,39 @@
       "unit": "lines/mm",
       "tolerance": 0.04,
       "figure": "fy7-13/spectrum-q"
+    },
+    {
+     "id": "fy7-13-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A double slit is replaced with a grating that has hundreds of slits. The slit spacing, the laser and the distance of the screen stay the same. The bright spots are in the same places on the screen as before, but now they are narrow and sharp. Why?",
+     "answer": "A little to the side of a maximum the waves from the many slits are out of phase with each other and cancel each other almost completely.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "A little to the side of a maximum the waves from the many slits are out of phase with each other and cancel each other almost completely.",
+       "correct": true,
+       "feedback": "Correct: when there are many slits, even a small deviation from the direction of a maximum is enough for the waves to cancel each other almost completely."
+      },
+      {
+       "text": "The slits of a grating are so close together that light no longer diffracts but passes through them as straight narrow rays.",
+       "feedback": "The slit spacing is the same as before in this task, and without diffraction no side maxima would arise at all."
+      },
+      {
+       "text": "The large number of slits shortens the wavelength of the light, so each maximum fits into a smaller area on the screen.",
+       "feedback": "A grating does not change the wavelength. The wavelength is determined by the laser."
+      },
+      {
+       "text": "More light gets through hundreds of slits, and bright light always looks sharper and narrower than dim light.",
+       "feedback": "Brightness does not explain the narrowness. The narrowness comes from the waves of many slits cancelling between the maxima."
+      }
+     ],
+     "hints": [
+      "Think about how many waves combine on the screen and what happens to their phase differences as the direction changes."
+     ]
     }
   ],
   "level3": [

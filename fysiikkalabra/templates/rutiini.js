@@ -21,7 +21,9 @@
     const m = /^-?\d+(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(String(s).trim());
     return m ? Math.pow(10, (m[2] ? Number(m[2]) : 0) - (m[1] ? m[1].length : 0)) : 0;
   };
-  const unitTex = (u) => u === '%' ? '\\%' : u === '1' ? '' : u === '\u00b0' ? '^\\circ' : u === '\u00b0C' ? '{}^\\circ\\text{C}' : ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/[*\u00b7\u22c5]/g, '}\\cdot\\text{').replace(/[\u03a9\u2126]/g, '}\\Omega\\text{') + '}').replace(/\\text\{\}/g, '');
+  const litres = (tex) => tex.replace(/\\text\{([^{}]*)\}/g, (all, t) => /\bm?l\b/.test(t) ? '\\text{' + t.replace(/\bm?l\b/g, (x) => '}\\textsf{' + x + '}\\text{') + '}' : all).replace(/\\text\{\}/g, '');   // the litre is a sans-serif l, never mistaken for 1 or I (125.3)
+  const unitTex = (u) => litres(unitTex0(u));
+  const unitTex0 = (u) => u === '%' ? '\\%' : u === '1' ? '' : u === '\u00b0' ? '^\\circ' : u === '\u00b0C' ? '{}^\\circ\\text{C}' : ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/[*\u00b7\u22c5]/g, '}\\cdot\\text{').replace(/[\u03a9\u2126]/g, '}\\Omega\\text{') + '}').replace(/\\text\{\}/g, '');
   const digits = (text) => {   // the significant digits the student wrote, or 0 when the reading is ambiguous (a whole number ending in zeros)
     let t = String(text).trim().replace(/[   \s]/g, '').replace(/^[^\d+\-.,]*=/, '');
     t = t.replace(/(?:[eE]|[·⋅×x*]10\^?|\\cdot10\^?).*$/, '').replace(/^[+-]/, '').replace(',', '.');
@@ -55,7 +57,7 @@
       w.append(h); if (a) { n.data = n.data.slice(a[0].length); w.append(a[0]); }
     } else { if (a) n.data = '\u2060' + n.data; if (b) p.data += '\u2060'; }
   });
-  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false }); el.querySelectorAll('.eq-chain>.eq-row .mfrac').forEach((f) => f.closest('.eq-row').classList.add('eq-frac')); glue(el); };   // a fraction row of a chain gets room (site.css .eq-frac); lesson pages do it in lesson.html's flGlueMath, which this page does not load (101.1a)
+  const typeset = (el) => { if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], throwOnError: false }); el.querySelectorAll('.eq-chain>.eq-row .mfrac').forEach((f) => f.closest('.eq-row').classList.add('eq-frac')); glue(el); };   // a fraction row of a chain gets room (site.css .eq-frac); lesson pages do it in lesson.html's flGlueMath, which this page does not load (101.1a)
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const fitMath = (el) => { if (window.flFitMath) window.flFitMath(el); };   // lesson.js: a formula wider than its box gets its own scrolling line (FY9's long chains at 390 px, 46.9)
   const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
@@ -103,13 +105,14 @@
     const task = () => {
       const { v, row } = pick(), [ctx, vals, ans, sn, errs] = row, tx = (C.tekstit[v.id] || {});
       const choice = Array.isArray(v.vaihtoehdot), labels = tx.vaihtoehdot || {};   // a choice variant: the row's answer is the id of the right option (46.8)
+      const here = (x) => x && typeof x === 'object' && !Array.isArray(x) ? (x[ctx] || x['*']) : x;   // a text may differ by context (125.3)
       const nums = Object.fromEntries(Object.entries(vals).map(([k, x]) => [k, fmt(x, D.lang)]));
       const fill = (s) => say(s, Object.assign({}, nums, { a: choice ? say(labels[ans] || '', nums) : fmt(ans, D.lang), sn }));
       const sit = typeof tx.tilanne === 'string' ? tx.tilanne : (tx.tilanne[ctx] || tx.tilanne['*'] || '');
       host.textContent = '';
       const q = document.createElement('div'); q.className = 'rutiini-teksti'; q.tabIndex = -1;
       const pic = v.kuva && tx.kuva_alt ? '<img class="rutiini-kuva" src="' + esc((D.up || '') + v.kuva[0]) + '" width="' + Number(v.kuva[1]) + '" height="' + Number(v.kuva[2]) + '" alt="' + esc(tx.kuva_alt).replace(/"/g, '&quot;') + '">' : '';
-      q.innerHTML = '<p>' + rich(fill(sit)) + '</p>' + pic + '<p class="rutiini-kysymys">' + rich(fill(tx.kysymys || '')) + '</p>';
+      q.innerHTML = '<p>' + rich(fill(sit)) + '</p>' + pic + '<p class="rutiini-kysymys">' + rich(fill(here(tx.kysymys) || '')) + '</p>';
       const qid = card.dataset.id + '-q'; q.id = qid;
       const exact = v.tarkistus === 'tarka' || v.tarkistus === 'tarkka';
       const form = document.createElement('form');
@@ -120,13 +123,13 @@
         form.innerHTML = '<div class="rutiini-vaihtoehdot" role="radiogroup" aria-labelledby="' + qid + '">' + order.map((id, i) => '<label class="rutiini-vaihtoehto"><input type="radio" name="' + gid + '" value="' + esc(id) + '"><span>'
           + rich(fill(labels[id] || id)) + '</span></label>').join('') + '</div><button type="submit" disabled></button><output aria-live="polite"></output>';
         form.addEventListener('change', () => { form.querySelector('button').disabled = false; });
-      } else form.innerHTML = '<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
+      } else form.innerHTML = '<input type="text" inputmode="' + (v.nappaimisto === 'teksti' ? 'text' : 'decimal') + '" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
         + '<span class="unit">' + (unitTex(v.yksikko) && '$' + unitTex(v.yksikko) + '$') + '</span><button type="submit"></button><output aria-live="polite"></output>';
       form.querySelector('button').textContent = T.check;
       if (!choice) form.querySelector('input').setAttribute('aria-label', say(T.check));
       const input = form.querySelector('input'), out = form.querySelector('output');
       const sol = document.createElement('details'); sol.className = 'solution'; sol.hidden = !OPEN;
-      sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (tx.ratkaisu || []).map((p) => stepHtml(p, fill)).join('') + '</div>';
+      sol.innerHTML = '<summary>' + esc(T.solution) + '</summary><div class="steps">' + (here(tx.ratkaisu) || []).map((p) => stepHtml(p, fill)).join('') + '</div>';
       const again = document.createElement('button'); again.type = 'button'; again.className = 'rutiini-uusi'; again.textContent = T.new;
       host.append(q, form, sol, again, counter);
       typeset(host);

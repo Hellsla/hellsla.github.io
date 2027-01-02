@@ -131,6 +131,40 @@
    "mistakes": [
     {"value": 3, "feedback": "Kiihtyvyys ei kasva samassa suhteessa kuin nopeus. Katso, miten nopeus on kaavassa."}
    ]
+  },
+  {
+   "id": "fy5-4-L1-09",
+   "level": 1,
+   "figure": "fy5-4/ex-ympyra",
+   "text": "Auto ajaa tasaisella vauhdilla liikenneympyrää. Kuvassa auto on kohdassa P, joka on ympyrän oikeassa reunassa, ja se ajaa sillä hetkellä kohti kuvan yläreunaa. Mihin suuntaan auton normaalikiihtyvyys osoittaa?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Vasemmalle.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Missä kohdassa ympyrän keskipiste on auton paikalta katsottuna?"
+   ],
+   "choices": [
+    {
+     "text": "Vasemmalle.",
+     "feedback": "Oikein. Normaalikiihtyvyys osoittaa aina kohti radan keskipistettä.",
+     "correct": true
+    },
+    {
+     "text": "Ylöspäin.",
+     "feedback": "Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia, mutta vauhti pysyy tässä samana."
+    },
+    {
+     "text": "Oikealle.",
+     "feedback": "Ulospäin ei osoita kiihtyvyys eikä kokonaisvoima. Auton nopeus kääntyy koko ajan kohti keskipistettä."
+    },
+    {
+     "text": "Alaspäin.",
+     "feedback": "Liikettä vastaan osoittava kiihtyvyys hidastaisi autoa, mutta vauhti pysyy tässä samana."
+    }
+   ]
   }
  ],
  "level2": [
@@ -325,6 +359,40 @@
    "tolerance": 0.02,
    "mistakes": [
     {"value": 5, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Nopeuden korotus toiseen potenssiin näyttää jääneen pois."}
+   ]
+  },
+  {
+   "id": "fy5-4-L2-10",
+   "level": 2,
+   "text": "Pieni kuula kiertää vaakasuoraa ympyrärataa tasaisella vauhdilla. Radalla on kaksi vastakkaista kohtaa, A ja B, jotka ovat saman halkaisijan päissä. Miten kuulan normaalikiihtyvyys kohdassa A eroaa normaalikiihtyvyydestä kohdassa B?",
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "answer": "Suuruus on sama, mutta suunta on vastakkainen.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Missä suunnassa radan keskipiste on kummastakin kohdasta katsottuna?"
+   ],
+   "choices": [
+    {
+     "text": "Suuruus on sama, mutta suunta on vastakkainen.",
+     "feedback": "Oikein. Suuruus $a_\\text{n} = \\tfrac{v^2}{r}$ on sama, ja suunta on kummassakin kohdassa kohti keskipistettä eli vastakkainen.",
+     "correct": true
+    },
+    {
+     "text": "Kiihtyvyys on sama kummassakin kohdassa, koska vauhti on sama.",
+     "feedback": "Vektorit ovat samat vain, jos niillä on sama suuruus ja sama suunta. Kohdista A ja B keskipiste on eri suunnissa."
+    },
+    {
+     "text": "Suuruus on sama, ja kiihtyvyys osoittaa kummassakin kohdassa kuulan liikkeen suuntaan.",
+     "feedback": "Liikkeen suuntainen kiihtyvyys muuttaisi vauhtia. Normaalikiihtyvyys on kohtisuorassa liikettä vastaan."
+    },
+    {
+     "text": "Kiihtyvyys on nolla kummassakin kohdassa, koska vauhti ei muutu.",
+     "feedback": "Vauhti pysyy samana, mutta nopeuden suunta muuttuu, joten kuula kiihtyy."
+    }
    ]
   }
  ],

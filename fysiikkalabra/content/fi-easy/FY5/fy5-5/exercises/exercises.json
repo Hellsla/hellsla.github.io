@@ -164,6 +164,107 @@
       "mistakes": [
         {"value": 833.9, "feedback": "Tarkista, minkä taivaankappaleen arvon käytit. Astronautti on Marsissa."}
       ]
+    },
+    {
+      "id": "fy5-5-L1-10",
+      "level": 1,
+      "text": "Kaukana avaruudessa luotain ohittaa asteroidin. Luotaimen massa on $500\\,\\text{kg}$, ja asteroidin massa on $5{,}0 \\cdot 10^{10}\\,\\text{kg}$. Opiskelija väittää: ”Asteroidi vetää luotainta suuremmalla voimalla, koska sen massa on suurempi.” Pitääkö väite paikkansa, ja millä perusteella?",
+      "kind": [
+        "concept",
+        "error"
+      ],
+      "answer": "Voimat ovat saman vuorovaikutuksen voima ja vastavoima, joten ne ovat yhtä suuret.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Montako vuorovaikutusta kappaleiden välillä on, ja mitä Newtonin kolmas laki sanoo vuorovaikutuksesta?"
+      ],
+      "choices": [
+        {
+          "text": "Voimat ovat saman vuorovaikutuksen voima ja vastavoima, joten ne ovat yhtä suuret.",
+          "feedback": "Oikein. Newtonin kolmannen lain mukaan voimat ovat yhtä suuret ja vastakkaissuuntaiset.",
+          "correct": true
+        },
+        {
+          "text": "Voimat ovat yhtä suuret, koska ne kumoavat toisensa ja kappaleet ovat tasapainossa.",
+          "feedback": "Voimat vaikuttavat eri kappaleisiin. Siksi ne eivät kumoa toisiaan."
+        },
+        {
+          "text": "Voimat ovat yhtä suuret, koska luotain ja asteroidi saavat saman kiihtyvyyden.",
+          "feedback": "Kun voima on yhtä suuri, pienempi massa saa suuremman kiihtyvyyden."
+        },
+        {
+          "text": "Väite pitää paikkansa, koska suurempi massa aiheuttaa toiseen suuremman voiman.",
+          "feedback": "Gravitaatiolaissa on molempien massojen tulo. Siksi kumpaankin kappaleeseen kohdistuu yhtä suuri voima."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L1-11",
+      "level": 1,
+      "text": "Kaasupilvessä on tihentymä eli kohta, jossa ainetta on tavallista enemmän. Tihentymän massa on $M$. Sen ulkopuolella on kaasuhiukkanen, jonka etäisyys tihentymän keskipisteestä on $r$. Tihentymään kertyy ainetta, kunnes sen massa on $2M$. Hiukkasen etäisyys ei muutu. Mitä tapahtuu gravitaatiovoimalle, joka kohdistuu hiukkaseen?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä voimakkaammin.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mistä suureista voima riippuu gravitaatiolaissa?"
+      ],
+      "choices": [
+        {
+          "text": "Voima kaksinkertaistuu, joten tihentymä kerää ainetta yhä voimakkaammin.",
+          "feedback": "Oikein. Gravitaatiovoima on suoraan verrannollinen tihentymän massaan.",
+          "correct": true
+        },
+        {
+          "text": "Voima ei muutu, koska hiukkasen oma massa pysyy samana.",
+          "feedback": "Voima riippuu kummankin massasta, ja tihentymän massa kasvaa."
+        },
+        {
+          "text": "Voima puolittuu, koska se jakautuu suuremmalle ainemäärälle.",
+          "feedback": "Voima ei jakaannu. Jokainen massan lisäys kasvattaa voimaa, joka kohdistuu hiukkaseen."
+        },
+        {
+          "text": "Voima nelinkertaistuu, koska massa vaikuttaa siihen neliöllisesti.",
+          "feedback": "Neliöllinen riippuvuus koskee etäisyyttä. Massaan voima on suoraan verrannollinen."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L1-12",
+      "level": 1,
+      "text": "Varhainen maailmankaikkeus oli lähes tasainen kaasupilvi. Joissakin kohdissa ainetta oli kuitenkin hieman keskimääräistä enemmän. Näitä kohtia kutsutaan tihentymiksi. Mitä tihentymille tapahtui gravitaation vaikutuksesta?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Ne vetivät ympäröivää ainetta puoleensa voimakkaammin ja tihenivät entisestään.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Missä kohdassa gravitaation veto on suurin?"
+      ],
+      "choices": [
+        {
+          "text": "Ne vetivät ympäröivää ainetta puoleensa voimakkaammin ja tihenivät entisestään.",
+          "feedback": "Oikein. Tihentymässä on enemmän massaa, joten sen veto on suurempi. Siksi siihen kertyy lisää ainetta.",
+          "correct": true
+        },
+        {
+          "text": "Ne tasoittuivat, koska gravitaatio jakaa aineen aina tasaisesti.",
+          "feedback": "Gravitaatio vetää ainetta yhteen. Epätasaisuus kasvaa eikä tasoitu."
+        },
+        {
+          "text": "Ne pysyivät ennallaan, koska maailmankaikkeus on kokonaisuutena levossa.",
+          "feedback": "Tihentymä vetää ympäröivää ainetta, joten aine alkaa liikkua."
+        },
+        {
+          "text": "Ne hajosivat, koska suurempi massa hylkii pienempää.",
+          "feedback": "Gravitaatio on aina vetävä. Massat eivät hylji toisiaan eli eivät työnnä toisiaan poispäin."
+        }
+      ]
     }
   ],
   "level2": [
@@ -435,6 +536,39 @@
         {
           "text": "Kiihtyvyys on gravitaatiovoima jaettuna Kuun massalla, $g = \\tfrac{F}{M}$.",
           "feedback": "Newtonin toisen lain mukaan kiihtyvyys on voima jaettuna sen kappaleen massalla, joka kiihtyy. Pudotettavan kappaleen kiihtyvyys on $\\tfrac{F}{m}$, ei $\\tfrac{F}{M}$."
+        }
+      ]
+    },
+    {
+      "id": "fy5-5-L2-11",
+      "level": 2,
+      "text": "Tähti syntyy kaasupilvestä. Missä järjestyksessä vaiheet etenevät?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Tihentymä kasvaa → keskiosa luhistuu → kaasu kuumenee → ydinreaktiot alkavat",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä kaasulle pitää tapahtua ennen kuin ydinreaktiot voivat alkaa?"
+      ],
+      "choices": [
+        {
+          "text": "Tihentymä kasvaa → keskiosa luhistuu → kaasu kuumenee → ydinreaktiot alkavat",
+          "feedback": "Oikein. Gravitaatio kerää aineen yhteen. Keskiosa luhistuu eli painuu kasaan, ja kaasu kuumenee niin paljon, että ydinreaktiot voivat alkaa.",
+          "correct": true
+        },
+        {
+          "text": "Tihentymä kasvaa → ydinreaktiot alkavat → keskiosa luhistuu → kaasu kuumenee",
+          "feedback": "Ydinreaktiot vaativat hyvin kuuman ja tiheän keskustan. Sellainen keskusta syntyy vasta, kun gravitaatio on puristanut kaasun kokoon."
+        },
+        {
+          "text": "Tihentymä kasvaa → planeetat kasautuvat → planeetat yhtyvät keskellä → ydinreaktiot alkavat",
+          "feedback": "Tähti syntyy, kun pilven keskiosa luhistuu oman painonsa alla. Planeetat eivät muodosta tähteä. Planeetat kasautuvat aineesta, joka on tähteä ympäröivässä kiekossa, ja niiden massa on paljon pienempi kuin tähden massa."
+        },
+        {
+          "text": "Tihentymä laajenee → aine jakautuu tasaisesti → kaasu kuumenee → ydinreaktiot alkavat",
+          "feedback": "Gravitaatio puristaa pilveä kokoon. Tähteä ei muodostu laajenevasta pilvestä, jonka aine jakautuu tasaisesti."
         }
       ]
     }

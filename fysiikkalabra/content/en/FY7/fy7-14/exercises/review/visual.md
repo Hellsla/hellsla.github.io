@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2e1cfbcbc578c7b7
+CONTENT-HASH: 0edf3c23ea2646a6
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md fy7-14-L3-02 Reasonableness — on a phone the line breaks right after "(" before "90.06 : 70.36" — "... by about 20 percentage points. Since $90.06 : 70.36 \approx 1.28$, that is a good quarter. The coatings would also reduce ghost images."
 
 ## Checked
-- Own 390 px captures (scratch copy), solutions open: 14-5, 14-12, 14-13, 14-14, 14-20, 14-21, 14-22, 14-23.
-- New air-wedge figure (14-23) at 2x: labels clear (about 13 px), rays 1 and 2 distinct, "height exaggerated" in the description source.
-- Former decimal comma in 14-5 is fixed. Maths renders, nothing clipped.
-- All 21 mistake values entered: no KaTeX errors or overflow. The changed multiple-choice feedback was judged from the diff.
+- Delta: own 360 px renders of the current preview (en), solutions and every feedback opened: 14-10 (L1-10), 14-20 (L2-10).
+- 14-6 (L1-06) with the four approved option figures (fy7-14/pick-both, -low, -none, -up): labels readable, nothing clipped (lower part of pick-none was behind the stage bar in the capture; same drawing base as the others).
+- No KaTeX errors or overflow in the added tasks; 2nd and d set as maths. The answers.py change is a comment only.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

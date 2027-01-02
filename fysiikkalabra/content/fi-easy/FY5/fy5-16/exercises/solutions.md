@@ -322,3 +322,13 @@ Väite kuulostaa uskottavalta, koska $3\,\text{dB}$:n muutos kuulostaa korvaan p
 **Järkevyys:** Luvun nyrkkisääntö antaa saman tuloksen. $9\,\text{dB}$ on kolme $3\,\text{dB}$:n askelta, joten aika puolittuu kolmesti: $8\,\text{h} : 2^3 = 1\,\text{h}$. Pieni ero tulokseen $1{,}007\,\text{h}$ johtuu siitä, että $3\,\text{dB}$ vastaa kerrointa $1{,}995$ eikä tasan kahta. Mallin rajat: aika $1{,}0\,\text{h}$ on laskennallinen vertailuarvo. Se ei ole turvallinen aika, koska ihmisten kuulo kestää melua eri tavoin.
 
 Malli ei myöskään kata iskumelua eli hyvin lyhyitä ja voimakkaita ääniä. Aineiston mukaan iskumaisessa melussa yksittäinenkin riittävän kova meluhuippu voi olla kuulolle vaarallinen. Jo $1\,\text{dB}$:n virhe tasossa muuttaa intensiteettiä noin neljänneksen. Tarkempi tulos ei siis olisi perusteltu.
+
+## fy5-16-L1-10
+**Kysytty:** dynaamisen mikrofonin toimintaperiaate
+**Periaate:** Kun kela liikkuu magneetin navan ympärillä, kelaan syntyy jännite.
+**Mallivastaus:** Ääni liikuttaa kalvoa ja kelaa. Kelaan syntyy vaihtojännite, joka vaihtelee äänen mukana.
+
+## fy5-16-L2-11
+**Kysytty:** kartion liike, kun kelassa kulkee tasavirta
+**Periaate:** Magneetti kohdistaa voiman kelaan, jossa kulkee virta. Voiman suunta riippuu virran suunnasta.
+**Mallivastaus:** Vahvistimen vaihtovirta vaihtaa voiman suuntaa, ja siksi kartio värähtelee. Pariston virta ei vaihda suuntaa. Siksi kartio siirtyy kerran yhteen suuntaan ja jää siihen asentoon. Kytkentähetkellä voi kuulua vain napsahdus.

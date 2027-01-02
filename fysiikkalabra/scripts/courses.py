@@ -72,6 +72,11 @@ def chemistry():
     return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
 
 
+def all_codes():
+    """The physics and the chemistry modules: for what both subjects have (module-end tasks, example exams, routine exercises)."""
+    return codes() + [k for k in chemistry() if not k.startswith("_")]
+
+
 def entry(code):
     """The curriculum entry of a module of either subject (FY4, KE1), or None."""
     if code.startswith("_"): return None

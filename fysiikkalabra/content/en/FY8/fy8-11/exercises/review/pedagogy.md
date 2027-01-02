@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 864b3a639899e41d
+CONTENT-HASH: f30515ce79c75d23
 
 ## Blocking
 
@@ -7,4 +7,5 @@ CONTENT-HASH: 864b3a639899e41d
 - None.
 
 ## Checked
-batch delta review: changed wording is clear, matches the Finnish task, and model answers and criteria answer it.
+- fy8-11-L2-10 model answer: the chain now starts with the quantity "share", with units; 12/820 = 1.5 %.
+- The added lead-in sentence says what is computed; verdict and other-risks remark unchanged.

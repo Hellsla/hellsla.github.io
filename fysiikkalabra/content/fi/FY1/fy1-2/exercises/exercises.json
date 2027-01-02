@@ -161,6 +161,40 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Aurinkokunta*."
       ]
+    },
+    {
+      "id": "fy1-2-L1-11",
+      "level": 1,
+      "text": "Opiskelija pyöräilee kouluun. Karttapalvelun mukaan matka on $1{,}2\\,\\text{km}$, ja sekuntikello näyttää ajaksi $251\\,\\text{s}$. Laskin antaa keskinopeudeksi $4{,}780876\\,\\text{m/s}$. Miten tulos kannattaa ilmoittaa?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "$4{,}8\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$4{,}8\\,\\text{m/s}$",
+          "feedback": "Oikein: matkassa on kaksi merkitsevää numeroa, joten tuloksessakin on kaksi.",
+          "correct": true
+        },
+        {
+          "text": "$4{,}780876\\,\\text{m/s}$",
+          "feedback": "Laskimen kaikki numerot antavat ymmärtää, että matka tunnettaisiin millimetrien tarkkuudella."
+        },
+        {
+          "text": "$4{,}78\\,\\text{m/s}$",
+          "feedback": "Ajassa on kolme merkitsevää numeroa, mutta matkassa vain kaksi. Epätarkin tieto ratkaisee."
+        },
+        {
+          "text": "$5\\,\\text{m/s}$",
+          "feedback": "Pyöristit liikaa: yksi merkitsevä numero hukkaa tietoa, joka lähtöarvoissa on."
+        }
+      ],
+      "hints": [
+        "Kummassa lähtöarvossa on vähemmän merkitseviä numeroita?"
+      ]
     }
   ],
   "level2": [
@@ -362,6 +396,41 @@
           "text": "Taajuus $3{,}2$ kertoo jaksojen määrän, joten matka on $s = c \\cdot 3{,}2$.",
           "feedback": "Luku $3{,}2$ ei ole jaksojen määrä sekunnissa: $\\text{GHz}$ on $10^{9}\\,\\text{Hz}$. Tulo $c\\cdot3{,}2 = 9{,}6\\cdot10^{8}\\,\\text{m/s}$ on lisäksi nopeus eikä matka. Jos sen lukisi metreinä, matka olisi noin $2{,}5$ kertaa Kuun etäisyys ($3{,}84\\cdot10^{8}\\,\\text{m}$), mahdoton yhdelle jaksolle."
         }
+      ]
+    },
+    {
+      "id": "fy1-2-L2-10",
+      "level": 2,
+      "text": "Kuvassa on urheilukellon näyttö lenkin jälkeen. Mikä on juoksijan keskinopeus ilmoitettuna niin monella merkitsevällä numerolla kuin näytön lukemat oikeuttavat?",
+      "figure": "fy1-2/watch-run",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "answer": "$3{,}07\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$3{,}07\\,\\text{m/s}$",
+          "feedback": "Oikein: matkassa on kolme merkitsevää numeroa ja ajassa neljä, joten tulokseen tulee kolme.",
+          "correct": true
+        },
+        {
+          "text": "$3{,}1\\,\\text{m/s}$",
+          "feedback": "Pyöristit liikaa: matkassa $5{,}02\\,\\text{km}$ on kolme merkitsevää numeroa."
+        },
+        {
+          "text": "$3{,}0722\\,\\text{m/s}$",
+          "feedback": "Matkassa on vain kolme merkitsevää numeroa, joten viisi numeroa antaa liian tarkan kuvan."
+        },
+        {
+          "text": "$3{,}08\\,\\text{m/s}$",
+          "feedback": "Luit ajan $27{:}14$ desimaalilukuna $27{,}14\\,\\text{min}$. Se on $27\\,\\text{min}\\ 14\\,\\text{s} = 1634\\,\\text{s}$."
+        }
+      ],
+      "hints": [
+        "Muunna ensin aika sekunneiksi. Vertaa sitten matkan ja ajan merkitsevien numeroiden määrää."
       ]
     }
   ],

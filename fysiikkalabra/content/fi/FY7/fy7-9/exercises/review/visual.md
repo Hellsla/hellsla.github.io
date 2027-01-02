@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 22166ea8d0bb03f7
+CONTENT-HASH: ab566ba59ba0fd42
+SCOPE: delta added-exercise from 22166ea8d0bb03f7 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
-- [Minor] (outside changed rows) solutions.md, the celsius error task, Järkevyys — "lämpötilaa $1500$ eikä $1773{,}15$" lacks units; write $1500\,\text{K}$ and $1773{,}15\,\text{K}$.
+- none
 
 ## Checked
-- batch delta review of the 121.8 language corrections: diff read; tasks and solutions L2-1280-5 and L2-1280-6.
+- Delta only: fy7-9-L1-11, L2-12 (entries, solutions, all wrong-option texts).
+- Own 390 px captures from a fresh preview build (scratchpad, not in review/shots): each new card with one option's feedback, and with hint and solution open.
+- Packet captures: fy7-9-open-exercises-L2-1280-17-18.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

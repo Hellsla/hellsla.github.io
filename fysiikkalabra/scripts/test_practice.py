@@ -173,6 +173,19 @@ code, out = en_exam(lambda d: d["tasks"][0]["parts"][0].update(correct=(d["tasks
 expect("a translation must keep the correct option", "differs from Finnish" in out and "correct" in out, out[-400:])
 code, out = en_exam(lambda d: en_opt(d, f=lambda t: t + " $x^{2}$"))
 expect("a translated option keeps the Finnish formulas", "formulas differ from Finnish" in out and "options" in out, out[-400:])
+# a unit that is a word is translated (a fixed map, practice.UNIT_WORDS); every other unit stays as in Finnish
+NUM = next((i, j) for i, t in enumerate(json.loads(EORIG)["tasks"]) for j, p in enumerate(t["parts"]) if isinstance(p.get("answer"), dict))
+def unit_of(d, u): d["tasks"][NUM[0]]["parts"][NUM[1]]["answer"]["unit"] = u
+differs = lambda out: ".unit: " in out and "differs from Finnish" in out
+code, out = en_exam(lambda d: unit_of(d, "turns"))
+expect("any other unit stays as in Finnish", differs(out), out[-400:])
+fi = json.loads(EORIG); unit_of(fi, "kierrosta"); E.write_text(json.dumps(fi, ensure_ascii=False))
+def en_unit(u):
+    d = json.loads(E.read_text()); d["tasks"][0]["title"] = "Multiple choice"; unit_of(d, u); (EN / "tasks.json").write_text(json.dumps(d, ensure_ascii=False)); return check()[1]
+out = en_unit("turns"); expect("the English unit of 'kierrosta' is 'turns'", not differs(out), out[-400:])
+for bad in ("kierrosta", "rounds"):
+    out = en_unit(bad); expect(f"the English unit of 'kierrosta' is not '{bad}'", differs(out), out[-400:])
+E.write_text(EORIG)
 shutil.rmtree(T / "content/en"); (T / "lang/en.json").unlink()
 sys.path.insert(0, str(T / "scripts")); os.environ["FYSIIKKALABRA_ROOT"] = str(T)
 expect("max_points: Osa 1 all, best two of four, best one of two", practice.max_points(json.loads(EORIG)) == 70, practice.max_points(json.loads(EORIG)))
@@ -188,6 +201,9 @@ for role in ("science", "pedagogy", "visual"):
     expect(f"a unit's {role} packet holds the changed unit.md", code == 0 and MARK in txt and "unit hash now" in txt or role == "visual" and MARK in txt, out[-300:])
 code, txt, out = packet("visual")
 expect("the visual packet of a changed unit is not 'none' and names the unit's hash command", "Mode: **full**" in txt and "units.py hash fy9-voimat" in txt, txt[:400])
+# the reasonableness step has its own box in every language: each rule for the Finnish step key names the English one too
+rules = [l.split("{")[0] for l in (SRC / "templates/site.css").read_text().splitlines() if "data-step=järkevyys]" in l]
+expect("site.css styles the reasonableness step in English as in Finnish", rules and all(f"data-step={k}]" in r for r in rules for k in ("reasonableness", "sense-check")), rules)
 shutil.rmtree(T, ignore_errors=True)
 print(f"\n{'FAILED: ' + ', '.join(failures) if failures else 'all practice tests passed'}")
 sys.exit(1 if failures else 0)

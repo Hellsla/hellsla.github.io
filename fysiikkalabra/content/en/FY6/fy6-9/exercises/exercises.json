@@ -327,6 +327,39 @@
       "answer": 4.2,
       "unit": "h",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy6-9-L2-10",
+     "level": 2,
+     "text": "A rechargeable battery is charged with a charger whose voltage stays at $4.20\\,\\text{V}$, and the total resistance $R + R_\\text{s}$ of the charging circuit is $0.50\\,\\Omega$. The source voltage of the battery is $3.50\\,\\text{V}$ at the start of charging and $4.00\\,\\text{V}$ later. How does the charging current change in this simple model, and why?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "The current decreases from $1.4\\,\\text{A}$ to $0.40\\,\\text{A}$, because the difference between the charger voltage and the source voltage of the battery decreases.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The current decreases from $1.4\\,\\text{A}$ to $0.40\\,\\text{A}$, because the difference between the charger voltage and the source voltage of the battery decreases.",
+       "feedback": "Correct: $I = \\tfrac{U_\\text{ch} - E}{R + R_\\text{s}}$, and the difference decreases from $0.70\\,\\text{V}$ to $0.20\\,\\text{V}$.",
+       "correct": true
+      },
+      {
+       "text": "The current stays at $8.4\\,\\text{A}$, because the charger voltage and the resistance of the circuit do not change during charging.",
+       "feedback": "The source voltage of the battery opposes the charging current. Only the difference between the charger voltage and the source voltage drives the current."
+      },
+      {
+       "text": "The current increases from $7.0\\,\\text{A}$ to $8.0\\,\\text{A}$, because the larger source voltage of the battery pushes more current.",
+       "feedback": "In charging, the source voltage of the battery acts against the charger, so its increase makes the current smaller."
+      },
+      {
+       "text": "The current decreases from $1.4\\,\\text{A}$ to $0.40\\,\\text{A}$, because there is less and less room for charge in the filling battery.",
+       "feedback": "The current values are correct, but the reason is not that the room runs out. The source voltage of the battery increases, so the voltage difference that drives the current decreases."
+      }
+     ],
+     "hints": [
+      "Calculate the voltage difference $U_\\text{ch} - E$ at the start and later."
+     ]
     }
   ],
   "level3": [

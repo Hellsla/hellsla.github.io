@@ -23,3 +23,9 @@ Judge, in this order:
 Also check the sources: a rule or claim with a source must say what the source says (open the file and line). A guess presented as fact is a finding. Mark each Blocking item **A** (an error) or **B** (true only under a condition the text does not state); a fair school-level simplification (**C**) is not a finding. Do not turn lukio chemistry into university chemistry. Language, style and taste are never blocking. Never copy, quote or paraphrase YTL exam questions.
 
 Report format, under 500 words, in Finnish: `VERDICT: PASS` or `VERDICT: FAIL`, then `## Pakko korjata` (file, the text now, the fix, why), `## Suositus`, `## Tarkistettu` and `## Ei tarkistettu`.
+
+## Sovella itsenäisesti, Esimerkkikoe and rutiinipohjat
+Same guardrails and report format as above. Judge the files the packet or the request names: every answer, model solution,
+common mistake, rubric criterion and wrong-answer formula; for a rutiinipohja recompute the hand tests, the context
+constants and the error values. Write to the report path the packet names (a rutiinipohja's `review/science.md`).
+

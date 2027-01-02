@@ -1,0 +1,27 @@
+<svg viewBox="0 0 600 330" role="img" aria-label="Vaakasuora tanko on tuen varassa kohdassa O. Vasempaan päähän A on ripustettu punnus, jonka paino on G1, ja oikeaan päähän B punnus, jonka paino on G2. Etäisyys AO on r1 ja OB on r2." style="max-width:100%;font-size:28px">
+  <rect x="60" y="112" width="480" height="16" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M370,128 L340,182 L400,182 Z" fill="#8a96a3" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="315" y1="182" x2="425" y2="182" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="70" y1="128" x2="70" y2="190" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="33" y="190" width="74" height="66" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="51.5" y="206" width="37" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$G_1$</div></foreignObject>
+  <line x1="530" y1="128" x2="530" y2="190" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <rect x="485" y="190" width="90" height="84" rx="6" fill="#f1dfb5" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="511.5" y="215" width="37" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$G_2$</div></foreignObject>
+  <foreignObject x="58.5" y="75" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{A}$</div></foreignObject>
+  <foreignObject x="358.5" y="75" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{O}$</div></foreignObject>
+  <foreignObject x="518.5" y="75" width="23" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{B}$</div></foreignObject>
+  <line x1="70" y1="284" x2="70" y2="316" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="370" y1="284" x2="370" y2="316" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="530" y1="284" x2="530" y2="316" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="190" y1="300" x2="83" y2="300" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M72,300 L84,294.5 L84,305.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="250" y1="300" x2="357" y2="300" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M368,300 L356,305.5 L356,294.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <foreignObject x="201.5" y="283" width="37" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$r_1$</div></foreignObject>
+  <line x1="420" y1="300" x2="383" y2="300" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M372,300 L384,294.5 L384,305.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <line x1="480" y1="300" x2="517" y2="300" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M528,300 L516,305.5 L516,294.5 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <foreignObject x="431.5" y="283" width="37" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$r_2$</div></foreignObject>
+</svg>

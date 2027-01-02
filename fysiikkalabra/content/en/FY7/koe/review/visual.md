@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 51aa91715cbe4e85
+CONTENT-HASH: 376a12f936c62805
+
+Delta review of the unit word only (Finnish "kierrosta" changed to "turns" in fy7-k4 c and fy7-k6 b; reads correctly with N); the rest stands on the earlier PASS. No capture: the built exam page shows no answer fields.
 
 ## Blocking
 None.

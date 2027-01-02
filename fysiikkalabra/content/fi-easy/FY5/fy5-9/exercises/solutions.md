@@ -247,3 +247,23 @@ Heilurin jaksonaika kasvaa siis noin $2{,}5$-kertaiseksi, ja jousen jaksonaika p
 **Sijoitus:** $v_{\max} = \dfrac{2\pi \cdot 0{,}030\,\text{m}}{0{,}40\,\text{s}} = \dfrac{0{,}1885\,\text{m}}{0{,}40\,\text{s}} = 0{,}471\,\text{m/s}$
 **Vastaus:** $0{,}47\,\text{m/s}$. Vastauksessa on kaksi merkitsevää numeroa, koska amplitudissa $3{,}0\,\text{cm}$ ja jaksonajassa $0{,}40\,\text{s}$ on kaksi.
 **Järkevyys:** Kappale kulkee neljänneksessä jaksoa, $0{,}10\,\text{s}$, matkan $0{,}030\,\text{m}$. Keskinopeus on $0{,}30\,\text{m/s}$. Suurin nopeus on sitä suurempi, kuten pitääkin.
+
+## fy5-9-L1-11
+**Annettu:** $20$ jakson aika $t_{20} = 36{,}0\,\text{s}$, ajanoton epävarmuus $\Delta t = 0{,}2\,\text{s}$
+**Kysytty:** yhden jakson epävarmuus $\Delta T$
+**Periaate:** Jaksonaika saadaan, kun mitattu aika jaetaan jaksojen määrällä. Ajanoton epävarmuus jaetaan samalla luvulla.
+**Kaava:** $\Delta T = \dfrac{\Delta t}{N}$, missä $N$ on jaksojen määrä
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $\Delta T = \dfrac{0{,}2\,\text{s}}{20} = 0{,}01\,\text{s}$
+**Vastaus:** $\Delta T \approx 0{,}01\,\text{s}$. Vastauksessa on yksi merkitsevä numero niin kuin epävarmuudessa $0{,}2\,\text{s}$. Jaksonaika on siis $T = (1{,}80 \pm 0{,}01)\,\text{s}$.
+**Järkevyys:** Jos mitattaisiin vain yksi jakso, epävarmuus olisi noin $0{,}2\,\text{s}$. Siksi $20$ jakson mittaus on paljon tarkempi.
+
+## fy5-9-L2-10
+**Annettu:** ajanoton epävarmuus $\Delta t = 0{,}25\,\text{s}$, jaksonajan sallittu epävarmuus $\Delta T_{\text{max}} = 0{,}01\,\text{s}$
+**Kysytty:** jaksojen vähimmäismäärä $N$
+**Periaate:** Ajanoton epävarmuus jakautuu kaikille mitatuille jaksoille.
+**Kaava:** $\Delta T = \dfrac{\Delta t}{N} \le \Delta T_{\text{max}} \Rightarrow N \ge \dfrac{\Delta t}{\Delta T_{\text{max}}}$
+**Muunnokset:** Ei tarvita.
+**Sijoitus:** $N \ge \dfrac{0{,}25\,\text{s}}{0{,}01\,\text{s}} = 25$
+**Vastaus:** Vähintään $25$ jaksoa. Jaksojen määrä on kokonaisluku. Tulos pyöristetään tarvittaessa ylöspäin, jotta raja ei ylity.
+**Järkevyys:** $\tfrac{0{,}25\,\text{s}}{25} = 0{,}01\,\text{s}$.

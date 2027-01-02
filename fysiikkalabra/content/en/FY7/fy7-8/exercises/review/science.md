@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 5600ac734d3b1d1d
+CONTENT-HASH: 5d273a84e593b546
+SCOPE: delta added-exercise from 5600ac734d3b1d1d base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:362 (L2-11) — the lamp is to receive a voltage "continuously", but an interrupted primary current induces it "repeatedly", as the feedback and solution say — "repeatedly" in the task text would agree with them. The Finnish text has the same wording ("jatkuvasti"), so change both or neither; the correct option is the only workable one either way.
 
 ## Checked
-- Delta review: only the reworded Answer line of L2-10 (solutions.md:310) and the solution and task around it; the rest was not judged again.
-- Currents recomputed from the task: 200 MW : (√3 · 110 kV) = 1049.7 A and 200 MW : (√3 · 400 kV) = 288.7 A, shown as 1050 A and 289 A.
-- Power losses with P_h = 3RI², R = 4.0 Ω per conductor: 13.22 MW and 1.000 MW, shown as 13 MW (13.2 MW) and 1.0 MW.
-- The answer now leads with the quantity the box asks for (110 kV, MW); it agrees with exercises.json (13.2231 MW), and the rounded 13 MW stays inside the 2 % tolerance.
-- "This is the power loss at the line voltage 110 kV" refers to the right value; parts c) and d) and the reasonableness check say the same.
-- Two significant figures follow from the resistance 4.0 Ω.
-- Delta B 1220 (the lines above are earlier rounds; only its rows were judged): 11.5 V suits a doorbell and is not dangerous to people; same as the Finnish.
+- L1-09: a flux that rises, stays constant and falls gives induced voltages of opposite sign at closing and opening and zero in between (computed for an exponential rise and fall).
+- L1-09 distractors: a constant flux induces nothing, the switching moments do, and opposite flux changes give opposite voltages. Feedback is right.
+- L1-09 English figure rendered: closed core, open switch, battery in the primary circuit, centre-zero meter at zero; no answer shown.
+- L2-11: only interrupting the current keeps the flux changing; more turns or a greater battery voltage leave the steady flux constant. The feedback on the turns ratio is right.
+- Each task has exactly one correct option, equal to `answer` and at the same place as in the Finnish set; physics unchanged in translation.
+- No self-induction is used or needed, as the scope notes require.
+- No numeric answers to recompute.

@@ -548,3 +548,22 @@ Check from the points of the line: it passes through $(4.6;\ 1.80)$ and $(7.0;\ 
 The electrons also get a little energy from thermal motion. So the measured voltage is usually a little lower, and the difference varies from one LED to another.
 
 **Reasonableness:** The difference $0.095\,\text{V}$ is about $3\,\%$ of the voltage $2.9\,\text{V}$ and of the same order as in the data of the chapter, about $0.1\,\text{V}$. With round numbers $1240 : 430 = 2.9\,\text{V}$, when $\lambda = \tfrac{c}{f} \approx 430\,\text{nm}$.
+
+## fy8-6-L2-11
+**Given:** current–voltage measurements
+
+**Asked:** the threshold voltage $U_\text{k}$
+
+**Principle:** The threshold voltage is found by extending the straight line fitted to the straight part of the graph to the voltage axis, where $I = 0$.
+
+**Reading the graph:** The line passes through the points $(2.70\,\text{V};\ 1.0\,\text{mA})$ and $(3.00\,\text{V};\ 7.0\,\text{mA})$, and its extension crosses the voltage axis at $2.65\,\text{V}$.
+
+**Formula:** slope of the line $k = \tfrac{\Delta I}{\Delta U}$ and $U_\text{k} = U_1 - \tfrac{I_1}{k}$, where $(U_1, I_1)$ is a point on the line.
+
+**Conversions:** none needed: the voltages are in volts and the currents in milliamperes, and the unit of current cancels.
+
+**Substitution:** $k = \tfrac{7.0\,\text{mA} - 1.0\,\text{mA}}{3.00\,\text{V} - 2.70\,\text{V}} = 20\,\tfrac{\text{mA}}{\text{V}}$ and $U_\text{k} = 2.70\,\text{V} - \tfrac{1.0\,\text{mA}}{20\,\text{mA/V}} = 2.65\,\text{V}$.
+
+**Answer:** the threshold voltage is about $2.65\,\text{V}$.
+
+**Reasonableness:** the energy of a photon of blue light is about $2.6\,\text{eV}$, so the threshold voltage should be about $2.6\,\text{V}$.

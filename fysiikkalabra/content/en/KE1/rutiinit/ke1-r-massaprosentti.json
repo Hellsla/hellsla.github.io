@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "nimi": "Mass percentage",
+ "variantit": {
+  "prosentti": {
+   "tilanne": {
+    "nacl": "A solution is made by dissolving ${{ma}}\\,\\text{g}$ of table salt in water. There is ${{mv}}\\,\\text{g}$ of water.",
+    "sokeri": "A solution is made by dissolving ${{ma}}\\,\\text{g}$ of sugar in water. There is ${{mv}}\\,\\text{g}$ of water.",
+    "glukoosi": "A solution is made by dissolving ${{ma}}\\,\\text{g}$ of glucose in water. There is ${{mv}}\\,\\text{g}$ of water."
+   },
+   "kysymys": "What is the mass percentage of the solution? Give the answer in percent.",
+   "ratkaisu": {
+    "nacl": [
+     "**Given and asked.** Given: $m(\\ce{NaCl})={{ma}}\\,\\text{g}$ and $m(\\text{water})={{mv}}\\,\\text{g}$. Asked: the mass percentage.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{NaCl})+m(\\text{water})$.",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Answer.** $\\text{mass percentage}(\\ce{NaCl})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
+     "**Reasonableness.** The mass percentage is below $100\\,\\%$."
+    ],
+    "sokeri": [
+     "**Given and asked.** Given: $m(\\ce{C12H22O11})={{ma}}\\,\\text{g}$ and $m(\\text{water})={{mv}}\\,\\text{g}$. Asked: the mass percentage.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{C12H22O11})+m(\\text{water})$.",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Answer.** $\\text{mass percentage}(\\ce{C12H22O11})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
+     "**Reasonableness.** The mass percentage is below $100\\,\\%$."
+    ],
+    "glukoosi": [
+     "**Given and asked.** Given: $m(\\ce{C6H12O6})={{ma}}\\,\\text{g}$ and $m(\\text{water})={{mv}}\\,\\text{g}$. Asked: the mass percentage.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Conversions.** The mass of the solution is the sum of the masses of the substance and the water: $m(\\text{solution})=m(\\ce{C6H12O6})+m(\\text{water})$.",
+     "**Substitution.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\\\ &= \\dfrac{{{ma}}\\,\\text{g}}{{{ma}}\\,\\text{g}+{{mv}}\\,\\text{g}}\\cdot 100\\,\\% \\end{aligned}$$",
+     "**Answer.** $\\text{mass percentage}(\\ce{C6H12O6})\\approx {{a}}\\,\\%$. The answer has $2$ significant figures because the mass of the substance has $2$.",
+     "**Reasonableness.** The mass percentage is below $100\\,\\%$."
+    ]
+   }
+  },
+  "massa": {
+   "tilanne": {
+    "nacl": "There is ${{m}}\\,\\text{g}$ of a solution, and the mass percentage of table salt in it is ${{p}}\\,\\%$.",
+    "sokeri": "There is ${{m}}\\,\\text{g}$ of a solution, and the mass percentage of sugar in it is ${{p}}\\,\\%$.",
+    "glukoosi": "There is ${{m}}\\,\\text{g}$ of a solution, and the mass percentage of glucose in it is ${{p}}\\,\\%$."
+   },
+   "kysymys": {
+    "nacl": "How many grams of table salt are there in the solution?",
+    "sokeri": "How many grams of sugar are there in the solution?",
+    "glukoosi": "How many grams of glucose are there in the solution?"
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Given and asked.** Given: $m(\\text{solution})={{m}}\\,\\text{g}$ and the mass percentage ${{p}}\\,\\%$. Asked: $m(\\ce{NaCl})$.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{NaCl}) \\\\ &= \\dfrac{m(\\ce{NaCl})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{NaCl})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
+     "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
+    ],
+    "sokeri": [
+     "**Given and asked.** Given: $m(\\text{solution})={{m}}\\,\\text{g}$ and the mass percentage ${{p}}\\,\\%$. Asked: $m(\\ce{C12H22O11})$.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C12H22O11}) \\\\ &= \\dfrac{m(\\ce{C12H22O11})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{C12H22O11}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C12H22O11})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{C12H22O11})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
+     "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
+    ],
+    "glukoosi": [
+     "**Given and asked.** Given: $m(\\text{solution})={{m}}\\,\\text{g}$ and the mass percentage ${{p}}\\,\\%$. Asked: $m(\\ce{C6H12O6})$.",
+     "**Principle.** The mass percentage tells what share of the mass of the solution is dissolved substance.",
+     "**Formula.** $$\\begin{aligned} & \\text{mass percentage}(\\ce{C6H12O6}) \\\\ &= \\dfrac{m(\\ce{C6H12O6})}{m(\\text{solution})}\\cdot 100\\,\\% \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= \\dfrac{\\text{mass percentage}(\\ce{C6H12O6})}{100\\,\\%} \\\\ &\\quad\\cdot m(\\text{solution}) \\\\ &= \\dfrac{{{p}}\\,\\%}{100\\,\\%}\\cdot {{m}}\\,\\text{g} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. The answer has $2$ significant figures because the mass percentage has $2$.",
+     "**Reasonableness.** The mass of the dissolved substance is smaller than the mass of the solution, ${{m}}\\,\\text{g}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "vesi-jakajana": "You divided by the mass of the water. The denominator is the mass of the whole solution, which includes the dissolved substance too.",
+  "ilman-sataa": "The percentage number has to be divided by one hundred.",
+  "jako": "The mass of the substance is the percentage share of the mass of the solution. Multiply, do not divide."
+ }
+}

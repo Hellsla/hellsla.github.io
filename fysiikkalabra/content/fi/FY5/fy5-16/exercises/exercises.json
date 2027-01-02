@@ -131,8 +131,41 @@
       "answer": 2.5,
       "unit": "h",
       "tolerance": 0.02
+    },
+  {
+   "id": "fy5-16-L1-10",
+   "level": 1,
+   "text": "Miten dynaaminen mikrofoni muuttaa äänen sähköiseksi signaaliksi?",
+   "kind": [
+    "concept"
+   ],
+   "answer": "Äänen paineenvaihtelut liikuttavat kalvoa, ja kalvon mukana liikkuvaan kelaan syntyy magneetin vaikutuksesta vaihtojännite.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Mikä osa liikkuu, kun ääni osuu mikrofoniin?"
+   ],
+   "choices": [
+    {
+     "text": "Äänen paineenvaihtelut liikuttavat kalvoa, ja kalvon mukana liikkuvaan kelaan syntyy magneetin vaikutuksesta vaihtojännite.",
+     "feedback": "Oikein. Jännite vaihtelee samassa tahdissa kuin ääni, joten signaali kuvaa ääntä.",
+     "correct": true
+    },
+    {
+     "text": "Vaihtovirta kulkee kelassa, ja magneetti liikuttaa kelaa, joka tiivistää ja harventaa ilmaa.",
+     "feedback": "Tämä on kaiuttimen toimintaperiaate. Mikrofoni toimii päinvastoin."
+    },
+    {
+     "text": "Ääni lämmittää kelaa, ja lämpötilan vaihtelu muuttuu jännitteeksi.",
+     "feedback": "Mikrofonin toiminta perustuu kalvon ja kelan liikkeeseen, ei lämpenemiseen."
+    },
+    {
+     "text": "Kalvo liikuttaa magneettia paikallaan olevan kelan sisään, ja kelaan syntyy tasajännite.",
+     "feedback": "Dynaamisessa mikrofonissa kela liikkuu ja magneetti pysyy paikallaan. Jännite vaihtelee äänen tahdissa."
     }
-  ],
+   ]
+  }
+ ],
   "level2": [
     {
       "id": "fy5-16-L2-01",
@@ -360,8 +393,42 @@
       "answer": 1.0,
       "unit": "h",
       "tolerance": 0.03
+    },
+  {
+   "id": "fy5-16-L2-11",
+   "level": 2,
+   "text": "Kaiuttimen kelaan kytketään vahvistimen sijasta paristo, ja kytkentä jätetään päälle. Mitä kartiolle tapahtuu?",
+   "kind": [
+    "concept",
+    "reasoning"
+   ],
+   "answer": "Se siirtyy yhteen suuntaan ja pysyy siinä, joten jatkuvaa ääntä ei synny.",
+   "unit": "",
+   "tolerance": 0.02,
+   "hints": [
+    "Vaihtuuko paristosta tulevan virran suunta?"
+   ],
+   "choices": [
+    {
+     "text": "Se siirtyy yhteen suuntaan ja pysyy siinä, joten jatkuvaa ääntä ei synny.",
+     "feedback": "Oikein. Tasavirralla voiman suunta ei vaihdu, joten kartio ei värähtele.",
+     "correct": true
+    },
+    {
+     "text": "Se värähtelee tasaisesti, joten kaiuttimesta kuuluu jatkuva matala ääni.",
+     "feedback": "Värähtely vaatii, että voiman suunta vaihtuu. Paristosta tuleva virta kulkee koko ajan samaan suuntaan."
+    },
+    {
+     "text": "Se ei liiku lainkaan, koska magneetti ei vaikuta pariston virtaan.",
+     "feedback": "Magneetti vaikuttaa virralliseen kelaan myös silloin, kun virta on tasavirtaa."
+    },
+    {
+     "text": "Se liikkuu edestakaisin yhä nopeammin, joten äänen korkeus nousee.",
+     "feedback": "Kartio värähtelee samalla taajuudella kuin virta vaihtelee, ja tasavirta ei vaihtele."
     }
-  ],
+   ]
+  }
+ ],
   "level3": [
     {
       "id": "fy5-16-L3-01",

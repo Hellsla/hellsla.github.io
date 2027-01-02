@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b6ec9d4e320ba5fe
+CONTENT-HASH: d7a48fdf18a2ba3e
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the cable power question. The rest stands on the previous PASS.
+- L2-10: naming the contact resistance R_c in the stem matches the symbol used in the hint's context, feedback and solution; nothing else changes.

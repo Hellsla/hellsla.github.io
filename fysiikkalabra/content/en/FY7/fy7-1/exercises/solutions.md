@@ -253,3 +253,8 @@ $$.
 **Substitution:** $B = \sqrt{(15\,\mu\text{T})^2 + (50\,\mu\text{T})^2} = \sqrt{2725}\,\mu\text{T} = 52.2\,\mu\text{T}$ and $I = \tan^{-1}\dfrac{50\,\mu\text{T}}{15\,\mu\text{T}} = \tan^{-1} 3.333 = 73.3^\circ$
 **Answer:** $B = 52\,\mu\text{T}$ and $I = 73^\circ$ below the horizontal, two significant figures like the components read from the figure.
 **Reasonableness:** The vertical component is much greater than the horizontal one, so the field points steeply down and the angle is close to $90^\circ$. The total field is only slightly greater than the larger component $50\,\mu\text{T}$. The values suit southern Finland, where $B \approx 52\,\mu\text{T}$ and $I \approx 74^\circ$. Check: $B\cos I = 52.2\,\mu\text{T} \cdot \cos 73.3^\circ = 15.0\,\mu\text{T}$.
+
+## fy7-1-L2-10
+**Find:** which conclusions about the field line picture are correct
+**Principle:** The direction of a field line is the direction of the field, to which the north end of a compass needle turns. Outside a magnet the lines run from the north pole to the south pole. Where the lines are dense, the field is strong.
+**Model answer:** The lines leave the right end, so the right end is the north pole and the left end the south pole. At point $P$ the lines are denser than at point $Q$, so the field is stronger there. Above the magnet a line runs from the north pole towards the south pole, that is, to the left, and the north end of the needle points in the same direction.

@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 98e15b379987dc02
+CONTENT-HASH: 0123c65bad6731d2
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review of the 121.8 language corrections: one plausibility sentence in solutions.
+- L2-10 feedback: 'Kokonaisheijastuminen on mahdollinen vain, jos valo kulkee rajapinnan takana nopeammin' is correct (necessary condition) and clearer.

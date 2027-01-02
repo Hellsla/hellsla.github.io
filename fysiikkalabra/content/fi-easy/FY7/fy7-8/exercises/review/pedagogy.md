@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2e2dce74259acb03
+CONTENT-HASH: 4910c1547efccf43
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-B 1220 content corrections, items 68–75, delta (fi-easy rows): doorbell voltage sentence.
+- "Lampun pitäisi saada jännitettä koko ajan" removes the jatkuvasti/toistuvasti mismatch in the question; answer still fits.
+- Wording-only delta: no answer disclosed, no level or figure change.

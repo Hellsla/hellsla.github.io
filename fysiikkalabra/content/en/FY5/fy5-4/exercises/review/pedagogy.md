@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 30cf0c8f89b6a45c
+CONTENT-HASH: 8617625dd9161f29
+SCOPE: delta added-exercise from 30cf0c8f89b6a45c base 9c37f44451b9
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+- content/en/FY5/fy5-4/exercises/exercises.json (fy5-4-L1-09) — "Upwards./Downwards." in a top view can be read as towards the sky — "Towards the top of the figure." / "Towards the bottom of the figure."
 
 ## Checked
-- Delta: solutions.md L2-08 now says "centripetal acceleration", matching the task stem, the chapter brief and my earlier polish item.
-- The Principle sentence stays correct and followable: the centre is below the car, so acceleration and net force point down.
-- No "normal acceleration" remains in exercises.json or solutions.md.
+- Earlier Blocking fixed: both tasks and solutions say "centripetal acceleration".
+- L1-09, L2-10: physics, feedback and solutions correct; levels and progression fit.
+- Judged from the packet; no capture opened.

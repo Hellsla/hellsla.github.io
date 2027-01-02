@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 29daf9d00b03ad56
+CONTENT-HASH: 2aebe6f1acbf12bc
 
 ## Blocking
-- none
+none
 
 ## Polish
-- none
+none
 
 ## Checked
-- Batch delta review: Selkeä suomi answer b of fy5-16-L3-05: "koska tasot on annettu kokonaisina desibeleinä" is plain, clearer than "kuten kestossa", and fits the solution (112 dB, vaimennus 8 dB, 1,59 h rounded to 1,6 h).
+- Solution now says the cone moves one way and stays there; agrees with the L2-11 correct option and feedback.

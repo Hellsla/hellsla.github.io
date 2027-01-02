@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 74119c2b16a6e81d
+CONTENT-HASH: a9004fc55c96ff1c
 
 ## Blocking
 None.
@@ -8,7 +8,8 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: only Finnish figures.json keys changed; new keys match, plain-Finnish labels and alt texts still say ampeerimittari/volttimittari, as the exercise text does. No captures; judged from diff and text. The rest stands on the previous PASS.
+- Delta: figure task-loop description (switch lever).
+- Own captures of fy6-1-L1-11 (figure task-loop, feedback, hint, answer, solution) at 360 and 1280 px; no horizontal overflow or KaTeX errors. Description matches the figure.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

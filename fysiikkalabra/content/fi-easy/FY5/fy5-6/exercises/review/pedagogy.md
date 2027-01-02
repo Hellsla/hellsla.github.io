@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 9d3f90f8178528a2
+CONTENT-HASH: fffd08a59ead8d34
+SCOPE: delta added-exercise from 9d3f90f8178528a2 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,4 +9,7 @@ CONTENT-HASH: 9d3f90f8178528a2
 - none
 
 ## Checked
-- Batch delta review: Judged solutions.md L297 "$\pm 4\,\%$:n tarkkuudella": correct inflection, same instruction. Also the 4 "oppilas" -> "opiskelija" segments; the sense is unchanged and tasks, feedback and solutions still agree.
+- fy5-6-L2-10: level 2 model judgement from data; the student has to compare the variation with the mean distance.
+- Data are in the task text; 4 % and 160 % are correct and shown step by step.
+- Distractors and feedback address distinct errors; question is last.
+- No repeat of another task or the worked example.

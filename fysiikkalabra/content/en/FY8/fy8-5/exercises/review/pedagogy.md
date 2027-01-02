@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 534b428f1e892616
+CONTENT-HASH: 92a6785ed1fa4473
+SCOPE: delta added-exercise from ef556c29b8fb9a26 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
-- solutions.md (series-limit task, Reasonableness): "The limit $364.70\,\text{nm}$ is rounded down, like the greatest wavelength of a photon that removes an electron from the shell $n = 2$" brings in a value from another task. Write "$\lambda = 364.70\,\text{nm}$, given as $364\,\text{nm}$, rounded down as for the wavelength that just removes an electron from the shell $n = 2$".
-- solutions.md: "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side. Write "there are three $2\text{p}$ orbitals" (carried over).
 
 ## Checked
-- Delta: the added "a photon of $365\,\text{nm}$ would no longer have enough energy" explains the downward rounding clearly.
-- Delta: string wavelengths $1.6$, $0.80$, $0.53\,\text{m}$ are consistent through parts a to c.
+- Delta fy8-5-L1-10: string analogy, level 1; the figure shows one to three antinodes, is legible and does not give the answer.
+- Delta fy8-5-L2-10: two steps (nodal surfaces to n, then energy difference); 12.1 eV correct; distractors target direction, wrong n and wrong final level.
+- Solutions followable; no repeat; captures unclipped.

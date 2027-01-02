@@ -14,5 +14,10 @@
  "höyry": "steam",
  "lauhde": "condensate",
  "merivesi sisään": "sea water in",
- "merivesi ulos": "sea water out"
+ "merivesi ulos": "sea water out",
+ "Energiavirtakaavio lauhdevoimalaitoksesta, leveydet mittakaavassa. Polttoaineteho 800 MW kulkee vasemmalta oikealle. Häviöt haarautuvat alaspäin: kattilassa 80 MW, lauhduttimessa 400 MW sekä generaattorissa ja muuntajassa 8 MW. Oikealle jatkuva sähkön haara on ilman lukua.": "Energy flow diagram of a condensing power plant, widths to scale. A fuel power of 800 MW flows from left to right. The losses branch off downwards: 80 MW in the boiler, 400 MW in the condenser and 8 MW in the generator and transformer. The electricity branch continuing to the right has no number.",
+ "sähkö": "electricity",
+ "kattila": "boiler",
+ "Energiavirtakaavio ydinvoimalasta, leveydet mittakaavassa. Reaktorin lämpöteho 3000 MW kulkee vasemmalta oikealle. Lauhduttimen häviöhaara alaspäin on ilman lukua. Generaattorin ja muuntajan häviö on 40 MW. Oikealle jatkuva sähkötehon haara on 1030 MW.": "Energy flow diagram of a nuclear power plant, widths to scale. The thermal power of the reactor, 3000 MW, flows from left to right. The loss branch of the condenser, going downwards, has no number. The loss in the generator and transformer is 40 MW. The electric power branch continuing to the right is 1030 MW.",
+ "reaktori ": "reactor "
 }

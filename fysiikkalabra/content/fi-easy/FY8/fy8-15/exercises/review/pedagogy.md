@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 86d1f1fd7d151d28
+CONTENT-HASH: bb122d66e8ce8b0b
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta: the $\Lambda^0$ answer $37{,}841\,\text{MeV}$ agrees with the data, the solution and the stated precision.
-- Spelling fixes (omegabaryoni, vety-ytimeen, antileptoni) are correct.
-- Approved figure descriptions read in plain Finnish and give no task answer.
+- Diff only: fy8-15-L1-11 hint "millaiseksi kvarkiksi" removes the "miksi" (why) ambiguity.
+- The hint still does not give away the answer.
