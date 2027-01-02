@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 159c183f23f6f333
+CONTENT-HASH: 9db4b0cdcf9f0335
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-compact delta review: item 9, per kilogram comparison in L3-03 solution.
+- L1-13: uusi kysymys on selvempi, sopii vaihtoehtoihin ja palautteisiin eikä paljasta oikeaa järjestystä.
+- Suomi ja selkokielisyys: lyhyet virkkeet, sanasto kuten oppitunnilla.

@@ -346,11 +346,35 @@ def lines():
     return f.svg()
 
 
-FIGURES = {"lines": lines, "hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
+def grid_errors():
+    """Task figure: two routes, electricity and heat, with two deliberate errors (a step-down after the plant, no return pipe)."""
+    f = Fig("fy27-errors", 560, "Kaavio, jossa on kaksi reittiä. Sähkön reitti: voimalaitos, sitten muuntaja, joka laskee jännitteen, "
+            "sitten 400 kV:n voimalinja, sitten muuntajat, jotka laskevat jännitteen vaiheittain, ja lopuksi koti, 230 V. Lämmön reitti: "
+            "lämpölaitos, sitten putki, jossa on kuumaa vettä, ja koti.")
+    def box(cx, y, h, *lines, fill=WHITE):
+        f.rect(cx - 132, y, 264, h, fill, INK, 2.5, rx=8)
+        for k, t in enumerate(lines): f.tex(cx, y + h / 2 + (k - (len(lines) - 1) / 2) * 28, t, "middle", w=258, size=22)
+    def down(cx, y1, y2): f.arrow(cx, y1, cx, y2, INK, 3, 13)
+    f.tex(150, 22, r"\text{sähkön reitti}", "middle", w=220); f.tex(450, 22, r"\text{lämmön reitti}", "middle", w=220)
+    L, R = 150, 450
+    box(L, 46, 54, r"\text{voimalaitos}"); down(L, 100, 128)
+    box(L, 128, 84, r"\text{muuntaja}", r"\text{laskee jännitteen}"); down(L, 212, 240)
+    box(L, 240, 54, r"\text{voimalinja } 400\,\text{kV}"); down(L, 294, 322)
+    box(L, 322, 112, r"\text{muuntajat}", r"\text{laskevat jännitteen}", r"\text{vaiheittain}"); down(L, 434, 462)
+    box(L, 462, 70, r"\text{koti } 230\,\text{V}", fill=SAND_LIGHT)
+    box(R, 46, 54, r"\text{lämpölaitos}")
+    f.arrow(R - 40, 100, R - 40, 462, HOT, 7, 24)
+    f.tex(R - 28, 260, r"\text{putki}", "start", w=150, size=22); f.tex(R - 28, 292, r"\text{kuuma vesi}", "start", w=160, size=22)
+    box(R, 462, 70, r"\text{koti}", fill=SAND_LIGHT)
+    return f.svg()
+
+
+FIGURES = {"grid-errors": grid_errors, "lines": lines, "hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
            "opt-loss-01": opt_loss_01, "opt-loss-4": opt_loss_4, "opt-loss-25": opt_loss_25, "opt-loss-50": opt_loss_50,
            "opt-pipe-thin": opt_pipe_thin, "opt-pipe-thick": opt_pipe_thick, "opt-pipe-same": opt_pipe_same, "opt-pipe-none": opt_pipe_none}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "grid-errors": "safe: two routes with two deliberate errors drawn as if correct, no marks on them",
     "sankey": "safe: shows only the shares 96/4 % and 91/9 %, no energies",
     "opt-loss-01": "safe: one option of Ennuste 1 (loss arrow 0,1 % of the energy fed in), no verdict",
     "opt-loss-4": "safe: one option of Ennuste 1 (loss arrow 4 %), no verdict",

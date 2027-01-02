@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0f5c28f0403f5ea1
+CONTENT-HASH: a2d0f83c3d157b32
 
 ## Blocking
 None.
 
 ## Polish
-- lang/en.json (sim legend): still folded into "Assumptions of the model and explanation", beside a second "Assumptions of the model" box.
+None.
 
 ## Checked
-batch delta review: conclusion prompt and reflection wording match the criteria (simulation readings, model values); the summary's friction condition is clear; the darkened orange and brown labels in the figures stay legible and every colour has a text label (fig-3, fig-6, simulation at 390 px).
+batch delta review: the experiment leads now say to press Set up; stated values match each experiment's initial state and locked list.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a313dcf3de6207f6
+CONTENT-HASH: 93593b988ec40c19
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: inquiry.json L272: one torque threshold now separates successful and failed opening attempts; matches the Fr explanation.
+batch delta review: the leads now say Paina *Alkutila* and state the same set values as the initial state; natural Finnish.

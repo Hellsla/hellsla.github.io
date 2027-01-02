@@ -130,7 +130,7 @@
       "type": "experiment",
       "title": "Experiment 1: the pulling angle changes",
       "fbd": "equations",
-      "intro": "Test the predictions. The starting state chooses a pull, a force $F = 100\\,\\text{N}$ and a mass of $20\\,\\text{kg}$, so the weight of the sled is $196\\,\\text{N}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $30^\\circ$ and $60^\\circ$, and each time look at how the arrows of the free-body diagram change.",
+      "intro": "Test the predictions. Press *Set up*: the sled is pulled with a force $F = 100\\,\\text{N}$ and its mass is $20\\,\\text{kg}$, so the weight of the sled is $196\\,\\text{N}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $30^\\circ$ and $60^\\circ$, and each time look at how the arrows of the free-body diagram change.",
       "initial": {
         "tapa": "veto",
         "F": 100,
@@ -204,7 +204,7 @@
       "type": "experiment",
       "title": "Experiment 2: pushing from a handle",
       "optional": true,
-      "intro": "Change pulling to pushing. The starting state chooses a push, a force $F = 100\\,\\text{N}$ and a mass of $20\\,\\text{kg}$. Change the angle and record the normal force at at least two angles.",
+      "intro": "Change pulling to pushing. Press *Set up*: the sled is pushed with a force $F = 100\\,\\text{N}$ and its mass is $20\\,\\text{kg}$. Change the angle and record the normal force at at least two angles.",
       "initial": {
         "tapa": "tyonto",
         "F": 100,

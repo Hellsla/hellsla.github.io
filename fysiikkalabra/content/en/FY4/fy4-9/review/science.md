@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f4adaac6ffab98a7
+CONTENT-HASH: ab908cfaed46585f
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- delta review, B 1220: item 37 (exp-3): in this experiment the cart always stops (locked setting), so "record when the cart has stopped" is possible at every mass; impulse equals m times 2.0 m/s, so it is proportional to the mass. The English says the same as the approved Finnish.
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked. The cart stops against the bumper in experiments 1 and 3; experiment 2 varies the type of collision.

@@ -55,5 +55,7 @@
  "pe": "Fri",
  "la": "Sat",
  "su": "Sun",
- "muu tuotanto (luku pylvään päällä)": "other production (number above the bar)"
+ "muu tuotanto (luku pylvään päällä)": "other production (number above the bar)",
+ "Esimerkkiaineisto yhden kesävuorokauden ajalta. Ylemmässä kuvaajassa neljän voimalan teho: voimala 1 on koko vuorokauden tasan 900 MW. Voimala 2 on yöllä 0, nousee aamulla, on suurimmillaan keskipäivällä noin 300 MW ja laskee illalla nollaan. Voimala 3 on yöllä 200 MW ja nousee aamulla ja illalla 600 MW:iin. Voimala 4 vaihtelee epäsäännöllisesti välillä 50–400 MW. Alemmassa kuvaajassa on sähkön kulutus, jossa on huiput aamulla ja illalla.": "Example data for one summer day. The upper graph shows the power of four power plants: plant 1 stays at 900 MW all day. Plant 2 is at 0 during the night, rises in the morning, is largest at midday, about 300 MW, and falls to zero in the evening. Plant 3 is at 200 MW at night and rises to 600 MW in the morning and in the evening. Plant 4 varies irregularly between 50 and 400 MW. The lower graph shows the electricity consumption, with peaks in the morning and in the evening.",
+ "sähkön kulutus": "electricity consumption"
 }

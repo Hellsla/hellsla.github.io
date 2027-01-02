@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the field weakens as the distance grows",
-      "intro": "The initial state places the compass on the axis of the magnet on the east side ($\\varphi = 0^\\circ$), the north pole of the magnet towards the east and the Earth's field on. Change the distance $r$ and record the direction $\\theta$ of the needle and the field $B_\\text{m}$ of the magnet. Record at least the distances $10\\,\\text{cm}$, $12\\,\\text{cm}$, $14\\,\\text{cm}$ and $20\\,\\text{cm}$.",
+      "intro": "Press *Set up*: the compass is on the axis of the magnet on the east side ($\\varphi = 0^\\circ$), the north pole of the magnet points east and the Earth's field is on. Change the distance $r$ and record the direction $\\theta$ of the needle and the field $B_\\text{m}$ of the magnet. Record at least the distances $10\\,\\text{cm}$, $12\\,\\text{cm}$, $14\\,\\text{cm}$ and $20\\,\\text{cm}$.",
       "initial": {
         "phi": 0,
         "magneetti": "ita",
@@ -192,7 +192,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the direction of the field around the magnet",
-      "intro": "The initial state removes the Earth's field, so the needle shows the direction of the field of the magnet alone. The compass is $14\\,\\text{cm}$ from the middle of the magnet. Move the compass round the magnet by changing the direction $\\varphi$ and record the direction of the needle. Record at least the directions $0^\\circ$, $45^\\circ$, $90^\\circ$, $135^\\circ$ and $180^\\circ$. It is worth keeping the field lines visible.",
+      "intro": "Press *Set up*: the Earth's field is removed, so the needle shows the direction of the field of the magnet alone. The compass is $14\\,\\text{cm}$ from the middle of the magnet. Move the compass round the magnet by changing the direction $\\varphi$ and record the direction of the needle. Record at least the directions $0^\\circ$, $45^\\circ$, $90^\\circ$, $135^\\circ$ and $180^\\circ$. It is worth keeping the field lines visible.",
       "initial": {
         "r": 14,
         "magneetti": "ita",

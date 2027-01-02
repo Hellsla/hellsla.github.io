@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5f83a0090b695593
+CONTENT-HASH: 2032c220fbaf35eb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] inquiry.json, experiment 2 — "19 m/s eli lähellä rajaa" — "19 m/s, joka on lähellä rajaa".
 
 ## Checked
-- Batch delta review: inquiry.json model note L133, "piirretty suurennettuina rataan nähden": correct and clear.
+batch delta review: both/all experiment cards at 390 px (exp-*-390-1): changed Finnish natural, wraps cleanly, "Paina Alkutila" matches the visible button.

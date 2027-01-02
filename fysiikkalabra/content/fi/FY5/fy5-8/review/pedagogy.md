@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 137319501fc5b081
+CONTENT-HASH: e5ef273a4f324c0c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: lesson.md L117: spring-constant scale examples (car suspension, toy spring).
+batch delta review: the leads now say Paina *Alkutila* and state the same set values as the initial state; natural Finnish.

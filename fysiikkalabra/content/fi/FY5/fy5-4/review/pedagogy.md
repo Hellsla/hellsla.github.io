@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5f83a0090b695593
+CONTENT-HASH: 2032c220fbaf35eb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: inquiry.json L133: simulation description on enlarged car and arrows; clear.
+batch delta review: the leads now say Paina *Alkutila* and state the same set values as the initial state; natural Finnish.

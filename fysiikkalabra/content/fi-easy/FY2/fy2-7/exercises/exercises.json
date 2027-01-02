@@ -115,6 +115,39 @@
       "hints": [
         "Arvo löytyy MAFY-taulukosta, taulukon nimi on *Yksikkömuunnoksia*."
       ]
+    },
+    {
+      "id": "fy2-7-L1-10",
+      "level": 1,
+      "text": "Kaukana oleva voimalaitos tuottaa sähköä, ja sähkö siirretään kotiin. Missä järjestyksessä sähkö kulkee näiden osien läpi?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "voimalaitos → jännitettä nostava muuntaja → kantaverkon voimalinja → jännitettä laskevat muuntajat → kodin pistorasia",
+          "feedback": "Oikein.",
+          "correct": true
+        },
+        {
+          "text": "voimalaitos → jännitettä laskeva muuntaja → kantaverkon voimalinja → jännitettä nostavat muuntajat → kodin pistorasia",
+          "feedback": "Pitkää siirtomatkaa varten jännite nostetaan, ei lasketa."
+        },
+        {
+          "text": "voimalaitos → kantaverkon voimalinja → jännitettä nostava muuntaja → kodin pistorasia",
+          "feedback": "Jännite pitää nostaa ennen pitkää siirtomatkaa ja laskea ennen kotia."
+        },
+        {
+          "text": "voimalaitos → kaukolämpöputki → jännitettä laskeva muuntaja → kodin pistorasia",
+          "feedback": "Kaukolämpöputkessa kulkee kuumaa vettä, ei sähköä."
+        }
+      ],
+      "answer": "voimalaitos → jännitettä nostava muuntaja → kantaverkon voimalinja → jännitettä laskevat muuntajat → kodin pistorasia",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Millä jännitteellä sähkö kannattaa siirtää pitkä matka? Mikä jännite on pistorasiassa?"
+      ]
     }
   ],
   "level2": [
@@ -449,6 +482,51 @@
           "text": "Tunnissa on $3600\\,\\text{s}$. Siksi $1\\,\\text{kWh}$ on $3600\\,\\text{J}$ ja kerroin on $3600\\,\\text{J/kWh}$.",
           "feedback": "Tunnin sekunnit antavat vasta wattitunnin: $1\\,\\text{Wh} = 3600\\,\\text{J}$. Kilowattitunti on tuhat kertaa enemmän, $3{,}6\\cdot10^{6}\\,\\text{J}$. Tulo $4380\\cdot 3600\\,\\text{J} = 1{,}6\\cdot10^{7}\\,\\text{J}$ olisi vain tuhannesosa oikeasta."
         }
+      ]
+    },
+    {
+      "id": "fy2-7-L2-12",
+      "level": 2,
+      "text": "Yhteistuotantolaitos tekee samasta polttoaineesta sekä sähköä että lämpöä. Piirrä kaavio, joka näyttää, miten sähkö ja lämpö siirtyvät laitokselta kaupungissa olevaan kotiin. Merkitse, missä jännitettä muutetaan, miten lämpöä kuljetetaan ja missä energiaa siirtyy lämpönä ympäristöön.",
+      "kind": [
+        "model"
+      ],
+      "answer": "Sähkön reitti: laitos → jännitettä nostava muuntaja → voimalinja → jännitettä laskevat muuntajat → kodin pistorasia. Lämmön reitti: laitos → kaukolämmön menoputki (kuuma vesi) → kodin lämmönvaihdin tai lämmitysjärjestelmä → paluuputki (jäähtynyt vesi) → laitos. Lämpöä siirtyy ympäristöön voimalinjoista, muuntajista ja putkista. Voit myös merkitä, että lämpöä siirtyy ympäristöön laitoksella, esimerkiksi savukaasujen mukana. Sekin on oikein.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Piirrä kaksi reittiä: toinen sähkölle ja toinen kuumalle vedelle. Mitä vedelle tapahtuu, kun se on antanut lämpöä pois?"
+      ]
+    },
+    {
+      "id": "fy2-7-L2-13",
+      "level": 2,
+      "text": "Kaaviossa on kaksi virhettä. Etsi virheet ja selitä, miten kaavio pitää korjata.",
+      "kind": [
+        "error",
+        "concept"
+      ],
+      "figure": "fy2-7/grid-errors",
+      "answer": "Ensimmäinen virhe: voimalaitoksen jälkeisen muuntajan pitää nostaa jännite. Silloin sähkö voidaan siirtää pitkä matka korkealla jännitteellä. Toinen virhe: kodista pitää mennä paluuputki lämpölaitokselle. Sitä pitkin jäähtynyt vesi virtaa takaisin lämmitettäväksi.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Seuraa kumpaakin reittiä alusta loppuun. Tarkista jokaisessa kohdassa, voisiko järjestelmä oikeasti toimia näin."
+      ]
+    },
+    {
+      "id": "fy2-7-L2-14",
+      "level": 2,
+      "text": "Tuulipuisto on $150\\,\\text{km}$:n päässä kaupungista. Suunnittelija ehdottaa, että sähkö siirretään koko matka $20\\,\\text{kV}$:n jännitteellä. Silloin tuulipuistoon ei tarvittaisi suurta muuntajaa. Selitä, miksi sähkö kannattaa siirtää selvästi korkeammalla jännitteellä. Miksi korkeaa jännitettä ei kuitenkaan viedä koteihin asti?",
+      "kind": [
+        "reasoning",
+        "concept"
+      ],
+      "answer": "Jos sama teho siirretään $20\\,\\text{kV}$:n jännitteellä, virran pitää olla paljon suurempi kuin esimerkiksi $110\\,\\text{kV}$:n jännitteellä. Suuri virta lämmittää samanlaisia johtoja paljon enemmän. Siksi paljon suurempi osa energiasta siirtyy lämpönä ympäristöön kuin korkealla jännitteellä. Korkealla jännitteellä virta ja häviöt jäävät pienemmiksi. Kodin laitteet on suunniteltu $230\\,\\text{V}$:n jännitteelle. Sekin voi olla hengenvaarallinen. Kymmenien tai satojen kilovolttien jännite vaatisi kotiin kuitenkin paljon paksummat eristeet ja pitkät suojaetäisyydet. Siksi jännitettä lasketaan muuntajilla ennen käyttäjää.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Mitä johtimessa tapahtuu, kun siinä kulkee suuri sähkövirta?"
       ]
     }
   ],

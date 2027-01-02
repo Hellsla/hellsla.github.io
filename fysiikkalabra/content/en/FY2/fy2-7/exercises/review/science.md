@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1fe253a02bd45eae
+CONTENT-HASH: 604e3e68255fc2ad
+SCOPE: delta added-exercise from 6437732b6a5d7b8c base 1570e6eddaa6
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json, L2-11, correct reason — "When the time is in hours, E = Pt gives kilowatt-hours" also needs the power in kilowatts; the task gives it so (C, repeated).
+None.
 
 ## Checked
-- Delta judged: L2-06 and L2-11 solution lines and the mistake hints in exercises.json.
-- L2-06: ratio 4.0 at every doubling; 0.25 : 4.0 = 0.0625 MW; 16 : 0.0625 = 256 = 16². The new wording "divided by k" is right.
-- L2-11: 4380 kWh = 15.8 GJ, about 16 GJ; extremes 7.9 and 28 GJ. The earlier remark is corrected.
-- Hint values recomputed: 20; 14.4; 104.17; 5; 95.2; 120; 960; 960 and 768; 10.65; 22.5 and 10; 18; 1314; 6; 3.675. Each comes from the mistake its hint describes.
-- No hint value lies inside its answer's tolerance.
-- The rest of the set was not judged again.
-- Hash the same at the start and at the end.
+- Delta judged: L1-10, L2-12, L2-13, L2-14; figure grid-errors opened in English.
+- L1-10: step-up, line, step-down is the only correct order; the feedback of each distractor is right.
+- L2-12: the routes, the closed water circuit and the losses on both routes are right; criteria match the task.
+- L2-13: the figure has exactly the two errors meant (step-down before the 400 kV line, no return pipe).
+- L2-14: for the same power 110 kV against 20 kV means a current 5.5 times smaller, in similar wires about 30 times less heating; "much more" is right and stays qualitative, within scope.
+- L2-14: conditions "same power" and "similar wires" are stated; 230 V is rightly called deadly.
+- No numeric answers. Hash the same at the start and the end.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e63d43007f11d512
+CONTENT-HASH: 993b53b8ce2a6710
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: every changed segment judged from the diff (inquiry instruction naming the readings to record); wording only, no capture opened.
+batch delta review: koe-2-390-1 (split sentences) and the other experiment cards at 390 px: wraps cleanly, maths intact, natural.

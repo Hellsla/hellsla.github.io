@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0f5c28f0403f5ea1
+CONTENT-HASH: a2d0f83c3d157b32
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: sim-390, fig-1–6, fig-row-1280, theory with summary area at 390 px, opened conclusion with model answer. The restyled figures read well at 390 px.
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button; figure captures (fig-*-390) for the changed figures and labels: legible, English labels, nothing clipped.
