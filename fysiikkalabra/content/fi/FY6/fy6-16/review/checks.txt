@@ -5,7 +5,7 @@ ok   build
 ok   inquiry (52 passed, 0 failed)
 ok   answer positions
 ok   layout 360 px
-FAIL layout 390 px
+ok   layout 390 px
 ok   layout 768 px
 ok   layout 1280 px
 browser for the layout: mcr.microsoft.com/playwright/python:v1.65.0-noble
