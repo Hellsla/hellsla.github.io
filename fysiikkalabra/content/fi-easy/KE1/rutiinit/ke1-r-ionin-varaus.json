@@ -1,0 +1,173 @@
+{
+ "v": 1,
+ "nimi": "Tyypillisen ionin varaus",
+ "variantit": {
+  "ryhma1": {
+   "tilanne": {
+    "li": "Litium kuuluu ryhmään $1$.",
+    "na": "Natrium kuuluu ryhmään $1$.",
+    "k": "Kalium kuuluu ryhmään $1$."
+   },
+   "kysymys": {
+    "li": "Minkä ionin litiumatomi tyypillisesti muodostaa?",
+    "na": "Minkä ionin natriumatomi tyypillisesti muodostaa?",
+    "k": "Minkä ionin kaliumatomi tyypillisesti muodostaa?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "li": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $1$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $1$ ja $2$ ulkoelektroneja on yhtä monta kuin ryhmän numero: $1$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun litiumatomi luovuttaa yhden elektronin, se saa heliumin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{Li+}$.",
+     "**Järkevyys.** Metalli muodostaa positiivisen ionin."
+    ],
+    "na": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $1$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $1$ ja $2$ ulkoelektroneja on yhtä monta kuin ryhmän numero: $1$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun natriumatomi luovuttaa yhden elektronin, se saa neonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{Na+}$.",
+     "**Järkevyys.** Metalli muodostaa positiivisen ionin."
+    ],
+    "k": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $1$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $1$ ja $2$ ulkoelektroneja on yhtä monta kuin ryhmän numero: $1$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun kaliumatomi luovuttaa yhden elektronin, se saa argonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{K+}$.",
+     "**Järkevyys.** Metalli muodostaa positiivisen ionin."
+    ]
+   }
+  },
+  "ryhma2": {
+   "tilanne": {
+    "mg": "Magnesium kuuluu ryhmään $2$."
+   },
+   "kysymys": {
+    "mg": "Minkä ionin magnesiumatomi tyypillisesti muodostaa?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "mg": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $2$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $1$ ja $2$ ulkoelektroneja on yhtä monta kuin ryhmän numero: $2$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun magnesiumatomi luovuttaa $2$ elektronia, se saa neonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{Mg^{2+}}$.",
+     "**Järkevyys.** Metalli muodostaa positiivisen ionin."
+    ]
+   }
+  },
+  "ryhma13": {
+   "tilanne": {
+    "al": "Alumiini kuuluu ryhmään $13$."
+   },
+   "kysymys": {
+    "al": "Minkä ionin alumiiniatomi tyypillisesti muodostaa?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "al": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $13$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $13$–$17$ ulkoelektroneja on ryhmän numero miinus $10$: $13-10=3$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun alumiiniatomi luovuttaa $3$ elektronia, se saa neonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{Al^{3+}}$.",
+     "**Järkevyys.** Metalli muodostaa positiivisen ionin."
+    ]
+   }
+  },
+  "ryhma16": {
+   "tilanne": {
+    "o": "Happi kuuluu ryhmään $16$."
+   },
+   "kysymys": {
+    "o": "Minkä ionin happiatomi tyypillisesti muodostaa?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "o": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $16$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $13$–$17$ ulkoelektroneja on ryhmän numero miinus $10$: $16-10=6$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun happiatomi vastaanottaa $2$ elektronia, se saa neonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{O^{2-}}$.",
+     "**Järkevyys.** Epämetalli muodostaa negatiivisen ionin."
+    ]
+   }
+  },
+  "ryhma17": {
+   "tilanne": {
+    "f": "Fluori kuuluu ryhmään $17$.",
+    "cl": "Kloori kuuluu ryhmään $17$."
+   },
+   "kysymys": {
+    "f": "Minkä ionin fluoriatomi tyypillisesti muodostaa?",
+    "cl": "Minkä ionin klooriatomi tyypillisesti muodostaa?"
+   },
+   "vaihtoehdot": {
+    "plus1": "$\\ce{X+}$",
+    "plus2": "$\\ce{X^{2+}}$",
+    "plus3": "$\\ce{X^{3+}}$",
+    "miinus1": "$\\ce{X^{-}}$",
+    "miinus2": "$\\ce{X^{2-}}$"
+   },
+   "ratkaisu": {
+    "f": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $17$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $13$–$17$ ulkoelektroneja on ryhmän numero miinus $10$: $17-10=7$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun fluoriatomi vastaanottaa yhden elektronin, se saa neonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{F^{-}}$.",
+     "**Järkevyys.** Epämetalli muodostaa negatiivisen ionin."
+    ],
+    "cl": [
+     "**Annettu ja kysytty.** Annettu: alkuaineen ryhmä $17$. Kysytty: atomin tyypillinen ioni.",
+     "**Periaate.** Pääryhmän atomi luovuttaa tai vastaanottaa usein elektroneja. Näin se saa lähimmän jalokaasun elektronirakenteen.",
+     "**Kaava.** Ryhmissä $13$–$17$ ulkoelektroneja on ryhmän numero miinus $10$: $17-10=7$.",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuttaa.",
+     "**Sijoitus.** Kun klooriatomi vastaanottaa yhden elektronin, se saa argonin elektronirakenteen.",
+     "**Vastaus.** Ioni on $\\ce{Cl^{-}}$.",
+     "**Järkevyys.** Epämetalli muodostaa negatiivisen ionin."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "merkki": "Tarkista, luovuttaako vai vastaanottaako atomi elektroneja, kun se saa lähimmän jalokaasun rakenteen.",
+  "suuruus": "Laske, montako elektronia atomin pitää luovuttaa tai vastaanottaa, jotta se saa lähimmän jalokaasun rakenteen."
+ }
+}

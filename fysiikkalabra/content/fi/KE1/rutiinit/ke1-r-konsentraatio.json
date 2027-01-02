@@ -1,0 +1,115 @@
+{
+ "v": 1,
+ "nimi": "Konsentraatio",
+ "variantit": {
+  "ainemaarasta": {
+   "tilanne": {
+    "nacl": "Liuosta on ${{V}}\\,\\textsf{ml}$, ja siinä on ${{n}}\\,\\text{mol}$ natriumkloridia $\\ce{NaCl}$.",
+    "glukoosi": "Liuosta on ${{V}}\\,\\textsf{ml}$, ja siinä on ${{n}}\\,\\text{mol}$ glukoosia $\\ce{C6H12O6}$.",
+    "naoh": "Liuosta on ${{V}}\\,\\textsf{ml}$, ja siinä on ${{n}}\\,\\text{mol}$ natriumhydroksidia $\\ce{NaOH}$.",
+    "kno3": "Liuosta on ${{V}}\\,\\textsf{ml}$, ja siinä on ${{n}}\\,\\text{mol}$ kaliumnitraattia $\\ce{KNO3}$."
+   },
+   "kysymys": {
+    "nacl": "Mikä on natriumkloridin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "glukoosi": "Mikä on glukoosin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "naoh": "Mikä on natriumhydroksidin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "kno3": "Mikä on kaliumnitraatin konsentraatio? Ilmoita vastaus yksikössä mol/l."
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Annettu ja kysytty.** Annettu: $n(\\ce{NaCl})={{n}}\\,\\text{mol}$ ja $V={{V}}\\,\\textsf{ml}$. Kysytty: $c(\\ce{NaCl})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta.",
+     "**Kaava.** $c(\\ce{NaCl})=\\dfrac{n(\\ce{NaCl})}{V}$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, joten $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $c(\\ce{NaCl})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Vastaus.** $c(\\ce{NaCl})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Liuosta on alle $1\\,\\textsf{l}$, joten konsentraation lukuarvo on suurempi kuin ainemäärän."
+    ],
+    "glukoosi": [
+     "**Annettu ja kysytty.** Annettu: $n(\\ce{C6H12O6})={{n}}\\,\\text{mol}$ ja $V={{V}}\\,\\textsf{ml}$. Kysytty: $c(\\ce{C6H12O6})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta.",
+     "**Kaava.** $c(\\ce{C6H12O6})=\\dfrac{n(\\ce{C6H12O6})}{V}$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, joten $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $c(\\ce{C6H12O6})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Vastaus.** $c(\\ce{C6H12O6})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Liuosta on alle $1\\,\\textsf{l}$, joten konsentraation lukuarvo on suurempi kuin ainemäärän."
+    ],
+    "naoh": [
+     "**Annettu ja kysytty.** Annettu: $n(\\ce{NaOH})={{n}}\\,\\text{mol}$ ja $V={{V}}\\,\\textsf{ml}$. Kysytty: $c(\\ce{NaOH})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta.",
+     "**Kaava.** $c(\\ce{NaOH})=\\dfrac{n(\\ce{NaOH})}{V}$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, joten $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $c(\\ce{NaOH})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Vastaus.** $c(\\ce{NaOH})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Liuosta on alle $1\\,\\textsf{l}$, joten konsentraation lukuarvo on suurempi kuin ainemäärän."
+    ],
+    "kno3": [
+     "**Annettu ja kysytty.** Annettu: $n(\\ce{KNO3})={{n}}\\,\\text{mol}$ ja $V={{V}}\\,\\textsf{ml}$. Kysytty: $c(\\ce{KNO3})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta.",
+     "**Kaava.** $c(\\ce{KNO3})=\\dfrac{n(\\ce{KNO3})}{V}$",
+     "**Muunnokset.** Tilavuus muunnetaan litroiksi: $1\\,\\textsf{l}=1000\\,\\textsf{ml}$, joten $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Sijoitus.** $c(\\ce{KNO3})=\\dfrac{ {{n}}\\,\\text{mol} }{ {{V}}\\cdot 10^{-3}\\,\\textsf{l} }$",
+     "**Vastaus.** $c(\\ce{KNO3})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Liuosta on alle $1\\,\\textsf{l}$, joten konsentraation lukuarvo on suurempi kuin ainemäärän."
+    ]
+   }
+  },
+  "massasta": {
+   "tilanne": {
+    "nacl": "Veteen on liuotettu ${{m}}\\,\\text{g}$ natriumkloridia $\\ce{NaCl}$, ja liuosta on ${{V}}\\,\\textsf{l}$.",
+    "glukoosi": "Veteen on liuotettu ${{m}}\\,\\text{g}$ glukoosia $\\ce{C6H12O6}$, ja liuosta on ${{V}}\\,\\textsf{l}$.",
+    "naoh": "Veteen on liuotettu ${{m}}\\,\\text{g}$ natriumhydroksidia $\\ce{NaOH}$, ja liuosta on ${{V}}\\,\\textsf{l}$.",
+    "kno3": "Veteen on liuotettu ${{m}}\\,\\text{g}$ kaliumnitraattia $\\ce{KNO3}$, ja liuosta on ${{V}}\\,\\textsf{l}$."
+   },
+   "kysymys": {
+    "nacl": "Mikä on natriumkloridin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "glukoosi": "Mikä on glukoosin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "naoh": "Mikä on natriumhydroksidin konsentraatio? Ilmoita vastaus yksikössä mol/l.",
+    "kno3": "Mikä on kaliumnitraatin konsentraatio? Ilmoita vastaus yksikössä mol/l."
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{NaCl})={{m}}\\,\\text{g}$ ja $V={{V}}\\,\\textsf{l}$. Kysytty: $c(\\ce{NaCl})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta. Massasta saadaan ensin ainemäärä.",
+     "**Kaava.** $c(\\ce{NaCl})=\\dfrac{n(\\ce{NaCl})}{V}$ $n(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})}$ $c(\\ce{NaCl})=\\dfrac{m(\\ce{NaCl})}{M(\\ce{NaCl})\\cdot V}$",
+     "**Muunnokset.** Tilavuus on jo litroina.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaCl}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 35{,}45\\,\\text{g/mol} \\\\ &= 58{,}44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaCl}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{58{,}44\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Vastaus.** $c(\\ce{NaCl})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Konsentraatio kertaa tilavuus kertaa moolimassa antaa takaisin massan ${{m}}\\,\\text{g}$."
+    ],
+    "glukoosi": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{C6H12O6})={{m}}\\,\\text{g}$ ja $V={{V}}\\,\\textsf{l}$. Kysytty: $c(\\ce{C6H12O6})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta. Massasta saadaan ensin ainemäärä.",
+     "**Kaava.** $c(\\ce{C6H12O6})=\\dfrac{n(\\ce{C6H12O6})}{V}$ $n(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})}$ $c(\\ce{C6H12O6})=\\dfrac{m(\\ce{C6H12O6})}{M(\\ce{C6H12O6})\\cdot V}$",
+     "**Muunnokset.** Tilavuus on jo litroina.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 180{,}156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{C6H12O6}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{180{,}156\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Vastaus.** $c(\\ce{C6H12O6})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Konsentraatio kertaa tilavuus kertaa moolimassa antaa takaisin massan ${{m}}\\,\\text{g}$."
+    ],
+    "naoh": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{NaOH})={{m}}\\,\\text{g}$ ja $V={{V}}\\,\\textsf{l}$. Kysytty: $c(\\ce{NaOH})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta. Massasta saadaan ensin ainemäärä.",
+     "**Kaava.** $c(\\ce{NaOH})=\\dfrac{n(\\ce{NaOH})}{V}$ $n(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})}$ $c(\\ce{NaOH})=\\dfrac{m(\\ce{NaOH})}{M(\\ce{NaOH})\\cdot V}$",
+     "**Muunnokset.** Tilavuus on jo litroina.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NaOH}) &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &= 39{,}998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{NaOH}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{39{,}998\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Vastaus.** $c(\\ce{NaOH})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Konsentraatio kertaa tilavuus kertaa moolimassa antaa takaisin massan ${{m}}\\,\\text{g}$."
+    ],
+    "kno3": [
+     "**Annettu ja kysytty.** Annettu: $m(\\ce{KNO3})={{m}}\\,\\text{g}$ ja $V={{V}}\\,\\textsf{l}$. Kysytty: $c(\\ce{KNO3})$.",
+     "**Periaate.** Konsentraatio kertoo, montako moolia liuennutta ainetta on litrassa liuosta. Massasta saadaan ensin ainemäärä.",
+     "**Kaava.** $c(\\ce{KNO3})=\\dfrac{n(\\ce{KNO3})}{V}$ $n(\\ce{KNO3})=\\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})}$ $c(\\ce{KNO3})=\\dfrac{m(\\ce{KNO3})}{M(\\ce{KNO3})\\cdot V}$",
+     "**Muunnokset.** Tilavuus on jo litroina.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{KNO3}) &= 39{,}10\\,\\text{g/mol} \\\\ &\\quad + 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 101{,}11\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & c(\\ce{KNO3}) \\\\ &= \\dfrac{{{m}}\\,\\text{g}}{101{,}11\\,\\text{g/mol}\\cdot {{V}}\\,\\textsf{l}} \\end{aligned}$$",
+     "**Vastaus.** $c(\\ce{KNO3})\\approx {{a}}\\,\\text{mol/}\\textsf{l}$. Vastauksessa on $3$ merkitsevää numeroa, kuten lähtöarvoissa.",
+     "**Järkevyys.** Konsentraatio kertaa tilavuus kertaa moolimassa antaa takaisin massan ${{m}}\\,\\text{g}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "millilitrat": "Muunna millilitrat litroiksi ennen jakamista.",
+  "kertolasku": "Kerroit ainemäärän tilavuudella. Konsentraatio saadaan jakamalla ainemäärä tilavuudella.",
+  "moolimassa": "Tämä on massa litraa kohti. Muunna massa ensin ainemääräksi."
+ }
+}

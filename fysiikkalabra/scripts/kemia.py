@@ -97,10 +97,11 @@ def _local(html, own, subtitle_from, subtitle_to):
 MHCHEM = "vendor/katex/contrib/mhchem.min.js"   # \ce{…} and \pu{…}: chemistry pages only; the same KaTeX version as katex.min.js
 
 
-def _with_mhchem(html):
-    """mhchem right after KaTeX on a page that loads it, before auto-render typesets the page."""
+def _with_mhchem(html, count=1):
+    """mhchem right after KaTeX on a page that loads it, before auto-render typesets the page (count 0: after every load of KaTeX, for a
+    page that loads it twice, as the routine page does: the second load would otherwise drop \\ce)."""
     return re.sub(r'<script src="((?:\.\./)*)vendor/katex/katex\.min\.js"></script>',
-                  lambda m: f'{m.group(0)}<script src="{m.group(1)}{MHCHEM}"></script>', html, count=1)
+                  lambda m: f'{m.group(0)}<script src="{m.group(1)}{MHCHEM}"></script>', html, count=count)
 
 
 def _own(d):
@@ -119,6 +120,17 @@ def write_lesson(b, site, name, html):
     try: html = b.rebase(html.replace(f'"{url}{name}"', f'"{b.URL}{name}"'))   # canonical and og:url
     finally: b.UP, b.URL = up, url
     (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"]))), encoding="utf-8")
+
+
+def write_rutiini(b, name, render):
+    """A KE module's routine page into the language's ke/: `render(up)` makes the finished page with the links of that folder."""
+    d = load(); s = d["_site"] if b.T.lang == "fi" else b.COURSES[TR_SITE]
+    up, url = b.UP, b.URL
+    out = b.OUTS[b.T.lang] / FOLDER; out.mkdir(exist_ok=True)
+    b.UP, b.URL = up + "../", url + FOLDER + "/"
+    try: html = render(b.UP)
+    finally: b.UP, b.URL = up, url
+    (out / name).write_text(_with_mhchem(_local(html, _own(d), b.esc(b.T("site.subtitle")), b.esc(s["subtitle"])), 0), encoding="utf-8")
 
 
 def build(b, site, lang="fi", built=None, cards=None, exams=None, practices=None, rutiinit=(), rutiini_links=None):

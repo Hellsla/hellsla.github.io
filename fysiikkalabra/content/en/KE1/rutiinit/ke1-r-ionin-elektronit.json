@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "nimi": "Electrons of an ion",
+ "variantit": {
+  "elektronit": {
+   "tilanne": {
+    "li": "The atomic number of lithium is ${{Z}}$. A lithium atom forms the ion $\\ce{Li+}$.",
+    "o": "The atomic number of oxygen is ${{Z}}$. A oxygen atom forms the ion $\\ce{O^{2-}}$.",
+    "f": "The atomic number of fluorine is ${{Z}}$. A fluorine atom forms the ion $\\ce{F^{-}}$.",
+    "na": "The atomic number of sodium is ${{Z}}$. A sodium atom forms the ion $\\ce{Na+}$.",
+    "mg": "The atomic number of magnesium is ${{Z}}$. A magnesium atom forms the ion $\\ce{Mg^{2+}}$.",
+    "al": "The atomic number of aluminium is ${{Z}}$. A aluminium atom forms the ion $\\ce{Al^{3+}}$.",
+    "s": "The atomic number of sulfur is ${{Z}}$. A sulfur atom forms the ion $\\ce{S^{2-}}$.",
+    "cl": "The atomic number of chlorine is ${{Z}}$. A chlorine atom forms the ion $\\ce{Cl^{-}}$.",
+    "k": "The atomic number of potassium is ${{Z}}$. A potassium atom forms the ion $\\ce{K+}$.",
+    "fe2": "The atomic number of iron is ${{Z}}$. A iron atom forms the ion $\\ce{Fe^{2+}}$.",
+    "fe3": "The atomic number of iron is ${{Z}}$. A iron atom forms the ion $\\ce{Fe^{3+}}$.",
+    "cu": "The atomic number of copper is ${{Z}}$. A copper atom forms the ion $\\ce{Cu^{2+}}$.",
+    "zn": "The atomic number of zinc is ${{Z}}$. A zinc atom forms the ion $\\ce{Zn^{2+}}$."
+   },
+   "kysymys": "How many electrons does the ion have?",
+   "ratkaisu": {
+    "li": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+1$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+1$, so the atom has given away $1$ electron.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "o": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=-2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=-2$, so the atom has gained $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(-2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A negative ion has more electrons than protons: ${{a}}>{{Z}}$."
+    ],
+    "f": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=-1$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=-1$, so the atom has gained $1$ electron.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(-1)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A negative ion has more electrons than protons: ${{a}}>{{Z}}$."
+    ],
+    "na": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+1$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+1$, so the atom has given away $1$ electron.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "mg": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+2$, so the atom has given away $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "al": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+3$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+3$, so the atom has given away $3$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+3)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "s": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=-2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=-2$, so the atom has gained $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(-2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A negative ion has more electrons than protons: ${{a}}>{{Z}}$."
+    ],
+    "cl": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=-1$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=-1$, so the atom has gained $1$ electron.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(-1)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A negative ion has more electrons than protons: ${{a}}>{{Z}}$."
+    ],
+    "k": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+1$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+1$, so the atom has given away $1$ electron.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+1)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "fe2": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+2$, so the atom has given away $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "fe3": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+3$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+3$, so the atom has given away $3$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+3)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "cu": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+2$, so the atom has given away $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ],
+    "zn": [
+     "**Given and asked.** Given: atomic number $Z={{Z}}$ and charge number of the ion $q=+2$. Asked: the number of electrons $N_\\text{e}$.",
+     "**Principle.** A neutral atom has $Z$ electrons. The charge number of the ion is $q=+2$, so the atom has given away $2$ electrons.",
+     "**Formula.** $N_\\text{e}=Z-q$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $N_\\text{e}=Z-q={{Z}}-(+2)$",
+     "**Answer.** $N_\\text{e}={{a}}$. The ion has ${{a}}$ electrons. A count is exact.",
+     "**Reasonableness.** A positive ion has fewer electrons than protons: ${{a}}<{{Z}}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "suunta": "You changed the number of electrons in the wrong direction. A positive ion has given away electrons, a negative ion has gained them.",
+  "atomi": "This is the number of electrons of the neutral atom. An ion has fewer or more of them, as many as its charge."
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "nimi": "Molar mass of a compound",
+ "variantit": {
+  "ilman-sulkuja": {
+   "tilanne": {
+    "h2o": "Calculate the molar mass of water $\\ce{H2O}$.",
+    "nh3": "Calculate the molar mass of ammonia $\\ce{NH3}$.",
+    "ch4": "Calculate the molar mass of methane $\\ce{CH4}$.",
+    "etanoli": "Calculate the molar mass of ethanol $\\ce{C2H5OH}$.",
+    "askorbiini": "Calculate the molar mass of ascorbic acid $\\ce{C6H8O6}$.",
+    "nahco3": "Calculate the molar mass of sodium hydrogen carbonate $\\ce{NaHCO3}$.",
+    "kno3": "Calculate the molar mass of potassium nitrate $\\ce{KNO3}$.",
+    "mgcl2": "Calculate the molar mass of magnesium chloride $\\ce{MgCl2}$.",
+    "na2so4": "Calculate the molar mass of sodium sulfate $\\ce{Na2SO4}$.",
+    "kofeiini": "Calculate the molar mass of caffeine $\\ce{C8H10N4O2}$."
+   },
+   "kysymys": "Give the answer in $\\text{g/mol}$.",
+   "ratkaisu": {
+    "h2o": [
+     "**Given and asked.** Given: the formula $\\ce{H2O}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{H2O})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "nh3": [
+     "**Given and asked.** Given: the formula $\\ce{NH3}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3\\cdot M(\\ce{H}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{NH3}) &= 14.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 1.008\\,\\text{g/mol} \\\\ &= 17.034\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{NH3})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "ch4": [
+     "**Given and asked.** Given: the formula $\\ce{CH4}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} M(\\ce{CH4}) &= M(\\ce{C}) + 4\\cdot M(\\ce{H}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{CH4}) &= 12.01\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 1.008\\,\\text{g/mol} \\\\ &= 16.042\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{CH4})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "etanoli": [
+     "**Given and asked.** Given: the formula $\\ce{C2H5OH}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{C2H5OH}) \\\\ &= 2\\cdot M(\\ce{C}) + 6\\cdot M(\\ce{H}) \\\\ &\\quad + M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{C2H5OH}) \\\\ &= 2\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 46.068\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{C2H5OH})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "askorbiini": [
+     "**Given and asked.** Given: the formula $\\ce{C6H8O6}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{C6H8O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 8\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{C6H8O6}) \\\\ &= 6\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 8\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 176.124\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{C6H8O6})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "nahco3": [
+     "**Given and asked.** Given: the formula $\\ce{NaHCO3}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{NaHCO3}) \\\\ &= M(\\ce{Na}) + M(\\ce{H}) \\\\ &\\quad + M(\\ce{C}) + 3\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{NaHCO3}) \\\\ &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &\\quad + 12.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 84.008\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{NaHCO3})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "kno3": [
+     "**Given and asked.** Given: the formula $\\ce{KNO3}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} M(\\ce{KNO3}) &= M(\\ce{K}) + M(\\ce{N}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{KNO3}) &= 39.10\\,\\text{g/mol} \\\\ &\\quad + 14.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 101.11\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{KNO3})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "mgcl2": [
+     "**Given and asked.** Given: the formula $\\ce{MgCl2}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} M(\\ce{MgCl2}) &= M(\\ce{Mg}) + 2\\cdot M(\\ce{Cl}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{MgCl2}) &= 24.31\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35.45\\,\\text{g/mol} \\\\ &= 95.21\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{MgCl2})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "na2so4": [
+     "**Given and asked.** Given: the formula $\\ce{Na2SO4}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{Na2SO4}) \\\\ &= 2\\cdot M(\\ce{Na}) + M(\\ce{S}) \\\\ &\\quad + 4\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Na2SO4}) \\\\ &= 2\\cdot 22.99\\,\\text{g/mol} \\\\ &\\quad + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16.00\\,\\text{g/mol} \\\\ &= 142.04\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{Na2SO4})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "kofeiini": [
+     "**Given and asked.** Given: the formula $\\ce{C8H10N4O2}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{C8H10N4O2}) \\\\ &= 8\\cdot M(\\ce{C}) + 10\\cdot M(\\ce{H}) \\\\ &\\quad + 4\\cdot M(\\ce{N}) + 2\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{C8H10N4O2}) \\\\ &= 8\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 14.01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16.00\\,\\text{g/mol} \\\\ &= 194.200\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{C8H10N4O2})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ]
+   }
+  },
+  "sulut": {
+   "tilanne": {
+    "cano3": "Calculate the molar mass of calcium nitrate $\\ce{Ca(NO3)2}$.",
+    "mgno3": "Calculate the molar mass of magnesium nitrate $\\ce{Mg(NO3)2}$.",
+    "alno3": "Calculate the molar mass of aluminium nitrate $\\ce{Al(NO3)3}$.",
+    "fe2so4": "Calculate the molar mass of iron(III) sulfate $\\ce{Fe2(SO4)3}$."
+   },
+   "kysymys": "Give the answer in $\\text{g/mol}$.",
+   "ratkaisu": {
+    "cano3": [
+     "**Given and asked.** Given: the formula $\\ce{Ca(NO3)2}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms. A subscript after parentheses applies to all atoms inside them.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{Ca(NO3)2}) \\\\ &= M(\\ce{Ca}) + 2\\cdot M(\\ce{N}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Ca(NO3)2}) \\\\ &= 40.08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 14.01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 164.10\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{Ca(NO3)2})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "mgno3": [
+     "**Given and asked.** Given: the formula $\\ce{Mg(NO3)2}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms. A subscript after parentheses applies to all atoms inside them.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{Mg(NO3)2}) \\\\ &= M(\\ce{Mg}) + 2\\cdot M(\\ce{N}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Mg(NO3)2}) \\\\ &= 24.31\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 14.01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 148.33\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{Mg(NO3)2})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "alno3": [
+     "**Given and asked.** Given: the formula $\\ce{Al(NO3)3}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms. A subscript after parentheses applies to all atoms inside them.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{Al(NO3)3}) \\\\ &= M(\\ce{Al}) + 3\\cdot M(\\ce{N}) \\\\ &\\quad + 9\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Al(NO3)3}) \\\\ &= 26.98\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 14.01\\,\\text{g/mol} \\\\ &\\quad + 9\\cdot 16.00\\,\\text{g/mol} \\\\ &= 213.01\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{Al(NO3)3})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ],
+    "fe2so4": [
+     "**Given and asked.** Given: the formula $\\ce{Fe2(SO4)3}$. Asked: the molar mass $M$.",
+     "**Principle.** The molar mass is the sum of the molar masses of the atoms in the formula. A subscript gives the number of atoms. A subscript after parentheses applies to all atoms inside them.",
+     "**Formula.** $$\\begin{aligned} & M(\\ce{Fe2(SO4)3}) \\\\ &= 2\\cdot M(\\ce{Fe}) + 3\\cdot M(\\ce{S}) \\\\ &\\quad + 12\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Fe2(SO4)3}) \\\\ &= 2\\cdot 55.85\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 32.06\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 16.00\\,\\text{g/mol} \\\\ &= 399.88\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $M(\\ce{Fe2(SO4)3})={{a}}\\,\\text{g/mol}$. The molar mass is not rounded here.",
+     "**Reasonableness.** The molar mass is greater than that of any single element in the formula."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "alaindeksit": "You counted each element only once. A subscript tells how many of those atoms the formula has.",
+  "sulut": "A subscript after parentheses applies to all atoms inside them."
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "nimi": "Yhdisteen moolimassa",
+ "variantit": {
+  "ilman-sulkuja": {
+   "tilanne": {
+    "h2o": "Laske veden $\\ce{H2O}$ moolimassa.",
+    "nh3": "Laske ammoniakin $\\ce{NH3}$ moolimassa.",
+    "ch4": "Laske metaanin $\\ce{CH4}$ moolimassa.",
+    "etanoli": "Laske etanolin $\\ce{C2H5OH}$ moolimassa.",
+    "askorbiini": "Laske askorbiinihapon $\\ce{C6H8O6}$ moolimassa.",
+    "nahco3": "Laske natriumvetykarbonaatin $\\ce{NaHCO3}$ moolimassa.",
+    "kno3": "Laske kaliumnitraatin $\\ce{KNO3}$ moolimassa.",
+    "mgcl2": "Laske magnesiumkloridin $\\ce{MgCl2}$ moolimassa.",
+    "na2so4": "Laske natriumsulfaatin $\\ce{Na2SO4}$ moolimassa.",
+    "kofeiini": "Laske kofeiinin $\\ce{C8H10N4O2}$ moolimassa."
+   },
+   "kysymys": "Ilmoita vastaus yksikössä $\\text{g/mol}$.",
+   "ratkaisu": {
+    "h2o": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{H2O}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot M(\\ce{H}) + M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 18{,}016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{H2O})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "nh3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{NH3}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} M(\\ce{NH3}) &= M(\\ce{N}) + 3\\cdot M(\\ce{H}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{NH3}) &= 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 17{,}034\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{NH3})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "ch4": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{CH4}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} M(\\ce{CH4}) &= M(\\ce{C}) + 4\\cdot M(\\ce{H}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{CH4}) &= 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 1{,}008\\,\\text{g/mol} \\\\ &= 16{,}042\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{CH4})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "etanoli": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{C2H5OH}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{C2H5OH}) \\\\ &= 2\\cdot M(\\ce{C}) + 6\\cdot M(\\ce{H}) \\\\ &\\quad + M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C2H5OH}) \\\\ &= 2\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 16{,}00\\,\\text{g/mol} \\\\ &= 46{,}068\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{C2H5OH})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "askorbiini": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{C6H8O6}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{C6H8O6}) \\\\ &= 6\\cdot M(\\ce{C}) + 8\\cdot M(\\ce{H}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C6H8O6}) \\\\ &= 6\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 8\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 176{,}124\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{C6H8O6})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "nahco3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{NaHCO3}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{NaHCO3}) \\\\ &= M(\\ce{Na}) + M(\\ce{H}) \\\\ &\\quad + M(\\ce{C}) + 3\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{NaHCO3}) \\\\ &= 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 84{,}008\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{NaHCO3})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "kno3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{KNO3}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} M(\\ce{KNO3}) &= M(\\ce{K}) + M(\\ce{N}) \\\\ &\\quad + 3\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{KNO3}) &= 39{,}10\\,\\text{g/mol} \\\\ &\\quad + 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 101{,}11\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{KNO3})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "mgcl2": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{MgCl2}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} M(\\ce{MgCl2}) &= M(\\ce{Mg}) + 2\\cdot M(\\ce{Cl}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} M(\\ce{MgCl2}) &= 24{,}31\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35{,}45\\,\\text{g/mol} \\\\ &= 95{,}21\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{MgCl2})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "na2so4": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{Na2SO4}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{Na2SO4}) \\\\ &= 2\\cdot M(\\ce{Na}) + M(\\ce{S}) \\\\ &\\quad + 4\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Na2SO4}) \\\\ &= 2\\cdot 22{,}99\\,\\text{g/mol} \\\\ &\\quad + 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 142{,}04\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{Na2SO4})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "kofeiini": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{C8H10N4O2}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{C8H10N4O2}) \\\\ &= 8\\cdot M(\\ce{C}) + 10\\cdot M(\\ce{H}) \\\\ &\\quad + 4\\cdot M(\\ce{N}) + 2\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{C8H10N4O2}) \\\\ &= 8\\cdot 12{,}01\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 1{,}008\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 194{,}200\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{C8H10N4O2})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ]
+   }
+  },
+  "sulut": {
+   "tilanne": {
+    "cano3": "Laske kalsiumnitraatin $\\ce{Ca(NO3)2}$ moolimassa.",
+    "mgno3": "Laske magnesiumnitraatin $\\ce{Mg(NO3)2}$ moolimassa.",
+    "alno3": "Laske alumiininitraatin $\\ce{Al(NO3)3}$ moolimassa.",
+    "fe2so4": "Laske rauta(III)sulfaatin $\\ce{Fe2(SO4)3}$ moolimassa."
+   },
+   "kysymys": "Ilmoita vastaus yksikössä $\\text{g/mol}$.",
+   "ratkaisu": {
+    "cano3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{Ca(NO3)2}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{Ca(NO3)2}) \\\\ &= M(\\ce{Ca}) + 2\\cdot M(\\ce{N}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Ca(NO3)2}) \\\\ &= 40{,}08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 164{,}10\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{Ca(NO3)2})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "mgno3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{Mg(NO3)2}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{Mg(NO3)2}) \\\\ &= M(\\ce{Mg}) + 2\\cdot M(\\ce{N}) \\\\ &\\quad + 6\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Mg(NO3)2}) \\\\ &= 24{,}31\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 148{,}33\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{Mg(NO3)2})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "alno3": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{Al(NO3)3}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{Al(NO3)3}) \\\\ &= M(\\ce{Al}) + 3\\cdot M(\\ce{N}) \\\\ &\\quad + 9\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Al(NO3)3}) \\\\ &= 26{,}98\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 14{,}01\\,\\text{g/mol} \\\\ &\\quad + 9\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 213{,}01\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{Al(NO3)3})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ],
+    "fe2so4": [
+     "**Annettu ja kysytty.** Annettu: aineen kaava $\\ce{Fe2(SO4)3}$. Kysytty: moolimassa $M$.",
+     "**Periaate.** Moolimassa on kaavan atomien moolimassojen summa. Alaindeksi kertoo atomien lukumäärän. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja.",
+     "**Kaava.** $$\\begin{aligned} & M(\\ce{Fe2(SO4)3}) \\\\ &= 2\\cdot M(\\ce{Fe}) + 3\\cdot M(\\ce{S}) \\\\ &\\quad + 12\\cdot M(\\ce{O}) \\end{aligned}$$",
+     "**Muunnokset.** Yksiköitä ei tarvitse muuntaa.",
+     "**Sijoitus.** $$\\begin{aligned} & M(\\ce{Fe2(SO4)3}) \\\\ &= 2\\cdot 55{,}85\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 32{,}06\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 16{,}00\\,\\text{g/mol} \\\\ &= 399{,}88\\,\\text{g/mol} \\end{aligned}$$",
+     "**Vastaus.** $M(\\ce{Fe2(SO4)3})={{a}}\\,\\text{g/mol}$. Moolimassaa ei tässä pyöristetä.",
+     "**Järkevyys.** Moolimassa on suurempi kuin yhdenkään yksittäisen alkuaineen moolimassa kaavassa."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "alaindeksit": "Laskit jokaisen alkuaineen vain kerran. Alaindeksi kertoo, montako kyseistä atomia kaavassa on.",
+  "sulut": "Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+ }
+}

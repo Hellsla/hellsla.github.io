@@ -1,0 +1,373 @@
+{
+ "v": 1,
+ "id": "ke1-r-elektronit",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-3"
+ ],
+ "taito": "elektronit-kuorilla",
+ "siemen": 20270102,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ulkoelektronit",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "Z": "1",
+    "U": "1",
+    "K": "1"
+   },
+   "kontekstit": [
+    {
+     "id": "li",
+     "vakiot": {
+      "Z": "3",
+      "U": "1",
+      "K": "2"
+     }
+    },
+    {
+     "id": "b",
+     "vakiot": {
+      "Z": "5",
+      "U": "3",
+      "K": "2"
+     }
+    },
+    {
+     "id": "c",
+     "vakiot": {
+      "Z": "6",
+      "U": "4",
+      "K": "2"
+     }
+    },
+    {
+     "id": "n",
+     "vakiot": {
+      "Z": "7",
+      "U": "5",
+      "K": "2"
+     }
+    },
+    {
+     "id": "o",
+     "vakiot": {
+      "Z": "8",
+      "U": "6",
+      "K": "2"
+     }
+    },
+    {
+     "id": "f",
+     "vakiot": {
+      "Z": "9",
+      "U": "7",
+      "K": "2"
+     }
+    },
+    {
+     "id": "ne",
+     "vakiot": {
+      "Z": "10",
+      "U": "8",
+      "K": "2"
+     }
+    },
+    {
+     "id": "na",
+     "vakiot": {
+      "Z": "11",
+      "U": "1",
+      "K": "3"
+     }
+    },
+    {
+     "id": "mg",
+     "vakiot": {
+      "Z": "12",
+      "U": "2",
+      "K": "3"
+     }
+    },
+    {
+     "id": "si",
+     "vakiot": {
+      "Z": "14",
+      "U": "4",
+      "K": "3"
+     }
+    },
+    {
+     "id": "p",
+     "vakiot": {
+      "Z": "15",
+      "U": "5",
+      "K": "3"
+     }
+    },
+    {
+     "id": "s",
+     "vakiot": {
+      "Z": "16",
+      "U": "6",
+      "K": "3"
+     }
+    },
+    {
+     "id": "cl",
+     "vakiot": {
+      "Z": "17",
+      "U": "7",
+      "K": "3"
+     }
+    },
+    {
+     "id": "ar",
+     "vakiot": {
+      "Z": "18",
+      "U": "8",
+      "K": "3"
+     }
+    },
+    {
+     "id": "k",
+     "vakiot": {
+      "Z": "19",
+      "U": "1",
+      "K": "4"
+     }
+    },
+    {
+     "id": "ca",
+     "vakiot": {
+      "Z": "20",
+      "U": "2",
+      "K": "4"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U",
+    "yksikko": "1",
+    "sn": "tarkka-luku",
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "kaikki",
+     "kaava": "Z"
+    },
+    {
+     "id": "kuorien-maara",
+     "kaava": "K"
+    }
+   ]
+  },
+  {
+   "id": "kuoret",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {},
+   "vakiot": {
+    "Z": "1",
+    "U": "1",
+    "K": "1"
+   },
+   "kontekstit": [
+    {
+     "id": "li",
+     "vakiot": {
+      "Z": "3",
+      "U": "1",
+      "K": "2"
+     }
+    },
+    {
+     "id": "b",
+     "vakiot": {
+      "Z": "5",
+      "U": "3",
+      "K": "2"
+     }
+    },
+    {
+     "id": "c",
+     "vakiot": {
+      "Z": "6",
+      "U": "4",
+      "K": "2"
+     }
+    },
+    {
+     "id": "n",
+     "vakiot": {
+      "Z": "7",
+      "U": "5",
+      "K": "2"
+     }
+    },
+    {
+     "id": "o",
+     "vakiot": {
+      "Z": "8",
+      "U": "6",
+      "K": "2"
+     }
+    },
+    {
+     "id": "f",
+     "vakiot": {
+      "Z": "9",
+      "U": "7",
+      "K": "2"
+     }
+    },
+    {
+     "id": "ne",
+     "vakiot": {
+      "Z": "10",
+      "U": "8",
+      "K": "2"
+     }
+    },
+    {
+     "id": "na",
+     "vakiot": {
+      "Z": "11",
+      "U": "1",
+      "K": "3"
+     }
+    },
+    {
+     "id": "mg",
+     "vakiot": {
+      "Z": "12",
+      "U": "2",
+      "K": "3"
+     }
+    },
+    {
+     "id": "si",
+     "vakiot": {
+      "Z": "14",
+      "U": "4",
+      "K": "3"
+     }
+    },
+    {
+     "id": "p",
+     "vakiot": {
+      "Z": "15",
+      "U": "5",
+      "K": "3"
+     }
+    },
+    {
+     "id": "s",
+     "vakiot": {
+      "Z": "16",
+      "U": "6",
+      "K": "3"
+     }
+    },
+    {
+     "id": "cl",
+     "vakiot": {
+      "Z": "17",
+      "U": "7",
+      "K": "3"
+     }
+    },
+    {
+     "id": "ar",
+     "vakiot": {
+      "Z": "18",
+      "U": "8",
+      "K": "3"
+     }
+    },
+    {
+     "id": "k",
+     "vakiot": {
+      "Z": "19",
+      "U": "1",
+      "K": "4"
+     }
+    },
+    {
+     "id": "ca",
+     "vakiot": {
+      "Z": "20",
+      "U": "2",
+      "K": "4"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "K",
+    "yksikko": "1",
+    "sn": "tarkka-luku",
+    "tarkistus": "tarkka"
+   },
+   "virheet": [
+    {
+     "id": "ulko",
+     "kaava": "U"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ulkoelektronit",
+   "konteksti": "p",
+   "syote": {},
+   "vastaus": "5"
+  },
+  {
+   "variantti": "ulkoelektronit",
+   "konteksti": "k",
+   "syote": {},
+   "vastaus": "1"
+  },
+  {
+   "variantti": "ulkoelektronit",
+   "konteksti": "li",
+   "syote": {},
+   "vastaus": "1"
+  },
+  {
+   "variantti": "ulkoelektronit",
+   "konteksti": "ne",
+   "syote": {},
+   "vastaus": "8"
+  },
+  {
+   "variantti": "kuoret",
+   "konteksti": "mg",
+   "syote": {},
+   "vastaus": "3"
+  },
+  {
+   "variantti": "kuoret",
+   "konteksti": "li",
+   "syote": {},
+   "vastaus": "2"
+  },
+  {
+   "variantti": "kuoret",
+   "konteksti": "k",
+   "syote": {},
+   "vastaus": "4"
+  },
+  {
+   "variantti": "kuoret",
+   "konteksti": "ne",
+   "syote": {},
+   "vastaus": "2"
+  }
+ ]
+}

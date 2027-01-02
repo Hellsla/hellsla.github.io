@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "nimi": "Water of crystallisation",
+ "variantit": {
+  "ainemaara": {
+   "tilanne": {
+    "na2co3": "A sample contains ${{m}}\\,\\text{g}$ of sodium carbonate with water of crystallisation, $\\ce{Na2CO3.10H2O}$.",
+    "mgso4": "A sample contains ${{m}}\\,\\text{g}$ of magnesium sulfate with water of crystallisation, $\\ce{MgSO4.7H2O}$.",
+    "cacl2": "A sample contains ${{m}}\\,\\text{g}$ of calcium chloride with water of crystallisation, $\\ce{CaCl2.2H2O}$.",
+    "bacl2": "A sample contains ${{m}}\\,\\text{g}$ of barium chloride with water of crystallisation, $\\ce{BaCl2.2H2O}$."
+   },
+   "kysymys": "What is the amount of substance of the water of crystallisation? Give the answer in moles.",
+   "ratkaisu": {
+    "na2co3": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{Na2CO3.10H2O}$. Asked: $n(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{Na2CO3.10H2O}$ holds $10$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 10\\cdot n(\\ce{Na2CO3.10H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Na2CO3}) \\\\ &= 2\\cdot 22.99\\,\\text{g/mol} \\\\ &\\quad + 12.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 105.99\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{Na2CO3.10H2O}) \\\\ &= M(\\ce{Na2CO3}) \\\\ &\\quad + 10\\cdot M(\\ce{H2O}) \\\\ &= 105.99\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 18.016\\,\\text{g/mol} \\\\ &= 286.150\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{{{m}}\\,\\text{g}}{286.150\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Answer.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The amount of water is $10$ times the amount of the whole substance, because one mole of it holds $10$ moles of water."
+    ],
+    "mgso4": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{MgSO4.7H2O}$. Asked: $n(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{MgSO4.7H2O}$ holds $7$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 7\\cdot n(\\ce{MgSO4.7H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{MgSO4}) &= 24.31\\,\\text{g/mol} \\\\ &\\quad + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16.00\\,\\text{g/mol} \\\\ &= 120.37\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{MgSO4.7H2O}) \\\\ &= M(\\ce{MgSO4}) \\\\ &\\quad + 7\\cdot M(\\ce{H2O}) \\\\ &= 120.37\\,\\text{g/mol} \\\\ &\\quad + 7\\cdot 18.016\\,\\text{g/mol} \\\\ &= 246.482\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{{{m}}\\,\\text{g}}{246.482\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Answer.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The amount of water is $7$ times the amount of the whole substance, because one mole of it holds $7$ moles of water."
+    ],
+    "cacl2": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{CaCl2.2H2O}$. Asked: $n(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{CaCl2.2H2O}$ holds $2$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot n(\\ce{CaCl2.2H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{CaCl2}) &= 40.08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35.45\\,\\text{g/mol} \\\\ &= 110.98\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{CaCl2.2H2O}) \\\\ &= M(\\ce{CaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 110.98\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18.016\\,\\text{g/mol} \\\\ &= 147.012\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{147.012\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Answer.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The amount of water is $2$ times the amount of the whole substance, because one mole of it holds $2$ moles of water."
+    ],
+    "bacl2": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{BaCl2.2H2O}$. Asked: $n(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{BaCl2.2H2O}$ holds $2$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot n(\\ce{BaCl2.2H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{BaCl2}) &= 137.3\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35.45\\,\\text{g/mol} \\\\ &= 208.20\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{BaCl2.2H2O}) \\\\ &= M(\\ce{BaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 208.20\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18.016\\,\\text{g/mol} \\\\ &= 244.232\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & n(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{244.232\\,\\text{g/mol}} \\end{aligned}$$",
+     "**Answer.** $n(\\ce{H2O})\\approx {{a}}\\,\\text{mol}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The amount of water is $2$ times the amount of the whole substance, because one mole of it holds $2$ moles of water."
+    ]
+   }
+  },
+  "massa": {
+   "tilanne": {
+    "na2co3": "A sample contains ${{m}}\\,\\text{g}$ of sodium carbonate with water of crystallisation, $\\ce{Na2CO3.10H2O}$.",
+    "mgso4": "A sample contains ${{m}}\\,\\text{g}$ of magnesium sulfate with water of crystallisation, $\\ce{MgSO4.7H2O}$.",
+    "cacl2": "A sample contains ${{m}}\\,\\text{g}$ of calcium chloride with water of crystallisation, $\\ce{CaCl2.2H2O}$.",
+    "bacl2": "A sample contains ${{m}}\\,\\text{g}$ of barium chloride with water of crystallisation, $\\ce{BaCl2.2H2O}$."
+   },
+   "kysymys": "What is the mass of the water of crystallisation? Give the answer in grams.",
+   "ratkaisu": {
+    "na2co3": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{Na2CO3.10H2O}$. Asked: $m(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{Na2CO3.10H2O}$ holds $10$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{m(\\ce{Na2CO3.10H2O})}{M(\\ce{Na2CO3.10H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{Na2CO3}) \\\\ &= 2\\cdot 22.99\\,\\text{g/mol} \\\\ &\\quad + 12.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 105.99\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{Na2CO3.10H2O}) \\\\ &= M(\\ce{Na2CO3}) \\\\ &\\quad + 10\\cdot M(\\ce{H2O}) \\\\ &= 105.99\\,\\text{g/mol} \\\\ &\\quad + 10\\cdot 18.016\\,\\text{g/mol} \\\\ &= 286.150\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 10\\cdot \\dfrac{{{m}}\\,\\text{g}}{286.150\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18.016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The mass of the water of crystallisation is smaller than the mass of the sample, ${{m}}\\,\\text{g}$."
+    ],
+    "mgso4": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{MgSO4.7H2O}$. Asked: $m(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{MgSO4.7H2O}$ holds $7$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{m(\\ce{MgSO4.7H2O})}{M(\\ce{MgSO4.7H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{MgSO4}) &= 24.31\\,\\text{g/mol} \\\\ &\\quad + 32.06\\,\\text{g/mol} \\\\ &\\quad + 4\\cdot 16.00\\,\\text{g/mol} \\\\ &= 120.37\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{MgSO4.7H2O}) \\\\ &= M(\\ce{MgSO4}) \\\\ &\\quad + 7\\cdot M(\\ce{H2O}) \\\\ &= 120.37\\,\\text{g/mol} \\\\ &\\quad + 7\\cdot 18.016\\,\\text{g/mol} \\\\ &= 246.482\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 7\\cdot \\dfrac{{{m}}\\,\\text{g}}{246.482\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18.016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The mass of the water of crystallisation is smaller than the mass of the sample, ${{m}}\\,\\text{g}$."
+    ],
+    "cacl2": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{CaCl2.2H2O}$. Asked: $m(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{CaCl2.2H2O}$ holds $2$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{CaCl2.2H2O})}{M(\\ce{CaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{CaCl2}) &= 40.08\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35.45\\,\\text{g/mol} \\\\ &= 110.98\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{CaCl2.2H2O}) \\\\ &= M(\\ce{CaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 110.98\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18.016\\,\\text{g/mol} \\\\ &= 147.012\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{147.012\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18.016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The mass of the water of crystallisation is smaller than the mass of the sample, ${{m}}\\,\\text{g}$."
+    ],
+    "bacl2": [
+     "**Given and asked.** Given: $m={{m}}\\,\\text{g}$ and the formula $\\ce{BaCl2.2H2O}$. Asked: $m(\\ce{H2O})$.",
+     "**Principle.** One mole of $\\ce{BaCl2.2H2O}$ holds $2$ moles of water.",
+     "**Formula.** $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= n(\\ce{H2O})\\cdot M(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{m(\\ce{BaCl2.2H2O})}{M(\\ce{BaCl2.2H2O})} \\\\ &\\quad\\cdot M(\\ce{H2O}) \\end{aligned}$$",
+     "**Conversions.** No unit conversions are needed.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{BaCl2}) &= 137.3\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 35.45\\,\\text{g/mol} \\\\ &= 208.20\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} M(\\ce{H2O}) &= 2\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &= 18.016\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & M(\\ce{BaCl2.2H2O}) \\\\ &= M(\\ce{BaCl2}) \\\\ &\\quad + 2\\cdot M(\\ce{H2O}) \\\\ &= 208.20\\,\\text{g/mol} \\\\ &\\quad + 2\\cdot 18.016\\,\\text{g/mol} \\\\ &= 244.232\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{H2O}) \\\\ &= 2\\cdot \\dfrac{{{m}}\\,\\text{g}}{244.232\\,\\text{g/mol}} \\\\ &\\quad\\cdot 18.016\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{H2O})\\approx {{a}}\\,\\text{g}$. The given value has $3$ significant figures.",
+     "**Reasonableness.** The mass of the water of crystallisation is smaller than the mass of the sample, ${{m}}\\,\\text{g}$."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "yksi-vesi": "There are several water molecules in one formula unit. Multiply the amount of substance by their number.",
+  "kaikki-vetta": "You calculated as if the whole sample were water. First calculate the amount of the substance with the molar mass that includes the water of crystallisation.",
+  "suola": "The water of crystallisation belongs to the molar mass of the substance.",
+  "yksi-vesi-n": "This is the amount of the substance with its water of crystallisation. One mole of it holds several moles of water."
+ }
+}

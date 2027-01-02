@@ -1,0 +1,229 @@
+{
+ "v": 1,
+ "id": "ke1-r-kidevesi",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-7"
+ ],
+ "taito": "kidevesi",
+ "siemen": 20270108,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ainemaara",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "40.0"
+     ]
+    }
+   },
+   "vakiot": {
+    "x": "1",
+    "Mh": "g/mol",
+    "Ms": "g/mol",
+    "Mw": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "na2co3",
+     "vakiot": {
+      "x": "10",
+      "Mh": "286.150",
+      "Ms": "105.99",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "mgso4",
+     "vakiot": {
+      "x": "7",
+      "Mh": "246.482",
+      "Ms": "120.37",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "cacl2",
+     "vakiot": {
+      "x": "2",
+      "Mh": "147.012",
+      "Ms": "110.98",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "bacl2",
+     "vakiot": {
+      "x": "2",
+      "Mh": "244.232",
+      "Ms": "208.20",
+      "Mw": "18.016"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "x * m / Mh",
+    "yksikko": "mol",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "yksi-vesi-n",
+     "kaava": "m / Mh"
+    },
+    {
+     "id": "kaikki-vetta",
+     "kaava": "m / Mw"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "g",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "40.0"
+     ]
+    }
+   },
+   "vakiot": {
+    "x": "1",
+    "Mh": "g/mol",
+    "Ms": "g/mol",
+    "Mw": "g/mol"
+   },
+   "kontekstit": [
+    {
+     "id": "na2co3",
+     "vakiot": {
+      "x": "10",
+      "Mh": "286.150",
+      "Ms": "105.99",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "mgso4",
+     "vakiot": {
+      "x": "7",
+      "Mh": "246.482",
+      "Ms": "120.37",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "cacl2",
+     "vakiot": {
+      "x": "2",
+      "Mh": "147.012",
+      "Ms": "110.98",
+      "Mw": "18.016"
+     }
+    },
+    {
+     "id": "bacl2",
+     "vakiot": {
+      "x": "2",
+      "Mh": "244.232",
+      "Ms": "208.20",
+      "Mw": "18.016"
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "x * m / Mh * Mw",
+    "yksikko": "g",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "yksi-vesi",
+     "kaava": "m / Mh * Mw"
+    },
+    {
+     "id": "suola",
+     "kaava": "x * m / Ms * Mw"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ainemaara",
+   "konteksti": "na2co3",
+   "syote": {
+    "m": "7.50"
+   },
+   "vastaus": "0.262"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "mgso4",
+   "syote": {
+    "m": "18.5"
+   },
+   "vastaus": "0.525"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "cacl2",
+   "syote": {
+    "m": "5.00"
+   },
+   "vastaus": "0.0680"
+  },
+  {
+   "variantti": "ainemaara",
+   "konteksti": "bacl2",
+   "syote": {
+    "m": "40.0"
+   },
+   "vastaus": "0.328"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "mgso4",
+   "syote": {
+    "m": "18.5"
+   },
+   "vastaus": "9.47"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "na2co3",
+   "syote": {
+    "m": "7.50"
+   },
+   "vastaus": "4.72"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "cacl2",
+   "syote": {
+    "m": "5.00"
+   },
+   "vastaus": "1.23"
+  },
+  {
+   "variantti": "massa",
+   "konteksti": "bacl2",
+   "syote": {
+    "m": "40.0"
+   },
+   "vastaus": "5.90"
+  }
+ ]
+}

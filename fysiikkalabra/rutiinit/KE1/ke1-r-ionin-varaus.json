@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "ke1-r-ionin-varaus",
+ "kurssi": "KE1",
+ "luvut": [
+  "ke1-4"
+ ],
+ "taito": "ionin-varaus",
+ "siemen": 20270104,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ryhma1",
+   "tyyppi": "valinta",
+   "paino": 3,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "li"
+    },
+    {
+     "id": "na"
+    },
+    {
+     "id": "k"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "plus1"
+    },
+    {
+     "id": "plus2",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "plus3",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "miinus1",
+     "virhe": "merkki"
+    },
+    {
+     "id": "miinus2",
+     "virhe": "merkki"
+    }
+   ],
+   "oikea": "plus1"
+  },
+  {
+   "id": "ryhma2",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "mg"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "plus1",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "plus2"
+    },
+    {
+     "id": "plus3",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "miinus1",
+     "virhe": "merkki"
+    },
+    {
+     "id": "miinus2",
+     "virhe": "merkki"
+    }
+   ],
+   "oikea": "plus2"
+  },
+  {
+   "id": "ryhma13",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "al"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "plus1",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "plus2",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "plus3"
+    },
+    {
+     "id": "miinus1",
+     "virhe": "merkki"
+    },
+    {
+     "id": "miinus2",
+     "virhe": "merkki"
+    }
+   ],
+   "oikea": "plus3"
+  },
+  {
+   "id": "ryhma16",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "o"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "plus1",
+     "virhe": "merkki"
+    },
+    {
+     "id": "plus2",
+     "virhe": "merkki"
+    },
+    {
+     "id": "plus3",
+     "virhe": "merkki"
+    },
+    {
+     "id": "miinus1",
+     "virhe": "suuruus"
+    },
+    {
+     "id": "miinus2"
+    }
+   ],
+   "oikea": "miinus2"
+  },
+  {
+   "id": "ryhma17",
+   "tyyppi": "valinta",
+   "paino": 2,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "f"
+    },
+    {
+     "id": "cl"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "plus1",
+     "virhe": "merkki"
+    },
+    {
+     "id": "plus2",
+     "virhe": "merkki"
+    },
+    {
+     "id": "plus3",
+     "virhe": "merkki"
+    },
+    {
+     "id": "miinus1"
+    },
+    {
+     "id": "miinus2",
+     "virhe": "suuruus"
+    }
+   ],
+   "oikea": "miinus1"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ryhma1",
+   "konteksti": "li",
+   "syote": {},
+   "vastaus": "plus1"
+  },
+  {
+   "variantti": "ryhma1",
+   "konteksti": "na",
+   "syote": {},
+   "vastaus": "plus1"
+  },
+  {
+   "variantti": "ryhma1",
+   "konteksti": "k",
+   "syote": {},
+   "vastaus": "plus1"
+  },
+  {
+   "variantti": "ryhma2",
+   "konteksti": "mg",
+   "syote": {},
+   "vastaus": "plus2"
+  },
+  {
+   "variantti": "ryhma13",
+   "konteksti": "al",
+   "syote": {},
+   "vastaus": "plus3"
+  },
+  {
+   "variantti": "ryhma16",
+   "konteksti": "o",
+   "syote": {},
+   "vastaus": "miinus2"
+  },
+  {
+   "variantti": "ryhma17",
+   "konteksti": "f",
+   "syote": {},
+   "vastaus": "miinus1"
+  },
+  {
+   "variantti": "ryhma17",
+   "konteksti": "cl",
+   "syote": {},
+   "vastaus": "miinus1"
+  }
+ ]
+}

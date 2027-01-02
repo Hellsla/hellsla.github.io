@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "nimi": "Rf value",
+ "variantit": {
+  "rf": {
+   "tilanne": "In paper chromatography, the centre of a spot has travelled ${{sa}}\\,\\text{cm}$ from the start line and the solvent front ${{sl}}\\,\\text{cm}$.",
+   "kysymys": "What is the $R_\\text{f}$ value of the spot? Give the answer as a number without a unit.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s_{\\text{substance}}={{sa}}\\,\\text{cm}$ and $s_{\\text{solvent}}={{sl}}\\,\\text{cm}$. Asked: $R_\\text{f}$.",
+    "**Principle.** $R_\\text{f}$ tells what share of the solvent's distance the substance has travelled.",
+    "**Formula.** $R_\\text{f}=\\dfrac{s_{\\text{substance}}}{s_{\\text{solvent}}}$",
+    "**Conversions.** No conversions are needed when both distances are in centimetres.",
+    "**Substitution.** $R_\\text{f}=\\dfrac{ {{sa}}\\,\\text{cm} }{ {{sl}}\\,\\text{cm} }$",
+    "**Answer.** $R_\\text{f}\\approx {{a}}$. The answer has $2$ significant figures, like the given values.",
+    "**Reasonableness.** $R_\\text{f}$ is at most $1$, because the substance does not travel further than the solvent."
+   ]
+  },
+  "matka": {
+   "tilanne": "The $R_\\text{f}$ value of a substance is ${{R}}$, and the solvent front has travelled ${{sl}}\\,\\text{cm}$ from the start line.",
+   "kysymys": "How far from the start line has the substance travelled? Give the answer in centimetres.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R_\\text{f}={{R}}$ and $s_{\\text{solvent}}={{sl}}\\,\\text{cm}$. Asked: $s_{\\text{substance}}$.",
+    "**Principle.** $R_\\text{f}$ tells what share of the solvent's distance the substance has travelled.",
+    "**Formula.** $R_\\text{f}=\\dfrac{s_{\\text{substance}}}{s_{\\text{solvent}}}\\ \\Rightarrow\\ s_{\\text{substance}}=R_\\text{f}\\cdot s_{\\text{solvent}}$",
+    "**Conversions.** No conversions are needed when both distances are in centimetres.",
+    "**Substitution.** $s_{\\text{substance}}={{R}}\\cdot {{sl}}\\,\\text{cm}$",
+    "**Answer.** $s_{\\text{substance}}\\approx {{a}}\\,\\text{cm}$. The answer has $2$ significant figures, like the given values.",
+    "**Reasonableness.** The substance has travelled a shorter distance than the solvent, ${{sl}}\\,\\text{cm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kaannetty": "You divided the solvent's distance by the substance's distance. $R_\\text{f}$ is the substance's distance divided by the solvent's distance, and it is at most $1$.",
+  "erotus": "$R_\\text{f}$ is the ratio of the distances, not their difference.",
+  "jako": "The substance's distance is part of the solvent's distance. Multiply by the $R_\\text{f}$ value."
+ }
+}

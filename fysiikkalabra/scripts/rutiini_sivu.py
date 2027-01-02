@@ -103,6 +103,16 @@ def load_texts(code, lang, tid, root=None):
     return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
 
 
+def per_context(text, ctx):
+    """A text field's values: one for every context when it is a {context id or "*": value} object (125.3), else the value itself."""
+    return [text.get(c, text.get("*")) for c in ctx] if isinstance(text, dict) else [text]
+
+
+def _steps(ratkaisu):
+    if isinstance(ratkaisu, dict): return {c: [step_parts(x) for x in v] for c, v in ratkaisu.items()}
+    return [step_parts(x) for x in ratkaisu]
+
+
 def problems(tpl, txt):
     """What the text file lacks or has too much of, against its template."""
     out = []
@@ -119,7 +129,7 @@ def problems(tpl, txt):
             missing = [c for c in ctx if c not in sit and "*" not in sit]
             if missing: out.append(f"{tpl['id']}/{v['id']}: no tilanne for the contexts {missing}")
         elif not (isinstance(sit, str) and sit.strip()): out.append(f"{tpl['id']}/{v['id']}: tilanne missing")
-        if not str(t.get("kysymys", "")).strip(): out.append(f"{tpl['id']}/{v['id']}: kysymys missing")
+        if not all(isinstance(q, str) and q.strip() for q in per_context(t.get("kysymys", ""), ctx)): out.append(f"{tpl['id']}/{v['id']}: kysymys missing")
         if v.get("tyyppi") == "valinta":
             labels = t.get("vaihtoehdot") or {}
             ids = [o["id"] for o in v["vaihtoehdot"]]
@@ -131,11 +141,12 @@ def problems(tpl, txt):
         if v.get("kuva") and not has_alt: out.append(f"{tpl['id']}/{v['id']}: kuva_alt missing (the alt text of the picture is required in every language)")
         if has_alt and not v.get("kuva"): out.append(f"{tpl['id']}/{v['id']}: kuva_alt but the variant has no kuva")
         steps = t.get("ratkaisu")
-        if not (isinstance(steps, list) and len(steps) == 7 and all(isinstance(s, str) and s.strip() for s in steps)):
+        if not all(isinstance(x, list) and len(x) == 7 and all(isinstance(s, str) and s.strip() for s in x) for x in per_context(steps, ctx)):
             out.append(f"{tpl['id']}/{v['id']}: ratkaisu must have the seven steps of rule 7")
-        taken = sorted(set(v["muuttujat"]) & {"a", "sn"})
+        names_here = set(v["muuttujat"]) | set(v.get("vakiot") or {})
+        taken = sorted(names_here & {"a", "sn"})
         if taken: out.append(f"{tpl['id']}/{v['id']}: a variable may not be named {taken}: {{{{a}}}} and {{{{sn}}}} are the answer's")
-        known = set(v["muuttujat"]) | {"a", "sn"}
+        known = names_here | {"a", "sn"}
         blob = json.dumps(t, ensure_ascii=False)
         import re
         bad = sorted(set(re.findall(r"\{\{(\w+)\}\}", blob)) - known)
@@ -203,6 +214,7 @@ def _table_json(tpl):
              "rivit": [[i["k"], i["p"], i["a"], i["sn"], [[m["id"], m["a"]] for m in i["m"]]] for i in v["ilmentymat"]]}
         if v.get("tyyppi") == "valinta": d["vaihtoehdot"] = v["vaihtoehdot"]       # [[option id, error id or null], ...]; the row's answer is an option id
         if v.get("kuva"): d["kuva"] = [v["kuva"]["src"], v["kuva"]["w"], v["kuva"]["h"]]   # the picture is the same in every language; its alt text is the variant's `kuva_alt`
+        if v.get("nappaimisto"): d["nappaimisto"] = v["nappaimisto"]      # "teksti": the answer may need an e (125.3), which the decimal keypad lacks
         out.append(d)
     return out
 
@@ -279,7 +291,7 @@ def step_parts(step):
     parts = _FORMULA.split(step)
     sole = not re.sub(r"\*\*[^*]*\*\*|\$[^$]+\$|[\s.,;:]", "", step) and len(_FORMULA.findall(step)) == 1   # the step is its label and one formula
     for i, part in enumerate(parts):
-        if part.startswith("$") and part.endswith("$") and len(part) > 2:
+        if part.startswith("$") and part.endswith("$") and len(part) > 2 and "\\begin{" not in part:   # an aligned block is broken into rows by its writer
             tex = part[1:-1]
             drawn = re.sub(r"\{\{\w+\}\}", "00000", tex)
             rows = _rows(tex) if len(drawn) >= SHORT_MAX and (sole or mathlayout.vis_len(drawn) > LINE_MAX) else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
@@ -311,7 +323,7 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         table = table_json(tpl)
         if lang == "en":
             table = [dict(v, kuva=list(lang_picture(dict(zip(("src", "w", "h"), v["kuva"])), lang).values())) if v.get("kuva") else v for v in table]
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table, "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table, "tekstit": {k: dict(v, ratkaisu=_steps(v["ratkaisu"])) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
@@ -321,7 +333,8 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
 # although a template's `luvut` names more (fy1-1, fy1-3); a chapter outside the list gets no link until the teacher says so. FY2: B 531 (101.1a).
-LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7"), "FY2": ("fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"),
+LINK_LUVUT = {"KE1": tuple(f"ke1-{n}" for n in range(1, 9)),   # 125.3: every chapter; a link only where a template on the page names it
+              "FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7"), "FY2": ("fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"),
               **{f"FY{m}": tuple(f"fy{m}-{n}" for n in range(1, 18)) for m in range(3, 9)}}   # 103.1: every chapter; a link only where a template on the page names it
 
 

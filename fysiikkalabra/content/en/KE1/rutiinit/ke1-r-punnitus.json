@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Mass needed for a solution",
+ "variantit": {
+  "massa": {
+   "tilanne": {
+    "nacl": "A solution of ${{V}}\\,\\textsf{ml}$ is made, and the concentration of sodium chloride $\\ce{NaCl}$ has to be ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "glukoosi": "A solution of ${{V}}\\,\\textsf{ml}$ is made, and the concentration of glucose $\\ce{C6H12O6}$ has to be ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "naoh": "A solution of ${{V}}\\,\\textsf{ml}$ is made, and the concentration of sodium hydroxide $\\ce{NaOH}$ has to be ${{c}}\\,\\text{mol/}\\textsf{l}$.",
+    "kno3": "A solution of ${{V}}\\,\\textsf{ml}$ is made, and the concentration of potassium nitrate $\\ce{KNO3}$ has to be ${{c}}\\,\\text{mol/}\\textsf{l}$."
+   },
+   "kysymys": {
+    "nacl": "Calculate how many grams of sodium chloride are needed.",
+    "glukoosi": "Calculate how many grams of glucose are needed.",
+    "naoh": "Calculate how many grams of sodium hydroxide are needed.",
+    "kno3": "Calculate how many grams of potassium nitrate are needed."
+   },
+   "ratkaisu": {
+    "nacl": [
+     "**Given and asked.** Given: $V={{V}}\\,\\textsf{ml}$ and $c(\\ce{NaCl})={{c}}\\,\\text{mol/}\\textsf{l}$. Asked: $m(\\ce{NaCl})$.",
+     "**Principle.** Concentration and volume give the amount of substance, and the amount gives the mass.",
+     "**Formula.** $n(\\ce{NaCl})=c(\\ce{NaCl})\\cdot V,\\ m(\\ce{NaCl})=n(\\ce{NaCl})\\cdot M(\\ce{NaCl})\\ \\Rightarrow\\ m(\\ce{NaCl})=c(\\ce{NaCl})\\cdot V\\cdot M(\\ce{NaCl})$",
+     "**Conversions.** The volume is converted to litres: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{NaCl}) &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 35.45\\,\\text{g/mol} \\\\ &= 58.44\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaCl}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 58.44\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{NaCl})\\approx {{a}}\\,\\text{g}$. The answer has $3$ significant figures, like the given values.",
+     "**Reasonableness.** A litre of solution would need $c\\cdot M$ grams. There is less than a litre, so the mass has to be smaller than that."
+    ],
+    "glukoosi": [
+     "**Given and asked.** Given: $V={{V}}\\,\\textsf{ml}$ and $c(\\ce{C6H12O6})={{c}}\\,\\text{mol/}\\textsf{l}$. Asked: $m(\\ce{C6H12O6})$.",
+     "**Principle.** Concentration and volume give the amount of substance, and the amount gives the mass.",
+     "**Formula.** $n(\\ce{C6H12O6})=c(\\ce{C6H12O6})\\cdot V,\\ m(\\ce{C6H12O6})=n(\\ce{C6H12O6})\\cdot M(\\ce{C6H12O6})\\ \\Rightarrow\\ m(\\ce{C6H12O6})=c(\\ce{C6H12O6})\\cdot V\\cdot M(\\ce{C6H12O6})$",
+     "**Conversions.** The volume is converted to litres: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Substitution.** $$\\begin{aligned} & M(\\ce{C6H12O6}) \\\\ &= 6\\cdot 12.01\\,\\text{g/mol} \\\\ &\\quad + 12\\cdot 1.008\\,\\text{g/mol} \\\\ &\\quad + 6\\cdot 16.00\\,\\text{g/mol} \\\\ &= 180.156\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{C6H12O6}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 180.156\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{C6H12O6})\\approx {{a}}\\,\\text{g}$. The answer has $3$ significant figures, like the given values.",
+     "**Reasonableness.** A litre of solution would need $c\\cdot M$ grams. There is less than a litre, so the mass has to be smaller than that."
+    ],
+    "naoh": [
+     "**Given and asked.** Given: $V={{V}}\\,\\textsf{ml}$ and $c(\\ce{NaOH})={{c}}\\,\\text{mol/}\\textsf{l}$. Asked: $m(\\ce{NaOH})$.",
+     "**Principle.** Concentration and volume give the amount of substance, and the amount gives the mass.",
+     "**Formula.** $n(\\ce{NaOH})=c(\\ce{NaOH})\\cdot V,\\ m(\\ce{NaOH})=n(\\ce{NaOH})\\cdot M(\\ce{NaOH})\\ \\Rightarrow\\ m(\\ce{NaOH})=c(\\ce{NaOH})\\cdot V\\cdot M(\\ce{NaOH})$",
+     "**Conversions.** The volume is converted to litres: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{NaOH}) &= 22.99\\,\\text{g/mol} \\\\ &\\quad + 16.00\\,\\text{g/mol} \\\\ &\\quad + 1.008\\,\\text{g/mol} \\\\ &= 39.998\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{NaOH}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 39.998\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{NaOH})\\approx {{a}}\\,\\text{g}$. The answer has $3$ significant figures, like the given values.",
+     "**Reasonableness.** A litre of solution would need $c\\cdot M$ grams. There is less than a litre, so the mass has to be smaller than that."
+    ],
+    "kno3": [
+     "**Given and asked.** Given: $V={{V}}\\,\\textsf{ml}$ and $c(\\ce{KNO3})={{c}}\\,\\text{mol/}\\textsf{l}$. Asked: $m(\\ce{KNO3})$.",
+     "**Principle.** Concentration and volume give the amount of substance, and the amount gives the mass.",
+     "**Formula.** $n(\\ce{KNO3})=c(\\ce{KNO3})\\cdot V,\\ m(\\ce{KNO3})=n(\\ce{KNO3})\\cdot M(\\ce{KNO3})\\ \\Rightarrow\\ m(\\ce{KNO3})=c(\\ce{KNO3})\\cdot V\\cdot M(\\ce{KNO3})$",
+     "**Conversions.** The volume is converted to litres: $V={{V}}\\,\\textsf{ml}={{V}}\\cdot 10^{-3}\\,\\textsf{l}$.",
+     "**Substitution.** $$\\begin{aligned} M(\\ce{KNO3}) &= 39.10\\,\\text{g/mol} \\\\ &\\quad + 14.01\\,\\text{g/mol} \\\\ &\\quad + 3\\cdot 16.00\\,\\text{g/mol} \\\\ &= 101.11\\,\\text{g/mol} \\end{aligned}$$ $$\\begin{aligned} & m(\\ce{KNO3}) \\\\ &= {{c}}\\,\\text{mol/}\\textsf{l} \\\\ &\\quad\\cdot {{V}}\\cdot 10^{-3}\\,\\textsf{l} \\\\ &\\quad\\cdot 101.11\\,\\text{g/mol} \\end{aligned}$$",
+     "**Answer.** $m(\\ce{KNO3})\\approx {{a}}\\,\\text{g}$. The answer has $3$ significant figures, like the given values.",
+     "**Reasonableness.** A litre of solution would need $c\\cdot M$ grams. There is less than a litre, so the mass has to be smaller than that."
+    ]
+   }
+  }
+ },
+ "virheet": {
+  "millilitrat": "Convert millilitres to litres.",
+  "moolimassa": "This is the amount of substance. Multiply it by the molar mass to get the mass."
+ }
+}
