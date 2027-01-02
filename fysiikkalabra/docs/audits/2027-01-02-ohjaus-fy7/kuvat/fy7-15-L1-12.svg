@@ -1,0 +1,20 @@
+<svg viewBox="0 0 600 380" role="img" aria-label="Periaatekuva: käsi pitää kiinni köyden päästä. Köysi kulkee levyssä olevan kapean pystysuoran raon läpi. Nuolet näyttävät kaksi heilutussuuntaa, pystysuunnan ja vaakasuunnan. Raon takana on kysymysmerkki." style="max-width:100%;font-size:24px">
+  <path d="M330,60 L430,30 V300 L330,330 Z" fill="#f1dfb5" stroke="#e9c98a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M376,100 L386,97 V262 L376,265 Z" fill="#ffffff" stroke="#e9c98a" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="90" y1="180" x2="381" y2="180" stroke="#b8622d" stroke-width="6" stroke-linecap="round"/>
+  <line x1="434" y1="180" x2="540" y2="180" stroke="#b8622d" stroke-width="6" stroke-linecap="butt" stroke-dasharray="10 8"/>
+  <circle cx="90" cy="180" r="16" fill="#d9b26a" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="55" y="285.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{käsi}$</div></foreignObject>
+  <line x1="90" y1="160" x2="90" y2="98" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M90,85 L96.5,99 L83.5,99 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="90" y1="200" x2="90" y2="257" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M90,270 L83.5,256 L96.5,256 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="106" y="75.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{pystysuunta}$</div></foreignObject>
+  <line x1="106" y1="178" x2="157.5" y2="141.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M168,134 L160,147 L153,137 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="74" y1="182" x2="40.5" y2="206.5" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M30,214 L37.5,200.5 L45,211 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="176" y="113.5" width="160" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vaakasuunta}$</div></foreignObject>
+  <foreignObject x="510" y="120.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$?$</div></foreignObject>
+  <foreignObject x="350" y="340.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{rako}$</div></foreignObject>
+</svg>

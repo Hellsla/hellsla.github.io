@@ -291,3 +291,13 @@ So the field grows from about $1.5\,\text{mT}$ to about $2.3\,\text{mT}$. Tripli
 **Substitution:** $I = \dfrac{2\pi \cdot 0.020\,\text{m} \cdot 60 \cdot 10^{-6}\,\text{T}}{4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}} = 6.0\,\text{A}$
 **Answer:** $6.0\,\text{A}$, two significant figures like the field that was read, $60\,\mu\text{T}$.
 **Reasonableness:** Check: $2 \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \cdot 6.0\,\text{A} : 0.010\,\text{m} = 1.2 \cdot 10^{-4}\,\text{T} = 120\,\mu\text{T}$, which is the value of the graph at $1.0\,\text{cm}$. The current is ordinary for everyday devices.
+
+## fy7-3-L1-10
+**Find:** the direction of the magnetic field of the wire below the wire
+**Principle:** The field lines of a straight wire are circles going round the wire. The direction of circulation is given by the right-hand rule: thumb in the direction of the current, curled fingers in the direction of the field.
+**Model answer:** The thumb points north. The curled fingers go east above the wire and west below it. So directly below the wire the field points west.
+
+## fy7-3-L2-11
+**Find:** the north pole of the coil and the direction of the field inside
+**Principle:** For a coil the right-hand rule works so that when the fingers curl in the direction of the current, the thumb points in the direction of the field inside the coil. The end from which the field lines come out is the north pole.
+**Model answer:** Seen from the east end, the current goes round anticlockwise, so the thumb points towards the viewer, that is, east. So inside the coil the field points east. The field lines come out of the east end, so it is the north pole.

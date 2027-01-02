@@ -283,3 +283,13 @@ $P_{\text{h},110} = 3 \cdot 4{,}0\,\Omega \cdot (1049{,}7\,\text{A})^2 = 13{,}22
 $P_{\text{h},400} = 3 \cdot 4{,}0\,\Omega \cdot (288{,}7\,\text{A})^2 = 1{,}000\,\text{MW}$
 
 Jännitteiden suhde on $400 : 110 = 3{,}64$. Sen neliö $13{,}2$ on häviötehojen suhde, kuten verrannollisuus $P_\text{h} \sim 1 : U^2$ vaatii. Yhden johtimen jännitehäviö on pääjännitteellä $110\,\text{kV}$ vain $RI = 4{,}0\,\Omega \cdot 1049{,}7\,\text{A} \approx 4{,}2\,\text{kV}$. Se on pieni siirtojännitteeseen verrattuna. Siirtojännite ei siis ole resistanssin yli oleva jännite. Kumpikin häviöteho on selvästi pienempi kuin siirrettävä teho $200\,\text{MW}$.
+
+## fy7-8-L1-09
+**Kysytty:** mitä mittari näyttää, kun kytkin suljetaan, kun se on kiinni ja kun se avataan
+**Periaate:** Toisiokäämiin indusoituu eli syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu. Jännitteen suunta riippuu muutoksen suunnasta.
+**Mallivastaus:** Sulkemisen hetkellä vuo kasvaa, joten mittari heilahtaa. Kun virta on vakio, vuo on vakio ja jännite on nolla. Avaamisen hetkellä vuo pienenee, joten neula heilahtaa vastakkaiseen suuntaan.
+
+## fy7-8-L2-11
+**Kysytty:** muutos, jolla akun ja muuntajan avulla saadaan toistuvasti toisiojännite
+**Periaate:** Toisiokäämiin indusoituu eli syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu.
+**Mallivastaus:** Kun elektroninen kytkin katkoo ensiövirtaa, vuo vuoroin kasvaa ja pienenee. Silloin toisiokäämiin syntyy toistuvasti jännite. Muissa muutoksissa virta ja vuo pysyvät vakioina.

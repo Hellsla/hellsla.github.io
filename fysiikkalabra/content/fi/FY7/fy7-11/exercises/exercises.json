@@ -265,6 +265,39 @@
       "unit": "km/s",
       "tolerance": 0.003,
       "figure": "fy7-11/n-graph"
+    },
+    {
+     "id": "fy7-11-L2-08",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Kuvitellaan lasi, jonka taitekerroin on $1{,}52$ kaikille näkyvän valon aallonpituuksille. Siitä tehdyn prisman sivuun tulee ilmasta vinosti kapea valkoisen valon kimppu, joka pääsee ulos prisman toisesta sivusta. Millaista valoa prismasta tulee ulos?",
+     "answer": "Valkoinen kimppu, jonka suunta on muuttunut, koska kaikki värit taittuvat yhtä paljon.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Valkoinen kimppu, jonka suunta on muuttunut, koska kaikki värit taittuvat yhtä paljon.",
+       "correct": true,
+       "feedback": "Oikein. Prisma taittaa valoa edelleen, mutta jokaisella värillä on sama taitekulma kummassakin pinnassa, joten värit eivät erkane."
+      },
+      {
+       "text": "Värien viuhka, jossa violetti poikkeaa eniten, koska sen aallonpituus on lyhin.",
+       "feedback": "Aallonpituus ei yksin määrää taittumista. Todellisessa lasissa violetti poikkeaa eniten, koska sen taitekerroin on suurin. Tässä lasissa taitekerroin on kaikille sama."
+      },
+      {
+       "text": "Värien viuhka, koska prisman vinot pinnat hajottavat valon taitekertoimesta riippumatta.",
+       "feedback": "Vinot pinnat vain kasvattavat värien välistä kulmaeroa, jos taitekulmat ovat jo erisuuruiset. Kun taitekerroin on kaikille sama, eroa ei synny."
+      },
+      {
+       "text": "Valkoinen kimppu samaan suuntaan kuin tuleva kimppu, koska ilman dispersiota valo ei taitu.",
+       "feedback": "Valo taittuu aina, kun sen nopeus muuttuu ja se tulee pintaan vinosti. Dispersio vaikuttaa vain siihen, taittuvatko eri värit eri verran."
+      }
+     ],
+     "hints": [
+      "Käytä taittumislakia erikseen punaiselle ja violetille valolle. Eroavatko tulokset?"
+     ]
     }
   ],
   "level3": [

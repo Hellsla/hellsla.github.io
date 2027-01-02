@@ -107,6 +107,74 @@
       "mistakes": [
         {"value": 0.1, "feedback": "You assumed the force is proportional to the angle. How does the force depend on the angle?"}
       ]
+    },
+    {
+     "id": "fy7-4-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "The current loop of a direct-current motor is between the poles of a magnet in a position where the plane of the loop is parallel to the field. The current flows in opposite directions in the two sides of the loop that are perpendicular to the field. Why does the loop start to rotate?",
+     "answer": "The forces on the sides are in opposite directions and do not act along the same line, so they have a turning effect.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The forces on the sides are in opposite directions and do not act along the same line, so they have a turning effect.",
+       "correct": true,
+       "feedback": "Correct: one side is pushed one way and the other the opposite way, so the loop turns about its axle."
+      },
+      {
+       "text": "The forces on the sides are in the same direction, so together they push the loop round.",
+       "feedback": "The current flows in opposite directions in the sides, so the forces are also in opposite directions. Forces in the same direction would only move the loop."
+      },
+      {
+       "text": "The north pole of the magnet attracts the copper of the loop.",
+       "feedback": "Copper is not ferromagnetic, and a magnet does not attract a copper wire that carries no current. A force appears only when a current flows in the wire."
+      },
+      {
+       "text": "Only one side experiences a force, because the current enters the loop through it.",
+       "feedback": "The same current flows through the whole loop, so a force acts on both of the sides that are perpendicular to the field."
+      }
+     ],
+     "hints": [
+      "First work out the direction of the force on each side, and think about the lines along which the forces act."
+     ],
+     "figure": "fy7-4/motor-loop-task"
+    },
+    {
+     "id": "fy7-4-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A student connects a battery briefly to the terminals of a loudspeaker, and the cone moves outwards. Then the student connects the same battery to the terminals the other way round. What happens to the cone, and why?",
+     "answer": "The cone moves inwards, because the direction of the current in the voice coil is reversed and with it the direction of the force on the coil.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The cone moves inwards, because the direction of the current in the voice coil is reversed and with it the direction of the force on the coil.",
+       "correct": true,
+       "feedback": "Correct: the field of the magnet stays the same, so reversing the current reverses the force. With alternating current this is repeated and the cone vibrates."
+      },
+      {
+       "text": "The cone moves outwards again, because the magnet and its field do not change.",
+       "feedback": "The field stays the same, but the direction of the force also depends on the direction of the current."
+      },
+      {
+       "text": "The cone does not move, because a loudspeaker works only with alternating current.",
+       "feedback": "A force acts on the coil whenever it carries a current in the field of the magnet. Direct current moves the cone but does not make it vibrate."
+      },
+      {
+       "text": "The cone moves inwards, because the poles of the permanent magnet swap places.",
+       "feedback": "The direction is right, but the reason is not. The poles of the permanent magnet do not swap; the direction of the current in the voice coil is reversed."
+      }
+     ],
+     "hints": [
+      "What changes in the connection, and what does the direction of the force on the coil depend on?"
+     ],
+     "figure": "fy7-4/speaker-battery-task"
     }
   ],
   "level2": [
@@ -320,6 +388,73 @@
       "answer": 0.3,
       "unit": "T",
       "tolerance": 0.03
+    },
+    {
+     "id": "fy7-4-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Three long parallel wires are vertical in the same plane, and the spacing between neighbouring wires is the same. The current flows upwards in the left and middle wires and downwards in the right one. All the wires carry an equally large current. In which direction does the total force on the middle wire point?",
+     "answer": "To the left.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "To the left.",
+       "correct": true,
+       "feedback": "Correct: the left wire attracts the middle one, because the currents are in the same direction, and the right wire repels it, because the currents are in opposite directions. Both forces point to the left."
+      },
+      {
+       "text": "To the right.",
+       "feedback": "The directions are the wrong way round. Currents in the same direction attract each other and currents in opposite directions repel."
+      },
+      {
+       "text": "In no direction, because the forces of the neighbouring wires cancel each other.",
+       "feedback": "The forces would cancel if the current flowed in the same direction in both neighbours. Here one neighbour attracts and the other repels, so the forces point in the same direction."
+      },
+      {
+       "text": "Upwards, in the direction of the current.",
+       "feedback": "The magnetic force is always perpendicular to the current in the wire, so it cannot point in the direction of the current."
+      }
+     ],
+     "hints": [
+      "Consider each neighbouring wire separately: does it attract or repel the middle wire?"
+     ],
+     "figure": "fy7-4/three-wires-task"
+    },
+    {
+     "id": "fy7-4-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A small direct-current motor has permanent magnets and a commutator. A student wants the motor to rotate in the opposite direction. Which of the following methods works?",
+     "answer": "The leads of the power supply are connected to the motor the other way round.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The leads of the power supply are connected to the motor the other way round.",
+       "correct": true,
+       "feedback": "Correct: the current in the loop flows in the opposite direction, so the forces on the sides are reversed and the motor rotates the other way."
+      },
+      {
+       "text": "The leads are connected the other way round, and at the same time the poles of the magnet are swapped.",
+       "feedback": "Either change alone would reverse the forces. When both are made, the forces are reversed twice and the direction of rotation stays the same."
+      },
+      {
+       "text": "The voltage of the power supply is increased.",
+       "feedback": "A greater voltage increases the current and the force, but the direction of the force stays the same. The motor rotates faster in the same direction."
+      },
+      {
+       "text": "The magnets are replaced with stronger ones so that the poles stay on the same sides.",
+       "feedback": "A stronger field increases the force but does not change its direction."
+      }
+     ],
+     "hints": [
+      "What does the direction of the force on a current-carrying wire depend on?"
+     ]
     }
   ],
   "level3": [

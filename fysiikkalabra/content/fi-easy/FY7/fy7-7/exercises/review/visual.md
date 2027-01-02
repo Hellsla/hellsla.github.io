@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4da1826037f04587
+CONTENT-HASH: 70f6cddae15e7451
+SCOPE: delta added-exercise from 4da1826037f04587 base 9c37f44451b9
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-Delta review of the B 1220 corrections (items 68-75), review-batch/b1220.diff only: judged from the text diff, without captures of this language.
+- Round 2 delta. Own 360 px renders from the current preview build: 7-10 (L1-10) and 7-19 (L2-09) with figure coil-end-task; both earlier Majors fixed.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

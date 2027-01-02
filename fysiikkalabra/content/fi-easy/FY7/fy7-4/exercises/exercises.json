@@ -107,6 +107,74 @@
       "mistakes": [
         {"value": 0.1, "feedback": "Oletit, että voima kasvaa samassa suhteessa kulman kanssa. Miten voima riippuu kulmasta?"}
       ]
+    },
+    {
+     "id": "fy7-4-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Tasavirtamoottorin virtasilmukka on magneetin napojen välissä. Silmukan taso on kentän suuntainen. Silmukan kaksi sivua ovat kohtisuorassa kenttää vastaan. Virta kulkee näissä sivuissa vastakkaisiin suuntiin. Miksi silmukka alkaa pyöriä?",
+     "answer": "Sivuihin kohdistuvat voimat ovat vastakkaissuuntaiset eivätkä ole samalla suoralla, joten niillä on vääntövaikutus.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Sivuihin kohdistuvat voimat ovat vastakkaissuuntaiset eivätkä ole samalla suoralla, joten niillä on vääntövaikutus.",
+       "correct": true,
+       "feedback": "Oikein: toista sivua työnnetään yhteen suuntaan ja toista vastakkaiseen suuntaan. Siksi silmukka kääntyy akselinsa ympäri."
+      },
+      {
+       "text": "Sivuihin kohdistuvat voimat ovat samansuuntaiset, joten ne työntävät silmukkaa yhdessä pyörimään.",
+       "feedback": "Virta kulkee sivuissa vastakkaisiin suuntiin, joten myös voimat ovat vastakkaissuuntaiset. Samansuuntaiset voimat vain siirtäisivät silmukkaa."
+      },
+      {
+       "text": "Magneetin pohjoisnapa vetää silmukan kuparia puoleensa.",
+       "feedback": "Kupari ei ole ferromagneettista. Magneetti ei vedä kuparijohdinta, jossa ei kulje virtaa. Voima syntyy vasta, kun johtimessa kulkee virta."
+      },
+      {
+       "text": "Vain toiseen sivuun kohdistuu voima, koska virta tulee silmukkaan sen kautta.",
+       "feedback": "Sama virta kulkee koko silmukassa. Siksi voima kohdistuu kumpaankin sivuun, joka on kohtisuorassa kenttää vastaan."
+      }
+     ],
+     "hints": [
+      "Päättele ensin kummankin sivun voiman suunta. Mieti sitten, millä suorilla voimat vaikuttavat."
+     ],
+     "figure": "fy7-4/motor-loop-task"
+    },
+    {
+     "id": "fy7-4-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Opiskelija kytkee pariston hetkeksi kaiuttimen napoihin. Kartio siirtyy ulospäin. Sitten opiskelija kytkee saman pariston toisin päin. Mitä kartiolle tapahtuu, ja miksi?",
+     "answer": "Kartio siirtyy sisäänpäin, koska puhekelan virran suunta kääntyy ja sen mukana kelaan kohdistuvan voiman suunta.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Kartio siirtyy sisäänpäin, koska puhekelan virran suunta kääntyy ja sen mukana kelaan kohdistuvan voiman suunta.",
+       "correct": true,
+       "feedback": "Oikein: magneetin kenttä pysyy samana, joten virran kääntäminen kääntää voiman. Vaihtovirralla tämä toistuu, ja kartio värähtelee."
+      },
+      {
+       "text": "Kartio siirtyy taas ulospäin, koska magneetti ja sen kenttä eivät muutu.",
+       "feedback": "Kenttä pysyy samana, mutta voiman suunta riippuu myös virran suunnasta."
+      },
+      {
+       "text": "Kartio ei liiku, koska kaiutin toimii vain vaihtovirralla.",
+       "feedback": "Kelaan kohdistuu voima aina, kun kelassa kulkee virta magneetin kentässä. Tasavirta siirtää kartiota, mutta ei saa kartiota värähtelemään."
+      },
+      {
+       "text": "Kartio siirtyy sisäänpäin, koska kestomagneetin navat vaihtavat paikkaa.",
+       "feedback": "Suunta on oikein, mutta perustelu ei ole. Kestomagneetin navat eivät vaihdu. Puhekelan virran suunta kääntyy."
+      }
+     ],
+     "hints": [
+      "Mikä kytkennässä muuttuu? Mistä kelaan kohdistuvan voiman suunta riippuu?"
+     ],
+     "figure": "fy7-4/speaker-battery-task"
     }
   ],
   "level2": [
@@ -320,6 +388,73 @@
       "answer": 0.3,
       "unit": "T",
       "tolerance": 0.03
+    },
+    {
+     "id": "fy7-4-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Kolme pitkää, yhdensuuntaista johdinta on pystyssä samassa tasossa. Vierekkäisten johtimien väli on yhtä suuri. Vasemmassa ja keskimmäisessä johtimessa virta kulkee ylöspäin. Oikeassa johtimessa virta kulkee alaspäin. Kaikissa johtimissa on yhtä suuri virta. Mihin suuntaan keskimmäiseen johtimeen kohdistuva kokonaisvoima osoittaa?",
+     "answer": "Vasemmalle.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vasemmalle.",
+       "correct": true,
+       "feedback": "Oikein: vasen johdin vetää keskimmäistä puoleensa, koska virrat ovat samansuuntaiset. Oikea johdin hylkii sitä, koska virrat ovat vastakkaissuuntaiset. Molemmat voimat osoittavat vasemmalle."
+      },
+      {
+       "text": "Oikealle.",
+       "feedback": "Suunnat ovat väärin päin. Samansuuntaiset virrat vetävät toisiaan puoleensa. Vastakkaissuuntaiset virrat hylkivät toisiaan."
+      },
+      {
+       "text": "Mihinkään suuntaan, koska naapurijohtimien voimat kumoavat toisensa.",
+       "feedback": "Voimat kumoaisivat toisensa, jos virta kulkisi molemmissa naapureissa samaan suuntaan. Nyt toinen naapuri vetää ja toinen hylkii. Siksi voimat osoittavat samaan suuntaan."
+      },
+      {
+       "text": "Ylöspäin, virran suuntaan.",
+       "feedback": "Magneettinen voima on aina kohtisuorassa johtimen virtaa vastaan. Siksi voima ei voi osoittaa virran suuntaan."
+      }
+     ],
+     "hints": [
+      "Tarkastele kumpaakin naapurijohdinta erikseen: vetääkö vai hylkiikö se keskimmäistä johdinta?"
+     ],
+     "figure": "fy7-4/three-wires-task"
+    },
+    {
+     "id": "fy7-4-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pienessä tasavirtamoottorissa on kestomagneetit ja kommutaattori. Opiskelija haluaa, että moottori pyörii vastakkaiseen suuntaan. Mikä seuraavista keinoista toimii?",
+     "answer": "Virtalähteen johdot kytketään moottoriin toisin päin.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Virtalähteen johdot kytketään moottoriin toisin päin.",
+       "correct": true,
+       "feedback": "Oikein: silmukan virta kulkee silloin vastakkaiseen suuntaan. Siksi sivuihin kohdistuvat voimat kääntyvät ja moottori pyörii toisin päin."
+      },
+      {
+       "text": "Johdot kytketään toisin päin, ja samalla magneetin navat vaihdetaan keskenään.",
+       "feedback": "Kumpikin muutos yksin kääntäisi voimat. Kun molemmat muutokset tehdään, voimat kääntyvät kaksi kertaa. Silloin pyörimissuunta pysyy samana."
+      },
+      {
+       "text": "Virtalähteen jännitettä kasvatetaan.",
+       "feedback": "Suurempi jännite kasvattaa virtaa ja voimaa, mutta voiman suunta pysyy samana. Moottori pyörii nopeammin samaan suuntaan."
+      },
+      {
+       "text": "Magneetit vaihdetaan voimakkaampiin niin, että navat pysyvät samoilla puolilla.",
+       "feedback": "Voimakkaampi kenttä kasvattaa voimaa, mutta ei muuta voiman suuntaa."
+      }
+     ],
+     "hints": [
+      "Mistä virtajohtimeen kohdistuvan voiman suunta riippuu?"
+     ]
     }
   ],
   "level3": [

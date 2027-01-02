@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 90e466a0e4befe3c
+CONTENT-HASH: ae852e874d0ffabc
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lessons/FY7/fy7-15/figures.py:532 (L1-12) — carried over: the horizontal arrow slants about 35°, the board's horizontal edges about 17° — draw the arrow parallel to the edge. The figure still reads correctly.
+- exercises.json:196 (L1-12) — carried over: "raon suuntaan" means "towards the slit" here but "along the slit" in the last option's feedback — write "rakoa kohti" here.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read: angle definition in L1-09, glare feedback, background light, three-polariser and fisherman tasks with solutions. Recomputed: order D, E, A, B, C (100, 125, 150, 200, 240 W/m²), 50.8°, 53.67°, 117 lx, 12.5 %, 7.14 W/m², 36.9°, limit 33.2°. All agree.
-Round 2, wording notes only (the line above is round 1): only the word for the filter changed in the task, answer and solution; absorption and the half transmitted are right.
+- L2-10, new hint: sound is longitudinal, so of the four observations only the polariser one could not be made with it. Right, and it leads to the correct option without naming it.
+- L2-10: interference, diffraction, reflection and refraction also occur for longitudinal waves, so the hint picks out exactly one option.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

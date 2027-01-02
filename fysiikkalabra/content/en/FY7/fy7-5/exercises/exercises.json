@@ -129,6 +129,40 @@
       "answer": "Situation C ($0\\,\\text{V}$), situation D ($0.60\\,\\text{V}$), situation A ($1.2\\,\\text{V}$), situation E ($2.0\\,\\text{V}$), situation B ($3.0\\,\\text{V}$).",
       "unit": "",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-5-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A straight metal rod is pulled at a constant speed in a uniform magnetic field so that the rod, its velocity and the field are mutually perpendicular. The rod is not part of a circuit. Why does a voltage appear between the ends of the rod?",
+     "answer": "The magnetic field exerts a force on the conduction electrons moving with the rod, and the force moves them towards one end of the rod.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The magnetic field exerts a force on the conduction electrons moving with the rod, and the force moves them towards one end of the rod.",
+       "correct": true,
+       "feedback": "Correct. The electrons move with the rod, so a magnetic force along the rod acts on them. Electrons collect at one end and a shortage of electrons remains at the other."
+      },
+      {
+       "text": "The magnetic field moves the electrons to one end simply because the rod is in the field, whether the rod moves or not.",
+       "feedback": "A magnetic field exerts no force on a charge at rest. There is no voltage between the ends of a stationary rod in an unchanging field."
+      },
+      {
+       "text": "Because of their inertia the electrons lag behind the motion of the rod and collect at one end of the rod.",
+       "feedback": "The speed of the rod is constant, so the electrons travel with it. Besides, lagging behind would move electrons against the direction of motion and not from one end of the rod to the other."
+      },
+      {
+       "text": "The magnetic field grows stronger at the rod as it moves, and the strengthening pushes the electrons to one end.",
+       "feedback": "In a uniform field the magnetic flux density is the same everywhere, so the rod does not meet a strengthening field. The voltage arises from the magnetic force on the electrons."
+      }
+     ],
+     "hints": [
+      "What does a magnetic field do to a charge that moves perpendicular to the field?"
+     ],
+     "figure": "fy7-5/moving-rod-task"
     }
   ],
   "level2": [
@@ -310,6 +344,39 @@
       "answer": 4.0,
       "unit": "V",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-5-L2-09",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A metal rod of length $l$ moves at a constant speed $v$ in a uniform magnetic field. The rod, its velocity and the field are mutually perpendicular, and the rod is not part of a circuit. At first electrons shift towards one end of the rod, but the shift stops very quickly and the voltage stays at the value $e = vBl$. Why does the shift stop, although the rod is still moving?",
+     "answer": "The charges collected at the ends produce an electric field in the rod, and the electric force on an electron grows until it cancels the magnetic force.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The charges collected at the ends produce an electric field in the rod, and the electric force on an electron grows until it cancels the magnetic force.",
+       "correct": true,
+       "feedback": "Correct. When the electric force $|q|E$ is equal in magnitude and opposite in direction to the magnetic force $|q|vB$, no more electrons shift."
+      },
+      {
+       "text": "The magnetic force stops acting on the electrons when enough charge has collected at the ends of the rod.",
+       "feedback": "The magnetic force $|q|vB$ acts for as long as the rod moves in the field. Think about what other force can start to act on an electron."
+      },
+      {
+       "text": "The shift stops because all the conduction electrons of the rod have already moved to one end.",
+       "feedback": "Only a very small fraction of the conduction electrons shift, so the electrons do not run out."
+      },
+      {
+       "text": "As charge collects, the resistance of the rod grows so large that the electrons can no longer move.",
+       "feedback": "Charge collecting at the ends does not change the resistance of the rod. Think about what the charges collected at the ends cause."
+      }
+     ],
+     "hints": [
+      "What do the charges collecting at the ends of the rod cause inside the rod?"
+     ]
     }
   ],
   "level3": [

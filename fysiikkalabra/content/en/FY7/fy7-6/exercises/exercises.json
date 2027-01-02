@@ -122,6 +122,73 @@
       "mistakes": [
         {"value": 0.05, "feedback": "You found the voltage of one turn only. The turns of a coil are connected in series."}
       ]
+    },
+    {
+     "id": "fy7-6-L1-09",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "A bar magnet is pushed first towards an unbroken copper ring and then in the same way towards a ring with a gap in it. The unbroken ring resists the motion of the magnet, but the broken ring does not. What explains the difference?",
+     "answer": "Only in the unbroken ring can an induced current circulate, and producing it takes work done by the person pushing.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Only in the unbroken ring can an induced current circulate, and producing it takes work done by the person pushing.",
+       "correct": true,
+       "feedback": "Correct. Without a closed path no current flows, so no opposing force arises and no energy is transferred to the ring."
+      },
+      {
+       "text": "The magnetic flux through the broken ring does not change, because the flux can escape through the gap.",
+       "feedback": "The flux through the area bounded by the ring changes in both cases. The broken ring lacks a closed path along which a current could flow."
+      },
+      {
+       "text": "Only the unbroken copper ring is ferromagnetic, so the magnet and the ring interact.",
+       "feedback": "Copper is not ferromagnetic, whether the ring is unbroken or broken. The force arises from the induced current in the ring."
+      },
+      {
+       "text": "The induced current of the unbroken ring pulls the magnet closer, so the person pushing has to brake it.",
+       "feedback": "If the current helped the motion, the magnet would accelerate by itself and the current would grow without an energy source. By Lenz's law the current opposes the change, so the ring repels an approaching magnet."
+      }
+     ],
+     "hints": [
+      "In which ring can a current circulate, and where does the energy of the current come from?"
+     ],
+     "figure": "fy7-6/two-rings-task"
+    },
+    {
+     "id": "fy7-6-L1-10",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Which of the following devices makes use of eddy currents in its operation?",
+     "answer": "An exercise bike whose resistance arises when a rotating aluminium disc passes between magnets.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "An exercise bike whose resistance arises when a rotating aluminium disc passes between magnets.",
+       "correct": true,
+       "feedback": "Correct. Eddy currents arise in the moving disc and oppose the rotation without rubbing brake pads."
+      },
+      {
+       "text": "A fridge door whose magnetic seal keeps the door closed.",
+       "feedback": "The magnet in the seal attracts the steel frame even when nothing moves. Eddy currents arise only when the magnetic flux in a metal changes."
+      },
+      {
+       "text": "A kettle whose heating element at the bottom gets hot when mains current is passed through it.",
+       "feedback": "The current of the heating element is led into it along wires. Eddy currents are currents that a changing magnetic flux induces in a piece of metal, as in the base of a pan on an induction hob."
+      },
+      {
+       "text": "A compass whose magnetised needle turns to the direction of the Earth's magnetic field.",
+       "feedback": "The needle turns because a magnetic field acts on a magnetised object. Its operation does not require induced currents."
+      }
+     ],
+     "hints": [
+      "In which device does the magnetic flux through a piece of metal change?"
+     ]
     }
   ],
   "level2": [
@@ -326,6 +393,40 @@
       "answer": 100,
       "unit": "mW",
       "tolerance": 0.04
+    },
+    {
+     "id": "fy7-6-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "A bar magnet is dropped in an upright position through a horizontal copper ring that is fixed in place. Air resistance is ignored. How does the speed of the magnet below the ring differ from the speed it would have at the same point without the ring, and why?",
+     "answer": "The speed is smaller, because the ring brakes the magnet both as it approaches and as it moves away.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "The speed is smaller, because the ring brakes the magnet both as it approaches and as it moves away.",
+       "correct": true,
+       "feedback": "Correct. The ring repels an approaching magnet and attracts a receding one, so the force is upwards in both stages."
+      },
+      {
+       "text": "The speed is the same, because the ring slows the approaching magnet and gives the same speed back to the receding one.",
+       "feedback": "The ring pulls a receding magnet back, that is, upwards, so it does not give the speed back. Heating the ring takes energy, which is taken from the kinetic energy of the magnet."
+      },
+      {
+       "text": "The speed is greater, because the ring pushes the receding magnet downwards more strongly than it first braked it.",
+       "feedback": "By Lenz's law the induced current opposes the change, so the ring attracts a receding magnet and does not push it away. Extra speed and a current in the ring would require energy from nothing."
+      },
+      {
+       "text": "The speed is the same, because copper is not ferromagnetic and therefore does not affect the falling magnet.",
+       "feedback": "The force does not require a ferromagnetic material. The falling magnet changes the flux through the ring, and an induced current arises in the conducting ring."
+      }
+     ],
+     "hints": [
+      "Think about the direction of the force separately above and below the ring, and then what the potential energy turns into."
+     ],
+     "figure": "fy7-6/falling-magnet-task"
     }
   ],
   "level3": [

@@ -265,6 +265,39 @@
       "unit": "km/s",
       "tolerance": 0.003,
       "figure": "fy7-11/n-graph"
+    },
+    {
+     "id": "fy7-11-L2-08",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Imagine a glass whose refractive index is $1.52$ for all wavelengths of visible light. A narrow beam of white light from air strikes one side of a prism made of it at a slant and gets out through another side of the prism. What kind of light comes out of the prism?",
+     "answer": "A white beam whose direction has changed, because all colours are refracted equally.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "A white beam whose direction has changed, because all colours are refracted equally.",
+       "correct": true,
+       "feedback": "Correct. The prism still refracts the light, but every colour has the same angle of refraction at both surfaces, so the colours do not separate."
+      },
+      {
+       "text": "A fan of colours in which violet deviates the most, because its wavelength is the shortest.",
+       "feedback": "Wavelength alone does not determine refraction. In real glass violet deviates the most because its refractive index is the greatest. In this glass the refractive index is the same for all."
+      },
+      {
+       "text": "A fan of colours, because the slanted surfaces of a prism disperse light whatever the refractive index.",
+       "feedback": "Slanted surfaces only increase the angle between the colours if the angles of refraction already differ. When the refractive index is the same for all, no difference arises."
+      },
+      {
+       "text": "A white beam in the same direction as the incoming beam, because without dispersion light is not refracted.",
+       "feedback": "Light is always refracted when its speed changes and it arrives at a surface at a slant. Dispersion only affects whether different colours are refracted by different amounts."
+      }
+     ],
+     "hints": [
+      "Apply the law of refraction separately to red and violet light. Do the results differ?"
+     ]
     }
   ],
   "level3": [

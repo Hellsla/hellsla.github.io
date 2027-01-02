@@ -1,0 +1,17 @@
+<svg viewBox="0 0 600 360" role="img" aria-label="Periaatekuva: kolme pitkää pystysuoraa johdinta samassa tasossa yhtä suurin välein. Vasemmassa ja keskimmäisessä johtimessa virta kulkee ylöspäin ja oikeassa alaspäin." style="max-width:100%;font-size:24px">
+  <line x1="150" y1="30" x2="150" y2="290" stroke="#b8622d" stroke-width="8" stroke-linecap="round"/>
+  <line x1="176" y1="200" x2="176" y2="124" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M176,110 L183,125 L169,125 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="186" y="140.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="300" y1="30" x2="300" y2="290" stroke="#b8622d" stroke-width="8" stroke-linecap="round"/>
+  <line x1="326" y1="200" x2="326" y2="124" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M326,110 L333,125 L319,125 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="336" y="140.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="450" y1="30" x2="450" y2="290" stroke="#b8622d" stroke-width="8" stroke-linecap="round"/>
+  <line x1="476" y1="110" x2="476" y2="186" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M476,200 L469,185 L483,185 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="486" y="140.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <foreignObject x="75" y="310.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{vasen}$</div></foreignObject>
+  <foreignObject x="225" y="310.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{keskimmäinen}$</div></foreignObject>
+  <foreignObject x="375" y="310.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{oikea}$</div></foreignObject>
+</svg>

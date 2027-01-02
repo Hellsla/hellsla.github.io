@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 61641859034fa442
+CONTENT-HASH: c961971f8c71ef70
+SCOPE: delta added-exercise from 61641859034fa442 base 9c37f44451b9
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json (fy7-5-L1-07) — still stands: the exact 2,25 V sits on a half, so a student who writes 2,2 V is outside the 3 % of 2,3 V — choose data that does not end on a half.
+None.
 
 ## Checked
-- Ten tasks: every `mistakes` value recomputed from the task text with my own script: each is what the named error gives, none lies inside the tolerance of the right answer, and each feedback names the right cause.
-- L2-01: 50 cm² alone gives 16 mV and 200 cm² alone 64 mV; the change gives 48 mV.
-- L3-02: half a turn changes the flux by $2BA$, so 50 µT; with $\Delta\Phi = BA$ 100 µT, as the feedback says.
-- L3-03: triangle 0,060 mWb; rectangle 0,12 mWb; without $N$ 18 mWb.
-- L3-01: 4,23 mV; km/h used as m/s gives 15,24 mV.
-- No answer, unit or tolerance changed. The solutions carry no diff in the packet (approved by the teacher) and were not judged.
-- Delta review; hash identical at the start and the end.
+- Only the two added exercises were judged; both are multiple choice, each has exactly one correct option, and the answer equals it. No numeric answer to recompute.
+- L1-10: magnetic force |q|vB along the rod on electrons carried with it; uniform field, mutually perpendicular directions, constant speed and no circuit are stated. No force on a charge at rest, no inertial lag at constant speed, no strengthening in a uniform field: all feedback right.
+- L2-09: the transfer stops when |q|E = |q|vB, so E = vB. The reworded solution says that the rod's own electric field is uniform, which is right here (vB is the same along the whole rod), and e = El = vBl follows; it no longer leaves open which field is meant.
+- L2-09 distractors: the magnetic force does not vanish, only a tiny share of the electrons moves, resistance is unchanged.
+- Figure moving-rod-task rendered from the current code (formula labels as raw LaTeX): field into the page, rod perpendicular to v, the velocity arrow and its label blue as the course notes ask, no charge separation shown; the description matches.
+- Hash identical at the start and the end.

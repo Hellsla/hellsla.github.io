@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: df1715b51fdbd6aa
+CONTENT-HASH: 5442c82caf62ec9c
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one; 0,15 T, 0,25 T and 0,20 T field wording, period definition, effective-value ratio, uncertainty sum of 0,3 V, power ratio 2,56 recomputed. No physics meaning changed for the worse.
-Delta B 1220 (the lines above are earlier rounds): the rms value is now defined by equal average power in a resistor; 230 V · √2 = 325 V. The answer equals the correct option.
+- L1-10, new distractor "Liukurenkaiden takia käämin päät vaihtavat harjaa": still wrong, since each slip ring stays joined to the same coil end; that describes a commutator. Its feedback answers it directly.
+- L1-10: the other options, the answer and the solution (flux between BA and −BA) are unaffected; one correct option.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

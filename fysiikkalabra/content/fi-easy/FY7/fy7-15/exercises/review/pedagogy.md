@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 023651175f452f08
+CONTENT-HASH: 6ba6e35d8f90bb7b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY7/fy7-15/exercises/exercises.json:196 — "etenee ... raon suuntaan" can be read as vibrating along the slit (carried over, untouched task) — "koska aalto etenee kummassakin tapauksessa raon läpi."
 
 ## Checked
-- Delta: graph-reading answer now 51 degrees with two figures; the task's 50,8 stays in the Malus check, within tolerance.
-- Reason for the figures is stated; the solution remains followable.
-- Tasks, levels and feedback unchanged.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- New hint guides with the longitudinal nature of sound without naming the correct option.
+- Wording-only delta: no answer disclosed, no level or figure change.

@@ -42,4 +42,5 @@ k_dyn = sum((x - mf) * (y - me) for x, y in zip(f_dyn, e_dyn)) / sum((x - mf) **
 a["fy7-7-L3-04"] = k_dyn / (240 * 6.0e-4 * 2 * math.pi)             # k = N B A 2π -> B = 0,308 V·s / (240 · 6,0·10⁻⁴ m² · 2π) = 0,3404 T -> 0,34 T
 e02 = 120 * 0.20 * 0.0050 * 2 * math.pi * 40                        # N B A 2πf at 40 Hz = 0,12 Wb · 2π · 40 Hz = 30,16 V
 a["fy7-7-L3-05"] = (e02 / r2) ** 2 / 8.0                            # P = U² / R = (21,33 V)² / 8,0 Ω = 56,8 W -> 57 W (25 Hz: 22,2 W; peak p = 113,7 W)
+# Work queue 115.B (learning guidance): fy7-7-L1-10, fy7-7-L2-09 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

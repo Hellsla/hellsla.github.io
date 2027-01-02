@@ -157,6 +157,39 @@
           "feedback": "Tässä nanometrit on luettu mikrometreiksi: $\\lambda = 633\\,\\mu\\text{m}$ antaisi $633 \\cdot 10^{-6} \\cdot 2{,}0 : (2{,}0 \\cdot 10^{-4})$, eli $6{,}3\\,\\text{m}$. Aallonpituus on $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
         }
       ]
+    },
+    {
+     "id": "fy7-13-L1-11",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Laserin säde osuu kohtisuoraan hilaan, ja varjostimella näkyy kirkas piste myös keskimaksimin sivulla. Mikä selitys kuvaa oikein, miten tämä piste syntyy?",
+     "answer": "Valo leviää jokaisesta raosta diffraktion vuoksi moneen suuntaan, ja pisteen suunnassa eri rakojen aallot vahvistavat toisiaan.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Valo leviää jokaisesta raosta diffraktion vuoksi moneen suuntaan, ja pisteen suunnassa eri rakojen aallot vahvistavat toisiaan.",
+       "correct": true,
+       "feedback": "Oikein: diffraktio levittää valoa raoista sivuille, ja interferenssi määrää, missä suunnissa aallot vahvistavat toisiaan."
+      },
+      {
+       "text": "Hila taittaa koko säteen sivulle samalla tavalla kuin prisma, koska valo kulkee raoissa hitaammin.",
+       "feedback": "Hilan raoissa valo ei taitu kuten prismassa. Sivumaksimi syntyy, kun monesta raosta leviävät aallot interferoivat."
+      },
+      {
+       "text": "Jokainen rako ohjaa valonsa vain yhteen suuntaan, ja piste on sen yhden raon valoa, joka osuu sivulle.",
+       "feedback": "Kapeasta raosta valo leviää laajalle alueelle. Kirkas piste syntyy monen raon valosta yhdessä."
+      },
+      {
+       "text": "Osa valosta kimpoaa rakojen reunoista sivulle, ja piste on sitä kirkkaampi, mitä useampi reuna siihen heijastaa.",
+       "feedback": "Selitys ei käytä valon aaltoluonnetta eikä kerro, miksi pisteiden välissä on pimeää. Pisteet syntyvät diffraktiosta ja interferenssistä."
+      }
+     ],
+     "hints": [
+      "Mieti erikseen, miten valo pääsee raosta sivulle ja miksi se on kirkasta juuri tietyssä suunnassa."
+     ]
     }
   ],
   "level2": [
@@ -363,6 +396,39 @@
       "unit": "viivaa/mm",
       "tolerance": 0.04,
       "figure": "fy7-13/spectrum-q"
+    },
+    {
+     "id": "fy7-13-L2-11",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Kaksoisrako vaihdetaan hilaan, jossa on satoja rakoja. Rakojen väli, laser ja varjostimen etäisyys pysyvät samoina. Kirkkaat kohdat ovat varjostimella samoissa paikoissa kuin ennen, mutta ne ovat nyt kapeita ja teräviä. Miksi?",
+     "answer": "Hieman maksimin sivulla monen raon aallot ovat keskenään eri vaiheissa ja kumoavat toisensa lähes kokonaan.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Hieman maksimin sivulla monen raon aallot ovat keskenään eri vaiheissa ja kumoavat toisensa lähes kokonaan.",
+       "correct": true,
+       "feedback": "Oikein: kun rakoja on paljon, jo pieni poikkeama maksimin suunnasta riittää siihen, että aallot kumoavat toisensa lähes kokonaan."
+      },
+      {
+       "text": "Hilan raot ovat niin lähekkäin, että valo ei enää diffraktoidu vaan kulkee niiden läpi suorina kapeina säteinä.",
+       "feedback": "Rakojen väli on tehtävässä sama kuin ennen, ja ilman diffraktiota sivumaksimeja ei syntyisi lainkaan."
+      },
+      {
+       "text": "Suuri rakojen määrä lyhentää valon aallonpituutta, joten jokainen maksimi mahtuu pienemmälle alueelle varjostimella.",
+       "feedback": "Hila ei muuta aallonpituutta. Aallonpituus määräytyy laserista."
+      },
+      {
+       "text": "Satojen rakojen läpi pääsee enemmän valoa, ja kirkas valo näyttää aina terävämmältä ja kapeammalta kuin himmeä.",
+       "feedback": "Kirkkaus ei selitä kapeutta. Kapeus johtuu siitä, että monen raon aallot kumoutuvat maksimien välissä."
+      }
+     ],
+     "hints": [
+      "Mieti, montako aaltoa varjostimella yhdistyy ja mitä niiden vaihe-eroille tapahtuu suunnan muuttuessa."
+     ]
     }
   ],
   "level3": [

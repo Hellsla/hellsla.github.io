@@ -245,3 +245,13 @@ Oikea taitekulma on $\alpha_2 \approx 49{,}5^\circ$, kolme merkitsevää numeroa
 **Sijoitus:** $k = \dfrac{0{,}90 - 0{,}30}{0{,}60 - 0{,}20} = \dfrac{0{,}60}{0{,}40} = 1{,}50$, joten $n_2 = 1{,}50 \cdot 1{,}00 = 1{,}50$. Sitten $\sin\alpha_2 = \dfrac{1{,}00 \cdot \sin 35{,}0^\circ}{1{,}50} = \dfrac{0{,}5736}{1{,}50} = 0{,}3824$, joten $\alpha_2 = 22{,}5^\circ$
 **Vastaus:** $n_2 \approx 1{,}50$ ja $\alpha_2 \approx 22{,}5^\circ$, kolme merkitsevää numeroa. Kuvaajan lukutarkkuus on noin $0{,}01$, joten taitekulman tarkkuus on noin $0{,}5^\circ$.
 **Järkevyys:** Taitekerroin on lähellä taulukon akryylin arvoa $1{,}49$, ja kuvaajasta luettu $1{,}50$ on lukutarkkuuden sisällä. Taitekulma on pienempi kuin tulokulma $35{,}0^\circ$, kuten tiheämpään aineeseen siirryttäessä pitää.
+
+## fy7-10-L1-10
+**Kysytty:** miksi valon etenemissuunta muuttuu lasin ja ilman rajapinnassa
+**Periaate:** Taittuminen johtuu valon nopeuden muutoksesta rajapinnassa.
+**Mallivastaus:** Vinosti tulevan aaltorintaman toinen pää saapuu ilmaan ennen toista. Ilmassa se etenee nopeammin, kun toinen pää kulkee vielä lasissa hitaammin. Siksi rintama kääntyy, ja säde taittuu normaalista poispäin.
+
+## fy7-10-L2-10
+**Kysytty:** säteen kulku, kun lasilla ja nesteellä on sama taitekerroin
+**Periaate:** Taittuminen johtuu valon nopeuden muutoksesta, ja nopeus aineessa on $v = \tfrac{c}{n}$.
+**Mallivastaus:** Valon nopeus on sekä nesteessä että lasissa $v = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{1{,}47}$ $\approx 2{,}04 \cdot 10^{8}\,\text{m/s}$. Nopeus ei muutu, joten säde jatkaa suoraan. Taittumislaki antaa saman tuloksen: kun $n_1 = n_2$, taitekulma on yhtä suuri kuin tulokulma.

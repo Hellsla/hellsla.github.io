@@ -29,5 +29,10 @@
  "keski": "centre",
  "pohjoinen": "north",
  "pää": "end",
- "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Diagram: two long parallel straight wires 10 cm apart. The current in the left wire is 4.0 A and in the right wire 6.0 A, and the currents are in the same direction."
+ "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Diagram: two long parallel straight wires 10 cm apart. The current in the left wire is 4.0 A and in the right wire 6.0 A, and the currents are in the same direction.",
+ "Periaatekuva: pitkä vaakasuora johdin pöydän yläpuolella etelä–pohjois-suunnassa. Virta kulkee pohjoiseen. Piste P on suoraan johtimen alapuolella. Kuvassa on ilmansuuntaristi: pohjoinen oikealle, itä viistosti katsojaa kohti ja ylös ylöspäin.": "Schematic picture: a long horizontal wire above a table in the south–north direction. The current flows north. Point P is directly below the wire. The picture has a compass cross: north to the right, east obliquely towards the viewer and up upwards.",
+ "itä": "east",
+ "ylös": "up",
+ "Periaatekuva käämistä etelästä katsottuna. Akseli on itä–länsi-suuntainen: länsi on vasemmalla ja itä oikealla. Käämin näkyvällä etupuolella virta kulkee jokaisessa kierroksessa alaspäin.": "Schematic picture of a coil seen from the south. The axis is in the east–west direction: west is on the left and east on the right. On the visible front side of the coil the current flows downwards in every turn.",
+ "länsi": "west"
 }

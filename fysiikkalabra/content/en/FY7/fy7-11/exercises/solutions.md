@@ -229,3 +229,8 @@ $42^\circ - 45^\circ = -3^\circ$
 that is, below the horizon, so the arc cannot be seen on level ground.
 
 Answer: statements 2, 4 and 5 are true, and statements 1, 3 and 6 are false.
+
+## fy7-11-L2-08
+**Find:** the light coming out of the prism when the refractive index does not depend on wavelength
+**Principle:** A prism disperses light because the refractive index depends on wavelength. Each colour obeys the law of refraction with its own refractive index.
+**Model answer:** All colours have the same refractive index and the same angle of incidence, so they take the same path at both surfaces. The beam is refracted and deviates from its original direction but stays white.

@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ecad02a74dfc3a98
+CONTENT-HASH: 6a358b52c2b7e139
+SCOPE: delta added-exercise from ecad02a74dfc3a98 base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md:230 (L2-10) — the last sentence (direction of a compass needle above the magnet) answers something the task does not ask — drop it, and the compass clause in the Periaate; the claim itself is right.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one and the guardrails; recomputed L2-04 9.82, L2-05 7.35, L2-06, L2-07 65.0°, L3-03 2.03, L3-04 53.9/57.3/61.6°, L3-05 r₀ 16.2 cm. Answer strings match their one correct option.
+- L2-10: field lines leave the right end, so N is on the right; exactly one correct option, equal to `answer`.
+- Field strength recomputed with the figure's own two-pole geometry: B(P) : B(Q) about 14, so "stronger at P" holds well beyond drawing accuracy.
+- Figure `magnet-unmarked` rendered: arrowheads, P in the dense part and Q in the sparse part agree with the text and the description; no pole letter or answer shown.
+- Every distractor is wrong, and its feedback names the right misreading (arrow direction, line density or both).
+- Earth's field is excluded in the task text. Scope and terms match the chapter.

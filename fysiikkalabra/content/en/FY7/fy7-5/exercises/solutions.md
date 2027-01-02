@@ -287,3 +287,13 @@ The graph is a straight line in this interval, so the average voltage is the vol
 &= -20\,\tfrac{\text{mWb}}{\text{s}}
 \end{aligned}
 $$, gives the same result: $200 \cdot 0.020\,\text{V} = 4.0\,\text{V}$.
+
+## fy7-5-L1-10
+**Find:** why a voltage appears between the ends of the moving rod
+**Principle:** A magnetic field exerts on a moving charge a force of magnitude $F_\text{m} = |q|vB$ when the velocity is perpendicular to the field.
+**Model answer:** The conduction electrons of the rod move with the rod, so the magnetic field exerts on them a force along the rod. Electrons move to one end, and a shortage of electrons remains at the other end. A voltage appears between the charges of opposite sign.
+
+## fy7-5-L2-09
+**Find:** why the shift of charges stops and the voltage settles to a constant value
+**Principle:** A magnetic force $|q|vB$ acts on an electron of the moving rod. The electric field of the charges collected at the ends exerts on it an electric force $|q|E$ in the opposite direction.
+**Model answer:** The more charge collects at the ends, the stronger the electric field of the rod. The shift stops when $|q|E = |q|vB$, that is, $E = vB$. In a uniform field the voltage is the product of the field and the length, so $e = El = vBl$. The voltage stays constant when the speed is constant.

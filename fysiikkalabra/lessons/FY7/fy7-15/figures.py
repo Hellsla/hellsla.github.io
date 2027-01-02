@@ -3,8 +3,8 @@ FY7 light chapters (course brief): rays #e64980, normals dashed grey; the electr
 chapter *Sähkömagneettinen säteily ja mustan kappaleen spektri*); polariser film grey with lines along its
 transmission axis. An oscillation perpendicular to the page is a dot, one in the page a short double arrow."""
 import math
-from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND,
-                    GRAIN, HEAT_LIGHT, HEAT, COLD, COLD_LIGHT, IRON, GOOD, GOOD_LIGHT, PAPER, ALUMINIUM, n)
+from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND, SAND_DARK,
+                    GRAIN, HEAT_LIGHT, HEAT, COLD, COLD_LIGHT, IRON, GOOD, GOOD_LIGHT, PAPER, ALUMINIUM, COPPER, n)
 import herolib as H
 
 RAY = "#e64980"          # light rays in FY7 (chapters 10–15)
@@ -512,12 +512,38 @@ def polarisaattorit(ratkaisu=False):
     return f.svg()
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def rope_slit():
+    f = Fig("fy715-rope-slit-task", 380, "Periaatekuva: käsi pitää kiinni köyden päästä. Köysi kulkee levyssä olevan kapean pystysuoran raon "
+            "läpi. Nuolet näyttävät kaksi heilutussuuntaa, pystysuunnan ja vaakasuunnan. Raon takana on kysymysmerkki.")
+    # the board with its slit, drawn in a slant
+    f.path("M330,60 L430,30 V300 L330,330 Z", SAND_LIGHT, SAND_DARK, 2)
+    f.path("M376,100 L386,97 V262 L376,265 Z", WHITE, SAND_DARK, 2)
+    f.line(90, 180, 381, 180, COPPER, 6, cap="round")
+    f.line(434, 180, 540, 180, COPPER, 6, "10 8")
+    f.circle(90, 180, 16, SAND, INK, 2); words(f, 90, 300, "käsi", "middle", 70)
+    f.arrow(90, 160, 90, 85, INK, 3, 14); f.arrow(90, 200, 90, 270, INK, 3, 14)
+    words(f, 106, 90, "pystysuunta", "start", 150)
+    f.arrow(106, 178, 168, 134, INK, 3, 14); f.arrow(74, 182, 30, 214, INK, 3, 14)
+    words(f, 176, 128, "vaakasuunta", "start", 160)
+    f.tex(520, 135, "?", "middle")
+    words(f, 385, 355, "rako", "middle", 70)
+    return f.svg()
+
+
 FIGURES = {"opt-kierto-linear": opt_kierto_linear, "opt-kierto-cos2": opt_kierto_cos2, "opt-kierto-const": opt_kierto_const, "opt-kierto-step": opt_kierto_step, "hero": hero, "polariser": polariser, "sheets": sheets, "glare": glare, "components": components,
            "graph": malus_graph, "brewster": brewster, "scene": scene, "fit": fit,
            "graph-task": malus_task,
-           "polarisaattorit": polarisaattorit, "polarisaattorit-ratkaisu": lambda: polarisaattorit(True)}
+           "polarisaattorit": polarisaattorit, "polarisaattorit-ratkaisu": lambda: polarisaattorit(True),
+           "rope-slit-task": rope_slit}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "rope-slit-task": "safe: figure of task fy7-15-L1-12, does not show the answer",
     "opt-kierto-linear": "safe: one option of Ennuste 2 (a straight line down to 0 at 90°), no verdict",
     "opt-kierto-cos2": "safe: one option of Ennuste 2 (slowly first, then faster to 0 at 90°), no verdict",
     "opt-kierto-const": "safe: one option of Ennuste 2 (constant 1), no verdict",

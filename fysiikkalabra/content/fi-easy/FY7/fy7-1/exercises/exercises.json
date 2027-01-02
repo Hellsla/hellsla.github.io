@@ -325,6 +325,40 @@
       "answer": 52.2,
       "unit": "µT",
       "tolerance": 0.02
+    },
+    {
+     "id": "fy7-1-L2-10",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Kuvassa on sauvamagneetin kenttäviivat. Magneetin napoja ei ole merkitty. Piste $P$ on lähellä magneetin oikeaa päätä. Piste $Q$ on magneetin yläpuolella sen keskikohdalla. Maan magneettikenttää ei oteta huomioon. Mikä seuraavista väitteistä on oikein?",
+     "answer": "Oikea pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $P$ kuin pisteessä $Q$.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Oikea pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $P$ kuin pisteessä $Q$.",
+       "correct": true,
+       "feedback": "Oikein: magneetin ulkopuolella viivat lähtevät pohjoisnavasta. Tiheät viivat kertovat voimakkaasta kentästä."
+      },
+      {
+       "text": "Vasen pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $P$ kuin pisteessä $Q$.",
+       "feedback": "Katso nuolenkärkiä. Kummasta päästä viivat tulevat ulos? Magneetin ulkopuolella viivat lähtevät pohjoisnavasta."
+      },
+      {
+       "text": "Oikea pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $Q$ kuin pisteessä $P$.",
+       "feedback": "Navat ovat oikein. Vertaa vielä, kuinka tiheässä viivat ovat pisteiden kohdalla."
+      },
+      {
+       "text": "Vasen pää on pohjoisnapa, ja kenttä on voimakkaampi pisteessä $Q$ kuin pisteessä $P$.",
+       "feedback": "Tarkista nuolten suunta ja viivojen tiheys. Ne kertovat eri asiat. Nuolet kertovat navat, ja tiheys kertoo kentän voimakkuuden."
+      }
+     ],
+     "hints": [
+      "Mistä navasta kenttäviivat lähtevät magneetin ulkopuolella? Mitä viivojen tiheys kertoo?"
+     ],
+     "figure": "fy7-1/magnet-unmarked"
     }
   ],
   "level3": [

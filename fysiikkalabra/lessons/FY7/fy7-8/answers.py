@@ -51,4 +51,5 @@ I400 = 200e6 / (3 ** 0.5 * 400e3)                   # b) I = 288,7 A at 400 kV
 Ph110 = 3 * 4.0 * I110 ** 2                         # c) P_h = 3 R I² = R P² / U² = 13,22 MW at 110 kV (6,6 % of P)
 Ph400 = 3 * 4.0 * I400 ** 2                         # c) 1,000 MW at 400 kV (0,50 % of P); ratio (400 : 110)² = 13,22
 a["fy7-8-L2-10"] = Ph110 / 1e6                      # box: the loss at 110 kV in MW -> 13 MW
+# Work queue 115.B (learning guidance): fy7-8-L1-09, fy7-8-L2-11 multiple choice (answer text, not computed here)
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

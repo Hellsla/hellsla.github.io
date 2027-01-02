@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 0d8ba8d80dad4243
+CONTENT-HASH: ff437c48830090ee
+SCOPE: delta added-exercise from 0d8ba8d80dad4243 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,7 +9,6 @@ CONTENT-HASH: 0d8ba8d80dad4243
 - none
 
 ## Checked
-- Delta: 1.88 mT intermediate and the paragraph break read well; the boundary reference supports the principle.
-- task-two-wires (1280 px capture): currents, directions and 10 cm legible; description gives the same data; zero point not marked.
-- Scrapyard description translation gives away nothing.
+- fy7-3-L1-10 and L2-11: right-hand rule directions checked; new orientations, no repeat; solutions followable.
+- Figures wire-below-task and coil-side-task are consistent with the text, legible at 360 px, answer not disclosed.
 - Language checked: en. Hash unchanged at start and end.

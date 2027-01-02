@@ -136,6 +136,39 @@
           "feedback": "Tämä syntyy, kun vakio kerrotaan lämpötilalla: $b \\cdot 310 = 0{,}90\\,\\text{m}$. Kuuma kappale säteilee lyhyemmillä aallonpituuksilla, joten kaava on $\\lambda_\\text{max} = b : T$."
         }
       ]
+    },
+    {
+     "id": "fy7-9-L1-11",
+     "level": 1,
+     "kind": [
+      "concept"
+     ],
+     "text": "Pitkässä suorassa johtimessa kulkee ensin muuttumaton tasavirta ja sitten vaihtovirta, jonka taajuus on $1{,}0\\,\\text{MHz}$. Vaihtovirta saa johtimen lähettämään radioaaltoja, mutta tasavirta ei. Mikä selittää eron?",
+     "answer": "Vaihtovirrassa elektronit värähtelevät edestakaisin eli ovat kiihtyvässä liikkeessä.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Vaihtovirrassa elektronit värähtelevät edestakaisin eli ovat kiihtyvässä liikkeessä.",
+       "correct": true,
+       "feedback": "Oikein. Värähtelevän elektronin nopeus muuttuu koko ajan, ja kiihtyvässä liikkeessä oleva varaus lähettää sähkömagneettista säteilyä."
+      },
+      {
+       "text": "Tasavirrassa johtimessa ei ole liikkuvia varauksia, mutta vaihtovirrassa on.",
+       "feedback": "Myös tasavirta on varausten liikettä: elektronit kulkevat johtimessa koko ajan samaan suuntaan. Ratkaisevaa on, muuttuuko niiden nopeus."
+      },
+      {
+       "text": "Tasavirta ei synnytä ympärilleen lainkaan magneettikenttää, mutta vaihtovirta synnyttää.",
+       "feedback": "Myös tasavirran ympärillä on magneettikenttä. Se ei kuitenkaan muutu, joten se ei synnytä sähkökenttää eikä aaltoa lähde etenemään."
+      },
+      {
+       "text": "Vaihtovirrassa johtimesta irtoaa elektroneja, jotka kulkevat ympäristöön aaltona.",
+       "feedback": "Elektronit pysyvät johtimessa. Sähkömagneettisessa aallossa etenevät muuttuvat sähkö- ja magneettikenttä, eivät elektronit."
+      }
+     ],
+     "hints": [
+      "Millä ehdolla varattu hiukkanen lähettää sähkömagneettista säteilyä?"
+     ]
     }
   ],
   "level2": [
@@ -354,6 +387,39 @@
       "answer": 14.4763,
       "unit": "µeV",
       "tolerance": 0.04
+    },
+    {
+     "id": "fy7-9-L2-12",
+     "level": 2,
+     "kind": [
+      "concept"
+     ],
+     "text": "Kellarin seinän kivi on sähköisesti neutraali, eikä siihen ole kytketty jännitettä. Silti se lähettää koko ajan sähkömagneettista säteilyä. Mikä selittää säteilyn synnyn?",
+     "answer": "Kiven varatut hiukkaset ovat lämpöliikkeessä, jossa niiden liike muuttuu jatkuvasti.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Kiven varatut hiukkaset ovat lämpöliikkeessä, jossa niiden liike muuttuu jatkuvasti.",
+       "correct": true,
+       "feedback": "Oikein. Neutraalissakin kappaleessa on varattuja hiukkasia. Lämpöliikkeessä ne ovat kiihtyvässä liikkeessä, joten ne säteilevät."
+      },
+      {
+       "text": "Kivi on aiemmin varastoinut valoa ja vapauttaa sitä nyt hitaasti säteilynä.",
+       "feedback": "Lämpösäteily ei vaadi aiempaa valaisua. Kivi säteilee niin kauan kuin sen hiukkaset ovat lämpöliikkeessä."
+      },
+      {
+       "text": "Kiven atomiytimet hajoavat, ja hajoamisissa syntyy kaikki kiven lähettämä säteily.",
+       "feedback": "Lämpösäteily ei vaadi radioaktiivisuutta. Jokainen kappale säteilee, koska sen hiukkaset ovat lämpöliikkeessä."
+      },
+      {
+       "text": "Kiven ympärillä oleva ilma värähtelee, ja värähtely etenee sähkömagneettisena aaltona.",
+       "feedback": "Aineen värähtely etenee mekaanisena aaltona, kuten ääni. Sähkömagneettinen aalto ei tarvitse väliainetta, ja kivi säteilisi myös tyhjiössä."
+      }
+     ],
+     "hints": [
+      "Mistä hiukkasista neutraali aine koostuu, ja mitä niille tapahtuu, kun kappaleella on lämpötila?"
+     ]
     }
   ],
   "level3": [

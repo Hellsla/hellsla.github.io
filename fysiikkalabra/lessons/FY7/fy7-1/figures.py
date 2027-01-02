@@ -443,12 +443,47 @@ def opt_needle_east():
     return _opt_needle("fy71-opt-east", _NEEDLE + "itään, kohti magneetin pohjoisnapaa.", 0.0)
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def magnet_field():
+    f = Fig("fy71-magnet-unmarked", 400, "Periaatekuva merkitsemättömästä sauvamagneetista ja sen kenttäviivoista. Nuolenkärkien mukaan viivat "
+            "lähtevät magneetin oikeasta päästä, kaartuvat magneetin ympäri ja palaavat vasempaan päähän. Piste P on "
+            "magneetin oikean pään vieressä, missä viivat ovat tiheässä. Piste Q on magneetin keskikohdan yläpuolella, "
+            "missä viivat ovat harvassa.")
+    cx, cy, hw, hh = 300, 200, 80, 20
+    poles = [(cx + 62, cy, 1), (cx - 62, cy, -1)]
+    inside = lambda x, y: cx - hw <= x <= cx + hw and cy - hh <= y <= cy + hh
+    for deg in (12, 30, 50, 72, 98, 128):
+        for sg in (1, -1):
+            a = math.radians(deg) * sg
+            pts = trace(poles, cx + 62 + 26 * math.cos(a), cy - 26 * math.sin(a), inside, box=(14, 14, 586, 386))
+            polyline(f, pts)
+            if inside(*pts[-1]) or math.hypot(pts[-1][0] - (cx - 62), pts[-1][1] - cy) < 30: head_on(f, pts, 0.5)
+            else:
+                head_on(f, pts, 0.6)
+                mirror = [(2 * cx - px, py) for px, py in reversed(pts)]
+                polyline(f, mirror); head_on(f, mirror, 0.4)
+    for pts in ([(cx + hw, cy), (586, cy)], [(14, cy), (cx - hw, cy)]):
+        polyline(f, pts); head_on(f, pts, 0.55 if pts[0][0] > cx else 0.45)
+    bar(f, cx - hw, cy - hh, 2 * hw, 2 * hh, plain=True)
+    # Q: above the middle, on the sparse part of the pattern; P: 8 units clear of the right end, on the axis line in the dense
+    # bundle, its label up in a free spot with a leader
+    f.circle(cx + hw + 14, cy, 6, INK)
+    f.line(cx + hw + 16, cy - 6, cx + hw + 40, cy - 46, INK, 1.2)
+    f.tex(cx + hw + 43, cy - 57, "P", "middle")
+    f.circle(cx, cy - 105, 6, INK)
+    f.tex(cx, cy - 129, "Q", "middle")
+    return f.svg()
+
+
 FIGURES = {"opt-needle-west": opt_needle_west, "opt-needle-south": opt_needle_south, "opt-needle-north": opt_needle_north, "opt-needle-east": opt_needle_east,
            "hero": hero, "bar-field": bar_field, "cut-magnet": cut_magnet, "domains": domains, "earth-field": earth_field,
            "vector-sum": vector_sum, "inclination": inclination, "scene": scene, "two-magnets": two_magnets,
-           "sum-grid": sum_grid, "incl-grid": incl_grid}
+           "sum-grid": sum_grid, "incl-grid": incl_grid,
+           "magnet-unmarked": magnet_field}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "magnet-unmarked": "safe: figure of task fy7-1-L2-10, does not show the answer",
     "opt-needle-west": "safe: one option of Ennuste 2 (needle pointing west), no verdict",
     "opt-needle-south": "safe: one option of Ennuste 2 (needle pointing south), no verdict",
     "opt-needle-north": "safe: one option of Ennuste 2 (needle pointing north), no verdict",

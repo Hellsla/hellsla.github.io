@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 22166ea8d0bb03f7
+CONTENT-HASH: ab566ba59ba0fd42
+SCOPE: delta added-exercise from 22166ea8d0bb03f7 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,5 +9,8 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one; choice feedback of L2-08 (one correct option), peak-wavelength frequency wording, ratios 3,19, 2,4 and 1/100, cooling time 17,5 min, band B08 and 5G wavelength recomputed. No physics meaning changed for the worse.
-Round 2, wording notes only (the line above is round 1): 800 K at 17.5 min and the 3.6 µm peak recomputed.
+- L1-11: an accelerating charge radiates; a steady current has a constant field, so it sends no radio waves. One correct option.
+- L1-11 feedback: a direct current is moving charge and has a magnetic field; electrons stay in the wire. All right.
+- L2-12: neutral matter holds charged particles in thermal motion, which gives thermal radiation; same cause as the lesson summary. One correct option.
+- L2-12 feedback: no earlier lighting, decay or medium is needed. Room-temperature radiation is almost only infrared (peak about 9.7 µm).
+- Both solutions complete; no photon physics used; no numeric answers to recompute.

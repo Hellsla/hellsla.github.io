@@ -275,11 +275,49 @@ def pick_u50_t40():
                       "kaksi ja puoli jaksoa. Pienin arvo on −5,0 V.", 5.0, 40)
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def end_pole(f, x, y, w, h, kind):
+    """A magnet pole seen end on, with its letter."""
+    f.rect(x, y, w, h, NPOLE if kind == "N" else SPOLE, INK, 2.5, 4)
+    f.tex(x + w / 2, y + h / 2, r"\text{" + kind + "}", "middle")
+
+
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def tip(f, x, y, ang, color, s=13):
+    """A filled arrowhead with its tip at (x, y), pointing at ang (radians, screen coordinates)."""
+    c, s_, hw = math.cos(ang), math.sin(ang), s * 0.45
+    bx, by = x - c * s, y - s_ * s
+    f.path(f"M{n(x)},{n(y)} L{n(bx - s_ * hw)},{n(by + c * hw)} L{n(bx + s_ * hw)},{n(by - c * hw)} Z", color)
+
+
+def coil_end_view():
+    f = Fig("fy77-coil-end-task", 380, "Periaatekuva pyörivästä käämistä akselin suunnasta katsottuna. Vasemmalla on magneetin N-napa ja "
+            "oikealla S-napa. Käämin taso on sillä hetkellä vaakasuora eli kentän suuntainen. Käämi pyörii vastapäivään.")
+    end_pole(f, 30, 90, 70, 200, "N"); end_pole(f, 500, 90, 70, 200, "S")
+    for y in (115, 265): f.arrow(115, y, 485, y, FIELD, 2.5, 13)
+    f.tex(470, 290, r"\overline{B}", "end", FIELD)
+    f.line(210, 190, 390, 190, COPPER, 7)
+    for x in (210, 390): f.circle(x, 190, 11, COPPER, INK, 2)
+    f.circle(300, 190, 8, INK); words(f, 300, 222, "akseli", "middle", 90)
+    r, a0, a1 = 115, math.radians(60), math.radians(120)
+    f.path(f"M{n(300 + r * math.cos(a0))},{n(190 - r * math.sin(a0))} A{r},{r} 0 0 0 {n(300 + r * math.cos(a1))},{n(190 - r * math.sin(a1))}", stroke=INK, w=3)
+    tip(f, 300 + r * math.cos(a1 + 0.1), 190 - r * math.sin(a1 + 0.1), math.atan2(-math.cos(a1 + 0.05), -math.sin(a1 + 0.05)), INK, 16)
+    words(f, 300, 40, "pyörimissuunta", "middle", 200)
+    words(f, 300, 355, "käämi", "middle", 90)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "generator": generator, "phi-e": phi_e, "derive": derive, "power": power, "scene": scene,
            "trace": trace, "pick-u71-t25": pick_u71_t25, "pick-u50-t25": pick_u50_t25, "pick-u71-t40": pick_u71_t40,
-           "pick-u50-t40": pick_u50_t40}
+           "pick-u50-t40": pick_u50_t40,
+           "coil-end-task": coil_end_view}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "coil-end-task": "safe: figure of task fy7-7-L2-09, does not show the answer",
     "generator": "reveals: the parts of an AC generator (coil, slip rings, brushes) and that the coil turns in the field",
     "phi-e": "reveals: the voltage is largest when the flux is zero; Φ(t) a cosine, e(t) a sine",
     "derive": "reveals: the sides' velocity component v sin θ perpendicular to B gives the voltage",

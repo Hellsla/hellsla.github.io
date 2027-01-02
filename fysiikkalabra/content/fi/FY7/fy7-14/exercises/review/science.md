@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 9cb918fa0ccda28d
+CONTENT-HASH: 268d40ef569b947e
+SCOPE: delta added-exercise from 9cb918fa0ccda28d base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,5 +9,8 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read: phase-shift feedback and model answer, all reworded task texts, dark-ring expressions, wedge and spectrum solutions. Recomputed: 112.8, 90.6 and 282.6 nm, 59.8 nm, 638.4 nm, 443 nm, oil film 529 nm and 360 nm, k = 2.003. One correct option in each changed choice.
-Round 2, wording notes only (the line above is round 1): 1.2 · 532 nm = 638.4 nm recomputed for the 200 nm reference film.
+- L1-10: film in air, only the upper reflection inverts, path difference near zero, so the reflected waves cancel. Conditions (normal incidence, reflected light, d much smaller than λ) are in the task. One correct option.
+- L1-10 feedback: two inversions would give equal phase; the film hardly absorbs and the light passes through. Right.
+- L2-10: the film is thinner at the top; as it drains and evaporates a given thickness is found lower, so a band moves down. Direction agrees with the task.
+- L2-10 feedback: colours from interference, not refraction or dye; thickness is not uniform. One correct option.
+- Solutions complete and agree with 2nd and the lesson's inversion rule; no numeric answers to recompute.

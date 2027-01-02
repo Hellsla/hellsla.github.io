@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 587e332674934274
+CONTENT-HASH: bef4f1d839107739
+SCOPE: delta added-exercise from 587e332674934274 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,8 +9,7 @@ CONTENT-HASH: 587e332674934274
 - none
 
 ## Checked
-- Delta: "Do not round intermediate results" is clear; 0.97° follows, and the tolerance also accepts 0.98°.
-- Three-decimal substitution chains recomputed for L3-01.
-- Red edge 42.2° for n = 1.332 is explained beside the value.
-- $\delta_\text{t}$ rename is consistent.
+- Delta: L2-08 only.
+- Imagined non-dispersive glass tests why a prism separates colours; differs from L1-06 and L1-09 in what is asked.
+- Distractors are recognisable misconceptions with repairing feedback; solution followable.
 - Language checked: en. Hash unchanged at start and end.

@@ -255,10 +255,30 @@ def scene():
     return f.svg()
 
 
+# Work queue 115.B
+# task figures (work queue 115.B, learning guidance)
+def words(f, x, y, label, anchor="middle", w=None, color=INK):
+    f.tex(x, y, r"\text{" + label + "}", anchor, color, w=w)
+
+
+def moving_rod():
+    f = Fig("fy75-moving-rod-task", 340, "Periaatekuva ylhäältä: suora metallitanko, joka ei ole osa virtapiiriä, liikkuu oikealle nopeudella v "
+            "homogeenisessa magneettikentässä. Kenttä osoittaa paperiin päin, mitä kuvaavat tasavälein piirretyt ristit.")
+    for x in (90, 170, 250, 350, 430, 510):
+        for y in (70, 140, 210, 280): cross(f, x, y)
+    f.rect(293, 70, 14, 210, COPPER, INK, 2, 3)
+    f.arrow(320, 175, 400, 175, VEL, 3.5, 15); f.tex(410, 175, r"\overline{v}", "start", VEL, bg=True)
+    f.tex(550, 35, r"\overline{B}", "middle", FIELD)
+    words(f, 300, 320, "metallitanko", "middle", 170)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "faraday": faraday, "flux": flux, "graph": graph, "rod": rod, "scene": scene,
-           "flux-task": flux_task, "flux-task-2": flux_task_2}
+           "flux-task": flux_task, "flux-task-2": flux_task_2,
+           "moving-rod-task": moving_rod}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "moving-rod-task": "safe: figure of task fy7-5-L1-10, does not show the answer",
     "faraday": "reveals: a moving magnet induces a voltage, a magnet at rest does not, and the sign flips with the motion",
     "flux": "reveals: the flux is largest when the loop is perpendicular to the field and zero when parallel",
     "graph": "reveals: e is zero where Φ(t) is flat and ∓20 mV where Φ changes (the slope gives e)",
