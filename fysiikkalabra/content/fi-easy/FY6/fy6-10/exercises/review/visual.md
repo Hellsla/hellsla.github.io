@@ -1,17 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: 9a6e13158477be26
+VERDICT: PASS
+CONTENT-HASH: 7b4e55a87ab6cd9e
 
 ## Blocking
-- [Major] fy6-10-L2-12 question — "Varausten puoliväliin tuodaan pieni negatiivinen varaus. Mihin suuntaan testivaraukseen kohdistuva sähköinen voima osoittaa?" — the object gets a second name that was never introduced, and elsewhere in the chapter a testivaraus is positive (L1-10, L1-11, this task's own feedback "positiiviseen testivaraukseen"); an S2 reader may think of a third, positive charge, which reverses the answer. The Finnish original says "siihen". — "Mihin suuntaan siihen kohdistuva sähköinen voima osoittaa?"
 
 ## Polish
+- [Minor] fy6-10-L2-12 question — "Mihin suuntaan varaukseen kohdistuva sähköinen voima osoittaa?" follows a sentence about three charges — "Mihin suuntaan siihen kohdistuva sähköinen voima osoittaa?"
 - [Minor] figure task-dipole — +Q and −Q sit far below their charges, beyond two field lines — move them close under the charges.
 - [Minor] task-dipole description — "Varausten puolivälissä on suoralla viivalla merkitty piste" — "Varauksia yhdistävällä suoralla, niiden puolivälissä, on merkitty piste."
 - [Minor] fy6-10-L2-12 option and Periaate — "vastakkainen kentän suunnalle" — "päinvastainen kuin kentän suunta".
+- [Minor] fy6-10-L1-10 question — a question stands between two statements of the situation — "Kuvassa on pistevarauksen kenttäviivat. Lähellä varausta on pieni positiivinen testivaraus. Mikä on varauksen merkki, ja mihin suuntaan testivaraukseen kohdistuva voima osoittaa?"
 
 ## Checked
-- Previous Blocking (L1-10 feedback) is fixed.
-- Own captures from the built fi-easy preview at 360 and 1280 px, everything open of fy6-10-L1-10, L1-11, L2-11 (changed reason prompt) and L2-12 (360), L2-12 (1280); figures task-field-unsigned, task-field-p, task-dipole; no overflow or KaTeX errors.
+- The previous Blocking (L2-12 "testivaraukseen") is fixed.
+- Captures open-exercises-1280-7, -8, -9 and L2-1280-16, -17: L1-10, L1-11, L2-12, end of L2-11.
+- Own 390 px element captures from the built fi-easy preview, details open: L1-10, L1-11, L2-11 (new reason prompt, solution), L2-12; page width 390, no KaTeX errors.
+- Figures task-field-unsigned, task-field-p, task-dipole at both widths: directions consistent with the text, legible.
+- Delta only; other tasks and lesson figures not re-judged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5
