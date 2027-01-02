@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e5f851505ac9c006
+CONTENT-HASH: ccc143452661792f
 
 ## Blocking
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
-- Feedback stays inside its card, wraps cleanly, no overflow.
-- Delta only; other tasks and solutions not reopened.
+- Delta, round 1: own 360 px renders of the current preview, hint, solution and all option feedback open: cards 5-5 (L1-05 wording), 5-10 (L1-10), 5-19 (L2-09), 5-20 (L3-01, changed Principle wording).
+- Figures opened at 2x: moving-rod-task (field crosses, v and B labels, alt text).
+- No KaTeX errors, horizontal overflow or clipping in these cards; unchanged tasks not reopened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 4

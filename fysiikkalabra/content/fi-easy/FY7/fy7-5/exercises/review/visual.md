@@ -1,16 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 61641859034fa442
+VERDICT: FAIL
+CONTENT-HASH: d69521cec14f0de0
 
 ## Blocking
+- [Major] solutions.md fy7-5-L2-09 (task 5-19), Mallivastaus — "Homogeenisessa kentässä jännite on kentän ja pituuden tulo" does not say which field, right after a task about a "homogeeninen magneettikenttä" — a student can read that magnetic field times length gives the voltage — "Tangon sähkökenttä on homogeeninen, joten jännite on sähkökentän voimakkuuden ja tangon pituuden tulo: $e = El = vBl$."
 
 ## Polish
-- [Minor] exercises.json 5-18 mistake feedback — "Tarkista nopeuden yksikkö", but the task says "vauhdilla" — "Tarkista vauhdin yksikkö."
-- [Minor] exercises.json 5-19 mistake feedback — "Sen suunta on kääntynyt" leaves open what turned — "Vuon suunta käämin läpi on kääntynyt."
 
 ## Checked
-- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
-- Feedback stays inside its card, wraps cleanly, no overflow.
-- Delta only; other tasks and solutions not reopened.
+- Delta: own 360 px renders of cards 5-10 and 5-19 from preview/, all feedback, hints and solutions open; figure moving-rod-task enlarged at 390 px.
+- No KaTeX errors, no overflow. Other tasks not reopened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4

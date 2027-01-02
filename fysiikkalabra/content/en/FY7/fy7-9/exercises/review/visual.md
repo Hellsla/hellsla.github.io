@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5706573d7f5a6062
+CONTENT-HASH: 6a622fb5c9956701
+SCOPE: delta added-exercise from 5706573d7f5a6062 base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: own 390 px renders of the current preview, solutions open: 9-6 (L1-06), 9-16 (L2-06), 9-17 (L2-07).
-- Corrected-option feedback answered at 390 px (L1-10, 10⁻⁵ m): renders cleanly.
-- Changed sentences read well; chains aligned, table intact, nothing clipped.
+- Delta: own 360 px renders of the current preview (en), hint, answer, solution and every feedback opened: 9-11 (L1-11), 9-23 (L2-12).
+- 1.0 MHz renders; no KaTeX errors, no clipping or overflow; wording natural and consistent with the set.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

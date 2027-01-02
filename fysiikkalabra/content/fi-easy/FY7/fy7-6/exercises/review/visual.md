@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 9fc864161e712278
+VERDICT: FAIL
+CONTENT-HASH: 83a5799d5ad2f7ae
 
 ## Blocking
+- [Major] exercises.json fy7-6-L1-10 (task 6-10), question — "Minkä seuraavan laitteen toiminnassa" is ungrammatical for a choice among several devices — "Missä seuraavista laitteista hyödynnetään pyörrevirtoja?"
+- [Major] exercises.json fy7-6-L1-10, feedback "Vedenkeitin" — "Vastuksen virta johdetaan vastukseen johtimia pitkin" goes in a circle — hard to read for an S2 student — "Vedenkeittimen vastuksessa kulkee virta, joka tulee verkosta johtimia pitkin. Se ei ole pyörrevirtaa."
 
 ## Polish
-- [Minor] solutions.md 6-22, Vastaus — "8,2 / -kertainen" breaks between number and suffix at 390 px — "häviö on noin 8,2 kertaa niin suuri kuin …".
+- [Minor] exercises.json 6-20, option "Vauhti on suurempi …" — "voimakkaammin kuin se ensin jarrutti" lacks an object — "kuin se ensin jarrutti lähestyvää magneettia".
 
 ## Checked
-- Delta review. Opened my own 390 px renders of the changed cards, solutions open, from a preview build of the current sources: 6-13, 6-17, 6-21, 6-22, 6-23.
-- No KaTeX errors on the page; no clipped or overflowing essential content seen in the renders. 1280 px captures not reopened.
-- Unchanged content relies on the earlier PASS.
+- Delta: own 360 px renders of cards 6-9, 6-10 and 6-20 from preview/, all feedback, hints and solutions open; figures two-rings-task and falling-magnet-task enlarged at 390 px.
+- No KaTeX errors, no overflow. Other tasks not reopened.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4
