@@ -409,3 +409,29 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 **Answer:** $10^{10}\,\text{J}$.
 
 **Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes about $16\,\text{GJ}$.
+
+## fy2-7-L1-10
+**Find:** the parts of the route of electricity in the correct order.
+**Principle:** Electricity is sent over a long distance at a high voltage, and the voltage is changed with transformers.
+**Model answer:** After the power station a transformer raises the voltage, the electricity travels a long distance in the power lines of the national grid, and closer to the user transformers lower the voltage, finally to the $230\,\text{V}$ of the wall socket.
+
+## fy2-7-L2-12
+**Find:** a diagram of the routes of the electricity and the heat.
+**Principle:** Electrical energy is carried in the electricity grid and thermal energy as hot water in the district heating network. In both, part of the energy is transferred to the surroundings as heat on the way.
+**Model answer:** The electricity route: plant → step-up transformer → power line → step-down transformers → wall socket at home. The heat route: plant → district heating supply pipe (hot water) → heat exchanger or heating system of the home → return pipe (cooled water) → plant. Heat is transferred to the surroundings from the power lines, transformers and pipes. It is also right to mark that heat is transferred to the surroundings at the plant, for example with the flue gases.
+
+Assess your answer: (1) the electricity and the heat have their own routes, (2) the transformers are in the correct order, (3) the water returns to the plant in a return pipe, (4) the losses are marked on both routes.
+
+## fy2-7-L2-13
+**Find:** the errors in the diagram and how to correct them.
+**Principle:** The voltage is raised before a long transmission distance, and district heating water circulates in a closed network.
+**Model answer:** The first error: the transformer after the power station must raise the voltage, so that the electricity can be sent a long distance at a high voltage. The second error: a return pipe must lead from the home to the heating plant, along which the cooled water flows back to be heated.
+
+Assess your answer: (1) you found both errors, (2) you suggested a correction for each, (3) you justified the corrections.
+
+## fy2-7-L2-14
+**Find:** a justification for a high transmission voltage and for why the voltage is lowered before the homes.
+**Principle:** The higher the voltage, the smaller the current needed for the same power. A conductor warms up more, the larger the current in it.
+**Model answer:** If the same power is sent at a voltage of $20\,\text{kV}$, the current must be much larger than at, for example, $110\,\text{kV}$. A large current heats similar wires much more, so a much larger share of the energy is transferred to the surroundings as heat than at a high voltage. At a high voltage the current and the losses stay smaller. Home appliances are designed for $230\,\text{V}$. Even that can be deadly, but a voltage of tens or hundreds of kilovolts would require much thicker insulation and long safety distances in the home. That is why the voltage is lowered with transformers before the user.
+
+Assess your answer: (1) a high voltage means a smaller current for the same power, (2) a smaller current heats the wires less, (3) you justify why a low voltage is brought into the home.

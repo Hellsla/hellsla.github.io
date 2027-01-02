@@ -385,3 +385,35 @@ e) Väitettä ei voi osoittaa todeksi taulukon avulla. Taulukossa on vain kaksi 
 
 Kehitys on voinut olla tasaista, mutta päästökerroin on voinut myös muuttua äkillisesti esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia ja jopa kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee lisäksi vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 
+## fy2-8-L1-10
+**Kysytty:** syy kasvihuoneilmiön voimistumiseen.
+**Periaate:** Kasvihuonekaasut imevät maanpinnan lämpösäteilyä ja säteilevät osan takaisin. Fossiilisen hiilen polttaminen lisää niiden määrää.
+**Mallivastaus:** Kivihiilen hiili on ollut maan alla miljoonia vuosia, ja palamisessa siitä syntyy hiilidioksidia ilmakehään. Hiilidioksidi imee maanpinnan lähettämää lämpösäteilyä, joten lämpö poistuu avaruuteen entistä hitaammin ja maapallo lämpenee.
+
+## fy2-8-L2-13
+**Kysytty:** vaiheittainen selitys ja puun erilaisuus.
+**Periaate:** Fossiilisen polttoaineen hiili lisää ilmakehän hiilidioksidia, joka imee maanpinnan lämpösäteilyä.
+**Mallivastaus:** Maakaasun hiili on ollut maan alla miljoonia vuosia. Palaessaan se yhtyy happeen ja muuttuu hiilidioksidiksi, joka päätyy ilmakehään. Hiilidioksidi päästää auringon säteilyn suurelta osin läpi mutta imee maanpinnan lähettämää lämpösäteilyä ja säteilee osan energiasta takaisin. Lämpö pääsee siksi avaruuteen hitaammin ja maapallon keskilämpötila nousee. Myös puuta poltettaessa vapautuu heti hiilidioksidia. Puun hiili on kuitenkin sitoutunut siihen ilmasta viime vuosikymmeninä, ja uusi kasvusto voi sitoa sen takaisin. Se kestää vuosikymmeniä ja edellyttää, että metsä todella kasvaa uudelleen. Lisäksi puun korjuu ja kuljetus aiheuttavat päästöjä.
+
+Arvioi vastauksesi: (1) ketjun kaikki vaiheet ovat oikeassa järjestyksessä, (2) mainitset lämpösäteilyn, (3) sanot, että myös puun palaessa vapautuu hiilidioksidia, (4) selität, miksi puu on silti erilaista.
+
+## fy2-8-L3-07
+**Kysytty:** kummankin väitteen arviointi perusteluineen.
+**Periaate:** Ilman kaasuista vain kasvihuonekaasut imevät merkittävästi lämpösäteilyä, ja niiden määrä vaikuttaa siihen, kuinka helposti lämpö pääsee pois.
+**Mallivastaus:** Väitteen 1 lukuarvo pitää paikkansa, mutta johtopäätös on väärä. Ilman pääkaasut typpi ja happi eivät juuri ime lämpösäteilyä, joten juuri harvat kasvihuonekaasumolekyylit ratkaisevat. Pienikin pitoisuus voi siksi vaikuttaa paljon. Väitteen 2 päättely on virheellinen: luonnollinen ilmiö on olemassa ja tarpeellinen, mutta siitä ei seuraa, että kaasun lisääminen olisi merkityksetöntä. Pitoisuus on kasvanut noin puolitoistakertaiseksi, ja lisäys on peräisin pääasiassa fossiilisten polttoaineiden hiilestä, joten ilmiö voimistuu.
+
+Arvioi vastauksesi: (1) arvioit molemmat väitteet, (2) erotat, mikä väitteessä pitää paikkansa, (3) perustelet lämpösäteilyllä, (4) käytät annettuja pitoisuuksia.
+
+## fy2-8-L2-14
+**Kysytty:** perusteltu valinta useilla perusteilla.
+**Periaate:** Energiavalintaa punnitaan yhtä aikaa usealta kannalta, ja hyvä perustelu tunnistaa myös valinnan haitat.
+**Mallivastaus:** Esimerkiksi tuulivoima ja akku: (1) Tuulivoiman elinkaaren päästöt ovat oppitunnin taulukon mukaan noin $12\,\text{g/kWh}$. Akun valmistus ja varavoima lisäävät päästöjä, mutta yhteensä ne jäävät selvästi pienemmiksi kuin dieselsähkön päästöt, jos varavoimaa tarvitaan vain harvoin. (2) Polttoainetta ei tarvitse kuljettaa laivalla kuin varavoimaa varten. (3) Sähkö tuotetaan paikan päällä, joten merikaapelin vikaantuminen ei katkaise sitä. Valintaa vastaan puhuu se, että tuulivoima on sääriippuvaista: pitkänä tyynenä jaksona akku voi tyhjentyä, joten tarvitaan varavoimaa. Myös merikaapeli on hyvä valinta, jos se perustellaan esimerkiksi toimitusvarmuudella ja sillä, että mantereen sähkö tuotetaan vähäpäästöisesti.
+
+Arvioi vastauksesi: (1) perusteita on vähintään kolme, (2) päästöt on mainittu, (3) yksi haittapuoli on nimetty, (4) valinta seuraa perusteista.
+
+## fy2-8-L3-08
+**Kysytty:** perustelun arvio ja parempi perustelu.
+**Periaate:** Päästökerroin kuvaa vain ilmastovaikutusta. Energiavalinnassa punnitaan myös esimerkiksi saatavuutta, maankäyttöä, jätettä, turvallisuutta ja hintaa.
+**Mallivastaus:** Oikein on, että aurinkovoiman päästöt ovat paljon pienemmät kuin maakaasun. Yksi luku ei kuitenkaan riitä: aurinkovoima ei ole edes vähäpäästöisin näistä kolmesta, se ei tuota sähköä yöllä ja tuottaa talvella hyvin vähän, ja suuret aurinkopuistot tarvitsevat paljon pinta-alaa. Parempi perustelu: aurinkovoima pienentää päästöjä, kun se korvaa maakaasulla tuotettua sähköä, paneelit voi sijoittaa katoille, jolloin uutta maata ei tarvita, eikä niissä käytetä polttoainetta. Lisäksi tarvitaan säädettävää tuotantoa tai varastointia talven ja yön varalle.
+
+Arvioi vastauksesi: (1) sanot, mikä perustelussa pitää paikkansa, (2) nimeät, mitä siitä puuttuu, (3) parempi perustelu sisältää vähintään kolme perustetta.

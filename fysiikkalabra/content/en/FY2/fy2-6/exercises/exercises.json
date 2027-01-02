@@ -339,6 +339,41 @@
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja*."
       ]
+    },
+    {
+      "id": "fy2-6-L2-11",
+      "level": 2,
+      "text": "The picture shows the power of four power plants and the electricity consumption during one summer day. Which of the following classifications fits the graphs best?",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "figure": "fy2-6/day-power",
+      "choices": [
+        {
+          "text": "Plants 2 and 4 depend on the weather, plant 3 is adjustable and plant 1 is base load.",
+          "feedback": "Correct.",
+          "correct": true
+        },
+        {
+          "text": "Plants 3 and 4 depend on the weather, plant 2 is adjustable and plant 1 is base load.",
+          "feedback": "The power of plant 3 follows the consumption, not the weather."
+        },
+        {
+          "text": "Plants 2 and 4 depend on the weather, plant 1 is adjustable and plant 3 is base load.",
+          "feedback": "A power that stays constant is not adjusted to the consumption."
+        },
+        {
+          "text": "Only plant 4 depends on the weather, plants 2 and 3 are adjustable because their power rises during the day, and plant 1 is base load.",
+          "feedback": "The power of plant 2 rises during the day because the sun shines, not because the operator decides so."
+        }
+      ],
+      "answer": "Plants 2 and 4 depend on the weather, plant 3 is adjustable and plant 1 is base load.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "For each curve, think about what makes the power change and whether the operator of the plant can decide it."
+      ]
     }
   ],
   "level3": [

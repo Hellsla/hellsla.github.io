@@ -44,4 +44,5 @@ a["fy2-3-L3-06"] = -5.0 * E_a4                          # cost at -5,0 snt/kWh: 
 # fy2-3-L2-09 (order-of-magnitude task, no printed key): P = dE / dt, 10 MJ per day; reference and defensible extremes (R1, R2)
 ref = 10e6 / 86400;  lo = 8e6 / 86400;  hi = 12e6 / 86400   # 116 W; 93...139 W (daily intake 8...12 MJ; the day 24 h = 86 400 s is exact)
 assert decade(lo) == decade(ref) == decade(hi) == 2 and not 2.5 <= mant(ref) < 3.5
+a["fy2-3-L2-10"] = (0.050 * 30 * 12 - 2.0 * 30 * 6.0 / 60) * 0.15   # (18 kWh − 6,0 kWh) · 0,15 €/kWh = 1,8 €
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

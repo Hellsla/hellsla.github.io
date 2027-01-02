@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5f83a0090b695593
+CONTENT-HASH: 2032c220fbaf35eb
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: inquiry.json L133: the enlarged car and arrows are still stated as a limit of the simulation picture.
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked. Limit speed √(0.80 · 9.81 · 50) = 19.8 m/s, so 19 m/s is close to the limit.

@@ -127,6 +127,39 @@
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja* (lower heating values of fuels)."
       ]
+    },
+    {
+      "id": "fy2-4-L1-10",
+      "level": 1,
+      "text": "The efficiency of an electric motor is $85\\,\\%$. Which option best explains what happens to the remaining $15\\,\\%$ of the energy the motor takes in?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "It disappears, because the motor is old.",
+          "feedback": "Energy cannot disappear, whether the motor is old or new."
+        },
+        {
+          "text": "It changes into thermal energy, for example in the wires that carry current and in the bearings where there is friction.",
+          "feedback": "Correct.",
+          "correct": true
+        },
+        {
+          "text": "It is used up by the electric current, because the current gets smaller as it goes through the motor.",
+          "feedback": "The same current that goes into the motor also comes out of it; energy is transferred, but the current is not used up."
+        },
+        {
+          "text": "It is stored in the motor, and the motor later gives all of it back as kinetic energy.",
+          "feedback": "The motor does not collect energy in itself without limit; the warmed motor gives off heat to its surroundings."
+        }
+      ],
+      "answer": "It changes into thermal energy, for example in the wires that carry current and in the bearings where there is friction.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Can energy disappear? Think about what happens inside the motor when it runs."
+      ]
     }
   ],
   "level2": [
@@ -349,6 +382,38 @@
       "mistakes": [
         {"value": 33.3333, "feedback": "You divided the useful energy by the losses. Efficiency compares with the energy going in."},
         {"value": 75, "feedback": "This is the share of losses. The question asks for the efficiency."}
+      ]
+    },
+    {
+      "id": "fy2-4-L2-10",
+      "level": 2,
+      "text": "A student says: “Energy is conserved, so the efficiency of the motor should be $100\\,\\%$.” Explain where the student goes wrong. Use the temperatures and powers in the picture to justify your answer.",
+      "kind": [
+        "data",
+        "reasoning"
+      ],
+      "figure": "fy2-4/motor-thermal",
+      "answer": "Energy is conserved: the energy taken into the motor is equal to the kinetic energy and the thermal energy together. The body and the bearing of the motor are warmer than the room. This shows that part of the energy has changed into thermal energy, which is transferred to the surroundings. Only the kinetic energy is useful, and its share of the energy taken in is $0.80\\,\\text{kW} : 1.0\\,\\text{kW} = 0.80 = 80\\,\\%$. The remaining $20\\,\\%$ has not disappeared, but it cannot be used.",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "What does the law of conservation of energy add together, and what is counted in the efficiency?"
+      ]
+    },
+    {
+      "id": "fy2-4-L2-11",
+      "level": 2,
+      "text": "During one journey, $400\\,\\text{MJ}$ of energy is released from the petrol in a car. How much of it leaves with the exhaust gases and the cooling together? Which of the arrows shows the useful energy and which show losses?",
+      "kind": [
+        "data",
+        "graph"
+      ],
+      "figure": "fy2-4/car-sankey",
+      "answer": 260,
+      "unit": "MJ",
+      "tolerance": 0.019,
+      "hints": [
+        "First work out what share of the whole width of the arrow the exhaust gases and the cooling have together."
       ]
     }
   ],

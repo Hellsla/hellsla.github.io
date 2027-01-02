@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c6dc66f0cb7a0337
+CONTENT-HASH: cfdc41c50b00b332
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY5/fy5-12/inquiry.json:111 (carried over): the simulation howto does not mention the phase difference slider or name the line distance L, and the chapter's sources are in phase. Add one sentence.
+None.
 
 ## Checked
-- Delta review: the packet shows an empty diff, and the English content hash equals that of the version passed earlier.
-- The carried-over howto gap is still in the file.
+batch delta review: the transfer prompt is split into two sentences and asks the same three things.
+Follow-up delta: "Explain also what happens" is now "Also explain what happens"; word order only, reads better.

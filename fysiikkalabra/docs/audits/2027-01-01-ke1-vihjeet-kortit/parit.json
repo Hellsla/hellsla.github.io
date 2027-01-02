@@ -1,0 +1,704 @@
+[
+ {
+  "task": "ke1-7-L1-01",
+  "mistake": "alaindeksi",
+  "value": 28.01,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L1-03",
+  "mistake": "nMm",
+  "value": 1456.9,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L1-03",
+  "mistake": "kaanteinen",
+  "value": 0.49963,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L1-03",
+  "mistake": "atomiluku",
+  "value": 4.1538,
+  "hint": "V06"
+ },
+ {
+  "task": "ke1-7-L1-04",
+  "mistake": "kaanteinen-mn",
+  "value": 400.36,
+  "hint": "V49"
+ },
+ {
+  "task": "ke1-7-L1-04",
+  "mistake": "nM-jako",
+  "value": 0.0024978,
+  "hint": "V49"
+ },
+ {
+  "task": "ke1-7-L1-04",
+  "mistake": "M-alaindeksi",
+  "value": 17.023,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L1-05",
+  "mistake": "NA-jako",
+  "value": 4.9817e-25,
+  "hint": "V07"
+ },
+ {
+  "task": "ke1-7-L1-05",
+  "mistake": "NA-kaanteinen",
+  "value": 2.0073e+24,
+  "hint": "V41"
+ },
+ {
+  "task": "ke1-7-L1-05",
+  "mistake": "atomit",
+  "value": 5.4198e+23,
+  "hint": "V08"
+ },
+ {
+  "task": "ke1-7-L1-06",
+  "mistake": "alkuaineet",
+  "value": 3.0,
+  "hint": "V45"
+ },
+ {
+  "task": "ke1-7-L1-06",
+  "mistake": "alaindeksit-ilman-H",
+  "value": 23.0,
+  "hint": "V12"
+ },
+ {
+  "task": "ke1-7-L2-01",
+  "mistake": "vain-n",
+  "value": 1.9927,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L2-01",
+  "mistake": "N-kertaa-M",
+  "value": 2.1619e+25,
+  "hint": "V11"
+ },
+ {
+  "task": "ke1-7-L2-01",
+  "mistake": "NA-kertaa",
+  "value": 1.3019e+49,
+  "hint": "V07"
+ },
+ {
+  "task": "ke1-7-L2-01",
+  "mistake": "H-alaindeksi",
+  "value": 33.892,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L2-01",
+  "mistake": "n-per-M",
+  "value": 0.11061,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L2-02",
+  "mistake": "mg",
+  "value": 8.548e+23,
+  "hint": "V10"
+ },
+ {
+  "task": "ke1-7-L2-02",
+  "mistake": "vain-n",
+  "value": 0.0014195,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L2-02",
+  "mistake": "massa-NA",
+  "value": 1.5055e+23,
+  "hint": "V43"
+ },
+ {
+  "task": "ke1-7-L2-02",
+  "mistake": "NA-jako",
+  "value": 2.3571e-27,
+  "hint": "V07"
+ },
+ {
+  "task": "ke1-7-L2-02",
+  "mistake": "atomit",
+  "value": 1.7096e+22,
+  "hint": "V08"
+ },
+ {
+  "task": "ke1-7-L2-03",
+  "mistake": "kaanteinen",
+  "value": 0.40936,
+  "hint": "V13"
+ },
+ {
+  "task": "ke1-7-L2-03",
+  "mistake": "massasuhde",
+  "value": 1.0,
+  "hint": "V14"
+ },
+ {
+  "task": "ke1-7-L2-03",
+  "mistake": "H-alaindeksi",
+  "value": 2.5876,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L2-03",
+  "mistake": "CO",
+  "value": 1.5547,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L2-04",
+  "mistake": "yksiO",
+  "value": 1.2028e+23,
+  "hint": "V40"
+ },
+ {
+  "task": "ke1-7-L2-04",
+  "mistake": "kaavayksikkoM-O",
+  "value": 3.1224e+23,
+  "hint": "V02"
+ },
+ {
+  "task": "ke1-7-L2-04",
+  "mistake": "M-ilman-alaindeksia",
+  "value": 1.5612e+23,
+  "hint": "V02"
+ },
+ {
+  "task": "ke1-7-L2-04",
+  "mistake": "vain-nO",
+  "value": 0.39948,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L2-04",
+  "mistake": "kaikki-atomit",
+  "value": 6.0142e+23,
+  "hint": "V46"
+ },
+ {
+  "task": "ke1-7-L2-05",
+  "mistake": "ilman-5",
+  "value": 0.050062,
+  "hint": "V03"
+ },
+ {
+  "task": "ke1-7-L2-05",
+  "mistake": "vedeton-M",
+  "value": 0.39158,
+  "hint": "V04"
+ },
+ {
+  "task": "ke1-7-L2-05",
+  "mistake": "vedeton-M-ilman5",
+  "value": 0.078316,
+  "hint": "V04"
+ },
+ {
+  "task": "ke1-7-L2-05",
+  "mistake": "vesi-koko-massa",
+  "value": 0.69383,
+  "hint": "V42"
+ },
+ {
+  "task": "ke1-7-L2-05",
+  "mistake": "yksi-vesi-M",
+  "value": 0.35186,
+  "hint": "V04"
+ },
+ {
+  "task": "ke1-7-L2-06",
+  "mistake": "koko-100g",
+  "value": 0.020534,
+  "hint": "V15"
+ },
+ {
+  "task": "ke1-7-L2-06",
+  "mistake": "massa-g",
+  "value": 1.8,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L2-06",
+  "mistake": "g-per-mg",
+  "value": 30.801,
+  "hint": "V10"
+ },
+ {
+  "task": "ke1-7-L2-06",
+  "mistake": "annos-150",
+  "value": 2.5667,
+  "hint": "V44"
+ },
+ {
+  "task": "ke1-7-L2-06",
+  "mistake": "kertoen",
+  "value": 105.19,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L2-07",
+  "mistake": "annettu-virhe",
+  "value": 150.02,
+  "hint": "V31"
+ },
+ {
+  "task": "ke1-7-L2-07",
+  "mistake": "sulku-vain-S",
+  "value": 214.14,
+  "hint": "V02"
+ },
+ {
+  "task": "ke1-7-L2-07",
+  "mistake": "sulku-vain-O",
+  "value": 278.02,
+  "hint": "V02"
+ },
+ {
+  "task": "ke1-7-L2-07",
+  "mistake": "Al-alaindeksi",
+  "value": 315.16,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-7-L3-01",
+  "mistake": "kertolasku",
+  "value": 1.257,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L3-01",
+  "mistake": "kaanteinen",
+  "value": 0.0179,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-7-L3-01",
+  "mistake": "massaluku-atomiluku",
+  "value": 26.0,
+  "hint": "V06"
+ },
+ {
+  "task": "ke1-7-L3-02",
+  "mistake": "mg-ei-muunnettu",
+  "value": 1.5055e+25,
+  "hint": "V39"
+ },
+ {
+  "task": "ke1-7-L3-02",
+  "mistake": "g",
+  "value": 1.5055e+22,
+  "hint": "V39"
+ },
+ {
+  "task": "ke1-7-L3-02",
+  "mistake": "massa-per-NA",
+  "value": 4.1514e-29,
+  "hint": "V07"
+ },
+ {
+  "task": "ke1-7-L3-02",
+  "mistake": "vain-N",
+  "value": 6.022e+23,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L3-03",
+  "mistake": "100-pisaraa",
+  "value": 1.5042e+23,
+  "hint": "V16"
+ },
+ {
+  "task": "ke1-7-L3-03",
+  "mistake": "vain-n",
+  "value": 0.0024978,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L3-03",
+  "mistake": "NA-ilman-M",
+  "value": 2.7099e+22,
+  "hint": "V43"
+ },
+ {
+  "task": "ke1-7-L3-04",
+  "mistake": "kertolasku",
+  "value": 10.0,
+  "hint": "V47"
+ },
+ {
+  "task": "ke1-7-L3-04",
+  "mistake": "kaanteinen",
+  "value": 0.016,
+  "hint": "V19"
+ },
+ {
+  "task": "ke1-7-L3-05",
+  "mistake": "fumaraatti",
+  "value": 32.871,
+  "hint": "V18"
+ },
+ {
+  "task": "ke1-7-L3-05",
+  "mistake": "koko-yhdiste",
+  "value": 100.0,
+  "hint": "V17"
+ },
+ {
+  "task": "ke1-7-L3-05",
+  "mistake": "ainemaara",
+  "value": 0.65828,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-7-L3-05",
+  "mistake": "vain-M-suhde",
+  "value": 0.36765,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-8-L1-01",
+  "mistake": "liuotin",
+  "value": 8.6957,
+  "hint": "V20"
+ },
+ {
+  "task": "ke1-8-L1-01",
+  "mistake": "desimaali",
+  "value": 0.08,
+  "hint": "V21"
+ },
+ {
+  "task": "ke1-8-L1-01",
+  "mistake": "vesi-osuus",
+  "value": 92.0,
+  "hint": "V23"
+ },
+ {
+  "task": "ke1-8-L1-02",
+  "mistake": "jako",
+  "value": 58.333,
+  "hint": "V22"
+ },
+ {
+  "task": "ke1-8-L1-02",
+  "mistake": "ilman-prosenttia",
+  "value": 2100.0,
+  "hint": "V22"
+ },
+ {
+  "task": "ke1-8-L1-02",
+  "mistake": "liuotin",
+  "value": 329.0,
+  "hint": "V23"
+ },
+ {
+  "task": "ke1-8-L1-03",
+  "mistake": "kertolasku",
+  "value": 0.9,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-03",
+  "mistake": "kaanteinen",
+  "value": 2.5,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-04",
+  "mistake": "jako",
+  "value": 0.05,
+  "hint": "V26"
+ },
+ {
+  "task": "ke1-8-L1-04",
+  "mistake": "kaanteinen",
+  "value": 20.0,
+  "hint": "V26"
+ },
+ {
+  "task": "ke1-8-L1-05",
+  "mistake": "ml",
+  "value": 0.00048,
+  "hint": "V25"
+ },
+ {
+  "task": "ke1-8-L1-05",
+  "mistake": "kertolasku-ml",
+  "value": 7.5,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-05",
+  "mistake": "kertolasku-l",
+  "value": 0.0075,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-05",
+  "mistake": "kaanteinen",
+  "value": 2.0833,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-08",
+  "mistake": "ml",
+  "value": 0.0003,
+  "hint": "V25"
+ },
+ {
+  "task": "ke1-8-L1-08",
+  "mistake": "kertolasku",
+  "value": 0.075,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L1-08",
+  "mistake": "kaanteinen",
+  "value": 3.3333,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L2-01",
+  "mistake": "massa-c",
+  "value": 45.0,
+  "hint": "V29"
+ },
+ {
+  "task": "ke1-8-L2-01",
+  "mistake": "ml",
+  "value": 0.00024978,
+  "hint": "V25"
+ },
+ {
+  "task": "ke1-8-L2-01",
+  "mistake": "vain-n",
+  "value": 0.099913,
+  "hint": "V30"
+ },
+ {
+  "task": "ke1-8-L2-01",
+  "mistake": "kertolasku",
+  "value": 0.039965,
+  "hint": "V24"
+ },
+ {
+  "task": "ke1-8-L2-01",
+  "mistake": "alaindeksit",
+  "value": 1.5508,
+  "hint": "V01"
+ },
+ {
+  "task": "ke1-8-L2-02",
+  "mistake": "vain-n",
+  "value": 0.3,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-8-L2-02",
+  "mistake": "ilman-V",
+  "value": 8.766,
+  "hint": "V28"
+ },
+ {
+  "task": "ke1-8-L2-02",
+  "mistake": "c-per-V",
+  "value": 4.383,
+  "hint": "V26"
+ },
+ {
+  "task": "ke1-8-L2-02",
+  "mistake": "jako-M",
+  "value": 0.0051335,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-8-L2-02",
+  "mistake": "Na",
+  "value": 6.897,
+  "hint": "V33"
+ },
+ {
+  "task": "ke1-8-L2-04",
+  "mistake": "koko-liuos",
+  "value": 87.66,
+  "hint": "V27"
+ },
+ {
+  "task": "ke1-8-L2-04",
+  "mistake": "ml",
+  "value": 5844.0,
+  "hint": "V25"
+ },
+ {
+  "task": "ke1-8-L2-04",
+  "mistake": "vain-n",
+  "value": 0.1,
+  "hint": "V09"
+ },
+ {
+  "task": "ke1-8-L2-04",
+  "mistake": "ilman-V",
+  "value": 29.22,
+  "hint": "V28"
+ },
+ {
+  "task": "ke1-8-L2-04",
+  "mistake": "jako-M",
+  "value": 0.0017112,
+  "hint": "V05"
+ },
+ {
+  "task": "ke1-8-L2-05",
+  "mistake": "jako",
+  "value": 125.0,
+  "hint": "V22"
+ },
+ {
+  "task": "ke1-8-L2-05",
+  "mistake": "ilman-prosenttia",
+  "value": 4500.0,
+  "hint": "V22"
+ },
+ {
+  "task": "ke1-8-L2-05",
+  "mistake": "vesi",
+  "value": 705.0,
+  "hint": "V23"
+ },
+ {
+  "task": "ke1-8-L2-05",
+  "mistake": "per100",
+  "value": 6.0,
+  "hint": "V38"
+ },
+ {
+  "task": "ke1-8-L2-06",
+  "mistake": "ilman-prosenttia",
+  "value": 45.0,
+  "hint": "V22"
+ },
+ {
+  "task": "ke1-8-L2-06",
+  "mistake": "vesi",
+  "value": 1.05,
+  "hint": "V48"
+ },
+ {
+  "task": "ke1-8-L2-06",
+  "mistake": "jako",
+  "value": 5.0,
+  "hint": "V36"
+ },
+ {
+  "task": "ke1-8-L2-06",
+  "mistake": "ml",
+  "value": 450.0,
+  "hint": "V35"
+ },
+ {
+  "task": "ke1-8-L2-07",
+  "mistake": "annettu-virhe",
+  "value": 11.111,
+  "hint": "V31"
+ },
+ {
+  "task": "ke1-8-L2-07",
+  "mistake": "desimaali",
+  "value": 0.1,
+  "hint": "V21"
+ },
+ {
+  "task": "ke1-8-L2-07",
+  "mistake": "vesi",
+  "value": 90.0,
+  "hint": "V23"
+ },
+ {
+  "task": "ke1-8-L3-02",
+  "mistake": "kertolasku",
+  "value": 0.096,
+  "hint": "V47"
+ },
+ {
+  "task": "ke1-8-L3-02",
+  "mistake": "kaanteinen",
+  "value": 1.6667,
+  "hint": "V19"
+ },
+ {
+  "task": "ke1-8-L3-03",
+  "mistake": "1000g",
+  "value": 5.0,
+  "hint": "V20"
+ },
+ {
+  "task": "ke1-8-L3-03",
+  "mistake": "kg-massa",
+  "value": 49.02,
+  "hint": "V32"
+ },
+ {
+  "task": "ke1-8-L3-03",
+  "mistake": "desimaali",
+  "value": 0.04902,
+  "hint": "V21"
+ },
+ {
+  "task": "ke1-8-L3-03",
+  "mistake": "liuotin",
+  "value": 5.1546,
+  "hint": "V20"
+ },
+ {
+  "task": "ke1-8-L3-04",
+  "mistake": "liuotin",
+  "value": 3.5197,
+  "hint": "V20"
+ },
+ {
+  "task": "ke1-8-L3-04",
+  "mistake": "desimaali",
+  "value": 0.034,
+  "hint": "V21"
+ },
+ {
+  "task": "ke1-8-L3-04",
+  "mistake": "kaanteinen",
+  "value": 29.412,
+  "hint": "V34"
+ },
+ {
+  "task": "ke1-8-L3-05",
+  "mistake": "per-100ml-n",
+  "value": 0.027754,
+  "hint": "V37"
+ },
+ {
+  "task": "ke1-8-L3-05",
+  "mistake": "massapit",
+  "value": 95.0,
+  "hint": "V29"
+ },
+ {
+  "task": "ke1-8-L3-05",
+  "mistake": "vain-n-ilman-litraa",
+  "value": 0.00027754,
+  "hint": "V25"
+ },
+ {
+  "task": "ke1-8-L3-05",
+  "mistake": "alaindeksit",
+  "value": 3.2738,
+  "hint": "V01"
+ }
+]

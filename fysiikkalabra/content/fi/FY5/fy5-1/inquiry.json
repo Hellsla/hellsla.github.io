@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: pienin avaava voima",
-      "intro": "Alkutila valitsee tiukassa olevan mutterin ja kulman $\\alpha = 90^\\circ$. Valitse otekohta $d$, säädä voimaa $F$ ja paina *Väännä*, kunnes löydät pienimmän voiman, jolla mutteri aukeaa. Kirjaa mittaus vasta silloin. Toista ainakin etäisyyksillä $0{,}10\\,\\text{m}$, $0{,}15\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}30\\,\\text{m}$.",
+      "intro": "Paina *Alkutila*: mutteri on tiukassa ja kulma on $\\alpha = 90^\\circ$. Valitse otekohta $d$, säädä voimaa $F$ ja paina *Väännä*, kunnes löydät pienimmän voiman, jolla mutteri aukeaa. Kirjaa mittaus vasta silloin. Toista ainakin etäisyyksillä $0{,}10\\,\\text{m}$, $0{,}15\\,\\text{m}$, $0{,}20\\,\\text{m}$ ja $0{,}30\\,\\text{m}$.",
       "initial": {
         "mutteri": "tiukka",
         "alpha": 90,
@@ -185,7 +185,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: vetokulma muuttuu",
-      "intro": "Alkutila valitsee ruosteessa olevan mutterin, voiman $F = 200\\,\\text{N}$ ja otekohdan $d = 0{,}40\\,\\text{m}$. Muuta vain kulmaa $\\alpha$ ja paina joka kulmalla *Väännä*. Kirjaa mittaus ainakin kulmilla $90^\\circ$, $60^\\circ$, $45^\\circ$, $30^\\circ$ ja $150^\\circ$.",
+      "intro": "Paina *Alkutila*: mutteri on ruosteessa, voima on $F = 200\\,\\text{N}$ ja se vaikuttaa kohdassa $d = 0{,}40\\,\\text{m}$. Muuta vain kulmaa $\\alpha$ ja paina joka kulmalla *Väännä*. Kirjaa mittaus ainakin kulmilla $90^\\circ$, $60^\\circ$, $45^\\circ$, $30^\\circ$ ja $150^\\circ$.",
       "initial": {
         "mutteri": "ruoste",
         "F": 200,

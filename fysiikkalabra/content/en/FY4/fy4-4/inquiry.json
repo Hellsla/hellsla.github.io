@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the pulling force changes",
-      "intro": "Test the first prediction. The starting state selects a mass of $1.0\\,\\text{kg}$ and a cart at rest, and the string pulls to the right. Change only the force $F$. Press *Start* each time and record the measurement when the run has ended. Try at least the forces $1.0\\,\\text{N}$ and $2.0\\,\\text{N}$.",
+      "intro": "Test the first prediction. Press *Set up*: the mass is $1.0\\,\\text{kg}$, the cart starts from rest and the string pulls to the right. Change only the force $F$. Press *Start* each time and record the measurement when the run has ended. Try at least the forces $1.0\\,\\text{N}$ and $2.0\\,\\text{N}$.",
       "initial": {
         "alku": "levosta",
         "suunta": "oikea",
@@ -188,7 +188,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the mass changes",
-      "intro": "Test the second prediction. The starting state selects a force of $1.0\\,\\text{N}$ and a cart at rest, and the string pulls to the right. Change only the mass $m$. Press *Start* and record a measurement for each mass.",
+      "intro": "Test the second prediction. Press *Set up*: the force is $1.0\\,\\text{N}$, the cart starts from rest and the string pulls to the right. Change only the mass $m$. Press *Start* and record a measurement for each mass.",
       "initial": {
         "alku": "levosta",
         "suunta": "oikea",
@@ -239,7 +239,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 3: a force against the motion",
-      "intro": "Test the third prediction. The starting state selects a force of $2.0\\,\\text{N}$, a mass of $1.0\\,\\text{kg}$ and a cart that moves to the right at the start. Change only the direction of the string. During the run, watch the blue and the orange arrow and the points of the graph. Record a measurement for both directions.",
+      "intro": "Test the third prediction. Press *Set up*: the force is $2.0\\,\\text{N}$, the mass is $1.0\\,\\text{kg}$ and the cart is moving to the right at the start. Change only the direction of the string. During the run, watch the blue and the orange arrow and the points of the graph. Record a measurement for both directions.",
       "initial": {
         "alku": "vauhdissa",
         "suunta": "oikea",

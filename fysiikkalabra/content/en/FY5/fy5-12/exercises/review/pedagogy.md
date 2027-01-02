@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 78597faa95b052fc
+CONTENT-HASH: 0ee25e57f986a2c6
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: model answer c) now separates 170 Hz (half a wavelength) from 510 Hz (one and a half wavelengths); clearer, and the conclusion on noise still follows.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- delta review: L3-03's sentence about the boat split in two; same data and question.

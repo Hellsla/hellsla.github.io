@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d9ff7543d1d31fe6
+CONTENT-HASH: 561658b2c4047223
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] sim.js — the run now ends by itself at $v = 12{,}0\,\text{m/s}$ without saying why (the button returns to "Start") — mention it in How to use.
-- [Minor] fig-17/18-390 (Example 3 options) — the $\overline{N}$ label crosses the box outline — move it a few units left.
+None.
 
 ## Checked
-- batch delta review: sim-390, sim-t25/50/100-390, sim-1280; fig-1, 6–9, 12–14, 16–20-390; fig-row-1280; theory-1280-1/2; stage-selita-390-1–3; stage-tarkista-390-1/2.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button; figure captures (fig-*-390) for the changed figures and labels: legible, English labels, nothing clipped.

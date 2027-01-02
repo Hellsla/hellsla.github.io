@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 791360b9a2f1f229
+CONTENT-HASH: 7c40a38acce57db0
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json, take-off solution, Answer: 1.9 m/s² is a least value and is rounded up to the safe side; the solution gives only the significant figures as the reason. Add a few words (B 1028).
+None.
 
 ## Checked
-batch delta review: positions 1.0, 4.0, 9.0 m and velocities +2.0, 0, −2.0 m/s recomputed; 75²/(2 · 1500) = 1.875 exactly, so "=" is right; the changed choices keep one correct option; the conclusion's new question, its criterion and its model answer agree that the numbers are model values. New throw figure (rendered from the source, formulas unrendered): v from 10 to −10 m/s, zero at 1.02 s, a = −9.81 m/s² throughout, points on the lines, arrows and text agree with "up is positive".
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked. The values are locked, as the text says. New figure texts: lift phases (axis up, velocity down), 6.0 to 2.0 m/s west, and the photogates agree with the Finnish source text. Then one word in experiment 1: "First press *Start*" → "Then press *Start*", which fits the order after *Set up*; the procedure is the same.

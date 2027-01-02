@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3672665eabac3276
+CONTENT-HASH: bb2d2c4050d4190a
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta: task 17-15 solution, Substitution and mean (open-exercises-L2-1280-4..6): one-decimal values, rows aligned and wrapped cleanly, nothing clipped; neighbouring tasks intact.
+- Delta, round 1. Captures taken before the last word-order fix.
+- Card 17-24 (tsunami): open-exercises-L3-1280-7: split sentences read naturally, wrapping and maths intact.
+- Update: "Also assume that" (17-24) judged from git diff; no layout or maths change.
+
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4

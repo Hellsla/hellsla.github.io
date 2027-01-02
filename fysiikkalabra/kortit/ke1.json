@@ -1,0 +1,522 @@
+{
+ "moduuli": "KE1",
+ "nimi": "Kemia ja minä",
+ "aiheet": [
+  {
+   "id": "ke1-turvallisuus",
+   "nimi": "Kemia omassa elämässä ja arjen aineiden turvallisuus"
+  },
+  {
+   "id": "ke1-tyossa-ja-opinnoissa",
+   "nimi": "Kemia työelämässä ja jatko-opinnoissa"
+  },
+  {
+   "id": "ke1-atomin-rakenne",
+   "nimi": "Atomin rakenne ja elektronikuorimalli"
+  },
+  {
+   "id": "ke1-jaksollinen-jarjestelma",
+   "nimi": "Jaksollinen järjestelmä kemiallisen päättelyn apuna"
+  },
+  {
+   "id": "ke1-aineiden-luokittelu",
+   "nimi": "Puhtaat aineet ja seokset"
+  },
+  {
+   "id": "ke1-erotusmenetelmat",
+   "nimi": "Erotusmenetelmät"
+  },
+  {
+   "id": "ke1-ainemaara",
+   "nimi": "Ainemäärä ja moolimassa"
+  },
+  {
+   "id": "ke1-pitoisuus",
+   "nimi": "Pitoisuus: massaprosentti ja konsentraatio"
+  }
+ ],
+ "kortit": [
+  {
+   "id": "ke1-kemikaali",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Kemikaali",
+   "maaritelma": "Mikä tahansa aine tai seos. Sana ei tarkoita, että aine olisi myrkyllinen."
+  },
+  {
+   "id": "ke1-varoitusmerkki",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Varoitusmerkki",
+   "maaritelma": "Kärjellään seisova punareunainen neliö, jonka musta kuva kertoo vaaran laadun (CLP-asetus)."
+  },
+  {
+   "id": "ke1-huomiosana",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Huomiosana",
+   "maaritelma": "Pakkauksen sana Vaara tai Varoitus. Vaara kertoo vakavammasta vaarasta."
+  },
+  {
+   "id": "ke1-vaaralauseke",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Vaaralauseke",
+   "maaritelma": "Lause, joka kertoo, millaista haittaa tuote voi aiheuttaa."
+  },
+  {
+   "id": "ke1-turvalauseke",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "Turvalauseke",
+   "maaritelma": "Lause, joka kertoo, miten vaara vältetään tai miten toimitaan vahingossa."
+  },
+  {
+   "id": "ke1-ld50-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "LD50-arvo",
+   "maaritelma": "Annos kehon massakiloa kohti, johon puolet koe-eläimistä kuolee. Mitä pienempi arvo, sitä akuutisti myrkyllisempi aine, kun eläinlaji ja antotapa ovat samat."
+  },
+  {
+   "id": "ke1-adi-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-1",
+   "aihe": "ke1-turvallisuus",
+   "kasite": "ADI-arvo",
+   "maaritelma": "Hyväksyttävä päivittäinen saanti: määrä kehon massakiloa kohti, jonka ihminen voi arvion mukaan saada joka päivä koko elämänsä ajan ilman merkittävää terveyshaittaa.",
+   "kaava": "m(\\text{aine}) = \\text{ADI} \\cdot m(\\text{ihminen})",
+   "kaava_puhe": "aineen massa on A D I kertaa ihmisen massa"
+  },
+  {
+   "id": "ke1-tuotteen-elinkaari",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Tuotteen elinkaari",
+   "maaritelma": "Vaiheet raaka-aineista materiaaleiksi ja tuotteeksi, käyttöön ja lopuksi kierrätykseen tai jätteeksi."
+  },
+  {
+   "id": "ke1-kiertotalous",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Kiertotalous",
+   "maaritelma": "Tuotteet ja materiaalit pidetään käytössä mahdollisimman pitkään: niitä korjataan, käytetään uudelleen ja lopuksi kierrätetään."
+  },
+  {
+   "id": "ke1-lahteen-arviointi",
+   "moduuli": "KE1",
+   "luku": "ke1-2",
+   "aihe": "ke1-tyossa-ja-opinnoissa",
+   "kasite": "Lähteen arviointi",
+   "maaritelma": "Kysytään, kuka julkaisee, miksi, milloin se on päivitetty ja löytyykö sama tieto muualta."
+  },
+  {
+   "id": "ke1-protoni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Protoni",
+   "maaritelma": "Ytimen hiukkanen, jolla on positiivinen varaus."
+  },
+  {
+   "id": "ke1-neutroni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Neutroni",
+   "maaritelma": "Ytimen hiukkanen, jolla ei ole varausta."
+  },
+  {
+   "id": "ke1-elektroni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Elektroni",
+   "maaritelma": "Ytimen ympärillä oleva hiukkanen, jolla on negatiivinen varaus ja hyvin pieni massa."
+  },
+  {
+   "id": "ke1-jarjestysluku",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Järjestysluku",
+   "maaritelma": "Ytimen protonien lukumäärä $Z$. Se määrää, mitä alkuainetta atomi on."
+  },
+  {
+   "id": "ke1-massaluku",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Massaluku",
+   "maaritelma": "Ytimen protonien ja neutronien yhteismäärä $A$ ($N$ on neutronien lukumäärä).",
+   "kaava": "A = Z + N",
+   "kaava_puhe": "massaluku on protonien ja neutronien lukumäärien summa"
+  },
+  {
+   "id": "ke1-isotooppi",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Isotooppi",
+   "maaritelma": "Saman alkuaineen atomi, jonka ytimessä on eri määrä neutroneja."
+  },
+  {
+   "id": "ke1-elektronikuori",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Elektronikuori",
+   "maaritelma": "Energiataso, jolle elektroni sijoittuu; kuorelle $n$ mahtuu enintään $2n^2$ elektronia.",
+   "kaava": "N_\\text{max} = 2n^2",
+   "kaava_puhe": "kuorelle mahtuu enintään kaksi n toiseen elektronia"
+  },
+  {
+   "id": "ke1-ioni",
+   "moduuli": "KE1",
+   "luku": "ke1-3",
+   "aihe": "ke1-atomin-rakenne",
+   "kasite": "Ioni",
+   "maaritelma": "Varauksellinen atomi tai atomiryhmä. Ioni syntyy, kun atomi luovuttaa tai vastaanottaa elektroneja."
+  },
+  {
+   "id": "ke1-jakso",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Jakso",
+   "maaritelma": "Jaksollisen järjestelmän vaakarivi. Jakson numero kertoo, kuinka monella kuorella atomilla on elektroneja."
+  },
+  {
+   "id": "ke1-ryhma",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Ryhmä",
+   "maaritelma": "Jaksollisen järjestelmän pystysarake. Saman ryhmän alkuaineilla on samanlaisia ominaisuuksia."
+  },
+  {
+   "id": "ke1-ulkoelektroni",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Ulkoelektroni",
+   "maaritelma": "Uloimman kuoren elektroni. Ulkoelektronit määräävät pääosin, miten atomi reagoi."
+  },
+  {
+   "id": "ke1-alkalimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Alkalimetalli",
+   "maaritelma": "Ryhmän 1 alkuaine vetyä lukuun ottamatta; luovuttaa tyypillisesti yhden elektronin."
+  },
+  {
+   "id": "ke1-maa-alkalimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Maa-alkalimetalli",
+   "maaritelma": "Ryhmän 2 alkuaine; luovuttaa tyypillisesti kaksi elektronia."
+  },
+  {
+   "id": "ke1-halogeeni",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Halogeeni",
+   "maaritelma": "Ryhmän 17 alkuaine; vastaanottaa tyypillisesti yhden elektronin."
+  },
+  {
+   "id": "ke1-jalokaasu",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Jalokaasu",
+   "maaritelma": "Ryhmän 18 alkuaine, jonka elektronirakenne on pysyvä."
+  },
+  {
+   "id": "ke1-puolimetalli",
+   "moduuli": "KE1",
+   "luku": "ke1-4",
+   "aihe": "ke1-jaksollinen-jarjestelma",
+   "kasite": "Puolimetalli",
+   "maaritelma": "Alkuaine metallien ja epämetallien rajalla, esimerkiksi boori tai pii."
+  },
+  {
+   "id": "ke1-puhdas-aine",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Puhdas aine",
+   "maaritelma": "Näyte, jossa on vain yhtä ainetta: alkuainetta tai yhdistettä."
+  },
+  {
+   "id": "ke1-alkuaine",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Alkuaine",
+   "maaritelma": "Aine, jonka kaikilla atomeilla on sama järjestysluku."
+  },
+  {
+   "id": "ke1-yhdiste",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Yhdiste",
+   "maaritelma": "Aine, jossa eri alkuaineiden atomit ovat liittyneet toisiinsa kemiallisin sidoksin aina samassa suhteessa."
+  },
+  {
+   "id": "ke1-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Seos",
+   "maaritelma": "Vähintään kaksi ainetta, jotka ovat sekoittuneet keskenään mutta eivät ole reagoineet."
+  },
+  {
+   "id": "ke1-homogeeninen-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Homogeeninen seos",
+   "maaritelma": "Seos, jonka koostumus on sama joka kohdassa."
+  },
+  {
+   "id": "ke1-heterogeeninen-seos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Heterogeeninen seos",
+   "maaritelma": "Seos, jonka eri osat voi erottaa silmällä tai mikroskoopilla."
+  },
+  {
+   "id": "ke1-liuos",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Liuos",
+   "maaritelma": "Homogeeninen seos, jossa on liuotin ja liuennut aine."
+  },
+  {
+   "id": "ke1-suspensio",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Suspensio",
+   "maaritelma": "Heterogeeninen seos, jossa nesteessä on kiinteitä rakeita."
+  },
+  {
+   "id": "ke1-emulsio",
+   "moduuli": "KE1",
+   "luku": "ke1-5",
+   "aihe": "ke1-aineiden-luokittelu",
+   "kasite": "Emulsio",
+   "maaritelma": "Heterogeeninen seos, jossa nesteessä on toisen nesteen pieniä pisaroita."
+  },
+  {
+   "id": "ke1-suodatus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Suodatus",
+   "maaritelma": "Liukenematon kiinteä aine erotetaan nesteestä suodatinpaperin avulla."
+  },
+  {
+   "id": "ke1-sakka",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Sakka",
+   "maaritelma": "Liukenematon kiinteä aine, joka jää suodattimelle tai laskeutuu astian pohjalle."
+  },
+  {
+   "id": "ke1-suodos",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Suodos",
+   "maaritelma": "Suodattimen läpi valunut neste."
+  },
+  {
+   "id": "ke1-dekantointi",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Dekantointi",
+   "maaritelma": "Kirkas neste kaadetaan varovasti pois pohjalle laskeutuneen aineen päältä."
+  },
+  {
+   "id": "ke1-sentrifugointi",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Sentrifugointi",
+   "maaritelma": "Näyteputkia pyöritetään nopeasti, jolloin kiinteä aine painuu putken pohjalle."
+  },
+  {
+   "id": "ke1-uutto",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Uutto",
+   "maaritelma": "Aine siirretään seoksesta liuottimeen, johon se liukenee."
+  },
+  {
+   "id": "ke1-haihdutus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Haihdutus",
+   "maaritelma": "Liuotin höyrystetään ja liuennut kiinteä aine jää jäljelle."
+  },
+  {
+   "id": "ke1-tislaus",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "Tislaus",
+   "maaritelma": "Seoksen aineet erotetaan höyrystymislämpötilojen eron avulla, ja höyry tiivistetään takaisin nesteeksi."
+  },
+  {
+   "id": "ke1-rf-arvo",
+   "moduuli": "KE1",
+   "luku": "ke1-6",
+   "aihe": "ke1-erotusmenetelmat",
+   "kasite": "$R_\\mathrm{f}$-arvo",
+   "maaritelma": "Kromatografiassa aineen kulkema matka jaettuna liuottimen kulkemalla matkalla.",
+   "kaava": "R_\\mathrm{f} = \\frac{s_\\text{aine}}{s_\\text{liuotin}}",
+   "kaava_puhe": "R f on aineen kulkema matka jaettuna liuottimen kulkemalla matkalla"
+  },
+  {
+   "id": "ke1-mooli",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Mooli",
+   "maaritelma": "Ainemäärän yksikkö. Yhdessä moolissa on $6{,}022 \\cdot 10^{23}$ hiukkasta."
+  },
+  {
+   "id": "ke1-ainemaara",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Ainemäärä",
+   "maaritelma": "Suure $n$, joka kertoo, kuinka monta moolia hiukkasia näytteessä on.",
+   "kaava": "n = \\frac{N}{N_\\mathrm{A}}",
+   "kaava_puhe": "ainemäärä on hiukkasten lukumäärä jaettuna Avogadron vakiolla"
+  },
+  {
+   "id": "ke1-avogadron-vakio",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Avogadron vakio",
+   "maaritelma": "Hiukkasten lukumäärä moolia kohti, $N_\\mathrm{A}$.",
+   "kaava": "N_\\mathrm{A} = 6{,}022 \\cdot 10^{23}\\,\\text{1/mol}",
+   "kaava_puhe": "Avogadron vakio on kuusi pilkku nolla kaksikymmentäkaksi kertaa kymmenen potenssiin kaksikymmentäkolme per mooli"
+  },
+  {
+   "id": "ke1-moolimassa",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Moolimassa",
+   "maaritelma": "Yhden moolin massa $M$, yksikkönä g/mol.",
+   "kaava": "n = \\frac{m}{M}",
+   "kaava_puhe": "ainemäärä on massa jaettuna moolimassalla"
+  },
+  {
+   "id": "ke1-yhdisteen-moolimassa",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Yhdisteen moolimassa",
+   "maaritelma": "Kaavan atomien moolimassojen summa; alaindeksit ja sulut huomioidaan."
+  },
+  {
+   "id": "ke1-kaavayksikko",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Kaavayksikkö",
+   "maaritelma": "Ioniyhdisteen kaavan mukainen ionien ryhmä, esimerkiksi NaCl:ssa yksi natriumioni ja yksi kloridi-ioni."
+  },
+  {
+   "id": "ke1-kidevesi",
+   "moduuli": "KE1",
+   "luku": "ke1-7",
+   "aihe": "ke1-ainemaara",
+   "kasite": "Kidevesi",
+   "maaritelma": "Yhdisteen rakenteeseen sitoutuneet vesimolekyylit, jotka lasketaan mukaan moolimassaan."
+  },
+  {
+   "id": "ke1-liuotin",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Liuotin",
+   "maaritelma": "Liuoksen aine, johon muut aineet liukenevat."
+  },
+  {
+   "id": "ke1-liuennut-aine",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Liuennut aine",
+   "maaritelma": "Liuoksen aine, joka on liuennut liuottimeen, esimerkiksi sokeri sokerivedessä."
+  },
+  {
+   "id": "ke1-pitoisuus",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Pitoisuus",
+   "maaritelma": "Liuenneen aineen määrä suhteessa liuoksen määrään. Se ei riipu näytteen koosta."
+  },
+  {
+   "id": "ke1-massaprosentti",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Massaprosentti",
+   "maaritelma": "Liuenneen aineen massan osuus koko liuoksen massasta.",
+   "kaava": "\\text{massaprosentti}(\\text{aine}) = \\frac{m(\\text{aine})}{m(\\text{liuos})} \\cdot 100\\,\\%",
+   "kaava_puhe": "aineen massaprosentti on aineen massa jaettuna liuoksen massalla kertaa sata prosenttia"
+  },
+  {
+   "id": "ke1-konsentraatio",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Konsentraatio",
+   "maaritelma": "Liuenneen aineen ainemäärä liuoksen tilavuutta kohti.",
+   "kaava": "c = \\frac{n}{V}",
+   "kaava_puhe": "konsentraatio on ainemäärä jaettuna liuoksen tilavuudella"
+  },
+  {
+   "id": "ke1-tilavuusprosentti",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "Tilavuusprosentti",
+   "maaritelma": "Kertoo, kuinka monta prosenttia liuoksen tilavuudesta on liuennutta ainetta."
+  },
+  {
+   "id": "ke1-ppm",
+   "moduuli": "KE1",
+   "luku": "ke1-8",
+   "aihe": "ke1-pitoisuus",
+   "kasite": "ppm",
+   "maaritelma": "Miljoonasosa: massoista laskettuna 1 mg ainetta yhdessä kilogrammassa seosta."
+  }
+ ]
+}

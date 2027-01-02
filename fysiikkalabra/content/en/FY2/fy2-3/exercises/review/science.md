@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 94a8f1ff51cb0b7e
+CONTENT-HASH: 31f8dd137f0618cc
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY2/fy2-3/exercises/solutions.md, L2-10 **Answer** — no reason for the two figures — add that the powers, times and price have two figures.
 
 ## Checked
-- Delta judged: the principle of L1-08 and the answer line of L1-09.
-- L1-08: average power is energy divided by time, also when the power varies; the new principle fits the task, which asks for average power. 3.6 MJ : 120 s = 30 kW.
-- L1-09: 5.0 · 735.5 W · 1800 s = 6.62 MJ; the task states steady running at full power. Leaving out the tolerance sentence changes no physics; the tolerance in the data is still 4 %.
-- No capture was opened. Hash the same at the start and the end.
+- Delta judged: L2-10 (task, solution, answers.py line).
+- Recomputed: heater 0.050 kW x 360 h = 18 kWh (2.70 €), kettle 2.0 kW x 3.0 h = 6.0 kWh (0.90 €); difference 1.80 €. Key and answers.py agree.
+- Power ratio 2000 : 50 = 40, time ratio 720 min : 6 min = 120, energy ratio 120 : 40 = 3: the explanation and the check are right.
+- Tolerance 2.8 % (1.75 to 1.85 €) fits two figures. Both powers are steady, so E = Pt applies.
+- The figures.json change is not used by this task. No capture opened. Hash the same at the start and the end.

@@ -138,7 +138,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: nopeus kasvaa",
-      "intro": "Testaa ennusteet 1 ja 2. Alkutila valitsee säteen $50\\,\\text{m}$, massan $1500\\,\\text{kg}$ ja kuivan asfaltin. Muuta vain ratanopeutta $v$. Kirjaa mittaus nopeuksilla $5$, $10$, $15$, $20$, $25$ ja $30\\,\\text{m/s}$. Paina nopeuksilla $25$ ja $30\\,\\text{m/s}$ myös *Käynnistä* ja vertaa, miten auto liikkuu.",
+      "intro": "Testaa ennusteet 1 ja 2. Paina *Alkutila*: säde on $50\\,\\text{m}$, massa on $1500\\,\\text{kg}$ ja asfaltti on kuiva. Muuta vain ratanopeutta $v$. Kirjaa mittaus nopeuksilla $5$, $10$, $15$, $20$, $25$ ja $30\\,\\text{m/s}$. Paina nopeuksilla $25$ ja $30\\,\\text{m/s}$ myös *Käynnistä* ja vertaa, miten auto liikkuu.",
       "initial": {
         "r": 50,
         "m": "1500",
@@ -217,7 +217,7 @@
       "type": "experiment",
       "title": "Koe 2: massa muuttuu",
       "optional": true,
-      "intro": "Testaa ennuste 3. Alkutila valitsee säteen $50\\,\\text{m}$, kuivan asfaltin ja nopeuden $19\\,\\text{m/s}$, joka on lähellä rajaa. Muuta vain massaa ja kirjaa mittaus kaikilla kolmella massalla.",
+      "intro": "Testaa ennuste 3. Paina *Alkutila*: säde on $50\\,\\text{m}$, asfaltti on kuiva ja nopeus on $19\\,\\text{m/s}$ eli lähellä rajaa. Muuta vain massaa ja kirjaa mittaus kaikilla kolmella massalla.",
       "initial": {
         "r": 50,
         "pinta": "kuiva",

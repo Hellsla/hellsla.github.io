@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 78597faa95b052fc
+CONTENT-HASH: 0ee25e57f986a2c6
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 12-22 (fy5-12-L3-04), whole card.
-- New model-answer sentences c) are clear, units upright, rows wrap well. No horizontal overflow, clipped formula or KaTeX error on these.
+- Delta, round 1. Captures current for this hash.
+- Card 12-21 (breakwater): open-exercises-L3-1280-4: split sentences read naturally, wrapping and maths intact.
+
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 4
