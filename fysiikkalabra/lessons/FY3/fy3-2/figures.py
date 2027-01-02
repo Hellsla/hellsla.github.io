@@ -2,11 +2,10 @@
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, \
     ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, GLASS, COPPER, fi
 import herolib as H
-import figlib, pathlib, sys
+import pathlib, sys
 
-# found from scripts/'s place, so that a temporary project holding only this lesson's folder (test_inquiry.py) finds it too
-sys.path.insert(0, str(pathlib.Path(figlib.__file__).resolve().parents[1] / "lessons/FY10"))
-import people as P  # noqa: E402  (the detailed style of the people, B 1106)
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import lifter_people as P  # noqa: E402  (the detailed style of the people, B 1106)
 
 
 def backpack(f, x, y):
@@ -225,7 +224,7 @@ def pull_steps():
 
 
 def weightlifter(f, x, floor, h, bar_y):
-    """A person (people.py) holding a bar still overhead: the wide grip's fists are closed round the bar, which is drawn
+    """A person (lifter_people.py) holding a bar still overhead: the wide grip's fists are closed round the bar, which is drawn
     between the arms and the fingers. Returns the x of the two hands."""
     s = h / 500.0
     by = (bar_y - floor) / s                                   # the bar in the person's own frame
