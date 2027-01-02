@@ -7,7 +7,21 @@
    "answer": 8.0,
    "unit": "%",
    "tolerance": 0.02,
-   "core": true
+   "core": true,
+   "mistakes": [
+    {
+     "value": 8.6957,
+     "feedback": "Tarkista nimittäjä: minkä kaiken massa siihen kuuluu?"
+    },
+    {
+     "value": 0.08,
+     "feedback": "Vastaus pyydetään prosentteina. Tarkista, onko suhde muutettu prosenteiksi."
+    },
+    {
+     "value": 92.0,
+     "feedback": "Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää."
+    }
+   ]
   },
   {
    "id": "ke1-8-L1-02",
@@ -16,7 +30,21 @@
    "answer": 21,
    "unit": "g",
    "tolerance": 0.02,
-   "core": true
+   "core": true,
+   "mistakes": [
+    {
+     "value": 58.333,
+     "feedback": "Tarkista, miten prosenttiluku muutetaan osuudeksi."
+    },
+    {
+     "value": 2100.0,
+     "feedback": "Tarkista, miten prosenttiluku muutetaan osuudeksi."
+    },
+    {
+     "value": 329.0,
+     "feedback": "Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää."
+    }
+   ]
   },
   {
    "id": "ke1-8-L1-03",
@@ -25,7 +53,17 @@
    "answer": 0.4,
    "unit": "mol/l",
    "tolerance": 0.02,
-   "core": true
+   "core": true,
+   "mistakes": [
+    {
+     "value": 0.9,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    },
+    {
+     "value": 2.5,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    }
+   ]
   },
   {
    "id": "ke1-8-L1-04",
@@ -34,7 +72,17 @@
    "answer": 0.45,
    "unit": "mol",
    "tolerance": 0.02,
-   "core": true
+   "core": true,
+   "mistakes": [
+    {
+     "value": 0.05,
+     "feedback": "Tarkista, miten ainemäärä saadaan konsentraatiosta ja tilavuudesta. Kirjoita yksiköt mukaan."
+    },
+    {
+     "value": 20.0,
+     "feedback": "Tarkista, miten ainemäärä saadaan konsentraatiosta ja tilavuudesta. Kirjoita yksiköt mukaan."
+    }
+   ]
   },
   {
    "id": "ke1-8-L1-05",
@@ -46,6 +94,24 @@
    "core": true,
    "hints": [
     "Muunna tilavuus ensin litroiksi."
+   ],
+   "mistakes": [
+    {
+     "value": 0.00048,
+     "feedback": "Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra."
+    },
+    {
+     "value": 7.5,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    },
+    {
+     "value": 0.0075,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    },
+    {
+     "value": 2.0833,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    }
    ]
   },
   {
@@ -121,6 +187,20 @@
    "figure": "ke1-8/pullo-teht",
    "hints": [
     "Lue ainemäärä lapusta ja tilavuus pullon merkinnästä."
+   ],
+   "mistakes": [
+    {
+     "value": 0.0003,
+     "feedback": "Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra."
+    },
+    {
+     "value": 0.075,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    },
+    {
+     "value": 3.3333,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    }
    ]
   }
  ],
@@ -135,6 +215,28 @@
    "core": true,
    "hints": [
     "Laske ensin glukoosin ainemäärä massasta."
+   ],
+   "mistakes": [
+    {
+     "value": 45.0,
+     "feedback": "Konsentraatiossa tarvitaan ainemäärä, ei massa."
+    },
+    {
+     "value": 0.00024978,
+     "feedback": "Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra."
+    },
+    {
+     "value": 0.099913,
+     "feedback": "Tämä on ainemäärä. Lue, mitä suuretta kysytään."
+    },
+    {
+     "value": 0.039965,
+     "feedback": "Tarkista, kumpi jaetaan kummalla. Yksikkö $\\text{mol/}\\textsf{l}$ kertoo, mikä on osoittajassa ja mikä nimittäjässä."
+    },
+    {
+     "value": 1.5508,
+     "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+    }
    ]
   },
   {
@@ -147,6 +249,28 @@
    "core": true,
    "hints": [
     "Ratkaise ensin ainemäärä kaavasta $c = n/V$."
+   ],
+   "mistakes": [
+    {
+     "value": 0.3,
+     "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+    },
+    {
+     "value": 8.766,
+     "feedback": "Tarkista, että liuoksen tilavuus on mukana laskussa."
+    },
+    {
+     "value": 4.383,
+     "feedback": "Tarkista, miten ainemäärä saadaan konsentraatiosta ja tilavuudesta. Kirjoita yksiköt mukaan."
+    },
+    {
+     "value": 0.0051335,
+     "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+    },
+    {
+     "value": 6.897,
+     "feedback": "Kysytään ruokasuolan $\\ce{NaCl}$ massaa. Tarkista, mitkä atomit kuuluvat moolimassaan."
+    }
    ]
   },
   {
@@ -187,6 +311,28 @@
    "core": true,
    "hints": [
     "Näytteen konsentraatio on sama kuin koko liuoksen. Koko liuoksen tilavuutta ei tarvita."
+   ],
+   "mistakes": [
+    {
+     "value": 87.66,
+     "feedback": "Tarkista, kuinka suurta liuosmäärää kysymys koskee."
+    },
+    {
+     "value": 5844.0,
+     "feedback": "Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra."
+    },
+    {
+     "value": 0.1,
+     "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+    },
+    {
+     "value": 29.22,
+     "feedback": "Tarkista, että liuoksen tilavuus on mukana laskussa."
+    },
+    {
+     "value": 0.0017112,
+     "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+    }
    ]
   },
   {
@@ -203,6 +349,24 @@
    ],
    "hints": [
     "Massaprosentti kertoo suolan osuuden liemen massasta."
+   ],
+   "mistakes": [
+    {
+     "value": 125.0,
+     "feedback": "Tarkista, miten prosenttiluku muutetaan osuudeksi."
+    },
+    {
+     "value": 4500.0,
+     "feedback": "Tarkista, miten prosenttiluku muutetaan osuudeksi."
+    },
+    {
+     "value": 705.0,
+     "feedback": "Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää."
+    },
+    {
+     "value": 6.0,
+     "feedback": "Tämä on etiketin prosenttiluku. Lue, mitä suuretta kysytään."
+    }
    ]
   },
   {
@@ -215,6 +379,24 @@
    "core": true,
    "hints": [
     "Tilavuusprosentti on osuus liuoksen tilavuudesta."
+   ],
+   "mistakes": [
+    {
+     "value": 45.0,
+     "feedback": "Tarkista, miten prosenttiluku muutetaan osuudeksi."
+    },
+    {
+     "value": 1.05,
+     "feedback": "Tarkista, kysytäänkö täysmehun vai muun juoman määrää."
+    },
+    {
+     "value": 5.0,
+     "feedback": "Täysmehu on vain osa juomasta. Voiko sitä olla enemmän kuin juomaa?"
+    },
+    {
+     "value": 450.0,
+     "feedback": "Tarkista, missä yksikössä tilavuus kysytään."
+    }
    ]
   },
   {
@@ -230,6 +412,20 @@
    ],
    "hints": [
     "Mikä massa kuuluu nimittäjään?"
+   ],
+   "mistakes": [
+    {
+     "value": 11.111,
+     "feedback": "Tämä on sama tulos kuin tehtävän virheellisessä laskussa. Etsi, mikä kohta siinä on väärin."
+    },
+    {
+     "value": 0.1,
+     "feedback": "Vastaus pyydetään prosentteina. Tarkista, onko suhde muutettu prosenteiksi."
+    },
+    {
+     "value": 90.0,
+     "feedback": "Tarkista, kysytäänkö liuenneen aineen vai liuottimen määrää."
+    }
    ]
   }
  ],
@@ -279,6 +475,16 @@
    ],
    "hints": [
     "Suoran kulmakerroin $\\Delta n/\\Delta V$ on konsentraatio."
+   ],
+   "mistakes": [
+    {
+     "value": 0.096,
+     "feedback": "Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä."
+    },
+    {
+     "value": 1.6667,
+     "feedback": "Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla."
+    }
    ]
   },
   {
@@ -297,7 +503,19 @@
    "mistakes": [
     {
      "value": 5.0,
-     "feedback": "Jaoit sokerin massan $1000\\,\\text{g}$:lla. Nimittäjään kuuluu liuoslitran massa, $1{,}02\\,\\text{kg}$."
+     "feedback": "Tarkista nimittäjä: minkä kaiken massa siihen kuuluu?"
+    },
+    {
+     "value": 49.02,
+     "feedback": "Tarkista, että massat ovat laskussa samassa yksikössä."
+    },
+    {
+     "value": 0.04902,
+     "feedback": "Vastaus pyydetään prosentteina. Tarkista, onko suhde muutettu prosenteiksi."
+    },
+    {
+     "value": 5.1546,
+     "feedback": "Tarkista nimittäjä: minkä kaiken massa siihen kuuluu?"
     }
    ]
   },
@@ -314,6 +532,20 @@
    ],
    "hints": [
     "Mittaa näytteen massa ennen haihdutusta ja jäännöksen massa sen jälkeen."
+   ],
+   "mistakes": [
+    {
+     "value": 3.5197,
+     "feedback": "Tarkista nimittäjä: minkä kaiken massa siihen kuuluu?"
+    },
+    {
+     "value": 0.034,
+     "feedback": "Vastaus pyydetään prosentteina. Tarkista, onko suhde muutettu prosenteiksi."
+    },
+    {
+     "value": 29.412,
+     "feedback": "Tarkista, kumpi massa jaetaan kummalla."
+    }
    ]
   },
   {
@@ -329,6 +561,24 @@
    ],
    "hints": [
     "Laske ensin sokerin massa yhdessä litrassa."
+   ],
+   "mistakes": [
+    {
+     "value": 0.027754,
+     "feedback": "Tarkista, mihin liuosmäärään sokerin massa on etiketissä ilmoitettu."
+    },
+    {
+     "value": 95.0,
+     "feedback": "Konsentraatiossa tarvitaan ainemäärä, ei massa."
+    },
+    {
+     "value": 0.00027754,
+     "feedback": "Tarkista tilavuuden yksikkö: konsentraation yksikössä on litra."
+    },
+    {
+     "value": 3.2738,
+     "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+    }
    ]
   }
  ]
