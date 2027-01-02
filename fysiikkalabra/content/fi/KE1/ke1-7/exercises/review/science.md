@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 69c52e03da91cb88
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Vain muutokset (sanadiff mainiin) arvioitu; muut tehtävät ovat edellisten katselmointien varassa.
-- L1-04: n = m/M ja siitä m = n · M: oikein.
-- C-vitamiini: 0,250 g / 176,124 g/mol = 0,00142 mol ja 8,55 · 10^20 molekyyliä; järkevyysrivin 0,0014 mol ja noin 10^21 sopivat.
-- Vesi ja hiilidioksidi: molempien massa 18,0 g on annettu erikseen, sisältö ennallaan.
-- L2-05: CuSO4·5H2O on kidevedellinen kupari(II)sulfaatti; 249,69 g/mol, 0,0501 mol ja vettä 0,250 mol (laskettu itse).
-- L3-02: 1,5055 · 10^19 kg; "yleensä" korjaa aiemman ehdottoman väitteen.
-- Pisaratehtävä: 0,045 g on 0,00250 mol ja 1,504 · 10^21 molekyyliä; punnitusohje oikein.
-- Rautavalmisteet: M 151,91 ja 169,906 g/mol (ei pyöristetty), rautaa 36,8 mg ja 32,9 mg; kaavat ja otsikot A ja B oikein.
-- Ca(OH)2: sulkujen alaindeksi 2 koskee myös happea: oikein.
+- Vain muuttuneet palautteet arvioitu; muut tehtävät ovat aiempien katselmointien varassa. Virhearvot laskettu uudelleen omassa skriptissä.
+- L1-04: 400,36 = M/n ja 0,0024978 = n/M; palaute ohjaa ratkaisemaan massan kaavasta n = m/M eikä anna tulosta.
+- L2-04: 6,0142 · 10^23 on kaavayksikön kaikki viisi atomia; palaute ohjaa happiatomeihin eikä kerro niiden määrää.
+- L2-05: 0,39158 ja 0,078316 (moolimassa ilman kidevettä) sekä 0,35186 (vain yksi H2O): "kaikki kidevesi" sopii kaikkiin kolmeen.
+- L2-05: 0,69383 (koko näyte vettä): "Vain osa näytteestä on vettä" on oikein ja osuu virheeseen.
+- L3-04: 10,0 vastaa tuloa m · n (25,4 · 0,40 = 10,2, toleranssissa); palaute osamäärästä osuu virheeseen. Arvon 0,016 palaute akseleista on ennallaan ja oikein.
+- en ja fi-easy: samojen palautteiden merkitys on sama.
