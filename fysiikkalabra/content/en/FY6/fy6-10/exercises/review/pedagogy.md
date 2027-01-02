@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 98fae12a25abbc7d
+CONTENT-HASH: 00649392bb9383d1
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisun hyväksymisvirke (rivi 60)); task, solution and criteria agree. The rest stands on the previous PASS.
+- L1-11: setting the point P in LaTeX changes no meaning in text, options, feedback, hint or solution.
+- L2-12: 'negative charge' instead of 'negative test charge' is consistent across task, feedback and solution; the direction reasoning via the field line still holds.

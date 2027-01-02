@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 5163498fb6f49dfe
+CONTENT-HASH: b21f75c755e9cfb7
+SCOPE: delta added-exercise from 5163498fb6f49dfe base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,5 +9,8 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: read all 7 changed rows of this item in their context. No current gives zero voltage over the internal resistance, the same in answer, option and solution; end readings off by 0,01 V in opposite directions give 0,38 Ω and 0,43 Ω; 0,264 W + 0,481 W = 0,745 W; the internal-resistance hint fits its three tasks.
-- By script: the item's files differ from the version before this round only by the listed rows; no answer, id, key or option order changed. The rest stands on the previous PASS.
+- L2-10: I_k = 1.6 V : 0.20 Ω = 8.0 A; E·I_k = 12.8 W ≈ 13 W, released almost wholly inside the battery because the keys' resistance is about zero. The feedback says the same and names the contact points as the real-life addition.
+- The wrong options are wrong: the terminal voltage in a short circuit is near zero, 1.6 V drives no dangerous current through skin, and the current is large, not small.
+- Conditions: source voltage, internal resistance and the keys' near-zero resistance are given in the task; the values are those of a new AA cell in the chapter.
+- Safety claim (overheating, leaking) is stated as possible, not certain; right.
+- The other exercises were not read again (unchanged since the previous PASS).

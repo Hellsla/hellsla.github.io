@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ad5b9682083f4662
+CONTENT-HASH: 7172ec73499e9b07
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (L2-04 palaute (rivi 56)); task, solution and criteria agree. The rest stands on the previous PASS.
+- L2-10 solution: the reordered Given line states the same temperature at 600 s and 900 s more clearly and matches the principle and model answer.

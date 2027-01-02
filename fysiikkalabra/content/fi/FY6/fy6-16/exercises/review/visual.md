@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d5969d1e90538cf3
+CONTENT-HASH: 70248cfe7c97d005
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: the answer-box instruction (five places), feedback and the charging solutions. The rest stands on the previous PASS.
+- Delta (R_k added to task text): task 16-18 at 360 and 1280 px, own captures from the current preview page, feedback, hint, answer and solution open; $R_\text{k}$ matches the solution, layout holds.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

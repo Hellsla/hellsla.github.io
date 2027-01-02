@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 23d7105e932d2267
+CONTENT-HASH: 7b4e55a87ab6cd9e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi-easy/FY6/fy6-10/exercises/exercises.json:478 — fy6-10-L2-12: after the three charges mentioned, "varaukseen" could be read as any of them. — "Mihin suuntaan tähän pieneen varaukseen kohdistuva sähköinen voima osoittaa?"
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (ratkaisun hyväksymisvirke (rivi 60)); task, solution and criteria agree. The rest stands on the previous PASS.
+- Diff only: fy6-10-L2-12 question, "testivaraukseen" changed to "varaukseen"; the earlier polish item is resolved.
+- Question matches the solution, choices and hint; answer unchanged and not disclosed.
+- Wording is clear easy Finnish; figure fy6-10/task-dipole unchanged.

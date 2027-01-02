@@ -294,3 +294,12 @@ The uncertainty affects the result too: if the readings of the extreme points ar
 **Reasonableness:** The internal resistance of a car battery is very small so that it can deliver a current of hundreds of amperes. Check with the third point $(150\,\text{A};\ 9\,\text{V})$: the voltage drops $2\,\text{V}$ for every $100\,\text{A}$, so $2\,\text{V} : 100\,\text{A} = 0.020\,\Omega$.
 
 The source voltage would be $$\begin{aligned} &U + R_\text{s} I \\ &= 11\,\text{V} + 0.020\,\Omega \cdot 50\,\text{A} \\ &= 12\,\text{V} \end{aligned}$$, which is the source voltage of an ordinary lead-acid battery.
+
+## fy6-8-L2-10
+**Given:** $E = 1.6\,\text{V}$, $R_\text{s} = 0.20\,\Omega$, external resistance $R \approx 0\,\Omega$
+**Find:** why the situation is dangerous
+**Principle:** In a short circuit only the internal resistance limits the current.
+**Formula:** $I_\text{k} = \dfrac{E}{R_\text{s}}$
+**Substitution:** $I_\text{k} = \dfrac{1.6\,\text{V}}{0.20\,\Omega} = 8.0\,\text{A}$
+**Model answer:** The current is about $8.0\,\text{A}$. The power given by the battery, $EI_\text{k} = 1.6\,\text{V} \cdot 8.0\,\text{A} \approx 13\,\text{W}$, is converted almost entirely into internal energy of the battery, because the resistance of the keys is almost zero. The battery can heat up dangerously or leak, and the keys can heat up too.
+**Reasonableness:** In a torch the current is usually less than an ampere, so $8\,\text{A}$ is a very large current for a battery.

@@ -150,6 +150,11 @@ Nor is the power equal, because the voltages across the resistors are different.
 **Answer:** $7.2\,\text{W}$, two significant figures like the initial data.
 **Reasonableness:** The voltage became three times as large, so the power becomes nine times as large: $9 \cdot 0.80\,\text{W} = 7.2\,\text{W}$. The current is $6.0\,\text{V} : 5.0\,\Omega = 1.2\,\text{A}$, and $6.0\,\text{V} \cdot 1.2\,\text{A} = 7.2\,\text{W}$ gives the same power.
 
+## fy6-6-L1-09
+**Find:** the reason why the temperature levels off
+**Principle:** Electrical energy comes into the resistor at the power $P$. The warmer the resistor is compared with the surroundings, the more heat is transferred to the surroundings each second.
+**Model answer:** At first the resistor is at the temperature of the surroundings, and almost all of the power increases its internal energy. As the temperature rises, a larger and larger part of the energy is transferred to the surroundings as heat. The temperature levels off when heat is transferred to the surroundings as fast as electrical energy comes into the resistor.
+
 ## fy6-6-L2-05
 **Given:** air temperature $22.0\,{}^\circ\text{C}$ and the measurements of the table $(U;\ I;\ T)$: $(3.0\,\text{V};\ 0.064\,\text{A};\ 24.4\,{}^\circ\text{C})$, $(6.0\,\text{V};\ 0.127\,\text{A};\ 31.0\,{}^\circ\text{C})$, $(9.0\,\text{V};\ 0.192\,\text{A};\ 42.6\,{}^\circ\text{C})$, $(12.0\,\text{V};\ 0.254\,\text{A};\ 58.9\,{}^\circ\text{C})$ and $(15.0\,\text{V};\ 0.320\,\text{A};\ 80.2\,{}^\circ\text{C})$
 **Find:** the slope $k$ of the fitted line, that is, the rise in temperature per one watt in the unit K/W
@@ -258,3 +263,9 @@ The power does not stay the same, because the whole voltage of the source is no 
 **Substitution:** $$\begin{aligned} E &= 2000\,\text{W} \cdot 180\,\text{s} \\ &+ 1000\,\text{W} \cdot 300\,\text{s} \\ &+ 500\,\text{W} \cdot 240\,\text{s} \\ &= 360\,\text{kJ} + 300\,\text{kJ} + 120\,\text{kJ} \\ &= 780\,\text{kJ} \end{aligned}$$
 **Answer:** $780\,\text{kJ}$, three significant figures, because the values of the steps are read exactly from the gridlines.
 **Reasonableness:** The average power is $780\,\text{kJ} : 720\,\text{s} \approx 1.08\,\text{kW}$, which lies between the largest and smallest power ($0.5$–$2.0\,\text{kW}$). The energy is also the area under the line of the graph.
+
+## fy6-6-L2-10
+**Given:** power $P = 0.50\,\text{W}$, temperature $56\,{}^\circ\text{C}$ at the times $t = 600\,\text{s}$ and $t = 900\,\text{s}$
+**Find:** the power at which heat is transferred from the resistor to the surroundings
+**Principle:** When the temperature does not change, the internal energy of the resistor does not change. Then energy leaves the resistor as fast as it comes in.
+**Model answer:** The temperature has levelled off, so the power transferred to the surroundings equals the electrical power, $0.50\,\text{W}$.

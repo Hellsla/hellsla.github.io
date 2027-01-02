@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 373c11433541bcc7
+CONTENT-HASH: d4e8419784bdfea1
+SCOPE: delta added-exercise from 373c11433541bcc7 base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-11-L2-09 Mallivastaus — one dense block, two sentences in a row start with "Siksi" — break before "Sama päättely" and join: "Sama päättely koskee negatiivista levyä, joten kenttä … on homogeeninen …".
 
 ## Checked
-Batch delta review of the B 1220 content corrections (fi-easy): rows 62-64: elementary charge, "within the precision" and the breakdown-strength term, units intact. Read in context. The rest stands on the previous PASS.
+- Previous Blocking (L2-09 correct-option feedback) is fixed.
+- Own captures from the built fi-easy preview at 360 and 1280 px, everything open of fy6-11-L2-09 (360 read); no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

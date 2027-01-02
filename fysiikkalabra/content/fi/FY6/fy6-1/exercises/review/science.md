@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 0cc39083dfad7dc1
+CONTENT-HASH: 256e8638dbc65813
+SCOPE: delta added-exercise from 0cc39083dfad7dc1 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,6 +9,8 @@ None.
 None.
 
 ## Checked
-- Batch delta review of the FY6 language pass, second round: rows 14-19, 36-39, 41: lamp terminals; the open circuit A and the short-circuited lamp B (hardly any current through the lamp) are right, and the short-circuit warning is kept; the current is equal on both sides of the lamp.
-- A script compared the text before and after this round: no number, id, choice order or check value changed.
-- The rest stands on the previous PASS and was not read again.
+- L1-11: exactly one option fits the diagram (cell, open switch, resistor and lamp in one loop, no current). Each of the other three has a wrong switch state, a wrong component or both, and its feedback names the error.
+- Figure task-loop, rendered from figures.py: lever clearly off the second terminal, rectangle, circle with a cross, one cell; no other gap in the loop. The description gives the shapes and the lifted lever without naming the resistor or the lamp.
+- Solution: an open switch breaks the loop, so no current flows and the lamp is off; agrees with the chapter summary.
+- No number to recompute in the added exercise.
+- The other exercises were not read again (unchanged according to the packet).

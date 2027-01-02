@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d5969d1e90538cf3
+CONTENT-HASH: 70248cfe7c97d005
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-Batch delta review of the FY6 language pass: changed lines read in context (vastausohjeet, palautteet ja ratkaisut); clear for the student, task, feedback and solution agree. The rest stands on the previous PASS.
+- L2-10: the symbol R_k is introduced in the task text and matches the feedback and solution (P = R_k I^2).
+- Values, level, options and solution steps unchanged; Finnish clear.

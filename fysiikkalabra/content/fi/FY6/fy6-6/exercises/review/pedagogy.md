@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 47a30d63e61a540d
+CONTENT-HASH: 3f3c4df95737bda5
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY6/fy6-6/exercises/exercises.json:365 — L2-10 tests nearly the same idea as L1-09 (temperature levels off, output equals input) — if revised later, ask about an earlier time (is the output power below, equal to or above 0,50 W at 60 s).
 
 ## Checked
-Batch delta review of the B 1220 content corrections: changed paragraphs read in context (L2-04 palaute (rivi 56)); task, solution and criteria agree. The rest stands on the previous PASS.
+- L2-10 solution, "Annettu" line: reworded sentence now reads naturally.
+- Same values and times as before; solution still follows step by step.

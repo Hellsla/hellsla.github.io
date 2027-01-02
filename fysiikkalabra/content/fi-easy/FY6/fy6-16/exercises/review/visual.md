@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ae77020bdd1d2035
+CONTENT-HASH: 492e661bb5f7aede
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] fy6-16-L2-10 task text — the genitive chain "Vanhan pistorasian löystyneen liitoksen kosketusresistanssi" is heavy in selkosuomi — "Vanhassa pistorasiassa on löystynyt liitos. Sen kosketusresistanssi $R_\text{k}$ on $0{,}20\,\Omega$."
 
 ## Checked
-Batch delta review of the FY6 language pass: the charging-cable power question. No captures; judged from diff and text. The rest stands on the previous PASS.
+- Delta: symbol $R_\text{k}$ added to fy6-16-L2-10.
+- Own captures from the built fi-easy preview at 360 and 1280 px, everything open of fy6-16-L2-10 (360 read); symbol renders and matches the solution; no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -343,6 +343,39 @@
           "feedback": "Tässä paino on jätetty pois kuten elektronilla. Hiukkasen paino $mg \\approx 9{,}8 \\cdot 10^{-12}\\,\\text{N}$ on kuitenkin noin puolet sähköisestä voimasta $2{,}0 \\cdot 10^{-11}\\,\\text{N}$. Sitä ei voi jättää huomiotta."
         }
       ]
+    },
+    {
+     "id": "fy6-11-L2-09",
+     "level": 2,
+     "text": "Kaksi laajaa levyä on varattu erimerkkisesti. Niiden välissä pientä varattua palloa siirretään lähemmäs positiivista levyä. Pallo on koko ajan kaukana levyjen reunoista. Miksi palloon kohdistuva sähköinen voima ei juuri muutu?",
+     "kind": [
+      "reasoning"
+     ],
+     "answer": "Lähimmät varaukset vaikuttavat nyt voimakkaammin. Yhä useamman varauksen voima osoittaa kuitenkin lähes sivulle, ja sivuttaiset osat kumoavat toisensa.",
+     "unit": "",
+     "tolerance": 0.02,
+     "choices": [
+      {
+       "text": "Lähimmät varaukset vaikuttavat nyt voimakkaammin. Yhä useamman varauksen voima osoittaa kuitenkin lähes sivulle, ja sivuttaiset osat kumoavat toisensa.",
+       "feedback": "Oikein: lähimpien varausten vaikutus kasvaa. Samalla yhä useamman varauksen voima osoittaa entistä enemmän sivulle, ja sivuttaiset osat kumoavat toisensa. Laajalla levyllä nämä muutokset tasapainottavat toisensa.",
+       "correct": true
+      },
+      {
+       "text": "Positiivisen levyn voima kasvaa yhtä paljon kuin negatiivisen levyn voima pienenee, joten summa ei muutu.",
+       "feedback": "Kummankaan laajan levyn aiheuttama voima ei juuri riipu etäisyydestä. Siksi ei ole muutosta, joka pitäisi korvata."
+      },
+      {
+       "text": "Kentän suunta on levyjen välissä kaikkialla sama, joten myös voiman suuruus on kaikkialla sama.",
+       "feedback": "Suunnasta ei voi suoraan päätellä suuruutta. Mieti, miten levyn eri varausten voimat muuttuvat, kun etäisyys muuttuu."
+      },
+      {
+       "text": "Kauempana olevat levyn varaukset eivät vaikuta palloon ollenkaan, joten vain lähimmät varaukset määräävät voiman.",
+       "feedback": "Myös kauempana olevat varaukset vaikuttavat palloon, joten niidenkin voimat on otettava huomioon."
+      }
+     ],
+     "hints": [
+      "Mieti, vaikuttaako palloon vain yksi levyn varaus vai monta varausta eri suunnista."
+     ]
     }
   ],
   "level3": [
