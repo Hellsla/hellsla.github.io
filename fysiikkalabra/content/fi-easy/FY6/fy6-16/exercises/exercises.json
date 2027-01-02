@@ -312,7 +312,7 @@
      "choices": [
       {
        "text": "Pienessä liitoskohdassa sähköenergiaa muuttuu sisäenergiaksi noin $13\\,\\text{W}$:n teholla, ja lataus kestää tunteja.",
-       "feedback": "Oikein: $P = R_\\text{k} I^2 = 0{,}20\\,\\Omega \\cdot (8{,}0\\,\\text{A})^2 \\approx 13\\,\\text{W}$. Teho keskittyy pieneen kohtaan pitkäksi aikaa.",
+       "feedback": "Oikein: $P = R_\\text{k} I^2$ $= 0{,}20\\,\\Omega \\cdot (8{,}0\\,\\text{A})^2 \\approx 13\\,\\text{W}$. Teho keskittyy pieneen kohtaan pitkäksi aikaa.",
        "correct": true
       },
       {

@@ -271,5 +271,5 @@ Epävarmuus vaikuttaa myös tulokseen: jos ääripisteiden lukemat poikkeavat $0
 **Periaate:** Oikosulussa virtaa rajoittaa vain sisäinen resistanssi.
 **Kaava:** $I_\text{k} = \dfrac{E}{R_\text{s}}$
 **Sijoitus:** $I_\text{k} = \dfrac{1{,}6\,\text{V}}{0{,}20\,\Omega} = 8{,}0\,\text{A}$
-**Vastaus:** Virta on noin $8{,}0\,\text{A}$. Pariston antama teho $EI_\text{k} = 1{,}6\,\text{V} \cdot 8{,}0\,\text{A} \approx 13\,\text{W}$ muuttuu lähes kokonaan pariston sisäenergiaksi, koska avainten resistanssi on lähes nolla. Paristo voi kuumeta vaarallisesti tai vuotaa, ja myös avaimet voivat kuumeta.
+**Mallivastaus:** Virta on noin $8{,}0\,\text{A}$. Pariston antama teho $EI_\text{k} = 1{,}6\,\text{V} \cdot 8{,}0\,\text{A} \approx 13\,\text{W}$ muuttuu lähes kokonaan pariston sisäenergiaksi, koska avainten resistanssi on lähes nolla. Paristo voi kuumeta vaarallisesti tai vuotaa, ja myös avaimet voivat kuumeta.
 **Järkevyys:** Taskulampussa virta on yleensä alle ampeerin, joten $8\,\text{A}$ on paristolle hyvin suuri virta.

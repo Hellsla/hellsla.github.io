@@ -270,5 +270,5 @@ c) Kaapelin lämpenemisteho on $24\,\text{W}$ virralla $7{,}6\,\text{A}$ ja $104
 **Periaate:** Liitos on pieni vastus, jonka läpi kulkee koko latausvirta.
 **Kaava:** $P = R_\text{k} I^2$
 **Sijoitus:** $P = 0{,}20\,\Omega \cdot (8{,}0\,\text{A})^2 = 12{,}8\,\text{W}$
-**Vastaus:** Teho on noin $13\,\text{W}$. Se keskittyy pieneen kohtaan, josta lämpö siirtyy huonosti pois, ja lataus kestää tunteja. Siksi liitos voi kuumeta niin, että eriste vaurioituu tai syttyy tulipalo.
+**Mallivastaus:** Teho on noin $13\,\text{W}$. Se keskittyy pieneen kohtaan, josta lämpö siirtyy huonosti pois, ja lataus kestää tunteja. Siksi liitos voi kuumeta niin, että eriste vaurioituu tai syttyy tulipalo.
 **Järkevyys:** Liitoksen jännite on vain $R_\text{k} I = 1{,}6\,\text{V}$, joten laturi toimii lähes normaalisti, eikä vikaa huomaa ennen kuin pistorasia kuumenee.

@@ -300,5 +300,5 @@ The power of the station would be only $230\,\text{V} \cdot 7.609\,\text{A} \app
 **Principle:** The joint is a small resistor through which the whole charging current flows.
 **Formula:** $P = R_\text{c} I^2$
 **Substitution:** $P = 0.20\,\Omega \cdot (8.0\,\text{A})^2 = 12.8\,\text{W}$
-**Answer:** The power is about $13\,\text{W}$. It is concentrated in a small spot from which heat gets away poorly, and charging takes hours. That is why the joint can heat up so much that the insulation is damaged or a fire starts.
+**Model answer:** The power is about $13\,\text{W}$. It is concentrated in a small spot from which heat gets away poorly, and charging takes hours. That is why the joint can heat up so much that the insulation is damaged or a fire starts.
 **Reasonableness:** The voltage across the joint is only $R_\text{c} I = 1.6\,\text{V}$, so the charger works almost normally, and the fault is not noticed before the socket heats up.

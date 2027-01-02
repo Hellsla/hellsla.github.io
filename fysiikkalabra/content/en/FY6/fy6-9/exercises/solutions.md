@@ -271,7 +271,7 @@ The energy $504\,\text{Wh}$ would run a $1000\,\text{W}$ kettle for about half a
 **Principle:** The charging current is driven by the difference between the charger voltage and the source voltage of the battery.
 **Formula:** $I = \dfrac{U_\text{ch} - E}{R + R_\text{s}}$
 **Substitution:** $I_1 = \dfrac{4.20\,\text{V} - 3.50\,\text{V}}{0.50\,\Omega} = 1.4\,\text{A}$ and $I_2 = \dfrac{4.20\,\text{V} - 4.00\,\text{V}}{0.50\,\Omega} = 0.40\,\text{A}$
-**Answer:** The current decreases from $1.4\,\text{A}$ to $0.40\,\text{A}$.
+**Model answer:** The current decreases from $1.4\,\text{A}$ to $0.40\,\text{A}$.
 **Reasonableness:** As the source voltage of the battery approaches the charger voltage, the difference and the current approach zero. In a real lithium-ion battery the electronics keeps the current almost constant at first and controls the charging at the end.
 
 ## fy6-9-L3-04

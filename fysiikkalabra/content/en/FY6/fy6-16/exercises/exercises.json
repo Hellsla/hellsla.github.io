@@ -312,7 +312,7 @@
      "choices": [
       {
        "text": "In the small joint, electrical energy is converted into internal energy at a power of about $13\\,\\text{W}$, and charging takes hours.",
-       "feedback": "Correct: $P = R_\\text{c} I^2 = 0.20\\,\\Omega \\cdot (8.0\\,\\text{A})^2 \\approx 13\\,\\text{W}$, and the power is concentrated in a small spot for a long time.",
+       "feedback": "Correct: $P = R_\\text{c} I^2$ $= 0.20\\,\\Omega \\cdot (8.0\\,\\text{A})^2 \\approx 13\\,\\text{W}$, and the power is concentrated in a small spot for a long time.",
        "correct": true
       },
       {

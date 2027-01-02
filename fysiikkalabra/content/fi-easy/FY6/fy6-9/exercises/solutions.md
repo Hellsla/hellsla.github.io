@@ -234,7 +234,7 @@ Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei sy
 **Periaate:** Latausvirtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus.
 **Kaava:** $I = \dfrac{U_\text{lat} - E}{R + R_\text{s}}$
 **Sijoitus:** $I_1 = \dfrac{4{,}20\,\text{V} - 3{,}50\,\text{V}}{0{,}50\,\Omega} = 1{,}4\,\text{A}$ ja $I_2 = \dfrac{4{,}20\,\text{V} - 4{,}00\,\text{V}}{0{,}50\,\Omega} = 0{,}40\,\text{A}$
-**Vastaus:** Virta pienenee $1{,}4\,\text{A}$:sta $0{,}40\,\text{A}$:iin.
+**Mallivastaus:** Virta pienenee $1{,}4\,\text{A}$:sta $0{,}40\,\text{A}$:iin.
 **Järkevyys:** Kun akun lähdejännite lähestyy laturin jännitettä, erotus ja virta lähestyvät nollaa. Oikeassa litiumioniakussa elektroniikka pitää virran aluksi lähes vakiona ja ohjaa latausta lopussa.
 
 ## fy6-9-L3-04
