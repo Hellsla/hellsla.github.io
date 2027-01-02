@@ -1,13 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 882a9b5a91c32daf
+VERDICT: PASS
+CONTENT-HASH: 1ff7b180c5fa6747
+SCOPE: delta added-exercise from 507bd2d189ef8ab4 base 9c37f44451b9
 
 ## Blocking
-- lessons/FY6/fy6-1/figures.py:428 (figure fy6-1/task-loop of L1-11; English text in content/en/FY6/fy6-1/figures.json) — the description says there is a switch but not where its lever is, so a reader who cannot see the figure cannot tell whether the switch is open or whether the lamp is lit; two options remain equally possible. — Add, as in fy6-1/task-switch, "Kytkimen vipu on irti." / "The lever of the switch is lifted off." to the description and the translation key (the Finnish page needs the same fix).
+None.
 
 ## Polish
-- content/en/FY6/fy6-1/exercises/exercises.json:185 — L1-11 overlaps L1-07 (open switch, is the lamp lit); its new element is symbol recognition. — Optional: keep as is.
+None.
 
 ## Checked
-- L1-11: level 1; each distractor is one recognisable error (switch state, resistor read as ammeter) and its feedback names it; solution complete.
-- Figure gives everything a sighted student needs; 1280 px capture clean.
-- English description translates the Finnish one faithfully; the gap is in both.
+- Earlier Blocking resolved: the description of fy6-1/task-loop now says the switch lever is lifted off the contact (Finnish and English), so a reader without the figure can decide between the options without being told the verdict.
+- L1-11: level 1 concept task; symbol reading plus closed-loop idea; distinct enough from L1-07.
+- Each distractor is a recognisable error (switch state, resistor read as ammeter) and its feedback names it.
+- Solution identifies each symbol and explains why the lamp is not lit.
+- Captures not opened: the previous review found the 1280 px capture clean and the finding concerned the description only.

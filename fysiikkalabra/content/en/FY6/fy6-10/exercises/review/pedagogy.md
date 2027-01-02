@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0f25769a8fd17ba5
-SCOPE: delta added-exercise from 98fae12a25abbc7d base 9c37f44451b9
+CONTENT-HASH: 00649392bb9383d1
 
 ## Blocking
 None.
@@ -9,8 +8,5 @@ None.
 None.
 
 ## Checked
-- L1-10, L1-11, L2-12: levels fit; progression from reading arrows to field between lines to a negative charge in a dipole field.
-- Distractors: sign/direction mix-up, no field between lines, lines attract, force along field for negative charge, cancellation.
-- All three figures are needed, legible in the 1280 px captures, and give no answer away.
-- English descriptions carry the same data without the answer.
-- Solutions followable.
+- L1-11: setting the point P in LaTeX changes no meaning in text, options, feedback, hint or solution.
+- L2-12: 'negative charge' instead of 'negative test charge' is consistent across task, feedback and solution; the direction reasoning via the field line still holds.

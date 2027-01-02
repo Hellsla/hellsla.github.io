@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9de2a3689fa5895b
-SCOPE: delta added-exercise from 74119c2b16a6e81d base 9c37f44451b9
+CONTENT-HASH: a9004fc55c96ff1c
 
 ## Blocking
 None.
@@ -9,7 +8,8 @@ None.
 None.
 
 ## Checked
-- Own captures of fy6-1-L1-11 (circuit figure task-loop) from the built fi-easy preview at 360 and 1280 px, with all feedback, hint, answer and solution open; no horizontal overflow or KaTeX errors.
+- Delta: figure task-loop description (switch lever).
+- Own captures of fy6-1-L1-11 (figure task-loop, feedback, hint, answer, solution) at 360 and 1280 px; no horizontal overflow or KaTeX errors. Description matches the figure.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

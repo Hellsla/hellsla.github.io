@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cd530da747895ac4
-SCOPE: delta added-exercise from d5969d1e90538cf3 base 9c37f44451b9
+CONTENT-HASH: 70248cfe7c97d005
 
 ## Blocking
 None.
@@ -9,7 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta: open-exercises-L2-1280-10/11/12 (new task: question, options, feedback, hint, answer, whole solution).
+- Delta (R_k added to task text): task 16-18 at 360 and 1280 px, own captures from the current preview page, feedback, hint, answer and solution open; $R_\text{k}$ matches the solution, layout holds.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

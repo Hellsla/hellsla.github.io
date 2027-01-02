@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6f20e295bf501bbf
-SCOPE: delta added-exercise from b6ec9d4e320ba5fe base 9c37f44451b9
+CONTENT-HASH: d7a48fdf18a2ba3e
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fy6-16-L2-10 distractor: "but it accumulates in the same spot" → "but the energy builds up in the same spot" (a power does not accumulate).
+- [Minor] fy6-16-L2-10 distractor: "but it accumulates in the same spot" -> "but the energy builds up in the same spot" (unchanged line).
 
 ## Checked
-Delta: added tasks fy6-16-L2-10. Own card captures of the current English preview at 390 px (also 360 px), feedback, hint and solution open; figure descriptions read where there is a figure. Overflow and KaTeX errors probed at 360/390/1280 px: none. Rest of the set stands on the previous PASS.
+Delta: symbol R_c added to the question of fy6-16-L2-10; it renders as in the solution, no clipping. Own card captures of the built English page at 390 and 360 px with feedback, hint, answer and solution open; no KaTeX errors or overflow.
+contact-5.png (level 1-2 solutions). Rest stands on the previous PASS.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 5
