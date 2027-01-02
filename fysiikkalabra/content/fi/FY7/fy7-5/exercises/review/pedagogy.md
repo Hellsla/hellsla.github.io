@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 29312d398cd614ef
+CONTENT-HASH: 38940c8a5c2065c8
 SCOPE: delta added-exercise from f35506cda998726a base 9c37f44451b9
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi/FY7/fy7-5/exercises/solutions.md:279 (fy7-5-L2-09) — "jännite on kentän ja pituuden tulo" leaves open which field is meant — "jännite on sähkökentän voimakkuuden ja pituuden tulo" (meaning unchanged).
+- content/fi/FY7/fy7-5/exercises/solutions.md, fy7-5-L2-09 — 'jännite on kentän ja pituuden tulo' does not say which field is meant — 'jännite on sähkökentän voimakkuuden ja pituuden tulo'.
 
 ## Checked
-- L1-10: figure (rod, velocity, crosses) legible at 360 px and shows no charge separation.
-- L1-10 distractors (static rod, inertia, strengthening field) are real and their feedback repairs each.
-- L2-09: builds on L1-10 with force balance; solution goes step by step to e = vBl using the FY6 uniform field.
-- Levels fit; no repeat of the worked example; Finnish and terms correct.
+- L1-10 and L2-09: level, progression and distractor feedback hold; no repeat of the worked example.
+- fy7-5/moving-rod-task: velocity arrow and label now velocity blue (figures.py diff); label kept, so colour is not alone; no new information disclosed.

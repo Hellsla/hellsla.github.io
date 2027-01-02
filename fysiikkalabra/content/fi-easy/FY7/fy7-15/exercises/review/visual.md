@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c79a287d8b2e5b9a
-SCOPE: delta added-exercise from 023651175f452f08 base 9c37f44451b9
+CONTENT-HASH: 6ba6e35d8f90bb7b
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L1-13: "kirkkaus vaihtelee kirkkaasta pimeään" — write "valo vaihtelee kirkkaasta pimeään".
-- [Minor] figure fy7-15/rope-slit-task (card 15-12): labels render about 12 px at 360 px, under the house 13 px — enlarge the label type slightly (teacher approval as for any figure change).
+- [Minor] solutions.md L1-13: "kirkkaus vaihtelee kirkkaasta pimeään" — "valo vaihtelee kirkkaasta pimeään".
+- [Minor] figure fy7-15/rope-slit-task (card 15-12): labels about 12 px at 360 px — enlarge slightly (teacher approval as for any figure change).
 
 ## Checked
-- Delta review. Own 360 px renders from the current preview build, hints, answers and solutions open: 15-12 (L1-12, with its figure, also at 1280 px), 15-13 (L1-13), 15-23 (L2-10).
-- Wrong-option feedback read in the packet source. No KaTeX errors, red source or clipped content seen. Packet captures and contact sheets not opened. Unchanged content relies on the earlier PASS.
+- Round 2 delta. Own 360 px renders from the current preview build: 15-23 (L2-10), the changed hint, with all feedback and solution.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

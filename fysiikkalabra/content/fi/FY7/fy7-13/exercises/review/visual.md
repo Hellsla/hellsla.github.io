@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 3f24d68a6b268956
+VERDICT: PASS
+CONTENT-HASH: c820548ffccafc45
+SCOPE: delta added-exercise from 4c4921bd147a66cf base 9c37f44451b9
 
 ## Blocking
-- [Major] solutions.md fy7-13-L2-11, Mallivastaus (card 13-22) — "kutakin aaltoa vastaa toisesta raosta tuleva lähes vastakkaisessa vaiheessa oleva aalto" stacks premodifiers — the central cancellation argument cannot be followed on first reading — "Siksi satojen rakojen hilassa jokaiselle aallolle löytyy jostakin toisesta raosta aalto, joka on sen kanssa lähes vastakkaisessa vaiheessa. Aallot kumoavat toisensa lähes kokonaan." Needs the teacher's approval (approved text); science reviewer to confirm the wording keeps the meaning.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta only: fy7-13-L1-11, L2-11 (entries, solutions, all wrong-option texts).
-- Own 390 px captures from a fresh preview build (scratchpad, not in review/shots): each new card with one option's feedback, and with hint and solution open.
-- Packet captures: fy7-13-open-exercises-L2-1280-13-14.
+- fy7-13-L1-11, L2-11: own element captures of each added card at 360 px from the current preview, hint, answer, solution and every option's feedback open (scratchpad montage e).
+- Figures seen in the cards: no figures.
+- Previous Major findings rechecked: L2-11 cancellation sentence fixed.
+- Delta only; no KaTeX errors or horizontal overflow in the new cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

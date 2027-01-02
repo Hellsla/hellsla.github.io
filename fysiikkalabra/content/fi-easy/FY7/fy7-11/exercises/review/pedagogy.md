@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 5330ed1a9675edce
-SCOPE: delta added-exercise from ca3884cb0f3d69a2 base 9c37f44451b9
+CONTENT-HASH: 056c082cd1c107da
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- L2-08: counterfactual dispersion-free prism, level 2; does not repeat L1-06 or L1-09.
-- Feedback addresses wavelength-only, slanted-surface and no-refraction misconceptions.
-- Solution followable.
-- Language checked: fi-easy. Hash read at start and at writing.
+- Solution sentence now says refraction is the same at both surfaces; followable.
+- Wording-only delta: no answer disclosed, no level or figure change.

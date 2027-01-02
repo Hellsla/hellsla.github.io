@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 1aeea35503003ecc
+VERDICT: PASS
+CONTENT-HASH: 619876c7c04bf6ed
+SCOPE: delta added-exercise from 98910c6e53e27bc4 base 9c37f44451b9
 
 ## Blocking
-- [Major] solutions.md fy7-11-L2-08, Mallivastaus (card 11-17) — "joten niillä on sama kulku kummassakin pinnassa" is not natural Finnish — this is the key step of the answer — "joten ne taittuvat kummassakin pinnassa samalla tavalla." Needs the teacher's approval (approved text).
 
 ## Polish
-- [Minor] exercises.json fy7-11-L2-08 — "prisman sivuun tulee ilmasta vinosti kapea valkoisen valon kimppu" — "Siitä tehdyn prisman sivulle osuu ilmasta vinosti kapea valkoisen valon kimppu" (teacher-approved text).
+- [Minor] exercises.json, fy7-11-L2-08 — "prisman sivuun tulee ilmasta vinosti … kimppu" — "prisman sivulle osuu ilmasta vinosti …" (teacher-approved text)
 
 ## Checked
-- Delta only: fy7-11-L2-08 (entries, solutions, all wrong-option texts).
-- Own 390 px captures from a fresh preview build (scratchpad, not in review/shots): each new card with one option's feedback, and with hint and solution open.
-- Packet captures: fy7-11-open-exercises-L2-1280-8-9.
+- fy7-11-L2-08: own element captures of each added card at 360 px from the current preview, hint, answer, solution and every option's feedback open (scratchpad montage e).
+- Figures seen in the cards: no figures.
+- Previous Major findings rechecked: Mallivastaus sentence fixed.
+- Delta only; no KaTeX errors or horizontal overflow in the new cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

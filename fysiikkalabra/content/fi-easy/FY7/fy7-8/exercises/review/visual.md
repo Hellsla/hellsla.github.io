@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 60d6dd6febe680e5
+VERDICT: PASS
+CONTENT-HASH: 4910c1547efccf43
+SCOPE: delta added-exercise from 2e2dce74259acb03 base 9c37f44451b9
 
 ## Blocking
-- [Major] exercises.json fy7-8-L2-11 (task 8-20), question — "Lampun halutaan saavan jännitettä jatkuvasti" is translated-sounding, heavy Finnish, especially for S2 students — "Lamppuun halutaan jännite koko ajan eikä vain kytkemisen hetkellä."
 
 ## Polish
-- [Minor] exercises.json 8-20, feedback "Toisiokäämiin lisätään kierroksia" — "Kierrosten lisääminen ei muuta summaa" does not say which sum — "Siksi jännite pysyy nollana, vaikka kierroksia lisätään."
+- [Minor] exercises.json L2-11, feedback "Toisiokäämiin lisätään kierroksia": "ei muuta summaa" does not say which sum — "Siksi jännite pysyy nollana, vaikka kierroksia lisätään."
 
 ## Checked
-- Delta: own 360 px renders of cards 8-9 and 8-20 from preview/, all feedback, hints and solutions open; figure switch-transformer-task enlarged at 390 px.
-- No KaTeX errors, no overflow. Other tasks not reopened.
+- Round 2 delta. Own 360 px renders from the current preview build: 8-9 (L1-09) with figure switch-transformer-task and 8-20 (L2-11); the earlier Major (question wording) is fixed.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

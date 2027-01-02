@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d094262ee52a9eec
-SCOPE: delta added-exercise from 90e466a0e4befe3c base 9c37f44451b9
+CONTENT-HASH: ae852e874d0ffabc
 
 ## Blocking
 None.
 
 ## Polish
-- lessons/FY7/fy7-15/figures.py:532 — the horizontal arrow rises at a steeper slant (about 35°) than the board's horizontal edges (about 17°), although both show the same direction — draw the arrow parallel to the board's edge. The figure still reads correctly.
-- exercises.json:196 and 205 (L1-12) — "raon suuntaan" means "towards the slit" in the option and "along the slit" in the feedback — write "rakoa kohti" in the option. The meaning of the option does not change.
+- lessons/FY7/fy7-15/figures.py:532 (L1-12) — carried over: the horizontal arrow slants about 35°, the board's horizontal edges about 17° — draw the arrow parallel to the edge. The figure still reads correctly.
+- exercises.json:196 (L1-12) — carried over: "raon suuntaan" means "towards the slit" here but "along the slit" in the last option's feedback — write "rakoa kohti" here.
 
 ## Checked
-- L1-12: a vertical slit passes vertical oscillation and stops horizontal. One correct option; the solution says that a real film absorbs and is no mechanical slit.
-- L1-12 figure (1280 px capture): slit, both shaking directions and the question mark shown; neither figure nor description gives the answer.
-- L1-13: a longitudinal wave would have no direction across the beam, so turning the film would change nothing; the observed change refutes the assumption. One correct option.
-- L2-10: interference, diffraction, reflection and refraction also occur for longitudinal waves; only polarisation shows transversality. One correct option.
-- All three stay qualitative, as the core path requires; no numeric answers to recompute.
+- L2-10, new hint: sound is longitudinal, so of the four observations only the polariser one could not be made with it. Right, and it leads to the correct option without naming it.
+- L2-10: interference, diffraction, reflection and refraction also occur for longitudinal waves, so the hint picks out exactly one option.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

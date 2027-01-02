@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1aeea35503003ecc
-SCOPE: delta added-exercise from 98910c6e53e27bc4 base 9c37f44451b9
+CONTENT-HASH: 619876c7c04bf6ed
 
 ## Blocking
 None.
@@ -9,7 +8,6 @@ None.
 None.
 
 ## Checked
-- L2-08: with n = 1.52 for every wavelength all colours have the same angles at both faces, so the beam is deviated but stays white. One correct option.
-- L2-08: the task states that the beam gets out of the second face, which the deviation model needs.
-- L2-08 feedback: the prism's slanted faces only enlarge an existing difference; refraction does not need dispersion. Right.
-- Solution complete and in line with the lesson's n(λ) form of Snell's law; no numeric answer to recompute.
+- L2-08, new model answer: the same n and the same angle of incidence give the same refraction at both faces for every colour, so the beam is deviated but stays white. Right.
+- L2-08: agrees with the correct option, its feedback and the lesson's n(λ) form of Snell's law.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

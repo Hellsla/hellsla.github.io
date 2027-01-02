@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: af5ba1f8d932efb7
+VERDICT: PASS
+CONTENT-HASH: 72cc4d2860b10227
+SCOPE: delta added-exercise from ea176040c16f5b9c base 9c37f44451b9
 
 ## Blocking
-- [Major] fy7-6/two-rings-task and fy7-6/falling-magnet-task (lessons/FY7/fy7-6/figures.py) — velocity arrows and $\overline{v}$ are in ink, while this lesson's other figures draw velocity blue #1971c2 (VEL) — breaks the fixed velocity colour. Fix: VEL in both. Needs a change to teacher-approved figures.
-- [Major] solutions.md, fy7-6-L1-10 — "joten kiekon kohdissa vuo muuttuu koko ajan" is unfinished Finnish (which places?). Fix: "joten magneettien ohi kulkevissa kiekon osissa vuo muuttuu koko ajan." Needs a change to the teacher-approved text.
-- [Major] exercises.json, fy7-6-L2-10, second option's feedback — "Lisävauhti ja renkaan virta vaatisivat energiaa tyhjästä." is a mixed idiom (energy is not "required from nothing"). Fix: "Lisävauhtiin ja renkaan virtaan tarvittavan energian pitäisi syntyä tyhjästä." Needs a change to the teacher-approved text.
 
 ## Polish
-- [Minor] for science: solutions.md, fy7-6-L2-10 — "Osa potentiaalienergian vähenemisestä muuttuu … sisäenergiaksi" (a decrease does not change form) — "Osa vapautuvasta potentiaalienergiasta muuttuu …". (teacher-approved text)
+- [Minor] for science: solutions.md, fy7-6-L2-10 — "Osa potentiaalienergian vähenemisestä muuttuu … sisäenergiaksi" (a decrease does not change form) — "Osa vapautuvasta potentiaalienergiasta muuttuu …" (teacher-approved text)
 
 ## Checked
-- fy7-6-L1-09, L1-10, L2-10: own captures of the new cards from the built preview at 360 px, hint, feedback and solution open; falling-magnet-task at large size, two-rings-task in the card; colours in figures.py.
-- Delta only.
+- fy7-6-L1-09, L1-10, L2-10: own element captures of each added card at 360 px from the current preview, hint, answer, solution and every option's feedback open (scratchpad montage c).
+- Figures seen in the cards: two-rings-task, falling-magnet-task.
+- Previous Major findings rechecked: velocity arrows now blue in both figures; L1-10 and L2-10 sentences fixed.
+- Delta only; no KaTeX errors or horizontal overflow in the new cards.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 3 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

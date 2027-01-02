@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: ad21b4048c110096
+VERDICT: PASS
+CONTENT-HASH: 93dabccce140a76d
+SCOPE: delta added-exercise from b17c51ac0e8cc6d8 base 9c37f44451b9
 
 ## Blocking
-- [Major] solutions.md fy7-1-L2-10 (task 1-19), Mallivastaus and Periaate — the answer ends "Neulan pohjoispää osoittaa samaan suuntaan", but neither the task, the figure nor the choices have a compass — the reader cannot tell what needle is meant — delete the compass sentence in Periaate and the last two sentences of Mallivastaus, or write "Pisteeseen $Q$ tuotu kompassin neula osoittaisi pohjoispäällään vasemmalle."
 
 ## Polish
-- [Minor] exercises.json 1-19, feedback of the doubly wrong option — "Nuolet kertovat navat" — "Nuolista päätellään navat, ja viivojen tiheydestä kentän voimakkuus."
+- [Minor] exercises.json L2-10, doubly wrong option: "Nuolet kertovat navat" — "Nuolista päätellään navat, ja viivojen tiheydestä kentän voimakkuus."
 
 ## Checked
-- Delta: own 360 px render of card 1-19 from preview/, feedback, hint and solution open; figure magnet-unmarked enlarged at 390 px.
-- No KaTeX errors, no overflow. Other tasks not reopened.
+- Round 2 delta. Own 360 px renders from the current preview build: 1-19 (L2-10) with feedback, hint, solution; the earlier Major (compass needle sentences) is gone. Figure magnet-unmarked seen in the card.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

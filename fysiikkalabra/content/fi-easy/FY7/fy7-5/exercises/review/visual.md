@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: d69521cec14f0de0
+VERDICT: PASS
+CONTENT-HASH: c961971f8c71ef70
+SCOPE: delta added-exercise from 61641859034fa442 base 9c37f44451b9
 
 ## Blocking
-- [Major] solutions.md fy7-5-L2-09 (task 5-19), Mallivastaus — "Homogeenisessa kentässä jännite on kentän ja pituuden tulo" does not say which field, right after a task about a "homogeeninen magneettikenttä" — a student can read that magnetic field times length gives the voltage — "Tangon sähkökenttä on homogeeninen, joten jännite on sähkökentän voimakkuuden ja tangon pituuden tulo: $e = El = vBl$."
 
 ## Polish
+- [Minor] figure fy7-5/moving-rod-task: labels $\overline{v}$ and $\overline{B}$ are very small at 360 px — enlarge slightly (teacher approval as for any figure change).
 
 ## Checked
-- Delta: own 360 px renders of cards 5-10 and 5-19 from preview/, all feedback, hints and solutions open; figure moving-rod-task enlarged at 390 px.
-- No KaTeX errors, no overflow. Other tasks not reopened.
+- Round 2 delta. Own 360 px renders from the current preview build: 5-10 (L1-10) with figure moving-rod-task (velocity arrow now blue) and 5-19 (L2-09); the earlier Major (which field) is fixed.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

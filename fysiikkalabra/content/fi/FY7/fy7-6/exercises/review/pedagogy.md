@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: af5ba1f8d932efb7
+CONTENT-HASH: 72cc4d2860b10227
 SCOPE: delta added-exercise from ea176040c16f5b9c base 9c37f44451b9
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY7/fy7-6/exercises/solutions.md, fy7-6-L1-10 — 'magneettien ohi' twice in one sentence — 'Kuntopyörän alumiinikiekko pyörii magneettien välissä, joten magneettien ohi kulkevissa kiekon osissa vuo muuttuu koko ajan.'
 
 ## Checked
-- L1-09: intact and cut ring figure legible at 360 px, shows no current or force; answer argued through closed path and work.
-- L1-10: everyday devices, one clear eddy-current case; distractor feedback explains each device.
-- L2-10: two-phase force reasoning plus energy is level 2; figure shows only the setup; solution followable, energy goes to internal energy.
-- No repeat of the worked example; L2-10 differs from the tube and single-approach tasks.
-- Finnish and terms correct.
+- L1-09, L1-10, L2-10: levels and fit in the set hold; no repeat of the worked example.
+- L2-10 feedback: 'Lisävauhtiin ja renkaan virtaan tarvittavan energian pitäisi syntyä tyhjästä' is natural and repairs the energy misconception.
+- L1-10 model answer now says which parts of the disc see a changing flux.
+- Task figures: velocity arrows now velocity blue with labels kept (figures.py diff).

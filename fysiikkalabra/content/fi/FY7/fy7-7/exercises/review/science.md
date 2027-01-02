@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4d8ed05fa4a2622d
-SCOPE: delta added-exercise from df1715b51fdbd6aa base 9c37f44451b9
+CONTENT-HASH: 5442c82caf62ec9c
 
 ## Blocking
 None.
@@ -9,9 +8,6 @@ None.
 None.
 
 ## Checked
-- L1-10: with Φ = BA cos(2πft), the rate of change reverses every half turn, so e changes sign every half turn; computed numerically over one turn. Axis perpendicular to the field, steady rotation and one direction are stated.
-- L1-10: each slip ring stays joined to the same coil end; the contrast with the commutator is right.
-- L2-09: |e| has its maximum where Φ = 0 (numerically and from e = vBl with the velocity perpendicular to the field), as in the chapter.
-- L2-09: the solution limits the claim to the sides that are perpendicular to the field, and the feedback on motion along the field lines (flux largest, voltage zero) is right.
-- Each task has exactly one correct option, equal to `answer`.
-- Figure `coil-end-task` rendered: coil plane along the field, rotation anticlockwise as described; no voltage or side velocity shown, so the answer is not given away.
+- L1-10, new distractor "Liukurenkaiden takia käämin päät vaihtavat harjaa": still wrong, since each slip ring stays joined to the same coil end; that describes a commutator. Its feedback answers it directly.
+- L1-10: the other options, the answer and the solution (flux between BA and −BA) are unaffected; one correct option.
+- answers.py run: every numeric answer in exercises.json is within its tolerance, and every multiple-choice task has one correct option equal to `answer`. The unchanged tasks were not re-derived in this delta.

@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 61e5e685f8aa3faa
+VERDICT: PASS
+CONTENT-HASH: 0123c65bad6731d2
+SCOPE: delta added-exercise from 98e15b379987dc02 base 9c37f44451b9
 
 ## Blocking
-- [Major] exercises.json fy7-10-L2-10, feedback of the total-reflection option (card 10-20) — "Kokonaisheijastumiseen tarvitaan, että valo olisi nopeampaa rajapinnan takana." is clumsy (conditional after "tarvitaan", "valo olisi nopeampaa") — students stumble on the condition itself — "Kokonaisheijastuminen on mahdollinen vain, jos valo kulkee rajapinnan takana nopeammin." Needs the teacher's approval (approved task text).
 
 ## Polish
-- [Minor] exercises.json fy7-10-L2-10 — "Lasin ja nesteen taitekerroin on kummankin 1,47" — "Sekä lasin että nesteen taitekerroin on 1,47." (teacher-approved text)
+- [Minor] exercises.json, fy7-10-L2-10 — "Lasin ja nesteen taitekerroin on kummankin 1,47" — "Sekä lasin että nesteen taitekerroin on 1,47." (teacher-approved text)
 
 ## Checked
-- Delta only: fy7-10-L1-10, L2-10 (entries, solutions, all wrong-option texts).
-- Own 390 px captures from a fresh preview build (scratchpad, not in review/shots): each new card with one option's feedback, and with hint and solution open.
-- Packet captures: fy7-10-open-exercises-L2-1280-10-11.
+- fy7-10-L1-10, L2-10: own element captures of each added card at 360 px from the current preview, hint, answer, solution and every option's feedback open (scratchpad montage d, e).
+- Figures seen in the cards: no figures.
+- Previous Major findings rechecked: total-reflection feedback fixed.
+- Delta only; no KaTeX errors or horizontal overflow in the new cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

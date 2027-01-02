@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 78d94a4aacaa7ec7
+VERDICT: PASS
+CONTENT-HASH: e4d20625142dca31
+SCOPE: delta added-exercise from d89e7304914bd0b4 base 9c37f44451b9
 
 ## Blocking
-- [Major] exercises.json fy7-10-L1-10, feedback of the correct option (card 10-10) — "Rintaman toinen pää etenee jo nopeammin ilmassa. Toinen pää etenee vielä hitaammin lasissa." calls two different ends "toinen pää" — an S2 reader cannot tell them apart, and this is the causal step the task teaches — write "Rintaman ilmaan ensin ehtinyt pää etenee jo nopeammin. Toinen pää etenee vielä lasissa hitaammin."
 
 ## Polish
-- [Minor] exercises.json L2-10, hint: "Tarkista, toteutuuko se tässä" — say "Tarkista, tapahtuuko näin tässä".
+- [Minor] exercises.json L2-10, hint: "Tarkista, toteutuuko se tässä" — "Tarkista, tapahtuuko näin tässä".
 
 ## Checked
-- Delta review. Own 360 px renders from the current preview build, hints, answers and solutions open: 10-10 (L1-10, also with the correct-option feedback shown), 10-20 (L2-10).
-- Wrong-option feedback read in the packet source. No KaTeX errors, red source or clipped content seen. Packet captures and contact sheets not opened. Unchanged content relies on the earlier PASS.
+- Round 2 delta. Own 360 px renders from the current preview build: 10-10 (L1-10) and 10-20 (L2-10), all feedback, hints and solutions; the earlier Major (two ends both "toinen pää") is fixed.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

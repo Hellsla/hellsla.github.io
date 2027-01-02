@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 83a5799d5ad2f7ae
+VERDICT: PASS
+CONTENT-HASH: 7432c677d12cb9c1
+SCOPE: delta added-exercise from 9fc864161e712278 base 9c37f44451b9
 
 ## Blocking
-- [Major] exercises.json fy7-6-L1-10 (task 6-10), question — "Minkä seuraavan laitteen toiminnassa" is ungrammatical for a choice among several devices — "Missä seuraavista laitteista hyödynnetään pyörrevirtoja?"
-- [Major] exercises.json fy7-6-L1-10, feedback "Vedenkeitin" — "Vastuksen virta johdetaan vastukseen johtimia pitkin" goes in a circle — hard to read for an S2 student — "Vedenkeittimen vastuksessa kulkee virta, joka tulee verkosta johtimia pitkin. Se ei ole pyörrevirtaa."
 
 ## Polish
-- [Minor] exercises.json 6-20, option "Vauhti on suurempi …" — "voimakkaammin kuin se ensin jarrutti" lacks an object — "kuin se ensin jarrutti lähestyvää magneettia".
+- [Minor] solutions.md L1-10: "liikkuu magneettien ohi, joten magneettien ohi kulkevissa …" repeats — "joten magneettien kohdalle tulevissa ja niiltä poistuvissa kiekon osissa vuo muuttuu koko ajan".
+- [Minor] exercises.json L2-10, option "Vauhti on suurempi": "kuin se ensin jarrutti" lacks an object — add "lähestyvää magneettia".
+- [Minor] figures two-rings-task, falling-magnet-task: $\overline{v}$ label is small at 360 px.
 
 ## Checked
-- Delta: own 360 px renders of cards 6-9, 6-10 and 6-20 from preview/, all feedback, hints and solutions open; figures two-rings-task and falling-magnet-task enlarged at 390 px.
-- No KaTeX errors, no overflow. Other tasks not reopened.
+- Round 2 delta. Own 360 px renders from the current preview build: 6-9, 6-10, 6-20 with figures two-rings-task and falling-magnet-task (velocity arrows blue); both earlier Majors fixed.
+- No KaTeX errors, red source or clipping seen. Packet captures not opened; other tasks rely on the earlier PASS.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
