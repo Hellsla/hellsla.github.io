@@ -3794,3 +3794,15 @@ date	lang	id	file	before	after	source
 2026-12-31	fi-easy	ke1-2	content/fi-easy/KE1/ke1-2/exercises/exercises.json	e3b0c44298fc1c14	cd20e4f9d6145ef3	Opettaja 2026-12-31 (hyvaksynnat.md B 1234: "Hyväksyn luvun 2 käännökset"), käännökset en ja fi-easy ja julkaisu kolmella kielellä
 2026-12-31	fi-easy	ke1-2	content/fi-easy/KE1/ke1-2/exercises/solutions.md	e3b0c44298fc1c14	9e918ba6aba86e93	Opettaja 2026-12-31 (hyvaksynnat.md B 1234: "Hyväksyn luvun 2 käännökset"), käännökset en ja fi-easy ja julkaisu kolmella kielellä
 2026-12-31	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/exercises/solutions.md	366b227badd35eac	c8f2a76ae6299fc2	Hyväksytty B 1244 (hyvaksynnat.md, valtuutus B 910; koordinaattori 2026-12-31, kerrottu opettajalle): selko fy4-7-L2-12 "erisuuri" → "eri suuri"
+2027-01-02	fi	fy5-5	content/fi/FY5/fy5-5/exercises/exercises.json	f90321a853512c61	5397eca2b2639c1e	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi	fy5-5	content/fi/FY5/fy5-5/exercises/solutions.md	2411d5c4288dcb8f	cf8f9cb57ddd2491	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	en	fy5-5	content/en/FY5/fy5-5/exercises/exercises.json	a558f5d358e801e4	630ab26cb9b9ff9e	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	en	fy5-5	content/en/FY5/fy5-5/exercises/solutions.md	37eb8a36a386ac92	39a06178ae13b25e	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/exercises/exercises.json	4a6c682f2f55d093	5834c4bb608e1998	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/exercises/solutions.md	e4f63fce524b369b	ceadeca549d94ef2	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi	fy5-10	content/fi/FY5/fy5-10/exercises/exercises.json	7211635767c6d9ba	a388c2acc219ed1c	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi	fy5-10	content/fi/FY5/fy5-10/exercises/solutions.md	cab7c346c4b79195	3b15be29027f10be	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	en	fy5-10	content/en/FY5/fy5-10/exercises/exercises.json	2993d85947cbd344	86d4240c0264d419	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	en	fy5-10	content/en/FY5/fy5-10/exercises/solutions.md	6f6d6d36ea448332	da2a8c37cb56c216	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi-easy	fy5-10	content/fi-easy/FY5/fy5-10/exercises/exercises.json	faac7bc42ac3572e	88937f9706ebfcf1	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
+2027-01-02	fi-easy	fy5-10	content/fi-easy/FY5/fy5-10/exercises/solutions.md	8ca3d6b61428ada5	6585ee6207ee9bff	opettaja, hyvaksynnat.md rivi B 1272 (valtuutus B 910), koordinaattorin tarkistus 2027-01-02
