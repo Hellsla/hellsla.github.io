@@ -7,7 +7,13 @@
       "answer": 44.01,
       "unit": "g/mol",
       "tolerance": 0.005,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 28.01,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-02",
@@ -51,6 +57,20 @@
       "figure": "ke1-7/folio",
       "hints": [
         "Lue massa vaa'an näytöstä. Alumiinin moolimassa on taulukossa."
+      ],
+      "mistakes": [
+        {
+          "value": 1456.9,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 0.49963,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 4.1538,
+          "feedback": "Moolimassan lukuarvo on alkuaineen atomimassa, ei järjestysluku. Tarkista, minkä luvun luit jaksollisesta järjestelmästä."
+        }
       ]
     },
     {
@@ -59,7 +79,21 @@
       "text": "Tarvitset $0{,}250\\,\\text{mol}$ kalsiumkarbonaattia $\\ce{CaCO3}$. Kuinka monta grammaa punnitset?",
       "answer": 25.0,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 400.36,
+          "feedback": "Ratkaise ensin massa kaavasta $n = \\frac{m}{M}$. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 0.0024978,
+          "feedback": "Ratkaise ensin massa kaavasta $n = \\frac{m}{M}$. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 17.023,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-05",
@@ -68,7 +102,21 @@
       "answer": 1.8e+23,
       "unit": "",
       "tolerance": 0.03,
-      "core": true
+      "core": true,
+      "mistakes": [
+        {
+          "value": 4.9817e-25,
+          "feedback": "Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?"
+        },
+        {
+          "value": 2.0073e+24,
+          "feedback": "Vertaa ainemäärää yhteen mooliin: pitäisikö molekyylejä olla enemmän vai vähemmän kuin yhdessä moolissa?"
+        },
+        {
+          "value": 5.4198e+23,
+          "feedback": "Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-06",
@@ -76,7 +124,17 @@
       "text": "Sakkaroosin kaava on $\\ce{C12H22O11}$. Kuinka monta atomia on yhdessä sakkaroosimolekyylissä?",
       "answer": 45,
       "unit": "",
-      "tolerance": 0.01
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "Alaindeksi kertoo, montako kyseistä atomia molekyylissä on."
+        },
+        {
+          "value": 23.0,
+          "feedback": "Kysytään atomien kokonaismäärää yhdessä molekyylissä. Tarkista, että kaikkien alkuaineiden atomit on laskettu."
+        }
+      ]
     },
     {
       "id": "ke1-7-L1-07",
@@ -151,6 +209,28 @@
       "core": true,
       "hints": [
         "Laske ensin ainemäärä molekyylien lukumäärästä ja sen jälkeen massa."
+      ],
+      "mistakes": [
+        {
+          "value": 1.9927,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 2.1619e+25,
+          "feedback": "Muuta ensin hiukkasten lukumäärä ainemääräksi ja vasta sitten massaksi."
+        },
+        {
+          "value": 1.3019e+49,
+          "feedback": "Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?"
+        },
+        {
+          "value": 33.892,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        },
+        {
+          "value": 0.11061,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        }
       ]
     },
     {
@@ -163,6 +243,28 @@
       "core": true,
       "hints": [
         "Muunna massa ensin grammoiksi."
+      ],
+      "mistakes": [
+        {
+          "value": 8.548e+23,
+          "feedback": "Tarkista massan yksikkö ennen kuin käytät moolimassaa."
+        },
+        {
+          "value": 0.0014195,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 1.5055e+23,
+          "feedback": "Avogadron vakio kerrotaan ainemäärällä, ei massalla. Muuta massa ensin ainemääräksi."
+        },
+        {
+          "value": 2.3571e-27,
+          "feedback": "Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?"
+        },
+        {
+          "value": 1.7096e+22,
+          "feedback": "Tarkista, mitä hiukkasia kysytään: molekyylejä, atomeja vai kaavayksiköitä."
+        }
       ]
     },
     {
@@ -179,6 +281,24 @@
       "figure": "ke1-7/kaksi-vaakaa",
       "hints": [
         "Kun massat ovat samat, ainemäärien suhde riippuu vain moolimassoista."
+      ],
+      "mistakes": [
+        {
+          "value": 0.40936,
+          "feedback": "Tarkista, kumpaa näytettä verrataan kumpaan."
+        },
+        {
+          "value": 1.0,
+          "feedback": "Massat ovat samat, mutta aineiden moolimassat eivät. Vertaa näytteiden ainemääriä."
+        },
+        {
+          "value": 2.5876,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        },
+        {
+          "value": 1.5547,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        }
       ]
     },
     {
@@ -192,6 +312,28 @@
       "figure": "ke1-7/caoh2",
       "hints": [
         "Laske kuvan ioneista, montako happiatomia yhdessä kaavayksikössä on."
+      ],
+      "mistakes": [
+        {
+          "value": 1.2028e+23,
+          "feedback": "Montako happiatomia yhdessä kaavayksikössä on? Katso sulkujen jälkeistä alaindeksiä."
+        },
+        {
+          "value": 3.1224e+23,
+          "feedback": "Tarkista, että kaavan jokaisen atomin moolimassa on mukana niin monta kertaa kuin atomeja on. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+        },
+        {
+          "value": 1.5612e+23,
+          "feedback": "Tarkista, että kaavan jokaisen atomin moolimassa on mukana niin monta kertaa kuin atomeja on. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+        },
+        {
+          "value": 0.39948,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 6.0142e+23,
+          "feedback": "Kysytään vain happiatomeja. Montako niitä yhdessä kaavayksikössä on?"
+        }
       ]
     },
     {
@@ -204,6 +346,28 @@
       "core": true,
       "hints": [
         "Yhtä kaavayksikköä kohti on viisi vesimolekyyliä, ja niiden massa kuuluu moolimassaan."
+      ],
+      "mistakes": [
+        {
+          "value": 0.050062,
+          "feedback": "Tarkista, mitä hiukkasia kysytään. Montako vesimolekyyliä yhdessä kaavayksikössä on?"
+        },
+        {
+          "value": 0.39158,
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
+        },
+        {
+          "value": 0.078316,
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
+        },
+        {
+          "value": 0.69383,
+          "feedback": "Vain osa näytteestä on vettä. Mitä muuta kaavayksikössä on?"
+        },
+        {
+          "value": 0.35186,
+          "feedback": "Tarkista moolimassa: näytteen massaan kuuluu myös kaikki kidevesi."
+        }
       ]
     },
     {
@@ -220,6 +384,28 @@
       "figure": "ke1-7/suolapakkaus",
       "hints": [
         "Laske ensin, montako grammaa suolaa yhdessä annoksessa on."
+      ],
+      "mistakes": [
+        {
+          "value": 0.020534,
+          "feedback": "Tarkista, mihin ruokamäärään suolan massa on pakkauksessa ilmoitettu ja kuinka suuri annos on."
+        },
+        {
+          "value": 1.8,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 30.801,
+          "feedback": "Tarkista massan yksikkö ennen kuin käytät moolimassaa."
+        },
+        {
+          "value": 2.5667,
+          "feedback": "Kysytään suolan ainemäärää. Kuinka suuri osa annoksesta on suolaa?"
+        },
+        {
+          "value": 105.19,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        }
       ]
     },
     {
@@ -235,6 +421,24 @@
       "core": true,
       "hints": [
         "Sulkujen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+      ],
+      "mistakes": [
+        {
+          "value": 150.02,
+          "feedback": "Tämä on sama tulos kuin tehtävän virheellisessä laskussa. Etsi, mikä kohta siinä on väärin."
+        },
+        {
+          "value": 214.14,
+          "feedback": "Tarkista, että kaavan jokaisen atomin moolimassa on mukana niin monta kertaa kuin atomeja on. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+        },
+        {
+          "value": 278.02,
+          "feedback": "Tarkista, että kaavan jokaisen atomin moolimassa on mukana niin monta kertaa kuin atomeja on. Sulkujen jälkeinen alaindeksi koskee kaikkia sulkujen sisällä olevia atomeja."
+        },
+        {
+          "value": 315.16,
+          "feedback": "Tarkista moolimassa: alaindeksi kertoo, montako kyseistä atomia kaavassa on."
+        }
       ]
     }
   ],
@@ -251,6 +455,20 @@
       ],
       "hints": [
         "Laske, mikä on yhden moolin massa, ja etsi arvoa vastaava alkuaine."
+      ],
+      "mistakes": [
+        {
+          "value": 1.257,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 0.0179,
+          "feedback": "Tarkista, mikä jaetaan millä: massa, ainemäärä ja moolimassa. Kirjoita yksiköt mukaan ja katso, jääkö tulokselle kysytyn suureen yksikkö."
+        },
+        {
+          "value": 26.0,
+          "feedback": "Moolimassan lukuarvo on alkuaineen atomimassa, ei järjestysluku. Tarkista, minkä luvun luit jaksollisesta järjestelmästä."
+        }
       ]
     },
     {
@@ -266,6 +484,24 @@
       ],
       "hints": [
         "Yksi mooli jyviä on $N_\\mathrm{A}$ jyvää."
+      ],
+      "mistakes": [
+        {
+          "value": 1.5055e+25,
+          "feedback": "Tarkista massan yksikkömuunnos. Missä yksikössä vastaus pyydetään?"
+        },
+        {
+          "value": 1.5055e+22,
+          "feedback": "Tarkista massan yksikkömuunnos. Missä yksikössä vastaus pyydetään?"
+        },
+        {
+          "value": 4.1514e-29,
+          "feedback": "Tarkista Avogadron vakion käyttö: pitäisikö hiukkasia olla enemmän vai vähemmän kuin mooleja?"
+        },
+        {
+          "value": 6.022e+23,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        }
       ]
     },
     {
@@ -281,6 +517,20 @@
       ],
       "hints": [
         "Mieti, kuinka pienen massan vaaka pystyy näyttämään."
+      ],
+      "mistakes": [
+        {
+          "value": 1.5042e+23,
+          "feedback": "Kysytään yhden pisaran molekyylejä. Tarkista, monenko pisaran massaa käytit."
+        },
+        {
+          "value": 0.0024978,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 2.7099e+22,
+          "feedback": "Avogadron vakio kerrotaan ainemäärällä, ei massalla. Muuta massa ensin ainemääräksi."
+        }
       ]
     },
     {
@@ -297,6 +547,16 @@
       ],
       "hints": [
         "Suoran kulmakerroin $\\Delta m/\\Delta n$ on moolimassa."
+      ],
+      "mistakes": [
+        {
+          "value": 10.0,
+          "feedback": "Kulmakerroin on osamäärä. Tarkista, mikä jaetaan millä."
+        },
+        {
+          "value": 0.016,
+          "feedback": "Tarkista, mikä suure on kuvaajan pystyakselilla ja mikä vaaka-akselilla."
+        }
       ]
     },
     {
@@ -332,6 +592,24 @@
       },
       "hints": [
         "Yhdessä moolissa kumpaakin yhdistettä on yksi mooli rautaa."
+      ],
+      "mistakes": [
+        {
+          "value": 32.871,
+          "feedback": "Laske raudan massa kummallekin valmisteelle ja tarkista, kumpaa kysytään."
+        },
+        {
+          "value": 100.0,
+          "feedback": "Kysytään raudan massaa, ei koko yhdisteen massaa."
+        },
+        {
+          "value": 0.65828,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        },
+        {
+          "value": 0.36765,
+          "feedback": "Tämä näyttää välivaiheen tulokselta. Lue, mitä suuretta kysytään."
+        }
       ]
     }
   ]
