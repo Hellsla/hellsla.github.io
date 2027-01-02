@@ -248,4 +248,4 @@ The correct angle of refraction is $\alpha_2 \approx 49.5^\circ$, three signific
 ## fy7-10-L2-10
 **Find:** the path of the ray when the glass and the liquid have the same refractive index
 **Principle:** Refraction is caused by the change in the speed of light, and the speed in a material is $v = \tfrac{c}{n}$.
-**Model answer:** The speed of light in both the liquid and the glass is $v = \dfrac{3.00 \cdot 10^{8}\,\text{m/s}}{1.47} \approx 2.04 \cdot 10^{8}\,\text{m/s}$. The speed does not change, so the ray continues straight on. The law of refraction gives the same result: when $n_1 = n_2$, the angle of refraction is equal to the angle of incidence.
+**Model answer:** The speed of light in both the liquid and the glass is $v = \dfrac{3.00 \cdot 10^{8}\,\text{m/s}}{1.47}$ $\approx 2.04 \cdot 10^{8}\,\text{m/s}$. The speed does not change, so the ray continues straight on. The law of refraction gives the same result: when $n_1 = n_2$, the angle of refraction is equal to the angle of incidence.

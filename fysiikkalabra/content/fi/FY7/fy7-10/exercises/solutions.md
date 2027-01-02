@@ -254,4 +254,4 @@ Oikea taitekulma on $\alpha_2 \approx 49{,}5^\circ$, kolme merkitsevää numeroa
 ## fy7-10-L2-10
 **Kysytty:** säteen kulku, kun lasilla ja nesteellä on sama taitekerroin
 **Periaate:** Taittuminen johtuu valon nopeuden muutoksesta, ja nopeus aineessa on $v = \tfrac{c}{n}$.
-**Mallivastaus:** Valon nopeus on sekä nesteessä että lasissa $v = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{1{,}47} \approx 2{,}04 \cdot 10^{8}\,\text{m/s}$. Nopeus ei muutu, joten säde jatkaa suoraan. Taittumislaki antaa saman tuloksen: kun $n_1 = n_2$, taitekulma on yhtä suuri kuin tulokulma.
+**Mallivastaus:** Valon nopeus on sekä nesteessä että lasissa $v = \dfrac{3{,}00 \cdot 10^{8}\,\text{m/s}}{1{,}47}$ $\approx 2{,}04 \cdot 10^{8}\,\text{m/s}$. Nopeus ei muutu, joten säde jatkaa suoraan. Taittumislaki antaa saman tuloksen: kun $n_1 = n_2$, taitekulma on yhtä suuri kuin tulokulma.

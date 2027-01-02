@@ -62,5 +62,5 @@ a_read = 10 * log10(2) / 10                          # 0,301 dB/km
 a["fy7-16-L2-10"] = 100 * 10 ** (-(a_read * 70) / 10)  # A = 21,07 dB for 70 km (beyond the 40 km graph); P : P0 = 0,78 %
 # Work queue 115.B (learning guidance): fy7-16-L1-09, fy7-16-L2-11, fy7-16-L1-10 multiple choice (answer text, not computed here)
 # 16-L2-12: peak voltage e0 = N · 2πf · Φ0 = 12 · 2π · 130 kHz · 0,090 µWb = 0,882 V -> 0,88 V
-a["fy7-16-L2-12"] = 12 * 2 * math.pi * 130e3 * 0.090e-6
+a["fy7-16-L2-12"] = 12 * 2 * pi * 130e3 * 0.090e-6
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))
