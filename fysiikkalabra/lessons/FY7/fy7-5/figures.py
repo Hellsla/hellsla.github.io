@@ -267,7 +267,7 @@ def moving_rod():
     for x in (90, 170, 250, 350, 430, 510):
         for y in (70, 140, 210, 280): cross(f, x, y)
     f.rect(293, 70, 14, 210, COPPER, INK, 2, 3)
-    f.arrow(320, 175, 400, 175, INK, 3.5, 15); f.tex(410, 175, r"\overline{v}", "start", bg=True)
+    f.arrow(320, 175, 400, 175, VEL, 3.5, 15); f.tex(410, 175, r"\overline{v}", "start", VEL, bg=True)
     f.tex(550, 35, r"\overline{B}", "middle", FIELD)
     words(f, 300, 320, "metallitanko", "middle", 170)
     return f.svg()

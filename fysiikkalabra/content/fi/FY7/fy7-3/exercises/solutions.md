@@ -279,5 +279,5 @@ Kenttä kasvaa siis noin $1{,}5\,\text{mT}$:sta noin $2{,}3\,\text{mT}$:iin. Pel
 
 ## fy7-3-L2-11
 **Kysytty:** käämin pohjoisnapa ja sisäkentän suunta
-**Periaate:** Käämille oikean käden sääntö toimii niin, että kun sormet kiertävät virran suuntaan, peukalo osoittaa käämin sisällä kentän suuntaan. Pää, josta kenttäviivat tulevat ulos, on pohjoisnapa.
+**Periaate:** Käämin oikean käden säännössä sormet kiertävät virran suuntaan, ja peukalo näyttää kentän suunnan käämin sisällä. Pää, josta kenttäviivat tulevat ulos, on pohjoisnapa.
 **Mallivastaus:** Itäisestä päästä katsottuna virta kiertää vastapäivään, joten peukalo osoittaa katsojaa kohti eli itään. Käämin sisällä kenttä osoittaa siis itään. Kenttäviivat tulevat ulos itäisestä päästä, joten se on pohjoisnapa.

@@ -410,7 +410,7 @@
       },
       {
        "text": "Läntinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.",
-       "feedback": "Kiertosuunta on tulkittu väärin päin. Itäisestä päästä katsottuna vastapäivään kiertävät sormet saavat oikean käden peukalon osoittamaan katsojaa kohti eli itään."
+       "feedback": "Kiertosuunta on tulkittu väärin päin. Kun sormet kiertävät itäisestä päästä katsottuna vastapäivään, oikean käden peukalo osoittaa katsojaa kohti eli itään."
       },
       {
        "text": "Itäinen pää on pohjoisnapa, ja käämin sisällä kenttä osoittaa länteen.",

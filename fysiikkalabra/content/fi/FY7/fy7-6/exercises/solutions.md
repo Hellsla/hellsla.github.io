@@ -231,4 +231,4 @@ Jos induktiovirta vahvistaisi vuon kasvua, rengas ja käämi vetäisivät toisia
 ## fy7-6-L1-10
 **Kysytty:** laite, joka hyödyntää pyörrevirtoja
 **Periaate:** Pyörrevirtoja syntyy metallikappaleeseen, kun sen läpi kulkeva magneettivuo muuttuu.
-**Mallivastaus:** Kuntopyörän pyörivä alumiinikiekko liikkuu magneettien ohi, joten kiekon kohdissa vuo muuttuu koko ajan. Syntyvät pyörrevirrat jarruttavat kiekkoa, kuten induktiojarrussa.
+**Mallivastaus:** Kuntopyörän pyörivä alumiinikiekko liikkuu magneettien ohi, joten magneettien ohi kulkevissa kiekon osissa vuo muuttuu koko ajan. Syntyvät pyörrevirrat jarruttavat kiekkoa, kuten induktiojarrussa.

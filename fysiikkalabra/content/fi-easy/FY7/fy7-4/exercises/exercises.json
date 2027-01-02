@@ -148,7 +148,7 @@
      "kind": [
       "concept"
      ],
-     "text": "Opiskelija kytkee pariston hetkeksi kaiuttimen napoihin. Kartio siirtyy ulospäin. Sitten opiskelija kytkee saman pariston napoihin toisin päin. Mitä kartiolle tapahtuu, ja miksi?",
+     "text": "Opiskelija kytkee pariston hetkeksi kaiuttimen napoihin. Kartio siirtyy ulospäin. Sitten opiskelija kytkee saman pariston toisin päin. Mitä kartiolle tapahtuu, ja miksi?",
      "answer": "Kartio siirtyy sisäänpäin, koska puhekelan virran suunta kääntyy ja sen mukana kelaan kohdistuvan voiman suunta.",
      "unit": "",
      "tolerance": 0.02,

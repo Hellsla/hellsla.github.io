@@ -156,7 +156,7 @@
        "feedback": "Oikein. Jännitteen suunnan määrää se, kumpaan suuntaan vuo on muuttumassa."
       },
       {
-       "text": "Liukurenkaat kääntävät puolen kierroksen välein sen, kumpi käämin pää on yhteydessä kumpaankin harjaan.",
+       "text": "Liukurenkaiden takia käämin päät vaihtavat harjaa puolen kierroksen välein.",
        "feedback": "Kumpikin liukurengas on koko ajan kytketty samaan käämin päähän. Tasavirtamoottorin kommutaattori vaihtaa yhteyden, liukurenkaat eivät."
       },
       {

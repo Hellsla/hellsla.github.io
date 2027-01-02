@@ -156,12 +156,12 @@
        "feedback": "Oikein. Jännitteen suunta riippuu siitä, kumpaan suuntaan vuo on muuttumassa."
       },
       {
-       "text": "Liukurenkaat kääntävät puolen kierroksen välein sen, kumpi käämin pää on yhteydessä kumpaankin harjaan.",
+       "text": "Liukurenkaiden takia käämin päät vaihtavat harjaa puolen kierroksen välein.",
        "feedback": "Kumpikin liukurengas on koko ajan kytketty samaan käämin päähän. Tasavirtamoottorin kommutaattori vaihtaa yhteyden, mutta liukurenkaat eivät vaihda."
       },
       {
        "text": "Magneetin navat vaihtavat paikkaa aina, kun käämi on kääntynyt puoli kierrosta.",
-       "feedback": "Magneetti on paikallaan, ja kentän suunta pysyy samana. Käämi kääntyy, joten kenttä kulkee käämin läpi vuorotellen käämin eri puolilta."
+       "feedback": "Magneetti on paikallaan, ja kentän suunta pysyy samana. Käämi kääntyy, joten kenttäviivat kulkevat käämin läpi vuorotellen kummaltakin puolelta."
       },
       {
        "text": "Käämiin kertynyt varaus purkautuu puolen kierroksen välein takaisin päinvastaiseen suuntaan.",

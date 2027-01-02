@@ -416,7 +416,7 @@
       },
       {
        "text": "Vauhti on suurempi, koska loittonevaa magneettia rengas työntää alaspäin voimakkaammin kuin se ensin jarrutti.",
-       "feedback": "Lenzin lain mukaan induktiovirta vastustaa muutosta, joten loittonevaa magneettia rengas vetää puoleensa eikä työnnä pois. Lisävauhti ja renkaan virta vaatisivat energiaa tyhjästä."
+       "feedback": "Lenzin lain mukaan induktiovirta vastustaa muutosta, joten loittonevaa magneettia rengas vetää puoleensa eikä työnnä pois. Lisävauhtiin ja renkaan virtaan tarvittavan energian pitäisi syntyä tyhjästä."
       },
       {
        "text": "Vauhti on sama, koska kupari ei ole ferromagneettista eikä siksi vaikuta putoavaan magneettiin.",

@@ -359,7 +359,7 @@
      "kind": [
       "concept"
      ],
-     "text": "Sinulla on akku ja muuntaja. Toisiokäämiin on kytketty lamppu. Lampun halutaan saavan jännitettä jatkuvasti eikä vain kytkemisen hetkellä. Mikä seuraavista muutoksista saa tämän aikaan?",
+     "text": "Sinulla on akku ja muuntaja. Toisiokäämiin on kytketty lamppu. Lampun pitäisi saada jännitettä koko ajan eikä vain kytkemisen hetkellä. Mikä seuraavista muutoksista saa tämän aikaan?",
      "answer": "Ensiöpiiriin lisätään elektroninen kytkin, joka katkoo virtaa nopeassa tahdissa.",
      "unit": "",
      "tolerance": 0.02,

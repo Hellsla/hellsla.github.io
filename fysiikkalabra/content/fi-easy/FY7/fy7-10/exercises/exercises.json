@@ -147,7 +147,7 @@
       {
        "text": "Aaltorintaman se pää, joka ehtii ilmaan ensin, nopeutuu ennen toista päätä, joten rintama kääntyy.",
        "correct": true,
-       "feedback": "Oikein. Rintaman toinen pää etenee jo nopeammin ilmassa. Toinen pää etenee vielä hitaammin lasissa. Siksi rintama kääntyy, ja säde taittuu normaalista poispäin."
+       "feedback": "Oikein. Rintaman ilmaan ensin ehtinyt pää etenee jo nopeammin. Toinen pää etenee vielä lasissa hitaammin. Siksi rintama kääntyy, ja säde taittuu normaalista poispäin."
       },
       {
        "text": "Aaltorintaman se pää, joka ehtii ilmaan ensin, hidastuu ennen toista päätä, joten rintama kääntyy.",
@@ -366,7 +366,7 @@
       },
       {
        "text": "Se heijastuu kokonaan takaisin nesteeseen, koska se osuu sauvan pintaan vinosti.",
-       "feedback": "Vino tulokulma ei yksin heijasta valoa takaisin. Kokonaisheijastumiseen tarvitaan, että valo olisi nopeampaa rajapinnan takana."
+       "feedback": "Vino tulokulma ei yksin heijasta valoa takaisin. Kokonaisheijastuminen on mahdollinen vain, jos valo kulkee rajapinnan takana nopeammin."
       }
      ],
      "hints": [

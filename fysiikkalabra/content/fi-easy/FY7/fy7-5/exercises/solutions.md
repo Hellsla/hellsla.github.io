@@ -274,4 +274,4 @@ $$ antaa saman tuloksen: $200 \cdot 0{,}020\,\text{V} = 4{,}0\,\text{V}$.
 ## fy7-5-L2-09
 **Kysytty:** miksi varausten siirtyminen loppuu ja jännite muuttuu vakioksi
 **Periaate:** Liikkuvan tangon elektroniin kohdistuu magneettinen voima $|q|vB$. Päihin kertyneillä varauksilla on sähkökenttä. Se kohdistaa elektroniin sähköisen voiman $|q|E$ vastakkaiseen suuntaan.
-**Mallivastaus:** Mitä enemmän varausta päihin kertyy, sitä voimakkaampi tangon sähkökenttä on. Siirtyminen loppuu, kun $|q|E = |q|vB$ eli $E = vB$. Homogeenisessa kentässä jännite on kentän ja pituuden tulo, joten $e = El = vBl$. Kun vauhti on vakio, jännite pysyy vakiona.
+**Mallivastaus:** Mitä enemmän varausta päihin kertyy, sitä voimakkaampi tangon sähkökenttä on. Siirtyminen loppuu, kun $|q|E = |q|vB$ eli $E = vB$. Tangon sähkökenttä on homogeeninen, joten jännite on sähkökentän voimakkuuden ja tangon pituuden tulo: $e = El = vBl$. Kun vauhti on vakio, jännite pysyy vakiona.

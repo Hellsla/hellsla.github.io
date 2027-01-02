@@ -357,7 +357,7 @@ def two_rings():
             "Ylemmässä kuvassa rengas on ehjä, alemmassa renkaassa on katkos.")
     for y, broken, name in ((110, False, "ehjä rengas"), (310, True, "katkaistu rengas")):
         magnet_h(f, 60, y - 22, 180, 44)
-        f.arrow(255, y, 345, y, INK, 3.5, 15); f.tex(300, y - 24, r"\overline{v}", "middle")
+        f.arrow(255, y, 345, y, VEL, 3.5, 15); f.tex(300, y - 24, r"\overline{v}", "middle", VEL)
         cut_ring(f, 440, y, broken)
         words(f, 440, y + 98, name, "middle", 220)
     return f.svg()
@@ -368,7 +368,7 @@ def falling_magnet():
             "kuparirengasta, jonka läpi se kulkee.")
     f.rect(272, 30, 56, 70, SPOLE, INK, 2.5, 4); f.rect(272, 100, 56, 70, NPOLE, INK, 2.5, 4)
     f.tex(300, 65, r"\text{S}", "middle"); f.tex(300, 135, r"\text{N}", "middle")
-    f.arrow(365, 70, 365, 160, INK, 3.5, 15); f.tex(378, 115, r"\overline{v}", "start")
+    f.arrow(365, 70, 365, 160, VEL, 3.5, 15); f.tex(378, 115, r"\overline{v}", "start", VEL)
     f.line(300, 176, 300, 336, MUTED, 1.5, "5 4")
     f.add(f'<ellipse cx="300" cy="290" rx="120" ry="34" fill="none" stroke="{COPPER}" stroke-width="9"/>')
     f.rect(140, 280, 40, 20, IRON, INK, 2, 3); f.rect(420, 280, 40, 20, IRON, INK, 2, 3)

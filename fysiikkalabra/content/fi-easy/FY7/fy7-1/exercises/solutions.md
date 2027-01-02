@@ -228,5 +228,5 @@ $$.
 
 ## fy7-1-L2-10
 **Kysytty:** mitkä päätelmät kenttäviivakuvasta ovat oikein
-**Periaate:** Kenttäviivan suunta on kentän suunta. Kompassin neulan pohjoispää kääntyy tähän suuntaan. Magneetin ulkopuolella viivat kulkevat pohjoisnavasta etelänapaan. Kun viivat ovat tiheässä, kenttä on voimakas.
-**Mallivastaus:** Viivat lähtevät oikeasta päästä, joten oikea pää on pohjoisnapa ja vasen pää on etelänapa. Pisteessä $P$ viivat ovat tiheämmässä kuin pisteessä $Q$, joten kenttä on siellä voimakkaampi. Magneetin yläpuolella viiva kulkee pohjoisnavalta etelänapaa kohti eli vasemmalle. Neulan pohjoispää osoittaa samaan suuntaan.
+**Periaate:** Kenttäviivan suunta on kentän suunta. Magneetin ulkopuolella viivat kulkevat pohjoisnavasta etelänapaan. Kun viivat ovat tiheässä, kenttä on voimakas.
+**Mallivastaus:** Viivat lähtevät oikeasta päästä, joten oikea pää on pohjoisnapa ja vasen pää on etelänapa. Pisteessä $P$ viivat ovat tiheämmässä kuin pisteessä $Q$, joten kenttä on siellä voimakkaampi.

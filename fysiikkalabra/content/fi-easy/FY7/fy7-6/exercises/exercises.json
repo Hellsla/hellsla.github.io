@@ -163,7 +163,7 @@
      "kind": [
       "concept"
      ],
-     "text": "Minkä seuraavan laitteen toiminnassa hyödynnetään pyörrevirtoja?",
+     "text": "Missä seuraavista laitteista hyödynnetään pyörrevirtoja?",
      "answer": "Kuntopyörä, jonka vastus syntyy, kun pyörivä alumiinikiekko kulkee magneettien välistä.",
      "unit": "",
      "tolerance": 0.02,
@@ -179,7 +179,7 @@
       },
       {
        "text": "Vedenkeitin, jonka pohjassa oleva vastus lämpenee, kun sen läpi johdetaan verkkovirta.",
-       "feedback": "Vastuksen virta johdetaan vastukseen johtimia pitkin. Pyörrevirrat ovat virtoja, jotka muuttuva magneettivuo indusoi eli synnyttää metallikappaleeseen. Näin käy esimerkiksi induktioliedellä kattilan pohjassa."
+       "feedback": "Vedenkeittimen vastuksessa kulkee virta, joka tulee verkosta johtimia pitkin. Se ei ole pyörrevirtaa. Pyörrevirrat ovat virtoja, jotka muuttuva magneettivuo indusoi eli synnyttää metallikappaleeseen. Näin käy esimerkiksi induktioliedellä kattilan pohjassa."
       },
       {
        "text": "Kompassi, jonka magnetoitu neula kääntyy Maan magneettikentän suuntaan.",
@@ -416,7 +416,7 @@
       },
       {
        "text": "Vauhti on suurempi, koska loittonevaa magneettia rengas työntää alaspäin voimakkaammin kuin se ensin jarrutti.",
-       "feedback": "Lenzin lain mukaan induktiovirta vastustaa muutosta. Siksi rengas vetää loittonevaa magneettia puoleensa eikä työnnä sitä pois. Lisävauhti ja renkaan virta vaatisivat energiaa tyhjästä."
+       "feedback": "Lenzin lain mukaan induktiovirta vastustaa muutosta. Siksi rengas vetää loittonevaa magneettia puoleensa eikä työnnä sitä pois. Lisävauhtiin ja renkaan virtaan tarvittavan energian pitäisi syntyä tyhjästä."
       },
       {
        "text": "Vauhti on sama, koska kupari ei ole ferromagneettista eikä siksi vaikuta putoavaan magneettiin.",
