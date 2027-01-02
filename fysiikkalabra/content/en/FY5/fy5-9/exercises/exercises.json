@@ -445,7 +445,7 @@
     {
       "id": "fy5-9-L2-10",
       "level": 2,
-      "text": "A student wants to measure the period of a pendulum so that the uncertainty is at most $0.01\\,\\text{s}$. The uncertainty of timing by hand is about $0.25\\,\\text{s}$. How many periods must the student measure at least in one go?",
+      "text": "A student wants to measure the period of a pendulum so that the uncertainty is at most $0.01\\,\\text{s}$. The uncertainty of timing by hand is about $0.25\\,\\text{s}$. What is the smallest number of periods the student must time in one go?",
       "kind": [
         "experiment",
         "reasoning"

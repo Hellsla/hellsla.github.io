@@ -136,7 +136,7 @@
       "id": "fy5-4-L1-09",
       "level": 1,
       "figure": "fy5-4/ex-ympyra",
-      "text": "A car drives round a roundabout at a constant speed. In the figure the car is at point P on the right edge of the roundabout, and at that moment it is driving towards the top of the figure. In which direction does the normal acceleration of the car point?",
+      "text": "A car drives round a roundabout at a constant speed. In the figure the car is at point P on the right edge of the roundabout, and at that moment it is driving towards the top of the figure. In which direction does the centripetal acceleration of the car point?",
       "kind": [
         "concept"
       ],
@@ -149,7 +149,7 @@
       "choices": [
         {
           "text": "To the left.",
-          "feedback": "Correct. The normal acceleration always points towards the centre of the path.",
+          "feedback": "Correct. The centripetal acceleration always points towards the centre of the path.",
           "correct": true
         },
         {
@@ -364,7 +364,7 @@
     {
       "id": "fy5-4-L2-10",
       "level": 2,
-      "text": "A small ball goes round a horizontal circular path at a constant speed. There are two opposite points on the path, A and B, at the ends of the same diameter. How does the normal acceleration of the ball at point A differ from the normal acceleration at point B?",
+      "text": "A small ball goes round a horizontal circular path at a constant speed. There are two opposite points on the path, A and B, at the ends of the same diameter. How does the centripetal acceleration of the ball at point A differ from the centripetal acceleration at point B?",
       "kind": [
         "concept",
         "reasoning"
@@ -387,7 +387,7 @@
         },
         {
           "text": "The magnitude is the same, and at both points the acceleration points in the direction of the ball's motion.",
-          "feedback": "An acceleration along the motion would change the speed. The normal acceleration is perpendicular to the motion."
+          "feedback": "An acceleration along the motion would change the speed. The centripetal acceleration is perpendicular to the motion."
         },
         {
           "text": "The acceleration is zero at both points, because the speed does not change.",

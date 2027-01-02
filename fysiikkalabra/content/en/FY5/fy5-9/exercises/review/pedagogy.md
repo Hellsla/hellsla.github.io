@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 0f15c47d7aeac2c2
+CONTENT-HASH: 6f2d625689de5102
+SCOPE: delta added-exercise from 0f15c47d7aeac2c2 base 9c37f44451b9
 
 ## Blocking
 none
@@ -8,6 +9,6 @@ none
 none
 
 ## Checked
-- Delta: both graph slopes are read from points of the line that are not measured points; g and k unchanged.
-- L2-07 answer 7 % with tolerance 0.05 accepts 7.2 %; the uncertainty reason is followable.
-- L3-04 notes the exact value 0.550 s, consistent with the lesson's table factor 1.002.
+- L1-11: 0.01 s correct; mistake values and feedback match real errors.
+- L2-10: N = 25, rounding direction explained.
+- Levels and progression fit; the two tasks practise opposite directions of one idea.

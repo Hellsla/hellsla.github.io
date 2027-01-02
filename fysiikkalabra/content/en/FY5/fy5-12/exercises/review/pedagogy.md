@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 78597faa95b052fc
+CONTENT-HASH: eee022fad7d9c969
+SCOPE: delta added-exercise from 78597faa95b052fc base 9c37f44451b9
 
 ## Blocking
-None.
+none
 
 ## Polish
-None.
+- content/en/FY5/fy5-12/exercises/exercises.json:165 — the stem repeats all bar data, so the figure need not be read — "A sound rings steadily. Its spectrum is shown in the figure."
 
 ## Checked
-- Delta: model answer c) now separates 170 Hz (half a wavelength) from 510 Hz (one and a half wavelengths); clearer, and the conclusion on noise still follows.
-- Diff and previous report only; unchanged tasks not re-read, no captures opened.
+- L1-09, L1-10, L2-11: marked Optional, physics and solutions correct.
+- ex-spektri: legible at 1280 px, description matches the data.

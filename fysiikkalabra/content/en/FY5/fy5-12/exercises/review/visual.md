@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 78597faa95b052fc
+CONTENT-HASH: eee022fad7d9c969
+SCOPE: delta added-exercise from 78597faa95b052fc base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy5-12-L1-10 — "A sound rings steadily" — "A steady sound does not change during the measurement."
+- [Minor] figure fy5-12/ex-spektri — the amplitude axis has no unit or scale — label it as relative amplitude.
+- [Minor] fy5-12-L1-10, fourth option — "$1\,200\,\text{Hz}$" groups four digits, unlike English usage elsewhere — "$1200\,\text{Hz}$".
 
 ## Checked
-- Delta review. Own 390 px element captures from the current preview/en (answers and solutions open): 12-22 (fy5-12-L3-04), whole card.
-- New model-answer sentences c) are clear, units upright, rows wrap well. No horizontal overflow, clipped formula or KaTeX error on these.
+- Delta, added L1-09, L1-10 (with figure fy5-12/ex-spektri and its aria-label), L2-11 only: own 360 px element captures of the current preview/en cards (hints, answers, solutions and all choice feedback open); no clipping, overflow or KaTeX error.
+- Numeric mistake feedback (fy5-9) judged from the packet text. Packet contact sheets not opened; whole-set reading judged from level and order.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 (English text) · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 (English text) · accessibility 5

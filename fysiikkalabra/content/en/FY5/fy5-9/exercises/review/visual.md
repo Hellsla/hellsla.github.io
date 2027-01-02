@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 0f15c47d7aeac2c2
+VERDICT: FAIL
+CONTENT-HASH: 6f2d625689de5102
 
 ## Blocking
-- none
+- [Major] fy5-9-L2-10, task question — "How many periods must the student measure at least in one go?" has "at least" in a non-English position (a word-for-word translation) — the question must read naturally — "What is the minimum number of periods the student must time in one go?"
 
 ## Polish
-- [Minor] 9-23 reasonableness (not changed now) — "predicts the same (" , a display box, then "), because …" leaves loose parentheses — write the check as its own sentence without parentheses.
+- none
 
 ## Checked
-- Delta: open-exercises-1280, -L2, -L3-1280 (sheets 3–6, the parts holding the changed tasks). Captures viewed five to a sheet at 60 % scale.
-- 9-15, 9-16 (new graph points and chains), 9-21 (new car task and solution), 9-24 (answer a): clean, nothing clipped.
-- 9-17 is a core task whose solution is closed in every capture: the "about 7 %" answer and reasonableness sentences were judged from the source diff. figures.json change is description text.
+- Delta, added L1-11, L2-10 only: own 360 px element captures of the current preview/en cards (hints, answers, solutions and all choice feedback open); no clipping, overflow or KaTeX error.
+- Numeric mistake feedback (fy5-9) judged from the packet text. Packet contact sheets not opened; whole-set reading judged from level and order.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 (English text) · accessibility 5

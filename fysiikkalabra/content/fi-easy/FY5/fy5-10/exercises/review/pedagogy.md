@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ec5b2fbfbd24a5de
+CONTENT-HASH: e005c5092728beed
+SCOPE: delta added-exercise from 714ae5e02b8c2c9f base 9c37f44451b9
 
 ## Blocking
+- none
 
 ## Polish
-- content/fi-easy/FY5/fy5-10/exercises/exercises.json:81 — vaihtoehdon palaute sanoo 'kierteet', ratkaisu (solutions.md:126) samoista jousen kierroksista 'kierrokset' — käytä samaa sanaa: 'joissa kierrokset ovat tiheässä'.
+- none
 
 ## Checked
-- Delta: (t, d)-koordinaatisto ja merkintä t yhtenäiset tehtävässä, taulukossa ja ratkaisussa (L2-07).
-- Lyhennetyt perustelu- ja järkevyystekstit ovat yhä seurattavia; ei kuvakaappauksia.
+- fy5-10-L1-11: energy, not matter; ideal model stated and the real-water caveat given.
+- fy5-10-L1-12: longitudinal case; each distractor's feedback explains why it is transverse.
+- fy5-10-L2-10: candle-flame evidence for a longitudinal sound wave; a student can argue from the observation.
+- Solutions are followable; levels and progression fit the set.

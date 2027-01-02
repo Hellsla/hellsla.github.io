@@ -379,11 +379,11 @@ The car stays on the road as long as the friction needed does not exceed the max
 **Reasonableness:** Estimate: $mg \approx 12\,\text{kN}$, and $8\,\text{kN}$ is about two thirds of it, so $\mu_0 \approx 0.67$. Dry asphalt typically gives $0.7$–$0.9$, so the result is possible but close to the limit; on a wet road ($\mu_0 \approx 0.5$) the car would not stay in the bend.
 
 ## fy5-4-L1-09
-**Find:** the direction of the normal acceleration at point P
+**Find:** the direction of the centripetal acceleration at point P
 **Principle:** In uniform circular motion the acceleration points towards the centre of the path.
 **Model answer:** As seen from point P the centre is to the left, so $\overline{a}_\text{n}$ points to the left.
 
 ## fy5-4-L2-10
 **Find:** the difference between the accelerations at points A and B
-**Principle:** The magnitude of the normal acceleration is $a_\text{n} = \tfrac{v^2}{r}$, and its direction is towards the centre of the path.
+**Principle:** The magnitude of the centripetal acceleration is $a_\text{n} = \tfrac{v^2}{r}$, and its direction is towards the centre of the path.
 **Model answer:** Because $v$ and $r$ are the same, the magnitudes of the accelerations are equal. The centre is in the opposite direction as seen from A compared with B, so the accelerations point in opposite directions.

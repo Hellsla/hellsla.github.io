@@ -139,7 +139,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "The pressure variations of the sound move a diaphragm, and an alternating voltage is induced by the magnet in the coil that moves with the diaphragm.",
+      "answer": "The pressure variations of the sound move a diaphragm, and the coil that moves with the diaphragm has an alternating voltage induced in it by the magnet.",
       "unit": "",
       "tolerance": 0.02,
       "hints": [
@@ -147,7 +147,7 @@
       ],
       "choices": [
         {
-          "text": "The pressure variations of the sound move a diaphragm, and an alternating voltage is induced by the magnet in the coil that moves with the diaphragm.",
+          "text": "The pressure variations of the sound move a diaphragm, and the coil that moves with the diaphragm has an alternating voltage induced in it by the magnet.",
           "feedback": "Correct. The voltage varies in step with the sound, so the signal represents the sound.",
           "correct": true
         },

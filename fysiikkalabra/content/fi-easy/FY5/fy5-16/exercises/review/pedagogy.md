@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 29daf9d00b03ad56
+CONTENT-HASH: 1e7032febbd6506c
+SCOPE: delta added-exercise from 29daf9d00b03ad56 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,4 +9,7 @@ CONTENT-HASH: 29daf9d00b03ad56
 - none
 
 ## Checked
-- Batch delta review: Selkeä suomi answer b of fy5-16-L3-05: "koska tasot on annettu kokonaisina desibeleinä" is plain, clearer than "kuten kestossa", and fits the solution (112 dB, vaimennus 8 dB, 1,59 h rounded to 1,6 h).
+- fy5-16-L1-10: dynamic microphone, a counterpart to L1-08 (loudspeaker); the reversed-operation distractor is useful.
+- fy5-16-L2-11: battery instead of amplifier; requires reasoning about current direction.
+- Feedback repairs each misconception; solutions are followable.
+- No repeat of the worked example; wording is clear.

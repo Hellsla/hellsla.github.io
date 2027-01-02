@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 30cf0c8f89b6a45c
+VERDICT: FAIL
+CONTENT-HASH: 6110eb428e237ba9
 
 ## Blocking
-(none)
+- [Major] exercises.json and solutions.md, fy5-4-L1-09 and fy5-4-L2-10 (page tasks 4-9, 4-19) — the new tasks say "normal acceleration" throughout, while the rest of the set (e.g. 4-11) and the chapter say "centripetal acceleration" and give "normal acceleration" only once as an alias; the same set was earlier corrected for exactly this — the student meets two names for the central quantity and the set no longer reads as one — replace "normal acceleration" with "centripetal acceleration" in both tasks' text, feedback, Find and Principle (symbol a_n unchanged).
 
 ## Polish
-- [Minor] exercises.json feedback (unchanged) — "Check in the formula which power the speed has" is unidiomatic — "Check which power of the speed appears in the formula."
+(none)
 
 ## Checked
-- Delta: the one term in solutions.md, L2-08 ("normal acceleration" to "centripetal acceleration"). Capture stamp matches this hash.
-- open-exercises-L2-1280-7, -8, -9: the changed Principle paragraph (in -9) renders cleanly and now matches the task text of 4-16; no "normal acceleration" left in the set's text files.
-- Surrounding layout intact: diagrams A–D, answer and solution card, model answer, neighbouring tasks.
+- Delta: open-exercises-1280-7, -8 (task 4-9), L2-1280-1 (neighbouring 4-11), L2-1280-11, -12 (4-19), L3-1280-1 (set continues). Viewed as montages. Layout at 360 px from the deterministic checks.
+- fy5-4/ex-ympyra: car, point P and blue velocity arrow clear; no acceleration drawn.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English) 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English) 3 · accessibility 4

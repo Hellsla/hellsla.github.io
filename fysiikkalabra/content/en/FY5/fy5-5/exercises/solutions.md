@@ -450,4 +450,4 @@ and $21.1\,\text{kN} : 4 = 5.27\,\text{kN}$.
 ## fy5-5-L2-11
 **Find:** the order of the stages of the birth of a star
 **Principle:** Gravitation makes matter denser, and a gas that is being compressed heats up.
-**Model answer:** The condensation grows into a gas cloud whose central part collapses under its own weight. The gas becomes denser and hotter, and nuclear reactions start in the centre: a star is born. Planets accumulate from the matter of the disc around the developing star.
+**Model answer:** The condensation in the gas cloud grows, and its central part collapses under its own weight. The gas becomes denser and hotter, and nuclear reactions start in the centre: a star is born. Planets accumulate from the matter of the disc around the developing star.

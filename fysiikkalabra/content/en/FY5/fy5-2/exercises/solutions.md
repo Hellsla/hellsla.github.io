@@ -331,4 +331,4 @@ The common centre of mass is calculated from the masses and positions as for two
 ## fy5-2-L1-09
 **Find:** the equilibrium conditions of the rod
 **Principle:** For a body at rest $\Sigma\overline{F} = \overline{0}$ and $\Sigma M = 0$.
-**Model answer:** In the vertical direction $N$ acts upwards and $G_1$ and $G_2$ downwards, so $N - G_1 - G_2 = 0$. When the torques are taken about the support, the lever arm of the support force is zero. The weight $G_1$ turns the rod anticlockwise and the weight $G_2$ clockwise, so $G_1 r_1 - G_2 r_2 = 0$.
+**Model answer:** In the vertical direction $N$ acts upwards and $G_1$ and $G_2$ downwards, so $N - G_1 - G_2 = 0$. When the moments are taken about the support, the lever arm of the support force is zero. The weight $G_1$ turns the rod anticlockwise and the weight $G_2$ clockwise, so $G_1 r_1 - G_2 r_2 = 0$.

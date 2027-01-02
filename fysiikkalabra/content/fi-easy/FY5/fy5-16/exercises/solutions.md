@@ -331,4 +331,4 @@ Malli ei myöskään kata iskumelua eli hyvin lyhyitä ja voimakkaita ääniä. 
 ## fy5-16-L2-11
 **Kysytty:** kartion liike, kun kelassa kulkee tasavirta
 **Periaate:** Magneetti kohdistaa voiman kelaan, jossa kulkee virta. Voiman suunta riippuu virran suunnasta.
-**Mallivastaus:** Vahvistimen vaihtovirta vaihtaa voiman suuntaa, ja siksi kartio värähtelee. Pariston virta ei vaihda suuntaa. Siksi kartio siirtyy kerran sivuun ja pysyy paikallaan. Kytkentähetkellä voi kuulua vain napsahdus.
+**Mallivastaus:** Vahvistimen vaihtovirta vaihtaa voiman suuntaa, ja siksi kartio värähtelee. Pariston virta ei vaihda suuntaa. Siksi kartio siirtyy kerran yhteen suuntaan ja jää siihen asentoon. Kytkentähetkellä voi kuulua vain napsahdus.

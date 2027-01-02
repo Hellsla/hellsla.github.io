@@ -372,7 +372,7 @@
         },
         {
           "text": "$x = 2.6\\,\\text{cm} \\cdot \\sin\\left(\\tfrac{2\\pi t}{2.4\\,\\text{s}}\\right)$",
-          "feedback": "The period is $1.2\\,\\text{s}$, because the weight already passes the equilibrium position going up again then. At the time $0.20\\,\\text{s}$ this model would give only $1.3\\,\\text{cm}$."
+          "feedback": "The period is $1.2\\,\\text{s}$, because by that time the weight has again passed the equilibrium position going up. At the time $0.20\\,\\text{s}$ this model would give only $1.3\\,\\text{cm}$."
         }
       ],
       "data": {

@@ -246,4 +246,4 @@ In graph C the distance between the peaks and the troughs is $3.0\,\text{cm}$, s
 **Formula:** $x = A \sin\left(\tfrac{2\pi t}{T}\right) \Rightarrow A = \dfrac{x}{\sin\left(\tfrac{2\pi t}{T}\right)}$
 **Substitution:** The weight passes the equilibrium position going up at the times $0.00\,\text{s}$ and $1.20\,\text{s}$, so $T = 1.20\,\text{s}$. At the time $0.20\,\text{s}$: $A = \dfrac{2.6\,\text{cm}}{\sin 60^\circ} \approx 3.0\,\text{cm}$
 **Model answer:** $x = 3.0\,\text{cm} \cdot \sin\left(\tfrac{2\pi t}{1.2\,\text{s}}\right)$, two significant figures as in the measurements.
-**Reasonableness:** At the time $0.40\,\text{s}$ the model gives $2.6\,\text{cm}$ and at the time $0.80\,\text{s}$ $-2.6\,\text{cm}$, which agree with the measurements.
+**Reasonableness:** At the time $0.40\,\text{s}$ the model gives $2.6\,\text{cm}$, and at the time $0.80\,\text{s}$ it gives $-2.6\,\text{cm}$, which agree with the measurements.
