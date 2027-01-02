@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a5b4ad42e865c39d
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: a5b4ad42e865c39d
 - none
 
 ## Checked
-- Delta (diff read): one sentence in solutions.md (subscript 2 and its wording/LaTeX). No captures opened for this file; judged from the diff; layout check reported passed at 360-1280 px.
+- Delta from ed08cf7642: every changed `mistakes` hint read in the git diff against its task text (language, terms, notation).
+- Rendered at 360 px: ke1-7-L1-04, wrong value 400,36 (KaTeX without errors, fraction readable, no overflow); screenshot opened: fi.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
