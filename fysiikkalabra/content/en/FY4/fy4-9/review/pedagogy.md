@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f4adaac6ffab98a7
+CONTENT-HASH: ab908cfaed46585f
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-delta review, B 1220: fy4-9 [en] lesson: exp-3: ohje nimeää Käynnistä-painikkeen ja kirjaamishetken; painikkeen nimi vastaa simulaatiota. Luettu en-muutos; merkitys on sama kuin suomessa.
+batch delta review: the experiment leads now say to press Set up; stated values match each experiment's initial state and locked list.

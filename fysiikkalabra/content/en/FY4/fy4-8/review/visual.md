@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7f75af52749c0c43
+CONTENT-HASH: 0a5eaca0834dc98d
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta review: new exit-ticket item 3 only, with its answer opened, in fy4-8-open-exit-1280; the equations render, the decimal mark is right, nothing is clipped, the wording reads naturally.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button.

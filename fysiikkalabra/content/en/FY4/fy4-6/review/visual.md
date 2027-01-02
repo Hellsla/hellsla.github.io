@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6087bcd81a1d687b
+CONTENT-HASH: be74f6f388a667bd
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: koe-oikea wording only; diff, plus the Finnish 390 and 1280 px captures of the same component; no English capture opened in this round (no rendering, per the task); the × row name is gone ("with a weight on top").
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button.

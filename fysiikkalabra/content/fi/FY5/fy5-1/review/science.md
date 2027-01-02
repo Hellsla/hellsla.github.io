@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a313dcf3de6207f6
+CONTENT-HASH: 93593b988ec40c19
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: inquiry.json L272: one limiting moment separates the successful and failed attempts on the same nut; agrees with the model values 30 Nm and 80 to 40 Nm (recomputed).
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked. The point of application is still named by d.

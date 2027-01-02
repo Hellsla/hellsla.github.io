@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 137319501fc5b081
+CONTENT-HASH: e5ef273a4f324c0c
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Batch delta review: lesson.md L117: spring constants in a car suspension (tens of kN/m) and a toy (a few N/m) keep their magnitudes.
+batch delta review: every state the changed introductions give after the button was compared with the experiment's `initial` and `locked` values: all agree, and the varied quantity is not locked.

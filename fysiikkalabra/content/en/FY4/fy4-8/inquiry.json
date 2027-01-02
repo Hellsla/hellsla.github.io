@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: mass of the car",
-      "intro": "Test the first prediction. The starting state chooses a starting height of $10\\,\\text{m}$ and a curved track without a resistive force. Change only the mass of the car. Press *Start* each time and record a measurement when the car has stopped.",
+      "intro": "Test the first prediction. Press *Set up*: the starting height is $10\\,\\text{m}$ and the track is curved, with no resistive force. Change only the mass of the car. Press *Start* each time and record a measurement when the car has stopped.",
       "initial": {
         "h1": 10,
         "F": 0,
@@ -186,7 +186,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: resistive force",
-      "intro": "Test the second prediction. The starting state chooses a starting height of $10\\,\\text{m}$, a mass of $400\\,\\text{kg}$ and a curved track. Change only the resistive force $F_\\text{res}$, for example to the values $0$, $100$ and $200\\,\\text{N}$. Press *Start* each time and record a measurement when the car has stopped. For each row calculate the product $F_\\text{res}\\,s$ and compare it with the change in mechanical energy.",
+      "intro": "Test the second prediction. Press *Set up*: the starting height is $10\\,\\text{m}$, the mass is $400\\,\\text{kg}$ and the track is curved. Change only the resistive force $F_\\text{res}$, for example to the values $0$, $100$ and $200\\,\\text{N}$. Press *Start* each time and record a measurement when the car has stopped. For each row calculate the product $F_\\text{res}\\,s$ and compare it with the change in mechanical energy.",
       "initial": {
         "h1": 10,
         "m": "400",
@@ -269,7 +269,7 @@
       "type": "experiment",
       "title": "Experiment 3: shape of the track",
       "optional": true,
-      "intro": "Test the third prediction. The starting state chooses a starting height of $10\\,\\text{m}$, a mass of $400\\,\\text{kg}$ and a resistive force of $0\\,\\text{N}$. Change only the shape of the track. Press *Start* and record a measurement on both tracks.",
+      "intro": "Test the third prediction. Press *Set up*: the starting height is $10\\,\\text{m}$, the mass is $400\\,\\text{kg}$ and the resistive force is $0\\,\\text{N}$. Change only the shape of the track. Press *Start* and record a measurement on both tracks.",
       "initial": {
         "h1": 10,
         "m": "400",

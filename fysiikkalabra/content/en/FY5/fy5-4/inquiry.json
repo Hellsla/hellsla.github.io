@@ -138,7 +138,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: the speed grows",
-      "intro": "Test predictions 1 and 2. The initial state chooses a radius of $50\\,\\text{m}$, a mass of $1500\\,\\text{kg}$ and dry asphalt. Change only the tangential speed $v$. Record a measurement at the speeds $5$, $10$, $15$, $20$, $25$ and $30\\,\\text{m/s}$. At $25$ and $30\\,\\text{m/s}$ also press *Start* and compare how the car moves.",
+      "intro": "Test predictions 1 and 2. Press *Set up*: the radius is $50\\,\\text{m}$, the mass is $1500\\,\\text{kg}$ and the asphalt is dry. Change only the tangential speed $v$. Record a measurement at the speeds $5$, $10$, $15$, $20$, $25$ and $30\\,\\text{m/s}$. At $25$ and $30\\,\\text{m/s}$ also press *Start* and compare how the car moves.",
       "initial": {
         "r": 50,
         "m": "1500",
@@ -217,7 +217,7 @@
       "type": "experiment",
       "title": "Experiment 2: the mass changes",
       "optional": true,
-      "intro": "Test prediction 3. The initial state chooses a radius of $50\\,\\text{m}$, dry asphalt and a speed of $19\\,\\text{m/s}$, which is close to the limit. Change only the mass and record a measurement at all three masses.",
+      "intro": "Test prediction 3. Press *Set up*: the radius is $50\\,\\text{m}$, the asphalt is dry and the speed is $19\\,\\text{m/s}$, which is close to the limit. Change only the mass and record a measurement at all three masses.",
       "initial": {
         "r": 50,
         "pinta": "kuiva",

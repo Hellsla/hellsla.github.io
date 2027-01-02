@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dd5e768be985472d
+CONTENT-HASH: 72d2a90ffba3f683
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- batch delta review: the diff; fy6-1-sim-390, fig-1–9, 13–15-390, fig-row-1280 (on one sheet); own 390 px captures of the changed Conclusion card and of Example 3 with the 12000 feedback, hints and solution open.
+batch delta review: every changed experiment intro at 390 px (exp-*-390-1): wraps cleanly, maths intact, "Press Set up" matches the visible button; figure captures (fig-*-390) for the changed figures and labels: legible, English labels, nothing clipped.
