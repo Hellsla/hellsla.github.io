@@ -45,3 +45,7 @@ screen. The new fy8-6-L2-11 and fy6-6-L2-10 (their branches) were drawn with the
 `scripts/test_home.py` checks a two-column and a seven-column table at 360, 390 and 1280 px.
 
 Pictures at 390 px: `taulukko-ennen-*.png`, `taulukko-jalkeen-*.png`.
+
+The box cost English text about 32 px, and wide inline formulas were clipped at 390 px (run 53255902739: en fy3-9,
+fy6-9, fy7-10, fy14-fotoni, fy14-big-machines). Up to 600 px the box now takes its border and side padding from the
+box around the solution, so its text column is as wide as the other steps'.
