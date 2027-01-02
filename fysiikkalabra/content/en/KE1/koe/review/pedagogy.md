@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a1163fa4020c6f9f
+CONTENT-HASH: aa745440b65c084f
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- "mass percentage(concentrate)" is still understandable next to the Given row, which says "in the concentrate".
 
 ## Checked
 
-All questions, options, keys, rubrics, solutions and graph descriptions against the Finnish: same demand and points, answerable. Judged from source; no page rendered, so 360 px layout (wide data tables, figure type size) and the KaTeX of the model graphs are unverified. Re-checked after fixes: k1 d option, k2 evaporation sentence and common mistake.
+Delta review of the uncommitted changes, judged only for whether a student can still follow them, from the 390 px captures with answers open (selected pages). Calculation and formula blocks broken into more rows read in order, and the values and units are intact. "(concentrate)" in task 5 a is clear from context. Re-checked after fixes: the task 3 a answer is now a sentence with the value (rebuilt page at 390 px); the molar mass rows break before "+" (checked in the source).

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 53baba4ce55aa36c
+CONTENT-HASH: cd18d1a24bd95b17
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- Not part of this change: the task 7 a answer box frames only "NaCl", leaving the fragment ":ssa on 17,1 mol ..." below it.
 
 ## Checked
 
-Clearer Finnish than the original (NOTES.md §12), with explanations added and no step, value or criterion lost. Keys and rubrics unchanged. Judged from source; no page rendered, so 360 px layout (wide data tables, figure type size) and the KaTeX of the model graphs are unverified. Re-checked after fixes: k1 a, b and g are now unambiguous without cueing the key; k2 common mistake.
+Delta review of the uncommitted changes, judged only for whether a student can still follow them, from the 390 px captures with answers open (selected pages). Calculation and formula blocks broken into more rows read in order, and the values and units are intact. Re-checked after fixes: the task 3 a answer is now a sentence with the value (rebuilt page at 390 px); the molar mass rows break before "+" (checked in the source).

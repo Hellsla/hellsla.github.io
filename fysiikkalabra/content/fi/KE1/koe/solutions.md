@@ -110,11 +110,11 @@ Suora piirretään poikkeavankin pisteen kautta tai pisteet yhdistetään murtov
 **Annettu:** kaava $\ce{NaHCO3}$ ja atomimassat jaksollisesta järjestelmästä.
 **Kysytty:** $M(\ce{NaHCO3})$.
 **Periaate:** Moolimassa on atomien moolimassojen summa.
-**Kaava:** $M(\ce{NaHCO3}) = M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot M(\ce{O})$
+**Kaava:** $$\begin{aligned} &M(\ce{NaHCO3}) \\ &= M(\ce{Na}) + M(\ce{H}) \\ &\quad + M(\ce{C}) + 3 \cdot M(\ce{O}) \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{NaHCO3}) &= M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot M(\ce{O}) \\ &= 22{,}99\,\text{g/mol} + 1{,}008\,\text{g/mol} \\ &\quad + 12{,}01\,\text{g/mol} + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 84{,}008\,\text{g/mol} \end{aligned}$$
-**Vastaus:** $M(\ce{NaHCO3}) = 84{,}008\,\text{g/mol}$.
+$$\begin{aligned} &M(\ce{NaHCO3}) \\ &= M(\ce{Na}) + M(\ce{H}) \\ &\quad + M(\ce{C}) + 3 \cdot M(\ce{O}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 1{,}008\,\text{g/mol} \\ &\quad + 12{,}01\,\text{g/mol} \\ &\quad + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 84{,}008\,\text{g/mol} \end{aligned}$$
+**Vastaus:** Ruokasoodan moolimassa on $84{,}008\,\text{g/mol}$.
 **Järkevyys:** Arvo on suurempi kuin pelkän hapen osuus $48\,\text{g/mol}$.
 
 ### b)
@@ -124,7 +124,7 @@ $$\begin{aligned} M(\ce{NaHCO3}) &= M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot
 **Kaava:** $n = \dfrac{m}{M}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= \frac{4{,}20\,\text{g}}{84{,}008\,\text{g/mol}} = 0{,}0499952\,\text{mol} \end{aligned}$$
+$$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= \frac{4{,}20\,\text{g}}{84{,}008\,\text{g/mol}} \\ &= 0{,}0499952\,\text{mol} \end{aligned}$$
 **Vastaus:** $n(\ce{NaHCO3}) = 0{,}0500\,\text{mol}$.
 **Järkevyys:** $4{,}2\,\text{g}$ on noin kahdeskymmenesosa $84\,\text{g}$:sta.
 
@@ -135,8 +135,8 @@ $$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= 
 **Kaava:** $N(\ce{Na+}) = n(\ce{NaHCO3}) \cdot N_\mathrm{A}$ ja $N(\ce{O}) = 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} N(\ce{Na+}) &= n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 0{,}0499952\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 3{,}0107 \cdot 10^{22} \end{aligned}$$
-$$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3 \cdot 0{,}0499952\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 9{,}0321 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} N(\ce{Na+}) &= n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 0{,}0499952\,\text{mol} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 3{,}0107 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3 \cdot 0{,}0499952\,\text{mol} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 9{,}0321 \cdot 10^{22} \end{aligned}$$
 **Vastaus:** Natriumioneja on $3{,}01 \cdot 10^{22}$ ja happiatomeja $9{,}03 \cdot 10^{22}$.
 **Järkevyys:** Happiatomeja on kolme kertaa niin paljon kuin natriumioneja.
 
@@ -147,7 +147,7 @@ $$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3
 **Kaava:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ ja $n = \dfrac{m}{M}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} + 35{,}45\,\text{g/mol} = 58{,}44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$
 $$\begin{aligned} n(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} \\ &= \frac{4{,}20\,\text{g}}{58{,}44\,\text{g/mol}} = 0{,}0719\,\text{mol} \end{aligned}$$
 **Vastaus:** Ruokasuolassa on enemmän natriumioneja, koska sen ainemäärä $0{,}0719\,\text{mol}$ on suurempi kuin ruokasoodan $0{,}0500\,\text{mol}$.
 **Järkevyys:** Pienempi moolimassa antaa samasta massasta suuremman ainemäärän.
@@ -186,12 +186,12 @@ Ionin alkuaine päätellään elektroneista. Ryhmä ja jakso menevät sekaisin.
 **Annettu:** $m(\text{tiiviste}) = 200{,}0\,\text{g}$, glyserolin massaprosentti tiivisteessä $45{,}0\,\%$, $m(\text{vesi}) = 800{,}0\,\text{g}$.
 **Kysytty:** glyserolin massaprosentti liuoksessa.
 **Periaate:** Glyserolin massa ei muutu, kun lisätään vettä, mutta liuoksen massa kasvaa.
-**Kaava:** $m(\ce{C3H8O3}) = \dfrac{\text{massaprosentti}(\text{tiivisteessä})}{100\,\%} \cdot m(\text{tiiviste})$, $m(\text{liuos}) = m(\text{tiiviste}) + m(\text{vesi})$ ja massaprosentti $= \dfrac{m(\ce{C3H8O3})}{m(\text{liuos})} \cdot 100\,\%$
+**Kaava:** $$\begin{aligned} &m(\ce{C3H8O3}) \\ &= \dfrac{\text{massaprosentti}(\text{tiivisteessä})}{100\,\%} \\ &\quad \cdot m(\text{tiiviste}) \end{aligned}$$, $$\begin{aligned} &m(\text{liuos}) \\ &= m(\text{tiiviste}) + m(\text{vesi}) \end{aligned}$$ ja massaprosentti $= \dfrac{m(\ce{C3H8O3})}{m(\text{liuos})} \cdot 100\,\%$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{C3H8O3}) &= \frac{\text{massaprosentti}(\text{tiivisteessä})}{100\,\%} \cdot m(\text{tiiviste}) \\ &= \frac{45{,}0\,\%}{100\,\%} \cdot 200{,}0\,\text{g} = 90{,}0\,\text{g} \end{aligned}$$
-$$\begin{aligned} m(\text{liuos}) &= m(\text{tiiviste}) + m(\text{vesi}) \\ &= 200{,}0\,\text{g} + 800{,}0\,\text{g} = 1000{,}0\,\text{g} \end{aligned}$$
-$$\begin{aligned} \text{massaprosentti}(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{m(\text{liuos})} \cdot 100\,\% \\ &= \frac{90{,}0\,\text{g}}{1000{,}0\,\text{g}} \cdot 100\,\% = 9{,}00\,\% \end{aligned}$$
+$$\begin{aligned} &m(\ce{C3H8O3}) \\ &= \frac{\text{massaprosentti}(\text{tiivisteessä})}{100\,\%} \\ &\quad \cdot m(\text{tiiviste}) \\ &= \frac{45{,}0\,\%}{100\,\%} \cdot 200{,}0\,\text{g} = 90{,}0\,\text{g} \end{aligned}$$
+$$\begin{aligned} &m(\text{liuos}) \\ &= m(\text{tiiviste}) + m(\text{vesi}) \\ &= 200{,}0\,\text{g} + 800{,}0\,\text{g} \\ &= 1000{,}0\,\text{g} \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\ce{C3H8O3}) \\ &= \frac{m(\ce{C3H8O3})}{m(\text{liuos})} \cdot 100\,\% \\ &= \frac{90{,}0\,\text{g}}{1000{,}0\,\text{g}} \cdot 100\,\% = 9{,}00\,\% \end{aligned}$$
 **Vastaus:** Glyserolin massaprosentti liuoksessa on $9{,}00\,\%$.
 **Järkevyys:** Tiivistettä on viidesosa liuoksesta, joten prosenttikin on viidesosa $45\,\%$:sta.
 
@@ -199,12 +199,12 @@ $$\begin{aligned} \text{massaprosentti}(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{m(
 **Annettu:** $m(\ce{C3H8O3}) = 90{,}0\,\text{g}$, $m(\text{liuos}) = 1000{,}0\,\text{g}$, tiheys $1{,}02\,\text{g/}\textsf{ml}$ ja atomimassat jaksollisesta järjestelmästä.
 **Kysytty:** $c(\ce{C3H8O3})$.
 **Periaate:** Konsentraatio on liuenneen aineen ainemäärä liuoksen tilavuutta kohti.
-**Kaava:** $V = \dfrac{m(\text{liuos})}{\rho}$, missä $\rho$ on tiheys, $M(\ce{C3H8O3}) = 3 \cdot M(\ce{C}) + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O})$ ja $c = \dfrac{m}{M \cdot V}$
+**Kaava:** $V = \dfrac{m(\text{liuos})}{\rho}$, missä $\rho$ on tiheys, $$\begin{aligned} &M(\ce{C3H8O3}) \\ &= 3 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \end{aligned}$$ ja $c = \dfrac{m}{M \cdot V}$
 **Muunnokset:** $V$ muunnetaan millilitroista litroiksi.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{C3H8O3}) &= 3 \cdot M(\ce{C}) + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \\ &= 3 \cdot 12{,}01\,\text{g/mol} + 8 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 92{,}094\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} V &= \frac{m(\text{liuos})}{\rho} = \frac{1000{,}0\,\text{g}}{1{,}02\,\text{g/}\textsf{ml}} \\ &= 980{,}39\,\textsf{ml} = 0{,}98039\,\textsf{l} \end{aligned}$$
-$$\begin{aligned} c(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{M(\ce{C3H8O3}) \cdot V} \\ &= \frac{90{,}0\,\text{g}}{92{,}094\,\text{g/mol} \cdot 0{,}98039\,\textsf{l}} = 0{,}9968\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &M(\ce{C3H8O3}) \\ &= 3 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \\ &= 3 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 8 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 3 \cdot 16{,}00\,\text{g/mol} \\ &= 92{,}094\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &V \\ &= \frac{m(\text{liuos})}{\rho} = \frac{1000{,}0\,\text{g}}{1{,}02\,\text{g/}\textsf{ml}} \\ &= 980{,}39\,\textsf{ml} = 0{,}98039\,\textsf{l} \end{aligned}$$
+$$\begin{aligned} c(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{M(\ce{C3H8O3}) \cdot V} \\ &= \frac{90{,}0\,\text{g}}{92{,}094\,\text{g/mol} \cdot 0{,}98039\,\textsf{l}} \\ &= 0{,}9968\,\text{mol/}\textsf{l} \end{aligned}$$
 **Vastaus:** $c(\ce{C3H8O3}) = 0{,}997\,\text{mol/}\textsf{l}$, kolme merkitsevää numeroa kuten massassa $90{,}0\,\text{g}$ ja tiheydessä.
 **Järkevyys:** $90\,\text{g}$ glyserolia on vajaa mooli, ja liuosta on vajaa litra.
 
@@ -282,8 +282,8 @@ Massaprosentin nimittäjäksi otetaan pelkkä veden massa. Konsentraatio lasketa
 **Kaava:** $n = cV$, $n = \dfrac{m}{M}$ eli $m = cVM$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{C12H22O11}) &= 12 \cdot M(\ce{C}) + 22 \cdot M(\ce{H}) + 11 \cdot M(\ce{O}) \\ &= 12 \cdot 12{,}01\,\text{g/mol} + 22 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 11 \cdot 16{,}00\,\text{g/mol} \\ &= 342{,}296\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0{,}34\,\text{mol/}\textsf{l} \cdot 0{,}33\,\textsf{l} \cdot 342{,}296\,\text{g/mol} \\ &= 38{,}41\,\text{g} \end{aligned}$$
+$$\begin{aligned} &M(\ce{C12H22O11}) \\ &= 12 \cdot M(\ce{C}) \\ &\quad + 22 \cdot M(\ce{H}) + 11 \cdot M(\ce{O}) \\ &= 12 \cdot 12{,}01\,\text{g/mol} \\ &\quad + 22 \cdot 1{,}008\,\text{g/mol} \\ &\quad + 11 \cdot 16{,}00\,\text{g/mol} \\ &= 342{,}296\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &m(\ce{C12H22O11}) \\ &= c(\ce{C12H22O11}) \\ &\quad \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0{,}34\,\text{mol/}\textsf{l} \cdot 0{,}33\,\textsf{l} \\ &\quad \cdot 342{,}296\,\text{g/mol} \\ &= 38{,}41\,\text{g} \end{aligned}$$
 **Vastaus:** Tölkissä on noin $38\,\text{g}$ sakkaroosia, kaksi merkitsevää numeroa kuten konsentraatiossa $0{,}34\,\text{mol/}\textsf{l}$.
 **Järkevyys:** $0{,}34\,\text{mol/}\textsf{l}$ vastaa noin $116\,\text{g}$ litrassa, ja kolmasosa siitä on noin $38\,\text{g}$.
 
@@ -294,8 +294,8 @@ $$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12
 **Kaava:** $m = cVM$ ja massaprosentti $= \dfrac{m(\ce{C12H22O11})}{m(\text{juoma})} \cdot 100\,\%$
 **Muunnokset:** $50{,}0\,\textsf{ml} = 0{,}0500\,\textsf{l}$.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0{,}34\,\text{mol/}\textsf{l} \cdot 0{,}0500\,\textsf{l} \cdot 342{,}296\,\text{g/mol} = 5{,}819\,\text{g} \end{aligned}$$
-$$\begin{aligned} \text{massaprosentti}(\ce{C12H22O11}) &= \frac{m(\ce{C12H22O11})}{m(\text{juoma})} \cdot 100\,\% \\ &= \frac{5{,}819\,\text{g}}{52{,}17\,\text{g}} \cdot 100\,\% = 11{,}15\,\% \end{aligned}$$
+$$\begin{aligned} &m(\ce{C12H22O11}) \\ &= c(\ce{C12H22O11}) \\ &\quad \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0{,}34\,\text{mol/}\textsf{l} \cdot 0{,}0500\,\textsf{l} \\ &\quad \cdot 342{,}296\,\text{g/mol} \\ &= 5{,}819\,\text{g} \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\ce{C12H22O11}) \\ &= \frac{m(\ce{C12H22O11})}{m(\text{juoma})} \cdot 100\,\% \\ &= \frac{5{,}819\,\text{g}}{52{,}17\,\text{g}} \cdot 100\,\% = 11{,}15\,\% \end{aligned}$$
 **Vastaus:** Massaprosentti on noin $11\,\%$.
 **Järkevyys:** Noin kymmenesosa juoman massasta on sokeria.
 
@@ -313,13 +313,13 @@ Massaprosenttiin käytetään liuoksen tilavuutta massan sijasta. Suora piirret�
 **Annettu:** $m = 1{,}00\,\text{kg} = 1000\,\text{g}$ kumpaakin.
 **Kysytty:** $M(\ce{NaCl})$, $M(\ce{CaCl2})$ ja $n(\ce{Cl-})$.
 **Periaate:** Yhdessä $\ce{NaCl}$-kaavayksikössä on yksi ja $\ce{CaCl2}$-kaavayksikössä kaksi $\ce{Cl-}$-ionia.
-**Kaava:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$, $M(\ce{CaCl2}) = M(\ce{Ca}) + 2 \cdot M(\ce{Cl})$ ja $n = \dfrac{m}{M}$
+**Kaava:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$, $$\begin{aligned} &M(\ce{CaCl2}) \\ &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \end{aligned}$$ ja $n = \dfrac{m}{M}$
 **Muunnokset:** $1{,}00\,\text{kg} = 1000\,\text{g}$.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} + 35{,}45\,\text{g/mol} = 58{,}44\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} M(\ce{CaCl2}) &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \\ &= 40{,}08\,\text{g/mol} + 2 \cdot 35{,}45\,\text{g/mol} = 110{,}98\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} = \frac{1000\,\text{g}}{58{,}44\,\text{g/mol}} = 17{,}11\,\text{mol} \\ n(\ce{Cl-}) &= n(\ce{NaCl}) = 17{,}11\,\text{mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1000\,\text{g}}{110{,}98\,\text{g/mol}} = 9{,}01063\,\text{mol} \\ n(\ce{Cl-}) &= 2 \cdot n(\ce{CaCl2}) = 2 \cdot 9{,}01063\,\text{mol} = 18{,}02\,\text{mol} \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &M(\ce{CaCl2}) \\ &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \\ &= 40{,}08\,\text{g/mol} \\ &\quad + 2 \cdot 35{,}45\,\text{g/mol} \\ &= 110{,}98\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &n(\ce{NaCl}) \\ &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} = \frac{1000\,\text{g}}{58{,}44\,\text{g/mol}} \\ &= 17{,}11\,\text{mol} \\ &n(\ce{Cl-}) \\ &= n(\ce{NaCl}) = 17{,}11\,\text{mol} \end{aligned}$$
+$$\begin{aligned} &n(\ce{CaCl2}) \\ &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1000\,\text{g}}{110{,}98\,\text{g/mol}} \\ &= 9{,}01063\,\text{mol} \\ &n(\ce{Cl-}) \\ &= 2 \cdot n(\ce{CaCl2}) \\ &= 2 \cdot 9{,}01063\,\text{mol} \\ &= 18{,}02\,\text{mol} \end{aligned}$$
 **Vastaus:** $\ce{NaCl}$:ssa on $17{,}1\,\text{mol}$ ja $\ce{CaCl2}$:ssa $18{,}0\,\text{mol}$ kloridi-ioneja kilogrammaa kohti.
 **Järkevyys:** Kalsiumkloridin moolimassa on lähes kaksinkertainen, mutta siinä on kaksi kloridi-ionia, joten tulokset ovat lähellä toisiaan.
 
@@ -327,11 +327,11 @@ $$\begin{aligned} n(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1
 **Annettu:** $V = 1{,}00\,\textsf{l}$, $m(\text{liuos}) = 1{,}18\,\text{kg}$, kalsiumkloridin massaprosentti $20{,}0\,\%$.
 **Kysytty:** $c(\ce{CaCl2})$.
 **Periaate:** Massaprosentista saadaan suolan massa, siitä ainemäärä ja ainemäärästä konsentraatio.
-**Kaava:** $m(\ce{CaCl2}) = \dfrac{\text{massaprosentti}(\ce{CaCl2})}{100\,\%} \cdot m(\text{liuos})$ ja $c = \dfrac{m}{M \cdot V}$
+**Kaava:** $$\begin{aligned} &m(\ce{CaCl2}) \\ &= \dfrac{\text{massaprosentti}(\ce{CaCl2})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \end{aligned}$$ ja $c = \dfrac{m}{M \cdot V}$
 **Muunnokset:** $1{,}18\,\text{kg} = 1180\,\text{g}$.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{CaCl2}) &= \frac{\text{massaprosentti}(\ce{CaCl2})}{100\,\%} \cdot m(\text{liuos}) \\ &= \frac{20{,}0\,\%}{100\,\%} \cdot 1180\,\text{g} = 236\,\text{g} \end{aligned}$$
-$$\begin{aligned} c(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2}) \cdot V} \\ &= \frac{236\,\text{g}}{110{,}98\,\text{g/mol} \cdot 1{,}00\,\textsf{l}} = 2{,}127\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &m(\ce{CaCl2}) \\ &= \frac{\text{massaprosentti}(\ce{CaCl2})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \\ &= \frac{20{,}0\,\%}{100\,\%} \cdot 1180\,\text{g} = 236\,\text{g} \end{aligned}$$
+$$\begin{aligned} c(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2}) \cdot V} \\ &= \frac{236\,\text{g}}{110{,}98\,\text{g/mol} \cdot 1{,}00\,\textsf{l}} \\ &= 2{,}127\,\text{mol/}\textsf{l} \end{aligned}$$
 **Vastaus:** $c(\ce{CaCl2}) = 2{,}13\,\text{mol/}\textsf{l}$.
 **Järkevyys:** Litrassa on $236\,\text{g}$ suolaa, ja kahden moolin massa on noin $222\,\text{g}$.
 

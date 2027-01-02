@@ -62,9 +62,9 @@ def erottelu():
     # bowl with the mixture
     f.path("M30,40 H400 Q392,240 215,240 Q38,240 30,40 Z", GLASS, INK, 3)
     # a heap resting on the bottom: bottom row first, so the upper pieces overlap the lower ones
-    for x, y, l, shape, turn in ((178, 214, "B", "square", -12), (222, 216, "A", "round", 0), (258, 207, "C", "tri", 14),
-                                 (122, 190, "C", "tri", -34), (160, 180, "A", "round", 0), (210, 182, "B", "square", 24),
-                                 (260, 178, "A", "round", 0), (306, 184, "B", "square", -28), (220, 145, "C", "tri", -18)):
+    for x, y, l, shape, turn in ((172, 214, "B", "square", -12), (222, 216, "A", "round", 0), (266, 210, "C", "tri", 14),
+                                 (122, 190, "C", "tri", -34), (160, 180, "A", "round", 0), (208, 176, "B", "square", 24),
+                                 (260, 178, "A", "round", 0), (306, 184, "B", "square", -28), (222, 134, "C", "tri", -18)):
         f.add(f'<g transform="rotate({turn} {x} {y})">'); piece(f, x, y, l, shape); f.add("</g>")
     for x, y, turn in ((140, 162, -30), (188, 152, 12), (258, 148, -14), (300, 154, 32)):
         f.add(f'<g transform="rotate({turn} {x} {y})">'); staple(f, x, y); f.add("</g>")

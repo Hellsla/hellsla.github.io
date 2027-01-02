@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cd50022852c1c609
+CONTENT-HASH: 4e174659f0fb1487
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- Not part of this change: the task 7 a answer box frames only "NaCl", leaving the fragment ":ssa on 17,1 mol ..." below it.
 
 ## Checked
 
-Multiple choice covers chapters 1-8 with one defensible key each and plausible distractors; its new Yleisiä virheitä are real. Graph tasks k2 and k6: data, reading tolerances and follow-on ranges are consistent. Points sum to 70 under the choice rules. Rubric ticks observable and match the questions; model graphs and descriptions checked in figures.py. Judged from source; no page rendered, so 360 px layout (wide data tables, figure type size) and the KaTeX of the model graphs are unverified. Re-checked after the fix to the k2 common mistake.
+Delta review of the uncommitted changes, judged only for whether a student can still follow them, from the 390 px captures with answers open (selected pages). Calculation and formula blocks broken into more rows read in order, and the values and units are intact. Re-checked after fixes: the task 3 a answer is now a sentence with the value (rebuilt page at 390 px); the molar mass rows break before "+" (checked in the source).

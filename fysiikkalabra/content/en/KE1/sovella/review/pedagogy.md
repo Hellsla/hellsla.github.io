@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: afc7feae480e1e67
+CONTENT-HASH: 06204c6cf4ddcc11
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- Not part of this change: the task 8 answer boxes ("7.20 kg", "1.27 kg") leave the fragments "Of salt ..." below them.
 
 ## Checked
 
-Tasks, rubrics, solutions and figure translations: same demand and points as the Finnish, clear English; label and cylinder texts read correctly. Decimal points and the common-mistakes heading are handled by the build. Judged from source; no page rendered, so 360 px layout (wide data tables, figure type size) and the KaTeX of the model graphs are unverified. Re-checked after fixes: s8 title, 4 c, 5 e, the POISON CENTER/doctor label and the moved 5 a time axis.
+Delta review of the uncommitted changes, judged only for whether a student can still follow them, from the 390 px captures with answers open (selected pages). Calculation blocks broken into more rows read in order with each step intact; the safety-label quote is split line by line; all nine pieces and their letters in the task 6 figure are legible.

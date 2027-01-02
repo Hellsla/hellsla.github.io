@@ -65,3 +65,17 @@ Nämä ovat jaettuja tiedostoja (sääntö 3): ne tehdään omassa PR:ssään yk
 4. **Turvalauseke P310, englanti:** ”Immediately call a POISON CENTER/doctor.” Sanamuotoa ei ole tarkistettu CLP-asetuksesta: legislation.gov.uk vastasi virheellä 503.
 5. **Pois jätetty:** monivalintojen ”(luku N)” -merkinnät; kertausluku tulee `koe_kertaus.json`:sta.
 6. **Kuva:** tehtävän 5 kuvaajan aika-akseli on arvon −1 kohdalla, jotta vaakasuora käyrä ei peity akselin alle.
+
+## Sivujen kuvat ja rivitys 360 px:llä (2027-01-02)
+
+`sivut/`: rakennetut sivut haaran `claude/125-ke1-rutiinit` (PR #2295, commit 08593444f) päällä, fi/en/fi-easy, 390 ja 1280 px; `-auki` = mallivastaukset auki. 1280 px:n kuvat on pienennetty puoleen.
+
+Hyväksytyn tekstin jälkeiset muutokset, joilla sivut mahtuvat 360 px:n näytölle (`check_layout.py` läpäisee 360 ja 390 px):
+- Laskurivit on katkaistu useammalle riville; merkit, luvut ja yksiköt ovat samat.
+- Koe 3 a, vastaus: "$M(\ce{NaHCO3}) = …$" → "Ruokasoodan moolimassa on …" (en "The molar mass of baking soda is …").
+- Koe 5, en: "(in the concentrate)" → "(concentrate)".
+- Sovella 1, etiketin lainaus: kappalejako ja rivinvaihtokohdat; sanamuoto ennallaan.
+- Sovella 6, kuva: neljän kappaleen paikkaa siirretty.
+
+Huomio: vastauslaatikko kehystää vain virkkeen ensimmäisen kaavan (esim. koe 7 a, "NaCl" erillään); tämä on yhteisen sivupohjan käytös, jota tässä PR:ssä ei muutettu.
+

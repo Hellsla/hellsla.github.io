@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a1163fa4020c6f9f
+CONTENT-HASH: aa745440b65c084f
 
 ## Blocking
 None.
 
 ## Polish
-- `ke1-k2-graph`: the reading (40.0 ml; 1.40 g) lies under the data point (40.0; 1.39), so it looks like a reading of the point, not of the line. Optional.
+- `ke1-k2-graph` (from the earlier review, unchanged): the reading (40.0 ml; 1.40 g) lies under the data point (40.0; 1.39), so it looks like a reading of the point, not of the line. Optional.
 
 ## Checked
-- Numbers, option order, correct index, answers, units and points equal the Finnish ones (script).
-- Earlier blocking finding fixed: K3 now says the evaporation is done at school, as in Finnish. The changed wording needs the teacher's approval, which this review does not give.
-- K1 and K2 mean the same as the Finnish. Criterion 2 of ke1-k2 c now compares with the line; the changed option of ke1-k1 d means the same as the Finnish.
-- The changed common mistake of ke1-k2 (the mass of salt is not calculated per litre) is correct and fits the solution of part d.
-- Graphs k2 and k6: points match the tables; k2 fit 34.9 g per litre, k6 reading 0.344 mol/l.
-- Not checked: finished page layout.
+- Delta review: only the changes since the reviewed content a1163fa4020c6f9f were checked; the findings of that review (PASS) still hold for the rest.
+- Solutions: with the row breaks and alignment marks removed, every sign, number, unit and symbol is the same and in the same order as before (script); the only differences are the changes named below.
+- The number rows of the calculation blocks were evaluated again; each agrees with its result.
+- `ke1-k3` a: the answer now reads "The molar mass of baking soda is 84.008 g/mol"; same value, correct (NaHCO3).
+- Molar masses of C3H8O3 (formula and calculation) and C12H22O11: the rows now break before the `+`, so each term stays together; the earlier polish item is fixed.
+- `ke1-k5`: "mass percentage (in the concentrate)" is now "mass percentage (concentrate)", in the formula and the calculation alike; the meaning is unchanged (45.0 % of the concentrate).
+- tasks.json is unchanged.
+- Not checked: finished page layout. This review does not give the teacher's approval of safety texts.

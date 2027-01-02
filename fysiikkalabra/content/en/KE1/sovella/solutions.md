@@ -15,10 +15,10 @@
 **Find:** $m(\ce{NaOH})$ in grams.
 **Principle:** The mass percentage tells what share of the mass of the product is sodium hydroxide.
 **Formula:**
-$$m(\ce{NaOH}) = \frac{\text{mass percentage}(\ce{NaOH})}{100\,\%} \cdot m(\text{product})$$
+$$\begin{aligned} &m(\ce{NaOH}) \\ &= \frac{\text{mass percentage}(\ce{NaOH})}{100\,\%} \\ &\quad \cdot m(\text{product}) \end{aligned}$$
 **Conversions:** $2.5\,\text{kg} = 2500\,\text{g}$.
 **Substitution:**
-$$\begin{aligned} m(\ce{NaOH}) &= \frac{\text{mass percentage}(\ce{NaOH})}{100\,\%} \cdot m(\text{product}) \\ &= \frac{4.0\,\%}{100\,\%} \cdot 2500\,\text{g} \\ &= 100\,\text{g} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaOH}) \\ &= \frac{\text{mass percentage}(\ce{NaOH})}{100\,\%} \\ &\quad \cdot m(\text{product}) \\ &= \frac{4.0\,\%}{100\,\%} \cdot 2500\,\text{g} \\ &= 100\,\text{g} \end{aligned}$$
 **Answer:** The package contains $100\,\text{g}$, that is, $0.10\,\text{kg}$, of sodium hydroxide, two significant figures as in the mass percentage $4.0\,\%$.
 **Reasonableness:** Four per cent of $2500$ grams is $100$ grams.
 
@@ -234,13 +234,13 @@ Clear water is considered a pure substance. The freezing temperature is confused
 **Find:** mass percentages.
 **Principle:** The mass percentage is the share of the mass of the substance in the mass of the sample.
 **Formula:**
-$$\text{mass percentage}(\text{substance}) = \frac{m(\text{substance})}{m(\text{sample})} \cdot 100\,\%$$
+$$\begin{aligned} &\text{mass percentage}(\text{substance}) \\ &= \frac{m(\text{substance})}{m(\text{sample})} \cdot 100\,\% \end{aligned}$$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} \text{mass percentage}(\text{staples}) &= \frac{m(\text{staples})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{12.4\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 2.48\,\% \end{aligned}$$
-$$\begin{aligned} \text{mass percentage}(\text{A}) &= \frac{m(\text{A})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{231.0\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 46.20\,\% \end{aligned}$$
-$$\begin{aligned} \text{mass percentage}(\text{B}) &= \frac{m(\text{B})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{158.5\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 31.70\,\% \end{aligned}$$
-$$\begin{aligned} \text{mass percentage}(\text{C}) &= \frac{m(\text{C})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{96.1\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 19.22\,\% \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\text{staples}) \\ &= \frac{m(\text{staples})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{12.4\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 2.48\,\% \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\text{A}) \\ &= \frac{m(\text{A})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{231.0\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 46.20\,\% \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\text{B}) \\ &= \frac{m(\text{B})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{158.5\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 31.70\,\% \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\text{C}) \\ &= \frac{m(\text{C})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{96.1\,\text{g}}{500.0\,\text{g}} \cdot 100\,\% = 19.22\,\% \end{aligned}$$
 **Answer:** staples $2.48\,\%$, A $46.20\,\%$, B $31.70\,\%$ and C $19.2\,\%$: three significant figures for the staples and C, four for A and B, as in the weighed masses.
 **Reasonableness:** The shares add up to $99.6\,\%$, which corresponds to the sum of the masses, $498.0\,\text{g}$.
 
@@ -320,9 +320,9 @@ Only one liquid is used, so two plastics remain mixed. The sum of the separated 
 **Formula:** $M(\ce{CO2}) = M(\ce{C}) + 2 \cdot M(\ce{O})$, $n = \dfrac{m}{M}$ and $N = n \cdot N_\mathrm{A}$.
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} M(\ce{CO2}) &= M(\ce{C}) + 2 \cdot M(\ce{O}) \\ &= 12.01\,\text{g/mol} + 2 \cdot 16.00\,\text{g/mol} \\ &= 44.01\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{CO2}) &= \frac{m(\ce{CO2})}{M(\ce{CO2})} \\ &= \frac{7.0\,\text{g}}{44.01\,\text{g/mol}} = 0.159055\,\text{mol} \end{aligned}$$
-$$\begin{aligned} N(\ce{CO2}) &= n(\ce{CO2}) \cdot N_\mathrm{A} \\ &= 0.159055\,\text{mol} \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 9.578 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} M(\ce{CO2}) &= M(\ce{C}) + 2 \cdot M(\ce{O}) \\ &= 12.01\,\text{g/mol} \\ &\quad + 2 \cdot 16.00\,\text{g/mol} \\ &= 44.01\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} n(\ce{CO2}) &= \frac{m(\ce{CO2})}{M(\ce{CO2})} \\ &= \frac{7.0\,\text{g}}{44.01\,\text{g/mol}} \\ &= 0.159055\,\text{mol} \end{aligned}$$
+$$\begin{aligned} N(\ce{CO2}) &= n(\ce{CO2}) \cdot N_\mathrm{A} \\ &= 0.159055\,\text{mol} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 9.578 \cdot 10^{22} \end{aligned}$$
 **Answer:** About $9.6 \cdot 10^{22}$ carbon dioxide molecules, two significant figures as in the consumption $7.0\,\text{g}$.
 **Reasonableness:** $7\,\text{g}$ of carbon dioxide is about a sixth of a mole, and a sixth of $6 \cdot 10^{23}$ is $1 \cdot 10^{23}$.
 
@@ -345,11 +345,11 @@ The whole mass of the cylinder is used as the mass of carbon dioxide. $20.7$ bot
 **Given:** $m(\text{solution}) = 40.0\,\text{kg}$, mass percentage(NaCl) $= 18.0\,\%$.
 **Find:** $m(\ce{NaCl})$ and $m(\ce{H2O})$.
 **Principle:** The mass percentage is calculated from the mass of the whole solution.
-**Formula:** $m(\ce{NaCl}) = \dfrac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \cdot m(\text{solution})$ and $m(\ce{H2O}) = m(\text{solution}) - m(\ce{NaCl})$.
+**Formula:** $$\begin{aligned} &m(\ce{NaCl}) \\ &= \dfrac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \end{aligned}$$ and $$\begin{aligned} &m(\ce{H2O}) \\ &= m(\text{solution}) - m(\ce{NaCl}) \end{aligned}$$.
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} m(\ce{NaCl}) &= \frac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \cdot m(\text{solution}) \\ &= \frac{18.0\,\%}{100\,\%} \cdot 40.0\,\text{kg} = 7.20\,\text{kg} \end{aligned}$$
-$$\begin{aligned} m(\ce{H2O}) &= m(\text{solution}) - m(\ce{NaCl}) \\ &= 40.0\,\text{kg} - 7.20\,\text{kg} = 32.8\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \\ &= \frac{18.0\,\%}{100\,\%} \cdot 40.0\,\text{kg} = 7.20\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{H2O}) \\ &= m(\text{solution}) - m(\ce{NaCl}) \\ &= 40.0\,\text{kg} - 7.20\,\text{kg} = 32.8\,\text{kg} \end{aligned}$$
 **Answer:** $7.20\,\text{kg}$ of salt and $32.8\,\text{kg}$ of water are needed.
 **Reasonableness:** The masses of salt and water add up to $40.0\,\text{kg}$.
 
@@ -357,12 +357,12 @@ $$\begin{aligned} m(\ce{H2O}) &= m(\text{solution}) - m(\ce{NaCl}) \\ &= 40.0\,\
 **Given:** $V = 25.0\,\textsf{ml}$, $m(\text{sample}) = 27.9\,\text{g}$, $m(\ce{NaCl}) = 4.27\,\text{g}$, $M(\ce{Na}) = 22.99\,\text{g/mol}$, $M(\ce{Cl}) = 35.45\,\text{g/mol}$.
 **Find:** the mass percentage and the concentration $c(\ce{NaCl})$.
 **Principle:** In evaporation the solid solute is left behind. The concentration of the sample is the same as that of the whole brine.
-**Formula:** $\text{mass percentage}(\ce{NaCl}) = \dfrac{m(\ce{NaCl})}{m(\text{sample})} \cdot 100\,\%$, $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ and $c(\ce{NaCl}) = \dfrac{n(\ce{NaCl})}{V} = \dfrac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V}$.
+**Formula:** $$\begin{aligned} &\text{mass percentage}(\ce{NaCl}) \\ &= \dfrac{m(\ce{NaCl})}{m(\text{sample})} \cdot 100\,\% \end{aligned}$$, $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ and $$\begin{aligned} &c(\ce{NaCl}) \\ &= \dfrac{n(\ce{NaCl})}{V} = \dfrac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \end{aligned}$$.
 **Conversions:** $25.0\,\textsf{ml} = 0.0250\,\textsf{l}$.
 **Substitution:**
-$$\begin{aligned} \text{mass percentage}(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{4.27\,\text{g}}{27.9\,\text{g}} \cdot 100\,\% = 15.3047\,\% \end{aligned}$$
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} + 35.45\,\text{g/mol} \\ &= 58.44\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \\ &= \frac{4.27\,\text{g}}{58.44\,\text{g/mol} \cdot 0.0250\,\textsf{l}} = 2.923\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\ce{NaCl}) \\ &= \frac{m(\ce{NaCl})}{m(\text{sample})} \cdot 100\,\% \\ &= \frac{4.27\,\text{g}}{27.9\,\text{g}} \cdot 100\,\% \\ &= 15.3047\,\% \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} \\ &\quad + 35.45\,\text{g/mol} \\ &= 58.44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &c(\ce{NaCl}) \\ &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \\ &= \frac{4.27\,\text{g}}{58.44\,\text{g/mol} \cdot 0.0250\,\textsf{l}} \\ &= 2.923\,\text{mol/}\textsf{l} \end{aligned}$$
 **Answer:** The mass percentage is $15.3\,\%$ and the concentration $2.92\,\text{mol/}\textsf{l}$, three significant figures as in the masses and volume of the sample.
 **Reasonableness:** The mass percentage is smaller than the $18.0\,\%$ of the instructions, which fits the brine having become more dilute.
 
@@ -370,10 +370,10 @@ $$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M
 **Given:** $m(\text{solution}) = 38.5\,\text{kg}$, mass percentage now $15.3047\,\%$.
 **Find:** the mass of salt in the brine now.
 **Principle:** The mass percentage tells what share of the mass of the brine is salt.
-**Formula:** $m(\ce{NaCl}) = \dfrac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \cdot m(\text{solution})$
+**Formula:** $$\begin{aligned} &m(\ce{NaCl}) \\ &= \dfrac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \end{aligned}$$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} m(\ce{NaCl}) &= \frac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \cdot m(\text{solution}) \\ &= \frac{15.3047\,\%}{100\,\%} \cdot 38.5\,\text{kg} = 5.8923\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{mass percentage}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \\ &= \frac{15.3047\,\%}{100\,\%} \cdot 38.5\,\text{kg} \\ &= 5.8923\,\text{kg} \end{aligned}$$
 **Answer:** There is now $5.89\,\text{kg}$ of salt in the brine, three significant figures as in the results for the sample.
 **Reasonableness:** The salt is a little under a sixth of the mass of the brine.
 
@@ -386,7 +386,7 @@ $$\frac{m(\ce{NaCl}) + x}{m(\text{solution}) + x} = \dfrac{\text{target}}{100\,\
 from which $x = \dfrac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}}$.
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} x &= \frac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}} \\ &= \frac{0.180 \cdot 38.5\,\text{kg} - 5.8923\,\text{kg}}{0.820} = 1.2655\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &x \\ &= \frac{\dfrac{\text{target}}{100\,\%} \cdot m(\text{solution}) - m(\ce{NaCl})}{1 - \dfrac{\text{target}}{100\,\%}} \\ &= \frac{0.180 \cdot 38.5\,\text{kg} - 5.8923\,\text{kg}}{0.820} \\ &= 1.2655\,\text{kg} \end{aligned}$$
 **Answer:** $1.27\,\text{kg}$ of salt is added, three significant figures as in the results for the sample.
 **Reasonableness:** After the addition there is $7.16\,\text{kg}$ of salt and $39.8\,\text{kg}$ of brine, and $7.16 : 39.8 \approx 0.180$.
 

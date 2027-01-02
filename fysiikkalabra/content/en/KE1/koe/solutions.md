@@ -110,11 +110,11 @@ The line is drawn through the deviating point as well, or the points are joined 
 **Given:** the formula $\ce{NaHCO3}$ and the atomic masses from the periodic table.
 **Find:** $M(\ce{NaHCO3})$.
 **Principle:** The molar mass is the sum of the molar masses of the atoms.
-**Formula:** $M(\ce{NaHCO3}) = M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot M(\ce{O})$
+**Formula:** $$\begin{aligned} &M(\ce{NaHCO3}) \\ &= M(\ce{Na}) + M(\ce{H}) \\ &\quad + M(\ce{C}) + 3 \cdot M(\ce{O}) \end{aligned}$$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} M(\ce{NaHCO3}) &= M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot M(\ce{O}) \\ &= 22.99\,\text{g/mol} + 1.008\,\text{g/mol} \\ &\quad + 12.01\,\text{g/mol} + 3 \cdot 16.00\,\text{g/mol} \\ &= 84.008\,\text{g/mol} \end{aligned}$$
-**Answer:** $M(\ce{NaHCO3}) = 84.008\,\text{g/mol}$.
+$$\begin{aligned} &M(\ce{NaHCO3}) \\ &= M(\ce{Na}) + M(\ce{H}) \\ &\quad + M(\ce{C}) + 3 \cdot M(\ce{O}) \\ &= 22.99\,\text{g/mol} \\ &\quad + 1.008\,\text{g/mol} \\ &\quad + 12.01\,\text{g/mol} \\ &\quad + 3 \cdot 16.00\,\text{g/mol} \\ &= 84.008\,\text{g/mol} \end{aligned}$$
+**Answer:** The molar mass of baking soda is $84.008\,\text{g/mol}$.
 **Reasonableness:** The value is greater than the share of the oxygen alone, $48\,\text{g/mol}$.
 
 ### b)
@@ -124,7 +124,7 @@ $$\begin{aligned} M(\ce{NaHCO3}) &= M(\ce{Na}) + M(\ce{H}) + M(\ce{C}) + 3 \cdot
 **Formula:** $n = \dfrac{m}{M}$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= \frac{4.20\,\text{g}}{84.008\,\text{g/mol}} = 0.0499952\,\text{mol} \end{aligned}$$
+$$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= \frac{4.20\,\text{g}}{84.008\,\text{g/mol}} \\ &= 0.0499952\,\text{mol} \end{aligned}$$
 **Answer:** $n(\ce{NaHCO3}) = 0.0500\,\text{mol}$.
 **Reasonableness:** $4.2\,\text{g}$ is about a twentieth of $84\,\text{g}$.
 
@@ -135,8 +135,8 @@ $$\begin{aligned} n(\ce{NaHCO3}) &= \frac{m(\ce{NaHCO3})}{M(\ce{NaHCO3})} \\ &= 
 **Formula:** $N(\ce{Na+}) = n(\ce{NaHCO3}) \cdot N_\mathrm{A}$ and $N(\ce{O}) = 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A}$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} N(\ce{Na+}) &= n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 0.0499952\,\text{mol} \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 3.0107 \cdot 10^{22} \end{aligned}$$
-$$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3 \cdot 0.0499952\,\text{mol} \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 9.0321 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} N(\ce{Na+}) &= n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 0.0499952\,\text{mol} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 3.0107 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3 \cdot 0.0499952\,\text{mol} \\ &\quad \cdot 6.022 \cdot 10^{23}\,\text{1/mol} \\ &= 9.0321 \cdot 10^{22} \end{aligned}$$
 **Answer:** There are $3.01 \cdot 10^{22}$ sodium ions and $9.03 \cdot 10^{22}$ oxygen atoms.
 **Reasonableness:** There are three times as many oxygen atoms as sodium ions.
 
@@ -147,7 +147,7 @@ $$\begin{aligned} N(\ce{O}) &= 3 \cdot n(\ce{NaHCO3}) \cdot N_\mathrm{A} \\ &= 3
 **Formula:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ and $n = \dfrac{m}{M}$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} + 35.45\,\text{g/mol} = 58.44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} \\ &\quad + 35.45\,\text{g/mol} \\ &= 58.44\,\text{g/mol} \end{aligned}$$
 $$\begin{aligned} n(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} \\ &= \frac{4.20\,\text{g}}{58.44\,\text{g/mol}} = 0.0719\,\text{mol} \end{aligned}$$
 **Answer:** The table salt contains more sodium ions, because its amount of substance $0.0719\,\text{mol}$ is greater than the $0.0500\,\text{mol}$ of the baking soda.
 **Reasonableness:** A smaller molar mass gives a greater amount of substance from the same mass.
@@ -186,12 +186,12 @@ The element of an ion is deduced from the electrons. Group and period are mixed 
 **Given:** $m(\text{concentrate}) = 200.0\,\text{g}$, mass percentage of glycerol in the concentrate $45.0\,\%$, $m(\text{water}) = 800.0\,\text{g}$.
 **Find:** the mass percentage of glycerol in the solution.
 **Principle:** The mass of glycerol does not change when water is added, but the mass of the solution increases.
-**Formula:** $m(\ce{C3H8O3}) = \dfrac{\text{mass percentage}(\text{in the concentrate})}{100\,\%} \cdot m(\text{concentrate})$, $m(\text{solution}) = m(\text{concentrate}) + m(\text{water})$ and mass percentage $= \dfrac{m(\ce{C3H8O3})}{m(\text{solution})} \cdot 100\,\%$
+**Formula:** $$\begin{aligned} &m(\ce{C3H8O3}) \\ &= \dfrac{\text{mass percentage}(\text{concentrate})}{100\,\%} \\ &\quad \cdot m(\text{concentrate}) \end{aligned}$$, $$\begin{aligned} &m(\text{solution}) \\ &= m(\text{concentrate}) + m(\text{water}) \end{aligned}$$ and mass percentage $= \dfrac{m(\ce{C3H8O3})}{m(\text{solution})} \cdot 100\,\%$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} m(\ce{C3H8O3}) &= \frac{\text{mass percentage}(\text{in the concentrate})}{100\,\%} \cdot m(\text{concentrate}) \\ &= \frac{45.0\,\%}{100\,\%} \cdot 200.0\,\text{g} = 90.0\,\text{g} \end{aligned}$$
-$$\begin{aligned} m(\text{solution}) &= m(\text{concentrate}) + m(\text{water}) \\ &= 200.0\,\text{g} + 800.0\,\text{g} = 1000.0\,\text{g} \end{aligned}$$
-$$\begin{aligned} \text{mass percentage}(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{m(\text{solution})} \cdot 100\,\% \\ &= \frac{90.0\,\text{g}}{1000.0\,\text{g}} \cdot 100\,\% = 9.00\,\% \end{aligned}$$
+$$\begin{aligned} &m(\ce{C3H8O3}) \\ &= \frac{\text{mass percentage}(\text{concentrate})}{100\,\%} \\ &\quad \cdot m(\text{concentrate}) \\ &= \frac{45.0\,\%}{100\,\%} \cdot 200.0\,\text{g} = 90.0\,\text{g} \end{aligned}$$
+$$\begin{aligned} &m(\text{solution}) \\ &= m(\text{concentrate}) + m(\text{water}) \\ &= 200.0\,\text{g} + 800.0\,\text{g} \\ &= 1000.0\,\text{g} \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\ce{C3H8O3}) \\ &= \frac{m(\ce{C3H8O3})}{m(\text{solution})} \cdot 100\,\% \\ &= \frac{90.0\,\text{g}}{1000.0\,\text{g}} \cdot 100\,\% = 9.00\,\% \end{aligned}$$
 **Answer:** The mass percentage of glycerol in the solution is $9.00\,\%$.
 **Reasonableness:** The concentrate is a fifth of the solution, so the percentage is also a fifth of $45\,\%$.
 
@@ -199,12 +199,12 @@ $$\begin{aligned} \text{mass percentage}(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{m
 **Given:** $m(\ce{C3H8O3}) = 90.0\,\text{g}$, $m(\text{solution}) = 1000.0\,\text{g}$, density $1.02\,\text{g/}\textsf{ml}$ and the atomic masses from the periodic table.
 **Find:** $c(\ce{C3H8O3})$.
 **Principle:** Concentration is the amount of substance of the solute per volume of solution.
-**Formula:** $V = \dfrac{m(\text{solution})}{\rho}$, where $\rho$ is the density, $M(\ce{C3H8O3}) = 3 \cdot M(\ce{C}) + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O})$ and $c = \dfrac{m}{M \cdot V}$
+**Formula:** $V = \dfrac{m(\text{solution})}{\rho}$, where $\rho$ is the density, $$\begin{aligned} &M(\ce{C3H8O3}) \\ &= 3 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \end{aligned}$$ and $c = \dfrac{m}{M \cdot V}$
 **Conversions:** $V$ is converted from millilitres into litres.
 **Substitution:**
-$$\begin{aligned} M(\ce{C3H8O3}) &= 3 \cdot M(\ce{C}) + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \\ &= 3 \cdot 12.01\,\text{g/mol} + 8 \cdot 1.008\,\text{g/mol} \\ &\quad + 3 \cdot 16.00\,\text{g/mol} \\ &= 92.094\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} V &= \frac{m(\text{solution})}{\rho} = \frac{1000.0\,\text{g}}{1.02\,\text{g/}\textsf{ml}} \\ &= 980.39\,\textsf{ml} = 0.98039\,\textsf{l} \end{aligned}$$
-$$\begin{aligned} c(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{M(\ce{C3H8O3}) \cdot V} \\ &= \frac{90.0\,\text{g}}{92.094\,\text{g/mol} \cdot 0.98039\,\textsf{l}} = 0.9968\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &M(\ce{C3H8O3}) \\ &= 3 \cdot M(\ce{C}) \\ &\quad + 8 \cdot M(\ce{H}) + 3 \cdot M(\ce{O}) \\ &= 3 \cdot 12.01\,\text{g/mol} \\ &\quad + 8 \cdot 1.008\,\text{g/mol} \\ &\quad + 3 \cdot 16.00\,\text{g/mol} \\ &= 92.094\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &V \\ &= \frac{m(\text{solution})}{\rho} = \frac{1000.0\,\text{g}}{1.02\,\text{g/}\textsf{ml}} \\ &= 980.39\,\textsf{ml} = 0.98039\,\textsf{l} \end{aligned}$$
+$$\begin{aligned} c(\ce{C3H8O3}) &= \frac{m(\ce{C3H8O3})}{M(\ce{C3H8O3}) \cdot V} \\ &= \frac{90.0\,\text{g}}{92.094\,\text{g/mol} \cdot 0.98039\,\textsf{l}} \\ &= 0.9968\,\text{mol/}\textsf{l} \end{aligned}$$
 **Answer:** $c(\ce{C3H8O3}) = 0.997\,\text{mol/}\textsf{l}$, three significant figures as in the mass $90.0\,\text{g}$ and the density.
 **Reasonableness:** $90\,\text{g}$ of glycerol is just under a mole, and there is just under a litre of solution.
 
@@ -282,8 +282,8 @@ The mass of water alone is taken as the denominator of the mass percentage. The 
 **Formula:** $n = cV$, $n = \dfrac{m}{M}$, that is, $m = cVM$
 **Conversions:** None are needed.
 **Substitution:**
-$$\begin{aligned} M(\ce{C12H22O11}) &= 12 \cdot M(\ce{C}) + 22 \cdot M(\ce{H}) + 11 \cdot M(\ce{O}) \\ &= 12 \cdot 12.01\,\text{g/mol} + 22 \cdot 1.008\,\text{g/mol} \\ &\quad + 11 \cdot 16.00\,\text{g/mol} \\ &= 342.296\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0.34\,\text{mol/}\textsf{l} \cdot 0.33\,\textsf{l} \cdot 342.296\,\text{g/mol} \\ &= 38.41\,\text{g} \end{aligned}$$
+$$\begin{aligned} &M(\ce{C12H22O11}) \\ &= 12 \cdot M(\ce{C}) \\ &\quad + 22 \cdot M(\ce{H}) + 11 \cdot M(\ce{O}) \\ &= 12 \cdot 12.01\,\text{g/mol} \\ &\quad + 22 \cdot 1.008\,\text{g/mol} \\ &\quad + 11 \cdot 16.00\,\text{g/mol} \\ &= 342.296\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &m(\ce{C12H22O11}) \\ &= c(\ce{C12H22O11}) \\ &\quad \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0.34\,\text{mol/}\textsf{l} \cdot 0.33\,\textsf{l} \\ &\quad \cdot 342.296\,\text{g/mol} \\ &= 38.41\,\text{g} \end{aligned}$$
 **Answer:** The can contains about $38\,\text{g}$ of sucrose, two significant figures as in the concentration $0.34\,\text{mol/}\textsf{l}$.
 **Reasonableness:** $0.34\,\text{mol/}\textsf{l}$ corresponds to about $116\,\text{g}$ per litre, and a third of that is about $38\,\text{g}$.
 
@@ -294,8 +294,8 @@ $$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12
 **Formula:** $m = cVM$ and mass percentage $= \dfrac{m(\ce{C12H22O11})}{m(\text{drink})} \cdot 100\,\%$
 **Conversions:** $50.0\,\textsf{ml} = 0.0500\,\textsf{l}$.
 **Substitution:**
-$$\begin{aligned} m(\ce{C12H22O11}) &= c(\ce{C12H22O11}) \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0.34\,\text{mol/}\textsf{l} \cdot 0.0500\,\textsf{l} \cdot 342.296\,\text{g/mol} = 5.819\,\text{g} \end{aligned}$$
-$$\begin{aligned} \text{mass percentage}(\ce{C12H22O11}) &= \frac{m(\ce{C12H22O11})}{m(\text{drink})} \cdot 100\,\% \\ &= \frac{5.819\,\text{g}}{52.17\,\text{g}} \cdot 100\,\% = 11.15\,\% \end{aligned}$$
+$$\begin{aligned} &m(\ce{C12H22O11}) \\ &= c(\ce{C12H22O11}) \\ &\quad \cdot V \cdot M(\ce{C12H22O11}) \\ &= 0.34\,\text{mol/}\textsf{l} \cdot 0.0500\,\textsf{l} \\ &\quad \cdot 342.296\,\text{g/mol} \\ &= 5.819\,\text{g} \end{aligned}$$
+$$\begin{aligned} &\text{mass percentage}(\ce{C12H22O11}) \\ &= \frac{m(\ce{C12H22O11})}{m(\text{drink})} \cdot 100\,\% \\ &= \frac{5.819\,\text{g}}{52.17\,\text{g}} \cdot 100\,\% = 11.15\,\% \end{aligned}$$
 **Answer:** The mass percentage is about $11\,\%$.
 **Reasonableness:** About a tenth of the mass of the drink is sugar.
 
@@ -313,13 +313,13 @@ The volume of the solution is used for the mass percentage instead of the mass. 
 **Given:** $m = 1.00\,\text{kg} = 1000\,\text{g}$ of each.
 **Find:** $M(\ce{NaCl})$, $M(\ce{CaCl2})$ and $n(\ce{Cl-})$.
 **Principle:** One $\ce{NaCl}$ formula unit contains one $\ce{Cl-}$ ion and one $\ce{CaCl2}$ formula unit two.
-**Formula:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$, $M(\ce{CaCl2}) = M(\ce{Ca}) + 2 \cdot M(\ce{Cl})$ and $n = \dfrac{m}{M}$
+**Formula:** $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$, $$\begin{aligned} &M(\ce{CaCl2}) \\ &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \end{aligned}$$ and $n = \dfrac{m}{M}$
 **Conversions:** $1.00\,\text{kg} = 1000\,\text{g}$.
 **Substitution:**
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} + 35.45\,\text{g/mol} = 58.44\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} M(\ce{CaCl2}) &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \\ &= 40.08\,\text{g/mol} + 2 \cdot 35.45\,\text{g/mol} = 110.98\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} = \frac{1000\,\text{g}}{58.44\,\text{g/mol}} = 17.11\,\text{mol} \\ n(\ce{Cl-}) &= n(\ce{NaCl}) = 17.11\,\text{mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1000\,\text{g}}{110.98\,\text{g/mol}} = 9.01063\,\text{mol} \\ n(\ce{Cl-}) &= 2 \cdot n(\ce{CaCl2}) = 2 \cdot 9.01063\,\text{mol} = 18.02\,\text{mol} \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22.99\,\text{g/mol} \\ &\quad + 35.45\,\text{g/mol} \\ &= 58.44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &M(\ce{CaCl2}) \\ &= M(\ce{Ca}) + 2 \cdot M(\ce{Cl}) \\ &= 40.08\,\text{g/mol} \\ &\quad + 2 \cdot 35.45\,\text{g/mol} \\ &= 110.98\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &n(\ce{NaCl}) \\ &= \frac{m(\ce{NaCl})}{M(\ce{NaCl})} = \frac{1000\,\text{g}}{58.44\,\text{g/mol}} \\ &= 17.11\,\text{mol} \\ &n(\ce{Cl-}) \\ &= n(\ce{NaCl}) = 17.11\,\text{mol} \end{aligned}$$
+$$\begin{aligned} &n(\ce{CaCl2}) \\ &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1000\,\text{g}}{110.98\,\text{g/mol}} \\ &= 9.01063\,\text{mol} \\ &n(\ce{Cl-}) \\ &= 2 \cdot n(\ce{CaCl2}) \\ &= 2 \cdot 9.01063\,\text{mol} \\ &= 18.02\,\text{mol} \end{aligned}$$
 **Answer:** There are $17.1\,\text{mol}$ of chloride ions per kilogram in $\ce{NaCl}$ and $18.0\,\text{mol}$ in $\ce{CaCl2}$.
 **Reasonableness:** The molar mass of calcium chloride is almost twice as large, but it has two chloride ions, so the results are close to each other.
 
@@ -327,11 +327,11 @@ $$\begin{aligned} n(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2})} = \frac{1
 **Given:** $V = 1.00\,\textsf{l}$, $m(\text{solution}) = 1.18\,\text{kg}$, mass percentage of calcium chloride $20.0\,\%$.
 **Find:** $c(\ce{CaCl2})$.
 **Principle:** The mass of the salt is obtained from the mass percentage, then the amount of substance, and from the amount of substance the concentration.
-**Formula:** $m(\ce{CaCl2}) = \dfrac{\text{mass percentage}(\ce{CaCl2})}{100\,\%} \cdot m(\text{solution})$ and $c = \dfrac{m}{M \cdot V}$
+**Formula:** $$\begin{aligned} &m(\ce{CaCl2}) \\ &= \dfrac{\text{mass percentage}(\ce{CaCl2})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \end{aligned}$$ and $c = \dfrac{m}{M \cdot V}$
 **Conversions:** $1.18\,\text{kg} = 1180\,\text{g}$.
 **Substitution:**
-$$\begin{aligned} m(\ce{CaCl2}) &= \frac{\text{mass percentage}(\ce{CaCl2})}{100\,\%} \cdot m(\text{solution}) \\ &= \frac{20.0\,\%}{100\,\%} \cdot 1180\,\text{g} = 236\,\text{g} \end{aligned}$$
-$$\begin{aligned} c(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2}) \cdot V} \\ &= \frac{236\,\text{g}}{110.98\,\text{g/mol} \cdot 1.00\,\textsf{l}} = 2.127\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &m(\ce{CaCl2}) \\ &= \frac{\text{mass percentage}(\ce{CaCl2})}{100\,\%} \\ &\quad \cdot m(\text{solution}) \\ &= \frac{20.0\,\%}{100\,\%} \cdot 1180\,\text{g} = 236\,\text{g} \end{aligned}$$
+$$\begin{aligned} c(\ce{CaCl2}) &= \frac{m(\ce{CaCl2})}{M(\ce{CaCl2}) \cdot V} \\ &= \frac{236\,\text{g}}{110.98\,\text{g/mol} \cdot 1.00\,\textsf{l}} \\ &= 2.127\,\text{mol/}\textsf{l} \end{aligned}$$
 **Answer:** $c(\ce{CaCl2}) = 2.13\,\text{mol/}\textsf{l}$.
 **Reasonableness:** There is $236\,\text{g}$ of salt in a litre, and the mass of two moles is about $222\,\text{g}$.
 

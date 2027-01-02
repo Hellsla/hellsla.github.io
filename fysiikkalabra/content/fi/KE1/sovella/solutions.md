@@ -15,10 +15,10 @@
 **Kysytty:** $m(\ce{NaOH})$ grammoina.
 **Periaate:** Massaprosentti kertoo, kuinka suuri osa tuotteen massasta on natriumhydroksidia.
 **Kaava:**
-$$m(\ce{NaOH}) = \frac{\text{massaprosentti}(\ce{NaOH})}{100\,\%} \cdot m(\text{tuote})$$
+$$\begin{aligned} &m(\ce{NaOH}) \\ &= \frac{\text{massaprosentti}(\ce{NaOH})}{100\,\%} \\ &\quad \cdot m(\text{tuote}) \end{aligned}$$
 **Muunnokset:** $2{,}5\,\text{kg} = 2500\,\text{g}$.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{NaOH}) &= \frac{\text{massaprosentti}(\ce{NaOH})}{100\,\%} \cdot m(\text{tuote}) \\ &= \frac{4{,}0\,\%}{100\,\%} \cdot 2500\,\text{g} \\ &= 100\,\text{g} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaOH}) \\ &= \frac{\text{massaprosentti}(\ce{NaOH})}{100\,\%} \\ &\quad \cdot m(\text{tuote}) \\ &= \frac{4{,}0\,\%}{100\,\%} \cdot 2500\,\text{g} \\ &= 100\,\text{g} \end{aligned}$$
 **Vastaus:** Pakkauksessa on natriumhydroksidia $100\,\text{g}$ eli $0{,}10\,\text{kg}$, kaksi merkitsevää numeroa kuten massaprosentissa $4{,}0\,\%$.
 **Järkevyys:** Neljä prosenttia $2500$ grammasta on $100$ grammaa.
 
@@ -234,13 +234,13 @@ Kirkasta vettä pidetään puhtaana aineena. Jäätymislämpötila sekoitetaan s
 **Kysytty:** massaprosentit.
 **Periaate:** Massaprosentti on aineen massan osuus näytteen massasta.
 **Kaava:**
-$$\text{massaprosentti}(\text{aine}) = \frac{m(\text{aine})}{m(\text{näyte})} \cdot 100\,\%$$
+$$\begin{aligned} &\text{massaprosentti}(\text{aine}) \\ &= \frac{m(\text{aine})}{m(\text{näyte})} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} \text{massaprosentti}(\text{niitit}) &= \frac{m(\text{niitit})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{12{,}4\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 2{,}48\,\% \end{aligned}$$
-$$\begin{aligned} \text{massaprosentti}(\text{A}) &= \frac{m(\text{A})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{231{,}0\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 46{,}20\,\% \end{aligned}$$
-$$\begin{aligned} \text{massaprosentti}(\text{B}) &= \frac{m(\text{B})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{158{,}5\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 31{,}70\,\% \end{aligned}$$
-$$\begin{aligned} \text{massaprosentti}(\text{C}) &= \frac{m(\text{C})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{96{,}1\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 19{,}22\,\% \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\text{niitit}) \\ &= \frac{m(\text{niitit})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{12{,}4\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 2{,}48\,\% \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\text{A}) \\ &= \frac{m(\text{A})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{231{,}0\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 46{,}20\,\% \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\text{B}) \\ &= \frac{m(\text{B})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{158{,}5\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 31{,}70\,\% \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\text{C}) \\ &= \frac{m(\text{C})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{96{,}1\,\text{g}}{500{,}0\,\text{g}} \cdot 100\,\% = 19{,}22\,\% \end{aligned}$$
 **Vastaus:** niitit $2{,}48\,\%$, A $46{,}20\,\%$, B $31{,}70\,\%$ ja C $19{,}2\,\%$: niiteillä ja C:llä kolme, A:lla ja B:llä neljä merkitsevää numeroa kuten punnituissa massoissa.
 **Järkevyys:** Osuuksien summa on $99{,}6\,\%$, mikä vastaa massojen summaa $498{,}0\,\text{g}$.
 
@@ -320,9 +320,9 @@ Käytetään vain yhtä nestettä, jolloin kaksi muovia jää sekaisin. Massapro
 **Kaava:** $M(\ce{CO2}) = M(\ce{C}) + 2 \cdot M(\ce{O})$, $n = \dfrac{m}{M}$ ja $N = n \cdot N_\mathrm{A}$.
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} M(\ce{CO2}) &= M(\ce{C}) + 2 \cdot M(\ce{O}) \\ &= 12{,}01\,\text{g/mol} + 2 \cdot 16{,}00\,\text{g/mol} \\ &= 44{,}01\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} n(\ce{CO2}) &= \frac{m(\ce{CO2})}{M(\ce{CO2})} \\ &= \frac{7{,}0\,\text{g}}{44{,}01\,\text{g/mol}} = 0{,}159055\,\text{mol} \end{aligned}$$
-$$\begin{aligned} N(\ce{CO2}) &= n(\ce{CO2}) \cdot N_\mathrm{A} \\ &= 0{,}159055\,\text{mol} \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 9{,}578 \cdot 10^{22} \end{aligned}$$
+$$\begin{aligned} M(\ce{CO2}) &= M(\ce{C}) + 2 \cdot M(\ce{O}) \\ &= 12{,}01\,\text{g/mol} \\ &\quad + 2 \cdot 16{,}00\,\text{g/mol} \\ &= 44{,}01\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} n(\ce{CO2}) &= \frac{m(\ce{CO2})}{M(\ce{CO2})} \\ &= \frac{7{,}0\,\text{g}}{44{,}01\,\text{g/mol}} \\ &= 0{,}159055\,\text{mol} \end{aligned}$$
+$$\begin{aligned} N(\ce{CO2}) &= n(\ce{CO2}) \cdot N_\mathrm{A} \\ &= 0{,}159055\,\text{mol} \\ &\quad \cdot 6{,}022 \cdot 10^{23}\,\text{1/mol} \\ &= 9{,}578 \cdot 10^{22} \end{aligned}$$
 **Vastaus:** Noin $9{,}6 \cdot 10^{22}$ hiilidioksidimolekyyliä, kaksi merkitsevää numeroa kuten kulutuksessa $7{,}0\,\text{g}$.
 **Järkevyys:** $7\,\text{g}$ hiilidioksidia on noin kuudesosa moolia, ja kuudesosa $6 \cdot 10^{23}$:sta on $1 \cdot 10^{23}$.
 
@@ -345,11 +345,11 @@ Patruunan koko massaa käytetään hiilidioksidin massana. $20{,}7$ pulloa pyör
 **Annettu:** $m(\text{liuos}) = 40{,}0\,\text{kg}$, massaprosentti(NaCl) $= 18{,}0\,\%$.
 **Kysytty:** $m(\ce{NaCl})$ ja $m(\ce{H2O})$.
 **Periaate:** Massaprosentti lasketaan koko liuoksen massasta.
-**Kaava:** $m(\ce{NaCl}) = \dfrac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos})$ ja $m(\ce{H2O}) = m(\text{liuos}) - m(\ce{NaCl})$.
+**Kaava:** $$\begin{aligned} &m(\ce{NaCl}) \\ &= \dfrac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \end{aligned}$$ ja $$\begin{aligned} &m(\ce{H2O}) \\ &= m(\text{liuos}) - m(\ce{NaCl}) \end{aligned}$$.
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{NaCl}) &= \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos}) \\ &= \frac{18{,}0\,\%}{100\,\%} \cdot 40{,}0\,\text{kg} = 7{,}20\,\text{kg} \end{aligned}$$
-$$\begin{aligned} m(\ce{H2O}) &= m(\text{liuos}) - m(\ce{NaCl}) \\ &= 40{,}0\,\text{kg} - 7{,}20\,\text{kg} = 32{,}8\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \\ &= \frac{18{,}0\,\%}{100\,\%} \cdot 40{,}0\,\text{kg} = 7{,}20\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{H2O}) \\ &= m(\text{liuos}) - m(\ce{NaCl}) \\ &= 40{,}0\,\text{kg} - 7{,}20\,\text{kg} = 32{,}8\,\text{kg} \end{aligned}$$
 **Vastaus:** Suolaa tarvitaan $7{,}20\,\text{kg}$ ja vettä $32{,}8\,\text{kg}$.
 **Järkevyys:** Suolan ja veden massojen summa on $40{,}0\,\text{kg}$.
 
@@ -357,12 +357,12 @@ $$\begin{aligned} m(\ce{H2O}) &= m(\text{liuos}) - m(\ce{NaCl}) \\ &= 40{,}0\,\t
 **Annettu:** $V = 25{,}0\,\textsf{ml}$, $m(\text{näyte}) = 27{,}9\,\text{g}$, $m(\ce{NaCl}) = 4{,}27\,\text{g}$, $M(\ce{Na}) = 22{,}99\,\text{g/mol}$, $M(\ce{Cl}) = 35{,}45\,\text{g/mol}$.
 **Kysytty:** massaprosentti ja konsentraatio $c(\ce{NaCl})$.
 **Periaate:** Haihdutuksessa kiinteä liuennut aine jää jäljelle. Näytteen pitoisuus on sama kuin koko liemen.
-**Kaava:** $\text{massaprosentti}(\ce{NaCl}) = \dfrac{m(\ce{NaCl})}{m(\text{näyte})} \cdot 100\,\%$, $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ ja $c(\ce{NaCl}) = \dfrac{n(\ce{NaCl})}{V} = \dfrac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V}$.
+**Kaava:** $$\begin{aligned} &\text{massaprosentti}(\ce{NaCl}) \\ &= \dfrac{m(\ce{NaCl})}{m(\text{näyte})} \cdot 100\,\% \end{aligned}$$, $M(\ce{NaCl}) = M(\ce{Na}) + M(\ce{Cl})$ ja $$\begin{aligned} &c(\ce{NaCl}) \\ &= \dfrac{n(\ce{NaCl})}{V} = \dfrac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \end{aligned}$$.
 **Muunnokset:** $25{,}0\,\textsf{ml} = 0{,}0250\,\textsf{l}$.
 **Sijoitus:**
-$$\begin{aligned} \text{massaprosentti}(\ce{NaCl}) &= \frac{m(\ce{NaCl})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{4{,}27\,\text{g}}{27{,}9\,\text{g}} \cdot 100\,\% = 15{,}3047\,\% \end{aligned}$$
-$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$
-$$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \\ &= \frac{4{,}27\,\text{g}}{58{,}44\,\text{g/mol} \cdot 0{,}0250\,\textsf{l}} = 2{,}923\,\text{mol/}\textsf{l} \end{aligned}$$
+$$\begin{aligned} &\text{massaprosentti}(\ce{NaCl}) \\ &= \frac{m(\ce{NaCl})}{m(\text{näyte})} \cdot 100\,\% \\ &= \frac{4{,}27\,\text{g}}{27{,}9\,\text{g}} \cdot 100\,\% \\ &= 15{,}3047\,\% \end{aligned}$$
+$$\begin{aligned} M(\ce{NaCl}) &= M(\ce{Na}) + M(\ce{Cl}) \\ &= 22{,}99\,\text{g/mol} \\ &\quad + 35{,}45\,\text{g/mol} \\ &= 58{,}44\,\text{g/mol} \end{aligned}$$
+$$\begin{aligned} &c(\ce{NaCl}) \\ &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M(\ce{NaCl}) \cdot V} \\ &= \frac{4{,}27\,\text{g}}{58{,}44\,\text{g/mol} \cdot 0{,}0250\,\textsf{l}} \\ &= 2{,}923\,\text{mol/}\textsf{l} \end{aligned}$$
 **Vastaus:** Massaprosentti on $15{,}3\,\%$ ja konsentraatio $2{,}92\,\text{mol/}\textsf{l}$, kolme merkitsevää numeroa kuten näytteen massoissa ja tilavuudessa.
 **Järkevyys:** Massaprosentti on pienempi kuin ohjeen $18{,}0\,\%$, mikä sopii siihen, että liemi on laimentunut.
 
@@ -370,10 +370,10 @@ $$\begin{aligned} c(\ce{NaCl}) &= \frac{n(\ce{NaCl})}{V} = \frac{m(\ce{NaCl})}{M
 **Annettu:** $m(\text{liuos}) = 38{,}5\,\text{kg}$, massaprosentti nyt $15{,}3047\,\%$.
 **Kysytty:** suolan massa liemessä nyt.
 **Periaate:** Massaprosentti kertoo, kuinka suuri osa liemen massasta on suolaa.
-**Kaava:** $m(\ce{NaCl}) = \dfrac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos})$
+**Kaava:** $$\begin{aligned} &m(\ce{NaCl}) \\ &= \dfrac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} m(\ce{NaCl}) &= \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \cdot m(\text{liuos}) \\ &= \frac{15{,}3047\,\%}{100\,\%} \cdot 38{,}5\,\text{kg} = 5{,}8923\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &m(\ce{NaCl}) \\ &= \frac{\text{massaprosentti}(\ce{NaCl})}{100\,\%} \\ &\quad \cdot m(\text{liuos}) \\ &= \frac{15{,}3047\,\%}{100\,\%} \cdot 38{,}5\,\text{kg} \\ &= 5{,}8923\,\text{kg} \end{aligned}$$
 **Vastaus:** Liemessä on nyt suolaa $5{,}89\,\text{kg}$, kolme merkitsevää numeroa kuten näytteen tuloksissa.
 **Järkevyys:** Suolaa on vähän alle kuudesosa liemen massasta.
 
@@ -386,7 +386,7 @@ $$\frac{m(\ce{NaCl}) + x}{m(\text{liuos}) + x} = \dfrac{\text{tavoite}}{100\,\%}
 josta $x = \dfrac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}}$.
 **Muunnokset:** Ei tarvita.
 **Sijoitus:**
-$$\begin{aligned} x &= \frac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} = 1{,}2655\,\text{kg} \end{aligned}$$
+$$\begin{aligned} &x \\ &= \frac{\dfrac{\text{tavoite}}{100\,\%} \cdot m(\text{liuos}) - m(\ce{NaCl})}{1 - \dfrac{\text{tavoite}}{100\,\%}} \\ &= \frac{0{,}180 \cdot 38{,}5\,\text{kg} - 5{,}8923\,\text{kg}}{0{,}820} \\ &= 1{,}2655\,\text{kg} \end{aligned}$$
 **Vastaus:** Suolaa lisätään $1{,}27\,\text{kg}$, kolme merkitsevää numeroa kuten näytteen tuloksissa.
 **Järkevyys:** Lisäyksen jälkeen suolaa on $7{,}16\,\text{kg}$ ja lientä $39{,}8\,\text{kg}$, ja $7{,}16 : 39{,}8 \approx 0{,}180$.
 

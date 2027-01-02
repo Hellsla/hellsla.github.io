@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cc88ab704476707b
+CONTENT-HASH: b117f0c3d197903a
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 None.
 
 ## Checked
-- Every task text, criterion and solution line is in the approved draft (script); nothing of substance is missing. Calculated answers recomputed; they agree.
-- Safety sentences T1-T10 are word for word the draft's, also in the label figure.
-- Graphs s5 and s7: points match the tables; s7 slope -7.0 g per bottle. The time axis of s5 is now at -1 °C and the 0.0 °C plateau is visible; the curves are unchanged.
-- Not checked: finished page layout.
+- Delta review: only the changes since the reviewed content cc88ab704476707b were checked; the findings of that review (PASS) still hold for the rest.
+- Solutions: with the row breaks and alignment marks removed, every sign, number, unit and symbol is the same and in the same order as before (script).
+- The number rows of the calculation blocks were evaluated again; each agrees with its result.
+- `ke1-s1` label quote: the wording is identical; only blank quote lines and zero-width spaces after slashes were added. No other task text changed.
+- Figure `erottelu`: only four pieces moved; the same nine pieces (3 A, 3 B, 3 C) and four staples, all inside the bowl. Densities and texts unchanged.
+- Not checked: finished page layout. This review does not give the teacher's approval of safety texts.
