@@ -24,6 +24,7 @@ Where the cards appear (one component, templates/kortit.js; never before the Teo
   - a module page: "Kertauspakkasi" (module_section), the cards a student marked "Kertaa myöhemmin";
   - Sovella itsenäisesti: "Varmista käsitteet ennen tehtäviä" (practice_section), only the deck's cards, shown only
     when the deck has some;
+  - site/ke/kasitteet.html (scripts/kemia.py): the same page for the chemistry modules' cards (work queue 125.2);
   - site/kasitteet.html (app_page_body): topic choice and combining, the student's own deck (?moduuli=FY4&pakka=oma),
     one chapter (&luku=fy4-4). The old addresses ../kasitetakomo.html and ../kasitekortit.html redirect there.
 """
@@ -58,10 +59,11 @@ def module(code, dl="fi"):
     return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
 
 
-def modules(dl="fi"):
-    """Every module with a card file, in curriculum order."""
+def modules(dl="fi", chem=False):
+    """Every physics module with a card file, in curriculum order; chem=True: the chemistry modules (KE) instead. The two
+    never share a page (work queue 125.2): physics in site/kasitteet.html, chemistry in site/ke/kasitteet.html."""
     import courses
-    return [c for c in courses.codes() if module(c, dl)]
+    return [c for c in (courses.chemistry() if chem else courses.codes()) if not c.startswith("_") and module(c, dl)]
 
 
 def cards_of(code, lang):
@@ -278,12 +280,13 @@ def practice_section(code, T, lang):
             + data_block(T, lang, cards, {"moduuli": code}, APP) + '<script src="kortit.js"></script></section>')
 
 
-def app_page_body(T, lang, names, chapters, formula_page=None, sim_page=None):
-    """site/kasitteet.html: the app's screens (kortit.js) and, for a reader without JavaScript, every card as a list."""
+def app_page_body(T, lang, names, chapters, formula_page=None, sim_page=None, chem=False):
+    """site/kasitteet.html (chem=True: site/ke/kasitteet.html): the app's screens (kortit.js) and, for a reader without
+    JavaScript, every card of the subject as a list. The file paths are from site/, where kortit.js is."""
     dl = data_lang(lang)
-    files = {c: (f"kortit/{c.lower()}.json" if dl == "fi" else f"kortit/en/{c.lower()}.json") for c in modules(dl)}
+    files = {c: (f"kortit/{c.lower()}.json" if dl == "fi" else f"kortit/en/{c.lower()}.json") for c in modules(dl, chem)}
     static = ""
-    for c in modules(dl):
+    for c in modules(dl, chem):
         m = module(c, dl)
         if m.get("kesken"): continue
         # each module a closed box (teacher 2026-11-04, UI fix 5): the list without JavaScript stays short on a phone
@@ -292,7 +295,7 @@ def app_page_body(T, lang, names, chapters, formula_page=None, sim_page=None):
             cs = [k for k in m["kortit"] if k["aihe"] == a["id"]]
             if cs: static += f'<h3>{esc(a["nimi"])}</h3><dl class="kc-dl">{"".join(static_card(k) for k in cs)}</dl>'
         static += "</details>"
-    return (f'<header class="kc-app-head"><h1>{T("cards.app_title")}</h1><p class="lead">{T("cards.app_lead")}</p>'
+    return (f'<header class="kc-app-head"><h1>{T("cards.app_title")}</h1><p class="lead">{T("cards.app_lead_ke" if chem else "cards.app_lead")}</p>'
             + (f'<p class="kc-more"><a href="{formula_page}">{T("kaavat.link")}</a></p>' if formula_page else "")
             + (f'<p class="kc-more"><a href="{sim_page}">{T("simulaatiot.link")}</a></p>' if sim_page else "") + '</header>'
             f'<div class="kc-app" data-files=\'{esc(json.dumps(files))}\' hidden></div>'
@@ -319,8 +322,8 @@ def errors():
             try: m = json.loads(f.read_text(encoding="utf-8"))
             except ValueError as e: errs.append(f"{name}: not JSON ({e})"); continue
             code = m.get("moduuli")
-            if code not in courses.codes() or f.stem != str(code).lower(): errs.append(f"{name}: moduuli {code!r} is not a module named by the file"); continue
-            slots = [l["id"] for l in courses.curriculum()[code].get("lessons", [])]
+            if not courses.entry(str(code)) or f.stem != str(code).lower(): errs.append(f"{name}: moduuli {code!r} is not a module named by the file"); continue
+            slots = [l["id"] for l in courses.entry(code).get("lessons", [])]
             topics = {a["id"] for a in m.get("aiheet", [])}
             for a in m.get("aiheet", []):
                 if not ID.fullmatch(a.get("id", "")): errs.append(f"{name}: topic id {a.get('id')!r} is not lowercase-with-hyphens")
@@ -358,20 +361,21 @@ def errors():
 
 def stats():
     import courses
-    for code in modules():
+    for code in modules() + modules(chem=True):
         cs = cards_of(code, "fi")
         by = {}
         for c in cs: by.setdefault(c["luku"], []).append(c["kasite"])
         print(f"{code}: {len(cs)} cards, {sum(1 for c in cs if c['luku'])} in chapters; en: {len(cards_of(code, 'en'))}")
-        for lid in [l["id"] for l in courses.curriculum()[code]["lessons"]] + [None]:
+        for lid in [l["id"] for l in courses.entry(code)["lessons"]] + [None]:
             if lid in by: print(f"  {lid}: {', '.join(by[lid])}")
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["check"]:
         errs = errors()
-        print("\n".join(errs) or f"concept cards: {sum(len(cards_of(c, 'fi')) for c in modules())} cards in {len(modules())} modules, "
-              f"{sum(len(cards_of(c, 'en')) for c in modules('en'))} in English")
+        every = lambda dl: modules(dl) + modules(dl, chem=True)
+        print("\n".join(errs) or f"concept cards: {sum(len(cards_of(c, 'fi')) for c in every('fi'))} cards in {len(every('fi'))} modules, "
+              f"{sum(len(cards_of(c, 'en')) for c in every('en'))} in English")
         sys.exit(1 if errs else 0)
     if sys.argv[1:] == ["stats"]: stats(); sys.exit(0)
     sys.exit(__doc__)

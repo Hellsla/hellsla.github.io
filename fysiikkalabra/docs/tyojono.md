@@ -190,7 +190,6 @@ Varattu: claude/124-ci-plan-nopeutus
 
 ## 125. KE1:n puuttuvat osat (opettaja 2027-01-01; järjestys `docs/audits/2026-12-31-ke-edistyminen/puuttuva-sisalto.md`)
 Ensin ehdotukset opettajalle (`docs/audits/2027-01-01-ke1-vihjeet-kortit/`); mitään opiskelijoille näkyvää ei julkaista eikä yhdistetä ennen opettajan hyväksyntää.
-- 125.2 Käsitekortit koko KE1-moduuliin (hyväksytty B 1257; tehdään omassa työssään, ehdotus `docs/audits/2027-01-01-ke1-vihjeet-kortit/kasitekortit.md`).
 - 125.3 Rutiiniharjoitukset (ei aloitettu).
 - 125.4 Sovella itsenäisesti (ei aloitettu).
 - 125.5 Esimerkkikoe (ei aloitettu).
