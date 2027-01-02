@@ -32,3 +32,16 @@ fi and fi-easy ("Aseta alkutila", visible "Alkutila") already contain the visibl
 step key is styled by name. `scripts/test_practice.py` checks the selectors.
 
 Pictures: `jarkevyys-fysiikka-en-390.png` (en fy1-2), `jarkevyys-kemia-en-390.png` (en ke1-1).
+
+## Fix 4: narrow data tables in exercises
+Cause: an exercise's data table is `display: block` with a 17 rem floor (`site.css`), but the table inside that frame
+is only as wide as its content, so the caption wrapped into a narrow column and two columns nearly touched. Now the
+caption sets the table's least width (16 rem) and the frame goes around the table (screen only; a table beside a
+figure and print are unchanged). No extra cell padding: tried, it pushed 55 tables at 360 px into the stacked view.
+
+Measured on all 363 pages with such a table (1365 tables) at 360, 390 and 1280 px, then the 78 pages at risk again
+with the final rule at 360 and 390 px: no table scrolls sideways, none is newly stacked, no page is wider than the
+screen. The new fy8-6-L2-11 and fy6-6-L2-10 (their branches) were drawn with their data: one-line caption, no scroll.
+`scripts/test_home.py` checks a two-column and a seven-column table at 360, 390 and 1280 px.
+
+Pictures at 390 px: `taulukko-ennen-*.png`, `taulukko-jalkeen-*.png`.

@@ -1051,6 +1051,11 @@ table.exp-table caption{hyphens:none;overflow-wrap:normal;word-break:normal}   /
 .data-fig>table.exp-table{flex:0 0 auto;min-width:0;margin:.6rem 0 .3rem}
 .data-fig>.fig{flex:1 1 17rem;min-width:0;margin:.6rem 0 0}
 .data-fig>table.exp-table{width:max-content;max-width:100%}.data-fig>table.exp-table caption{hyphens:none;overflow-wrap:normal;word-break:normal}   /* as wide as its caption on one row where that fits the box, else the caption wraps at a word boundary (a long data caption on a 360 px phone must not widen the table, CI 2026-11-19); a table outside a .data-fig is unchanged */
+/* An exercise's data table (2027-01-02): the frame is a block, and the table inside it is only as wide as its content, so a long
+   caption over two short columns wrapped into a narrow one and the columns nearly touched. The caption sets the table's least
+   width, which the columns share, and the frame goes around the table. No extra cell padding: it would push tables into the stacked view (lesson.js). A table beside
+   a figure (.data-fig) and print are as before. */
+@media screen{table.ex-data:not(.data-fig>*){min-width:0}table.ex-data:not(.data-fig>*)>caption{min-width:min(16rem,calc(100vw - 5rem))}}
 .exp-status,.explain-status{font-size:var(--fs-ui);color:var(--ink-2);margin:.3rem 0 0;min-height:1.3em}
 .exp-question{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line-2)}
 .hints{margin:.4rem 0 .2rem}.hints details{margin:.2rem 0}

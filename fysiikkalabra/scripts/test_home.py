@@ -609,6 +609,19 @@ with sync_playwright() as pw:
             pg.click(".kc-pick >> nth=0"); pg.focus(".kc-clear"); pg.keyboard.press("Enter")
             expect(f"{page} at {w} px: Tyhjennä with the keyboard clears the choice and leaves the focus on the topic that was chosen", pg.evaluate(shown) == 0 and pg.evaluate(on_pick) and pg.get_attribute(".kc-pick >> nth=0", "aria-pressed") == "false", pg.evaluate("document.activeElement.className"))
             pg.close()
+    # an exercise's data table fills its frame (the caption sets its least width), two columns as seven, and nothing scrolls sideways
+    TABLES = """() => { document.querySelectorAll('details').forEach(d => d.open = true); if (window.flFitTables) flFitTables();
+      return [...document.querySelectorAll('table.ex-data')].filter(t => !t.closest('.data-fig') && !t.classList.contains('tbl-stack') && t.checkVisibility())
+        .map(t => [t.tHead.rows[0].cells.length, Math.round(t.clientWidth - t.tHead.getBoundingClientRect().width), t.scrollWidth - t.clientWidth]); }"""
+    for lid in ("fy1-5", "fy8-12"):          # short captions over two columns; a seven-column table
+        if not (SITE / f"{lid}.html").is_file(): continue
+        for w in (360, 390, 1280):
+            pg = b.new_page(viewport={"width": w, "height": 900}); pg.goto(URL + f"{lid}.html"); pg.wait_for_timeout(600)
+            got = pg.evaluate(TABLES)
+            bad = [t for t in got if t[1] > 2 or t[2] > 1]          # [columns, empty strip beside the table, sideways scroll]
+            expect(f"{lid}.html at {w} px: an exercise's data table fills its frame and does not scroll", got and not bad, bad or got)
+            expect(f"{lid}.html at {w} px: the page does not scroll sideways", pg.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+            pg.close()
     # work queue 8d: a long concept-card title breaks only at a syllable, with a hyphen, and the card's lang matches its text
     BREAKS = """() => { const bad = []; const doc = document;
       for (const f of doc.querySelectorAll('.kc-study .kc-card .kc-front, .kc-topic-label, .kc-tile-name, .kc-dl dt')) {
