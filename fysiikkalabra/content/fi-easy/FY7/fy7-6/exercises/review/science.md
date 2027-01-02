@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 9fc864161e712278
+CONTENT-HASH: 83a5799d5ad2f7ae
+SCOPE: delta added-exercise from 9fc864161e712278 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,8 +9,9 @@ None.
 None.
 
 ## Checked
-- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
-- L3-06: "an aluminium tube" fits, the graph alone gives the force; 0.4415 N : 1.6 N·s/m = 0.276 m/s.
-- L2 power: 0.40 N · 0.25 m/s = 0.10 W; $1.0 \cdot 10^2$ mW now shows two figures.
-- Tangent and secant: for an exponential approach the symmetric secant is about 7 % steeper, so "slightly greater" is right.
-- Sheet task: sum of the ratios 4.8055, k = 1.201 W/mm², 0.147 W; the induced electric field is proportional to the thickness, right.
+- Only the three added exercises were judged; all are multiple choice, each has exactly one correct option, and the answer equals it.
+- L1-09: the flux changes in both rings, but only the closed one carries a current; the work done against the repulsion becomes the ring's internal energy. Neglecting the tiny eddy currents in the cut ring's wire suits the level.
+- L1-10: only the aluminium disc between magnets uses eddy currents; the door seal, the kettle's resistor and the compass do not.
+- L2-10: repulsion while approaching and attraction while receding are both upward forces, so the speed below is smaller than in free fall; the energy argument agrees. Air resistance is excluded in the task.
+- Figures two-rings-task and falling-magnet-task viewed as rendered: the cut is visible, no force or answer is shown, and the descriptions match.
+- Hash identical at the start and the end.

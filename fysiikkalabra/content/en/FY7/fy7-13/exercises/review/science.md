@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 47ab59517c9f9e15
+CONTENT-HASH: 5213c8a080c8cde2
+SCOPE: delta added-exercise from 47ab59517c9f9e15 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,7 +9,8 @@ None.
 None.
 
 ## Checked
-- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
-- L2-03: d = 1.6793 µm, N = 595.48, so 595 lines per millimetre (not 596) is right.
-- CD/DVD task: d = 0.7389, 0.7375, 0.7368, 0.7363 µm, mean 0.7374 µm; the distances L limit to two figures. Removing $x = 2x : 2$ removes a false equation; the principle still says that x is half of the distance.
-- Spectrum task: N = 1 mm : d gives 250 per millimetre; the definition now matches the substitution.
+- Delta review: only the added L1-11 and L2-11. Hash identical at the start and the end.
+- L1-11: diffraction spreads the light of each slit, interference picks the directions; one correct option, the three others (prism refraction, one slit per spot, edge reflection) are wrong and their feedback is right.
+- L2-11: same slit spacing, laser and screen keep the maxima in place (d sin θ = kλ); the narrowness comes from the phase differences adding up over hundreds of slits. The solution gives this mechanism.
+- L2-11 distractors: no diffraction, a shorter wavelength and brightness are all wrong; feedback is consistent with the task.
+- Options, tolerances and figures have the same structure as the Finnish set (compared by script); every numeric key agrees with answers.py.

@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 4da1826037f04587
+CONTENT-HASH: 23a198f05fa4c7ff
+SCOPE: delta added-exercise from 4da1826037f04587 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,10 +9,8 @@ None.
 None.
 
 ## Checked
-- Delta review: only the diff and what it touches; numbers recomputed in one script from the task texts. Hash identical at the start and the end.
-- Four $2\pi$ feedbacks: mistake values 1.35, 3.6, 0.8 and 56.57 are each the result without 2π; the formula and the meaning of f are right.
-- L2-01: 150 · 0.25 · 0.005 · 125.7 = 23.6 V, so the rounded check 24 V is right beside 22.6 V.
-- Wind power: 2.254 GW, 27.0 %; the wrong reason for two figures is gone.
-- "Taulukon lukeminen" matches the task; T = 24 ms.
-- Slow and fast push: 2.0 mV and 0.50 mV are mean voltages, now said.
-- Delta B 1220 (the lines above are earlier rounds; only its rows were judged): rms value defined by equal average power in a resistor; 230 V · √2 = 325 V; the answer equals the correct option; same as the Finnish.
+- Only the two added exercises were judged; both are multiple choice, each has exactly one correct option, and the answer equals it.
+- L1-10: the flux runs between BA and −BA, so its rate of change reverses every half turn and with it the sign of e; slip rings do not swap the connection, a commutator does. Uniform field and axis perpendicular to it are stated.
+- L2-09: with the coil's plane along the field, Φ = 0 and |dΦ/dt| is largest, e = e₀; the sides move at right angles to the field. They move along the field when the flux is largest and e = 0, as the feedback says.
+- Figure coil-end-task viewed as rendered: coil plane along B, arrow anticlockwise as the description says; the sides' velocities are not drawn, so the answer is not given away.
+- Hash identical at the start and the end.
