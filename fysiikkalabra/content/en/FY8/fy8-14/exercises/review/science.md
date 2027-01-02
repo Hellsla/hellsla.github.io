@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 64d94b2934288daa
+CONTENT-HASH: 24e51d501b3b3dd4
+SCOPE: delta added-exercise from 64d94b2934288daa base 9c37f44451b9
 
 ## Blocking
 
 ## Polish
-- exercises.json (L2-08) — tolerance 0.11 accepts up to 1.776 cm; readings 3.4 cm and 1.2 cm, within the stated 0.1 cm, give 1.765 cm, which passes, but the same result rounded to 1.8 cm does not — 0.13 accepts both.
+- exercises.json:144 and solutions.md:513 (L1-10) — "line of detection", while the lesson's summary calls it "line of response" — use the lesson's term.
+- solutions.md:528 (L2-10) — the answer gives no reason for its two significant figures — add "two significant figures like the distances".
 
 ## Checked
-- Round: 1.
-- Delta review: two tolerances, one substitution line and one rounding reason judged; unchanged tasks stand on the earlier PASS.
-- L2-08: 5.0 · 1.1 / 3.4 = 1.618 cm; one half-value thickness misread by 0.1 cm gives 1.47–1.76 cm, all accepted.
-- L2-09: 3 · 110 min = 330 min; a half-life read as 105 or 115 min gives 315 or 345 min, inside the accepted 313.5–346.5 min. Two significant figures fit that reading accuracy.
-- L3-05: ln(1006/221) = 1.51557, ln(1006/402) = 0.91729, quotient 1.3234, half-value thickness 9.147 mm, thickness 12.10 mm unrounded (12.11 from the printed values): the corrected digits are right and the answer 12 mm stands.
-- Hash the same at start and end.
+- Round 2, delta: the added L1-10 and L2-10 only; the other tasks stand on the earlier PASS.
+- L1-10: without the time difference one coincidence gives only the segment between the detectors; one correct option, all three distractors wrong, feedback right.
+- L2-10 recomputed: (80 − 2 · 22) cm / (30 cm/ns) = 1.2 ns; answers.py and exercises.json 1.2 ns.
+- L2-10 mistakes: 22/30 = 0.73, 58/30 = 1.93, (40 − 22)/30 = 0.60 ns, each with the right diagnosis and outside the 4 % tolerance; 80/30 = 2.7 ns in the check is right.
+- Figure koinsidenssi: the two lit detectors are opposite each other; no source or line given away.
+- Figure saapumisero: 22 cm of 80 cm is to scale, equal photon paths at the same moment, no times shown; the English descriptions give the same data.
