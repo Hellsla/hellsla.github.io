@@ -185,6 +185,53 @@
           "feedback": "Virhe: etuliite kilo luettiin megaksi ja kalorin muunnoskerroin $4{,}19$ unohtui, jolloin $2000\\,\\text{kcal}$ muuttui lukemaksi $2000\\,\\text{MJ} = 2{,}0\\cdot10^{9}\\,\\text{J}$. Kilo on tuhat, ei miljoona."
         }
       ]
+    },
+    {
+      "id": "fy2-2-L1-13",
+      "level": 1,
+      "text": "Vuoristojärven vesi virtaa putkea pitkin alas voimalaitokselle, jossa se pyörittää turbiinia ja generaattoria. Syntyneellä sähköllä lämmitetään saunan kiuasta.\n\nMissä järjestyksessä energia on eri muodoissa, kun aloitetaan järven vedestä ja päädytään saunaan?",
+      "kind": [
+        "concept"
+      ],
+      "choices": [
+        {
+          "text": "potentiaalienergia → liike-energia → sähköenergia → lämpöenergia",
+          "feedback": "Oikein.",
+          "correct": true
+        },
+        {
+          "text": "liike-energia → potentiaalienergia → sähköenergia → lämpöenergia",
+          "feedback": "Korkealla paikallaan olevalla vedellä ei vielä ole juuri liike-energiaa."
+        },
+        {
+          "text": "potentiaalienergia → sähköenergia → liike-energia → lämpöenergia",
+          "feedback": "Sähköä syntyy vasta, kun turbiini ja generaattori pyörivät."
+        },
+        {
+          "text": "potentiaalienergia → liike-energia → kemiallinen energia → lämpöenergia",
+          "feedback": "Voimalaitoksessa ja kiukaassa ei synny kemiallista energiaa."
+        }
+      ],
+      "answer": "potentiaalienergia → liike-energia → sähköenergia → lämpöenergia",
+      "unit": "",
+      "tolerance": 0.02,
+      "hints": [
+        "Aloita korkealla olevasta vedestä. Mitä sille tapahtuu, ennen kuin generaattori pyörii?"
+      ]
+    },
+    {
+      "id": "fy2-2-L1-14",
+      "level": 1,
+      "text": "Vesivoimalaitoksen yläaltaasta virtaa vettä turbiinin läpi, ja veden potentiaalienergia pienenee $0{,}500\\,\\text{GJ}$. Siitä muuttuu lämpöenergiaksi putkessa ja turbiinissa $40\\,\\text{MJ}$, generaattorissa $20\\,\\text{MJ}$ ja sähköverkossa $25\\,\\text{MJ}$. Loput energiasta päätyy sähköenergiana käyttäjille.\n\nKuinka paljon sähköenergiaa käyttäjät saavat? Anna vastaus megajouleina.",
+      "kind": [
+        "model"
+      ],
+      "answer": 415,
+      "unit": "MJ",
+      "tolerance": 0.012,
+      "hints": [
+        "Piirrä ketju ja merkitse kohdat, joissa energiaa lähtee sivuun. Tarkista, ovatko kaikki luvut samassa yksikössä."
+      ]
     }
   ],
   "level2": [

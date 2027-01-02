@@ -49,5 +49,16 @@
  "virta ": "current ",
  "johdin lämpenee paljon": "conductor heats up a lot",
  "suuri jännite, pieni virta": "high voltage, small current",
- "johdin lämpenee vähän": "conductor heats up little"
+ "johdin lämpenee vähän": "conductor heats up little",
+ "Kaavio, jossa on kaksi reittiä. Sähkön reitti: voimalaitos, sitten muuntaja, joka laskee jännitteen, sitten 400 kV:n voimalinja, sitten muuntajat, jotka laskevat jännitteen vaiheittain, ja lopuksi koti, 230 V. Lämmön reitti: lämpölaitos, sitten putki, jossa on kuumaa vettä, ja koti.": "Diagram with two routes. The electricity route: power plant, then a transformer that lowers the voltage, then a 400 kV power line, then transformers that lower the voltage in stages, and finally a home, 230 V. The heat route: heating plant, then a pipe with hot water, and a home.",
+ "laskee jännitteen": "lowers the voltage",
+ "voimalinja ": "power line ",
+ "muuntajat": "transformers",
+ "laskevat jännitteen": "lower the voltage",
+ "vaiheittain": "in stages",
+ "koti ": "home ",
+ "putki": "pipe",
+ "kuuma vesi": "hot water",
+ "sähkön reitti": "electricity route",
+ "lämmön reitti": "heat route"
 }

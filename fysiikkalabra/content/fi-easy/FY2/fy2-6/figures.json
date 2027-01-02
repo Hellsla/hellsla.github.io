@@ -55,5 +55,7 @@
  "pe": "pe",
  "la": "la",
  "su": "su",
- "muu tuotanto (luku pylvään päällä)": "muu tuotanto (luku pylvään päällä)"
+ "muu tuotanto (luku pylvään päällä)": "muu tuotanto (luku pylvään päällä)",
+ "Esimerkkiaineisto yhden kesävuorokauden ajalta. Ylemmässä kuvaajassa neljän voimalan teho: voimala 1 on koko vuorokauden tasan 900 MW. Voimala 2 on yöllä 0, nousee aamulla, on suurimmillaan keskipäivällä noin 300 MW ja laskee illalla nollaan. Voimala 3 on yöllä 200 MW ja nousee aamulla ja illalla 600 MW:iin. Voimala 4 vaihtelee epäsäännöllisesti välillä 50–400 MW. Alemmassa kuvaajassa on sähkön kulutus, jossa on huiput aamulla ja illalla.": "Esimerkkiaineisto yhdeltä kesäpäivältä ja -yöltä. Ylemmässä kuvaajassa on neljän voimalan teho. Voimalan 1 teho on koko ajan 900 MW. Voimalan 2 teho on yöllä 0. Se nousee aamulla, on suurin keskipäivällä (noin 300 MW) ja laskee illalla nollaan. Voimalan 3 teho on yöllä 200 MW ja nousee aamulla ja illalla 600 MW:iin. Voimalan 4 teho vaihtelee epäsäännöllisesti 50–400 MW. Alemmassa kuvaajassa on sähkön kulutus. Siinä on huiput aamulla ja illalla.",
+ "sähkön kulutus": "sähkön kulutus"
 }

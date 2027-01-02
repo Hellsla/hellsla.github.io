@@ -47,5 +47,16 @@
  "virta ": "virta ",
  "johdin lämpenee paljon": "johdin lämpenee paljon",
  "suuri jännite, pieni virta": "suuri jännite, pieni virta",
- "johdin lämpenee vähän": "johdin lämpenee vähän"
+ "johdin lämpenee vähän": "johdin lämpenee vähän",
+ "Kaavio, jossa on kaksi reittiä. Sähkön reitti: voimalaitos, sitten muuntaja, joka laskee jännitteen, sitten 400 kV:n voimalinja, sitten muuntajat, jotka laskevat jännitteen vaiheittain, ja lopuksi koti, 230 V. Lämmön reitti: lämpölaitos, sitten putki, jossa on kuumaa vettä, ja koti.": "Kaaviossa on kaksi reittiä. Sähkön reitti: voimalaitos, sitten muuntaja, joka laskee jännitettä, sitten 400 kV:n voimalinja, sitten muuntajat, jotka laskevat jännitettä vaiheittain, ja lopuksi koti, 230 V. Lämmön reitti: lämpölaitos, sitten putki, jossa on kuumaa vettä, ja koti.",
+ "laskee jännitteen": "laskee jännitettä",
+ "voimalinja ": "voimalinja ",
+ "muuntajat": "muuntajat",
+ "laskevat jännitteen": "laskevat jännitettä",
+ "vaiheittain": "vaiheittain",
+ "koti ": "koti ",
+ "putki": "putki",
+ "kuuma vesi": "kuuma vesi",
+ "sähkön reitti": "sähkön reitti",
+ "lämmön reitti": "lämmön reitti"
 }

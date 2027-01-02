@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: b0805f6ef8b9aabf
+CONTENT-HASH: ab01415fb64f2793
+SCOPE: delta added-exercise from b0805f6ef8b9aabf base 5ceb3bae6260
 
 ## Blocking
 None.
@@ -8,12 +9,9 @@ None.
 None.
 
 ## Checked
-- Delta judged with every fy2-4 row of the old/new list; all numeric answers recomputed from the task texts in one script, no difference.
-- L3-01: the new request (greatest possible gain in each pump) is answered by the solution: A 150 kJ, B 100 kJ; efficiencies 69 % and 65 %; "häviöstä säästyvä energia" is the same assumption in task and solution.
-- L2-06: the rows without zeros give 80, 79, 80 and 79 %, about 79 %.
-- L2-05: 0,30 : 0,070 = 4,3; the asked quantity and the answer now say the same.
-- L3-04: 53,3 : 17 = 3,1 "kertaa niin paljon"; useful 15,3 and 13,3 kWh over the same distance.
-- L3-05: 9,0 W, 30 %, 6,9 kWh, 1,4 €; total 1,97 €.
-- L2-08: only row 4 is wrong; the row 1 and row 2 feedback is right.
-- L3-02: "jakamalla hyötyteholla" is right; 2083 s.
-- Rendered page not opened.
+- L2-11 recomputed from the figure: (7 + 6) : 20 · 400 MJ = 260 MJ, same as answers.py and the key; useful 100 MJ.
+- car-sankey opened: widths 5 + 7 + 6 + 2 = 20 squares, to scale on the grid; the text alternative gives the same widths; 25 % useful is realistic.
+- motor-thermal opened: 55 °C, 70 °C, 21 °C, 1.0 kW and 0.80 kW; 80 % follows; no efficiency is printed.
+- L2-10: conservation (all energy) and efficiency (useful part) are kept apart; the criteria ask only what the task and figure give.
+- L1-10: one correct option; current is not used up, energy does not vanish, feedback right.
+- Hash the same at the start and at the end.

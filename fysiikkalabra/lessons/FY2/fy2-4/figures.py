@@ -3,7 +3,7 @@
 Energy-flow (Sankey) diagrams drawn to scale: the thickness of an arrow is proportional to the energy or power it carries.
 Colours: warm grey = energy taken in, green = useful energy, orange = losses (heat); the same as in the simulation."""
 from figlib import Fig, INK, MUTED, RULE, RULE_LIGHT, WHITE, GLASS, HEAT, HEAT_LIGHT, GOOD, GOOD_LIGHT, ALUMINIUM
-from figlib import HOT, METAL_EDGE
+from figlib import HOT, METAL_EDGE, translate
 import herolib as H
 from figlib import COLD, IRON, SAND_DARK
 from herolib import steel
@@ -214,11 +214,69 @@ def opt_lamp_5():
     return _eta_option("fy24-l5", _ETA % "40 W" + "Hyötytehon nuoli on hyvin ohut, noin kahdeskymmenesosa otetun tehon nuolen paksuudesta, ja häviötehon nuoli lähes yhtä paksu kuin otetun tehon nuoli.", 0.05, _lamp, r"40\,\text{W}")
 
 
-FIGURES = {"hero": hero, "lamp": sankey_lamp, "pair": sankey_pair, "grid": sankey_grid,
+def motor_thermal():
+    """Task figure: a running electric motor seen by a thermal camera (a drawing with example values)."""
+    f = Fig("fy24-thermal", 380, "Piirros lämpökamerakuvasta, esimerkkiarvot: käynnissä oleva sähkömoottori viileässä huoneessa. "
+            "Moottorin runko on noin 55 astetta ja akselin laakerin kohta noin 70 astetta, huone 21 astetta. Moottorin ottama teho on "
+            "1,0 kW ja antama teho 0,80 kW.")
+    f.rect(20, 20, 560, 290, "#1c2c5b", INK, 2.5, rx=8)                    # the cool room, as the camera colours it
+    f.path("M21,262 H579 V302 Q579,309 572,309 H28 Q21,309 21,302 Z", "#263a75")     # the floor, inside the rounded frame
+    body = grad(f, "fy24t-body", 130, 390, "#d9480f", "#f08c00")
+    f.rect(130, 140, 260, 120, body, INK, 2.5, rx=22)
+    for k in range(9): f.line(158 + 24 * k, 148, 158 + 24 * k, 252, "#a8360b", 4)          # cooling fins
+    f.rect(160, 260, 40, 14, "#c2410c", INK, 2); f.rect(320, 260, 40, 14, "#c2410c", INK, 2)
+    f.rect(390, 172, 34, 56, "#ffd43b", INK, 2.5, rx=6)                    # the bearing, the warmest spot
+    f.rect(424, 190, 70, 20, "#f08c00", INK, 2.5)                          # the shaft
+    f.line(150, 140, 150, 100, WHITE, 1.5); f.tex(44, 84, r"\text{runko } 55\,{}^\circ\text{C}", "start", w=200, bg=True)
+    f.line(407, 172, 407, 100, WHITE, 1.5); f.tex(330, 84, r"\text{laakeri } 70\,{}^\circ\text{C}", "start", w=220, bg=True)
+    f.tex(556, 44, r"\text{huone } 21\,{}^\circ\text{C}", "end", w=220, bg=True)
+    f.block_arrow(30, 200, 128, 200, RULE, 18, 40, 30)
+    f.block_arrow(496, 200, 576, 200, GOOD, 16, 36, 28)
+    f.tex(30, 342, r"\text{ottoteho } 1{,}0\,\text{kW}", "start", w=250)
+    f.tex(570, 342, r"\text{antoteho } 0{,}80\,\text{kW}", "end", GOOD, w=270)
+    return f.svg()
+
+
+def car_sankey():
+    """Task figure: a petrol car's energy-flow diagram on squared paper, widths to scale (squares), no percentages."""
+    sq = 18
+    parts = [("auton liikuttaminen", 5), ("pakokaasut", 7), ("jäähdytys", 6), ("voimansiirron kitka", 2)]
+    top, y = 54, 54 + 0
+    f = Fig("fy24-car", 590, "Bensiiniauton energiavirtakuvio mittakaavassa ruutupaperilla. Tulevan nuolen, bensiinin energian, leveys on "
+            "20 ruutua. Se haarautuu neljäksi nuoleksi: auton liikuttaminen 5 ruutua, pakokaasut 7 ruutua, jäähdytys 6 ruutua ja "
+            "voimansiirron kitka 2 ruutua. Nuolissa ei ole prosentteja.")
+    x0, xs, xe, tip = 36, 126, 324, 396
+    src = 54 + 3 * sq                                       # top of the input arrow, on a grid line
+    out = [54]
+    for _, w in parts[:-1]: out.append(out[-1] + (w + 2) * sq)
+    a = src
+    for (name, w), yt in zip(parts, out):
+        h = w * sq; m = (xs + xe) / 2
+        f.path(f"M{x0},{a} L{xs},{a} C{m},{a} {m},{yt} {xe},{yt} L{tip - 24},{yt} L{tip},{yt + h / 2} L{tip - 24},{yt + h} "
+               f"L{xe},{yt + h} C{m},{yt + h} {m},{a + h} {xs},{a + h} L{x0},{a + h} Z", RULE, "#8d8570", 1.5)
+        a += h
+    grid = "".join(f'<line x1="36" y1="{y}" x2="414" y2="{y}"/>' for y in range(54, 54 + 26 * sq + 1, sq))
+    grid += "".join(f'<line x1="{x}" y1="54" x2="{x}" y2="{54 + 26 * sq}"/>' for x in range(36, 415, sq))
+    f.add(f'<g stroke="{INK}" stroke-opacity="0.22" stroke-width="1.2">{grid}</g>')
+    f.tex(36, 24, r"\text{bensiinin energia}", "start", w=250)
+    for (name, w), yt in zip(parts, out):
+        cy = yt + w * sq / 2
+        words = name.split(" ")
+        label = translate(r"\text{%s}" % name)[6:-1]
+        words = label.split(" ")
+        lines = [label] if len(label) <= 12 else [words[0], " ".join(words[1:])]
+        for k, t in enumerate(lines):
+            f.tex(420, cy + (k - (len(lines) - 1) / 2) * 28, r"\text{%s}" % t, "start", w=178, size=23)
+    return f.svg()
+
+
+FIGURES = {"motor-thermal": motor_thermal, "car-sankey": car_sankey, "hero": hero, "lamp": sankey_lamp, "pair": sankey_pair, "grid": sankey_grid,
            "opt-eta-90": opt_eta_90, "opt-eta-60": opt_eta_60, "opt-eta-25": opt_eta_25, "opt-eta-5": opt_eta_5,
            "opt-lamp-90": opt_lamp_90, "opt-lamp-60": opt_lamp_60, "opt-lamp-30": opt_lamp_30, "opt-lamp-5": opt_lamp_5}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "motor-thermal": "safe: temperatures 55 and 70 °C, room 21 °C and powers 1,0 and 0,80 kW; no efficiency or losses printed",
+    "car-sankey": "safe: input 20 squares and branches 5, 7, 6, 2 squares on squared paper, no percentages or verdict on which is useful",
     "lamp": "reveals: the useful and wasted energy and the efficiency 5 %, printed",
     "pair": "reveals: every power and both efficiencies, printed",
     "grid": "safe: input 240 J labelled, output arrows 2 and 6 squares thick on squared paper, no output values or efficiency",

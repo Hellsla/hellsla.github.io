@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b84a0036296583f2
+CONTENT-HASH: c37891a9835dd909
+SCOPE: delta added-exercise from b84a0036296583f2 base 1570e6eddaa6
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (carried): "häviöteho pienenee $256$. osaan" is hard for S2 readers → "häviöteho on lopuksi vain $\tfrac{1}{256}$ alkuperäisestä".
+- [Minor] exercises.json fy2-7-L1-10 — "näiden osien läpi" points to parts not yet named — "Missä järjestyksessä sähkö kulkee matkalla olevien osien läpi?"
 
 ## Checked
-- Delta: changed text from the diff.
-- contact-6 and contact-7 of the lesson's review/shots (L2 and L3, solutions open, reduced size): Fingrid caption 10:48 and L3-05 fit; no overflow or KaTeX errors.
+- Delta: cards 7-10, 7-22, 7-23, 7-24 at 360 px from the current preview page, hints, answers, solutions and feedback open; figure fy2-7/grid-errors enlarged: boxes, arrows and labels legible. No overflow or KaTeX errors. The sticky bar in captures is an artefact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -287,3 +287,18 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 **Answer:** $10^{7}\,\text{J}$.
 
 **Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to this chapter a day's food is about $10\,\text{MJ}$.
+
+## fy2-2-L1-13
+**Find:** the forms of energy in order from the water of the lake to the sauna.
+**Principle:** Energy does not disappear; it changes form at every stage of the chain. For each stage we name the form the energy has then.
+**Model answer:** The water high up in the lake has potential energy. As the water flows down, the potential energy changes into the kinetic energy of the water, which turns the turbine. The generator changes the kinetic energy into electrical energy, and the stove changes the electrical energy into thermal energy.
+
+## fy2-2-L1-14
+**Given:** decrease in the potential energy of the water $E_\text{p} = 0.500\,\text{GJ}$ and the parts changed into thermal energy $Q_1 = 40\,\text{MJ}$, $Q_2 = 20\,\text{MJ}$ and $Q_3 = 25\,\text{MJ}$
+**Find:** the electrical energy $E$ the users get
+**Principle:** Energy is conserved. The energy at the start of the chain is equal to the electrical energy reaching the users plus the parts changed into thermal energy on the way.
+**Formula:** $E_\text{p} = E + Q_1 + Q_2 + Q_3$, so $E = E_\text{p} - Q_1 - Q_2 - Q_3$
+**Conversions:** $E_\text{p} = 0.500\,\text{GJ} = 500\,\text{MJ}$
+**Substitution:** $E = 500\,\text{MJ} - 40\,\text{MJ} - 20\,\text{MJ} - 25\,\text{MJ} = 415\,\text{MJ}$
+**Answer:** The users get $415\,\text{MJ}$ of electrical energy.
+**Reasonableness:** The result is smaller than the original $500\,\text{MJ}$ but clearly most of it. The losses in hydropower are small, so the result is believable.

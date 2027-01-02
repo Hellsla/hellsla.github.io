@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 61e38bb7a26748b6
+CONTENT-HASH: bd26aada31f9772e
+SCOPE: delta added-exercise from 61e38bb7a26748b6 base 5ceb3bae6260
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md, fy2-7-L2-06 Järkevyys (carried): "häviöteho pienenee $256$. osaan" → "häviöteho on lopuksi enää $\tfrac{1}{256}$ alkuperäisestä".
-- [Minor] solutions.md, fy2-7-L2-11 (carried): "kertyy parikymmentä gigajoulea (noin $16\,\text{GJ}$)" → "kertyy toistakymmentä gigajoulea (noin $16\,\text{GJ}$)".
+- [Minor] solutions.md and exercises.json fy2-7-L2-14 — "paljon suurempi … paljon enemmän, joten paljon suurempi … kuin korkealla jännitteellä" is repetitive — "Suuri virta lämmittää samanlaisia johtoja paljon enemmän, joten selvästi suurempi osa energiasta siirtyy lämpönä ympäristöön kuin korkeaa jännitettä käytettäessä." (teacher-approved wording)
+- [Minor] figure fy2-7/grid-errors — 22 px labels render about 11 px at 360 px — use at least 24 px (NOTES §3).
 
 ## Checked
-- Delta: changed text from the diff, read in full.
-- contact-6 and contact-7 of the lesson's review/shots (L2 and L3, solutions open, reduced size): new sentences and chains fit; no overflow or KaTeX errors.
+- Delta: L1-10, L2-12 to L2-14: review/shots/fy2-7-open-exercises-1280-8, -9 and L2-1280-12 to -17.
+- Own 360 px capture of L2-13 (grid-errors): readable, no error marks, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5
