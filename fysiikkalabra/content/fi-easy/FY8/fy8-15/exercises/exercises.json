@@ -171,6 +171,39 @@
       "unit": "",
       "tolerance": 0.02,
       "exact": true
+    },
+    {
+      "id": "fy8-15-L1-11",
+      "level": 1,
+      "text": "Mitä beeta miinus -hajoamisessa tapahtuu kvarkeille?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Neutronin yksi $d$-kvarkki muuttuu $u$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja elektronin antineutriinoksi.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Neutronin yksi $d$-kvarkki muuttuu $u$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja elektronin antineutriinoksi.",
+          "correct": true,
+          "feedback": "Oikein: $udd$ muuttuu $uud$:ksi eli neutroni protoniksi."
+        },
+        {
+          "text": "Protonin yksi $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^+$-bosoni muuttuu positroniksi ja neutriinoksi.",
+          "feedback": "Tämä on beeta plus -hajoaminen. Miinus-hajoamisessa ytimestä lähtee elektroni."
+        },
+        {
+          "text": "Neutronissa valmiina oleva elektroni irtoaa, ja kvarkit pysyvät samoina.",
+          "feedback": "Ytimessä ei ole elektroneja valmiina. Elektroni syntyy hajoamisessa."
+        },
+        {
+          "text": "Neutronin yksi $u$-kvarkki muuttuu $d$-kvarkiksi, ja syntyvä $W^-$-bosoni muuttuu elektroniksi ja elektronin antineutriinoksi.",
+          "feedback": "Tarkista lopputulos: mikä hiukkanen saadaan, jos neutronin ($udd$) $u$-kvarkki muuttuu $d$-kvarkiksi?"
+        }
+      ],
+      "hints": [
+        "Neutroni on $udd$ ja protoni $uud$. Miksi yhden kvarkin on täytynyt muuttua?"
+      ]
     }
   ],
   "level2": [
@@ -358,6 +391,39 @@
       "answer": -0.3333,
       "unit": "e",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-15-L2-09",
+      "level": 2,
+      "text": "PET-kuvauksessa käytettävä fluori-18 hajoaa $\\beta^+$-hajoamisella. Miksi välittäjähiukkasen täytyy olla $W^+$-bosoni?",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": "Kvarkin varaus muuttuu $+\\tfrac{2}{3}e$:stä $-\\tfrac{1}{3}e$:hen, joten erotus $+e$ siirtyy välittäjähiukkaselle.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Kvarkin varaus muuttuu $+\\tfrac{2}{3}e$:stä $-\\tfrac{1}{3}e$:hen, joten erotus $+e$ siirtyy välittäjähiukkaselle.",
+          "correct": true,
+          "feedback": "Oikein: varaus säilyy, kun $u \\to d + W^+$."
+        },
+        {
+          "text": "Kvarkin varaus muuttuu $-\\tfrac{1}{3}e$:stä $+\\tfrac{2}{3}e$:hen, joten välittäjähiukkanen saa varauksen $+e$.",
+          "feedback": "Kumpi kvarkki protonissa muuttuu? Laske myös, mikä varaus välittäjähiukkaselle silloin jäisi."
+        },
+        {
+          "text": "Välittäjähiukkasen varauksen täytyy olla sama kuin protonin, koska koko protoni muuttuu välittäjähiukkaseksi.",
+          "feedback": "Protoni ei häviä, vaan yksi sen kvarkeista muuttuu."
+        },
+        {
+          "text": "Fluoriytimen varaus kasvaa yhdellä, joten välittäjähiukkasen täytyy olla positiivinen.",
+          "feedback": "Kun ydin hajoaa $\\beta^+$-hajoamisella, tuleeko siihen lisää protoneja vai jääkö niitä vähemmän?"
+        }
+      ],
+      "hints": [
+        "Mikä protonin kvarkki muuttuu, ja paljonko sen varaus muuttuu?"
+      ]
     }
   ],
   "level3": [

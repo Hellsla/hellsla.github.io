@@ -359,6 +359,39 @@
       "answer": 141.4,
       "unit": "min⁻¹",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-12-L2-10",
+      "level": 2,
+      "text": "Gammasäteily voi vaurioittaa solun DNA:ta kahdella tavalla. Miksi suurin osa vaurioista syntyy yleensä niin, että säteily ei osu itse DNA:han?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Solu on enimmäkseen vettä, joten säteily ionisoi useimmin vesimolekyylejä, ja syntyvät radikaalit vaurioittavat DNA:ta.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Solu on enimmäkseen vettä, joten säteily ionisoi useimmin vesimolekyylejä, ja syntyvät radikaalit vaurioittavat DNA:ta.",
+          "correct": true,
+          "feedback": "Oikein: tätä sanotaan epäsuoraksi vaikutukseksi."
+        },
+        {
+          "text": "Gammasäteily ei pysty ionisoimaan DNA:ta, koska sen fotoneilla ei ole riittävästi energiaa.",
+          "feedback": "Gammafotoni voi ionisoida myös DNA:ta suoraan. Miksi osuma vesimolekyyliin on silti yleisempi?"
+        },
+        {
+          "text": "Gammasäteily tekee DNA:sta radioaktiivista, ja DNA säteilee itse itseään myöhemmin.",
+          "feedback": "Gammasäteily irrottaa elektroneja, mutta se ei tee DNA:sta radioaktiivista."
+        },
+        {
+          "text": "Gammasäteily kuumentaa solua niin paljon, että DNA hajoaa lämmön vaikutuksesta.",
+          "feedback": "Säteilyannoksen energia lämmittäisi solua vain häviävän vähän. Vaurio syntyy ionisaatioista."
+        }
+      ],
+      "hints": [
+        "Mistä aineesta solu enimmäkseen koostuu?"
+      ]
     }
   ],
   "level3": [

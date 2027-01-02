@@ -383,3 +383,10 @@ Kerroin 2,2 on alle $3$, joten suuruusluokka on $10^{6}\,\text{m/s}$.
 **Vastaus:** $10^{6}\,\text{m/s}$. Perustelu: $v = \sqrt{2E_\text{k}/m}$, kun $E_\text{k}$ on jouleina.
 
 **Järkevyys:** Lähtötieto on annettu, joten arviossa ei ole epävarmaa oletusta: lukuarvon pyöristys ($13{,}5\ldots13{,}7\,\text{eV}$) ei muuta suuruusluokkaa. Nopeus on $2{,}19\cdot10^{6}\,\text{m/s} \approx 0{,}7\,\%\,c$, joten klassinen kaava on perusteltu. Tulos on sama kuin Bohrin mallin ensimmäisen radan nopeus, $2{,}19\cdot10^{6}\,\text{m/s}$.
+
+## fy8-3-L2-11
+**Kysytty:** mitä Bohrin mallista pitää paikkansa ja mitä ei
+
+**Periaate:** Mallia arvioidaan sen mukaan, mitkä sen ennusteet vastaavat mittauksia ja missä sen rajat ovat.
+
+**Mallivastaus:** Bohrin mallin energiatasot ovat samat, jotka vedyn spektriviivoista mitataan, ja malli selittää vetyatomin koon ja ionisaatioenergian. Kiertoradat sen sijaan eivät pidä paikkaansa, sillä elektronin paikkaa kuvataan todennäköisyyksillä. Lisäksi malli toimii vain yhden elektronin atomeille ja ioneille, eikä se kerro, miksi jotkin spektriviivat ovat kirkkaampia kuin toiset.

@@ -139,6 +139,39 @@
           "feedback": "Tämä käyrä on $A = A_0 e^{-t/T_{1/2}}$, eli hajoamisvakioksi on otettu $\\tfrac{1}{T_{1/2}}$ ilman lukua $\\ln 2$. Hetkellä $2{,}0\\,\\text{h}$ aktiivisuus on vain noin $290\\,\\text{kBq}$, vaikka puoliintumisajan kohdalla sen pitää olla $400\\,\\text{kBq}$."
         }
       ]
+    },
+    {
+      "id": "fy8-9-L1-10",
+      "level": 1,
+      "text": "Näytteessä on valtava määrä saman isotoopin radioaktiivisia ytimiä. Miksi jäljellä olevien ytimien määrä puolittuu aina yhtä pitkässä ajassa, vaikka yksittäisen ytimen hajoamishetkeä ei voi ennustaa?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Jokaisella jäljellä olevalla ytimellä on sama todennäköisyys hajota tietyssä ajassa, joten samassa ajassa hajoaa suunnilleen sama osuus.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Jokaisella jäljellä olevalla ytimellä on sama todennäköisyys hajota tietyssä ajassa, joten samassa ajassa hajoaa suunnilleen sama osuus.",
+          "correct": true,
+          "feedback": "Oikein: yksittäinen hajoaminen on satunnainen, mutta suuressa joukossa osuus on lähes aina sama."
+        },
+        {
+          "text": "Samassa ajassa hajoaa aina sama lukumäärä ytimiä riippumatta siitä, kuinka monta niitä on jäljellä.",
+          "feedback": "Jos jokaisessa puoliintumisajassa hajoaisi yhtä monta ydintä, näyte loppuisi kahdessa puoliintumisajassa. Mikä pysyy samana: lukumäärä vai osuus?"
+        },
+        {
+          "text": "Ytimet vanhenevat, joten ne hajoavat ikäjärjestyksessä vanhimmasta alkaen.",
+          "feedback": "Ydin ei vanhene: pitkään säilynyt ydin hajoaa yhtä todennäköisesti kuin juuri syntynyt."
+        },
+        {
+          "text": "Hajoava ydin saa viereiset ytimet hajoamaan, joten hajoaminen etenee tasaisessa tahdissa.",
+          "feedback": "Ytimet hajoavat toisistaan riippumatta."
+        }
+      ],
+      "hints": [
+        "Mikä pysyy yhden ytimen kohdalla samana, vaikka aikaa kuluu?"
+      ]
     }
   ],
   "level2": [
@@ -476,6 +509,40 @@
           "text": "Prosenttiluku $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$.",
           "feedback": "Prosentti tarkoittaa sadasosaa: $0{,}0117\\,\\% = 1{,}17\\cdot10^{-4}$. Kertoimella $0{,}0117$ ytimiä olisi satakertainen määrä ja aktiivisuus olisi $4{,}4\\cdot10^{5}\\,\\text{Bq}$."
         }
+      ]
+    },
+    {
+      "id": "fy8-9-L2-12",
+      "level": 2,
+      "text": "Simulaatiossa on kaksi saman isotoopin näytettä, ja molempia seurataan yhden puoliintumisajan ajan. Pienessä näytteessä on aluksi $20$ ydintä, ja jäljelle jää $13$ ($65\\,\\%$). Suuressa näytteessä on aluksi $1\\,000\\,000$ ydintä, ja jäljelle jää $500\\,300$ ($50{,}03\\,\\%$). Miten ero selittyy?",
+      "kind": [
+        "reasoning",
+        "data"
+      ],
+      "answer": "Hajoaminen on satunnaista, ja pienessä joukossa hajoava osuus vaihtelee suhteellisesti enemmän.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Hajoaminen on satunnaista, ja pienessä joukossa hajoava osuus vaihtelee suhteellisesti enemmän.",
+          "correct": true,
+          "feedback": "Oikein: hajoamislaki kertoo, mitä tapahtuu keskimäärin."
+        },
+        {
+          "text": "Pienen näytteen puoliintumisaika on pidempi, koska harvalukuiset ytimet hajoavat hitaammin.",
+          "feedback": "Puoliintumisaika on isotoopin ominaisuus, eikä se riipu näytteen koosta."
+        },
+        {
+          "text": "Pienessä näytteessä ytimet saavat toisensa hajoamaan harvemmin kuin suuressa näytteessä.",
+          "feedback": "Ytimet hajoavat toisistaan riippumatta."
+        },
+        {
+          "text": "Pienen näytteen tulos on mittausvirhe, koska jäljelle jää aina tasan puolet.",
+          "feedback": "Yhden puoliintumisajan jälkeen jää keskimäärin puolet. Yksittäisellä kerralla määrä voi olla enemmän tai vähemmän."
+        }
+      ],
+      "hints": [
+        "Vertaa kruunien osuutta, kun heität kolikkoa $20$ kertaa ja miljoona kertaa."
       ]
     }
   ],

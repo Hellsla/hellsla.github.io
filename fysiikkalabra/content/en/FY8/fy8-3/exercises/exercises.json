@@ -340,6 +340,40 @@
           "feedback": "The formula works only in SI units: energy in joules, mass in kilograms. Inserting $13.6$ would give $5.5\\cdot10^{15}\\,\\text{m/s}$, over ten million times the speed of light."
         }
       ]
+    },
+    {
+      "id": "fy8-3-L2-11",
+      "level": 2,
+      "text": "A student says: “The Bohr model has turned out to be wrong, so the energy levels it gives for the hydrogen atom are also wrong.” How should the claim be corrected?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "The orbits are not right, but the energy levels of hydrogen agree with measurements and are the same in the wave-mechanical model of the atom.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The orbits are not right, but the energy levels of hydrogen agree with measurements and are the same in the wave-mechanical model of the atom.",
+          "correct": true,
+          "feedback": "Correct. The model is an intermediate step: the energy levels remain, the orbits are dropped."
+        },
+        {
+          "text": "The student is right: when the orbits were rejected, wave mechanics also replaced the energy levels with ones of different size.",
+          "feedback": "The energy levels measured from spectral lines are the same as those Bohr calculated. So what in the model has been rejected?"
+        },
+        {
+          "text": "Only the energy of the ground state is right, but according to measurements the energies of the excited states are different.",
+          "feedback": "Spectral lines also arise from transitions between excited states. Do they match the energies Bohr calculated?"
+        },
+        {
+          "text": "The energy levels are right, so the orbits of the electron must also be real.",
+          "feedback": "A correct prediction does not prove the whole picture right. How is the position of the electron described today?"
+        }
+      ],
+      "hints": [
+        "Separate what the Bohr model predicted from the picture it gave of the motion of the electron."
+      ]
     }
   ],
   "level3": [

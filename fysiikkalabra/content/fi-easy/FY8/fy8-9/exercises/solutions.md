@@ -503,3 +503,17 @@ Suuruusluokan raja on noin $3$ ($\sqrt{10} \approx 3{,}2$; luku *Fysiikka tietee
 **Vastaus:** $10^{4}\,\text{Bq}$. Perustelu: $A = \lambda N$ ja $\lambda = \ln 2/T_{1/2}$.
 
 **Järkevyys:** Kaliumin massalla $100\ldots180\,\text{g}$ aktiivisuus on $3{,}2\cdot10^{3}\ldots5{,}7\cdot10^{3}\,\text{Bq}$, aina sama suuruusluokka $10^{4}\,\text{Bq}$. Tulos on samaa luokkaa kuin kirjallisuudessa ihmisen kehon K-40-aktiivisuudeksi annettu noin $4\,\text{kBq}$. Vaikka puoliintumisaika on pitkä, ytimiä on niin paljon, että kehossa tapahtuu noin neljätuhatta hajoamista sekunnissa.
+
+## fy8-9-L1-10
+**Kysytty:** miksi puoliintumisaika on vakio
+
+**Periaate:** Hajoamisen todennäköisyys on sama kaikille saman isotoopin ytimille, eikä se riipu ytimen iästä.
+
+**Mallivastaus:** Jokaisella jäljellä olevalla ytimellä on joka hetki sama todennäköisyys hajota. Ytimiä on valtavasti, joten tietyssä ajassa hajoaa lähes aina sama osuus niistä, esimerkiksi puolet yhdessä puoliintumisajassa. Sama toistuu seuraavassa puoliintumisajassa pienemmällä joukolla.
+
+## fy8-9-L2-12
+**Kysytty:** miksi pienen näytteen osuus poikkeaa puolesta enemmän
+
+**Periaate:** Yksittäisen ytimen hajoaminen on satunnaista. Suuressa joukossa satunnaiset vaihtelut tasoittuvat suhteellisesti.
+
+**Mallivastaus:** Kummassakin näytteessä jokaisella ytimellä on sama todennäköisyys hajota. Kun ytimiä on vain $20$, jo muutaman ytimen ero muuttaa osuutta paljon. Miljoonan ytimen näytteessä poikkeama puolesta on suhteellisesti hyvin pieni.

@@ -334,6 +334,39 @@
    "answer": 160,
    "unit": "MeV",
    "tolerance": 0.15
+  },
+  {
+   "id": "fy8-11-L2-10",
+   "level": 2,
+   "text": "Väittelyssä joku sanoo: ”Ydinvoima on ilmastolle yhtä haitallista kuin kivihiili, koska molemmissa kulutetaan polttoainetta.” IPCC:n arvion (2014) mukaan päästöt koko elinkaaren ajalta ovat ydinvoimalla noin $12\\,\\tfrac{\\text{g}}{\\text{kWh}}$ ja kivihiilivoimalla noin $820\\,\\tfrac{\\text{g}}{\\text{kWh}}$. Luvut ovat hiilidioksidiekvivalentteja. Miten väitettä pitäisi arvioida?",
+   "kind": [
+    "reasoning"
+   ],
+   "answer": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilen päästöistä.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "Väite on virheellinen: ydinvoiman päästöt ovat koko elinkaaren aikana vain noin $1{,}5\\,\\%$ kivihiilen päästöistä.",
+     "correct": true,
+     "feedback": "Oikein: väite koskee vaikutusta ilmastoon, ja päästöjä voidaan verrata lukujen avulla."
+    },
+    {
+     "text": "Väite pitää paikkansa: kun louhinta ja voimalan rakentaminen lasketaan mukaan, ydinvoiman päästöt ovat kivihiilivoiman luokkaa.",
+     "feedback": "Louhinta ja rakentaminen ovat jo mukana elinkaaren luvussa $12\\,\\tfrac{\\text{g}}{\\text{kWh}}$."
+    },
+    {
+     "text": "Väite on virheellinen: ydinvoiman päästöt ovat noin $15\\,\\%$ kivihiilivoiman päästöistä.",
+     "feedback": "Tarkista suuruusluokka: jaa $12$ luvulla $820$."
+    },
+    {
+     "text": "Väite on virheellinen, koska ydinvoima ei aiheuta elinkaarensa missään vaiheessa päästöjä.",
+     "feedback": "Elinkaareen kuuluvat esimerkiksi uraanin louhinta ja voimalan rakentaminen, joten päästöjä syntyy vähän."
+    }
+   ],
+   "hints": [
+    "Laske, kuinka monta prosenttia ydinvoiman päästöt ovat kivihiilivoiman päästöistä."
+   ]
   }
  ],
  "level3": [

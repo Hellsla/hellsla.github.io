@@ -125,6 +125,41 @@
           "feedback": "Tässä aktiivisuuden ajatellaan muuttuvan tasaisesti ajan mukana. Jokainen puoliintumisaika puolittaa kuitenkin jäljellä olevan aktiivisuuden. Lisäksi ajalla $t = 0$ lauseke antaisi nollan eikä $A$."
         }
       ]
+    },
+    {
+      "id": "fy8-14-L1-10",
+      "level": 1,
+      "text": "PET-kuvauksessa kaksi renkaan vastakkaisilla puolilla olevaa ilmaisinta havaitsee kumpikin $511\\,\\text{keV}$:n fotonin lähes samalla hetkellä eli koinsidenssissa. Laite ei mittaa fotonien saapumisaikojen eroa. Mitä laite voi päätellä tästä yhdestä havaintoparista?",
+      "kind": [
+        "concept",
+        "reasoning"
+      ],
+      "answer": "Annihilaatio tapahtui jossakin näiden kahden ilmaisimen välisellä janalla.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Annihilaatio tapahtui jossakin näiden kahden ilmaisimen välisellä janalla.",
+          "correct": true,
+          "feedback": "Oikein. Yksi havaintopari antaa havaintolinjan, ja kuva syntyy miljoonista linjoista."
+        },
+        {
+          "text": "Annihilaatio tapahtui täsmälleen ilmaisimien puolivälissä.",
+          "feedback": "Fotonit osuvat samoihin ilmaisimiin, lähtivätpä ne mistä janan kohdasta tahansa."
+        },
+        {
+          "text": "Merkkiaine on kertynyt sen ilmaisimen viereen, joka sai voimakkaamman signaalin.",
+          "feedback": "Kummankin fotonin energia on sama, $511\\,\\text{keV}$. Signaalin voimakkuudesta ei päätellä paikkaa."
+        },
+        {
+          "text": "Annihilaatiokohdan paikka selviää täsmälleen, koska fotonit lähtevät vastakkaisiin suuntiin.",
+          "feedback": "Suunnat kertovat linjan, eivät kohtaa linjalla."
+        }
+      ],
+      "figure": "fy8-14/koinsidenssi",
+      "hints": [
+        "Piirrä kaksi vastakkaisiin suuntiin lähtevää fotonia eri kohdista samalta suoralta."
+      ]
     }
   ],
   "level2": [
@@ -284,6 +319,35 @@
       "answer": 330,
       "unit": "min",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-14-L2-10",
+      "level": 2,
+      "text": "PET-laitteen ilmaisimet A ja B ovat renkaan vastakkaisilla puolilla $80\\,\\text{cm}$:n päässä toisistaan. Annihilaatio tapahtuu niiden välisellä janalla $22\\,\\text{cm}$:n päässä ilmaisimesta A. Valo kulkee $30\\,\\text{cm}$ nanosekunnissa. Kuinka paljon aiemmin ilmaisin A havaitsee fotonin kuin ilmaisin B? Anna vastaus nanosekunteina.",
+      "kind": [
+        "model"
+      ],
+      "answer": 1.2,
+      "unit": "ns",
+      "tolerance": 0.04,
+      "mistakes": [
+        {
+          "value": 0.73,
+          "feedback": "Tämä on aika, jossa fotoni kulkee ilmaisimelle A. Kysytään kahden saapumisajan eroa."
+        },
+        {
+          "value": 1.9,
+          "feedback": "Tämä on aika, jossa fotoni kulkee ilmaisimelle B. Vähennä siitä A:n fotonin kulkuaika."
+        },
+        {
+          "value": 0.6,
+          "feedback": "Otit mukaan vain lähteen etäisyyden janan keskipisteestä. Kuinka paljon pidemmän matkan B:n fotoni kulkee kuin A:n fotoni?"
+        }
+      ],
+      "figure": "fy8-14/saapumisero",
+      "hints": [
+        "Laske ensin, kuinka pitkän matkan kumpikin fotoni kulkee."
+      ]
     }
   ],
   "level3": [

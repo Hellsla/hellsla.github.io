@@ -171,6 +171,39 @@
       "unit": "",
       "tolerance": 0.02,
       "exact": true
+    },
+    {
+      "id": "fy8-15-L1-11",
+      "level": 1,
+      "text": "What happens at the quark level in beta minus decay?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "One $d$ quark of a neutron changes into a $u$ quark, and the $W^-$ boson produced changes into an electron and an electron antineutrino.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "One $d$ quark of a neutron changes into a $u$ quark, and the $W^-$ boson produced changes into an electron and an electron antineutrino.",
+          "correct": true,
+          "feedback": "Correct: $udd$ changes into $uud$, that is, a neutron into a proton."
+        },
+        {
+          "text": "One $u$ quark of a proton changes into a $d$ quark, and the $W^+$ boson produced changes into a positron and a neutrino.",
+          "feedback": "This is beta plus decay. In minus decay an electron leaves the nucleus."
+        },
+        {
+          "text": "An electron already present in the neutron comes off, and the quarks stay the same.",
+          "feedback": "There are no ready-made electrons in the nucleus. The electron is created in the decay."
+        },
+        {
+          "text": "One $u$ quark of a neutron changes into a $d$ quark, and the $W^-$ boson produced changes into an electron and an electron antineutrino.",
+          "feedback": "Check the end result: which particle do you get if a $u$ quark of a neutron ($udd$) changes into a $d$ quark?"
+        }
+      ],
+      "hints": [
+        "A neutron is $udd$ and a proton $uud$. What must one quark have changed into?"
+      ]
     }
   ],
   "level2": [
@@ -358,6 +391,39 @@
       "answer": -0.3333,
       "unit": "e",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-15-L2-09",
+      "level": 2,
+      "text": "Fluorine-18, used in PET imaging, decays by $\\beta^+$ decay. Why must the mediator particle be a $W^+$ boson?",
+      "kind": [
+        "reasoning"
+      ],
+      "answer": "The charge of a quark changes from $+\\tfrac{2}{3}e$ to $-\\tfrac{1}{3}e$, so the difference $+e$ passes to the mediator particle.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "The charge of a quark changes from $+\\tfrac{2}{3}e$ to $-\\tfrac{1}{3}e$, so the difference $+e$ passes to the mediator particle.",
+          "correct": true,
+          "feedback": "Correct: charge is conserved when $u \\to d + W^+$."
+        },
+        {
+          "text": "The charge of a quark changes from $-\\tfrac{1}{3}e$ to $+\\tfrac{2}{3}e$, so the mediator particle gets the charge $+e$.",
+          "feedback": "Which quark of the proton changes? Also calculate what charge would then be left for the mediator particle."
+        },
+        {
+          "text": "The charge of the mediator particle must be the same as that of the proton, because the whole proton changes into the mediator particle.",
+          "feedback": "The proton does not disappear; one of its quarks changes."
+        },
+        {
+          "text": "The charge of the fluorine nucleus increases by one, so the mediator particle must be positive.",
+          "feedback": "Does the number of protons in the nucleus become larger or smaller in $\\beta^+$ decay?"
+        }
+      ],
+      "hints": [
+        "Which quark of the proton changes, and by how much does its charge change?"
+      ]
     }
   ],
   "level3": [

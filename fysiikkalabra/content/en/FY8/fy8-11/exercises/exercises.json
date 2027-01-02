@@ -334,6 +334,39 @@
    "answer": 160,
    "unit": "MeV",
    "tolerance": 0.15
+  },
+  {
+   "id": "fy8-11-L2-10",
+   "level": 2,
+   "text": "In a debate someone says: “Nuclear power is as harmful to the climate as coal, because both consume fuel.” According to the IPCC estimate (2014), the life-cycle emissions of nuclear power are about $12\\,\\tfrac{\\text{g}}{\\text{kWh}}$ and those of coal power about $820\\,\\tfrac{\\text{g}}{\\text{kWh}}$ of carbon dioxide equivalent. How should the claim be assessed?",
+   "kind": [
+    "reasoning"
+   ],
+   "answer": "The claim is wrong: over the whole life cycle, the emissions of nuclear power are only about $1.5\\,\\%$ of the emissions of coal.",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "The claim is wrong: over the whole life cycle, the emissions of nuclear power are only about $1.5\\,\\%$ of the emissions of coal.",
+     "correct": true,
+     "feedback": "Correct: the claim is about the effect on the climate, and emissions can be compared with numbers."
+    },
+    {
+     "text": "The claim is true: when mining and the construction of the plant are included, the emissions of nuclear power are of the same order as those of coal power.",
+     "feedback": "Mining and construction are already included in the life-cycle figure $12\\,\\tfrac{\\text{g}}{\\text{kWh}}$."
+    },
+    {
+     "text": "The claim is wrong: the emissions of nuclear power are about $15\\,\\%$ of those of coal power.",
+     "feedback": "Check the order of magnitude: divide $12$ by $820$."
+    },
+    {
+     "text": "The claim is wrong, because nuclear power causes no emissions at any stage of its life cycle.",
+     "feedback": "The life cycle includes, for example, uranium mining and the construction of the plant, so some emissions arise."
+    }
+   ],
+   "hints": [
+    "Calculate what percentage the emissions of nuclear power are of those of coal power."
+   ]
   }
  ],
  "level3": [

@@ -462,3 +462,17 @@ Q &= (139{,}570 + 938{,}272 \\
 &= -535{,}452\,\text{MeV}
 \end{aligned}
 $$, joten uusien hiukkasten syntymiseen tarvittava energia saadaan pionin liike-energiasta.
+
+## fy8-15-L1-11
+**Kysytty:** mitä kvarkeille tapahtuu beeta miinus -hajoamisessa
+
+**Periaate:** Beeta miinus -hajoamisessa neutroni muuttuu protoniksi heikon vuorovaikutuksen välityksellä.
+
+**Mallivastaus:** Neutroni koostuu kvarkeista $udd$ ja protoni kvarkeista $uud$, joten yksi $d$-kvarkki muuttuu $u$-kvarkiksi. Siinä syntyy $W^-$-bosoni, joka muuttuu heti elektroniksi ja elektronin antineutriinoksi. Kaksi muuta kvarkkia eivät osallistu.
+
+## fy8-15-L2-09
+**Kysytty:** miksi välittäjähiukkasen varaus on positiivinen
+
+**Periaate:** Beeta plus -hajoamisessa ytimen protoni muuttuu neutroniksi, ja varaus säilyy.
+
+**Mallivastaus:** Protoni $uud$ muuttuu neutroniksi $udd$, joten yksi $u$-kvarkki muuttuu $d$-kvarkiksi. Välittäjähiukkanen on $W^+$-bosoni, joka muuttuu positroniksi ja neutriinoksi. Ytimen järjestysluku pienenee yhdellä.

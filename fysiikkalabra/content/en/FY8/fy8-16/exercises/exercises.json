@@ -296,6 +296,39 @@
       "answer": 146.8,
       "unit": "Mpc",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-16-L2-10",
+      "level": 2,
+      "text": "Water contains hydrogen, the human body carbon and a ring perhaps gold. Which description of the main origin of these nuclei is correct?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Hydrogen nuclei formed right after the Big Bang, carbon in the helium fusion of stars and gold mainly by neutron capture.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Hydrogen nuclei formed right after the Big Bang, carbon in the helium fusion of stars and gold mainly by neutron capture.",
+          "correct": true,
+          "feedback": "Correct: gold is heavier than iron, so it is not formed in the fusion from which a star gets energy."
+        },
+        {
+          "text": "The nuclei of all three formed during the first few minutes after the Big Bang.",
+          "feedback": "The fusion of the first few minutes produced practically only helium and very little of other light nuclei. Protons existed already before that."
+        },
+        {
+          "text": "Hydrogen formed inside stars, and carbon and gold formed in the Big Bang before the first stars.",
+          "feedback": "Hydrogen nuclei are the oldest. In the Big Bang at most a trace of carbon formed and no gold at all."
+        },
+        {
+          "text": "Carbon and gold formed in the ordinary fusion of stars, which releases energy up to the heaviest nuclei.",
+          "feedback": "Fusion releases energy only up to iron and nickel. Where does gold come from then?"
+        }
+      ],
+      "hints": [
+        "How far can fusion in stars continue, and where are the heavier nuclei formed?"
+      ]
     }
   ],
   "level3": [

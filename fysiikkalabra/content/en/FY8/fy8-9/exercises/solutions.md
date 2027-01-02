@@ -513,3 +513,17 @@ The limit of an order of magnitude is about $3$ ($\sqrt{10} \approx 3.2$; chapte
 **Answer:** $10^{4}\,\text{Bq}$. Reasoning: $A = \lambda N$ and $\lambda = \ln 2/T_{1/2}$.
 
 **Reasonableness:** With $100\ldots180\,\text{g}$ of potassium the activity is $3.2\cdot10^{3}\ldots5.7\cdot10^{3}\,\text{Bq}$, always the same order of magnitude, $10^{4}\,\text{Bq}$. The result is of the same size as the K-40 activity of the human body given in the literature, about $4\,\text{kBq}$. Although the half-life is long, there are so many nuclei that about four thousand decays happen in the body every second.
+
+## fy8-9-L1-10
+**Asked:** why the half-life is constant
+
+**Principle:** The probability of decay is the same for all nuclei of the same isotope and does not depend on the age of the nucleus.
+
+**Model answer:** Every remaining nucleus has the same probability of decaying at every moment. With a huge number of nuclei, almost always the same fraction of them therefore decays in a given time, for example half in one half-life. The same repeats in the next half-life with a smaller group.
+
+## fy8-9-L2-12
+**Asked:** why the fraction of the small sample differs more from one half
+
+**Principle:** The decay of a single nucleus is random. In a large group the random variations even out relatively.
+
+**Model answer:** In both samples every nucleus has the same probability of decaying. With only $20$ nuclei, a difference of a few nuclei changes the fraction a lot. In a sample of a million nuclei the deviation from one half is relatively very small.
