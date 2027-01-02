@@ -223,7 +223,7 @@ article svg .fig-tex span[style*="background"]{background:var(--paper,var(--bg))
 /* a label's patch is the colour of what is behind the figure (K18, 117.3): a white card or a tinted step hands its colour down */
 .task-card,.core-card,.example-task,details.level,details.opt[open],ul.choices label{--paper:var(--surface)}
 ul.choices label:hover{--paper:var(--bg-tint)}ul.choices label:has(input:checked){--paper:var(--accent-soft)}
-.sol-step[data-step=järkevyys]{--paper:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface))}
+.sol-step[data-step=järkevyys],.sol-step[data-step=reasonableness],.sol-step[data-step=sense-check]{--paper:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface))}
 details.solution .steps,.reveal-body .steps,.rubric-part,.exp-setup,article svg:has(> image){--paper:var(--bg)}
 article svg:has(> image){padding:0;background:var(--bg);overflow:hidden}
 article svg:has(> image):not(.fig-hero){overflow:visible}   /* 2026-12-07 (layout run 47726569135): the picture is cut on its own element below, not the whole svg, so a label near the figure's edge is no longer clipped (fy3-15 "=100 MW") */   /* a raster picture fills the card to its edge: no white gap between the cream picture and the frame (teacher 2026-12-04); native line drawings keep their white card */
@@ -586,7 +586,7 @@ p.sol-label{margin:0 0 .25rem;font:700 var(--fs-small)/1.3 var(--sans);letter-sp
 @media (max-width:389px){:root{--card-pad:1rem .85rem}.steps .katex-display>.katex,.hints .katex-display>.katex{font-size:.95em}.steps .katex-display,.hints .katex-display{padding:.5rem .4rem}}   /* a narrow phone: a display calculation 16 px, the text around it stays 17 */   /* maths as large as the text around it (17 px), never smaller */
 .sol-step .katex-display>.katex,.hints .katex-display>.katex,details.answer .katex-display>.katex{text-align:left}   /* a calculation reads from the left, like the text around it */
 p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;background:var(--surface);border:2px solid var(--accent);border-radius:var(--inner-radius);font-size:1.0625em}
-.sol-step[data-step=järkevyys]{margin-top:.4rem;padding:.7rem .9rem;border:0;border-left:3px solid var(--fig-sand);background:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface));border-radius:0 var(--inner-radius) var(--inner-radius) 0}
+.sol-step[data-step=järkevyys],.sol-step[data-step=reasonableness],.sol-step[data-step=sense-check]{margin-top:.4rem;padding:.7rem .9rem;border:0;border-left:3px solid var(--fig-sand);background:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface));border-radius:0 var(--inner-radius) var(--inner-radius) 0}
 @media (max-width:600px){details.solution .steps{padding:.7rem .75rem}details.solution .steps .katex-display{padding:.6rem .5rem}details.opt{padding:0 .8rem}details.opt>.activity{margin:.8rem 0 1rem}}
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 @media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */

@@ -25,3 +25,10 @@ The accessible name must contain the visible text "Set up".
 | `lang/en.json`, `exp_start` | `Set the initial state` | `Set up the initial state` |
 
 fi and fi-easy ("Aseta alkutila", visible "Alkutila") already contain the visible text: unchanged.
+
+## Fix 3: the yellow box of the reasonableness step on English pages
+`templates/site.css` styled only the Finnish step key `järkevyys`. Both selectors now name the English keys too:
+`reasonableness` (label "Reasonableness", physics) and `sense-check` (label "Sense check", chemistry). No other
+step key is styled by name. `scripts/test_practice.py` checks the selectors.
+
+Pictures: `jarkevyys-fysiikka-en-390.png` (en fy1-2), `jarkevyys-kemia-en-390.png` (en ke1-1).

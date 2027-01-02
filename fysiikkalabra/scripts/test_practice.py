@@ -201,6 +201,9 @@ for role in ("science", "pedagogy", "visual"):
     expect(f"a unit's {role} packet holds the changed unit.md", code == 0 and MARK in txt and "unit hash now" in txt or role == "visual" and MARK in txt, out[-300:])
 code, txt, out = packet("visual")
 expect("the visual packet of a changed unit is not 'none' and names the unit's hash command", "Mode: **full**" in txt and "units.py hash fy9-voimat" in txt, txt[:400])
+# the reasonableness step has its own box in every language: each rule for the Finnish step key names the English one too
+rules = [l.split("{")[0] for l in (SRC / "templates/site.css").read_text().splitlines() if "data-step=järkevyys]" in l]
+expect("site.css styles the reasonableness step in English as in Finnish", rules and all(f"data-step={k}]" in r for r in rules for k in ("reasonableness", "sense-check")), rules)
 shutil.rmtree(T, ignore_errors=True)
 print(f"\n{'FAILED: ' + ', '.join(failures) if failures else 'all practice tests passed'}")
 sys.exit(1 if failures else 0)
