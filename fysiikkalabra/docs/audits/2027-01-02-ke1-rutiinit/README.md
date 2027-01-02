@@ -33,7 +33,9 @@ Vain ehdotus: sisältöön, skripteihin, sivupohjiin, `lang/`-tiedostoihin ja ty
 
 ## 2. Mitä `ke/`-sivut tarvitsevat: yhteinen muutos rakennusjärjestyksessä
 
-Nykyisellään KE1:lle ei synny sivua, vaikka pohjat olisivat olemassa. Muutos on oma PR ennen pohjia ja ajetaan yksin. Koodia ei ole vielä kirjoitettu.
+**Toteutettu** PR #2295:ssä (koordinaattorin päätös: yksi yhteinen PR KE1:n puuttuville osille, pohjat mukana; kohdan 3 erät 2–3 jäivät pois). Mukana ovat myös Sovella- ja koesivujen vaatimat muutokset (PR #2294): sivut rakentuvat, kun sisältö on olemassa.
+
+Fysiikan sivuille näkyvä muutos: rivillä *Pisteytä oma vastauksesi · enintään N p* väli ennen p-kirjainta on nyt sitova, jotta p ei jää yksin seuraavalle riville. Kemian sivuilla sama kohta sanoo *kemiallisesti oikea ratkaisutapa* (fysiikan sivuilla yhä *fysikaalisesti*). Muuten fysiikan sivut ovat ennallaan (verrattu rakennetut sivut: vain `rutiini.js`-versiotunniste, `sw.js` ja *Luvut*-sivun päiväys).
 
 ### 2.1 Generaattori (`scripts/rutiini.py`)
 1. Yksiköt `l` ja `ml` generaattorin omiin yksiköihin. `yksikot.json`:iin ja `VERSION`-numeroon **ei kosketa**: ne ovat sormenjäljessä, ja kaikki fysiikan katselmoinnit vanhenisivat.

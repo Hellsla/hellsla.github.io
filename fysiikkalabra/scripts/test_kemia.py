@@ -149,7 +149,7 @@ def check_pages(lang):
         check(f"<h1>{html.escape(m['title'])}</h1>" in t, f"{label}/{code}: h1")
         mine = [l["id"] for l in m["lessons"] if l["id"] in built]
         check(len(re.findall(r'<li class="soon ch-card', t)) == len(m["lessons"]) - len(mine), f"{label}/{code}: {len(m['lessons']) - len(mine)} chapters should be \"tulossa\"")
-        check(len(re.findall(r'<li class="live ch-card', t)) == len(mine) and all(f'href="{i}.html"' in t for i in mine), f"{label}/{code}: the published chapters {mine} are not the linked cards")
+        check(len(re.findall(r'<li class="live ch-card"', t)) == len(mine) and all(f'href="{i}.html"' in t for i in mine), f"{label}/{code}: the published chapters {mine} are not the linked cards")
         for th in m.get("themes", []): check(html.escape(th["title"]) in t, f"{label}/{code}: theme {th['title']!r} is not on the page")
         for g in m.get("tavoitteet", []) + m.get("keskeiset_sisallot", []): check(html.escape(g) in t, f"{label}/{code}: {g[:40]!r} is not on the page")
         if m["type"] != "paikallinen": check(f"{code} · {m['op']} " in t, f"{label}/{code}: credits are not in the heading row")
