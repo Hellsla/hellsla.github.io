@@ -2,10 +2,122 @@
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, SAND_LIGHT, SAND, SAND_DARK, GRAIN, IRON, \
     ALUMINIUM, METAL_EDGE, WATER, WATER_LIGHT, GLASS, COPPER, fi
 import herolib as H
-import pathlib, sys
+import math, types
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import lifter_people as P  # noqa: E402  (the detailed style of the people, B 1106)
+
+def _people():
+    """The front-view person of lessons/FY10/people.py (B 1106), copied here: temporary test projects copy one
+    lesson's figures.py alone (test_courses.py, test_inquiry.py)."""
+    OUT = "#1f2a37"
+    SKIN = {"light": ("#f8cfa8", "#e9b48a"), "tan": ("#d9a06f", "#c4875a"), "brown": ("#a86a44", "#8f5533")}
+    HAIR = {"black": "#24272d", "brown": "#5a3a24", "auburn": "#8a4526", "blond": "#d3a84f", "grey": "#9aa0a8"}
+    SHIRT = {"blue": ("#2a6cb3", "#215a97"), "green": ("#2f8f4e", "#267741"), "orange": ("#e8762c", "#c96220"),
+             "red": ("#c2413b", "#a3332e"), "violet": ("#7252c4", "#5e41a8"), "grey": ("#6d7681", "#59616b"),
+             "teal": ("#178a8a", "#127272"), "navy": ("#33506f", "#283f59"), "sand": ("#c99a5b", "#ad8148")}
+    TROUSERS = {"dark": ("#2c3441", "#222933"), "jeans": ("#3f5f87", "#335075"), "khaki": ("#9c8361", "#86704f")}
+    SHOE, SOLE = "#7d858e", "#f4f4f2"
+    def look(skin="light", hair="black", style="short", shirt="blue", trousers="dark", collar=True):
+        return dict(skin=skin, hair=hair, style=style, shirt=shirt, trousers=trousers, collar=collar)
+    def _n(v): return f"{v:.1f}".rstrip("0").rstrip(".")
+    def _p(d, fill, sw, stroke=OUT, extra=""):
+        s = f' stroke="{stroke}" stroke-width="{_n(sw)}" stroke-linejoin="round" stroke-linecap="round"' if stroke else ""
+        return f'<path d="{d}" fill="{fill}"{s}{" " + extra if extra else ""}/>'
+    def _line(d, sw, stroke=OUT, extra=""):
+        return _p(d, "none", sw, stroke, extra)
+    def _limb(pts, widths, fill, sw):
+        """A tapered limb along the joints: the outline of circles of the given widths, rounded ends, one clean contour."""
+        left, right = [], []
+        for i, (x, y) in enumerate(pts):
+            a, b = pts[max(0, i - 1)], pts[min(len(pts) - 1, i + 1)]
+            dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1
+            nx, ny = -dy / L, dx / L; r = widths[i] / 2
+            left.append((x + nx * r, y + ny * r)); right.append((x - nx * r, y - ny * r))
+        f = lambda q: f"{_n(q[0])},{_n(q[1])}"
+        r0, r1 = widths[0] / 2, widths[-1] / 2
+        d = "M" + f(left[0]) + "".join(" L" + f(q) for q in left[1:])
+        d += f" A{_n(r1)},{_n(r1)} 0 0 0 {f(right[-1])}" + "".join(" L" + f(q) for q in right[::-1][1:])
+        d += f" A{_n(r0)},{_n(r0)} 0 0 0 {f(left[0])} Z"
+        return _p(d, fill, sw)
+    def _hand(x, y, angle, skin, sw, open_=False):
+        """A hand at the end of an arm, pointing along angle (degrees, 0 = right, 90 = down), with a thumb and finger lines."""
+        d = "M-4,-10 Q10,-13 20,-7 Q27,-2 24,4 Q22,9 12,10 L-4,10 Z"
+        g = _p(d, skin[0], sw) + _p("M2,-9 Q8,-20 15,-16 Q18,-12 10,-6", skin[0], sw)
+        g += _line("M13,0 Q18,0 23,-1 M12,5 Q17,6 22,4", sw * 0.55)
+        return f'<g transform="translate({_n(x)},{_n(y)}) rotate({_n(angle)})">{g}</g>'
+    def _shoe_front(x, y, sw, turn=1):
+        g = _p("M-17,-22 Q-26,-14 -24,-2 Q-22,2 -12,2 L18,2 Q27,0 25,-8 Q22,-18 14,-23 Z", SHOE, sw)
+        g += _p("M-24,-3 Q0,0 26,-5 Q28,5 18,6 L-16,6 Q-25,5 -24,-3 Z", SOLE, sw)
+        g += _line("M-6,-19 L6,-19 M-5,-13 L7,-13", sw * 0.6, SOLE)
+        return f'<g transform="translate({_n(x)},{_n(y)}) scale({turn},1)">{g}</g>'
+    def head_front(lk, sw, mouth="smile", turn=0):
+        """A head seen from the front (turn > 0 towards the viewer's right), centred at (0, 0)."""
+        skin, hair = SKIN[lk["skin"]], HAIR[lk["hair"]]
+        t = turn
+        g = ""
+        if lk["style"] == "bob":
+            g += _p("M0,-52 Q-48,-50 -46,0 Q-46,30 -54,44 Q-30,54 -18,38 L18,38 Q30,54 54,44 Q46,30 46,0 Q48,-50 0,-52 Z", hair, sw)
+        if lk["style"] == "pony":
+            g += _p("M24,-34 Q60,-30 56,8 Q54,34 40,46 Q44,18 32,0 Z", hair, sw)
+        for s in (-1, 1):
+            g += f'<ellipse cx="{_n(s * 37 - t * 0.5)}" cy="4" rx="8" ry="11" fill="{skin[0]}" stroke="{OUT}" stroke-width="{_n(sw)}"/>'
+        g += _p("M-36,-6 C-36,-52 36,-52 36,-6 C36,22 20,46 0,46 C-20,46 -36,22 -36,-6 Z", skin[0], sw)
+        for s in (-1, 1):
+            x = s * 14 + t
+            g += f'<ellipse cx="{_n(x)}" cy="1" rx="3.6" ry="4.8" fill="{OUT}"/>'
+            g += _line(f"M{_n(x - 8)},-11 Q{_n(x)},-16 {_n(x + 8)},-11", sw * 1.15, hair if lk["hair"] != "blond" else "#8a6a2c")
+            g += f'<ellipse cx="{_n(s * 22 + t)}" cy="15" rx="7" ry="4" fill="#e8806a" fill-opacity="0.3"/>'
+        g += _line(f"M{_n(t * 1.4)},3 Q{_n(t * 1.4 + 5)},15 {_n(t * 1.4 - 1)},16", sw * 0.8)
+        g += _line({"smile": f"M{_n(t - 10)},27 Q{_n(t)},35 {_n(t + 10)},27", "flat": f"M{_n(t - 8)},29 L{_n(t + 8)},29",
+                    "open": f"M{_n(t - 9)},26 Q{_n(t)},42 {_n(t + 9)},26 Z"}[mouth], sw)
+        hairs = {
+            "short": "M-37,0 Q-46,-30 -30,-44 Q-12,-62 16,-54 Q24,-60 30,-58 Q28,-52 32,-48 Q46,-30 37,0 Q34,-18 28,-24 Q6,-20 -10,-32 Q-18,-20 -30,-18 Q-35,-12 -37,0 Z",
+            "crop": "M-37,-4 Q-42,-50 0,-52 Q42,-50 37,-4 Q34,-24 24,-30 Q0,-38 -24,-30 Q-34,-24 -37,-4 Z",
+            "pony": "M-37,4 Q-46,-52 0,-52 Q46,-52 37,4 Q32,-22 14,-32 Q-4,-12 -34,-12 Q-36,-6 -37,4 Z",
+            "bob": "M-38,6 Q-46,-52 0,-52 Q46,-52 38,6 Q34,-22 20,-30 Q-2,-14 -30,-14 Q-36,-8 -38,6 Z",
+            "curly": ("M-38,4 Q-56,-6 -44,-22 Q-54,-40 -34,-42 Q-32,-62 -12,-54 Q0,-68 14,-54 Q34,-62 34,-42 Q54,-40 44,-22 "
+                      "Q56,-6 38,4 Q38,-18 24,-24 Q10,-34 0,-24 Q-12,-36 -24,-24 Q-38,-18 -38,4 Z"),
+        }
+        g += _p(hairs[lk["style"]], hair, sw)
+        g += _line("M-18,-44 Q-2,-52 16,-46", sw * 0.8, "#ffffff", 'stroke-opacity="0.25"')
+        return g
+    def _place(x, yfeet, h, body, flip=False):
+        s = h / 500.0
+        return f'<g transform="translate({_n(x)},{_n(yfeet)}) scale({"-" if flip else ""}{s:.4f},{s:.4f})">{body}</g>'
+    def _sw(h): return max(2.2, 3.2 * 1.0) * 500.0 / h * 0.9
+    def front(x, yfeet, h, lk, arms=None, legs=None, mouth="smile", turn=0, head_dy=0, flip=False, tilt_feet=False,
+              outline=None):
+        """A person facing the viewer. arms / legs: two lists of joints [(x, y), ...] in the 500 frame (left of the picture
+        first): shoulder, elbow, wrist, hand angle; hip, knee, ankle."""
+        sw = outline * 500.0 / h if outline else _sw(h)
+        skin, sh, tr = SKIN[lk["skin"]], SHIRT[lk["shirt"]], TROUSERS[lk["trousers"]]
+        arms = arms or [((-52, -370), (-66, -298), (-70, -232), 96), ((52, -370), (66, -298), (70, -232), 84)]
+        legs = legs or [((-22, -250), (-26, -140), (-28, -26)), ((22, -250), (26, -140), (28, -26))]
+        g = ""
+        for i, leg in enumerate(legs):
+            g += _limb(list(leg), [48, 38, 28], tr[0] if i == 0 else tr[0], sw)
+        g += _p("M-50,-262 L50,-262 L44,-214 L4,-212 L0,-238 L-4,-212 L-44,-214 Z", tr[0], sw)
+        for i, leg in enumerate(legs):
+            ax, ay = leg[2]
+            g += _shoe_front(ax, ay + 20, sw, -1 if i == 0 else 1)
+        # neck, torso
+        g += _p("M-16,-420 L16,-420 L18,-384 Q0,-372 -18,-384 Z", skin[1], sw)
+        torso = "M-20,-398 Q-52,-394 -60,-372 L-50,-300 Q-46,-276 -50,-250 Q0,-240 50,-250 Q46,-276 50,-300 L60,-372 Q52,-394 20,-398 Q0,-384 -20,-398 Z"
+        g += _p(torso, sh[0], sw)
+        g += _p("M20,-350 Q46,-330 46,-254 Q30,-248 14,-247 Q30,-290 20,-350 Z", sh[1], sw, None)
+        if lk["collar"]:
+            g += _p("M-20,-400 L-2,-384 L-16,-370 L-28,-394 Z", "#ffffff", sw) + _p("M20,-400 L2,-384 L16,-370 L28,-394 Z", "#ffffff", sw)
+        else:
+            g += _line("M-18,-397 Q0,-378 18,-397", sw * 2.4, sh[1])
+        for arm in arms:
+            sx, ex, wx, ang = arm
+            g += _hand(wx[0], wx[1], ang, skin, sw)
+            g += _limb([sx, ex, wx], [34, 27, 19], sh[0], sw)
+        g += f'<g transform="translate(0,{_n(-450 + head_dy)})">{head_front(lk, sw, mouth, turn)}</g>'
+        return _place(x, yfeet, h, g, flip)
+    return types.SimpleNamespace(look=look, front=front, _p=_p, _place=_place, OUT=OUT, SKIN=SKIN)
+
+
+P = _people()
 
 
 def backpack(f, x, y):
@@ -224,7 +336,7 @@ def pull_steps():
 
 
 def weightlifter(f, x, floor, h, bar_y):
-    """A person (lifter_people.py) holding a bar still overhead: the wide grip's fists are closed round the bar, which is drawn
+    """A person (_people above) holding a bar still overhead: the wide grip's fists are closed round the bar, which is drawn
     between the arms and the fingers. Returns the x of the two hands."""
     s = h / 500.0
     by = (bar_y - floor) / s                                   # the bar in the person's own frame
