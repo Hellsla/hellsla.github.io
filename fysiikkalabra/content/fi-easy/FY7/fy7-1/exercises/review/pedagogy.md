@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b17c51ac0e8cc6d8
+CONTENT-HASH: ad21b4048c110096
+SCOPE: delta added-exercise from b17c51ac0e8cc6d8 base 9c37f44451b9
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json:345 — "Sen jälkeen" toistuu kahdesti (aiempi huomio) — "... ja se jäähtyy. Jäähtynyt liitin ei enää nosta nastoja."
+- content/fi-easy/FY7/fy7-1/exercises/solutions.md:232 — the last two sentences (field direction above the magnet, compass needle) answer nothing the task asks — delete "Magneetin yläpuolella viiva kulkee ... samaan suuntaan."
 
 ## Checked
-- Delta: hyphenation "pohjois–etelä-suunnassa" and "itä–länsi-suuntaisena" correct.
-- L2-02 solution: the more precise ratio 7,346 rounds to 7,3; reasoning unchanged.
-- L3-05 Periaate: "vastakkaiseen suuntaan kuin Maan kenttä" is clearer.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- fy7-1-L2-10: level 2 fits (direction and density, two ideas); no repeat of the worked example.
+- Answer and all three distractor feedbacks match the figure; each distractor is one recognisable error.
+- Figure needed and legible at 360 px; its description gives the same data without naming the poles.

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e5f851505ac9c006
+CONTENT-HASH: ccc143452661792f
+SCOPE: delta added-exercise from bf040029761a5e3d base 9c37f44451b9
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/en/FY7/fy7-5/exercises/solutions.md:299 — "field" right after $E = vB$ could be read as the magnetic field — write "In a uniform electric field".
 
 ## Checked
-- Delta: common-mistake feedback added to 11 numeric tasks (solutions.md wording is teacher-approved).
-- Each trigger value matches a realistic error: side length as area (42), one turn only (0.0075, 3.75), N forgotten (54, 18), inverted ratio (0.36), a single area (16, 64), voltage given as current (0.6), km/h unconverted (15.24), one flux instead of the reversal (100), rectangular pulse (0.12).
-- Each message names the error and points to the repair without stating the answer.
-- No trigger value falls within the accepted tolerance of its correct answer.
+- fy7-5-L1-10 and L2-09: both prepared by the lesson's moving-conductor section; progression fits.
+- moving-rod-task figure legible at 360 px; answer not disclosed.
+- Language checked: en. Hash unchanged at start and end.

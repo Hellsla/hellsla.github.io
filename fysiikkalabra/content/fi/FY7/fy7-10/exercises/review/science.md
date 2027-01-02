@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 98e15b379987dc02
+CONTENT-HASH: 61e5e685f8aa3faa
+SCOPE: delta added-exercise from 98e15b379987dc02 base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,5 +9,8 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one; all mistake values (39,47; 53,2; 28,9; 28,1; 39,01) match their feedback, L2-08 has one correct row, geometry of L3-04, uncertainties 1,6 % + 0,9 %, offset 19,5 mm recomputed. No physics meaning changed for the worse.
-Round 2, wording notes only (the line above is round 1): the factor of the power of ten is below 3.00 : 2 = 1.5, as said.
+- L1-10: glass to air, the end of the wavefront that reaches air first speeds up, the front turns, the ray bends away from the normal. One correct option.
+- L1-10 feedback: frequency is set by the source and does not change; the interface does not push the light. Right.
+- L2-10: n = 1.47 on both sides, so the speed is equal and the ray goes straight on; Snell's law gives equal angles. One correct option.
+- L2-10: v = 3.00·10⁸ / 1.47 = 2.04·10⁸ m/s recomputed.
+- L2-10 feedback: total reflection needs faster light beyond the interface, stated as a necessary condition. Right.

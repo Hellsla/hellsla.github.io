@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 90e466a0e4befe3c
+CONTENT-HASH: d094262ee52a9eec
+SCOPE: delta added-exercise from 90e466a0e4befe3c base 9c37f44451b9
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- lessons/FY7/fy7-15/figures.py:532 — the horizontal arrow rises at a steeper slant (about 35°) than the board's horizontal edges (about 17°), although both show the same direction — draw the arrow parallel to the board's edge. The figure still reads correctly.
+- exercises.json:196 and 205 (L1-12) — "raon suuntaan" means "towards the slit" in the option and "along the slit" in the feedback — write "rakoa kohti" in the option. The meaning of the option does not change.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read: angle definition in L1-09, glare feedback, background light, three-polariser and fisherman tasks with solutions. Recomputed: order D, E, A, B, C (100, 125, 150, 200, 240 W/m²), 50.8°, 53.67°, 117 lx, 12.5 %, 7.14 W/m², 36.9°, limit 33.2°. All agree.
-Round 2, wording notes only (the line above is round 1): only the word for the filter changed in the task, answer and solution; absorption and the half transmitted are right.
+- L1-12: a vertical slit passes vertical oscillation and stops horizontal. One correct option; the solution says that a real film absorbs and is no mechanical slit.
+- L1-12 figure (1280 px capture): slit, both shaking directions and the question mark shown; neither figure nor description gives the answer.
+- L1-13: a longitudinal wave would have no direction across the beam, so turning the film would change nothing; the observed change refutes the assumption. One correct option.
+- L2-10: interference, diffraction, reflection and refraction also occur for longitudinal waves; only polarisation shows transversality. One correct option.
+- All three stay qualitative, as the core path requires; no numeric answers to recompute.

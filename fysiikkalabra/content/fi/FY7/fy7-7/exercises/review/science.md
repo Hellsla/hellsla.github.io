@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: df1715b51fdbd6aa
+CONTENT-HASH: 4d8ed05fa4a2622d
+SCOPE: delta added-exercise from df1715b51fdbd6aa base 9c37f44451b9
 
 ## Blocking
 None.
@@ -8,5 +9,9 @@ None.
 None.
 
 ## Checked
-batch delta review of the 121.8 language corrections: every changed row read against the old one; 0,15 T, 0,25 T and 0,20 T field wording, period definition, effective-value ratio, uncertainty sum of 0,3 V, power ratio 2,56 recomputed. No physics meaning changed for the worse.
-Delta B 1220 (the lines above are earlier rounds): the rms value is now defined by equal average power in a resistor; 230 V · √2 = 325 V. The answer equals the correct option.
+- L1-10: with Φ = BA cos(2πft), the rate of change reverses every half turn, so e changes sign every half turn; computed numerically over one turn. Axis perpendicular to the field, steady rotation and one direction are stated.
+- L1-10: each slip ring stays joined to the same coil end; the contrast with the commutator is right.
+- L2-09: |e| has its maximum where Φ = 0 (numerically and from e = vBl with the velocity perpendicular to the field), as in the chapter.
+- L2-09: the solution limits the claim to the sides that are perpendicular to the field, and the feedback on motion along the field lines (flux largest, voltage zero) is right.
+- Each task has exactly one correct option, equal to `answer`.
+- Figure `coil-end-task` rendered: coil plane along the field, rotation anticlockwise as described; no voltage or side velocity shown, so the answer is not given away.

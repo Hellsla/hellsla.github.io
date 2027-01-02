@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: ca3884cb0f3d69a2
+CONTENT-HASH: 5330ed1a9675edce
+SCOPE: delta added-exercise from ca3884cb0f3d69a2 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,8 +9,7 @@ CONTENT-HASH: ca3884cb0f3d69a2
 - none
 
 ## Checked
-- Delta: L3-01 "Älä pyöristä välituloksia" is a clearer instruction; answer 0,9659 matches the solution's 0,97.
-- Solution chain with three-decimal angles is consistent and followable.
-- Red edge 42,2 degrees (n = 1,332) used consistently in the changed lines.
-- Figure description split into short sentences; same data.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- L2-08: counterfactual dispersion-free prism, level 2; does not repeat L1-06 or L1-09.
+- Feedback addresses wavelength-only, slanted-surface and no-refraction misconceptions.
+- Solution followable.
+- Language checked: fi-easy. Hash read at start and at writing.

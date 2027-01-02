@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: dcd6608a3badd686
+CONTENT-HASH: 64c20e2849903872
+SCOPE: delta added-exercise from dcd6608a3badd686 base 9c37f44451b9
 
 ## Blocking
 - none
@@ -8,8 +9,8 @@ CONTENT-HASH: dcd6608a3badd686
 - none
 
 ## Checked
-- Delta: removing the duplicated formula from the correct-option feedback keeps it complete.
-- "vain sähkökenttä värähtelee" states the false claim more exactly.
-- Reason for three figures (comparison with constant b) is followable.
-- Temperature 6,04·10^3 and the removed task reference read correctly.
-- Language checked: fi-easy. Hash unchanged at start and end.
+- L1-11, L2-12: concept tasks on accelerating charge as source; levels fit.
+- Distractors are real misconceptions; each feedback repairs its own.
+- Solutions explain the principle before the model answer.
+- Two different contexts (antenna current, neutral stone); no repeat of the worked example.
+- Language checked: fi-easy. Hash read at start and at writing.
