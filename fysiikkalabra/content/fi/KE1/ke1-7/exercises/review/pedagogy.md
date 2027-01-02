@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 69c52e03da91cb88
+CONTENT-HASH: ad3bd7c8e1b69101
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: hydrated copper(II) sulfate task and sense check are clearer and still leave the calculation to the student.
-- Solutions: added n = m/M step, a)/b) split and product A/B labels make the worked steps easier to follow.
-- Sense checks in mol instead of 'thousandths of a mole' are understandable.
+- Delta only: the reworded `mistakes[].feedback` hints, matched against their tasks and wrong values.
+- Each hint points to the error without giving the answer.
+- The new L1-04, L2-04 and L3-04 hints fit the errors behind their values; the earlier L1-04 and L3-04 remarks are resolved.
