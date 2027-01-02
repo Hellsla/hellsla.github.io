@@ -471,7 +471,7 @@ def speaker_battery():
     f.path("M158,207 H190 V345 H208", stroke=INK, w=2.5)
     f.line(208, 325, 208, 365, INK, 3); f.line(238, 335, 238, 355, INK, 6)
     f.tex(192, 378, "+", "middle"); f.tex(256, 378, "-", "middle")
-    words(f, 223, 402, "paristo", "middle", 110)
+    words(f, 223, 407, "paristo", "middle", 110)
     return f.svg()
 
 
