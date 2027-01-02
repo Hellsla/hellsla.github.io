@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 80226b5dfe13b434
+CONTENT-HASH: 5947bf20f4aa5670
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 80226b5dfe13b434
 - none
 
 ## Checked
-- Delta (diff read): one sentence in solutions.md (subscript 2 and its wording/LaTeX). No captures opened for this file; judged from the diff; layout check reported passed at 360-1280 px.
+- Delta from ed08cf7642: every changed `mistakes` hint read in the git diff against its task text (language, terms, notation).
+- Rendered at 360 px: ke1-7-L1-04, wrong value 400,36 (text as in the diff, no KaTeX errors, no overflow; page text checked, screenshot of fi only).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4
