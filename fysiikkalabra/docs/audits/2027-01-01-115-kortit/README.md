@@ -1,4 +1,4 @@
-# Queue items 115.D–F, and two small fixes found in #2293 (valtuutus B 910)
+# Queue items 115.D–F, and two small fixes found in #2293 (valtuutus B 910, row B 1270)
 
 ## Screenshots
 - `kasitteet-390.png`, `kasitteet-1280.png`: concept cards, no topic chosen (no "Aloita", no "Tyhjennä").

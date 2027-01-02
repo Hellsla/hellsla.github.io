@@ -877,6 +877,28 @@ def keys(pg, lid, k):
         before = pg.evaluate("location.hash"); pg.keyboard.press("PageDown")
         check(f"{lid}: a menu opened with the mouse stays open, takes a choice, and then Page Down moves the deck", stays and chosen != was and back and moved(pg, before), (stays, was, chosen, back))
     pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)     # back: the frame is found on the current slide only
+    typed = fr.locator("#sim-root .controls input:is([type=date], [type=number], [type=text])")
+    if typed.count():    # a field that is typed into keeps the focus until Enter, Escape or a click outside it
+        date = typed.first.get_attribute("type") == "date"
+        # a date: day and month only, "0202" whichever comes first; the year is left, fy1-2's sim rewrites a half-typed one
+        want = typed.first.input_value()[:4] + "-02-02" if date else "25"
+        typed.first.click(position={"x": 12, "y": 10})
+        if not date: pg.keyboard.press("Control+a")
+        for c in ("0202" if date else want):
+            pg.keyboard.press(c); pg.wait_for_timeout(30)
+        value = typed.first.input_value()
+        held = typed.first.evaluate("e => document.activeElement === e")
+        check(f"{lid}: a field takes what is typed and keeps the focus", value == want and held, (value, held))
+        frame = pg.query_selector(".slide.cur iframe").content_frame()
+        before = pg.evaluate("location.hash")
+        for leave, how in (("Enter", lambda: pg.keyboard.press("Enter")),
+                           ("a click outside", lambda: fr.locator("#sim-root :is(canvas, svg)").first.click(position={"x": 3, "y": 3}))):
+            if leave != "Enter": typed.first.click(position={"x": 12, "y": 10})
+            how(); back = given_back(frame)
+            check(f"{lid}: after {leave} the field gives the focus back", back)
+        pg.keyboard.press("PageDown")
+        check(f"{lid}: after typing in a field Page Down moves the deck", moved(pg, before), before)
+    pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)     # back: the frame is found on the current slide only
     field = fr.locator("#sim-root .controls :is(input[type=range], select)")
     if field.count():
         field.first.focus(); before = pg.evaluate("location.hash")
